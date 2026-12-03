@@ -5,7 +5,7 @@
   "description": "Static site for Mandy's House — Stripchat guides, journal and monthly roundups. Jekyll source, npm only for tooling.",
   "license": "UNLICENSED",
   "engines": {
-    "node": ">=20"
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "scripts": {
     "start": "bundle exec jekyll serve --livereload --future",

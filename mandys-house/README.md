@@ -15,7 +15,7 @@ Actions.
 ## Quick start
 
 ```bash
-# Ruby 3.1+ (bundler) and Node 20+ (tooling only)
+# Ruby 3.1+ (bundler) and Node 22.22+ (tooling only — stylelint 18 needs it)
 bundle install
 npm install
 
