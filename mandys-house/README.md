@@ -81,11 +81,11 @@ This repository is set up for **`REALKINKWILDE/mandys-house`** and deploys to
 
 1. Create the repository (public — Pages on a private repo needs a paid plan), then push
    this folder to `main`.
-2. The first push starts `.github/workflows/pages.yml` **at the repository root**, which
-   enables Pages with the **GitHub Actions** source itself (`configure-pages` →
-   `enablement: true`), builds `mandys-house/` and deploys. Nothing to click in Settings.
-3. Later pushes to `main` redeploy, and a daily 06:17 UTC run publishes the next scheduled
-   article.
+2. `.github/workflows/pages.yml` **at the repository root** runs three gates: format/lint →
+   build + link/sitemap audit → deploy. Only `main` deploys; pull requests run the checks
+   without publishing. A daily 06:17 UTC run publishes the next scheduled article.
+3. Pages itself is enabled once with `build_type: workflow`, and the workflow keeps reading
+   its settings from then on.
 
 The workflow passes `--baseurl "${{ steps.pages.outputs.base_path }}"`, so the project
 sub-path is applied automatically — do **not** hard-code `baseurl` in `_config.yml`.
@@ -93,6 +93,12 @@ sub-path is applied automatically — do **not** hard-code `baseurl` in `_config
 so the PWA installs correctly at `/mandys-house/` as well as at a custom domain root.
 
 If you rename the repository, nothing needs editing: the base path comes from Pages.
+
+### Indexing is off until you say otherwise
+
+`noindex_site: true` in `_config.yml` emits `<meta name="robots" content="noindex, nofollow">`
+on every page and a `Disallow: /` `robots.txt`. Flip it to `false`, commit and push to open
+the site to search engines; the deploy log reports the current state on every run.
 
 ### Before you go live
 

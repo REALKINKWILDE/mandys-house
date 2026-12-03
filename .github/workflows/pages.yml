@@ -1,8 +1,12 @@
-name: Build and deploy the site
+name: Build, test and deploy
+
+# One workflow, three gates: format/lint -> build + audit -> deploy.
+# Nothing reaches the live site unless the build and the link/sitemap audit pass.
 
 on:
   push:
     branches: [main]
+  pull_request:
   # Daily rebuild so the next scheduled article goes live on its date.
   schedule:
     - cron: "17 6 * * *" # 06:17 UTC every day
@@ -13,24 +17,64 @@ permissions:
   pages: write
   id-token: write
 
-# Only one deploy at a time; don't cancel an in-flight one.
+# One deploy at a time; never cancel an in-flight deploy.
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
-  build:
+  quality:
+    name: Format and lint
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: mandys-house/package-lock.json
+
+      - name: Install
+        working-directory: mandys-house
+        run: npm ci
+
+      - name: Formatting
+        working-directory: mandys-house
+        run: npm run format:check
+
+      - name: JavaScript
+        working-directory: mandys-house
+        run: npm run lint:js
+
+      - name: CSS
+        working-directory: mandys-house
+        run: npm run lint:css
+
+      - name: Markdown
+        working-directory: mandys-house
+        run: npm run lint:md
+
+  build:
+    name: Build and audit
+    needs: quality
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Configure Pages
         id: pages
         uses: actions/configure-pages@v5
         with:
-          # A brand-new repository has Pages switched off. This enables it with
-          # the Actions source on the first run, so the first push deploys.
+          # Harmless once Pages is enabled: it just reads the site settings.
           enablement: true
 
       - name: Set up Ruby
@@ -46,18 +90,44 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      - name: Audit links, ids, Liquid and sitemaps
+        working-directory: mandys-house
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 _build/check_links.py | tee audit.txt
+          {
+            echo "### Site audit"
+            echo '```'
+            cat audit.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Report indexing status
+        working-directory: mandys-house
+        run: |
+          if grep -q 'noindex, nofollow' _site/index.html; then
+            echo "::notice title=Search indexing::Site is noindex. Set noindex_site: false in _config.yml to launch."
+          else
+            echo "::notice title=Search indexing::Site is indexable."
+          fi
+
       - name: Upload artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./mandys-house/_site
 
   deploy:
+    name: Deploy
     needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy
+      - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

@@ -1,85 +1,123 @@
 ---
 layout: page
 title: "About Mandy's House"
-subtitle: "Who writes this, how it's made, and what I won't do."
-description: "Mandy's House is written by a working Stripchat model. Here's the method, the editorial policy, and what this site is not."
+subtitle: "Who is behind it, how the guides are made, and what we won't do."
+description: "Mandy's House was started by Stephen 'KINK' Wilde (KINKWILDE), a former cam model, and is written with a small team of working Stripchat models. Here is why it exists and how it is made."
 permalink: /about/
 eyebrow: "About"
 ---
-<!-- EDIT ME: swap the bio details below for your own. Keep the honest, specific tone. -->
 
-I cam on Stripchat. I've been doing it long enough to have made most of the expensive
-mistakes myself, and I got tired of watching new models make the same ones because the
-information available is either vague ("just be consistent!") or written by people who
-have clearly never been on a cam site.
+Mandy's House exists for one reason: to keep people safe while they make adult content
+online. It is built for the specific risks of webcamming, and it covers **one platform —
+Stripchat** — because general advice about "camming" is usually wrong in the specifics.
 
-So this is the site I wish I'd had in my first month.
+## How this started
 
-## What this is
+I'm Stephen — KINKWILDE. I cammed for two years on Chaturbate, and I learned most of what
+matters the hard way: what a room actually exposes about your life, how quickly a boundary
+gets tested, how little of the advice online is written by anyone who has done the work.
 
-A library of guides and daily notes about doing this work well: getting approved,
-building a profile that converts, understanding StripScore, pricing without guessing,
-staying private, and not burning out in six months.
+Then I watched new models arrive with none of it. A first stream with a personal social
+account still logged in. A bio with a real first name and a home town. Someone agreeing to
+something they didn't want because a stranger had tipped well. People treating a payout
+schedule as a salary and a bad month as a personal failure.
 
-It is written for **one platform — Stripchat**. Not because other platforms are bad, but
-because "advice" that hops between five different sites is usually wrong for all of them.
-Token values, ranking inputs and payout rules differ. Everything here is grounded in how
-Stripchat actually works.
+The information that should have caught those things was either vague ("just be consistent!")
+or written by someone selling something. So I started Mandy's House just over a year ago to
+be the resource I wished existed — safety first, no hype, no invented earnings, and honest
+about how much effort this work takes.
+
+## Why Stripchat only
+
+Because mixing platforms produces advice that is subtly wrong everywhere. Stripchat's token
+value, its ranking signals, its payout mechanics and its rules are not interchangeable with
+anyone else's. A guide that hops between five sites has to hedge every sentence, and hedged
+advice is useless when you are deciding what to do in your first month.
+
+So every guide here is grounded in how Stripchat actually works, sourced from the platform's
+own documentation and checked against it.
+
+## The name
+
+"Mandy" isn't a person you can email. Mandy's House is the name of the project — the idea of
+a house where someone new can be shown the ropes by people who have already done it. The name
+on the door is a house name; the experience behind the writing belongs to the models who
+contribute to it.
+
+## Who writes it
+
+A small team of working Stripchat models — people I've helped over the years, who now help
+write and check what appears here. They are not named individually, for the same reason this
+site exists: their safety comes before our marketing.
+
+Their work is the reason the guides are practical rather than theoretical. They are the ones
+who say "no, that's not what the dashboard actually looks like now", or "that tip is out of
+date", or "you've undersold how bad the first month can feel". When a claim about the
+platform appears on this site, they are part of why you can trust it.
+
+Beyond the writing, the team answers questions directly where it can and points people
+towards the right support — including when the problem is a studio arrangement, a chargeback,
+a leak, or a person who will not take no for an answer.
 
 ## How the guides are made
 
-- **Primary sources first.** Stripchat's own help centre and model-facing documentation
-  are the starting point for anything factual — token values, payout timing, ranking
-  inputs, feature behaviour.
-- **Then the community.** Model forums, creator threads and other models' write-ups are
-  used for the practical, unwritten parts: what a feature feels like in use, where the
-  friction is, what actually converts.
-- **Then a second pass for scepticism.** If a claim can't be traced to a primary source,
-  it's either framed as opinion or left out. Where a number is a range, you'll see the
-  range, not a fabricated precise figure.
-- **Then it gets tested.** Anything about pricing, scripting or layout gets tried in a
-  real room before it's written up as advice.
+- **Primary sources first.** Stripchat's own Support Center and model-facing documentation
+  are the starting point for anything factual: token values, payouts, ranking inputs, feature
+  behaviour, rules. Claims about the platform carry a "checked on" date, and they are
+  re-checked when the platform changes.
+- **Then the people doing the work.** Model forums, creator threads and the team's own
+  experience fill in the unwritten parts: what a feature feels like in use, where the friction
+  is, what actually converts.
+- **Then a second pass for scepticism.** If a claim can't be traced to a primary source, it is
+  framed as opinion or left out. Where a number is a range, you get the range, not a fabricated
+  precise figure.
+- **Then it gets tested.** Anything about pricing, scripting or layout is tried in a real room
+  before it is written up as advice.
 
-**What I won't do:** invent earnings screenshots, quote "average model income" statistics
-that don't exist, or pretend a tactic works universally. If something depends on your
-body, your market, your timezone or your tolerance for a particular kind of work, the
-guide says so.
+**What we won't do:** invent earnings screenshots, quote "average model income" statistics
+that don't exist, or pretend a tactic works universally. If something depends on your body,
+your market, your timezone or your tolerance for a particular kind of work, the guide says so.
 
 ## Editorial policy {#editorial}
 
 **Independence.** No brand pays for coverage, placement or a link. There are no affiliate
-links on this site. If that ever changes, it will be disclosed on the page where it
-appears, in plain language, above the fold.
+links on this site. If that ever changes, it will be disclosed on the page where it appears,
+in plain language, above the fold.
 
-**Corrections.** Platform rules, fees and features change. When something here is wrong,
-it gets fixed rather than quietly deleted. Time-sensitive claims are dated, and pieces
-about policy or platform changes carry a note telling you to verify the current details
-before acting on them.
+**Corrections.** Platform rules, fees and features change. When something here is wrong, it
+gets fixed rather than quietly deleted. Time-sensitive claims are dated, and pieces about
+policy or platform changes carry a note telling you to verify the current details before
+acting on them.
 
 **Boundaries.** This site is educational, not legal, financial or medical advice. Tax and
-compliance rules depend on where you live; the guides tell you what to ask an accountant
-or lawyer, not what your answer is.
+compliance rules depend on where you live; the guides tell you what to ask an accountant or
+lawyer, not what your answer is.
 
-**No dark patterns.** No email capture walls, no pop-ups, no "sign up to read the rest",
-no tracking pixels. There is no analytics script on this site by default.
+**No dark patterns.** No email capture walls, no pop-ups, no "sign up to read the rest", no
+tracking pixels. There is no analytics script on this site by default.
 
 ## What this is not
 
-It's not a recruiting pitch, and it's not a get-rich story. Camming is real work with
-real risks: privacy exposure, payment platform friction, harassment, chargebacks, and a
-body that needs rest. The guides treat those as the serious things they are.
+It is not a recruiting pitch, and it is not a get-rich story. Camming is real work with real
+risks: privacy exposure, payment platform friction, harassment, chargebacks, and a body that
+needs rest. The guides treat those as the serious things they are.
 
 It is also not a place to find explicit content. There are no images or clips here.
 
 ## Who it's for
 
-Adults, 18 and over, who are considering or already doing this work on Stripchat — and
-who would rather read the manual than learn everything the hard way.
+Adults, 18 and over, who are considering or already doing this work on Stripchat — and who
+would rather read the manual than learn everything the hard way.
+
+The project started with a focus on keeping women safe, because that is where the worst of
+the harm lands and where the least reliable advice circulates. The guides are written for
+anyone doing the work: solo performers, couples, trans and non-binary models, and people of
+every experience level.
 
 ## Say hello
 
-Corrections, disagreements and questions are all welcome — especially corrections.
-The [contact page]({{ '/contact/' | relative_url }}) has the details.
+Corrections, disagreements and questions are all welcome — especially corrections. The
+[contact page]({{ '/contact/' | relative_url }}) has the details.
 
 <p class="callout"><strong>18+ only.</strong> This site discusses adult work in plain
 language. It contains no explicit imagery, but it is written for adults.</p>

@@ -20,10 +20,16 @@ baseurl: ""
 lang: en-GB
 timezone: Europe/London
 
+# ── Indexing ────────────────────────────────────────────────
+# The site is deliberately not indexed while it is being prepared.
+# This emits a site-wide noindex meta tag and a disallow-all robots.txt.
+# Set to false (and redeploy) when you want search engines to find it.
+noindex_site: true
+
 # ── Author / publisher ─────────────────────────────────────
 author:
-  name: "Mandy"
-  bio: "Writing about the parts of camming nobody explains properly."
+  name: "KINKWILDE"
+  bio: "Founder of Mandy's House. Former cam model, writing with a small team of working Stripchat models."
 
 # ── Permalinks ─────────────────────────────────────────────
 permalink: /news/:title/

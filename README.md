@@ -73,10 +73,24 @@ npm run check
 
 ## Deploying
 
-Every push to `main` runs `.github/workflows/pages.yml`, which builds `mandys-house/`
-with Jekyll and publishes the result to GitHub Pages. A daily scheduled run at 06:17 UTC
-rebuilds the site so the next queued article goes live on its date. The workflow enables
-Pages itself on first run — nothing to click in Settings.
+Every push to `main` runs `.github/workflows/pages.yml`, which has three gates:
+
+1. **Format and lint** — prettier, eslint, stylelint, markdownlint (Node 24).
+2. **Build and audit** — Jekyll production build with the Pages base path, then the
+   link/duplicate-id/Liquid/sitemap audit against the built output. Its report is attached to
+   the run summary.
+3. **Deploy** — only if both pass, and only on `main`. Pull requests run gates 1–2 without
+   deploying.
+
+A daily scheduled run at 06:17 UTC rebuilds so the next queued article goes live on its date.
+Pages is already enabled (`build_type: workflow`), so nothing needs clicking in Settings.
+
+### Search indexing is off
+
+`noindex_site: true` in `mandys-house/_config.yml` keeps the whole site out of search results
+while it is being prepared. It emits a site-wide `noindex, nofollow` meta tag and a
+`Disallow: /` robots file. Set it to `false`, commit and push to launch — the deploy log
+tells you which state you are in either way.
 
 The published URL depends on the repository name:
 

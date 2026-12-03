@@ -18,7 +18,14 @@
 {%- endif %}
 
 <meta name="rating" content="adult">
-{%- if page.noindex %}
+{%- comment -%}
+  Indexing switch. `noindex_site` in _config.yml keeps the whole site out of
+  search results while it is being prepared; per-page `noindex` still works
+  for individual staging pages when the site is live.
+{%- endcomment -%}
+{%- if site.noindex_site %}
+  <meta name="robots" content="noindex, nofollow">
+{%- elsif page.noindex %}
   <meta name="robots" content="noindex">
 {%- endif %}
 <meta name="theme-color" content="#faf6f0" media="(prefers-color-scheme: light)">

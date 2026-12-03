@@ -1,0 +1,34 @@
+version: 2
+
+# Keeps the toolchain current without surprise upgrades: one grouped PR per
+# ecosystem, weekly. A Dependabot PR runs the same gates as any other.
+updates:
+  - package-ecosystem: "bundler"
+    directory: "/mandys-house"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    groups:
+      ruby:
+        patterns: ["*"]
+
+  - package-ecosystem: "npm"
+    directory: "/mandys-house"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    groups:
+      npm:
+        patterns: ["*"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    groups:
+      actions:
+        patterns: ["*"]
