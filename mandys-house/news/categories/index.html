@@ -1,0 +1,49 @@
+---
+layout: default
+title: "Topics"
+description: "Browse the Mandy’s House journal by topic: pricing, retention, safety, StripScore, tech, mindset and more."
+permalink: /news/categories/
+---
+{%- assign topics = site.data.categories %}
+
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="level-head">
+      <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="{{ '/' | relative_url }}">Home</a></li>
+          <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
+          <li>Topics</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">Browse</p>
+      <h1 class="level-head__title">Topics</h1>
+      <p class="level-head__lede">
+        The journal runs on a rotating set of themes. Each topic has its own archive and its own RSS
+        feed, so you can follow just the parts that matter to you.
+      </p>
+    </header>
+
+    <ul class="topic-grid">
+      {%- for c in topics %}
+        {%- assign articles = site.posts | where: 'category_slug', c.slug %}
+        <li>
+          <article class="topic-card" data-cat="{{ c.slug }}">
+            <a
+              class="topic-card__link"
+              href="{{ '/news/category/' | append: c.slug | append: '/' | relative_url }}"
+            >
+              <h2 class="topic-card__name">{{ c.name }}</h2>
+              <p class="topic-card__count">{{ articles.size }} articles</p>
+              {%- if articles.size > 0 %}
+                <p class="topic-card__latest">Latest: {{ articles.first.title }}</p>
+              {%- else %}
+                <p class="topic-card__latest muted">First articles land soon.</p>
+              {%- endif %}
+            </a>
+          </article>
+        </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</main>

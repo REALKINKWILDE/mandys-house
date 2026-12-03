@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────────────────────
+#  Support / tip jar configuration
+#  Edit the links below, then set `placeholder: false`.
+#  Nothing here is secret — these are public payment links only.
+# ─────────────────────────────────────────────────────────────
+placeholder: true
+note: >-
+  Mandy's House is free and always will be. If a guide saved you time or money,
+  a tip keeps the writing going — but nothing here is behind a paywall.
+
+# Shown on /support/ and in the footer when enabled.
+options:
+  - name: Ko-fi
+    url: "https://ko-fi.com/your-handle"
+    blurb: "One-off tip. No account needed, card or Apple/Google Pay."
+    kind: one-off
+  - name: Buy Me a Coffee
+    url: "https://buymeacoffee.com/your-handle"
+    blurb: "Small tips, and you can leave a note with the message."
+    kind: one-off
+  - name: Stripe Payment Link
+    url: "https://buy.stripe.com/replace-with-your-link"
+    blurb: "Card payment straight to the site. Set any amount."
+    kind: one-off
+  - name: PayPal
+    url: "https://paypal.me/your-handle"
+    blurb: "If PayPal is the easiest option where you are."
+    kind: one-off
+
+# Optional: a monthly option. Leave empty to hide the section.
+monthly:
+  name: ""
+  url: ""
+  blurb: ""
+
+# What the money goes to. Keep this honest.
+uses:
+  - title: Hosting and the domain
+    body: "Keeping the site online, ad-free and without tracking."
+  - title: Research time
+    body: "Reading platform help centres and community threads so the guides stay accurate."
+  - title: New guides
+    body: "Paying for the hours it takes to write and fact-check a long guide."

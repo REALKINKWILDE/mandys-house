@@ -1,0 +1,66 @@
+---
+layout: default
+---
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="category__head">
+      <p class="eyebrow">The journal</p>
+      <h1 class="category__title">One article a day</h1>
+      <p class="category__lede">
+        Short, practical pieces on the things that come up when you actually do this: pricing
+        experiments, awkward requests, ranking wobbles, tax, burnout and the small habits that
+        compound.
+      </p>
+      <p class="category__meta">
+        <span>{{ paginator.total_posts }} articles</span>
+        <span aria-hidden="true">·</span>
+        <a href="{{ '/news/categories/' | relative_url }}">Browse by topic</a>
+        <span aria-hidden="true">·</span>
+        <a href="{{ '/feed.xml' | relative_url }}">
+          <svg class="icon icon--xs" aria-hidden="true">
+            <use href="#i-rss"></use>
+          </svg>
+          RSS
+        </a>
+      </p>
+    </header>
+
+    {%- if paginator.page == 1 -%}
+      {%- assign lead = paginator.posts | first -%}
+      <article class="lead-story" data-cat="{{ lead.category_slug }}">
+        <div class="lead-story__body">
+          <p class="lead-story__kicker">{{ lead.category }} · No. {{ lead.day }}</p>
+          <h2 class="lead-story__title">
+            <a href="{{ lead.url | relative_url }}">{{ lead.title }}</a>
+          </h2>
+          <p class="lead-story__excerpt">{{ lead.description }}</p>
+          <p class="lead-story__meta">
+            <time datetime="{{ lead.date | date_to_xmlschema }}">
+              {{- lead.date | date: '%-d %B %Y' -}}
+            </time>
+            <span aria-hidden="true">·</span>
+            <span>{{ lead.reading_time }} min read</span>
+          </p>
+        </div>
+        <div class="lead-story__art" aria-hidden="true">
+          <span>{{ lead.day }}</span>
+        </div>
+      </article>
+    {%- endif -%}
+
+    <h2 class="sr-only">More articles</h2>
+    <ul class="card-grid">
+      {%- if paginator.page == 1 -%}
+        {%- for post in paginator.posts offset: 1 %}
+          <li>{% include card.html post=post %}</li>
+        {%- endfor -%}
+      {%- else -%}
+        {%- for post in paginator.posts %}
+          <li>{% include card.html post=post %}</li>
+        {%- endfor -%}
+      {%- endif %}
+    </ul>
+
+    {% include pagination.html %}
+  </div>
+</main>

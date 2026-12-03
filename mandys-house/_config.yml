@@ -1,0 +1,128 @@
+# ─────────────────────────────────────────────────────────────
+#  Mandy's House — Jekyll configuration
+#  Docs: https://jekyllrb.com/docs/configuration/
+# ─────────────────────────────────────────────────────────────
+
+# ── Identity ────────────────────────────────────────────────
+title: "Mandy's House"
+tagline: "Straight-talking guides for new Stripchat models"
+description: >-
+  Practical, safety-first guides for people starting out on Stripchat:
+  getting set up, understanding StripScore, pricing, privacy, and building
+  a sustainable income without burning out.
+
+# ── URLs ────────────────────────────────────────────────────
+# Set `url` to your live origin. Leave `baseurl` empty for a user/org site
+# (https://name.github.io) or a custom domain; set it to "/repo-name" for a
+# project site. The deploy workflow overrides baseurl automatically.
+url: "https://realkinkwilde.github.io"
+baseurl: ""
+lang: en-GB
+timezone: Europe/London
+
+# ── Author / publisher ─────────────────────────────────────
+author:
+  name: "Mandy"
+  bio: "Writing about the parts of camming nobody explains properly."
+
+# ── Permalinks ─────────────────────────────────────────────
+permalink: /news/:title/
+
+collections:
+  guides:
+    output: true
+    permalink: /guides/:path/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/og.png
+      image_alt: "Mandy's House — honest guides for new Stripchat models"
+  - scope:
+      type: posts
+    values:
+      layout: post
+      comments: false
+  - scope:
+      type: guides
+    values:
+      layout: guide
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+
+# ── Build behaviour ────────────────────────────────────────
+future: false # scheduled posts appear on the next daily rebuild
+show_drafts: false
+strict_front_matter: true
+incremental: false
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - _build
+  - README.md
+  - node_modules
+  - .github
+  # local tooling — not part of the published site
+  - package.json
+  - package-lock.json
+  - eslint.config.mjs
+
+# ── Markdown ───────────────────────────────────────────────
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 2..3
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+
+# ── Plugins (official + well-maintained) ───────────────────
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+  - jekyll-redirect-from
+  - jekyll-paginate-v2
+
+# ── SEO ────────────────────────────────────────────────────
+social:
+  name: "Mandy's House"
+  links: []
+
+logo: /assets/img/logo.svg
+image: /assets/img/og.png
+
+# ── Feeds ──────────────────────────────────────────────────
+feed:
+  posts_limit: 40
+  excerpt_only: false
+
+# ── Pagination (jekyll-paginate-v2) ────────────────────────
+pagination:
+  enabled: true
+  per_page: 12
+  permalink: "/page/:num/"
+  title: ":title — page :num"
+  limit: 0
+  sort_field: "date"
+  sort_reverse: true
+  trail:
+    before: 2
+    after: 2
+
+# ── Site-wide UI flags ─────────────────────────────────────
+ui:
+  show_support_cta: true
+  show_reading_time: true
+  show_age_notice: true
+
+# ── Defaults for the SEO tag ───────────────────────────────
+seo:
+  type: WebSite
+  name: "Mandy's House"

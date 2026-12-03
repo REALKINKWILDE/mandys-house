@@ -1,0 +1,9 @@
+---
+layout: feed
+title: "Tips & Tricks"
+category: "Tips & Tricks"
+category_slug: tips-and-tricks
+subtitle: "Small, practical wins you can try on your next stream."
+permalink: /news/category/tips-and-tricks/feed.xml
+sitemap: false
+---

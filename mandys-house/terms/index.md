@@ -1,0 +1,66 @@
+---
+layout: page
+title: "Terms & disclaimer"
+subtitle: "The boring page that keeps everyone honest."
+description: "Terms of use for Mandy's House: educational content only, 18+, no legal or financial advice, accuracy caveats."
+permalink: /terms/
+eyebrow: "Legal"
+---
+## Who this is for
+
+Mandy's House is written for **adults aged 18 or over** who are considering or already
+working as models on Stripchat. By reading it you confirm you are over 18.
+
+The site contains no explicit imagery. It discusses adult work in plain language, which
+some people will find direct.
+
+## Educational content only
+
+Everything here is general information and personal opinion based on experience. It is
+**not** legal, tax, financial, medical or psychological advice, and it is not a substitute
+for professional advice about your own circumstances.
+
+- Tax and employment status depend on where you live. Ask an accountant.
+- Platform rules, fees and features change. Check Stripchat's own documentation.
+- Health, safety and privacy decisions are yours. No page here can make them for you.
+
+## Accuracy
+
+I try hard to be accurate and to cite where claims come from. I do not guarantee that
+everything is current or correct — platforms change, and I'm one person. Where a claim is
+time-sensitive it is flagged. If you find an error, telling me is genuinely useful:
+see the [contact page]({{ '/contact/' | relative_url }}).
+
+## No guarantees
+
+Nothing here promises income, ranking, followers or outcomes. Results depend on your
+market, your work, your body, your schedule and factors outside anyone's control. Any
+figure that appears is either sourced or explicitly framed as an estimate.
+
+## Independence
+
+No payment is accepted for coverage, placement, reviews or links. There are no affiliate
+links. If that ever changes it will be disclosed on the page in question.
+
+## Your account and the platform
+
+Your relationship with Stripchat is governed by Stripchat's terms, not mine. I have no
+ability to influence verification, moderation, payouts, appeals or account decisions. If
+you need help with those, contact Stripchat support.
+
+## Intellectual property
+
+The writing on this site is mine. You're welcome to quote short excerpts with attribution
+and a link; please don't republish whole guides. If you see this content reposted
+somewhere it shouldn't be, let me know.
+
+## External links
+
+Links to other sites are provided because they're relevant, not because they're endorsed.
+I'm not responsible for their content, accuracy or privacy practices.
+
+## Changes
+
+These terms may be updated as the site changes. The date below will change with them.
+
+<p class="muted">Last updated: December 2026.</p>

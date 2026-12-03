@@ -1,0 +1,9 @@
+---
+layout: feed
+title: "StripScore"
+category: "StripScore"
+category_slug: stripscore
+subtitle: "Every article filed under StripScore."
+permalink: /news/category/stripscore/feed.xml
+sitemap: false
+---

@@ -1,0 +1,40 @@
+---
+layout: default
+---
+<main id="main" class="page">
+  <div class="wrap category">
+    <header class="category__head">
+      <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="{{ '/' | relative_url }}">Home</a></li>
+          <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
+          <li><a href="{{ '/news/categories/' | relative_url }}">Topics</a></li>
+        </ol>
+      </nav>
+      <p class="eyebrow">Topic</p>
+      <h1 class="category__title">{{ page.category }}</h1>
+      {%- if page.subtitle %}
+        <p class="category__lede">{{ page.subtitle }}</p>
+      {% endif %}
+      <p class="category__meta">
+        <span>{{ paginator.total_posts }} articles</span>
+        <span aria-hidden="true">·</span>
+        <a href="{{ '/news/category/' | append: page.category_slug | append: '/feed.xml' | relative_url }}">
+          <svg class="icon icon--xs" aria-hidden="true">
+            <use href="#i-rss"></use>
+          </svg>
+          RSS
+        </a>
+      </p>
+    </header>
+
+    <h2 class="sr-only">Articles</h2>
+    <ul class="card-grid">
+      {%- for post in paginator.posts %}
+        <li>{% include card.html post=post %}</li>
+      {%- endfor %}
+    </ul>
+
+    {% include pagination.html %}
+  </div>
+</main>

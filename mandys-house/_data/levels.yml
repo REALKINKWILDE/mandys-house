@@ -1,0 +1,30 @@
+# The three guide levels. Used by navigation, hubs and sidebars.
+- key: starter
+  name: Starter
+  kicker: Start here
+  hint: Never webcammed before? Read these in order.
+  blurb: >-
+    Everything you need before and during your first month on Stripchat — from
+    sign-up and age verification to your first broadcast and your first payout.
+  count_note: 13 guides · read in sequence
+  icon: seed
+
+- key: intermediate
+  name: Intermediate
+  kicker: Build the machine
+  hint: You've streamed for a while. Now make it repeatable.
+  blurb: >-
+    Positioning, offer design, pricing, production, moderation and the
+    analytics loop that turns a hobby into a predictable income.
+  count_note: 10 guides · pick by problem
+  icon: growth
+
+- key: advanced
+  name: Advanced
+  kicker: Scale and protect
+  hint: Systems, data and longevity.
+  blurb: >-
+    Business models, lifecycle conversion, retention engineering, brand scale,
+    compliance and the sustainability work that keeps you in the game.
+  count_note: 8 guides · reference material
+  icon: crown

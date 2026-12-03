@@ -1,0 +1,9 @@
+---
+layout: feed
+title: "Tech"
+category: "Tech"
+category_slug: tech
+subtitle: "Every article filed under Tech."
+permalink: /news/category/tech/feed.xml
+sitemap: false
+---

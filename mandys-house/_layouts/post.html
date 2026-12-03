@@ -1,0 +1,107 @@
+---
+layout: default
+---
+<div class="progress" aria-hidden="true"><span class="progress__bar" data-progress></span></div>
+
+<main id="main">
+  <article class="article" data-cat="{{ page.category_slug }}">
+    <header class="article__head">
+      <div class="wrap wrap--narrow">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
+            <li>
+              <a href="{{ '/news/category/' | append: page.category_slug | append: '/' | relative_url }}">
+                {{- page.category -}}
+              </a>
+            </li>
+          </ol>
+        </nav>
+
+        <h1 class="article__title">{{ page.title }}</h1>
+
+        <p class="article__meta">
+          <time datetime="{{ page.date | date_to_xmlschema }}">
+            {{- page.date | date: '%-d %B %Y' -}}
+          </time>
+          <span aria-hidden="true">·</span>
+          <span>{{ page.reading_time }} min read</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ page.category }}</span>
+        </p>
+      </div>
+    </header>
+
+    <div class="wrap article__layout">
+      <div class="article__body">
+        <div class="prose prose--article">
+          {{ content }}
+        </div>
+
+        <footer class="article__foot">
+          <p class="article__filed">
+            Filed under
+            <a
+              class="chip"
+              href="{{ '/news/category/' | append: page.category_slug | append: '/' | relative_url }}"
+            >
+              {{- page.category -}}
+            </a>
+          </p>
+
+          {%- assign related = site.posts
+            | where: 'category', page.category
+            | where_exp: 'p', 'p.url != page.url'
+            | slice: 0, 3
+          %}
+          {%- if related.size > 0 %}
+            <section class="related" aria-labelledby="related-title">
+              <h2 class="related__title" id="related-title">More on {{ page.category }}</h2>
+              <ul class="related__list">
+                {%- for r in related %}
+                  <li>
+                    <a href="{{ r.url | relative_url }}">
+                      <span class="related__name">{{ r.title }}</span>
+                      <time datetime="{{ r.date | date_to_xmlschema }}">
+                        {{- r.date | date: '%-d %b %Y' -}}
+                      </time>
+                    </a>
+                  </li>
+                {%- endfor %}
+              </ul>
+            </section>
+          {%- endif %}
+
+          <section class="article__support">
+            <div>
+              <h2>Did this help?</h2>
+              <p>
+                The guides are free and there's no paywall. If this saved you a bad night, you can
+                leave a tip.
+              </p>
+            </div>
+            <a class="btn btn--accent" href="{{ '/support/' | relative_url }}">Support the site</a>
+          </section>
+        </footer>
+      </div>
+
+      <aside class="article__aside">
+        {% include toc.html content=content id="article-toc" %}
+        <div class="aside-card">
+          <p class="aside-card__title">New here?</p>
+          <p>Start at the beginning — how the platform actually works and what it pays.</p>
+          <a
+            class="aside-card__link"
+            href="{{ '/guides/starter/how-stripchat-works/' | relative_url }}"
+          >
+            Guide 1: How Stripchat works
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </article>
+</main>

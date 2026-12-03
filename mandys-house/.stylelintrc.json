@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json.schemastore.org/stylelintrc",
+  "extends": ["stylelint-config-standard"],
+  "ignoreFiles": ["_site/**", "vendor/**", "node_modules/**"],
+  "rules": {
+    "no-descending-specificity": null,
+    "selector-class-pattern": null,
+    "custom-property-pattern": null,
+    "keyframes-name-pattern": null,
+    "custom-media-pattern": null,
+    "declaration-block-no-redundant-longhand-properties": null,
+    "no-duplicate-selectors": null,
+    "value-keyword-case": null,
+    "alpha-value-notation": null,
+    "color-function-notation": null,
+    "media-feature-range-notation": null,
+    "hue-degree-notation": null,
+    "property-no-unknown": [
+      true,
+      {
+        "ignoreProperties": [
+          "text-wrap",
+          "animation-timeline",
+          "animation-range",
+          "field-sizing",
+          "scrollbar-gutter",
+          "scrollbar-color",
+          "scrollbar-width",
+          "backdrop-filter",
+          "-webkit-backdrop-filter",
+          "font-optical-sizing",
+          "text-size-adjust",
+          "-webkit-text-size-adjust",
+          "overscroll-behavior",
+          "overflow-x",
+          "overflow-y"
+        ]
+      }
+    ],
+    "selector-pseudo-class-no-unknown": [true, { "ignorePseudoClasses": ["global", "local"] }]
+  }
+}

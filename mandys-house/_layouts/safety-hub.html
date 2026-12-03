@@ -1,0 +1,104 @@
+---
+layout: default
+---
+{%- assign safety = site.guides | where: 'track', 'safety' -%}
+{%- assign paths = site.data.safety.paths -%}
+
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="level-head">
+      <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="{{ '/' | relative_url }}">Home</a></li>
+          <li><a href="{{ '/guides/' | relative_url }}">Guides</a></li>
+          <li>Staying safe</li>
+        </ol>
+      </nav>
+
+      <p class="eyebrow">Safety</p>
+      <h1 class="level-head__title">Staying safe</h1>
+      <p class="level-head__lede">
+        The parts that protect everything else. Two pathways — one for the accounts and devices that
+        hold your life together, one for the people you meet in person — each with a starter,
+        intermediate and advanced guide.
+      </p>
+
+      <div class="level-head__meta">
+        <span>{{ safety.size }} guides</span>
+        <span aria-hidden="true">·</span>
+        <span>{{ paths.size }} pathways</span>
+        <span aria-hidden="true">·</span>
+        <span>Read either, then the other</span>
+      </div>
+    </header>
+
+    <div class="paths">
+      {%- for p in paths %}
+        {%- assign items = safety | where: 'pathway', p.key | sort: 'order' %}
+        <article class="path path--{{ p.key }}">
+          <div class="path__top">
+            <span class="path__kicker">{{ p.kicker }}</span>
+            <span class="path__count">{{ items.size }} guides</span>
+          </div>
+          <h2 class="path__title">
+            <a href="{{ '/guides/staying-safe/' | append: p.key | append: '/' | relative_url }}">
+              {{- p.name -}}
+            </a>
+          </h2>
+          <p class="path__body">{{ p.blurb }}</p>
+          <ul class="path__list">
+            {%- for g in items %}
+              <li>
+                <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+              </li>
+            {%- endfor %}
+          </ul>
+          <a
+            class="path__cta"
+            href="{{ '/guides/staying-safe/' | append: p.key | append: '/' | relative_url }}"
+          >
+            {{ p.note }}
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </a>
+        </article>
+      {%- endfor %}
+    </div>
+
+    <section class="section" aria-labelledby="stages-title">
+      <header class="section__head">
+        <p class="eyebrow">How it is graded</p>
+        <h2 class="section__title" id="stages-title">Three stages, in both pathways</h2>
+        <p class="section__lede">
+          Safety has its own maturity curve. It rarely follows how long you have been camming — it
+          follows what has happened to you, or what you are about to do.
+        </p>
+      </header>
+
+      <ul class="promise">
+        {%- for s in site.data.safety.stages %}
+          <li class="promise__item">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-{{ s.icon }}"></use>
+            </svg>
+            <h3>{{ s.name }}</h3>
+            <p>{{ s.note }}</p>
+          </li>
+        {%- endfor %}
+      </ul>
+    </section>
+
+    <aside class="callout mt-xl">
+      <strong>New and doing this in order?</strong>
+      Read
+      <a href="{{ '/guides/starter/legal-privacy-safety/' | relative_url }}"
+        >Legal, Privacy &amp; Safety Foundations</a
+      >
+      first, then the
+      <a href="{{ '/guides/staying-safe/online/' | relative_url }}">online pathway</a>. The
+      foundations guide sets out the consent and age rules; this track is how you actually live
+      inside them.
+    </aside>
+  </div>
+</main>

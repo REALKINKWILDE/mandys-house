@@ -1,0 +1,69 @@
+{
+  "name": "Mandy's House",
+  "short_name": "Mandy's House",
+  "description": "Straight-talking, safety-first guides for people starting out on Stripchat: setup, StripScore, pricing, privacy and building an income that lasts.",
+  "lang": "en-GB",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#faf6f0",
+  "theme_color": "#a82144",
+  "categories": ["education", "lifestyle", "books"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Start with guide 1",
+      "short_name": "Guide 1",
+      "description": "How Stripchat works and what it really takes",
+      "url": "guides/starter/how-stripchat-works/"
+    },
+    {
+      "name": "Latest articles",
+      "short_name": "Journal",
+      "description": "One short, practical article a day",
+      "url": "news/"
+    },
+    {
+      "name": "Monthly roundups",
+      "short_name": "Roundups",
+      "description": "The best of each month in one page",
+      "url": "roundups/"
+    },
+    {
+      "name": "Search",
+      "short_name": "Search",
+      "description": "Search every guide and article",
+      "url": "search/"
+    }
+  ]
+}

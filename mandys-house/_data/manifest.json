@@ -1,0 +1,3285 @@
+{
+ "shift_days": 93,
+ "guides": [
+  {
+   "level": "starter",
+   "slug": "how-stripchat-works",
+   "order": 1,
+   "title": "How Stripchat Works (and What It Really Takes)",
+   "subtitle": "Understand the machine before you sign up to it."
+  },
+  {
+   "level": "starter",
+   "slug": "signup-verification-security",
+   "order": 2,
+   "title": "Sign-Up, Age Verification & Account Security",
+   "subtitle": "Do this once, carefully."
+  },
+  {
+   "level": "starter",
+   "slug": "legal-privacy-safety",
+   "order": 3,
+   "title": "Legal, Privacy & Safety Foundations",
+   "subtitle": "The unglamorous guide that protects everything else."
+  },
+  {
+   "level": "starter",
+   "slug": "equipment-tech-setup",
+   "order": 4,
+   "title": "Equipment & Tech Setup",
+   "subtitle": "Get the basics right once, then stop thinking about them."
+  },
+  {
+   "level": "starter",
+   "slug": "build-your-profile",
+   "order": 5,
+   "title": "Build a Profile That Gets You Found (No Themes Needed)",
+   "subtitle": "Your profile is the shopfront. The built-in fields are enough."
+  },
+  {
+   "level": "starter",
+   "slug": "tokens-pricing-tip-menu",
+   "order": 6,
+   "title": "Tokens, Pricing & Your Tip Menu",
+   "subtitle": "Where the money is actually made."
+  },
+  {
+   "level": "starter",
+   "slug": "first-broadcast",
+   "order": 7,
+   "title": "Your First Broadcast, Step by Step",
+   "subtitle": "The first stream is for learning, not earning."
+  },
+  {
+   "level": "starter",
+   "slug": "understanding-stripscore",
+   "order": 8,
+   "title": "Understanding StripScore & Ranking",
+   "subtitle": "Work with what the platform actually says, and ignore the rest."
+  },
+  {
+   "level": "starter",
+   "slug": "getting-discovered",
+   "order": 9,
+   "title": "Getting Discovered: Search, Tags, Topics & Promotion",
+   "subtitle": "A profile nobody finds earns nothing."
+  },
+  {
+   "level": "starter",
+   "slug": "converting-viewers",
+   "order": 10,
+   "title": "Converting Viewers into Paying Fans",
+   "subtitle": "Traffic is worthless if nobody spends."
+  },
+  {
+   "level": "starter",
+   "slug": "retention-community",
+   "order": 11,
+   "title": "Retention & Community: Turning First-Timers into Regulars",
+   "subtitle": "Keeping people is cheaper than finding them."
+  },
+  {
+   "level": "starter",
+   "slug": "money-payouts-burnout",
+   "order": 12,
+   "title": "Money, Payouts, Taxes & Burnout",
+   "subtitle": "Keep the business healthy, not just the stream."
+  },
+  {
+   "level": "starter",
+   "slug": "30-day-launch-plan",
+   "order": 13,
+   "title": "Your 30-Day Launch Plan (Capstone)",
+   "subtitle": "Guides 1\u201312, arranged into four weeks."
+  },
+  {
+   "level": "intermediate",
+   "slug": "persona-brand-positioning",
+   "order": 1,
+   "title": "Persona, Niche & Brand Positioning",
+   "subtitle": "Build an identity people can remember, search for, and choose."
+  },
+  {
+   "level": "intermediate",
+   "slug": "offer-architecture",
+   "order": 2,
+   "title": "Offer Architecture & the Upsell Ladder",
+   "subtitle": "Design how money flows, instead of hoping for tips."
+  },
+  {
+   "level": "intermediate",
+   "slug": "advanced-pricing",
+   "order": 3,
+   "title": "Advanced Pricing & Revenue Optimisation",
+   "subtitle": "Price for profit, then let the data adjust it."
+  },
+  {
+   "level": "intermediate",
+   "slug": "stream-production",
+   "order": 4,
+   "title": "Stream Production Deep Dive",
+   "subtitle": "Look and sound professional, and never fail on you."
+  },
+  {
+   "level": "intermediate",
+   "slug": "chat-moderation",
+   "order": 5,
+   "title": "Chat Mastery & Room Moderation",
+   "subtitle": "The room is the product. Host it, don't just occupy it."
+  },
+  {
+   "level": "intermediate",
+   "slug": "content-social-funnel",
+   "order": 6,
+   "title": "Content Marketing & the Social Funnel",
+   "subtitle": "Build a traffic system that feeds the room \u2014 within the rules."
+  },
+  {
+   "level": "intermediate",
+   "slug": "analytics-experimentation",
+   "order": 7,
+   "title": "Analytics & Experimentation",
+   "subtitle": "Replace guesswork with a measurement habit you'll actually keep."
+  },
+  {
+   "level": "intermediate",
+   "slug": "fanclub-recurring-revenue",
+   "order": 8,
+   "title": "Fan Club & Recurring Revenue",
+   "subtitle": "Trade one-off tips for income that doesn't restart from zero."
+  },
+  {
+   "level": "intermediate",
+   "slug": "collaborations-cross-promo",
+   "order": 9,
+   "title": "Collaborations & Cross-Promotion",
+   "subtitle": "Borrow an audience safely \u2014 and give value back."
+  },
+  {
+   "level": "intermediate",
+   "slug": "financial-management",
+   "order": 10,
+   "title": "Financial Management & Reinvestment",
+   "subtitle": "Turn irregular income into a business you can read."
+  },
+  {
+   "level": "advanced",
+   "slug": "business-model-strategy",
+   "order": 1,
+   "title": "Business Model & Long-Term Strategy",
+   "subtitle": "Decide what business you're in, then steer it with numbers."
+  },
+  {
+   "level": "advanced",
+   "slug": "lifecycle-conversion",
+   "order": 2,
+   "title": "Lifecycle Conversion & Sales Psychology",
+   "subtitle": "Meet each viewer where they are, and move them one step."
+  },
+  {
+   "level": "advanced",
+   "slug": "retention-engineering",
+   "order": 3,
+   "title": "Retention Engineering & Community Systems",
+   "subtitle": "Make loyalty a system, not an accident."
+  },
+  {
+   "level": "advanced",
+   "slug": "data-experimentation-scale",
+   "order": 4,
+   "title": "Data & Experimentation at Scale",
+   "subtitle": "Run disciplined experiments so growth is repeatable, not lucky."
+  },
+  {
+   "level": "advanced",
+   "slug": "brand-content-scale",
+   "order": 5,
+   "title": "Brand & Content at Scale",
+   "subtitle": "Build a content engine that runs without burning you out."
+  },
+  {
+   "level": "advanced",
+   "slug": "studio-agency-operations",
+   "order": 6,
+   "title": "Studio & Agency Operations",
+   "subtitle": "Add people and process without losing quality or control."
+  },
+  {
+   "level": "advanced",
+   "slug": "legal-tax-compliance",
+   "order": 7,
+   "title": "Legal, Tax & Compliance for Scale",
+   "subtitle": "Protect the business as it grows."
+  },
+  {
+   "level": "advanced",
+   "slug": "longevity-sustainability",
+   "order": 8,
+   "title": "Longevity, Burnout & Career Sustainability",
+   "subtitle": "The final advantage is still being here in five years."
+  }
+ ],
+ "posts": [
+  {
+   "day": 1,
+   "date": "2026-09-02",
+   "title": "The 7 profile fields that move StripScore most",
+   "category": "Tips & Tricks",
+   "slug": "the-7-profile-fields-that-move-stripscore-most",
+   "url": "/news/the-7-profile-fields-that-move-stripscore-most/"
+  },
+  {
+   "day": 2,
+   "date": "2026-09-03",
+   "title": "Your first-week checklist: from approval to first stream",
+   "category": "Tips & Tricks",
+   "slug": "your-first-week-checklist-from-approval-to-first-stream",
+   "url": "/news/your-first-week-checklist-from-approval-to-first-stream/"
+  },
+  {
+   "day": 3,
+   "date": "2026-09-04",
+   "title": "Why your first stream should be short (and what to do in it)",
+   "category": "Tips & Tricks",
+   "slug": "why-your-first-stream-should-be-short-and-what-to-do-in-it",
+   "url": "/news/why-your-first-stream-should-be-short-and-what-to-do-in-it/"
+  },
+  {
+   "day": 4,
+   "date": "2026-09-05",
+   "title": "The 5-minute pre-stream test that prevents disasters",
+   "category": "Tips & Tricks",
+   "slug": "the-5-minute-pre-stream-test-that-prevents-disasters",
+   "url": "/news/the-5-minute-pre-stream-test-that-prevents-disasters/"
+  },
+  {
+   "day": 5,
+   "date": "2026-09-06",
+   "title": "How to greet lurkers without scaring them off",
+   "category": "Tips & Tricks",
+   "slug": "how-to-greet-lurkers-without-scaring-them-off",
+   "url": "/news/how-to-greet-lurkers-without-scaring-them-off/"
+  },
+  {
+   "day": 6,
+   "date": "2026-09-07",
+   "title": "The one-sentence bio formula that clarifies your offer",
+   "category": "Tips & Tricks",
+   "slug": "the-one-sentence-bio-formula-that-clarifies-your-offer",
+   "url": "/news/the-one-sentence-bio-formula-that-clarifies-your-offer/"
+  },
+  {
+   "day": 7,
+   "date": "2026-09-08",
+   "title": "Tip menu mistakes that quietly cost you money",
+   "category": "Tips & Tricks",
+   "slug": "tip-menu-mistakes-that-quietly-cost-you-money",
+   "url": "/news/tip-menu-mistakes-that-quietly-cost-you-money/"
+  },
+  {
+   "day": 8,
+   "date": "2026-09-09",
+   "title": "Setting your first Goal (and a realistic amount)",
+   "category": "Tips & Tricks",
+   "slug": "setting-your-first-goal-and-a-realistic-amount",
+   "url": "/news/setting-your-first-goal-and-a-realistic-amount/"
+  },
+  {
+   "day": 9,
+   "date": "2026-09-10",
+   "title": "How to pick a schedule you can actually keep",
+   "category": "Tips & Tricks",
+   "slug": "how-to-pick-a-schedule-you-can-actually-keep",
+   "url": "/news/how-to-pick-a-schedule-you-can-actually-keep/"
+  },
+  {
+   "day": 10,
+   "date": "2026-09-11",
+   "title": "StripScore vs StripPoints vs contests: what's the difference",
+   "category": "Tips & Tricks",
+   "slug": "stripscore-vs-strippoints-vs-contests-what-s-the-difference",
+   "url": "/news/stripscore-vs-strippoints-vs-contests-what-s-the-difference/"
+  },
+  {
+   "day": 11,
+   "date": "2026-09-12",
+   "title": "What revenue per hour really means for your rank",
+   "category": "Tips & Tricks",
+   "slug": "what-revenue-per-hour-really-means-for-your-rank",
+   "url": "/news/what-revenue-per-hour-really-means-for-your-rank/"
+  },
+  {
+   "day": 12,
+   "date": "2026-09-13",
+   "title": "A beginner's guide to private shows",
+   "category": "Tips & Tricks",
+   "slug": "a-beginner-s-guide-to-private-shows",
+   "url": "/news/a-beginner-s-guide-to-private-shows/"
+  },
+  {
+   "day": 13,
+   "date": "2026-09-14",
+   "title": "When to say no: scripts for awkward requests",
+   "category": "Tips & Tricks",
+   "slug": "when-to-say-no-scripts-for-awkward-requests",
+   "url": "/news/when-to-say-no-scripts-for-awkward-requests/"
+  },
+  {
+   "day": 14,
+   "date": "2026-09-15",
+   "title": "Your first Fan Club tier: what to include",
+   "category": "Tips & Tricks",
+   "slug": "your-first-fan-club-tier-what-to-include",
+   "url": "/news/your-first-fan-club-tier-what-to-include/"
+  },
+  {
+   "day": 15,
+   "date": "2026-09-16",
+   "title": "The gallery checklist: 5 photos + 1 video",
+   "category": "Tips & Tricks",
+   "slug": "the-gallery-checklist-5-photos-1-video",
+   "url": "/news/the-gallery-checklist-5-photos-1-video/"
+  },
+  {
+   "day": 16,
+   "date": "2026-09-17",
+   "title": "How to use the New Model window properly",
+   "category": "Tips & Tricks",
+   "slug": "how-to-use-the-new-model-window-properly",
+   "url": "/news/how-to-use-the-new-model-window-properly/"
+  },
+  {
+   "day": 17,
+   "date": "2026-09-18",
+   "title": "Reading your earnings page for the first time",
+   "category": "Tips & Tricks",
+   "slug": "reading-your-earnings-page-for-the-first-time",
+   "url": "/news/reading-your-earnings-page-for-the-first-time/"
+  },
+  {
+   "day": 18,
+   "date": "2026-09-19",
+   "title": "Why audio matters more than your camera",
+   "category": "Tips & Tricks",
+   "slug": "why-audio-matters-more-than-your-camera",
+   "url": "/news/why-audio-matters-more-than-your-camera/"
+  },
+  {
+   "day": 19,
+   "date": "2026-09-20",
+   "title": "A cheap lighting setup that looks expensive",
+   "category": "Tips & Tricks",
+   "slug": "a-cheap-lighting-setup-that-looks-expensive",
+   "url": "/news/a-cheap-lighting-setup-that-looks-expensive/"
+  },
+  {
+   "day": 20,
+   "date": "2026-09-21",
+   "title": "How to end a stream so people come back",
+   "category": "Tips & Tricks",
+   "slug": "how-to-end-a-stream-so-people-come-back",
+   "url": "/news/how-to-end-a-stream-so-people-come-back/"
+  },
+  {
+   "day": 21,
+   "date": "2026-09-22",
+   "title": "The three metrics to check after every stream",
+   "category": "Tips & Tricks",
+   "slug": "the-three-metrics-to-check-after-every-stream",
+   "url": "/news/the-three-metrics-to-check-after-every-stream/"
+  },
+  {
+   "day": 22,
+   "date": "2026-09-23",
+   "title": "Building a 7-day content starter pack",
+   "category": "Tips & Tricks",
+   "slug": "building-a-7-day-content-starter-pack",
+   "url": "/news/building-a-7-day-content-starter-pack/"
+  },
+  {
+   "day": 23,
+   "date": "2026-09-24",
+   "title": "Your first chargeback scare: what to know",
+   "category": "Tips & Tricks",
+   "slug": "your-first-chargeback-scare-what-to-know",
+   "url": "/news/your-first-chargeback-scare-what-to-know/"
+  },
+  {
+   "day": 24,
+   "date": "2026-09-25",
+   "title": "Privacy settings to lock before day one",
+   "category": "Tips & Tricks",
+   "slug": "privacy-settings-to-lock-before-day-one",
+   "url": "/news/privacy-settings-to-lock-before-day-one/"
+  },
+  {
+   "day": 25,
+   "date": "2026-09-26",
+   "title": "Followers, friends and fans: the difference",
+   "category": "Tips & Tricks",
+   "slug": "followers-friends-and-fans-the-difference",
+   "url": "/news/followers-friends-and-fans-the-difference/"
+  },
+  {
+   "day": 26,
+   "date": "2026-09-27",
+   "title": "How contests actually work (and how to enter)",
+   "category": "Tips & Tricks",
+   "slug": "how-contests-actually-work-and-how-to-enter",
+   "url": "/news/how-contests-actually-work-and-how-to-enter/"
+  },
+  {
+   "day": 27,
+   "date": "2026-09-28",
+   "title": "Why multistreaming can hurt your quality",
+   "category": "Tips & Tricks",
+   "slug": "why-multistreaming-can-hurt-your-quality",
+   "url": "/news/why-multistreaming-can-hurt-your-quality/"
+  },
+  {
+   "day": 28,
+   "date": "2026-09-29",
+   "title": "Your first collaboration: how to prepare",
+   "category": "Tips & Tricks",
+   "slug": "your-first-collaboration-how-to-prepare",
+   "url": "/news/your-first-collaboration-how-to-prepare/"
+  },
+  {
+   "day": 29,
+   "date": "2026-09-30",
+   "title": "The honest truth about month-one income",
+   "category": "Tips & Tricks",
+   "slug": "the-honest-truth-about-month-one-income",
+   "url": "/news/the-honest-truth-about-month-one-income/"
+  },
+  {
+   "day": 30,
+   "date": "2026-10-01",
+   "title": "A 30-minute weekly review ritual",
+   "category": "Tips & Tricks",
+   "slug": "a-30-minute-weekly-review-ritual",
+   "url": "/news/a-30-minute-weekly-review-ritual/"
+  },
+  {
+   "day": 31,
+   "date": "2026-10-02",
+   "title": "Month one: what to change next",
+   "category": "Tips & Tricks",
+   "slug": "month-one-what-to-change-next",
+   "url": "/news/month-one-what-to-change-next/"
+  },
+  {
+   "day": 32,
+   "date": "2026-10-03",
+   "title": "SEO & Marketing Part 1: How discovery works on Stripchat",
+   "category": "SEO & Marketing",
+   "slug": "seo-marketing-part-1-how-discovery-works-on-stripchat",
+   "url": "/news/seo-marketing-part-1-how-discovery-works-on-stripchat/"
+  },
+  {
+   "day": 33,
+   "date": "2026-10-04",
+   "title": "SEO & Marketing Part 2: Choosing keywords viewers actually search",
+   "category": "SEO & Marketing",
+   "slug": "seo-marketing-part-2-choosing-keywords-viewers-actually-sear",
+   "url": "/news/seo-marketing-part-2-choosing-keywords-viewers-actually-sear/"
+  },
+  {
+   "day": 34,
+   "date": "2026-10-05",
+   "title": "SEO & Marketing Part 3: Writing a bio that ranks and converts",
+   "category": "SEO & Marketing",
+   "slug": "seo-marketing-part-3-writing-a-bio-that-ranks-and-converts",
+   "url": "/news/seo-marketing-part-3-writing-a-bio-that-ranks-and-converts/"
+  },
+  {
+   "day": 35,
+   "date": "2026-10-06",
+   "title": "SEO & Marketing Part 4: Tags, topics and categories done right",
+   "category": "SEO & Marketing",
+   "slug": "seo-marketing-part-4-tags-topics-and-categories-done-right",
+   "url": "/news/seo-marketing-part-4-tags-topics-and-categories-done-right/"
+  },
+  {
+   "day": 36,
+   "date": "2026-10-07",
+   "title": "SEO & Marketing Part 5: Building a link-in-bio that clicks",
+   "category": "SEO & Marketing",
+   "slug": "seo-marketing-part-5-building-a-link-in-bio-that-clicks",
+   "url": "/news/seo-marketing-part-5-building-a-link-in-bio-that-clicks/"
+  },
+  {
+   "day": 37,
+   "date": "2026-10-08",
+   "title": "SEO & Marketing Part 6: Social platform playbooks",
+   "category": "SEO & Marketing",
+   "slug": "seo-marketing-part-6-social-platform-playbooks",
+   "url": "/news/seo-marketing-part-6-social-platform-playbooks/"
+  },
+  {
+   "day": 38,
+   "date": "2026-10-09",
+   "title": "SEO & Marketing Part 7: Repurposing one shoot into ten posts",
+   "category": "SEO & Marketing",
+   "slug": "seo-marketing-part-7-repurposing-one-shoot-into-ten-posts",
+   "url": "/news/seo-marketing-part-7-repurposing-one-shoot-into-ten-posts/"
+  },
+  {
+   "day": 39,
+   "date": "2026-10-10",
+   "title": "SEO & Marketing Part 8: Content calendars that don't burn you out",
+   "category": "SEO & Marketing",
+   "slug": "seo-marketing-part-8-content-calendars-that-don-t-burn-you-o",
+   "url": "/news/seo-marketing-part-8-content-calendars-that-don-t-burn-you-o/"
+  },
+  {
+   "day": 40,
+   "date": "2026-10-11",
+   "title": "SEO & Marketing Part 9: Measuring what marketing actually works",
+   "category": "SEO & Marketing",
+   "slug": "seo-marketing-part-9-measuring-what-marketing-actually-works",
+   "url": "/news/seo-marketing-part-9-measuring-what-marketing-actually-works/"
+  },
+  {
+   "day": 41,
+   "date": "2026-10-12",
+   "title": "SEO & Marketing Part 10: Collaborations as a discovery channel",
+   "category": "SEO & Marketing",
+   "slug": "seo-marketing-part-10-collaborations-as-a-discovery-channel",
+   "url": "/news/seo-marketing-part-10-collaborations-as-a-discovery-channel/"
+  },
+  {
+   "day": 42,
+   "date": "2026-10-13",
+   "title": "SEO & Marketing Part 11: Avoiding shadowban and spam traps",
+   "category": "SEO & Marketing",
+   "slug": "seo-marketing-part-11-avoiding-shadowban-and-spam-traps",
+   "url": "/news/seo-marketing-part-11-avoiding-shadowban-and-spam-traps/"
+  },
+  {
+   "day": 43,
+   "date": "2026-10-14",
+   "title": "SEO & Marketing Part 12: The 90-day SEO action plan",
+   "category": "SEO & Marketing",
+   "slug": "seo-marketing-part-12-the-90-day-seo-action-plan",
+   "url": "/news/seo-marketing-part-12-the-90-day-seo-action-plan/"
+  },
+  {
+   "day": 44,
+   "date": "2026-10-15",
+   "title": "Why 'I'm live' posts underperform",
+   "category": "SEO & Marketing",
+   "slug": "why-i-m-live-posts-underperform",
+   "url": "/news/why-i-m-live-posts-underperform/"
+  },
+  {
+   "day": 45,
+   "date": "2026-10-16",
+   "title": "The teaser-to-profile funnel",
+   "category": "SEO & Marketing",
+   "slug": "the-teaser-to-profile-funnel",
+   "url": "/news/the-teaser-to-profile-funnel/"
+  },
+  {
+   "day": 46,
+   "date": "2026-10-17",
+   "title": "Choosing a stage name that's searchable",
+   "category": "SEO & Marketing",
+   "slug": "choosing-a-stage-name-that-s-searchable",
+   "url": "/news/choosing-a-stage-name-that-s-searchable/"
+  },
+  {
+   "day": 47,
+   "date": "2026-10-18",
+   "title": "Hashtags: what works on adult-friendly platforms",
+   "category": "SEO & Marketing",
+   "slug": "hashtags-what-works-on-adult-friendly-platforms",
+   "url": "/news/hashtags-what-works-on-adult-friendly-platforms/"
+  },
+  {
+   "day": 48,
+   "date": "2026-10-19",
+   "title": "Building an email list within the rules",
+   "category": "SEO & Marketing",
+   "slug": "building-an-email-list-within-the-rules",
+   "url": "/news/building-an-email-list-within-the-rules/"
+  },
+  {
+   "day": 49,
+   "date": "2026-10-20",
+   "title": "When to post vs when to go live",
+   "category": "SEO & Marketing",
+   "slug": "when-to-post-vs-when-to-go-live",
+   "url": "/news/when-to-post-vs-when-to-go-live/"
+  },
+  {
+   "day": 50,
+   "date": "2026-10-21",
+   "title": "The anatomy of a high-click profile photo",
+   "category": "SEO & Marketing",
+   "slug": "the-anatomy-of-a-high-click-profile-photo",
+   "url": "/news/the-anatomy-of-a-high-click-profile-photo/"
+  },
+  {
+   "day": 51,
+   "date": "2026-10-22",
+   "title": "Cross-promotion etiquette with other models",
+   "category": "SEO & Marketing",
+   "slug": "cross-promotion-etiquette-with-other-models",
+   "url": "/news/cross-promotion-etiquette-with-other-models/"
+  },
+  {
+   "day": 52,
+   "date": "2026-10-23",
+   "title": "How to ask for the follow without begging",
+   "category": "SEO & Marketing",
+   "slug": "how-to-ask-for-the-follow-without-begging",
+   "url": "/news/how-to-ask-for-the-follow-without-begging/"
+  },
+  {
+   "day": 53,
+   "date": "2026-10-24",
+   "title": "Social proof: using milestones honestly",
+   "category": "SEO & Marketing",
+   "slug": "social-proof-using-milestones-honestly",
+   "url": "/news/social-proof-using-milestones-honestly/"
+  },
+  {
+   "day": 54,
+   "date": "2026-10-25",
+   "title": "Reddit: finding your niche communities",
+   "category": "SEO & Marketing",
+   "slug": "reddit-finding-your-niche-communities",
+   "url": "/news/reddit-finding-your-niche-communities/"
+  },
+  {
+   "day": 55,
+   "date": "2026-10-26",
+   "title": "X/Twitter threads that convert",
+   "category": "SEO & Marketing",
+   "slug": "x-twitter-threads-that-convert",
+   "url": "/news/x-twitter-threads-that-convert/"
+  },
+  {
+   "day": 56,
+   "date": "2026-10-27",
+   "title": "Analytics for social: five numbers that matter",
+   "category": "SEO & Marketing",
+   "slug": "analytics-for-social-five-numbers-that-matter",
+   "url": "/news/analytics-for-social-five-numbers-that-matter/"
+  },
+  {
+   "day": 57,
+   "date": "2026-10-28",
+   "title": "Refresh your profile every quarter",
+   "category": "SEO & Marketing",
+   "slug": "refresh-your-profile-every-quarter",
+   "url": "/news/refresh-your-profile-every-quarter/"
+  },
+  {
+   "day": 58,
+   "date": "2026-10-29",
+   "title": "Seasonal marketing: holidays and events",
+   "category": "SEO & Marketing",
+   "slug": "seasonal-marketing-holidays-and-events",
+   "url": "/news/seasonal-marketing-holidays-and-events/"
+  },
+  {
+   "day": 59,
+   "date": "2026-10-30",
+   "title": "The long tail: evergreen content that keeps giving",
+   "category": "SEO & Marketing",
+   "slug": "the-long-tail-evergreen-content-that-keeps-giving",
+   "url": "/news/the-long-tail-evergreen-content-that-keeps-giving/"
+  },
+  {
+   "day": 60,
+   "date": "2026-10-31",
+   "title": "The profile refresh checklist",
+   "category": "SEO & Marketing",
+   "slug": "the-profile-refresh-checklist",
+   "url": "/news/the-profile-refresh-checklist/"
+  },
+  {
+   "day": 61,
+   "date": "2026-11-01",
+   "title": "Pricing Psychology Part 1: Anchoring your menu",
+   "category": "Monetisation",
+   "slug": "pricing-psychology-part-1-anchoring-your-menu",
+   "url": "/news/pricing-psychology-part-1-anchoring-your-menu/"
+  },
+  {
+   "day": 62,
+   "date": "2026-11-02",
+   "title": "Pricing Psychology Part 2: Bundles and decoys",
+   "category": "Monetisation",
+   "slug": "pricing-psychology-part-2-bundles-and-decoys",
+   "url": "/news/pricing-psychology-part-2-bundles-and-decoys/"
+  },
+  {
+   "day": 63,
+   "date": "2026-11-03",
+   "title": "Pricing Psychology Part 3: Goal design and reward framing",
+   "category": "Monetisation",
+   "slug": "pricing-psychology-part-3-goal-design-and-reward-framing",
+   "url": "/news/pricing-psychology-part-3-goal-design-and-reward-framing/"
+  },
+  {
+   "day": 64,
+   "date": "2026-11-04",
+   "title": "Pricing Psychology Part 4: Private show pricing per minute",
+   "category": "Monetisation",
+   "slug": "pricing-psychology-part-4-private-show-pricing-per-minute",
+   "url": "/news/pricing-psychology-part-4-private-show-pricing-per-minute/"
+  },
+  {
+   "day": 65,
+   "date": "2026-11-05",
+   "title": "Pricing Psychology Part 5: Fan Club tier economics",
+   "category": "Monetisation",
+   "slug": "pricing-psychology-part-5-fan-club-tier-economics",
+   "url": "/news/pricing-psychology-part-5-fan-club-tier-economics/"
+  },
+  {
+   "day": 66,
+   "date": "2026-11-06",
+   "title": "Raising prices without losing regulars",
+   "category": "Monetisation",
+   "slug": "raising-prices-without-losing-regulars",
+   "url": "/news/raising-prices-without-losing-regulars/"
+  },
+  {
+   "day": 67,
+   "date": "2026-11-07",
+   "title": "The 3-tier menu that fits any niche",
+   "category": "Monetisation",
+   "slug": "the-3-tier-menu-that-fits-any-niche",
+   "url": "/news/the-3-tier-menu-that-fits-any-niche/"
+  },
+  {
+   "day": 68,
+   "date": "2026-11-08",
+   "title": "Why cheap privates hurt your rating",
+   "category": "Monetisation",
+   "slug": "why-cheap-privates-hurt-your-rating",
+   "url": "/news/why-cheap-privates-hurt-your-rating/"
+  },
+  {
+   "day": 69,
+   "date": "2026-11-09",
+   "title": "Upselling after a good moment",
+   "category": "Monetisation",
+   "slug": "upselling-after-a-good-moment",
+   "url": "/news/upselling-after-a-good-moment/"
+  },
+  {
+   "day": 70,
+   "date": "2026-11-10",
+   "title": "The economics of a 1,000-token goal",
+   "category": "Monetisation",
+   "slug": "the-economics-of-a-1-000-token-goal",
+   "url": "/news/the-economics-of-a-1-000-token-goal/"
+  },
+  {
+   "day": 71,
+   "date": "2026-11-11",
+   "title": "Paid albums: pricing and packaging",
+   "category": "Monetisation",
+   "slug": "paid-albums-pricing-and-packaging",
+   "url": "/news/paid-albums-pricing-and-packaging/"
+  },
+  {
+   "day": 72,
+   "date": "2026-11-12",
+   "title": "Custom content: pricing your time",
+   "category": "Monetisation",
+   "slug": "custom-content-pricing-your-time",
+   "url": "/news/custom-content-pricing-your-time/"
+  },
+  {
+   "day": 73,
+   "date": "2026-11-13",
+   "title": "Group vs ticket shows: which to run",
+   "category": "Monetisation",
+   "slug": "group-vs-ticket-shows-which-to-run",
+   "url": "/news/group-vs-ticket-shows-which-to-run/"
+  },
+  {
+   "day": 74,
+   "date": "2026-11-14",
+   "title": "Offline tips and Epic goals",
+   "category": "Monetisation",
+   "slug": "offline-tips-and-epic-goals",
+   "url": "/news/offline-tips-and-epic-goals/"
+  },
+  {
+   "day": 75,
+   "date": "2026-11-15",
+   "title": "Referral income: worth it or not",
+   "category": "Monetisation",
+   "slug": "referral-income-worth-it-or-not",
+   "url": "/news/referral-income-worth-it-or-not/"
+  },
+  {
+   "day": 76,
+   "date": "2026-11-16",
+   "title": "The psychology of round numbers",
+   "category": "Monetisation",
+   "slug": "the-psychology-of-round-numbers",
+   "url": "/news/the-psychology-of-round-numbers/"
+  },
+  {
+   "day": 77,
+   "date": "2026-11-17",
+   "title": "Discounts that don't devalue you",
+   "category": "Monetisation",
+   "slug": "discounts-that-don-t-devalue-you",
+   "url": "/news/discounts-that-don-t-devalue-you/"
+  },
+  {
+   "day": 78,
+   "date": "2026-11-18",
+   "title": "When to run a sale (and when not to)",
+   "category": "Monetisation",
+   "slug": "when-to-run-a-sale-and-when-not-to",
+   "url": "/news/when-to-run-a-sale-and-when-not-to/"
+  },
+  {
+   "day": 79,
+   "date": "2026-11-19",
+   "title": "Building a whale-worthy VIP experience",
+   "category": "Monetisation",
+   "slug": "building-a-whale-worthy-vip-experience",
+   "url": "/news/building-a-whale-worthy-vip-experience/"
+  },
+  {
+   "day": 80,
+   "date": "2026-11-20",
+   "title": "Managing big tippers without losing the room",
+   "category": "Monetisation",
+   "slug": "managing-big-tippers-without-losing-the-room",
+   "url": "/news/managing-big-tippers-without-losing-the-room/"
+  },
+  {
+   "day": 81,
+   "date": "2026-11-21",
+   "title": "The hidden cost of free requests",
+   "category": "Monetisation",
+   "slug": "the-hidden-cost-of-free-requests",
+   "url": "/news/the-hidden-cost-of-free-requests/"
+  },
+  {
+   "day": 82,
+   "date": "2026-11-22",
+   "title": "Token-to-cash: pricing with real money",
+   "category": "Monetisation",
+   "slug": "token-to-cash-pricing-with-real-money",
+   "url": "/news/token-to-cash-pricing-with-real-money/"
+  },
+  {
+   "day": 83,
+   "date": "2026-11-23",
+   "title": "Testing one price change at a time",
+   "category": "Monetisation",
+   "slug": "testing-one-price-change-at-a-time",
+   "url": "/news/testing-one-price-change-at-a-time/"
+  },
+  {
+   "day": 84,
+   "date": "2026-11-24",
+   "title": "The menu audit: cutting dead items",
+   "category": "Monetisation",
+   "slug": "the-menu-audit-cutting-dead-items",
+   "url": "/news/the-menu-audit-cutting-dead-items/"
+  },
+  {
+   "day": 85,
+   "date": "2026-11-25",
+   "title": "Subscription vs one-off: the trade-off",
+   "category": "Monetisation",
+   "slug": "subscription-vs-one-off-the-trade-off",
+   "url": "/news/subscription-vs-one-off-the-trade-off/"
+  },
+  {
+   "day": 86,
+   "date": "2026-11-26",
+   "title": "Seasonal pricing experiments",
+   "category": "Monetisation",
+   "slug": "seasonal-pricing-experiments",
+   "url": "/news/seasonal-pricing-experiments/"
+  },
+  {
+   "day": 87,
+   "date": "2026-11-27",
+   "title": "Why 'tip for tip' gimmicks fade",
+   "category": "Monetisation",
+   "slug": "why-tip-for-tip-gimmicks-fade",
+   "url": "/news/why-tip-for-tip-gimmicks-fade/"
+  },
+  {
+   "day": 88,
+   "date": "2026-11-28",
+   "title": "The ethics of urgency and scarcity",
+   "category": "Monetisation",
+   "slug": "the-ethics-of-urgency-and-scarcity",
+   "url": "/news/the-ethics-of-urgency-and-scarcity/"
+  },
+  {
+   "day": 89,
+   "date": "2026-11-29",
+   "title": "Reading demand signals from chat",
+   "category": "Monetisation",
+   "slug": "reading-demand-signals-from-chat",
+   "url": "/news/reading-demand-signals-from-chat/"
+  },
+  {
+   "day": 90,
+   "date": "2026-11-30",
+   "title": "Your revenue mix target for month three",
+   "category": "Monetisation",
+   "slug": "your-revenue-mix-target-for-month-three",
+   "url": "/news/your-revenue-mix-target-for-month-three/"
+  },
+  {
+   "day": 91,
+   "date": "2026-12-01",
+   "title": "Monetisation review: what to change",
+   "category": "Monetisation",
+   "slug": "monetisation-review-what-to-change",
+   "url": "/news/monetisation-review-what-to-change/"
+  },
+  {
+   "day": 92,
+   "date": "2026-12-02",
+   "title": "Content Engine Part 1: pillars and idea banks",
+   "category": "Content",
+   "slug": "content-engine-part-1-pillars-and-idea-banks",
+   "url": "/news/content-engine-part-1-pillars-and-idea-banks/"
+  },
+  {
+   "day": 93,
+   "date": "2026-12-03",
+   "title": "Content Engine Part 2: batch shooting for a week",
+   "category": "Content",
+   "slug": "content-engine-part-2-batch-shooting-for-a-week",
+   "url": "/news/content-engine-part-2-batch-shooting-for-a-week/"
+  },
+  {
+   "day": 94,
+   "date": "2026-12-04",
+   "title": "Content Engine Part 3: the repurposing matrix",
+   "category": "Content",
+   "slug": "content-engine-part-3-the-repurposing-matrix",
+   "url": "/news/content-engine-part-3-the-repurposing-matrix/"
+  },
+  {
+   "day": 95,
+   "date": "2026-12-05",
+   "title": "Content Engine Part 4: a sustainable posting calendar",
+   "category": "Content",
+   "slug": "content-engine-part-4-a-sustainable-posting-calendar",
+   "url": "/news/content-engine-part-4-a-sustainable-posting-calendar/"
+  },
+  {
+   "day": 96,
+   "date": "2026-12-06",
+   "title": "The 80/20 rule for promo vs value",
+   "category": "Content",
+   "slug": "the-80-20-rule-for-promo-vs-value",
+   "url": "/news/the-80-20-rule-for-promo-vs-value/"
+  },
+  {
+   "day": 97,
+   "date": "2026-12-07",
+   "title": "Clips vs stills: what converts",
+   "category": "Content",
+   "slug": "clips-vs-stills-what-converts",
+   "url": "/news/clips-vs-stills-what-converts/"
+  },
+  {
+   "day": 98,
+   "date": "2026-12-08",
+   "title": "Writing captions that get clicks",
+   "category": "Content",
+   "slug": "writing-captions-that-get-clicks",
+   "url": "/news/writing-captions-that-get-clicks/"
+  },
+  {
+   "day": 99,
+   "date": "2026-12-09",
+   "title": "Your visual identity across platforms",
+   "category": "Content",
+   "slug": "your-visual-identity-across-platforms",
+   "url": "/news/your-visual-identity-across-platforms/"
+  },
+  {
+   "day": 100,
+   "date": "2026-12-10",
+   "title": "Behind-the-scenes content that builds trust",
+   "category": "Content",
+   "slug": "behind-the-scenes-content-that-builds-trust",
+   "url": "/news/behind-the-scenes-content-that-builds-trust/"
+  },
+  {
+   "day": 101,
+   "date": "2026-12-11",
+   "title": "Handling leaks of your teasers",
+   "category": "Content",
+   "slug": "handling-leaks-of-your-teasers",
+   "url": "/news/handling-leaks-of-your-teasers/"
+  },
+  {
+   "day": 102,
+   "date": "2026-12-12",
+   "title": "Collaborating on content safely",
+   "category": "Content",
+   "slug": "collaborating-on-content-safely",
+   "url": "/news/collaborating-on-content-safely/"
+  },
+  {
+   "day": 103,
+   "date": "2026-12-13",
+   "title": "The teaser length that works",
+   "category": "Content",
+   "slug": "the-teaser-length-that-works",
+   "url": "/news/the-teaser-length-that-works/"
+  },
+  {
+   "day": 104,
+   "date": "2026-12-14",
+   "title": "Scheduling tools for creators",
+   "category": "Content",
+   "slug": "scheduling-tools-for-creators",
+   "url": "/news/scheduling-tools-for-creators/"
+  },
+  {
+   "day": 105,
+   "date": "2026-12-15",
+   "title": "Cross-posting without looking lazy",
+   "category": "Content",
+   "slug": "cross-posting-without-looking-lazy",
+   "url": "/news/cross-posting-without-looking-lazy/"
+  },
+  {
+   "day": 106,
+   "date": "2026-12-16",
+   "title": "Building a content bank for slow weeks",
+   "category": "Content",
+   "slug": "building-a-content-bank-for-slow-weeks",
+   "url": "/news/building-a-content-bank-for-slow-weeks/"
+  },
+  {
+   "day": 107,
+   "date": "2026-12-17",
+   "title": "Seasonal content ideas",
+   "category": "Content",
+   "slug": "seasonal-content-ideas",
+   "url": "/news/seasonal-content-ideas/"
+  },
+  {
+   "day": 108,
+   "date": "2026-12-18",
+   "title": "Why consistency beats virality",
+   "category": "Content",
+   "slug": "why-consistency-beats-virality",
+   "url": "/news/why-consistency-beats-virality/"
+  },
+  {
+   "day": 109,
+   "date": "2026-12-19",
+   "title": "The 3-post test for a new platform",
+   "category": "Content",
+   "slug": "the-3-post-test-for-a-new-platform",
+   "url": "/news/the-3-post-test-for-a-new-platform/"
+  },
+  {
+   "day": 110,
+   "date": "2026-12-20",
+   "title": "Turning stream highlights into assets",
+   "category": "Content",
+   "slug": "turning-stream-highlights-into-assets",
+   "url": "/news/turning-stream-highlights-into-assets/"
+  },
+  {
+   "day": 111,
+   "date": "2026-12-21",
+   "title": "Fan-made clips (with consent)",
+   "category": "Content",
+   "slug": "fan-made-clips-with-consent",
+   "url": "/news/fan-made-clips-with-consent/"
+  },
+  {
+   "day": 112,
+   "date": "2026-12-22",
+   "title": "Content fatigue: when to post less",
+   "category": "Content",
+   "slug": "content-fatigue-when-to-post-less",
+   "url": "/news/content-fatigue-when-to-post-less/"
+  },
+  {
+   "day": 113,
+   "date": "2026-12-23",
+   "title": "Accessibility and captions for your clips",
+   "category": "Content",
+   "slug": "accessibility-and-captions-for-your-clips",
+   "url": "/news/accessibility-and-captions-for-your-clips/"
+  },
+  {
+   "day": 114,
+   "date": "2026-12-24",
+   "title": "Photography basics for better stills",
+   "category": "Content",
+   "slug": "photography-basics-for-better-stills",
+   "url": "/news/photography-basics-for-better-stills/"
+  },
+  {
+   "day": 115,
+   "date": "2026-12-25",
+   "title": "Editing on a phone: quick wins",
+   "category": "Content",
+   "slug": "editing-on-a-phone-quick-wins",
+   "url": "/news/editing-on-a-phone-quick-wins/"
+  },
+  {
+   "day": 116,
+   "date": "2026-12-26",
+   "title": "Thumbnails that earn the click",
+   "category": "Content",
+   "slug": "thumbnails-that-earn-the-click",
+   "url": "/news/thumbnails-that-earn-the-click/"
+  },
+  {
+   "day": 117,
+   "date": "2026-12-27",
+   "title": "The content audit: what to retire",
+   "category": "Content",
+   "slug": "the-content-audit-what-to-retire",
+   "url": "/news/the-content-audit-what-to-retire/"
+  },
+  {
+   "day": 118,
+   "date": "2026-12-28",
+   "title": "Planning a content month in one afternoon",
+   "category": "Content",
+   "slug": "planning-a-content-month-in-one-afternoon",
+   "url": "/news/planning-a-content-month-in-one-afternoon/"
+  },
+  {
+   "day": 119,
+   "date": "2026-12-29",
+   "title": "Measuring content ROI",
+   "category": "Content",
+   "slug": "measuring-content-roi",
+   "url": "/news/measuring-content-roi/"
+  },
+  {
+   "day": 120,
+   "date": "2026-12-30",
+   "title": "When to hire an editor",
+   "category": "Content",
+   "slug": "when-to-hire-an-editor",
+   "url": "/news/when-to-hire-an-editor/"
+  },
+  {
+   "day": 121,
+   "date": "2026-12-31",
+   "title": "Content Engine: your next quarter",
+   "category": "Content",
+   "slug": "content-engine-your-next-quarter",
+   "url": "/news/content-engine-your-next-quarter/"
+  },
+  {
+   "day": 122,
+   "date": "2027-01-01",
+   "title": "The content calendar template",
+   "category": "Content",
+   "slug": "the-content-calendar-template",
+   "url": "/news/the-content-calendar-template/"
+  },
+  {
+   "day": 123,
+   "date": "2027-01-02",
+   "title": "The retention maths every model should know",
+   "category": "Retention",
+   "slug": "the-retention-maths-every-model-should-know",
+   "url": "/news/the-retention-maths-every-model-should-know/"
+  },
+  {
+   "day": 124,
+   "date": "2027-01-03",
+   "title": "Why returning viewers beat new ones",
+   "category": "Retention",
+   "slug": "why-returning-viewers-beat-new-ones",
+   "url": "/news/why-returning-viewers-beat-new-ones/"
+  },
+  {
+   "day": 125,
+   "date": "2027-01-04",
+   "title": "Building rituals that create appointments",
+   "category": "Retention",
+   "slug": "building-rituals-that-create-appointments",
+   "url": "/news/building-rituals-that-create-appointments/"
+  },
+  {
+   "day": 126,
+   "date": "2027-01-05",
+   "title": "Recognising regulars without playing favourites",
+   "category": "Retention",
+   "slug": "recognising-regulars-without-playing-favourites",
+   "url": "/news/recognising-regulars-without-playing-favourites/"
+  },
+  {
+   "day": 127,
+   "date": "2027-01-06",
+   "title": "Fan Club onboarding that sticks",
+   "category": "Retention",
+   "slug": "fan-club-onboarding-that-sticks",
+   "url": "/news/fan-club-onboarding-that-sticks/"
+  },
+  {
+   "day": 128,
+   "date": "2027-01-07",
+   "title": "Reducing churn: the top five causes",
+   "category": "Retention",
+   "slug": "reducing-churn-the-top-five-causes",
+   "url": "/news/reducing-churn-the-top-five-causes/"
+  },
+  {
+   "day": 129,
+   "date": "2027-01-08",
+   "title": "The welcome-back message (within rules)",
+   "category": "Retention",
+   "slug": "the-welcome-back-message-within-rules",
+   "url": "/news/the-welcome-back-message-within-rules/"
+  },
+  {
+   "day": 130,
+   "date": "2027-01-09",
+   "title": "Community norms that protect you",
+   "category": "Retention",
+   "slug": "community-norms-that-protect-you",
+   "url": "/news/community-norms-that-protect-you/"
+  },
+  {
+   "day": 131,
+   "date": "2027-01-10",
+   "title": "Knights and moderators: delegation",
+   "category": "Retention",
+   "slug": "knights-and-moderators-delegation",
+   "url": "/news/knights-and-moderators-delegation/"
+  },
+  {
+   "day": 132,
+   "date": "2027-01-11",
+   "title": "Handling a regular who oversteps",
+   "category": "Retention",
+   "slug": "handling-a-regular-who-oversteps",
+   "url": "/news/handling-a-regular-who-oversteps/"
+  },
+  {
+   "day": 133,
+   "date": "2027-01-12",
+   "title": "The VIP experience blueprint",
+   "category": "Retention",
+   "slug": "the-vip-experience-blueprint",
+   "url": "/news/the-vip-experience-blueprint/"
+  },
+  {
+   "day": 134,
+   "date": "2027-01-13",
+   "title": "Lifecycle messaging: new to lapsed",
+   "category": "Retention",
+   "slug": "lifecycle-messaging-new-to-lapsed",
+   "url": "/news/lifecycle-messaging-new-to-lapsed/"
+  },
+  {
+   "day": 135,
+   "date": "2027-01-14",
+   "title": "Service recovery when you miss a stream",
+   "category": "Retention",
+   "slug": "service-recovery-when-you-miss-a-stream",
+   "url": "/news/service-recovery-when-you-miss-a-stream/"
+  },
+  {
+   "day": 136,
+   "date": "2027-01-15",
+   "title": "The psychology of belonging",
+   "category": "Retention",
+   "slug": "the-psychology-of-belonging",
+   "url": "/news/the-psychology-of-belonging/"
+  },
+  {
+   "day": 137,
+   "date": "2027-01-16",
+   "title": "Running polls and votes fairly",
+   "category": "Retention",
+   "slug": "running-polls-and-votes-fairly",
+   "url": "/news/running-polls-and-votes-fairly/"
+  },
+  {
+   "day": 138,
+   "date": "2027-01-17",
+   "title": "Celebrating milestones without spam",
+   "category": "Retention",
+   "slug": "celebrating-milestones-without-spam",
+   "url": "/news/celebrating-milestones-without-spam/"
+  },
+  {
+   "day": 139,
+   "date": "2027-01-18",
+   "title": "When a regular leaves: healthy detachment",
+   "category": "Retention",
+   "slug": "when-a-regular-leaves-healthy-detachment",
+   "url": "/news/when-a-regular-leaves-healthy-detachment/"
+  },
+  {
+   "day": 140,
+   "date": "2027-01-19",
+   "title": "Building a second community surface",
+   "category": "Retention",
+   "slug": "building-a-second-community-surface",
+   "url": "/news/building-a-second-community-surface/"
+  },
+  {
+   "day": 141,
+   "date": "2027-01-20",
+   "title": "The quiet lurker: converting without pressure",
+   "category": "Retention",
+   "slug": "the-quiet-lurker-converting-without-pressure",
+   "url": "/news/the-quiet-lurker-converting-without-pressure/"
+  },
+  {
+   "day": 142,
+   "date": "2027-01-21",
+   "title": "Consistency as a retention strategy",
+   "category": "Retention",
+   "slug": "consistency-as-a-retention-strategy",
+   "url": "/news/consistency-as-a-retention-strategy/"
+  },
+  {
+   "day": 143,
+   "date": "2027-01-22",
+   "title": "The 30-day retention experiment",
+   "category": "Retention",
+   "slug": "the-30-day-retention-experiment",
+   "url": "/news/the-30-day-retention-experiment/"
+  },
+  {
+   "day": 144,
+   "date": "2027-01-23",
+   "title": "Feedback loops: asking regulars what they want",
+   "category": "Retention",
+   "slug": "feedback-loops-asking-regulars-what-they-want",
+   "url": "/news/feedback-loops-asking-regulars-what-they-want/"
+  },
+  {
+   "day": 145,
+   "date": "2027-01-24",
+   "title": "Avoiding parasocial burnout",
+   "category": "Retention",
+   "slug": "avoiding-parasocial-burnout",
+   "url": "/news/avoiding-parasocial-burnout/"
+  },
+  {
+   "day": 146,
+   "date": "2027-01-25",
+   "title": "The economics of loyalty",
+   "category": "Retention",
+   "slug": "the-economics-of-loyalty",
+   "url": "/news/the-economics-of-loyalty/"
+  },
+  {
+   "day": 147,
+   "date": "2027-01-26",
+   "title": "Seasonal events for retention",
+   "category": "Retention",
+   "slug": "seasonal-events-for-retention",
+   "url": "/news/seasonal-events-for-retention/"
+  },
+  {
+   "day": 148,
+   "date": "2027-01-27",
+   "title": "Re-engagement campaigns that aren't needy",
+   "category": "Retention",
+   "slug": "re-engagement-campaigns-that-aren-t-needy",
+   "url": "/news/re-engagement-campaigns-that-aren-t-needy/"
+  },
+  {
+   "day": 149,
+   "date": "2027-01-28",
+   "title": "Measuring churn properly",
+   "category": "Retention",
+   "slug": "measuring-churn-properly",
+   "url": "/news/measuring-churn-properly/"
+  },
+  {
+   "day": 150,
+   "date": "2027-01-29",
+   "title": "The exit survey (done gently)",
+   "category": "Retention",
+   "slug": "the-exit-survey-done-gently",
+   "url": "/news/the-exit-survey-done-gently/"
+  },
+  {
+   "day": 151,
+   "date": "2027-01-30",
+   "title": "Retention review: your numbers",
+   "category": "Retention",
+   "slug": "retention-review-your-numbers",
+   "url": "/news/retention-review-your-numbers/"
+  },
+  {
+   "day": 152,
+   "date": "2027-01-31",
+   "title": "Community boundaries at scale",
+   "category": "Retention",
+   "slug": "community-boundaries-at-scale",
+   "url": "/news/community-boundaries-at-scale/"
+  },
+  {
+   "day": 153,
+   "date": "2027-02-01",
+   "title": "What great retention looks like in a year",
+   "category": "Retention",
+   "slug": "what-great-retention-looks-like-in-a-year",
+   "url": "/news/what-great-retention-looks-like-in-a-year/"
+  },
+  {
+   "day": 154,
+   "date": "2027-02-02",
+   "title": "Audio first: the mic upgrade that matters",
+   "category": "Tech",
+   "slug": "audio-first-the-mic-upgrade-that-matters",
+   "url": "/news/audio-first-the-mic-upgrade-that-matters/"
+  },
+  {
+   "day": 155,
+   "date": "2027-02-03",
+   "title": "OBS scenes every model should build",
+   "category": "Tech",
+   "slug": "obs-scenes-every-model-should-build",
+   "url": "/news/obs-scenes-every-model-should-build/"
+  },
+  {
+   "day": 156,
+   "date": "2027-02-04",
+   "title": "Bitrate vs resolution: getting it right",
+   "category": "Tech",
+   "slug": "bitrate-vs-resolution-getting-it-right",
+   "url": "/news/bitrate-vs-resolution-getting-it-right/"
+  },
+  {
+   "day": 157,
+   "date": "2027-02-05",
+   "title": "Lighting for different skin tones",
+   "category": "Tech",
+   "slug": "lighting-for-different-skin-tones",
+   "url": "/news/lighting-for-different-skin-tones/"
+  },
+  {
+   "day": 158,
+   "date": "2027-02-06",
+   "title": "Camera settings to lock and forget",
+   "category": "Tech",
+   "slug": "camera-settings-to-lock-and-forget",
+   "url": "/news/camera-settings-to-lock-and-forget/"
+  },
+  {
+   "day": 159,
+   "date": "2027-02-07",
+   "title": "The wired-vs-wifi decision",
+   "category": "Tech",
+   "slug": "the-wired-vs-wifi-decision",
+   "url": "/news/the-wired-vs-wifi-decision/"
+  },
+  {
+   "day": 160,
+   "date": "2027-02-08",
+   "title": "A backup plan for tech failures",
+   "category": "Tech",
+   "slug": "a-backup-plan-for-tech-failures",
+   "url": "/news/a-backup-plan-for-tech-failures/"
+  },
+  {
+   "day": 161,
+   "date": "2027-02-09",
+   "title": "Streaming from a phone: when it's enough",
+   "category": "Tech",
+   "slug": "streaming-from-a-phone-when-it-s-enough",
+   "url": "/news/streaming-from-a-phone-when-it-s-enough/"
+  },
+  {
+   "day": 162,
+   "date": "2027-02-10",
+   "title": "Overlays that don't clutter",
+   "category": "Tech",
+   "slug": "overlays-that-don-t-clutter",
+   "url": "/news/overlays-that-don-t-clutter/"
+  },
+  {
+   "day": 163,
+   "date": "2027-02-11",
+   "title": "Alerts and tip sounds: setting the tone",
+   "category": "Tech",
+   "slug": "alerts-and-tip-sounds-setting-the-tone",
+   "url": "/news/alerts-and-tip-sounds-setting-the-tone/"
+  },
+  {
+   "day": 164,
+   "date": "2027-02-12",
+   "title": "Green screen: pros and cons",
+   "category": "Tech",
+   "slug": "green-screen-pros-and-cons",
+   "url": "/news/green-screen-pros-and-cons/"
+  },
+  {
+   "day": 165,
+   "date": "2027-02-13",
+   "title": "Colour grading on a budget",
+   "category": "Tech",
+   "slug": "colour-grading-on-a-budget",
+   "url": "/news/colour-grading-on-a-budget/"
+  },
+  {
+   "day": 166,
+   "date": "2027-02-14",
+   "title": "Multi-camera setups for shows",
+   "category": "Tech",
+   "slug": "multi-camera-setups-for-shows",
+   "url": "/news/multi-camera-setups-for-shows/"
+  },
+  {
+   "day": 167,
+   "date": "2027-02-15",
+   "title": "Interactive toys: setup and safety",
+   "category": "Tech",
+   "slug": "interactive-toys-setup-and-safety",
+   "url": "/news/interactive-toys-setup-and-safety/"
+  },
+  {
+   "day": 168,
+   "date": "2027-02-16",
+   "title": "Audio routing for music and mic",
+   "category": "Tech",
+   "slug": "audio-routing-for-music-and-mic",
+   "url": "/news/audio-routing-for-music-and-mic/"
+  },
+  {
+   "day": 169,
+   "date": "2027-02-17",
+   "title": "Reducing echo in a small room",
+   "category": "Tech",
+   "slug": "reducing-echo-in-a-small-room",
+   "url": "/news/reducing-echo-in-a-small-room/"
+  },
+  {
+   "day": 170,
+   "date": "2027-02-18",
+   "title": "Internet upgrades that actually help",
+   "category": "Tech",
+   "slug": "internet-upgrades-that-actually-help",
+   "url": "/news/internet-upgrades-that-actually-help/"
+  },
+  {
+   "day": 171,
+   "date": "2027-02-19",
+   "title": "Testing a new rig before going live",
+   "category": "Tech",
+   "slug": "testing-a-new-rig-before-going-live",
+   "url": "/news/testing-a-new-rig-before-going-live/"
+  },
+  {
+   "day": 172,
+   "date": "2027-02-20",
+   "title": "Power backup for outages",
+   "category": "Tech",
+   "slug": "power-backup-for-outages",
+   "url": "/news/power-backup-for-outages/"
+  },
+  {
+   "day": 173,
+   "date": "2027-02-21",
+   "title": "Cable management for a clean set",
+   "category": "Tech",
+   "slug": "cable-management-for-a-clean-set",
+   "url": "/news/cable-management-for-a-clean-set/"
+  },
+  {
+   "day": 174,
+   "date": "2027-02-22",
+   "title": "Choosing a background that brands you",
+   "category": "Tech",
+   "slug": "choosing-a-background-that-brands-you",
+   "url": "/news/choosing-a-background-that-brands-you/"
+  },
+  {
+   "day": 175,
+   "date": "2027-02-23",
+   "title": "Frame rates: what to use",
+   "category": "Tech",
+   "slug": "frame-rates-what-to-use",
+   "url": "/news/frame-rates-what-to-use/"
+  },
+  {
+   "day": 176,
+   "date": "2027-02-24",
+   "title": "Screen sharing safely",
+   "category": "Tech",
+   "slug": "screen-sharing-safely",
+   "url": "/news/screen-sharing-safely/"
+  },
+  {
+   "day": 177,
+   "date": "2027-02-25",
+   "title": "Updating software without breaking things",
+   "category": "Tech",
+   "slug": "updating-software-without-breaking-things",
+   "url": "/news/updating-software-without-breaking-things/"
+  },
+  {
+   "day": 178,
+   "date": "2027-02-26",
+   "title": "A 10-point pre-stream tech checklist",
+   "category": "Tech",
+   "slug": "a-10-point-pre-stream-tech-checklist",
+   "url": "/news/a-10-point-pre-stream-tech-checklist/"
+  },
+  {
+   "day": 179,
+   "date": "2027-02-27",
+   "title": "Troubleshooting pixelation",
+   "category": "Tech",
+   "slug": "troubleshooting-pixelation",
+   "url": "/news/troubleshooting-pixelation/"
+  },
+  {
+   "day": 180,
+   "date": "2027-02-28",
+   "title": "Troubleshooting the black-screen camera",
+   "category": "Tech",
+   "slug": "troubleshooting-the-black-screen-camera",
+   "url": "/news/troubleshooting-the-black-screen-camera/"
+  },
+  {
+   "day": 181,
+   "date": "2027-03-01",
+   "title": "When to replace your webcam",
+   "category": "Tech",
+   "slug": "when-to-replace-your-webcam",
+   "url": "/news/when-to-replace-your-webcam/"
+  },
+  {
+   "day": 182,
+   "date": "2027-03-02",
+   "title": "Budget vs premium gear: what matters",
+   "category": "Tech",
+   "slug": "budget-vs-premium-gear-what-matters",
+   "url": "/news/budget-vs-premium-gear-what-matters/"
+  },
+  {
+   "day": 183,
+   "date": "2027-03-03",
+   "title": "Production review: your next upgrade",
+   "category": "Tech",
+   "slug": "production-review-your-next-upgrade",
+   "url": "/news/production-review-your-next-upgrade/"
+  },
+  {
+   "day": 184,
+   "date": "2027-03-04",
+   "title": "The privacy setup every model needs",
+   "category": "Tech",
+   "slug": "the-privacy-setup-every-model-needs",
+   "url": "/news/the-privacy-setup-every-model-needs/"
+  },
+  {
+   "day": 185,
+   "date": "2027-03-05",
+   "title": "Banned countries and region controls",
+   "category": "Safety",
+   "slug": "banned-countries-and-region-controls",
+   "url": "/news/banned-countries-and-region-controls/"
+  },
+  {
+   "day": 186,
+   "date": "2027-03-06",
+   "title": "Spotting scams in chat",
+   "category": "Safety",
+   "slug": "spotting-scams-in-chat",
+   "url": "/news/spotting-scams-in-chat/"
+  },
+  {
+   "day": 187,
+   "date": "2027-03-07",
+   "title": "Chargebacks: what you're protected from",
+   "category": "Safety",
+   "slug": "chargebacks-what-you-re-protected-from",
+   "url": "/news/chargebacks-what-you-re-protected-from/"
+  },
+  {
+   "day": 188,
+   "date": "2027-03-08",
+   "title": "DMCA: using takedowns effectively",
+   "category": "Safety",
+   "slug": "dmca-using-takedowns-effectively",
+   "url": "/news/dmca-using-takedowns-effectively/"
+  },
+  {
+   "day": 189,
+   "date": "2027-03-09",
+   "title": "Leak prevention: practical steps",
+   "category": "Safety",
+   "slug": "leak-prevention-practical-steps",
+   "url": "/news/leak-prevention-practical-steps/"
+  },
+  {
+   "day": 190,
+   "date": "2027-03-10",
+   "title": "When content leaks: a calm plan",
+   "category": "Safety",
+   "slug": "when-content-leaks-a-calm-plan",
+   "url": "/news/when-content-leaks-a-calm-plan/"
+  },
+  {
+   "day": 191,
+   "date": "2027-03-11",
+   "title": "Consent and content: keeping records",
+   "category": "Safety",
+   "slug": "consent-and-content-keeping-records",
+   "url": "/news/consent-and-content-keeping-records/"
+  },
+  {
+   "day": 192,
+   "date": "2027-03-12",
+   "title": "Age verification: why it's non-negotiable",
+   "category": "Safety",
+   "slug": "age-verification-why-it-s-non-negotiable",
+   "url": "/news/age-verification-why-it-s-non-negotiable/"
+  },
+  {
+   "day": 193,
+   "date": "2027-03-13",
+   "title": "Protecting your real identity",
+   "category": "Safety",
+   "slug": "protecting-your-real-identity",
+   "url": "/news/protecting-your-real-identity/"
+  },
+  {
+   "day": 194,
+   "date": "2027-03-14",
+   "title": "Metadata and your uploads",
+   "category": "Safety",
+   "slug": "metadata-and-your-uploads",
+   "url": "/news/metadata-and-your-uploads/"
+  },
+  {
+   "day": 195,
+   "date": "2027-03-15",
+   "title": "Social media privacy hygiene",
+   "category": "Safety",
+   "slug": "social-media-privacy-hygiene",
+   "url": "/news/social-media-privacy-hygiene/"
+  },
+  {
+   "day": 196,
+   "date": "2027-03-16",
+   "title": "Dealing with harassment",
+   "category": "Safety",
+   "slug": "dealing-with-harassment",
+   "url": "/news/dealing-with-harassment/"
+  },
+  {
+   "day": 197,
+   "date": "2027-03-17",
+   "title": "Boundary scripts for hard moments",
+   "category": "Safety",
+   "slug": "boundary-scripts-for-hard-moments",
+   "url": "/news/boundary-scripts-for-hard-moments/"
+  },
+  {
+   "day": 198,
+   "date": "2027-03-18",
+   "title": "Platform rules vs the law: the difference",
+   "category": "Safety",
+   "slug": "platform-rules-vs-the-law-the-difference",
+   "url": "/news/platform-rules-vs-the-law-the-difference/"
+  },
+  {
+   "day": 199,
+   "date": "2027-03-19",
+   "title": "Taxes for cam models: the basics",
+   "category": "Safety",
+   "slug": "taxes-for-cam-models-the-basics",
+   "url": "/news/taxes-for-cam-models-the-basics/"
+  },
+  {
+   "day": 200,
+   "date": "2027-03-20",
+   "title": "Bookkeeping from day one",
+   "category": "Safety",
+   "slug": "bookkeeping-from-day-one",
+   "url": "/news/bookkeeping-from-day-one/"
+  },
+  {
+   "day": 201,
+   "date": "2027-03-21",
+   "title": "Contracts for collaborations",
+   "category": "Safety",
+   "slug": "contracts-for-collaborations",
+   "url": "/news/contracts-for-collaborations/"
+  },
+  {
+   "day": 202,
+   "date": "2027-03-22",
+   "title": "Understanding platform ToS changes",
+   "category": "Safety",
+   "slug": "understanding-platform-tos-changes",
+   "url": "/news/understanding-platform-tos-changes/"
+  },
+  {
+   "day": 203,
+   "date": "2027-03-23",
+   "title": "Off-platform requests: why they're banned",
+   "category": "Safety",
+   "slug": "off-platform-requests-why-they-re-banned",
+   "url": "/news/off-platform-requests-why-they-re-banned/"
+  },
+  {
+   "day": 204,
+   "date": "2027-03-24",
+   "title": "Payment safety and payout details",
+   "category": "Safety",
+   "slug": "payment-safety-and-payout-details",
+   "url": "/news/payment-safety-and-payout-details/"
+  },
+  {
+   "day": 205,
+   "date": "2027-03-25",
+   "title": "Recognising emotional manipulation",
+   "category": "Safety",
+   "slug": "recognising-emotional-manipulation",
+   "url": "/news/recognising-emotional-manipulation/"
+  },
+  {
+   "day": 206,
+   "date": "2027-03-26",
+   "title": "Safety when collaborating in person",
+   "category": "Safety",
+   "slug": "safety-when-collaborating-in-person",
+   "url": "/news/safety-when-collaborating-in-person/"
+  },
+  {
+   "day": 207,
+   "date": "2027-03-27",
+   "title": "Supporting your mental health",
+   "category": "Safety",
+   "slug": "supporting-your-mental-health",
+   "url": "/news/supporting-your-mental-health/"
+  },
+  {
+   "day": 208,
+   "date": "2027-03-28",
+   "title": "Emergency planning: if something goes wrong",
+   "category": "Safety",
+   "slug": "emergency-planning-if-something-goes-wrong",
+   "url": "/news/emergency-planning-if-something-goes-wrong/"
+  },
+  {
+   "day": 209,
+   "date": "2027-03-29",
+   "title": "Reviewing your privacy quarterly",
+   "category": "Safety",
+   "slug": "reviewing-your-privacy-quarterly",
+   "url": "/news/reviewing-your-privacy-quarterly/"
+  },
+  {
+   "day": 210,
+   "date": "2027-03-30",
+   "title": "The cost of a data breach",
+   "category": "Safety",
+   "slug": "the-cost-of-a-data-breach",
+   "url": "/news/the-cost-of-a-data-breach/"
+  },
+  {
+   "day": 211,
+   "date": "2027-03-31",
+   "title": "Reporting abuse: the right channels",
+   "category": "Safety",
+   "slug": "reporting-abuse-the-right-channels",
+   "url": "/news/reporting-abuse-the-right-channels/"
+  },
+  {
+   "day": 212,
+   "date": "2027-04-01",
+   "title": "When to get professional advice",
+   "category": "Safety",
+   "slug": "when-to-get-professional-advice",
+   "url": "/news/when-to-get-professional-advice/"
+  },
+  {
+   "day": 213,
+   "date": "2027-04-02",
+   "title": "A personal safety checklist",
+   "category": "Safety",
+   "slug": "a-personal-safety-checklist",
+   "url": "/news/a-personal-safety-checklist/"
+  },
+  {
+   "day": 214,
+   "date": "2027-04-03",
+   "title": "Safety review: your year",
+   "category": "Safety",
+   "slug": "safety-review-your-year",
+   "url": "/news/safety-review-your-year/"
+  },
+  {
+   "day": 215,
+   "date": "2027-04-04",
+   "title": "How live camming is changing this year",
+   "category": "Industry",
+   "slug": "how-live-camming-is-changing-this-year",
+   "url": "/news/how-live-camming-is-changing-this-year/"
+  },
+  {
+   "day": 216,
+   "date": "2027-04-05",
+   "title": "The rise of interactive toys",
+   "category": "Industry",
+   "slug": "the-rise-of-interactive-toys",
+   "url": "/news/the-rise-of-interactive-toys/"
+  },
+  {
+   "day": 217,
+   "date": "2027-04-06",
+   "title": "Subscription fatigue and what it means for cams",
+   "category": "Industry",
+   "slug": "subscription-fatigue-and-what-it-means-for-cams",
+   "url": "/news/subscription-fatigue-and-what-it-means-for-cams/"
+  },
+  {
+   "day": 218,
+   "date": "2027-04-07",
+   "title": "Age verification: global trends",
+   "category": "Industry",
+   "slug": "age-verification-global-trends",
+   "url": "/news/age-verification-global-trends/"
+  },
+  {
+   "day": 219,
+   "date": "2027-04-08",
+   "title": "AI companions vs live camming",
+   "category": "Industry",
+   "slug": "ai-companions-vs-live-camming",
+   "url": "/news/ai-companions-vs-live-camming/"
+  },
+  {
+   "day": 220,
+   "date": "2027-04-09",
+   "title": "Payment processing trends for creators",
+   "category": "Industry",
+   "slug": "payment-processing-trends-for-creators",
+   "url": "/news/payment-processing-trends-for-creators/"
+  },
+  {
+   "day": 221,
+   "date": "2027-04-10",
+   "title": "The shift to creator-owned audiences",
+   "category": "Industry",
+   "slug": "the-shift-to-creator-owned-audiences",
+   "url": "/news/the-shift-to-creator-owned-audiences/"
+  },
+  {
+   "day": 222,
+   "date": "2027-04-11",
+   "title": "Why short-form video still matters",
+   "category": "Industry",
+   "slug": "why-short-form-video-still-matters",
+   "url": "/news/why-short-form-video-still-matters/"
+  },
+  {
+   "day": 223,
+   "date": "2027-04-12",
+   "title": "Crypto payouts: hype vs reality",
+   "category": "Industry",
+   "slug": "crypto-payouts-hype-vs-reality",
+   "url": "/news/crypto-payouts-hype-vs-reality/"
+  },
+  {
+   "day": 224,
+   "date": "2027-04-13",
+   "title": "The economics of freemium camming",
+   "category": "Industry",
+   "slug": "the-economics-of-freemium-camming",
+   "url": "/news/the-economics-of-freemium-camming/"
+  },
+  {
+   "day": 225,
+   "date": "2027-04-14",
+   "title": "Privacy regulation and cam platforms",
+   "category": "Industry",
+   "slug": "privacy-regulation-and-cam-platforms",
+   "url": "/news/privacy-regulation-and-cam-platforms/"
+  },
+  {
+   "day": 226,
+   "date": "2027-04-15",
+   "title": "The growth of couples and niche shows",
+   "category": "Industry",
+   "slug": "the-growth-of-couples-and-niche-shows",
+   "url": "/news/the-growth-of-couples-and-niche-shows/"
+  },
+  {
+   "day": 227,
+   "date": "2027-04-16",
+   "title": "Mobile-first streaming",
+   "category": "Industry",
+   "slug": "mobile-first-streaming",
+   "url": "/news/mobile-first-streaming/"
+  },
+  {
+   "day": 228,
+   "date": "2027-04-17",
+   "title": "How platforms compete for models",
+   "category": "Industry",
+   "slug": "how-platforms-compete-for-models",
+   "url": "/news/how-platforms-compete-for-models/"
+  },
+  {
+   "day": 229,
+   "date": "2027-04-18",
+   "title": "The creator-economy playbook applied to cams",
+   "category": "Industry",
+   "slug": "the-creator-economy-playbook-applied-to-cams",
+   "url": "/news/the-creator-economy-playbook-applied-to-cams/"
+  },
+  {
+   "day": 230,
+   "date": "2027-04-19",
+   "title": "Content piracy and platform responses",
+   "category": "Industry",
+   "slug": "content-piracy-and-platform-responses",
+   "url": "/news/content-piracy-and-platform-responses/"
+  },
+  {
+   "day": 231,
+   "date": "2027-04-20",
+   "title": "The role of agencies and studios",
+   "category": "Industry",
+   "slug": "the-role-of-agencies-and-studios",
+   "url": "/news/the-role-of-agencies-and-studios/"
+  },
+  {
+   "day": 232,
+   "date": "2027-04-21",
+   "title": "Why consistency still beats trends",
+   "category": "Industry",
+   "slug": "why-consistency-still-beats-trends",
+   "url": "/news/why-consistency-still-beats-trends/"
+  },
+  {
+   "day": 233,
+   "date": "2027-04-22",
+   "title": "The attention economy and live rooms",
+   "category": "Industry",
+   "slug": "the-attention-economy-and-live-rooms",
+   "url": "/news/the-attention-economy-and-live-rooms/"
+  },
+  {
+   "day": 234,
+   "date": "2027-04-23",
+   "title": "Building a brand beyond one platform",
+   "category": "Industry",
+   "slug": "building-a-brand-beyond-one-platform",
+   "url": "/news/building-a-brand-beyond-one-platform/"
+  },
+  {
+   "day": 235,
+   "date": "2027-04-24",
+   "title": "Community-led growth",
+   "category": "Industry",
+   "slug": "community-led-growth",
+   "url": "/news/community-led-growth/"
+  },
+  {
+   "day": 236,
+   "date": "2027-04-25",
+   "title": "The future of token economies",
+   "category": "Industry",
+   "slug": "the-future-of-token-economies",
+   "url": "/news/the-future-of-token-economies/"
+  },
+  {
+   "day": 237,
+   "date": "2027-04-26",
+   "title": "Data and personalisation in discovery",
+   "category": "Industry",
+   "slug": "data-and-personalisation-in-discovery",
+   "url": "/news/data-and-personalisation-in-discovery/"
+  },
+  {
+   "day": 238,
+   "date": "2027-04-27",
+   "title": "What new regulations could mean",
+   "category": "Industry",
+   "slug": "what-new-regulations-could-mean",
+   "url": "/news/what-new-regulations-could-mean/"
+  },
+  {
+   "day": 239,
+   "date": "2027-04-28",
+   "title": "VR and immersive cams",
+   "category": "Industry",
+   "slug": "vr-and-immersive-cams",
+   "url": "/news/vr-and-immersive-cams/"
+  },
+  {
+   "day": 240,
+   "date": "2027-04-29",
+   "title": "Chargebacks and fraud trends",
+   "category": "Industry",
+   "slug": "chargebacks-and-fraud-trends",
+   "url": "/news/chargebacks-and-fraud-trends/"
+  },
+  {
+   "day": 241,
+   "date": "2027-04-30",
+   "title": "How top models diversify income",
+   "category": "Industry",
+   "slug": "how-top-models-diversify-income",
+   "url": "/news/how-top-models-diversify-income/"
+  },
+  {
+   "day": 242,
+   "date": "2027-05-01",
+   "title": "The myth of passive income",
+   "category": "Industry",
+   "slug": "the-myth-of-passive-income",
+   "url": "/news/the-myth-of-passive-income/"
+  },
+  {
+   "day": 243,
+   "date": "2027-05-02",
+   "title": "Industry events and awards: their value",
+   "category": "Industry",
+   "slug": "industry-events-and-awards-their-value",
+   "url": "/news/industry-events-and-awards-their-value/"
+  },
+  {
+   "day": 244,
+   "date": "2027-05-03",
+   "title": "Trends review: what to watch next",
+   "category": "Industry",
+   "slug": "trends-review-what-to-watch-next",
+   "url": "/news/trends-review-what-to-watch-next/"
+  },
+  {
+   "day": 245,
+   "date": "2027-05-04",
+   "title": "Your positioning in the market",
+   "category": "Industry",
+   "slug": "your-positioning-in-the-market",
+   "url": "/news/your-positioning-in-the-market/"
+  },
+  {
+   "day": 246,
+   "date": "2027-05-05",
+   "title": "StripScore Part 1: the official factors",
+   "category": "StripScore",
+   "slug": "stripscore-part-1-the-official-factors",
+   "url": "/news/stripscore-part-1-the-official-factors/"
+  },
+  {
+   "day": 247,
+   "date": "2027-05-06",
+   "title": "StripScore Part 2: revenue per hour in practice",
+   "category": "StripScore",
+   "slug": "stripscore-part-2-revenue-per-hour-in-practice",
+   "url": "/news/stripscore-part-2-revenue-per-hour-in-practice/"
+  },
+  {
+   "day": 248,
+   "date": "2027-05-07",
+   "title": "StripScore Part 3: profile completeness points",
+   "category": "StripScore",
+   "slug": "stripscore-part-3-profile-completeness-points",
+   "url": "/news/stripscore-part-3-profile-completeness-points/"
+  },
+  {
+   "day": 249,
+   "date": "2027-05-08",
+   "title": "StripScore Part 4: consistency and decay",
+   "category": "StripScore",
+   "slug": "stripscore-part-4-consistency-and-decay",
+   "url": "/news/stripscore-part-4-consistency-and-decay/"
+  },
+  {
+   "day": 250,
+   "date": "2027-05-09",
+   "title": "StripScore Part 5: the weekly scoreboard",
+   "category": "StripScore",
+   "slug": "stripscore-part-5-the-weekly-scoreboard",
+   "url": "/news/stripscore-part-5-the-weekly-scoreboard/"
+  },
+  {
+   "day": 251,
+   "date": "2027-05-10",
+   "title": "StripPoints and contests explained",
+   "category": "StripScore",
+   "slug": "strippoints-and-contests-explained",
+   "url": "/news/strippoints-and-contests-explained/"
+  },
+  {
+   "day": 252,
+   "date": "2027-05-11",
+   "title": "The New Model window, step by step",
+   "category": "StripScore",
+   "slug": "the-new-model-window-step-by-step",
+   "url": "/news/the-new-model-window-step-by-step/"
+  },
+  {
+   "day": 253,
+   "date": "2027-05-12",
+   "title": "Why viewer count misleads",
+   "category": "StripScore",
+   "slug": "why-viewer-count-misleads",
+   "url": "/news/why-viewer-count-misleads/"
+  },
+  {
+   "day": 254,
+   "date": "2027-05-13",
+   "title": "Ranking myths debunked",
+   "category": "StripScore",
+   "slug": "ranking-myths-debunked",
+   "url": "/news/ranking-myths-debunked/"
+  },
+  {
+   "day": 255,
+   "date": "2027-05-14",
+   "title": "The quality signals that count",
+   "category": "StripScore",
+   "slug": "the-quality-signals-that-count",
+   "url": "/news/the-quality-signals-that-count/"
+  },
+  {
+   "day": 256,
+   "date": "2027-05-15",
+   "title": "Mic, background and gallery: quick wins",
+   "category": "StripScore",
+   "slug": "mic-background-and-gallery-quick-wins",
+   "url": "/news/mic-background-and-gallery-quick-wins/"
+  },
+  {
+   "day": 257,
+   "date": "2027-05-16",
+   "title": "Private ratings and rank",
+   "category": "StripScore",
+   "slug": "private-ratings-and-rank",
+   "url": "/news/private-ratings-and-rank/"
+  },
+  {
+   "day": 258,
+   "date": "2027-05-17",
+   "title": "Reading your stats without obsession",
+   "category": "StripScore",
+   "slug": "reading-your-stats-without-obsession",
+   "url": "/news/reading-your-stats-without-obsession/"
+  },
+  {
+   "day": 259,
+   "date": "2027-05-18",
+   "title": "A/B testing your profile for rank",
+   "category": "StripScore",
+   "slug": "a-b-testing-your-profile-for-rank",
+   "url": "/news/a-b-testing-your-profile-for-rank/"
+  },
+  {
+   "day": 260,
+   "date": "2027-05-19",
+   "title": "When to change your schedule",
+   "category": "StripScore",
+   "slug": "when-to-change-your-schedule",
+   "url": "/news/when-to-change-your-schedule/"
+  },
+  {
+   "day": 261,
+   "date": "2027-05-20",
+   "title": "Discovery through show topics",
+   "category": "StripScore",
+   "slug": "discovery-through-show-topics",
+   "url": "/news/discovery-through-show-topics/"
+  },
+  {
+   "day": 262,
+   "date": "2027-05-21",
+   "title": "Tags vs categories: what's the difference",
+   "category": "StripScore",
+   "slug": "tags-vs-categories-what-s-the-difference",
+   "url": "/news/tags-vs-categories-what-s-the-difference/"
+  },
+  {
+   "day": 263,
+   "date": "2027-05-22",
+   "title": "The gallery as a discovery tool",
+   "category": "StripScore",
+   "slug": "the-gallery-as-a-discovery-tool",
+   "url": "/news/the-gallery-as-a-discovery-tool/"
+  },
+  {
+   "day": 264,
+   "date": "2027-05-23",
+   "title": "Building a follower habit",
+   "category": "StripScore",
+   "slug": "building-a-follower-habit",
+   "url": "/news/building-a-follower-habit/"
+  },
+  {
+   "day": 265,
+   "date": "2027-05-24",
+   "title": "How contests interact with rank",
+   "category": "StripScore",
+   "slug": "how-contests-interact-with-rank",
+   "url": "/news/how-contests-interact-with-rank/"
+  },
+  {
+   "day": 266,
+   "date": "2027-05-25",
+   "title": "The 14-day launch experiment",
+   "category": "StripScore",
+   "slug": "the-14-day-launch-experiment",
+   "url": "/news/the-14-day-launch-experiment/"
+  },
+  {
+   "day": 267,
+   "date": "2027-05-26",
+   "title": "Rank plateaus: what to do",
+   "category": "StripScore",
+   "slug": "rank-plateaus-what-to-do",
+   "url": "/news/rank-plateaus-what-to-do/"
+  },
+  {
+   "day": 268,
+   "date": "2027-05-27",
+   "title": "Seasonality in discovery",
+   "category": "StripScore",
+   "slug": "seasonality-in-discovery",
+   "url": "/news/seasonality-in-discovery/"
+  },
+  {
+   "day": 269,
+   "date": "2027-05-28",
+   "title": "Cross-platform traffic and rank",
+   "category": "StripScore",
+   "slug": "cross-platform-traffic-and-rank",
+   "url": "/news/cross-platform-traffic-and-rank/"
+  },
+  {
+   "day": 270,
+   "date": "2027-05-29",
+   "title": "The ethics of chasing rank",
+   "category": "StripScore",
+   "slug": "the-ethics-of-chasing-rank",
+   "url": "/news/the-ethics-of-chasing-rank/"
+  },
+  {
+   "day": 271,
+   "date": "2027-05-30",
+   "title": "Rank and revenue: the link",
+   "category": "StripScore",
+   "slug": "rank-and-revenue-the-link",
+   "url": "/news/rank-and-revenue-the-link/"
+  },
+  {
+   "day": 272,
+   "date": "2027-05-31",
+   "title": "A 90-day rank improvement plan",
+   "category": "StripScore",
+   "slug": "a-90-day-rank-improvement-plan",
+   "url": "/news/a-90-day-rank-improvement-plan/"
+  },
+  {
+   "day": 273,
+   "date": "2027-06-01",
+   "title": "Common rank mistakes",
+   "category": "StripScore",
+   "slug": "common-rank-mistakes",
+   "url": "/news/common-rank-mistakes/"
+  },
+  {
+   "day": 274,
+   "date": "2027-06-02",
+   "title": "Rank review: your numbers",
+   "category": "StripScore",
+   "slug": "rank-review-your-numbers",
+   "url": "/news/rank-review-your-numbers/"
+  },
+  {
+   "day": 275,
+   "date": "2027-06-03",
+   "title": "Beyond rank: sustainable growth",
+   "category": "StripScore",
+   "slug": "beyond-rank-sustainable-growth",
+   "url": "/news/beyond-rank-sustainable-growth/"
+  },
+  {
+   "day": 276,
+   "date": "2027-06-04",
+   "title": "Camming and your sleep",
+   "category": "Wellbeing",
+   "slug": "camming-and-your-sleep",
+   "url": "/news/camming-and-your-sleep/"
+  },
+  {
+   "day": 277,
+   "date": "2027-06-05",
+   "title": "Boundaries with yourself",
+   "category": "Wellbeing",
+   "slug": "boundaries-with-yourself",
+   "url": "/news/boundaries-with-yourself/"
+  },
+  {
+   "day": 278,
+   "date": "2027-06-06",
+   "title": "The comparison trap",
+   "category": "Wellbeing",
+   "slug": "the-comparison-trap",
+   "url": "/news/the-comparison-trap/"
+  },
+  {
+   "day": 279,
+   "date": "2027-06-07",
+   "title": "Handling slow nights",
+   "category": "Wellbeing",
+   "slug": "handling-slow-nights",
+   "url": "/news/handling-slow-nights/"
+  },
+  {
+   "day": 280,
+   "date": "2027-06-08",
+   "title": "Burnout warning signs",
+   "category": "Wellbeing",
+   "slug": "burnout-warning-signs",
+   "url": "/news/burnout-warning-signs/"
+  },
+  {
+   "day": 281,
+   "date": "2027-06-09",
+   "title": "Building a non-cam identity",
+   "category": "Wellbeing",
+   "slug": "building-a-non-cam-identity",
+   "url": "/news/building-a-non-cam-identity/"
+  },
+  {
+   "day": 282,
+   "date": "2027-06-10",
+   "title": "Money mindset for irregular income",
+   "category": "Wellbeing",
+   "slug": "money-mindset-for-irregular-income",
+   "url": "/news/money-mindset-for-irregular-income/"
+  },
+  {
+   "day": 283,
+   "date": "2027-06-11",
+   "title": "Dealing with judgment from others",
+   "category": "Wellbeing",
+   "slug": "dealing-with-judgment-from-others",
+   "url": "/news/dealing-with-judgment-from-others/"
+  },
+  {
+   "day": 284,
+   "date": "2027-06-12",
+   "title": "Confidence on camera",
+   "category": "Wellbeing",
+   "slug": "confidence-on-camera",
+   "url": "/news/confidence-on-camera/"
+  },
+  {
+   "day": 285,
+   "date": "2027-06-13",
+   "title": "The power of routine",
+   "category": "Wellbeing",
+   "slug": "the-power-of-routine",
+   "url": "/news/the-power-of-routine/"
+  },
+  {
+   "day": 286,
+   "date": "2027-06-14",
+   "title": "Physical health at a desk",
+   "category": "Wellbeing",
+   "slug": "physical-health-at-a-desk",
+   "url": "/news/physical-health-at-a-desk/"
+  },
+  {
+   "day": 287,
+   "date": "2027-06-15",
+   "title": "Voice care for long streams",
+   "category": "Wellbeing",
+   "slug": "voice-care-for-long-streams",
+   "url": "/news/voice-care-for-long-streams/"
+  },
+  {
+   "day": 288,
+   "date": "2027-06-16",
+   "title": "Managing anxiety before going live",
+   "category": "Wellbeing",
+   "slug": "managing-anxiety-before-going-live",
+   "url": "/news/managing-anxiety-before-going-live/"
+  },
+  {
+   "day": 289,
+   "date": "2027-06-17",
+   "title": "When to take a break",
+   "category": "Wellbeing",
+   "slug": "when-to-take-a-break",
+   "url": "/news/when-to-take-a-break/"
+  },
+  {
+   "day": 290,
+   "date": "2027-06-18",
+   "title": "Therapy and support networks",
+   "category": "Wellbeing",
+   "slug": "therapy-and-support-networks",
+   "url": "/news/therapy-and-support-networks/"
+  },
+  {
+   "day": 291,
+   "date": "2027-06-19",
+   "title": "Saying no without guilt",
+   "category": "Mindset & Health",
+   "slug": "saying-no-without-guilt",
+   "url": "/news/saying-no-without-guilt/"
+  },
+  {
+   "day": 292,
+   "date": "2027-06-20",
+   "title": "The loneliness of solo work",
+   "category": "Mindset & Health",
+   "slug": "the-loneliness-of-solo-work",
+   "url": "/news/the-loneliness-of-solo-work/"
+  },
+  {
+   "day": 293,
+   "date": "2027-06-21",
+   "title": "Celebrating small wins",
+   "category": "Mindset & Health",
+   "slug": "celebrating-small-wins",
+   "url": "/news/celebrating-small-wins/"
+  },
+  {
+   "day": 294,
+   "date": "2027-06-22",
+   "title": "Avoiding revenge spending",
+   "category": "Mindset & Health",
+   "slug": "avoiding-revenge-spending",
+   "url": "/news/avoiding-revenge-spending/"
+  },
+  {
+   "day": 295,
+   "date": "2027-06-23",
+   "title": "Setting yearly goals",
+   "category": "Mindset & Health",
+   "slug": "setting-yearly-goals",
+   "url": "/news/setting-yearly-goals/"
+  },
+  {
+   "day": 296,
+   "date": "2027-06-24",
+   "title": "Reviewing your values",
+   "category": "Mindset & Health",
+   "slug": "reviewing-your-values",
+   "url": "/news/reviewing-your-values/"
+  },
+  {
+   "day": 297,
+   "date": "2027-06-25",
+   "title": "Handling criticism",
+   "category": "Mindset & Health",
+   "slug": "handling-criticism",
+   "url": "/news/handling-criticism/"
+  },
+  {
+   "day": 298,
+   "date": "2027-06-26",
+   "title": "The myth of the perfect model",
+   "category": "Mindset & Health",
+   "slug": "the-myth-of-the-perfect-model",
+   "url": "/news/the-myth-of-the-perfect-model/"
+  },
+  {
+   "day": 299,
+   "date": "2027-06-27",
+   "title": "Journaling for clarity",
+   "category": "Mindset & Health",
+   "slug": "journaling-for-clarity",
+   "url": "/news/journaling-for-clarity/"
+  },
+  {
+   "day": 300,
+   "date": "2027-06-28",
+   "title": "Building a support circle",
+   "category": "Mindset & Health",
+   "slug": "building-a-support-circle",
+   "url": "/news/building-a-support-circle/"
+  },
+  {
+   "day": 301,
+   "date": "2027-06-29",
+   "title": "Transition planning",
+   "category": "Mindset & Health",
+   "slug": "transition-planning",
+   "url": "/news/transition-planning/"
+  },
+  {
+   "day": 302,
+   "date": "2027-06-30",
+   "title": "Financial independence basics",
+   "category": "Mindset & Health",
+   "slug": "financial-independence-basics",
+   "url": "/news/financial-independence-basics/"
+  },
+  {
+   "day": 303,
+   "date": "2027-07-01",
+   "title": "Skills that transfer",
+   "category": "Mindset & Health",
+   "slug": "skills-that-transfer",
+   "url": "/news/skills-that-transfer/"
+  },
+  {
+   "day": 304,
+   "date": "2027-07-02",
+   "title": "Your five-year picture",
+   "category": "Mindset & Health",
+   "slug": "your-five-year-picture",
+   "url": "/news/your-five-year-picture/"
+  },
+  {
+   "day": 305,
+   "date": "2027-07-03",
+   "title": "Sustainability review",
+   "category": "Mindset & Health",
+   "slug": "sustainability-review",
+   "url": "/news/sustainability-review/"
+  },
+  {
+   "day": 306,
+   "date": "2027-07-04",
+   "title": "A kinder year ahead",
+   "category": "Mindset & Health",
+   "slug": "a-kinder-year-ahead",
+   "url": "/news/a-kinder-year-ahead/"
+  },
+  {
+   "day": 307,
+   "date": "2027-07-05",
+   "title": "When to hire your first editor",
+   "category": "Business & Scaling",
+   "slug": "when-to-hire-your-first-editor",
+   "url": "/news/when-to-hire-your-first-editor/"
+  },
+  {
+   "day": 308,
+   "date": "2027-07-06",
+   "title": "Writing SOPs for your channel",
+   "category": "Business & Scaling",
+   "slug": "writing-sops-for-your-channel",
+   "url": "/news/writing-sops-for-your-channel/"
+  },
+  {
+   "day": 309,
+   "date": "2027-07-07",
+   "title": "The one-page business plan",
+   "category": "Business & Scaling",
+   "slug": "the-one-page-business-plan",
+   "url": "/news/the-one-page-business-plan/"
+  },
+  {
+   "day": 310,
+   "date": "2027-07-08",
+   "title": "Revenue mix targets",
+   "category": "Business & Scaling",
+   "slug": "revenue-mix-targets",
+   "url": "/news/revenue-mix-targets/"
+  },
+  {
+   "day": 311,
+   "date": "2027-07-09",
+   "title": "Choosing a business structure",
+   "category": "Business & Scaling",
+   "slug": "choosing-a-business-structure",
+   "url": "/news/choosing-a-business-structure/"
+  },
+  {
+   "day": 312,
+   "date": "2027-07-10",
+   "title": "Separate accounts and bookkeeping",
+   "category": "Business & Scaling",
+   "slug": "separate-accounts-and-bookkeeping",
+   "url": "/news/separate-accounts-and-bookkeeping/"
+  },
+  {
+   "day": 313,
+   "date": "2027-07-11",
+   "title": "Reinvestment priorities",
+   "category": "Business & Scaling",
+   "slug": "reinvestment-priorities",
+   "url": "/news/reinvestment-priorities/"
+  },
+  {
+   "day": 314,
+   "date": "2027-07-12",
+   "title": "Pricing your time",
+   "category": "Business & Scaling",
+   "slug": "pricing-your-time",
+   "url": "/news/pricing-your-time/"
+  },
+  {
+   "day": 315,
+   "date": "2027-07-13",
+   "title": "Delegating moderation",
+   "category": "Business & Scaling",
+   "slug": "delegating-moderation",
+   "url": "/news/delegating-moderation/"
+  },
+  {
+   "day": 316,
+   "date": "2027-07-14",
+   "title": "Building a content team",
+   "category": "Business & Scaling",
+   "slug": "building-a-content-team",
+   "url": "/news/building-a-content-team/"
+  },
+  {
+   "day": 317,
+   "date": "2027-07-15",
+   "title": "Contracts and confidentiality",
+   "category": "Business & Scaling",
+   "slug": "contracts-and-confidentiality",
+   "url": "/news/contracts-and-confidentiality/"
+  },
+  {
+   "day": 318,
+   "date": "2027-07-16",
+   "title": "Studio vs solo: trade-offs",
+   "category": "Business & Scaling",
+   "slug": "studio-vs-solo-trade-offs",
+   "url": "/news/studio-vs-solo-trade-offs/"
+  },
+  {
+   "day": 319,
+   "date": "2027-07-17",
+   "title": "Agency contracts: what to check",
+   "category": "Business & Scaling",
+   "slug": "agency-contracts-what-to-check",
+   "url": "/news/agency-contracts-what-to-check/"
+  },
+  {
+   "day": 320,
+   "date": "2027-07-18",
+   "title": "Managing a team calendar",
+   "category": "Business & Scaling",
+   "slug": "managing-a-team-calendar",
+   "url": "/news/managing-a-team-calendar/"
+  },
+  {
+   "day": 321,
+   "date": "2027-07-19",
+   "title": "Quality control at scale",
+   "category": "Business & Scaling",
+   "slug": "quality-control-at-scale",
+   "url": "/news/quality-control-at-scale/"
+  },
+  {
+   "day": 322,
+   "date": "2027-07-20",
+   "title": "Scaling without burnout",
+   "category": "Business & Scaling",
+   "slug": "scaling-without-burnout",
+   "url": "/news/scaling-without-burnout/"
+  },
+  {
+   "day": 323,
+   "date": "2027-07-21",
+   "title": "International payouts and tax",
+   "category": "Business & Scaling",
+   "slug": "international-payouts-and-tax",
+   "url": "/news/international-payouts-and-tax/"
+  },
+  {
+   "day": 324,
+   "date": "2027-07-22",
+   "title": "Trademarking your stage name",
+   "category": "Business & Scaling",
+   "slug": "trademarking-your-stage-name",
+   "url": "/news/trademarking-your-stage-name/"
+  },
+  {
+   "day": 325,
+   "date": "2027-07-23",
+   "title": "Data and privacy at scale",
+   "category": "Business & Scaling",
+   "slug": "data-and-privacy-at-scale",
+   "url": "/news/data-and-privacy-at-scale/"
+  },
+  {
+   "day": 326,
+   "date": "2027-07-24",
+   "title": "Building an owned audience",
+   "category": "Business & Scaling",
+   "slug": "building-an-owned-audience",
+   "url": "/news/building-an-owned-audience/"
+  },
+  {
+   "day": 327,
+   "date": "2027-07-25",
+   "title": "Diversifying income within the rules",
+   "category": "Business & Scaling",
+   "slug": "diversifying-income-within-the-rules",
+   "url": "/news/diversifying-income-within-the-rules/"
+  },
+  {
+   "day": 328,
+   "date": "2027-07-26",
+   "title": "When to raise prices",
+   "category": "Business & Scaling",
+   "slug": "when-to-raise-prices",
+   "url": "/news/when-to-raise-prices/"
+  },
+  {
+   "day": 329,
+   "date": "2027-07-27",
+   "title": "The cost of growth",
+   "category": "Business & Scaling",
+   "slug": "the-cost-of-growth",
+   "url": "/news/the-cost-of-growth/"
+  },
+  {
+   "day": 330,
+   "date": "2027-07-28",
+   "title": "Systems that survive absence",
+   "category": "Business & Scaling",
+   "slug": "systems-that-survive-absence",
+   "url": "/news/systems-that-survive-absence/"
+  },
+  {
+   "day": 331,
+   "date": "2027-07-29",
+   "title": "Hiring for your bottleneck",
+   "category": "Business & Scaling",
+   "slug": "hiring-for-your-bottleneck",
+   "url": "/news/hiring-for-your-bottleneck/"
+  },
+  {
+   "day": 332,
+   "date": "2027-07-30",
+   "title": "Firing and ending partnerships",
+   "category": "Business & Scaling",
+   "slug": "firing-and-ending-partnerships",
+   "url": "/news/firing-and-ending-partnerships/"
+  },
+  {
+   "day": 333,
+   "date": "2027-07-31",
+   "title": "Annual planning",
+   "category": "Business & Scaling",
+   "slug": "annual-planning",
+   "url": "/news/annual-planning/"
+  },
+  {
+   "day": 334,
+   "date": "2027-08-01",
+   "title": "Risk management",
+   "category": "Business & Scaling",
+   "slug": "risk-management",
+   "url": "/news/risk-management/"
+  },
+  {
+   "day": 335,
+   "date": "2027-08-02",
+   "title": "Business review: the year",
+   "category": "Business & Scaling",
+   "slug": "business-review-the-year",
+   "url": "/news/business-review-the-year/"
+  },
+  {
+   "day": 336,
+   "date": "2027-08-03",
+   "title": "Next year's strategy",
+   "category": "Business & Scaling",
+   "slug": "next-year-s-strategy",
+   "url": "/news/next-year-s-strategy/"
+  },
+  {
+   "day": 337,
+   "date": "2027-08-04",
+   "title": "The year in camming: lessons",
+   "category": "Review & Planning",
+   "slug": "the-year-in-camming-lessons",
+   "url": "/news/the-year-in-camming-lessons/"
+  },
+  {
+   "day": 338,
+   "date": "2027-08-05",
+   "title": "Your best and worst streams",
+   "category": "Review & Planning",
+   "slug": "your-best-and-worst-streams",
+   "url": "/news/your-best-and-worst-streams/"
+  },
+  {
+   "day": 339,
+   "date": "2027-08-06",
+   "title": "What the data says about your year",
+   "category": "Review & Planning",
+   "slug": "what-the-data-says-about-your-year",
+   "url": "/news/what-the-data-says-about-your-year/"
+  },
+  {
+   "day": 340,
+   "date": "2027-08-07",
+   "title": "Rebuilding your profile for the new year",
+   "category": "Review & Planning",
+   "slug": "rebuilding-your-profile-for-the-new-year",
+   "url": "/news/rebuilding-your-profile-for-the-new-year/"
+  },
+  {
+   "day": 341,
+   "date": "2027-08-08",
+   "title": "Refreshing your brand",
+   "category": "Review & Planning",
+   "slug": "refreshing-your-brand",
+   "url": "/news/refreshing-your-brand/"
+  },
+  {
+   "day": 342,
+   "date": "2027-08-09",
+   "title": "Auditing your offer ladder",
+   "category": "Review & Planning",
+   "slug": "auditing-your-offer-ladder",
+   "url": "/news/auditing-your-offer-ladder/"
+  },
+  {
+   "day": 343,
+   "date": "2027-08-10",
+   "title": "Re-pricing for the new year",
+   "category": "Review & Planning",
+   "slug": "re-pricing-for-the-new-year",
+   "url": "/news/re-pricing-for-the-new-year/"
+  },
+  {
+   "day": 344,
+   "date": "2027-08-11",
+   "title": "Planning your content year",
+   "category": "Review & Planning",
+   "slug": "planning-your-content-year",
+   "url": "/news/planning-your-content-year/"
+  },
+  {
+   "day": 345,
+   "date": "2027-08-12",
+   "title": "Setting realistic KPIs",
+   "category": "Review & Planning",
+   "slug": "setting-realistic-kpis",
+   "url": "/news/setting-realistic-kpis/"
+  },
+  {
+   "day": 346,
+   "date": "2027-08-13",
+   "title": "A 12-month content calendar",
+   "category": "Review & Planning",
+   "slug": "a-12-month-content-calendar",
+   "url": "/news/a-12-month-content-calendar/"
+  },
+  {
+   "day": 347,
+   "date": "2027-08-14",
+   "title": "Health and boundaries for next year",
+   "category": "Review & Planning",
+   "slug": "health-and-boundaries-for-next-year",
+   "url": "/news/health-and-boundaries-for-next-year/"
+  },
+  {
+   "day": 348,
+   "date": "2027-08-15",
+   "title": "Financial planning for the year",
+   "category": "Review & Planning",
+   "slug": "financial-planning-for-the-year",
+   "url": "/news/financial-planning-for-the-year/"
+  },
+  {
+   "day": 349,
+   "date": "2027-08-16",
+   "title": "Tax season preparation",
+   "category": "Review & Planning",
+   "slug": "tax-season-preparation",
+   "url": "/news/tax-season-preparation/"
+  },
+  {
+   "day": 350,
+   "date": "2027-08-17",
+   "title": "Reviewing collaborations",
+   "category": "Review & Planning",
+   "slug": "reviewing-collaborations",
+   "url": "/news/reviewing-collaborations/"
+  },
+  {
+   "day": 351,
+   "date": "2027-08-18",
+   "title": "Upgrading one piece of gear",
+   "category": "Review & Planning",
+   "slug": "upgrading-one-piece-of-gear",
+   "url": "/news/upgrading-one-piece-of-gear/"
+  },
+  {
+   "day": 352,
+   "date": "2027-08-19",
+   "title": "Learning one new skill",
+   "category": "Review & Planning",
+   "slug": "learning-one-new-skill",
+   "url": "/news/learning-one-new-skill/"
+  },
+  {
+   "day": 353,
+   "date": "2027-08-20",
+   "title": "Building a referral habit",
+   "category": "Review & Planning",
+   "slug": "building-a-referral-habit",
+   "url": "/news/building-a-referral-habit/"
+  },
+  {
+   "day": 354,
+   "date": "2027-08-21",
+   "title": "Community gratitude",
+   "category": "Review & Planning",
+   "slug": "community-gratitude",
+   "url": "/news/community-gratitude/"
+  },
+  {
+   "day": 355,
+   "date": "2027-08-22",
+   "title": "Your 90-day plan",
+   "category": "Review & Planning",
+   "slug": "your-90-day-plan",
+   "url": "/news/your-90-day-plan/"
+  },
+  {
+   "day": 356,
+   "date": "2027-08-23",
+   "title": "Avoiding the January slump",
+   "category": "Review & Planning",
+   "slug": "avoiding-the-january-slump",
+   "url": "/news/avoiding-the-january-slump/"
+  },
+  {
+   "day": 357,
+   "date": "2027-08-24",
+   "title": "Setting up a weekly review",
+   "category": "Review & Planning",
+   "slug": "setting-up-a-weekly-review",
+   "url": "/news/setting-up-a-weekly-review/"
+  },
+  {
+   "day": 358,
+   "date": "2027-08-25",
+   "title": "The one metric to watch",
+   "category": "Review & Planning",
+   "slug": "the-one-metric-to-watch",
+   "url": "/news/the-one-metric-to-watch/"
+  },
+  {
+   "day": 359,
+   "date": "2027-08-26",
+   "title": "Delegation goals",
+   "category": "Review & Planning",
+   "slug": "delegation-goals",
+   "url": "/news/delegation-goals/"
+  },
+  {
+   "day": 360,
+   "date": "2027-08-27",
+   "title": "Risk checklist for the year",
+   "category": "Review & Planning",
+   "slug": "risk-checklist-for-the-year",
+   "url": "/news/risk-checklist-for-the-year/"
+  },
+  {
+   "day": 361,
+   "date": "2027-08-28",
+   "title": "A personal manifesto",
+   "category": "Review & Planning",
+   "slug": "a-personal-manifesto",
+   "url": "/news/a-personal-manifesto/"
+  },
+  {
+   "day": 362,
+   "date": "2027-08-29",
+   "title": "Letters to your future self",
+   "category": "Review & Planning",
+   "slug": "letters-to-your-future-self",
+   "url": "/news/letters-to-your-future-self/"
+  },
+  {
+   "day": 363,
+   "date": "2027-08-30",
+   "title": "Year-end checklist",
+   "category": "Review & Planning",
+   "slug": "year-end-checklist",
+   "url": "/news/year-end-checklist/"
+  },
+  {
+   "day": 364,
+   "date": "2027-08-31",
+   "title": "Starting the new year strong",
+   "category": "Review & Planning",
+   "slug": "starting-the-new-year-strong",
+   "url": "/news/starting-the-new-year-strong/"
+  },
+  {
+   "day": 365,
+   "date": "2027-09-01",
+   "title": "Your first week of the new year",
+   "category": "Review & Planning",
+   "slug": "your-first-week-of-the-new-year",
+   "url": "/news/your-first-week-of-the-new-year/"
+  }
+ ],
+ "roundups": [
+  {
+   "month": 1,
+   "theme": "Foundations & Quick Wins",
+   "date": "2026-10-02",
+   "url": "/roundups/foundations-and-quick-wins/"
+  },
+  {
+   "month": 2,
+   "theme": "SEO & Marketing",
+   "date": "2026-10-31",
+   "url": "/roundups/seo-and-marketing/"
+  },
+  {
+   "month": 3,
+   "theme": "Monetisation & Pricing",
+   "date": "2026-12-01",
+   "url": "/roundups/monetisation-and-pricing/"
+  },
+  {
+   "month": 4,
+   "theme": "Content & Social",
+   "date": "2027-01-01",
+   "url": "/roundups/content-and-social/"
+  },
+  {
+   "month": 5,
+   "theme": "Retention & Community",
+   "date": "2027-02-01",
+   "url": "/roundups/retention-and-community/"
+  },
+  {
+   "month": 6,
+   "theme": "Tech & Production",
+   "date": "2027-03-03",
+   "url": "/roundups/tech-and-production/"
+  },
+  {
+   "month": 7,
+   "theme": "Safety, Privacy & Legal",
+   "date": "2027-04-03",
+   "url": "/roundups/safety-privacy-and-legal/"
+  },
+  {
+   "month": 8,
+   "theme": "Industry Trends & Analysis",
+   "date": "2027-05-04",
+   "url": "/roundups/industry-trends-and-analysis/"
+  },
+  {
+   "month": 9,
+   "theme": "StripScore & Discovery Deep Dive",
+   "date": "2027-06-03",
+   "url": "/roundups/stripscore-and-discovery-deep-dive/"
+  },
+  {
+   "month": 10,
+   "theme": "Mindset, Health & Sustainability",
+   "date": "2027-07-04",
+   "url": "/roundups/mindset-health-and-sustainability/"
+  },
+  {
+   "month": 11,
+   "theme": "Scaling & Business",
+   "date": "2027-08-03",
+   "url": "/roundups/scaling-and-business/"
+  },
+  {
+   "month": 12,
+   "theme": "Year in Review & Planning",
+   "date": "2027-09-01",
+   "url": "/roundups/year-in-review-and-planning/"
+  }
+ ],
+ "categories": [
+  {
+   "name": "Tips & Tricks",
+   "slug": "tips-and-tricks",
+   "count": 31
+  },
+  {
+   "name": "SEO & Marketing",
+   "slug": "seo-and-marketing",
+   "count": 29
+  },
+  {
+   "name": "Monetisation",
+   "slug": "monetisation",
+   "count": 31
+  },
+  {
+   "name": "Content",
+   "slug": "content",
+   "count": 31
+  },
+  {
+   "name": "Retention",
+   "slug": "retention",
+   "count": 31
+  },
+  {
+   "name": "Tech",
+   "slug": "tech",
+   "count": 31
+  },
+  {
+   "name": "Safety",
+   "slug": "safety",
+   "count": 30
+  },
+  {
+   "name": "Industry",
+   "slug": "industry",
+   "count": 31
+  },
+  {
+   "name": "StripScore",
+   "slug": "stripscore",
+   "count": 30
+  },
+  {
+   "name": "Wellbeing",
+   "slug": "wellbeing",
+   "count": 15
+  },
+  {
+   "name": "Mindset & Health",
+   "slug": "mindset-and-health",
+   "count": 16
+  },
+  {
+   "name": "Business & Scaling",
+   "slug": "business-and-scaling",
+   "count": 30
+  },
+  {
+   "name": "Review & Planning",
+   "slug": "review-and-planning",
+   "count": 29
+  }
+ ]
+}

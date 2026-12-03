@@ -1,0 +1,105 @@
+---
+layout: default
+---
+<main id="main" class="page">
+  <div class="wrap search">
+    <header class="page__head">
+      <p class="eyebrow">Find things</p>
+      <h1 class="page__title">{{ page.title }}</h1>
+      <p class="page__lede">{{ page.subtitle }}</p>
+    </header>
+
+    <form
+      class="search__form"
+      role="search"
+      data-search-form
+      action="{{ '/search/' | relative_url }}"
+      method="get"
+    >
+      <label class="sr-only" for="search-q">Search Mandy's House</label>
+      <div class="search__field">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-search"></use>
+        </svg>
+        <input
+          id="search-q"
+          name="q"
+          type="search"
+          placeholder="Try “tip menu”, “StripScore”, “chargeback”…"
+          autocomplete="off"
+          data-search-input
+        >
+      </div>
+      <button class="btn btn--accent" type="submit">Search</button>
+    </form>
+
+    <div class="search__filters" role="group" aria-label="Filter by type" data-search-filters>
+      <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">
+        Everything
+      </button>
+      <button type="button" class="chip" data-filter="guide" aria-pressed="false">Guides</button>
+      <button type="button" class="chip" data-filter="post" aria-pressed="false">Journal</button>
+      <button type="button" class="chip" data-filter="roundup" aria-pressed="false">
+        Roundups
+      </button>
+    </div>
+
+    <p class="search__status" role="status" aria-live="polite" data-search-status></p>
+
+    <ul class="search__list" data-search-list>
+      {%- for lvl in site.data.levels %}
+        {%- assign gs = site.guides | where: 'level', lvl.key | sort: 'order' %}
+        {%- for g in gs %}
+          <li
+            data-type="guide"
+            data-level="{{ g.level }}"
+            data-search="{{ g.title | escape }} {{ g.description | escape }} {{ g.level }} {{ g.subtitle | escape }}"
+          >
+            <a href="{{ g.url | relative_url }}">
+              <span class="search__title">{{ g.title }}</span>
+              <span class="search__meta">
+                {{- g.level | capitalize }} guide · {{ g.reading_time }} min</span
+              >
+              <span class="search__desc">{{ g.description | truncatewords: 20 }}</span>
+            </a>
+          </li>
+        {%- endfor %}
+      {%- endfor %}
+      {%- assign safety = site.guides | where: 'track', 'safety' | sort: 'pathway' %}
+      {%- for g in safety %}
+        {%- assign path = site.data.safety.paths | where: 'key', g.pathway | first %}
+        <li
+          data-type="guide"
+          data-level="safety"
+          data-search="{{ g.title | escape }} {{ g.description | escape }} safety {{ path.name | escape }} {{ g.stage | escape }} {{ g.subtitle | escape }}"
+        >
+          <a href="{{ g.url | relative_url }}">
+            <span class="search__title">{{ g.title }}</span>
+            <span class="search__meta"> Safety · {{ path.name }} · {{ g.reading_time }} min</span>
+            <span class="search__desc">{{ g.description | truncatewords: 20 }}</span>
+          </a>
+        </li>
+      {%- endfor %}
+      {%- for post in site.posts %}
+        <li
+          data-type="{% if post.category == 'Roundup' %}roundup{% else %}post{% endif %}"
+          data-search="{{ post.title | escape }} {{ post.description | escape }} {{ post.category | escape }} {{ post.date | date: '%Y' }}"
+        >
+          <a href="{{ post.url | relative_url }}">
+            <span class="search__title">{{ post.title }}</span>
+            <span class="search__meta">
+              {{- post.category }} · {{ post.date | date: '%-d %b %Y' }} ·
+              {{ post.reading_time }} min</span
+            >
+            <span class="search__desc">{{ post.description | truncatewords: 20 }}</span>
+          </a>
+        </li>
+      {%- endfor %}
+    </ul>
+
+    <p class="search__empty" hidden data-search-empty>
+      Nothing matched. Try a shorter phrase, or browse
+      <a href="{{ '/news/categories/' | relative_url }}">by topic</a>.
+    </p>
+  </div>
+</main>
