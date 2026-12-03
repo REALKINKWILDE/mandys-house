@@ -32,16 +32,18 @@ def target_exists(url):
     if not path or path == "/":
         return True
     rel = path.lstrip("/")
-    fp = os.path.join(SITE, rel)
-    if os.path.isfile(fp) or os.path.isfile(os.path.join(fp, "index.html")):
+
+    def exists(rel_path):
+        fp = os.path.join(SITE, rel_path)
+        return os.path.isfile(fp) or os.path.isfile(os.path.join(fp, "index.html"))
+
+    if exists(rel):
         return True
     # Project sites are built with a /repo prefix that doesn't exist locally,
     # so retry without the leading segment before calling it broken.
     first, _, rest = rel.partition("/")
-    if rest and not os.path.isdir(os.path.join(SITE, first)):
-        alt = os.path.join(SITE, rest)
-        if os.path.isfile(alt) or os.path.isfile(os.path.join(alt, "index.html")):
-            return True
+    if not os.path.isdir(os.path.join(SITE, first)):
+        return exists(rest)
     return False
 
 
