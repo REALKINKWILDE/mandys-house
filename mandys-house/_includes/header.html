@@ -264,7 +264,7 @@
         Support
       </a>
 
-      <details class="drawer">
+      <details class="drawer" data-drawer>
         <summary class="icon-btn drawer__toggle" aria-label="Open menu">
           <svg class="icon drawer__icon-open" aria-hidden="true">
             <use href="#i-menu"></use>
@@ -273,52 +273,95 @@
             <use href="#i-close"></use>
           </svg>
         </summary>
-        <div class="drawer__panel">
+
+        <div class="drawer__panel" data-drawer-panel>
+          <div class="drawer__head" aria-hidden="true">
+            <svg class="drawer__mark" viewBox="0 0 40 40" focusable="false">
+              <path d="M3.5 19 20 5.5 36.5 19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M7.5 17.5V34h25V17.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M15 34V24.5h10V34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <p class="drawer__title">
+              {{ site.title }}
+              <span>{{ site.tagline }}</span>
+            </p>
+          </div>
+
           <nav aria-label="Mobile">
-            <p class="drawer__group">Guides</p>
-            <ul class="drawer__list">
-              {%- for lvl in site.data.levels %}
+            <details class="mn-group" open>
+              <summary class="mn-group__toggle">
+                <span>Guides</span>
+                <svg class="icon icon--xs mn-group__caret" aria-hidden="true">
+                  <use href="#i-chevron"></use>
+                </svg>
+              </summary>
+              <ul class="mn-list">
+                {%- for lvl in site.data.levels %}
+                  <li>
+                    <a href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}">
+                      {{- lvl.name }}
+                      <span>{{ lvl.count_note | split: ' ' | first }}</span></a
+                    >
+                  </li>
+                {%- endfor %}
+                <li><a href="{{ '/guides/staying-safe/' | relative_url }}">Staying safe</a></li>
+                <li><a href="{{ '/guides/' | relative_url }}">All guides</a></li>
+              </ul>
+            </details>
+
+            <details class="mn-group">
+              <summary class="mn-group__toggle">
+                <span>Journal</span>
+                <svg class="icon icon--xs mn-group__caret" aria-hidden="true">
+                  <use href="#i-chevron"></use>
+                </svg>
+              </summary>
+              <ul class="mn-list">
+                <li><a href="{{ '/news/' | relative_url }}">Latest articles</a></li>
+                <li><a href="{{ '/news/categories/' | relative_url }}">By topic</a></li>
+                <li><a href="{{ '/roundups/' | relative_url }}">Monthly roundups</a></li>
+                <li><a href="{{ '/news/archive/' | relative_url }}">Full archive</a></li>
+              </ul>
+            </details>
+
+            <details class="mn-group">
+              <summary class="mn-group__toggle">
+                <span>Resources</span>
+                <svg class="icon icon--xs mn-group__caret" aria-hidden="true">
+                  <use href="#i-chevron"></use>
+                </svg>
+              </summary>
+              <ul class="mn-list">
+                <li><a href="{{ '/resources/glossary/' | relative_url }}">Glossary</a></li>
                 <li>
-                  <a href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}">
-                    {{- lvl.name }}
-                    <span>{{ lvl.count_note | split: ' ' | first }}</span></a
-                  >
+                  <a href="{{ '/resources/first-week/' | relative_url }}">First-week checklist</a>
                 </li>
-              {%- endfor %}
-              <li><a href="{{ '/guides/staying-safe/' | relative_url }}">Staying safe</a></li>
-              <li><a href="{{ '/guides/' | relative_url }}">All guides</a></li>
-            </ul>
+                <li><a href="{{ '/resources/faq/' | relative_url }}">FAQ</a></li>
+                <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
+              </ul>
+            </details>
 
-            <p class="drawer__group">Journal</p>
-            <ul class="drawer__list">
-              <li><a href="{{ '/news/' | relative_url }}">Latest articles</a></li>
-              <li><a href="{{ '/news/categories/' | relative_url }}">By topic</a></li>
-              <li><a href="{{ '/roundups/' | relative_url }}">Monthly roundups</a></li>
-              <li><a href="{{ '/news/archive/' | relative_url }}">Full archive</a></li>
-            </ul>
+            <details class="mn-group">
+              <summary class="mn-group__toggle">
+                <span>Elsewhere</span>
+                <svg class="icon icon--xs mn-group__caret" aria-hidden="true">
+                  <use href="#i-chevron"></use>
+                </svg>
+              </summary>
+              <ul class="mn-list">
+                <li><a href="{{ '/guidebook/' | relative_url }}">The guidebook</a></li>
+                <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+                <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+                <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+              </ul>
+            </details>
+          </nav>
 
-            <p class="drawer__group">Resources</p>
-            <ul class="drawer__list">
-              <li><a href="{{ '/resources/glossary/' | relative_url }}">Glossary</a></li>
-              <li>
-                <a href="{{ '/resources/first-week/' | relative_url }}">First-week checklist</a>
-              </li>
-              <li><a href="{{ '/resources/faq/' | relative_url }}">FAQ</a></li>
-              <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
-            </ul>
-
-            <p class="drawer__group">Elsewhere</p>
-            <ul class="drawer__list">
-              <li><a href="{{ '/guidebook/' | relative_url }}">The guidebook</a></li>
-              <li><a href="{{ '/about/' | relative_url }}">About</a></li>
-              <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
-              <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
-            </ul>
-
+          <div class="drawer__foot">
             <a class="btn btn--accent btn--block" href="{{ '/support/' | relative_url }}"
               >Support the site</a
             >
-          </nav>
+          </div>
         </div>
       </details>
     </div>

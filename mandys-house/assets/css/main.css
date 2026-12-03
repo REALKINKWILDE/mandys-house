@@ -938,6 +938,10 @@
     align-items: center;
     gap: 0.35rem;
     flex: none;
+
+    /* pin the controls to the trailing edge; without this they sit right
+       after the wordmark and leave a stray gap on wide phones and tablets */
+    margin-inline-start: auto;
   }
 
   .icon-btn {
@@ -1021,54 +1025,134 @@
     display: block;
   }
 
-  .drawer[open] .drawer__toggle {
+  /* Open: the panel fills the viewport and the same summary floats over it
+     as the close control, so dismissing it never depends on JavaScript. */
+  .drawer[open] > .drawer__toggle {
+    position: fixed;
+    inset-block-start: max(0.75rem, env(safe-area-inset-top));
+    inset-inline-end: clamp(1rem, 5vw, 2rem);
+    z-index: 130;
     background: var(--surface-2);
+    border: var(--border-w) solid var(--line-strong);
   }
 
   .drawer__panel {
     position: fixed;
-    inset: var(--header-h) 0 0;
+    inset: 0;
+    z-index: 120;
+    display: flex;
+    flex-direction: column;
     background: var(--bg);
-    border-top: var(--border-w) solid var(--line);
-    padding: var(--space-m) clamp(1rem, 5vw, 2rem) var(--space-2xl);
+    padding: max(0.9rem, env(safe-area-inset-top)) clamp(1rem, 5vw, 2rem)
+      max(1.5rem, env(safe-area-inset-bottom));
     overflow-y: auto;
     overscroll-behavior: contain;
   }
 
-  .drawer__group {
-    font-size: var(--step--2);
-    font-weight: 700;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-    margin-top: var(--space-m);
-    margin-bottom: var(--space-2xs);
-  }
-
-  .drawer__list {
-    list-style: none;
-    padding: 0;
-    display: grid;
-  }
-
-  .drawer__list a {
+  .drawer__head {
     display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: var(--space-s);
-    padding: 0.75rem 0;
-    font-size: 1.05rem;
-    text-decoration: none;
+    align-items: center;
+    gap: 0.7rem;
+    padding-block: 0.3rem 1.1rem;
+
+    /* clear the floating close control */
+    padding-inline-end: 3.75rem;
     border-bottom: var(--border-w) solid var(--line);
   }
 
-  .drawer__list a span {
+  .drawer__mark {
+    flex: none;
+    width: 2rem;
+    height: 2rem;
+    color: var(--accent);
+  }
+
+  .drawer__title {
+    display: grid;
+    min-width: 0;
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+  }
+
+  .drawer__title span {
+    font-family: var(--font-body);
+    font-size: var(--step--2);
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  /* accordion groups inside the panel */
+  .mn-group {
+    border-bottom: var(--border-w) solid var(--line);
+  }
+
+  .mn-group__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-s);
+    min-height: 60px;
+    padding-block: 0.9rem;
+    list-style: none;
+    cursor: pointer;
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    letter-spacing: -0.01em;
+  }
+
+  .mn-group__toggle::-webkit-details-marker {
+    display: none;
+  }
+
+  .mn-group__caret {
+    flex: none;
+    color: var(--ink-3);
+    transition: rotate 0.18s ease;
+  }
+
+  .mn-group[open] .mn-group__caret {
+    rotate: 180deg;
+  }
+
+  .mn-list {
+    display: grid;
+    margin: 0;
+    padding: 0 0 0.9rem;
+    list-style: none;
+  }
+
+  .mn-list a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-s);
+    min-height: 44px;
+    padding-block: 0.55rem;
+    font-size: 1.05rem;
+    text-decoration: none;
+  }
+
+  .mn-list a span {
     font-size: var(--step--1);
     color: var(--ink-3);
   }
 
-  .drawer__panel .btn {
-    margin-top: var(--space-l);
+  .drawer__foot {
+    margin-top: auto;
+    padding-top: var(--space-l);
+  }
+
+  .drawer__foot .btn {
+    width: 100%;
+  }
+
+  /* the panel covers the page, so the page behind must not scroll */
+  html.drawer-open {
+    overflow: hidden;
   }
 
   @media (max-width: 62rem) {
@@ -3876,16 +3960,19 @@
    ══════════════════════════════════════════════════════════════════════════ */
 @layer components {
   .site-header {
-    translate: 0 0;
+    /* `top`, not `translate`: a transform on the header would become the
+       containing block for the fixed-position mobile panel and squash it to
+       the header's height. Sticky offsetting keeps fixed children viewport-bound. */
+    top: 0;
     transition:
-      translate 0.32s cubic-bezier(0.32, 0.72, 0, 1),
+      top 0.32s cubic-bezier(0.32, 0.72, 0, 1),
       box-shadow 0.3s ease,
       background-color 0.3s ease;
   }
 
   /* Set by the enhancement script when the page is scrolling down. */
   .site-header.is-hidden {
-    translate: 0 -100%;
+    top: calc(-1 * var(--header-h));
   }
 
   /* An open mega menu must never be carried off-screen. */
@@ -3896,7 +3983,7 @@
 
   /* Keyboard users always get the header back. */
   .site-header:focus-within {
-    translate: 0 0;
+    top: 0;
   }
 
   @supports (animation-timeline: scroll()) {
@@ -3925,7 +4012,7 @@
     }
 
     .site-header.is-hidden {
-      translate: 0 0;
+      top: 0;
     }
   }
 }

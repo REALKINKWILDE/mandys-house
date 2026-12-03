@@ -38,15 +38,42 @@
     });
   } catch (e) {}
 
-  /* ── 2. Mobile drawer ──────────────────────────────────── */
-  doc.querySelectorAll(".drawer").forEach(function (drawer) {
+  /* ── 2. Mobile drawer: full-screen panel + accordions ────
+     The panel, the expanders and the close control are all native
+     <details>/<summary>, so the menu works with JavaScript off. This
+     adds what markup can't: scroll lock, inert background, focus trap
+     and Escape. */
+  doc.querySelectorAll("[data-drawer]").forEach(function (drawer) {
     var summary = drawer.querySelector("summary");
-    if (!summary) return;
+    var panel = drawer.querySelector("[data-drawer-panel]");
+    if (!summary || !panel) return;
+
+    var behind = [doc.querySelector("main"), doc.querySelector(".site-footer")].filter(Boolean);
+    var desktop = window.matchMedia("(min-width: 62.0625rem)");
+
+    function focusables() {
+      var inner = Array.prototype.slice.call(
+        panel.querySelectorAll('a[href], button, summary, [tabindex]:not([tabindex="-1"])')
+      );
+      return [summary].concat(inner).filter(function (el) {
+        return el.offsetParent !== null;
+      });
+    }
 
     function sync() {
-      doc.body.style.overflow = drawer.open ? "hidden" : "";
-      summary.setAttribute("aria-label", drawer.open ? "Close menu" : "Open menu");
+      var open = drawer.open;
+      doc.documentElement.classList.toggle("drawer-open", open);
+      summary.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      behind.forEach(function (el) {
+        if (open) el.setAttribute("inert", "");
+        else el.removeAttribute("inert");
+      });
+      if (open) {
+        var first = focusables()[1];
+        if (first) first.focus({ preventScroll: true });
+      }
     }
+
     drawer.addEventListener("toggle", sync);
     sync();
 
@@ -57,25 +84,41 @@
       });
     });
 
-    // Click outside the panel closes it.
-    drawer.addEventListener("click", function (event) {
+    doc.addEventListener("keydown", function (event) {
       if (!drawer.open) return;
-      var panel = drawer.querySelector(".drawer__panel");
-      if (
-        panel &&
-        !panel.contains(event.target) &&
-        event.target !== summary &&
-        !summary.contains(event.target)
-      ) {
+
+      if (event.key === "Escape") {
         drawer.open = false;
+        summary.focus();
+        return;
+      }
+
+      if (event.key !== "Tab") return;
+
+      var list = focusables();
+      if (!list.length) return;
+      var first = list[0];
+      var last = list[list.length - 1];
+      var active = doc.activeElement;
+
+      if (!panel.contains(active) && active !== summary) {
+        event.preventDefault();
+        first.focus();
+        return;
+      }
+
+      if (event.shiftKey && active === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && active === last) {
+        event.preventDefault();
+        first.focus();
       }
     });
 
-    doc.addEventListener("keydown", function (event) {
-      if (event.key === "Escape" && drawer.open) {
-        drawer.open = false;
-        summary.focus();
-      }
+    // Leaving the mobile layout closes it rather than stranding a panel.
+    desktop.addEventListener("change", function (event) {
+      if (event.matches && drawer.open) drawer.open = false;
     });
   });
 
