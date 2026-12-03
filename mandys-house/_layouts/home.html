@@ -150,20 +150,20 @@ body_class: "home"
     </div>
   </section>
 
-  {%- comment -%} ── LOOKBOOK RAIL ─────────────────────────────────────── {%- endcomment -%}
+  {%- comment -%} ── GUIDEBOOK RAIL ─────────────────────────────────────── {%- endcomment -%}
   <section class="section" aria-labelledby="fresh-title">
     <div class="wrap">
       <div class="ed-head ed-head--row">
         <div>
-          <p class="eyebrow">The lookbook</p>
+          <p class="eyebrow">The guidebook</p>
           <h2 class="ed-head__title" id="fresh-title">Fresh off the <em>press</em></h2>
           <p class="ed-head__lede">
             One new piece a day, laid out like a magazine. Swipe or scroll sideways — the whole set
             is here.
           </p>
         </div>
-        <a class="link-arrow" href="{{ '/lookbook/' | relative_url }}">
-          Browse the lookbook
+        <a class="link-arrow" href="{{ '/guidebook/' | relative_url }}">
+          Browse the guidebook
           <svg class="icon icon--xs" aria-hidden="true">
             <use href="#i-arrow"></use>
           </svg>
@@ -175,8 +175,8 @@ body_class: "home"
       -%}
       {%- assign mcount = motifs.size -%}
       {%- assign fresh = site.posts | where_exp: 'p', "p.category != 'Roundup'" | slice: 0, 8 -%}
-      <div class="lookbook">
-        <ul class="lookbook__rail" tabindex="0" aria-label="The eight newest articles">
+      <div class="guidebook">
+        <ul class="guidebook__rail" tabindex="0" aria-label="The eight newest articles">
           {%- for post in fresh %}
             {%- assign mi = forloop.index0 | modulo: mcount -%}
             {%- assign mi_motif = motifs[mi] -%}
@@ -340,7 +340,7 @@ body_class: "home"
     </div>
   </section>
 
-  {%- comment -%} ── BAND + LOOKBOOK PROMO ────────────────────────────── {%- endcomment -%}
+  {%- comment -%} ── BAND + GUIDEBOOK PROMO ────────────────────────────── {%- endcomment -%}
   <div class="band">
     <div class="wrap band__inner">
       <span>Stripchat only</span>
@@ -364,8 +364,8 @@ body_class: "home"
         <div class="promo__body">
           <p class="eyebrow">Every room in the house</p>
           <h2 class="promo__title" id="promo-title">
-            <a href="{{ '/lookbook/' | relative_url }}"
-              >The lookbook: all {{ site.guides.size }} guides, at a glance</a
+            <a href="{{ '/guidebook/' | relative_url }}"
+              >The guidebook: all {{ site.guides.size }} guides, at a glance</a
             >
           </h2>
           <p>
@@ -373,8 +373,8 @@ body_class: "home"
             monthly roundup, numbered and dated.
           </p>
           <p>
-            <a class="btn btn--ghost btn--sm" href="{{ '/lookbook/' | relative_url }}"
-              >Open the lookbook</a
+            <a class="btn btn--ghost btn--sm" href="{{ '/guidebook/' | relative_url }}"
+              >Open the guidebook</a
             >
           </p>
         </div>

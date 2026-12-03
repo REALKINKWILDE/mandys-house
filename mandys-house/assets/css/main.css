@@ -5070,7 +5070,7 @@
 
 /* ══════════════════════════════════════════════════════════════════════════
    THE HOUSE ZINE — editorial layer
-   A magazine skin: cover, plates, lookbook rail, stickers, quote walls.
+   A magazine skin: cover, plates, guidebook rail, stickers, quote walls.
    All decorative, all CSS-first. Every module reads as plain text without
    CSS, and nothing here needs JavaScript.
    ══════════════════════════════════════════════════════════════════════════ */
@@ -5507,13 +5507,13 @@
     text-underline-offset: 0.18em;
   }
 
-  /* ── lookbook rail (scroll-snap gallery) ────────────────────────────── */
-  .lookbook {
+  /* ── guidebook rail (scroll-snap gallery) ────────────────────────────── */
+  .guidebook {
     display: grid;
     gap: var(--space-s);
   }
 
-  .lookbook__rail {
+  .guidebook__rail {
     display: grid;
     grid-auto-flow: column;
     grid-auto-columns: min(78vw, 19rem);
@@ -5529,12 +5529,12 @@
     overscroll-behavior-inline: contain;
   }
 
-  .lookbook__rail > li {
+  .guidebook__rail > li {
     min-width: 0;
     scroll-snap-align: start;
   }
 
-  .lookbook__rail:focus-visible {
+  .guidebook__rail:focus-visible {
     outline: 3px solid var(--focus);
     outline-offset: 4px;
   }

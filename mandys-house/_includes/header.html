@@ -215,11 +215,11 @@
         <li class="nav__item">
           <a
             class="nav__link"
-            href="{{ '/lookbook/' | relative_url }}"
-            {% if page.url == '/lookbook/' %}
+            href="{{ '/guidebook/' | relative_url }}"
+            {% if page.url == '/guidebook/' %}
               aria-current="page"
             {% endif %}
-            >Lookbook</a
+            >Guidebook</a
           >
         </li>
 
@@ -309,7 +309,7 @@
 
             <p class="drawer__group">Elsewhere</p>
             <ul class="drawer__list">
-              <li><a href="{{ '/lookbook/' | relative_url }}">The lookbook</a></li>
+              <li><a href="{{ '/guidebook/' | relative_url }}">The guidebook</a></li>
               <li><a href="{{ '/about/' | relative_url }}">About</a></li>
               <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
               <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>

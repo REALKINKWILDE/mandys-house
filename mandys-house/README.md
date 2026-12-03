@@ -157,7 +157,7 @@ Permalinks are `/guides/staying-safe/<pathway>/<slug>/`. The hub is
 `/guides/staying-safe/` (`layout: safety-hub`), each branch has a page at
 `/guides/staying-safe/<pathway>/` (`layout: safety-pathway`), and the two pathways are
 defined in `_data/safety.yml`. Add a guide file and it appears in the hub, the pathway
-page, the sidebar, prev/next, search and the lookbook.
+page, the sidebar, prev/next, search and the guidebook.
 
 ### Journal articles — `_posts/YYYY-MM-DD-slug.md`
 
@@ -222,9 +222,9 @@ without JavaScript, and all are covered by the forced-colours block:
 
 | Class | Used for |
 | --- | --- |
-| `.cover` | The magazine-cover opening on `/lookbook/` — copy on the left, art plate on the right |
+| `.cover` | The magazine-cover opening on `/guidebook/` — copy on the left, art plate on the right |
 | `.plates` / `.plate` | Editorial gallery cards; `.plate--wide` spans two columns |
-| `.lookbook__rail` | Horizontal scroll-snap gallery (a focusable list, so it is keyboard scrollable) |
+| `.guidebook__rail` | Horizontal scroll-snap gallery (a focusable list, so it is keyboard scrollable) |
 | `.sticker` | Rotated zine badges |
 | `.quote-wall` | Oversized pull quote with a Didone quote mark |
 | `.rooms` | Numbered contents/directory list |
@@ -256,7 +256,7 @@ motif and gradient are already `aria-hidden`.
 Motifs are 48×48 stroke-only symbols in `_includes/motifs.html`, named `m-<thing>`. They
 inherit `currentColor` through the `.motif` class, so a plate can colour them without extra
 CSS. A new motif only needs the symbol plus a name in the rotation list at the top of
-`_layouts/lookbook.html`.
+`_layouts/guidebook.html`.
 
 ### JavaScript (`assets/js/main.js`)
 

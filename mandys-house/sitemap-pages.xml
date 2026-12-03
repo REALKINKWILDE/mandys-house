@@ -6,7 +6,7 @@ sitemap: false
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {%- comment -%}
-  Standalone pages: home, about, contact, support, resources, legal, lookbook.
+  Standalone pages: home, about, contact, support, resources, legal, guidebook.
   Excluded: anything with `sitemap: false` or `noindex`, and every non-HTML output
   (feeds, this file, robots.txt, the manifest). Guides and journal have their own maps.
 {%- endcomment -%}
