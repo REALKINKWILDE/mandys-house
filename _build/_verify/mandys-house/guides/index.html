@@ -1,0 +1,158 @@
+---
+layout: default
+title: "Guides"
+description: "Starter, intermediate and advanced guides for Stripchat models — setup, pricing, StripScore, safety and scaling."
+permalink: /guides/
+---
+{%- assign all_guides = site.guides | where_exp: 'g', "g.track != 'safety'" %}
+{%- assign safety = site.guides | where: 'track', 'safety' %}
+
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="level-head">
+      <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="{{ '/' | relative_url }}">Home</a></li>
+          <li>Guides</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">The curriculum</p>
+      <h1 class="level-head__title">Guides</h1>
+      <p class="level-head__lede">
+        Thirty-one guides, written for one platform, plus a separate safety track. Start at the
+        beginning if you have never broadcast; skip to whichever level describes where you actually
+        are. Every guide is standalone, but they're sequenced so nothing assumes a jump.
+      </p>
+    </header>
+
+    <ul class="cover-stats" role="list">
+      <li>
+        <strong>{{ all_guides.size }}</strong><span>guides</span>
+      </li>
+      <li>
+        <strong>{{ site.data.levels.size }}</strong><span>levels</span>
+      </li>
+      <li><strong>1</strong><span>platform</span></li>
+    </ul>
+
+    <div class="paths">
+      {%- for l in site.data.levels %}
+        {%- assign items = site.guides | where: 'level', l.key | sort: 'order' %}
+        <article class="path path--{{ l.key }}">
+          <div class="path__top">
+            <span class="path__kicker">{{ l.kicker }}</span>
+            <span class="path__count">{{ items.size }} guides</span>
+          </div>
+          <h2 class="path__title">
+            <a href="{{ '/guides/' | append: l.key | append: '/' | relative_url }}">{{ l.name }}</a>
+          </h2>
+          <p class="path__body">{{ l.blurb }}</p>
+          <ul class="path__list">
+            {%- for g in items limit: 4 %}
+              <li>
+                <a href="{{ g.url | relative_url }}">{{ forloop.index }}. {{ g.title }}</a>
+              </li>
+            {%- endfor %}
+          </ul>
+          <a
+            class="path__cta"
+            href="{{ '/guides/' | append: l.key | append: '/' | relative_url }}"
+          >
+            All {{ items.size }}
+            {{ l.name | downcase }} guides
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </a>
+        </article>
+      {%- endfor %}
+    </div>
+
+    <section class="section" aria-labelledby="all-title">
+      <header class="section__head section__head--row">
+        <div>
+          <p class="eyebrow">Everything</p>
+          <h2 class="section__title" id="all-title">All {{ all_guides.size }} guides</h2>
+        </div>
+      </header>
+
+      <div class="guide-columns">
+        {%- for l in site.data.levels %}
+          {%- assign items = site.guides | where: 'level', l.key | sort: 'order' %}
+          <div class="guide-column">
+            <h3 class="guide-column__title">
+              <a href="{{ '/guides/' | append: l.key | append: '/' | relative_url }}">
+                {{- l.name -}}
+              </a>
+              <span>{{ items.size }}</span>
+            </h3>
+            <ol class="guide-column__list">
+              {%- for g in items %}
+                <li>
+                  <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                </li>
+              {%- endfor %}
+            </ol>
+          </div>
+        {%- endfor %}
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="safety-title">
+      <header class="section__head">
+        <p class="eyebrow">Parallel track</p>
+        <h2 class="section__title" id="safety-title">Staying safe</h2>
+        <p class="section__lede">
+          {{ safety.size }} guides that run alongside the curriculum: two pathways, three stages
+          each. The levels teach you the platform; these teach you how to keep the rest of your life
+          out of it.
+        </p>
+      </header>
+
+      <div class="paths">
+        {%- for p in site.data.safety.paths %}
+          {%- assign items = safety | where: 'pathway', p.key | sort: 'order' %}
+          <article class="path path--{{ p.key }}">
+            <div class="path__top">
+              <span class="path__kicker">{{ p.kicker }}</span>
+              <span class="path__count">{{ items.size }} guides</span>
+            </div>
+            <h3 class="path__title">
+              <a href="{{ '/guides/staying-safe/' | append: p.key | append: '/' | relative_url }}">
+                {{- p.name -}}
+              </a>
+            </h3>
+            <p class="path__body">{{ p.blurb }}</p>
+            <ul class="path__list">
+              {%- for g in items %}
+                <li>
+                  <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                </li>
+              {%- endfor %}
+            </ul>
+            <a
+              class="path__cta"
+              href="{{ '/guides/staying-safe/' | append: p.key | append: '/' | relative_url }}"
+            >
+              Open the {{ p.name | downcase }} pathway
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </a>
+          </article>
+        {%- endfor %}
+      </div>
+    </section>
+
+    <aside class="callout">
+      <strong>Not sure where you fit?</strong>
+      If you have never broadcast, start at
+      <a href="{{ '/guides/starter/how-stripchat-works/' | relative_url }}">guide 1</a>. If you've
+      streamed for a month or more, the
+      <a href="{{ '/guides/intermediate/persona-brand-positioning/' | relative_url }}"
+        >intermediate series</a
+      >
+      will save you the guesswork.
+    </aside>
+  </div>
+</main>

@@ -1,0 +1,71 @@
+---
+layout: default
+title: "Monthly roundups"
+description: "One roundup a month: the six articles worth your time, plus the full index of everything published that month."
+permalink: /roundups/
+---
+{%- assign roundups = site.posts | where: 'category', 'Roundup' | sort: 'month' %}
+
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="level-head">
+      <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="{{ '/' | relative_url }}">Home</a></li>
+          <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
+          <li>Roundups</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">Monthly</p>
+      <h1 class="level-head__title">Roundups</h1>
+      <p class="level-head__lede">
+        Twelve articles a week is a lot to keep up with. At the end of each month I pull out the
+        handful that actually changed how I work, plus a full index so you can find anything you
+        skipped.
+      </p>
+      <p class="category__meta">
+        <span>{{ roundups.size }} published</span>
+        <span aria-hidden="true">·</span>
+        <span>A new one on the first of each month</span>
+      </p>
+    </header>
+
+    <ul class="cover-stats" role="list">
+      <li>
+        <strong>{{ roundups.size }}</strong><span>published</span>
+      </li>
+      <li><strong>12</strong><span>months planned</span></li>
+      <li><strong>365</strong><span>articles covered</span></li>
+    </ul>
+
+    <ol class="month-grid" role="list">
+      {%- for r in roundups %}
+        <li>
+          <article class="month-card" data-month="{{ r.month }}">
+            <a class="month-card__link" href="{{ r.url | relative_url }}">
+              <span class="month-card__num">Month {{ r.month }}</span>
+              <h2 class="month-card__theme">{{ r.theme }}</h2>
+              <p class="month-card__sub">
+                Month {{ r.month }} in review — {{ r.article_count }} articles distilled to the ones
+                that matter
+              </p>
+              <span class="month-card__meta">
+                <time datetime="{{ r.date | date_to_xmlschema }}">
+                  {{- r.date | date: '%B %Y' -}}
+                </time>
+                <span aria-hidden="true">·</span>
+                <span>{{ r.article_count }} articles</span>
+              </span>
+            </a>
+          </article>
+        </li>
+      {%- endfor %}
+    </ol>
+
+    <aside class="callout mt-xl">
+      <strong>Prefer everything as it lands?</strong>
+      The <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a> carries each article the day it's
+      published — roundups included.
+    </aside>
+  </div>
+</main>

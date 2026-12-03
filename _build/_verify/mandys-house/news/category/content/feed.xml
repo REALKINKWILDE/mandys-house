@@ -1,0 +1,9 @@
+---
+layout: feed
+title: "Content"
+category: "Content"
+category_slug: content
+subtitle: "Photos, video, promo clips and what to post where."
+permalink: /news/category/content/feed.xml
+sitemap: false
+---

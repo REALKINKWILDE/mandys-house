@@ -1,0 +1,27 @@
+---
+layout: null
+permalink: /sitemap.xml
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- comment -%}
+  Split maps by content type, which is what Google asks for once a site has
+  several kinds of page. The image map is only linked once there is at least
+  one entry in _data/images.yml — an empty image sitemap is a crawl error.
+{%- endcomment -%}
+  <sitemap>
+    <loc>{{ '/sitemap-pages.xml' | absolute_url }}</loc>
+  </sitemap>
+  <sitemap>
+    <loc>{{ '/sitemap-guides.xml' | absolute_url }}</loc>
+  </sitemap>
+  <sitemap>
+    <loc>{{ '/sitemap-journal.xml' | absolute_url }}</loc>
+  </sitemap>
+{%- if site.data.images.size > 0 %}
+  <sitemap>
+    <loc>{{ '/sitemap-images.xml' | absolute_url }}</loc>
+  </sitemap>
+{%- endif %}
+</sitemapindex>

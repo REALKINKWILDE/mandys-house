@@ -1,0 +1,187 @@
+---
+layout: page
+title: "Glossary"
+subtitle: "Every term on this site, in plain English."
+description: "Stripchat terminology explained: tokens, StripScore, StripPoints, private shows, Fan Club, chargebacks and more."
+permalink: /resources/glossary/
+eyebrow: "Reference"
+---
+Platform vocabulary is half the barrier when you're new. This is the working definition I
+use throughout the guides. Where something is platform-specific and changeable, I say so —
+Stripchat's own help centre is always the final word.
+
+## Money and scoring
+
+<dl class="glossary">
+  <dt>Token</dt>
+  <dd>The virtual currency viewers spend. Stripchat states that <strong>1 token = $0.05 to
+  the model</strong>. Every price you set is really a token price, so convert before you
+  decide whether a number sounds worth it.</dd>
+
+  <dt>StripScore</dt>
+  <dd>Your ongoing ranking score. Stripchat describes it as depending on several factors
+  and says a higher score improves your chances of better placement. Its article gives
+  revenue a rough 50–80% share, with profile and broadcast quality making up the rest.
+  Treat that as the platform's description, not a formula or a promise.</dd>
+
+  <dt>StripPoints</dt>
+  <dd>A separate leaderboard currency tied to contests and standings over time. It is
+  <em>not</em> your StripScore and it doesn't directly buy placement.</dd>
+
+  <dt>Revenue per hour</dt>
+  <dd>Exactly what it sounds like: tokens earned divided by hours broadcast. Because it's
+  the dominant StripScore input, a shorter, better hour usually beats a long, empty one.</dd>
+
+  <dt>Payout threshold</dt>
+  <dd>The minimum balance you must reach before you can withdraw. Thresholds and schedules
+  vary by method and region — check your earnings page rather than trusting a forum post.</dd>
+
+  <dt>Chargeback</dt>
+  <dd>When a viewer's bank reverses a payment. Stripchat says models are fully protected
+  from chargebacks, but it reserves the right to deduct tokens in cases of fraud or an
+  unresolved complaint about a show that was promised and not delivered. Clear menu terms,
+  honest descriptions and consistent behaviour are your defence.</dd>
+
+  <dt>Offline tips</dt>
+  <dd>Tips that arrive while you're not broadcasting. They're real income and they don't
+  cost you any stream hours.</dd>
+
+  <dt>Referral</dt>
+  <dd>A programme where you earn 20% when a referred fan buys tokens, plus a one-time
+  reward when a referred non-studio model earns at least $200 and gets a payout (you must
+  also be a non-studio model). Referral links may not be posted in your room chat or on
+  your profile.</dd>
+</dl>
+
+## Shows and offers
+
+<dl class="glossary">
+  <dt>Tip menu</dt>
+  <dd>A priced list of actions. The best ones say what happens, not just what it costs —
+  "spin the wheel (30 tk)" converts better than "wheel — 30 tk".</dd>
+
+  <dt>Goal</dt>
+  <dd>A visible target viewers can tip toward. It gives a room a shared purpose and makes
+  small tips feel like progress.</dd>
+
+  <dt>Epic goal</dt>
+  <dd>A longer-running goal that can keep accumulating, including while you're offline.</dd>
+
+  <dt>Private show</dt>
+  <dd>One-to-one paid time at your per-minute rate. Your private-show rating is a factor
+  in your score, so a rushed cheap private can cost more than it earns.</dd>
+
+  <dt>Spy show</dt>
+  <dd>Other viewers watching a private show without chatting, if you allow it. Stripchat
+  lets users spy free for the first 15 seconds, then decide whether to pay to continue;
+  spying users cannot write to you. You set a per-minute spy price, and using spy mode
+  while away from the camera can get you blocked.</dd>
+
+  <dt>Group show</dt>
+  <dd>A private-style show for several paying viewers at once, billed per minute.</dd>
+
+  <dt>Ticket show</dt>
+  <dd>A show with a fixed entry price rather than a per-minute rate.</dd>
+
+  <dt>Fan Club</dt>
+  <dd>A subscription with up to three tiers you define. It's the closest thing to
+  predictable, recurring revenue on the platform.</dd>
+
+  <dt>Content album</dt>
+  <dd>Paid photo or video collections you price yourself and sell as a set.</dd>
+
+  <dt>Upsell ladder</dt>
+  <dd>A deliberate sequence of offers at rising price points — from a 5-token reaction to
+  a private — each with clear value. The alternative is one price and hope.</dd>
+</dl>
+
+## Discovery
+
+<dl class="glossary">
+  <dt>Topic</dt>
+  <dd>A short statement of what your room is about. It's visible to viewers and used by the
+  platform, so it's worth writing properly rather than leaving blank.</dd>
+
+  <dt>Tag</dt>
+  <dd>A keyword attached to your profile or broadcast that helps viewers find you. Use the
+  ones that accurately describe your show; misleading tags hurt retention.</dd>
+
+  <dt>New Model window</dt>
+  <dd>Stripchat's promotion for new models: up to 30 days and 80 streaming hours, ending
+  when either limit is reached. It gives a “NEW” badge and placement in the New Models
+  category. It is not a reason to overwork — the promotion is context, not a target.</dd>
+
+  <dt>Contest</dt>
+  <dd>Short competitions, including a 3-Hour Contest every three hours and a Monthly
+  Contest based on StripPoints. The 3-Hour ranking uses tokens earned and unique paying
+  viewers in that window; offline tips and tokens from monetized content do not count.</dd>
+
+  <dt>Lurker</dt>
+  <dd>A viewer who watches without chatting or spending. Most of your audience, most of the
+  time. Greeting them badly is the fastest way to keep them that way.</dd>
+
+  <dt>Regular</dt>
+  <dd>A viewer who returns on a rhythm. Worth far more than a hundred passing viewers,
+  which is why retention work compounds.</dd>
+</dl>
+
+## Safety and legal
+
+<dl class="glossary">
+  <dt>Age verification</dt>
+  <dd>The ID and identity checks required before you can broadcast or be paid. Do it once,
+  carefully, with documents that match your payment details.</dd>
+
+  <dt>KYC</dt>
+  <dd>"Know your customer" — the identity and anti-money-laundering checks payment
+  providers run. It's why your payout name must match your ID.</dd>
+
+  <dt>Geoblock</dt>
+  <dd>Blocking your stream in specific countries or regions, usually to keep it away from
+  where you live or where your family is.</dd>
+
+  <dt>Doxxing</dt>
+  <dd>Linking your work identity to your real name, address or family. The main reason to
+  separate emails, phone numbers, payment accounts and photos from your civilian life.</dd>
+
+  <dt>DMCA</dt>
+  <dd>The copyright takedown process. It matters to you in two directions: protecting your
+  own content from reposting, and not using other people's music or footage without
+  permission.</dd>
+
+  <dt>Model release</dt>
+  <dd>A signed consent form from anyone else who appears on camera. No release, no
+  broadcast — this is the rule that ends careers when it's ignored.</dd>
+
+  <dt>Chargeback</dt>
+  <dd>See above. It's both a money problem and, at scale, a compliance problem.</dd>
+</dl>
+
+## Tech
+
+<dl class="glossary">
+  <dt>Bitrate</dt>
+  <dd>How much data per second your stream uses. Too high for your upload speed causes
+  stuttering; too low looks soft. Stability beats resolution.</dd>
+
+  <dt>Upload bandwidth</dt>
+  <dd>The speed you can send data at, which is what streaming actually uses. Wired
+  connections are more stable than WiFi, and stability is what viewers notice.</dd>
+
+  <dt>OBS</dt>
+  <dd>Open Broadcaster Software — free software for multi-source, scene-based broadcasts.
+  Optional, but it's how you get overlays, scenes and better encoding.</dd>
+
+  <dt>Stream key</dt>
+  <dd>The private token that authorises your encoder to broadcast to your account. Treat it
+  like a password; if it leaks, reset it.</dd>
+
+  <dt>Latency</dt>
+  <dd>The delay between an action and viewers seeing it. Lower latency makes tips feel
+  responsive, which matters for interactive shows.</dd>
+</dl>
+
+<p class="callout"><strong>One caveat.</strong> Platform terms, thresholds and feature
+names change. If a definition here conflicts with Stripchat's current documentation, the
+documentation wins — and please <a href="{{ '/contact/' | relative_url }}">tell me</a> so I
+can fix it.</p>

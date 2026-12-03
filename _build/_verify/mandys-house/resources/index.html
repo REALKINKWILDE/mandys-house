@@ -1,0 +1,106 @@
+---
+layout: default
+title: "Resources"
+description: "Quick reference for Stripchat models: glossary, first-week checklist and the questions new models ask most."
+permalink: /resources/
+---
+{%- assign starters = site.guides | where: 'level', 'starter' | sort: 'order' -%}
+
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="level-head">
+      <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="{{ '/' | relative_url }}">Home</a></li>
+          <li>Resources</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">Reference</p>
+      <h1 class="level-head__title">Resources</h1>
+      <p class="level-head__lede">
+        The things you'll want to look up rather than read end to end: what a word means, what to do
+        in your first week, and the questions that come up again and again.
+      </p>
+    </header>
+
+    <ul class="resource-grid">
+      <li>
+        <a class="resource-card" href="{{ '/resources/glossary/' | relative_url }}">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-book"></use>
+          </svg>
+          <h2>Glossary</h2>
+          <p>Every platform term, from StripPoints to chargebacks, defined in plain English.</p>
+          <span class="resource-card__go"
+            >Open
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="resource-card" href="{{ '/resources/first-week/' | relative_url }}">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-shield"></use>
+          </svg>
+          <h2>First-week checklist</h2>
+          <p>A printable, day-by-day list for the week you get approved.</p>
+          <span class="resource-card__go"
+            >Open
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="resource-card" href="{{ '/resources/faq/' | relative_url }}">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-spark"></use>
+          </svg>
+          <h2>FAQ</h2>
+          <p>The questions new models ask most, answered without the fluff.</p>
+          <span class="resource-card__go"
+            >Open
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="resource-card" href="{{ '/search/' | relative_url }}">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-search"></use>
+          </svg>
+          <h2>Search</h2>
+          <p>Everything on the site, filtered as you type.</p>
+          <span class="resource-card__go"
+            >Open
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+      </li>
+    </ul>
+
+    <section class="section" aria-labelledby="start-title">
+      <header class="section__head">
+        <p class="eyebrow">If you're brand new</p>
+        <h2 class="section__title" id="start-title">Read these three first</h2>
+      </header>
+      <ol class="related__list">
+        {%- for g in starters limit: 3 %}
+          <li>
+            <a href="{{ g.url | relative_url }}">
+              <span class="related__name">{{ forloop.index }}. {{ g.title }}</span>
+              <span class="muted">{{ g.reading_time }} min</span>
+            </a>
+          </li>
+        {%- endfor %}
+      </ol>
+    </section>
+  </div>
+</main>

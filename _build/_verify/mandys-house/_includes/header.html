@@ -1,0 +1,326 @@
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+        <path d="M3.5 19 20 5.5 36.5 19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M7.5 17.5V34h25V17.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M15 34V24.5h10V34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand__text">
+        <strong>{{ site.title }}</strong>
+        <small>{{ site.tagline }}</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <ul class="nav__list">
+        {%- comment -%} ── Guides mega ───────────────────────────────── {%- endcomment -%}
+        <li class="nav__item nav__item--mega">
+          <a
+            class="nav__link"
+            href="{{ '/guides/' | relative_url }}"
+            {% if page.url contains '/guides' %}
+              aria-current="page"
+            {% endif %}
+          >
+            Guides
+            <svg class="icon icon--xs nav__caret" aria-hidden="true">
+              <use href="#i-chevron"></use>
+            </svg>
+          </a>
+          <div class="mega">
+            <div class="wrap mega__inner">
+              <div class="mega__grid">
+                {%- for lvl in site.data.levels %}
+                  {%- assign items = site.guides | where: 'level', lvl.key | sort: 'order' %}
+                  <div class="mega__col">
+                    <p class="mega__kicker">{{ lvl.kicker }}</p>
+                    <p class="mega__title">
+                      <a href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}">
+                        {{- lvl.name -}}
+                      </a>
+                    </p>
+                    <p class="mega__hint">{{ lvl.hint }}</p>
+                    <ul class="mega__list">
+                      {%- for g in items limit: 6 %}
+                        <li>
+                          <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                        </li>
+                      {%- endfor %}
+                    </ul>
+                    <a
+                      class="mega__more"
+                      href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}"
+                    >
+                      All {{ items.size }} guides
+                      <svg class="icon icon--xs" aria-hidden="true">
+                        <use href="#i-arrow"></use>
+                      </svg>
+                    </a>
+                  </div>
+                {%- endfor %}
+              </div>
+              <div class="mega__features">
+                <a
+                  class="mega__feature mega__feature--alt"
+                  href="{{ '/guides/staying-safe/' | relative_url }}"
+                >
+                  <span class="mega__feature-kicker">Parallel track</span>
+                  <strong>Staying safe</strong>
+                  <span>Six guides across online and in-person safety.</span>
+                </a>
+                <a
+                  class="mega__feature"
+                  href="{{ '/guides/starter/30-day-launch-plan/' | relative_url }}"
+                >
+                  <span class="mega__feature-kicker">Capstone</span>
+                  <strong>The 30-day launch plan</strong>
+                  <span>Every starter guide, sequenced into four weeks.</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        {%- comment -%} ── Journal mega ──────────────────────────────── {%- endcomment -%}
+        <li class="nav__item nav__item--mega">
+          <a
+            class="nav__link"
+            href="{{ '/news/' | relative_url }}"
+            {% if page.url contains '/news' or page.layout == 'post' or page.layout == 'roundup' %}
+              aria-current="page"
+            {% endif %}
+          >
+            Journal
+            <svg class="icon icon--xs nav__caret" aria-hidden="true">
+              <use href="#i-chevron"></use>
+            </svg>
+          </a>
+          <div class="mega">
+            <div class="wrap mega__inner">
+              <div class="mega__grid mega__grid--news">
+                <div class="mega__col mega__col--wide">
+                  <p class="mega__kicker">Latest</p>
+                  <ul class="mega__list mega__list--lead">
+                    {%- assign recent = site.posts
+                      | where_exp: 'p', "p.category != 'Roundup'"
+                      | slice: 0, 4
+                    %}
+                    {%- for p in recent %}
+                      <li>
+                        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+                        <time datetime="{{ p.date | date_to_xmlschema }}">
+                          {{- p.date | date: '%-d %b %Y' -}}
+                        </time>
+                      </li>
+                    {%- endfor %}
+                  </ul>
+                  <a class="mega__more" href="{{ '/news/' | relative_url }}">
+                    All articles
+                    <svg class="icon icon--xs" aria-hidden="true">
+                      <use href="#i-arrow"></use>
+                    </svg>
+                  </a>
+                </div>
+                <div class="mega__col">
+                  <p class="mega__kicker">By topic</p>
+                  <ul class="mega__list mega__list--cols">
+                    {%- assign shown = 0 %}
+                    {%- for c in site.data.categories %}
+                      {%- assign cp = site.posts | where: 'category', c.name %}
+                      {%- if cp.size > 0 and shown < 8 %}
+                        <li>
+                          <a href="{{ '/news/category/' | append: c.slug | append: '/' | relative_url }}">
+                            {{- c.name -}}
+                          </a>
+                        </li>
+                        {%- assign shown = shown | plus: 1 %}
+                      {%- endif %}
+                    {%- endfor %}
+                  </ul>
+                  <a class="mega__more" href="{{ '/news/categories/' | relative_url }}"
+                    >All topics</a
+                  >
+                </div>
+                <div class="mega__col">
+                  <p class="mega__kicker">Browse</p>
+                  <ul class="mega__list">
+                    <li><a href="{{ '/roundups/' | relative_url }}">Monthly roundups</a></li>
+                    <li><a href="{{ '/news/archive/' | relative_url }}">Full archive</a></li>
+                    <li><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
+                    <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        {%- comment -%} ── Resources mega ────────────────────────────── {%- endcomment -%}
+        <li class="nav__item nav__item--mega">
+          <a
+            class="nav__link"
+            href="{{ '/resources/' | relative_url }}"
+            {% if page.url contains '/resources' %}
+              aria-current="page"
+            {% endif %}
+          >
+            Resources
+            <svg class="icon icon--xs nav__caret" aria-hidden="true">
+              <use href="#i-chevron"></use>
+            </svg>
+          </a>
+          <div class="mega">
+            <div class="wrap mega__inner">
+              <div class="mega__grid mega__grid--three">
+                <div class="mega__col">
+                  <p class="mega__kicker">Quick reference</p>
+                  <ul class="mega__list">
+                    <li>
+                      <a href="{{ '/resources/glossary/' | relative_url }}">Glossary of terms</a>
+                    </li>
+                    <li>
+                      <a href="{{ '/resources/first-week/' | relative_url }}"
+                        >First-week checklist</a
+                      >
+                    </li>
+                    <li>
+                      <a href="{{ '/resources/faq/' | relative_url }}">Questions new models ask</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mega__col">
+                  <p class="mega__kicker">Find things</p>
+                  <ul class="mega__list">
+                    <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
+                    <li><a href="{{ '/news/archive/' | relative_url }}">Everything by date</a></li>
+                    <li><a href="{{ '/roundups/' | relative_url }}">Monthly roundups</a></li>
+                  </ul>
+                </div>
+                <div class="mega__col">
+                  <p class="mega__kicker">About</p>
+                  <ul class="mega__list">
+                    <li><a href="{{ '/about/' | relative_url }}">Who writes this</a></li>
+                    <li><a href="{{ '/about/#editorial' | relative_url }}">Editorial policy</a></li>
+                    <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="nav__item">
+          <a
+            class="nav__link"
+            href="{{ '/lookbook/' | relative_url }}"
+            {% if page.url == '/lookbook/' %}
+              aria-current="page"
+            {% endif %}
+            >Lookbook</a
+          >
+        </li>
+
+        <li class="nav__item">
+          <a
+            class="nav__link"
+            href="{{ '/about/' | relative_url }}"
+            {% if page.url == '/about/' %}
+              aria-current="page"
+            {% endif %}
+            >About</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <div class="header-tools">
+      <a class="icon-btn" href="{{ '/search/' | relative_url }}" aria-label="Search">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-search"></use>
+        </svg>
+      </a>
+
+      <button
+        class="icon-btn theme-toggle"
+        type="button"
+        data-theme-toggle
+        aria-label="Switch colour scheme"
+      >
+        <svg class="icon theme-toggle__sun" aria-hidden="true">
+          <use href="#i-sun"></use>
+        </svg>
+        <svg class="icon theme-toggle__moon" aria-hidden="true">
+          <use href="#i-moon"></use>
+        </svg>
+      </button>
+
+      <a class="btn btn--accent btn--sm nav__support" href="{{ '/support/' | relative_url }}">
+        <svg class="icon icon--xs" aria-hidden="true">
+          <use href="#i-heart"></use>
+        </svg>
+        Support
+      </a>
+
+      <details class="drawer">
+        <summary class="icon-btn drawer__toggle" aria-label="Open menu">
+          <svg class="icon drawer__icon-open" aria-hidden="true">
+            <use href="#i-menu"></use>
+          </svg>
+          <svg class="icon drawer__icon-close" aria-hidden="true">
+            <use href="#i-close"></use>
+          </svg>
+        </summary>
+        <div class="drawer__panel">
+          <nav aria-label="Mobile">
+            <p class="drawer__group">Guides</p>
+            <ul class="drawer__list">
+              {%- for lvl in site.data.levels %}
+                <li>
+                  <a href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}">
+                    {{- lvl.name }}
+                    <span>{{ lvl.count_note | split: ' ' | first }}</span></a
+                  >
+                </li>
+              {%- endfor %}
+              <li><a href="{{ '/guides/staying-safe/' | relative_url }}">Staying safe</a></li>
+              <li><a href="{{ '/guides/' | relative_url }}">All guides</a></li>
+            </ul>
+
+            <p class="drawer__group">Journal</p>
+            <ul class="drawer__list">
+              <li><a href="{{ '/news/' | relative_url }}">Latest articles</a></li>
+              <li><a href="{{ '/news/categories/' | relative_url }}">By topic</a></li>
+              <li><a href="{{ '/roundups/' | relative_url }}">Monthly roundups</a></li>
+              <li><a href="{{ '/news/archive/' | relative_url }}">Full archive</a></li>
+            </ul>
+
+            <p class="drawer__group">Resources</p>
+            <ul class="drawer__list">
+              <li><a href="{{ '/resources/glossary/' | relative_url }}">Glossary</a></li>
+              <li>
+                <a href="{{ '/resources/first-week/' | relative_url }}">First-week checklist</a>
+              </li>
+              <li><a href="{{ '/resources/faq/' | relative_url }}">FAQ</a></li>
+              <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
+            </ul>
+
+            <p class="drawer__group">Elsewhere</p>
+            <ul class="drawer__list">
+              <li><a href="{{ '/lookbook/' | relative_url }}">The lookbook</a></li>
+              <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+              <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+              <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+            </ul>
+
+            <a class="btn btn--accent btn--block" href="{{ '/support/' | relative_url }}"
+              >Support the site</a
+            >
+          </nav>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>

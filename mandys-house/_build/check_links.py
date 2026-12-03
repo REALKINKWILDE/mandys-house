@@ -31,8 +31,18 @@ def target_exists(url):
     path = url.split("#")[0].split("?")[0]
     if not path or path == "/":
         return True
-    fp = os.path.join(SITE, path.lstrip("/"))
-    return os.path.isfile(fp) or os.path.isfile(os.path.join(fp, "index.html"))
+    rel = path.lstrip("/")
+    fp = os.path.join(SITE, rel)
+    if os.path.isfile(fp) or os.path.isfile(os.path.join(fp, "index.html")):
+        return True
+    # Project sites are built with a /repo prefix that doesn't exist locally,
+    # so retry without the leading segment before calling it broken.
+    first, _, rest = rel.partition("/")
+    if rest and not os.path.isdir(os.path.join(SITE, first)):
+        alt = os.path.join(SITE, rest)
+        if os.path.isfile(alt) or os.path.isfile(os.path.join(alt, "index.html")):
+            return True
+    return False
 
 
 def local_file(loc):

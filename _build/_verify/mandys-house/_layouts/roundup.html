@@ -1,0 +1,80 @@
+---
+layout: default
+---
+<div class="progress" aria-hidden="true"><span class="progress__bar" data-progress></span></div>
+
+{%- assign all_roundups = site.posts | where: 'category', 'Roundup' | sort: 'month' %}
+
+<main id="main">
+  <article class="article article--roundup">
+    <header class="article__head">
+      <div class="wrap wrap--narrow">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
+            <li><a href="{{ '/roundups/' | relative_url }}">Roundups</a></li>
+          </ol>
+        </nav>
+
+        <span class="article__month" aria-hidden="true">{{ page.month }}</span>
+        <p class="eyebrow">Monthly roundup · month {{ page.month }}</p>
+        <h1 class="article__title">{{ page.title }}</h1>
+        {%- if page.subtitle %}
+          <p class="article__lede">{{ page.subtitle }}</p>
+        {% endif %}
+
+        <p class="article__meta">
+          <time datetime="{{ page.date | date_to_xmlschema }}">
+            {{- page.date | date: '%-d %B %Y' -}}
+          </time>
+          <span aria-hidden="true">·</span>
+          <span>{{ page.article_count }} articles covered</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ page.reading_time }} min read</span>
+        </p>
+      </div>
+    </header>
+
+    <div class="wrap article__layout">
+      <div class="article__body">
+        <div class="prose prose--article">
+          {{ content }}
+        </div>
+
+        <footer class="article__foot">
+          <section class="article__support">
+            <div>
+              <h2>Keep going</h2>
+              <p>The full archive is free. Every month gets the same treatment.</p>
+            </div>
+            <a class="btn btn--ghost" href="{{ '/roundups/' | relative_url }}">All roundups</a>
+          </section>
+        </footer>
+      </div>
+
+      <aside class="article__aside">
+        <div class="aside-card">
+          <p class="aside-card__title">
+            {%- if all_roundups.size >= 12 -%}
+              All twelve months
+            {%- else -%}
+              The series so far
+            {%- endif -%}
+          </p>
+          <ul class="aside-card__list">
+            {%- for r in all_roundups %}
+              <li
+                {% if r.url == page.url %}
+                  class="is-current"
+                {% endif %}
+              >
+                <a href="{{ r.url | relative_url }}">{{ r.month }}. {{ r.theme }}</a>
+              </li>
+            {%- endfor %}
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </article>
+</main>

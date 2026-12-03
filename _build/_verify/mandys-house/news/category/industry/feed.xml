@@ -1,0 +1,9 @@
+---
+layout: feed
+title: "Industry"
+category: "Industry"
+category_slug: industry
+subtitle: "Every article filed under Industry."
+permalink: /news/category/industry/feed.xml
+sitemap: false
+---
