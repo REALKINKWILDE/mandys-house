@@ -76,6 +76,12 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="format-detection" content="telephone=no">
 <meta name="mh-sw" content="{{ '/sw.js' | relative_url }}">
+{%- comment -%}
+  Changes on every deploy. main.js appends it to the service-worker URL, so a
+  new build is a new script URL: the browser installs the new worker, the cache
+  name changes, and old caches are dropped on activate.
+{%- endcomment -%}
+<meta name="mh-sw-version" content="{{ site.asset_version }}">
 
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <link

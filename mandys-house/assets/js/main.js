@@ -315,13 +315,92 @@
     });
   });
 
-  /* ── 10. Service worker: offline reading + installability ── */
+  /* ── 10. Service worker: offline reading + update prompt ──
+     The worker URL carries the build version, so a new deploy is a new script
+     URL and the browser installs it. The new worker waits instead of taking
+     over mid-read; we offer a Refresh button when it is ready. */
   var swMeta = doc.querySelector('meta[name="mh-sw"]');
+  var swReload = false;
+
+  function swUrl(base) {
+    var meta = doc.querySelector('meta[name="mh-sw-version"]');
+    var version = meta ? meta.getAttribute("content") : "";
+    if (!version) return base;
+    return base + (base.indexOf("?") === -1 ? "?" : "&") + "v=" + encodeURIComponent(version);
+  }
+
+  function showUpdate(reg) {
+    if (doc.querySelector(".sw-update")) return;
+
+    var bar = doc.createElement("div");
+    bar.className = "sw-update";
+    bar.setAttribute("role", "status");
+
+    var text = doc.createElement("p");
+    text.textContent = "A new version of the site is ready.";
+
+    var refresh = doc.createElement("button");
+    refresh.type = "button";
+    refresh.className = "btn btn--accent btn--sm";
+    refresh.textContent = "Refresh";
+
+    var later = doc.createElement("button");
+    later.type = "button";
+    later.className = "btn btn--ghost btn--sm";
+    later.textContent = "Later";
+
+    function dismiss() {
+      bar.remove();
+      doc.body.classList.remove("has-sw-update");
+      doc.removeEventListener("keydown", onKey);
+    }
+
+    function onKey(event) {
+      if (event.key === "Escape") dismiss();
+    }
+
+    later.addEventListener("click", dismiss);
+    refresh.addEventListener("click", function () {
+      if (reg.waiting) {
+        swReload = true;
+        reg.waiting.postMessage({ type: "SKIP_WAITING" });
+      } else {
+        window.location.reload();
+      }
+    });
+
+    bar.appendChild(text);
+    bar.appendChild(refresh);
+    bar.appendChild(later);
+    doc.body.appendChild(bar);
+    doc.body.classList.add("has-sw-update");
+    doc.addEventListener("keydown", onKey);
+  }
+
   if (swMeta && "serviceWorker" in navigator) {
+    navigator.serviceWorker.addEventListener("controllerchange", function () {
+      if (swReload) window.location.reload();
+    });
+
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register(swMeta.content).catch(function () {
-        /* offline support is an enhancement; ignore failures */
-      });
+      navigator.serviceWorker
+        .register(swUrl(swMeta.getAttribute("content")))
+        .then(function (reg) {
+          if (reg.waiting && navigator.serviceWorker.controller) showUpdate(reg);
+
+          reg.addEventListener("updatefound", function () {
+            var installing = reg.installing;
+            if (!installing) return;
+            installing.addEventListener("statechange", function () {
+              if (installing.state === "installed" && navigator.serviceWorker.controller) {
+                showUpdate(reg);
+              }
+            });
+          });
+        })
+        .catch(function () {
+          /* offline support is an enhancement; ignore failures */
+        });
     });
   }
 

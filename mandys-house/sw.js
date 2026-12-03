@@ -1,9 +1,14 @@
 /* Mandy's House service worker.
    Core shell is precached; pages are network-first with a cache fallback;
    other same-origin assets are stale-while-revalidate.
-   Version bump = new cache, old caches cleared on activate. */
 
-const VERSION = "mh-v1";
+   The cache name is derived from the `v` query parameter that main.js appends
+   to the registration URL. A new deploy means a new URL, which makes the
+   browser install this worker again, open a fresh cache and drop the old one.
+   It does not activate straight away: the page shows a "new version" prompt and
+   only then sends SKIP_WAITING, so nobody loses what they were reading. */
+
+const VERSION = "mh-" + (new URL(self.location.href).searchParams.get("v") || "dev");
 
 const CORE = [
   "",
@@ -33,7 +38,7 @@ self.addEventListener("install", (event) => {
           }
         })
       );
-      await self.skipWaiting();
+      /* No skipWaiting here: an update waits until the page asks for it. */
     })()
   );
 });
@@ -46,6 +51,13 @@ self.addEventListener("activate", (event) => {
       await self.clients.claim();
     })()
   );
+});
+
+/* The page sends this when the reader clicks "Refresh" on the update banner. */
+self.addEventListener("message", (event) => {
+  if (event.data && event.data.type === "SKIP_WAITING") {
+    self.skipWaiting();
+  }
 });
 
 self.addEventListener("fetch", (event) => {

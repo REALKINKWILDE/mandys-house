@@ -93,11 +93,15 @@ const evaluate = async (send, expression) => {
   const registered = await evaluate(
     send,
     `(async () => {
-       const reg = await navigator.serviceWorker.register("/sw.js");
+       const meta = document.querySelector('meta[name="mh-sw"]');
+       const ver = document.querySelector('meta[name="mh-sw-version"]');
+       let url = meta ? meta.content : "/sw.js";
+       if (ver && ver.content) url += (url.includes("?") ? "&" : "?") + "v=" + encodeURIComponent(ver.content);
+       const reg = await navigator.serviceWorker.register(url);
        await navigator.serviceWorker.ready;
        await new Promise(r => setTimeout(r, 1200));
        const keys = await caches.keys();
-       const out = { scope: reg.scope, active: !!reg.active, controlled: !!navigator.serviceWorker.controller, caches: keys };
+       const out = { url, scope: reg.scope, active: !!reg.active, controlled: !!navigator.serviceWorker.controller, caches: keys };
        for (const k of keys) out[k] = (await (await caches.open(k)).keys()).map(r => new URL(r.url).pathname).sort();
        return JSON.stringify(out);
      })()`

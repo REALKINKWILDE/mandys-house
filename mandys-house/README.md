@@ -302,13 +302,24 @@ and a genuinely usable no-JS fallback.
 
 ## PWA and offline reading
 
-- **`manifest.webmanifest`** is a Jekyll page, so `id`, `scope` and `start_url` pick up
-  `baseurl` automatically — it works at a domain root and at `/repo-name/` alike. It
+- **`manifest.webmanifest`** is a static file using path-relative URLs (`id`, `scope`,
+  `start_url` and icon paths), so it works at a domain root and at `/repo-name/` alike. It
   declares 192/512 icons in both `any` and `maskable` flavours plus four app shortcuts
   (guide 1, journal, roundups, search).
 - **`sw.js`** precaches the shell (CSS, JS, icons, offline page), serves navigations
-  network-first with a cache fallback, and uses stale-while-revalidate for assets. Bump
-  `VERSION` in `sw.js` after changing cached files.
+  network-first with a cache fallback, and uses stale-while-revalidate for assets. Its cache
+  name comes from the `v` query parameter on its own URL.
+- **Versions are automatic.** `_plugins/asset_version.rb` stamps each build with
+  `SW_VERSION` (the commit SHA, set by the deploy workflow), falling back to the short git
+  SHA, then the build time. `_includes/head.html` exposes it as
+  `<meta name="mh-sw-version">`, and `main.js` registers `sw.js?v=<version>`. Every deploy is
+  therefore a new script URL: the browser installs the new worker, opens a new cache and
+  drops the old one on activate.
+- **Updates are offered, not forced.** The new worker waits rather than taking over
+  mid-read. When one is waiting, `main.js` shows a dismissible `role="status"` bar (“A new
+  version of the site is ready”) with Refresh and Later; Refresh sends `SKIP_WAITING` and
+  reloads once the new worker takes control. There is no automatic reload, so a reader never
+  loses a page mid-scroll.
 - **`offline/`** is the fallback page: it lists the main sections and is precached.
 - **`favicon.ico`** (16/32/48) and the PNG set in `assets/icons/` are generated from
   vector sources — no binary assets need hand-editing.

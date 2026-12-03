@@ -1231,6 +1231,67 @@
     transform: rotate(180deg);
   }
 
+  /* ── service-worker update bar ──────────────────────────────────────
+     Appears only when a new build is waiting. Dismissible, announced
+     politely, and it never traps the reader. */
+  .sw-update {
+    position: fixed;
+    inset-inline: 0;
+    inset-block-end: 0;
+    z-index: 95;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+    align-items: center;
+    justify-content: center;
+    padding: 0.9rem clamp(1rem, 4vw, 2rem);
+    color: var(--bg);
+    background: var(--ink);
+    box-shadow: 0 -6px 24px rgb(0 0 0 / 0.18);
+  }
+
+  .sw-update p {
+    margin: 0;
+    font-size: var(--step--1);
+    font-weight: 600;
+    text-align: center;
+  }
+
+  .sw-update .btn {
+    min-height: 44px;
+  }
+
+  /* the bar inverts the page, so the buttons invert with it: a light primary
+     and an outlined secondary, both high contrast against the dark strip */
+  .sw-update .btn--accent {
+    color: var(--ink);
+    background: var(--bg);
+  }
+
+  .sw-update .btn--accent:hover {
+    background: var(--surface-2);
+  }
+
+  .sw-update .btn--ghost {
+    color: var(--bg);
+    border-color: color-mix(in oklab, var(--bg) 55%, transparent);
+  }
+
+  .sw-update .btn--ghost:hover {
+    background: color-mix(in oklab, var(--bg) 14%, transparent);
+    border-color: var(--bg);
+  }
+
+  /* keep the page fully scrollable behind the bar, and drop the floating
+     button so the two never collide */
+  body.has-sw-update {
+    padding-block-end: 6rem;
+  }
+
+  body.has-sw-update .to-top {
+    display: none;
+  }
+
   @media (max-width: 60rem) {
     .site-footer__grid {
       grid-template-columns: repeat(2, 1fr);
@@ -5777,7 +5838,8 @@
   .lace,
   .sparkle,
   .sticker,
-  .band {
+  .band,
+  .sw-update {
     display: none;
   }
 
@@ -5865,6 +5927,13 @@
     border-block: 1px solid CanvasText;
     color: Canvas;
     background: CanvasText;
+  }
+
+  .sw-update {
+    border-block-start: 1px solid CanvasText;
+    color: CanvasText;
+    background: Canvas;
+    box-shadow: none;
   }
 
   .scribble::after {
