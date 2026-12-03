@@ -8106,3 +8106,95 @@
     border-color: var(--ink);
   }
 }
+
+/* ══════════════════════════════════════════════════════════════════════════
+   BUTTON RIPPLE
+   CSS-only: pressing a button blooms a soft circle from its centre, so the
+   feedback exists with JavaScript switched off entirely. main.js only moves
+   the origin to the point that was actually pressed.
+   ══════════════════════════════════════════════════════════════════════════ */
+@layer components {
+  .btn,
+  .chip,
+  .level-switch__item,
+  .social__link {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .btn::after,
+  .chip::after,
+  .level-switch__item::after,
+  .social__link::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset-block-start: var(--ripple-y, 50%);
+    inset-inline-start: var(--ripple-x, 50%);
+    width: var(--ripple-size, 16rem);
+    aspect-ratio: 1;
+    translate: -50% -50%;
+    border-radius: 50%;
+    background: currentColor;
+    opacity: 0;
+    scale: 0;
+    pointer-events: none;
+  }
+
+  /* no-JS baseline: the press itself runs the ripple from the centre */
+  .btn:active::after,
+  .chip:active::after,
+  .level-switch__item:active::after,
+  .social__link:active::after {
+    animation: ripple-out 0.55s cubic-bezier(0.2, 0.6, 0.25, 1);
+  }
+
+  /* JS enhancement: same animation, but it survives the pointer being
+     released and starts where the press landed */
+  .btn.is-rippling::after,
+  .chip.is-rippling::after,
+  .level-switch__item.is-rippling::after,
+  .social__link.is-rippling::after {
+    animation: ripple-out 0.6s cubic-bezier(0.2, 0.6, 0.25, 1) forwards;
+  }
+
+  @keyframes ripple-out {
+    0% {
+      opacity: 0.18;
+      scale: 0;
+    }
+
+    55% {
+      opacity: 0.09;
+    }
+
+    100% {
+      opacity: 0;
+      scale: 1;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .btn::after,
+    .chip::after,
+    .level-switch__item::after,
+    .social__link::after,
+    .btn.is-rippling::after,
+    .chip.is-rippling::after,
+    .level-switch__item.is-rippling::after,
+    .social__link.is-rippling::after {
+      animation: none;
+      display: none;
+    }
+  }
+
+  @media (forced-colors: active) {
+    .btn::after,
+    .chip::after,
+    .level-switch__item::after,
+    .social__link::after {
+      display: none;
+    }
+  }
+}

@@ -497,4 +497,43 @@
       setHeader(false);
     });
   }
+
+  /* ── 12. Button ripple ──────────────────────────────────────
+     CSS already blooms the ripple from the centre on press, so this is
+     pure enhancement: it moves the origin to the point that was pressed
+     and lets the circle finish after the pointer is released. */
+  var rippleSelector = ".btn, .chip, .level-switch__item, .social__link";
+  var rippleButtons = doc.querySelectorAll(rippleSelector);
+
+  if (rippleButtons.length && !reducedMotion.matches) {
+    var startRipple = function (el, event) {
+      var box = el.getBoundingClientRect();
+      var x = event.clientX - box.left;
+      var y = event.clientY - box.top;
+
+      /* the circle has to reach the furthest corner */
+      var dx = Math.max(x, box.width - x);
+      var dy = Math.max(y, box.height - y);
+      var size = Math.ceil(2 * Math.sqrt(dx * dx + dy * dy));
+
+      el.style.setProperty("--ripple-x", x + "px");
+      el.style.setProperty("--ripple-y", y + "px");
+      el.style.setProperty("--ripple-size", size + "px");
+
+      el.classList.remove("is-rippling");
+      void el.offsetWidth; /* restart the animation */
+      el.classList.add("is-rippling");
+    };
+
+    rippleButtons.forEach(function (el) {
+      el.addEventListener("pointerdown", function (event) {
+        if (event.button > 0) return;
+        startRipple(el, event);
+      });
+
+      el.addEventListener("animationend", function (event) {
+        if (event.animationName === "ripple-out") el.classList.remove("is-rippling");
+      });
+    });
+  }
 })();
