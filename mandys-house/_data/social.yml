@@ -1,0 +1,12 @@
+# Social links shown in the footer.
+#
+# Replace `url` with your own links before launch. `stripchat` should point to
+# your Stripchat profile; `telegram` to your channel or group.
+- name: Telegram
+  icon: telegram
+  url: "https://t.me/"
+  note: "Channel & questions"
+- name: Stripchat
+  icon: stripchat
+  url: "https://stripchat.com/"
+  note: "Where to find me"

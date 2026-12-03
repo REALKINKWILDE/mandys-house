@@ -59,6 +59,54 @@ layout: default
     </div>
   </section>
 
+  {%- comment -%} ── INDEX ─────────────────────────────────────────────── {%- endcomment -%}
+  <section class="book-index" aria-labelledby="lb-index">
+    <div class="wrap">
+      <div class="book-index__head">
+        <h2 class="book-index__title" id="lb-index">Contents</h2>
+        <p class="ix__meta">
+          <span>{{ total }} guides</span>
+          <span aria-hidden="true">·</span>
+          <span>Starter → advanced</span>
+        </p>
+      </div>
+
+      <div class="contents">
+        {%- for lvl in site.data.levels %}
+          {%- assign items = site.guides | where: 'level', lvl.key | sort: 'order' %}
+          <div class="contents__group">
+            <p class="contents__label">{{ lvl.name }} · {{ items.size }}</p>
+            <ol class="contents__list">
+              {%- for g in items %}
+                <li>
+                  <span class="contents__n" aria-hidden="true">{{ g.order }}</span>
+                  <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                </li>
+              {%- endfor %}
+            </ol>
+          </div>
+        {%- endfor %}
+
+        {%- if safety.size > 0 %}
+          {%- for p in site.data.safety.paths %}
+            {%- assign pitems = safety | where: 'pathway', p.key | sort: 'order' %}
+            <div class="contents__group">
+              <p class="contents__label">Safe {{ p.name | downcase }} · {{ pitems.size }}</p>
+              <ol class="contents__list">
+                {%- for g in pitems %}
+                  <li>
+                    <span class="contents__n" aria-hidden="true">{{ g.order }}</span>
+                    <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                  </li>
+                {%- endfor %}
+              </ol>
+            </div>
+          {%- endfor %}
+        {%- endif %}
+      </div>
+    </div>
+  </section>
+
   {%- comment -%} ── STARTER ──────────────────────────────────────────── {%- endcomment -%}
   <section class="section" aria-labelledby="lb-starter">
     <div class="wrap">

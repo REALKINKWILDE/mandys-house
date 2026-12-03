@@ -2,9 +2,9 @@
 layout: default
 ---
 <main id="main" class="page">
-  <div class="wrap page__inner">
-    {%- if page.eyebrow or page.title %}
-      <header class="page__head">
+  {%- if page.eyebrow or page.title %}
+    <header class="journal-head">
+      <div class="wrap">
         <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
           <ol>
             <li><a href="{{ '/' | relative_url }}">Home</a></li>
@@ -14,14 +14,16 @@ layout: default
         {%- if page.eyebrow %}
           <p class="eyebrow">{{ page.eyebrow }}</p>
         {% endif %}
-        <h1 class="page__title">{{ page.title }}</h1>
+        <h1 class="journal-head__title">{{ page.title }}</h1>
         {%- if page.subtitle %}
-          <p class="page__lede">{{ page.subtitle }}</p>
+          <p class="chapter__lede">{{ page.subtitle }}</p>
         {% endif %}
-      </header>
-    {%- endif %}
+      </div>
+    </header>
+  {%- endif %}
 
-    <div class="prose{% if page.prose_class %} {{ page.prose_class }}{% endif %}">
+  <div class="wrap page__inner">
+    <div class="prose prose--page{% if page.prose_class %} {{ page.prose_class }}{% endif %}">
       {{ content }}
     </div>
   </div>

@@ -4,23 +4,32 @@ title: "Mandy's House — honest guides for new Stripchat models"
 description: "A former cam model's notes on starting out on Stripchat: setup, StripScore, pricing, privacy and building an income that lasts — checked by working models."
 body_class: "home"
 ---
+{%- assign starter = site.guides | where: 'level', 'starter' | sort: 'order' -%}
+{%- assign lead = starter | first -%}
+{%- assign briefs = starter | slice: 1, 6 -%}
+{%- assign latest = site.posts | where_exp: 'p', "p.category != 'Roundup'" | slice: 0, 5 -%}
+{%- assign roundup = site.posts | where: 'category', 'Roundup' | first -%}
+
 <main id="main">
-  {%- comment -%} ── HERO ─────────────────────────────────────────────── {%- endcomment -%}
+  {%- comment -%} ── MASTHEAD ──────────────────────────────────────────── {%- endcomment -%}
+  <div class="masthead">
+    <div class="wrap masthead__inner">
+      <span class="masthead__issue">Issue 04</span>
+      <span>{{ site.time | date: '%B %Y' }}</span>
+      <span>{{ site.guides.size }} guides</span>
+      <span>One article a day</span>
+      <span><a href="{{ '/guidebook/' | relative_url }}">The guidebook →</a></span>
+    </div>
+  </div>
+
+  {%- comment -%} ── HERO ───────────────────────────────────────────────{%- endcomment -%}
   <section class="hero">
-    <div class="wrap hero__grid">
+    <div class="wrap hero__inner">
       <div class="hero__copy">
-        <svg class="sparkle sparkle--a" aria-hidden="true" focusable="false">
-          <use href="#m-star"></use>
-        </svg>
-        <svg class="sparkle sparkle--b" aria-hidden="true" focusable="false">
-          <use href="#m-star"></use>
-        </svg>
         <p class="eyebrow">
           <span class="eyebrow__dot"></span> By a former cam model, checked by working ones
         </p>
-        <h1 class="hero__title">
-          The honest guide to starting&nbsp;on <em class="scribble">Stripchat</em>.
-        </h1>
+        <h1 class="hero__title">The honest guide to <em>starting out</em> on Stripchat.</h1>
         <p class="hero__lede">
           No hype, no invented earnings screenshots, no “just be confident”. Practical notes on
           getting set up, getting seen, and getting paid — written for people who have never
@@ -50,192 +59,189 @@ body_class: "home"
           <li><strong>1</strong> article a day</li>
           <li><strong>0</strong> trackers or ads</li>
         </ul>
-
-        <ul class="stickers" aria-label="What you get">
-          <li class="sticker sticker--accent">
-            <svg class="motif" aria-hidden="true" focusable="false">
-              <use href="#m-heel"></use>
-            </svg>
-            Heels optional
-          </li>
-          <li class="sticker">
-            <svg class="motif" aria-hidden="true" focusable="false">
-              <use href="#m-lipstick"></use>
-            </svg>
-            Stripchat only
-          </li>
-          <li class="sticker">
-            <svg class="motif" aria-hidden="true" focusable="false">
-              <use href="#m-sweet"></use>
-            </svg>
-            No paywall
-          </li>
-        </ul>
       </div>
 
-      {%- comment -%} Pure-CSS slideshow; JS only adds autoplay + keyboard niceties {%- endcomment -%}
-      <div class="slider" data-slider aria-roledescription="carousel" aria-label="Where to start">
-        <input class="sr-only" type="radio" name="hero-slide" id="hs1" checked>
-        <input class="sr-only" type="radio" name="hero-slide" id="hs2">
-        <input class="sr-only" type="radio" name="hero-slide" id="hs3">
-
-        <div class="slider__track">
-          <article class="slider__slide slider__slide--1">
-            <p class="slider__kicker">Part one · Week one</p>
-            <h2 class="slider__title">Set up without leaking your life.</h2>
-            <p class="slider__body">
-              Sign-up, age verification, payment settings and the privacy switches that are hard to
-              undo once they're wrong.
-            </p>
-            <a
-              class="slider__link"
-              href="{{ '/guides/starter/signup-verification-security/' | relative_url }}"
-            >
-              Read the setup guides
-              <svg class="icon icon--xs" aria-hidden="true">
-                <use href="#i-arrow"></use>
-              </svg>
-            </a>
-            <span class="slider__index" aria-hidden="true">01</span>
-          </article>
-
-          <article class="slider__slide slider__slide--2">
-            <p class="slider__kicker">Part two · The money</p>
-            <h2 class="slider__title">Pricing that doesn't leave cash on the table.</h2>
-            <p class="slider__body">
-              Tokens, tip menus, private shows and goals — what the numbers actually mean once the
-              platform's cut and the clock are taken into account.
-            </p>
-            <a
-              class="slider__link"
-              href="{{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}"
-            >
-              Read the pricing guide
-              <svg class="icon icon--xs" aria-hidden="true">
-                <use href="#i-arrow"></use>
-              </svg>
-            </a>
-            <span class="slider__index" aria-hidden="true">02</span>
-          </article>
-
-          <article class="slider__slide slider__slide--3">
-            <p class="slider__kicker">Part three · The risk</p>
-            <h2 class="slider__title">Privacy, boundaries and the rules that end accounts.</h2>
-            <p class="slider__body">
-              Chargebacks, recording, banned content, and how to say no to a request without killing
-              the room.
-            </p>
-            <a
-              class="slider__link"
-              href="{{ '/guides/starter/legal-privacy-safety/' | relative_url }}"
-            >
-              Read the safety guide
-              <svg class="icon icon--xs" aria-hidden="true">
-                <use href="#i-arrow"></use>
-              </svg>
-            </a>
-            <span class="slider__index" aria-hidden="true">03</span>
-          </article>
-        </div>
-
-        <div class="slider__dots">
-          <label for="hs1"><span class="sr-only">Slide 1: week one</span></label>
-          <label for="hs2"><span class="sr-only">Slide 2: the money</span></label>
-          <label for="hs3"><span class="sr-only">Slide 3: the risk</span></label>
-        </div>
-        <button class="slider__pause" type="button" data-slider-pause hidden>
-          Pause slideshow
-        </button>
+      <div class="hero__media">
+        <figure class="hero__main">
+          <img
+            src="{{ '/assets/images/lifestyle/heels.jpg' | relative_url }}"
+            width="1100"
+            height="1375"
+            alt="A pair of red high-heeled shoes on a dark floor, beside a white pair."
+            fetchpriority="high"
+            decoding="async"
+          >
+        </figure>
+        <figure class="hero__inset">
+          <img
+            src="{{ '/assets/images/lifestyle/accessories.jpg' | relative_url }}"
+            width="900"
+            height="1200"
+            alt="A flat-lay of a bow tie, a pocket square, sunglasses, a watch and a phone."
+            loading="lazy"
+            decoding="async"
+          >
+        </figure>
+        <p class="hero__tag">Heels optional</p>
       </div>
+    </div>
+
+    <div class="hero__strip" role="group" aria-label="A look inside the guidebook" tabindex="0">
+      <figure>
+        <img
+          src="{{ '/assets/images/lifestyle/hair.jpg' | relative_url }}"
+          width="900"
+          height="1200"
+          alt="Backlit hair against a warm evening field."
+          loading="lazy"
+          decoding="async"
+        >
+        <figcaption>Getting ready</figcaption>
+      </figure>
+      <figure>
+        <img
+          src="{{ '/assets/images/lifestyle/portrait.jpg' | relative_url }}"
+          width="900"
+          height="1200"
+          alt="A woman in sunglasses and statement earrings."
+          loading="lazy"
+          decoding="async"
+        >
+        <figcaption>The look</figcaption>
+      </figure>
+      <figure>
+        <img
+          src="{{ '/assets/images/lifestyle/accessories.jpg' | relative_url }}"
+          width="900"
+          height="1200"
+          alt="A flat-lay of a bow tie, sunglasses and a watch."
+          loading="lazy"
+          decoding="async"
+        >
+        <figcaption>The finishing touch</figcaption>
+      </figure>
+      <figure>
+        <img
+          src="{{ '/assets/images/lifestyle/cafe.jpg' | relative_url }}"
+          width="900"
+          height="1200"
+          alt="A cafe table with a coffee cup and a phone."
+          loading="lazy"
+          decoding="async"
+        >
+        <figcaption>Off the clock</figcaption>
+      </figure>
+      <figure>
+        <img
+          src="{{ '/assets/images/lifestyle/heels-wide.jpg' | relative_url }}"
+          width="1500"
+          height="844"
+          alt="Red high-heeled shoes on a dark surface."
+          loading="lazy"
+          decoding="async"
+        >
+        <figcaption>The shoes</figcaption>
+      </figure>
     </div>
   </section>
 
-  {%- comment -%} ── GUIDEBOOK RAIL ─────────────────────────────────────── {%- endcomment -%}
-  <section class="section" aria-labelledby="fresh-title">
+  {%- comment -%} ── CHAPTER 01 · START HERE ──────────────────────────────{%- endcomment -%}
+  <section class="field field--paper chapter" aria-labelledby="paths-title">
     <div class="wrap">
-      <div class="ed-head ed-head--row">
-        <div>
-          <p class="eyebrow">The guidebook</p>
-          <h2 class="ed-head__title" id="fresh-title">Fresh off the <em>press</em></h2>
-          <p class="ed-head__lede">
-            One new piece a day, laid out like a magazine. Swipe or scroll sideways — the whole set
-            is here.
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">The curriculum</p>
+          <h2 class="chapter__title" id="paths-title">Start here</h2>
+          <p class="chapter__lede">
+            Every guide stands alone, but they're sequenced. Start at the level that describes you
+            and work forward — most people begin at one.
           </p>
         </div>
-        <a class="link-arrow" href="{{ '/guidebook/' | relative_url }}">
-          Browse the guidebook
-          <svg class="icon icon--xs" aria-hidden="true">
-            <use href="#i-arrow"></use>
-          </svg>
-        </a>
-      </div>
-
-      {%- assign motifs = 'heel,lipstick,ring-light,hanger,mirror,envelope,lips,star,cassette,glass,flower,bow'
-        | split: ','
-      -%}
-      {%- assign mcount = motifs.size -%}
-      {%- assign fresh = site.posts | where_exp: 'p', "p.category != 'Roundup'" | slice: 0, 8 -%}
-      <div class="guidebook">
-        <ul class="guidebook__rail" tabindex="0" aria-label="The eight newest articles">
-          {%- for post in fresh %}
-            {%- assign mi = forloop.index0 | modulo: mcount -%}
-            {%- assign mi_motif = motifs[mi] -%}
-            {%- include plate.html item=post motif=mi_motif num=post.day %}
-          {%- endfor %}
-        </ul>
-      </div>
-    </div>
-  </section>
-  <section class="section" aria-labelledby="paths-title">
-    <div class="wrap">
-      <header class="section__head">
-        <p class="eyebrow">The curriculum</p>
-        <h2 class="section__title" id="paths-title">Three levels, read in order</h2>
-        <p class="section__lede">
-          Every guide stands alone, but they're sequenced. Start at the level that describes you and
-          work forward.
-        </p>
       </header>
 
-      <div class="paths">
+      <ol class="ledger">
         {%- for lvl in site.data.levels %}
-          {%- assign gcount = site.guides | where: 'level', lvl.key %}
-          <article class="path path--{{ lvl.key }}">
-            <div class="path__top">
-              <span class="path__kicker">{{ lvl.kicker }}</span>
-              <span class="path__count">{{ gcount.size }} guides</span>
-            </div>
-            <h3 class="path__title">
-              <a href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}">
-                {{- lvl.name -}}
-              </a>
-            </h3>
-            <p class="path__body">{{ lvl.blurb }}</p>
-            <ul class="path__list">
-              {%- assign items = site.guides | where: 'level', lvl.key | sort: 'order' %}
-              {%- for g in items limit: 3 %}
-                <li>
-                  <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
-                </li>
-              {%- endfor %}
-            </ul>
+          {%- assign items = site.guides | where: 'level', lvl.key | sort: 'order' %}
+          <li class="ledger__item ledger__item--{{ lvl.key }}">
             <a
-              class="path__cta"
+              class="ledger__link"
               href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}"
             >
-              Explore {{ lvl.name | downcase }}
-              <svg class="icon icon--xs" aria-hidden="true">
-                <use href="#i-arrow"></use>
-              </svg>
+              <span class="ledger__num" aria-hidden="true">0{{ forloop.index }}</span>
+              <span class="ledger__main">
+                <span class="ledger__kicker">{{ lvl.kicker }}</span>
+                <span class="ledger__name">{{ lvl.name }}</span>
+                <span class="ledger__blurb">{{ lvl.blurb }}</span>
+              </span>
+              <span class="ledger__meta">{{ items.size }} guides</span>
+              <span class="ledger__arrow" aria-hidden="true">
+                <svg class="icon" focusable="false">
+                  <use href="#i-arrow"></use>
+                </svg>
+              </span>
             </a>
-          </article>
+          </li>
         {%- endfor %}
-      </div>
+      </ol>
     </div>
   </section>
 
-  {%- comment -%} ── MANIFESTO ────────────────────────────────────────── {%- endcomment -%}
-  <section class="quote-wall" aria-label="What this site is for">
+  {%- comment -%} ── CHAPTER 02 · THE GUIDEBOOK (DARK FOLD) ───────────────{%- endcomment -%}
+  {%- if lead %}
+    <section class="field field--ink chapter" aria-labelledby="fresh-title">
+      <div class="wrap">
+        <header class="chapter__head">
+          <div class="chapter__heading">
+            <p class="chapter__kicker">The guidebook</p>
+            <h2 class="chapter__title" id="fresh-title">Fresh off the press</h2>
+          </div>
+        </header>
+
+        <div class="fold">
+          <div class="fold__lead">
+            <p class="pin">Guide 01 · start here</p>
+            <h3 class="fold__title">
+              <a href="{{ lead.url | relative_url }}">{{ lead.title }}</a>
+            </h3>
+            <p class="fold__lede">{{ lead.description }}</p>
+            <p class="ix__meta">
+              <span>{{ lead.reading_time }} min read</span>
+              <span aria-hidden="true">·</span>
+              <span>Starter track</span>
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--accent" href="{{ lead.url | relative_url }}">
+                Read it now
+                <svg class="icon icon--xs" aria-hidden="true">
+                  <use href="#i-arrow"></use>
+                </svg>
+              </a>
+              <a class="btn btn--ghost" href="{{ '/guidebook/' | relative_url }}">
+                The whole guidebook
+              </a>
+            </div>
+          </div>
+
+          <ol class="fold__briefs">
+            {%- for g in briefs %}
+              <li class="fold__brief">
+                <a href="{{ g.url | relative_url }}">
+                  <span class="fold__brief-n" aria-hidden="true"
+                    >0{{ forloop.index | plus: 1 -}}
+                  </span>
+                  <span class="fold__brief-t">{{ g.title }}</span>
+                  <span class="fold__brief-m">{{ g.reading_time }} min</span>
+                </a>
+              </li>
+            {%- endfor %}
+          </ol>
+        </div>
+      </div>
+    </section>
+  {%- endif -%}
+
+  {%- comment -%} ── MANIFESTO ──────────────────────────────────────────{%- endcomment -%}
+  <section class="field field--butter" aria-label="What this site is for">
     <div class="wrap">
       <span class="quote-wall__mark" aria-hidden="true">“</span>
       <p class="quote-wall__text">
@@ -246,15 +252,19 @@ body_class: "home"
     </div>
   </section>
 
-  {%- comment -%} ── LATEST ARTICLES ──────────────────────────────────── {%- endcomment -%}
-  <section class="section section--alt" aria-labelledby="latest-title">
+  {%- comment -%} ── CHAPTER 03 · THE JOURNAL ─────────────────────────────{%- endcomment -%}
+  <section class="field field--paper chapter" aria-labelledby="latest-title">
     <div class="wrap">
-      <header class="section__head section__head--row">
-        <div>
-          <p class="eyebrow">The journal</p>
-          <h2 class="section__title" id="latest-title">Latest articles</h2>
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">The journal</p>
+          <h2 class="chapter__title" id="latest-title">Today's notes</h2>
+          <p class="chapter__lede">
+            One short, practical piece every day: pricing experiments, awkward requests, ranking
+            wobbles, tax, burnout and the small habits that compound.
+          </p>
         </div>
-        <a class="link-arrow" href="{{ '/news/' | relative_url }}">
+        <a class="chapter__aside link-arrow" href="{{ '/news/' | relative_url }}">
           All articles
           <svg class="icon icon--xs" aria-hidden="true">
             <use href="#i-arrow"></use>
@@ -262,28 +272,33 @@ body_class: "home"
         </a>
       </header>
 
-      <div class="rail" role="list">
-        {%- assign latest = site.posts | where_exp: 'p', "p.category != 'Roundup'" | slice: 0, 6 %}
+      <div class="bento">
         {%- for post in latest %}
-          <div class="rail__item" role="listitem">
-            {% include card.html post=post %}
-          </div>
+          <article
+            class="bento__card{% if forloop.first %} bento__card--lead{% endif %}"
+            data-cat="{{ post.category_slug }}"
+          >
+            <a class="bento__link" href="{{ post.url | relative_url }}">
+              <span class="bento__kicker">{{ post.category }}</span>
+              <span class="bento__title">{{ post.title }}</span>
+              {%- if forloop.first %}
+                <span class="bento__excerpt">{{ post.description | truncatewords: 26 }}</span>
+              {%- endif %}
+              <span class="bento__meta">
+                {{ post.date | date: '%-d %b' }} · {{ post.reading_time }} min
+              </span>
+            </a>
+          </article>
         {%- endfor %}
       </div>
-    </div>
-  </section>
 
-  {%- comment -%} ── LATEST ROUNDUP ───────────────────────────────────── {%- endcomment -%}
-  {%- assign roundup = site.posts | where: 'category', 'Roundup' | first %}
-  {%- if roundup %}
-    <section class="section" aria-labelledby="roundup-title">
-      <div class="wrap">
-        <article class="feature">
+      {%- if roundup %}
+        <article class="feature mt-xl">
           <div class="feature__body">
-            <p class="eyebrow">Latest roundup · {{ roundup.date | date: '%-d %B %Y' }}</p>
-            <h2 class="feature__title" id="roundup-title">
+            <p class="pin">Monthly roundup</p>
+            <h3 class="feature__title" id="roundup-title">
               <a href="{{ roundup.url | relative_url }}">{{ roundup.theme }}</a>
-            </h2>
+            </h3>
             <p class="feature__lede">
               {{ roundup.article_count }} articles from the month, distilled into the handful that
               actually change how you work.
@@ -300,97 +315,62 @@ body_class: "home"
             {%- endfor %}
           </ol>
         </article>
-      </div>
-    </section>
-  {%- endif %}
+      {%- endif %}
+    </div>
+  </section>
 
-  {%- comment -%} ── TOPICS ───────────────────────────────────────────── {%- endcomment -%}
-  <section class="section section--alt" aria-labelledby="topics-title">
+  {%- comment -%} ── CHAPTER 04 · TOPICS ─────────────────────────────────{%- endcomment -%}
+  <section class="field field--lilac chapter" aria-labelledby="topics-title">
     <div class="wrap">
-      <header class="section__head">
-        <p class="eyebrow">Browse the journal</p>
-        <h2 class="section__title" id="topics-title">Pick a topic</h2>
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Browse the journal</p>
+          <h2 class="chapter__title" id="topics-title">Pick a topic</h2>
+          <p class="chapter__lede">
+            Thirteen threads that run through the whole year. Each one is a running file — start
+            anywhere and keep going.
+          </p>
+        </div>
       </header>
-      {%- assign topic_count = 0 -%}
-      {%- for c in site.data.categories -%}
-        {%- assign cposts = site.posts | where: 'category', c.name -%}
-        {%- if cposts.size > 0 -%}
-          {%- assign topic_count = topic_count | plus: 1 -%}
-        {%- endif -%}
-      {%- endfor -%}
-      <ul class="topics{% if topic_count >= 8 %} topics--bento{% endif %}">
+
+      <ul class="topic-wall">
         {%- for c in site.data.categories %}
-          {%- assign cposts = site.posts | where: 'category', c.name %}
-          {%- if cposts.size > 0 %}
-            <li>
-              <a
-                class="topic"
-                href="{{ '/news/category/' | append: c.slug | append: '/' | relative_url }}"
-                data-cat="{{ c.slug }}"
-              >
-                <span class="topic__name">{{ c.name }}</span>
-                <span class="topic__count">
-                  {{- cposts.size }} article{% if cposts.size != 1 %}s{% endif -%}
-                </span>
-              </a>
-            </li>
-          {%- endif %}
+          <li>
+            <a
+              class="topic-tile"
+              href="{{ '/news/category/' | append: c.slug | append: '/' | relative_url }}"
+              data-cat="{{ c.slug }}"
+            >
+              <span class="topic-tile__n" aria-hidden="true">
+                {{- forloop.index | prepend: '0' | slice: -2, 2 -}}
+              </span>
+              <span class="topic-tile__name">{{ c.name }}</span>
+              <span class="topic-tile__count">
+                {{- c.count }} article{% if c.count != 1 %}s{% endif -%}
+              </span>
+            </a>
+          </li>
         {%- endfor %}
       </ul>
     </div>
   </section>
 
-  {%- comment -%} ── BAND + GUIDEBOOK PROMO ────────────────────────────── {%- endcomment -%}
-  <div class="band">
-    <div class="wrap band__inner">
-      <span>Stripchat only</span>
-      <span class="band__dot" aria-hidden="true"></span>
-      <span>No ads</span>
-      <span class="band__dot" aria-hidden="true"></span>
-      <span>No affiliate links</span>
-      <span class="band__dot" aria-hidden="true"></span>
-      <span>No paywall</span>
-    </div>
-  </div>
-
-  <section class="section" aria-labelledby="promo-title">
+  {%- comment -%} ── CHAPTER 05 · THE PROMISE ────────────────────────────{%- endcomment -%}
+  <section class="field field--paper chapter" aria-labelledby="promise-title">
     <div class="wrap">
-      <div class="promo" data-cat="content">
-        <div class="promo__art" aria-hidden="true">
-          <svg class="motif" focusable="false">
-            <use href="#m-hanger"></use>
-          </svg>
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">The house rules</p>
+          <h2 class="chapter__title" id="promise-title">What this place is for</h2>
         </div>
-        <div class="promo__body">
-          <p class="eyebrow">Every room in the house</p>
-          <h2 class="promo__title" id="promo-title">
-            <a href="{{ '/guidebook/' | relative_url }}"
-              >The guidebook: all {{ site.guides.size }} guides, at a glance</a
-            >
-          </h2>
-          <p>
-            The complete curriculum as a gallery — starter, intermediate and advanced — plus every
-            monthly roundup, numbered and dated.
-          </p>
-          <p>
-            <a class="btn btn--ghost btn--sm" href="{{ '/guidebook/' | relative_url }}"
-              >Open the guidebook</a
-            >
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
+      </header>
 
-  {%- comment -%} ── TRUST / SUPPORT ──────────────────────────────────── {%- endcomment -%}
-  <section class="section">
-    <div class="wrap">
       <div class="promise">
         <div class="promise__item">
           <svg class="icon" aria-hidden="true">
             <use href="#i-shield"></use>
           </svg>
-          <h2>Stripchat only</h2>
+          <h3>Stripchat only</h3>
           <p>
             No cross-platform filler, no “try this other site” advice. Everything here is about one
             platform.
@@ -400,7 +380,7 @@ body_class: "home"
           <svg class="icon" aria-hidden="true">
             <use href="#i-book"></use>
           </svg>
-          <h2>Checkable</h2>
+          <h3>Checkable</h3>
           <p>
             Claims about payouts, scoring and rules are traced back to Stripchat's own documentation
             wherever possible.
@@ -410,7 +390,7 @@ body_class: "home"
           <svg class="icon" aria-hidden="true">
             <use href="#i-heart"></use>
           </svg>
-          <h2>Free, no catch</h2>
+          <h3>Free, no catch</h3>
           <p>
             No paywall, no email capture, no affiliate funnels. If it helped, you can leave a tip —
             that's the whole model.

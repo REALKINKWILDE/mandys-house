@@ -14,6 +14,19 @@
           >
         </a>
         <p>{{ site.description }}</p>
+        <ul class="social" aria-label="Elsewhere">
+          {%- for s in site.data.social %}
+            <li>
+              <a class="social__link" href="{{ s.url }}" rel="me noopener" target="_blank">
+                <svg class="social__icon" aria-hidden="true" focusable="false">
+                  <use href="#i-{{ s.icon }}"></use>
+                </svg>
+                <span class="social__name">{{ s.name }}</span>
+                <span class="sr-only">(opens in a new tab)</span>
+              </a>
+            </li>
+          {%- endfor %}
+        </ul>
         <p class="site-footer__meta">
           <span class="badge badge--18">18+</span>
           Free to read · no ads · no tracking

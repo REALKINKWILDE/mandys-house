@@ -19,16 +19,28 @@ layout: default
           </ol>
         </nav>
 
+        <div class="article__kicker-row">
+          <a
+            class="article__stamp"
+            href="{{ '/news/category/' | append: page.category_slug | append: '/' | relative_url }}"
+          >
+            {{- page.category -}}
+          </a>
+          {%- if page.day %}
+            <span class="ix__meta">No. {{ page.day }}</span>
+          {%- endif %}
+        </div>
+
         <h1 class="article__title">{{ page.title }}</h1>
 
-        <p class="article__meta">
+        <p class="article__dateline">
           <time datetime="{{ page.date | date_to_xmlschema }}">
             {{- page.date | date: '%-d %B %Y' -}}
           </time>
           <span aria-hidden="true">·</span>
           <span>{{ page.reading_time }} min read</span>
           <span aria-hidden="true">·</span>
-          <span>{{ page.category }}</span>
+          <span>Mandy's House</span>
         </p>
       </div>
     </header>

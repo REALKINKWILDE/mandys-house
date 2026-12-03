@@ -81,9 +81,6 @@ layout: default
 
     <article class="docs__main" data-level="safety-{{ page.pathway }}">
       <header class="docs__head">
-        <span class="docs__chapter" aria-hidden="true">
-          {{- page.order | prepend: '0' | slice: -2, 2 -}}
-        </span>
         <p class="eyebrow">{{ path.kicker }} · {{ stage.name }}</p>
         <h1 class="docs__title">{{ page.title }}</h1>
         {%- if page.subtitle %}
