@@ -45,6 +45,14 @@ about how much effort this work takes.
   <figcaption>Mandy's House — written with working Stripchat models</figcaption>
 </figure>
 
+<section class="about-band bleed">
+  <div class="about-band__inner">
+    <p class="about-band__kicker">The rule we work to</p>
+    <p class="about-band__statement">Safety first. <em>No hype.</em> No invented earnings — and
+    honest about how much effort this actually takes.</p>
+  </div>
+</section>
+
 ## Why Stripchat only
 
 Because mixing platforms produces advice that is subtly wrong everywhere. Stripchat's token
@@ -76,6 +84,14 @@ platform appears on this site, they are part of why you can trust it.
 Beyond the writing, the team answers questions directly where it can and points people
 towards the right support — including when the problem is a studio arrangement, a chargeback,
 a leak, or a person who will not take no for an answer.
+
+<p class="eyebrow">In the house</p>
+
+<ul class="photo-grid bleed" role="list">
+  <li>{%- include picture.html name="model-studio" alt="" width=900 height=1125 %}</li>
+  <li>{%- include picture.html name="heels" alt="" width=900 height=1125 %}</li>
+  <li>{%- include picture.html name="accessories" alt="" width=900 height=1125 %}</li>
+</ul>
 
 ## How the guides are made
 

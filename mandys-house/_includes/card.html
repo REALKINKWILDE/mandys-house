@@ -1,15 +1,14 @@
 {%- assign p = include.post -%}
 {%- comment -%}
   Illustrative photography, chosen deterministically so a post always gets the
-  same frame. The images are decorative — the title and excerpt carry the
-  meaning — so they are marked up with an empty alt.
+  same frame — and the same frame the article page shows. One list lives in
+  _config.yml, indexed by the article's edition number. The images are
+  decorative — the title and excerpt carry the meaning — so they are marked up
+  with an empty alt.
 {%- endcomment -%}
-{%- assign photos = 'model-pink,model-bw,model-red,model-studio,model-sparkle,heels,accessories,coffee,desk'
-  | split: ','
--%}
-{%- assign n = photos.size -%}
+{%- assign n = site.journal_photos.size -%}
 {%- assign pi = p.day | default: 1 | modulo: n -%}
-{%- assign card_photo = photos[pi] -%}
+{%- assign card_photo = site.journal_photos[pi] -%}
 <article class="card" data-cat="{{ p.category_slug }}">
   <a class="card__link" href="{{ p.url | relative_url }}">
     <span class="card__media" aria-hidden="true">

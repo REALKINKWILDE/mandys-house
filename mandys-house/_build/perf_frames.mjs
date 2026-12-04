@@ -27,6 +27,7 @@ const PAGES = {
   news: 'news/',
   faq: 'resources/faq/',
   search: 'search/',
+  about: 'about/',
 }
 
 const TYPES = {

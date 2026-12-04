@@ -45,6 +45,25 @@ layout: default
       </div>
     </header>
 
+    {%- comment -%}
+      The same frame the listing tile showed. Without it the article opened as
+      bare type while its own thumbnail had promised photography.
+    {%- endcomment -%}
+    {%- assign n = site.journal_photos.size -%}
+    {%- assign pi = page.day | default: 1 | modulo: n -%}
+    {%- assign hero_photo = site.journal_photos[pi] -%}
+    <figure class="article__art wrap">
+      {%-
+        include picture.html
+        name=hero_photo
+        alt=""
+        class="article__art-img"
+        width=1400
+        height=933
+        loading="eager"
+      %}
+    </figure>
+
     <div class="wrap article__layout">
       <div class="article__body">
         <div class="prose prose--article">

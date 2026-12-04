@@ -7,29 +7,48 @@ permalink: /roundups/
 {%- assign roundups = site.posts | where: 'category', 'Roundup' | sort: 'month' %}
 
 <main id="main" class="page">
-  <div class="wrap">
-    <header class="level-head">
-      <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
-        <ol>
-          <li><a href="{{ '/' | relative_url }}">Home</a></li>
-          <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
-          <li>Roundups</li>
-        </ol>
-      </nav>
-      <p class="eyebrow">Monthly</p>
-      <h1 class="level-head__title">Roundups</h1>
-      <p class="level-head__lede">
-        Twelve articles a week is a lot to keep up with. At the end of each month I pull out the
-        handful that actually changed how I work, plus a full index so you can find anything you
-        skipped.
-      </p>
-      <p class="category__meta">
-        <span>{{ roundups.size }} published</span>
-        <span aria-hidden="true">·</span>
-        <span>A new one on the first of each month</span>
-      </p>
-    </header>
+  {%- comment -%}
+    The house masthead, matching the journal and the guides hub. Roundups used
+    to be the only section on `.level-head`, which made it read as a different
+    page type for no reason.
+  {%- endcomment -%}
+  <header class="opener">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
+            <li>Roundups</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Monthly</p>
+        <h1 class="opener__title">Roundups</h1>
+        <p class="opener__lede">
+          Twelve articles a week is a lot to keep up with. At the end of each month I pull out the
+          handful that actually changed how I work, plus a full index so you can find anything you
+          skipped.
+        </p>
+        <p class="opener__meta">
+          <span>{{ roundups.size }} published</span>
+          <span aria-hidden="true">·</span>
+          <span>A new one on the first of each month</span>
+        </p>
+      </div>
+      <figure class="opener__photo">
+        {%-
+          include picture.html
+          name="coffee"
+          width=1400
+          height=1750
+          alt="A pour-over coffee being brewed on a desk."
+        %}
+        <figcaption>The monthlies</figcaption>
+      </figure>
+    </div>
+  </header>
 
+  <div class="wrap">
     <ul class="cover-stats" role="list">
       <li>
         <strong>{{ roundups.size }}</strong><span>published</span>

@@ -133,3 +133,18 @@ ui:
 seo:
   type: WebSite
   name: "Mandy's House"
+
+# ── Journal photography ────────────────────────────────────────────────────
+# One canonical list, indexed by the article's edition number. The listing
+# tile, the lead story and the article's own opener all read from this, so a
+# piece shows the same photograph wherever it appears.
+journal_photos:
+  - model-pink
+  - model-bw
+  - model-red
+  - model-studio
+  - model-sparkle
+  - heels
+  - accessories
+  - coffee
+  - desk

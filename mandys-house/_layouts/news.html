@@ -2,43 +2,59 @@
 layout: default
 ---
 {%- assign lead = paginator.posts | first -%}
-{%- assign lead_photos = 'model-red,model-studio,model-bw,model-pink,model-sparkle,heels,accessories,coffee,desk'
-  | split: ','
--%}
-{%- assign lead_photo_index = lead.day | default: 1 | modulo: lead_photos.size -%}
-{%- assign lead_photo = lead_photos[lead_photo_index] -%}
+{%- assign n = site.journal_photos.size -%}
+{%- assign lead_index = lead.day | default: 1 | modulo: n -%}
+{%- assign lead_photo = site.journal_photos[lead_index] -%}
 
 <main id="main">
-  <header class="journal-head">
-    <div class="wrap">
-      <div class="running-head">
-        <span>The journal</span>
-        <span>
-          Page {{ paginator.page }} of {{ paginator.total_pages }}
+  {%- comment -%}
+    The house masthead. Every top-level section page uses `.opener` — guides,
+    the journal, roundups, topics, archive, search. The guidebook is a magazine
+    cover and deliberately does not.
+  {%- endcomment -%}
+  <header class="opener">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li>The journal</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">The journal</p>
+        <h1 class="opener__title">One article a day</h1>
+        <p class="opener__lede">
+          Short, practical pieces on the things that come up when you actually do this: pricing
+          experiments, awkward requests, ranking wobbles, tax, burnout and the small habits that
+          compound.
+        </p>
+        <p class="opener__meta">
+          <span>Page {{ paginator.page }} of {{ paginator.total_pages }}</span>
           <span aria-hidden="true">·</span>
-          {{ paginator.total_posts }} articles
-        </span>
+          <span>{{ paginator.total_posts }} articles</span>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/news/categories/' | relative_url }}">Browse by topic</a>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/news/archive/' | relative_url }}">By date</a>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/feed.xml' | relative_url }}">
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-rss"></use>
+            </svg>
+            RSS
+          </a>
+        </p>
       </div>
-
-      <h1 class="journal-head__title">One article a day</h1>
-      <p class="chapter__lede">
-        Short, practical pieces on the things that come up when you actually do this: pricing
-        experiments, awkward requests, ranking wobbles, tax, burnout and the small habits that
-        compound.
-      </p>
-
-      <p class="article__dateline">
-        <a href="{{ '/news/categories/' | relative_url }}">Browse by topic</a>
-        <span aria-hidden="true">·</span>
-        <a href="{{ '/news/archive/' | relative_url }}">By date</a>
-        <span aria-hidden="true">·</span>
-        <a href="{{ '/feed.xml' | relative_url }}">
-          <svg class="icon icon--xs" aria-hidden="true">
-            <use href="#i-rss"></use>
-          </svg>
-          RSS
-        </a>
-      </p>
+      <figure class="opener__photo">
+        {%-
+          include picture.html
+          name="model-red"
+          width=1400
+          height=1750
+          alt="A model in a red coat against a pale studio wall."
+        %}
+        <figcaption>{{ site.time | date: '%B %Y' }}</figcaption>
+      </figure>
     </div>
   </header>
 
@@ -85,19 +101,7 @@ layout: default
       {%- endif -%}
 
       {%- for post in stream %}
-        {%- comment -%}
-          Every fifth entry takes the full row. Four single cells then fill a row
-          exactly at both the two- and four-column widths, so the spread never
-          leaves a gap behind it.
-        {%- endcomment -%}
-        {%- assign slot = forloop.index0 | modulo: 5 -%}
-        <li
-          {% if slot == 0 %}
-            class="is-feature"
-          {% endif %}
-        >
-          {% include card.html post=post %}
-        </li>
+        <li>{% include card.html post=post %}</li>
       {%- endfor %}
     </ul>
   </section>
