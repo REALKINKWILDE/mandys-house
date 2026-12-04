@@ -52,15 +52,15 @@ layout: default
   </section>
 
   {%- if lvl.image %}
+    {%- assign level_image_stem = lvl.image | split: '/' | last | remove: '.jpg' %}
     <figure class="band-photo">
-      <img
-        src="{{ lvl.image | relative_url }}"
-        width="1400"
-        height="1750"
-        alt="{{ lvl.image_alt }}"
-        loading="lazy"
-        decoding="async"
-      >
+      {%-
+        include picture.html
+        name=level_image_stem
+        alt=lvl.image_alt
+        width=1400
+        height=1750
+      %}
     </figure>
   {%- endif %}
 

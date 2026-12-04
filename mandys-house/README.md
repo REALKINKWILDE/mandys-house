@@ -378,6 +378,58 @@ the cached guide.
 The app installs as a standalone window on Chrome/Edge/Android and via *Add to Home
 Screen* on iOS, where `apple-touch-icon` and the `apple-mobile-web-app-*` metas apply.
 
+### Photography (`_includes/picture.html`)
+
+Every content photograph goes through one include. It emits a `<picture>` with four
+sources — desktop and mobile, each in a light and a dark grade — plus the `<img>` fallback,
+so the same slot serves a phone in light mode and a desktop in dark mode with different
+art.
+
+```liquid
+{% include picture.html name="model-pink" alt="A model holding a straw hat against a
+pink wall." width=1400 height=1750 %}
+```
+
+`name` is the stem only; the include builds the URLs. Four files must exist beside each
+other in `assets/images/lifestyle/`:
+
+| File | Serves |
+|---|---|
+| `foo.jpg` | desktop, light — also the `<img>` fallback |
+| `foo-mobile.jpg` | below 48rem, light — a centred 3:4 crop |
+| `foo-dark.jpg` | desktop, dark — cool, desaturated grade |
+| `foo-mobile-dark.jpg` | below 48rem, dark |
+
+**Source order matters.** The dark desktop and dark mobile sources come first, so a
+visitor whose system is set to dark gets the dark art with JavaScript disabled. Then the
+light desktop and light mobile sources, then the `<img>`.
+
+**The manual toggle.** `<source media>` cannot see `data-theme`, so `main.js` rewrites
+`srcset` from the `data-light` / `data-dark` attributes the include carries on every
+source and on the image. Toggling the theme therefore swaps the art immediately; with JS
+off the system preference still decides.
+
+**<picture> is not a box.** The reset sets `picture { display: contents }`, so the `<img>`
+stays the child of whatever contains it and every existing selector (`.card__media img`,
+`.hero__media img`, `.opener__photo img`) and grid relationship keeps working.
+
+Generate or refresh the variants after adding a photo (macOS: needs the Swift toolchain,
+which ships with the Command Line Tools):
+
+```bash
+npm run images   # swift _build/make_image_variants.swift assets/images/lifestyle
+```
+
+The script writes `-mobile`, `-dark` and `-mobile-dark` for every plain `foo.jpg` it
+finds and never touches the originals. The dark grade is a derivation — desaturated,
+cooler, slightly vignetted — so the light and dark sets genuinely differ. If you shoot or
+licence a dedicated dark-mode frame for a photograph, just overwrite `foo-dark.jpg` and
+`foo-mobile-dark.jpg` with it and leave the script alone; it will only regenerate files
+it is asked to.
+
+Keep `alt` descriptive, or `alt=""` when the frame is decorative (the journal cards and
+the guidebook cover pass an empty alt, because the heading and caption carry the meaning).
+
 ## Sitemaps
 
 `/sitemap.xml` is a **sitemap index** pointing at section sitemaps, all generated from

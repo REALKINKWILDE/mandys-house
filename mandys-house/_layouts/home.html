@@ -57,14 +57,15 @@ body_class: "home"
     </div>
 
     <figure class="hero__media">
-      <img
-        src="{{ '/assets/images/lifestyle/heels.jpg' | relative_url }}"
-        width="1100"
-        height="1375"
+      {%-
+        include picture.html
+        name="heels"
+        width=1100
+        height=1375
         alt="A pair of red high-heeled shoes on a dark floor, beside a white pair."
+        loading="eager"
         fetchpriority="high"
-        decoding="async"
-      >
+      %}
     </figure>
   </section>
 
@@ -81,58 +82,53 @@ body_class: "home"
 
   <section class="hero__strip" aria-label="A look inside the guidebook" tabindex="0">
     <figure>
-      <img
-        src="{{ '/assets/images/lifestyle/model-pink.jpg' | relative_url }}"
-        width="1400"
-        height="1750"
+      {%-
+        include picture.html
+        name="model-pink"
+        width=1400
+        height=1750
         alt="A model in denim shorts and a pale top, holding a straw hat, against a pink wall."
-        loading="lazy"
-        decoding="async"
-      >
+      %}
       <figcaption>Getting ready</figcaption>
     </figure>
     <figure>
-      <img
-        src="{{ '/assets/images/lifestyle/model-bw.jpg' | relative_url }}"
-        width="1400"
-        height="1750"
+      {%-
+        include picture.html
+        name="model-bw"
+        width=1400
+        height=1750
         alt="A model in a black dress photographed in black and white against a white wall."
-        loading="lazy"
-        decoding="async"
-      >
+      %}
       <figcaption>The look</figcaption>
     </figure>
     <figure>
-      <img
-        src="{{ '/assets/images/lifestyle/accessories.jpg' | relative_url }}"
-        width="900"
-        height="1200"
+      {%-
+        include picture.html
+        name="accessories"
+        width=900
+        height=1200
         alt="A flat-lay of a bow tie, sunglasses, a watch and a phone."
-        loading="lazy"
-        decoding="async"
-      >
+      %}
       <figcaption>The finishing touch</figcaption>
     </figure>
     <figure>
-      <img
-        src="{{ '/assets/images/lifestyle/model-red.jpg' | relative_url }}"
-        width="1400"
-        height="1750"
+      {%-
+        include picture.html
+        name="model-red"
+        width=1400
+        height=1750
         alt="A model in a red tailored jacket photographed against a pale wall."
-        loading="lazy"
-        decoding="async"
-      >
+      %}
       <figcaption>On camera</figcaption>
     </figure>
     <figure>
-      <img
-        src="{{ '/assets/images/lifestyle/heels-wide.jpg' | relative_url }}"
-        width="1500"
-        height="844"
+      {%-
+        include picture.html
+        name="heels-wide"
+        width=1500
+        height=844
         alt="Red high-heeled shoes on a dark surface."
-        loading="lazy"
-        decoding="async"
-      >
+      %}
       <figcaption>The shoes</figcaption>
     </figure>
   </section>
@@ -314,14 +310,13 @@ body_class: "home"
   {%- comment -%} ── SPREAD · THE HOUSE STYLE ─────────────────────────────{%- endcomment -%}
   <section class="spread" aria-labelledby="spread-title">
     <figure class="spread__bleed">
-      <img
-        src="{{ '/assets/images/lifestyle/model-studio.jpg' | relative_url }}"
-        width="1400"
-        height="1750"
+      {%-
+        include picture.html
+        name="model-studio"
+        width=1400
+        height=1750
         alt="A model in a lilac suit seated on a chair between two potted plants."
-        loading="lazy"
-        decoding="async"
-      >
+      %}
     </figure>
 
     <div class="wrap spread__wrap">

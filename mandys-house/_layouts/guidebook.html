@@ -52,24 +52,23 @@ layout: default
     </div>
 
     <div class="cover__plate" aria-hidden="true">
-      <img
+      {%-
+        include picture.html
+        name="model-sparkle"
+        alt=""
         class="cover__photo"
-        src="{{ '/assets/images/lifestyle/model-sparkle.jpg' | relative_url }}"
-        alt=""
-        width="1400"
-        height="1750"
+        width=1400
+        height=1750
         loading="eager"
-        decoding="async"
-      >
-      <img
-        class="cover__photo cover__photo--b"
-        src="{{ '/assets/images/lifestyle/model-pink.jpg' | relative_url }}"
+      %}
+      {%-
+        include picture.html
+        name="model-pink"
         alt=""
-        width="1400"
-        height="1750"
-        loading="lazy"
-        decoding="async"
-      >
+        class="cover__photo cover__photo--b"
+        width=1400
+        height=1750
+      %}
       <span class="cover__num">{{ total }}</span>
       <p class="cover__caption"><span>Mandy's House</span><span>Stripchat</span></p>
     </div>

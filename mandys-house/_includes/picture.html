@@ -1,0 +1,68 @@
+{%- comment -%}
+  Art-directed photograph.
+
+  Every content image on the site uses this include. It renders a <picture>
+  with four sources — desktop/mobile × light/dark — and an <img> fallback, so
+  the right frame is picked by viewport width, and the dark theme gets a
+  different grade of the photograph rather than a dimmed copy of the light one.
+
+  Without JavaScript the `prefers-color-scheme` sources handle a visitor whose
+  system is set to dark. With JavaScript, `main.js` rewrites the `srcset` from
+  the data-light / data-dark attributes whenever the theme toggle is used, so
+  the manual switch produces exactly the same result.
+
+  Params:
+    name          – stem in assets/images/lifestyle, without extension (required)
+    alt           – alt text; pass "" for decorative frames (required)
+    width/height  – intrinsic size of the desktop frame (defaults 1400×1750)
+    class         – class for the <img>
+    loading       – "lazy" (default) or "eager"
+    fetchpriority – "high" for the one image above the fold
+{%- endcomment -%}
+{%- assign stem = '/assets/images/lifestyle/' | append: include.name -%}
+{%- assign light = stem | append: '.jpg' | relative_url -%}
+{%- assign light_mobile = stem | append: '-mobile.jpg' | relative_url -%}
+{%- assign dark = stem | append: '-dark.jpg' | relative_url -%}
+{%- assign dark_mobile = stem | append: '-mobile-dark.jpg' | relative_url -%}
+<picture data-picture>
+  <source
+    media="(min-width: 48rem) and (prefers-color-scheme: dark)"
+    srcset="{{ dark }}"
+    data-light="{{ light }}"
+    data-dark="{{ dark }}"
+  >
+  <source
+    media="(max-width: 47.99rem) and (prefers-color-scheme: dark)"
+    srcset="{{ dark_mobile }}"
+    data-light="{{ light_mobile }}"
+    data-dark="{{ dark_mobile }}"
+  >
+  <source
+    media="(min-width: 48rem)"
+    srcset="{{ light }}"
+    data-light="{{ light }}"
+    data-dark="{{ dark }}"
+  >
+  <source
+    media="(max-width: 47.99rem)"
+    srcset="{{ light_mobile }}"
+    data-light="{{ light_mobile }}"
+    data-dark="{{ dark_mobile }}"
+  >
+  <img
+    {%- if include.class %}
+      class="{{ include.class }}"
+    {% endif %}
+    src="{{ light }}"
+    data-light="{{ light }}"
+    data-dark="{{ dark }}"
+    alt="{{ include.alt }}"
+    width="{{ include.width | default: 1400 }}"
+    height="{{ include.height | default: 1750 }}"
+    loading="{{ include.loading | default: 'lazy' }}"
+    decoding="async"
+    {%- if include.fetchpriority %}
+      fetchpriority="{{ include.fetchpriority }}"
+    {% endif %}
+  >
+</picture>

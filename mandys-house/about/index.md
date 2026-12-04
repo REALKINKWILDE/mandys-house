@@ -36,14 +36,12 @@ be the resource I wished existed — safety first, no hype, no invented earnings
 about how much effort this work takes.
 
 <figure class="page-band bleed">
-  <img
-    src="{{ '/assets/images/lifestyle/model-red.jpg' | relative_url }}"
+  {%- include picture.html
+    name="model-red"
     alt="A model in a red high-necked top photographed against a pale sky."
-    width="1400"
-    height="600"
-    loading="lazy"
-    decoding="async"
-  >
+    width=1400
+    height=600
+  %}
   <figcaption>Mandy's House — written with working Stripchat models</figcaption>
 </figure>
 

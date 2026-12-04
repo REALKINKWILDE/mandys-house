@@ -61,13 +61,14 @@ layout: default
             </p>
           </div>
           <figure class="lead-story__art" aria-hidden="true">
-            <img
-              src="{{ '/assets/images/lifestyle/' | append: lead_photo | append: '.jpg' | relative_url }}"
+            {%-
+              include picture.html
+              name=lead_photo
               alt=""
-              width="1200"
-              height="900"
-              decoding="async"
-            >
+              width=1200
+              height=900
+              loading="eager"
+            %}
           </figure>
         </article>
       </div>

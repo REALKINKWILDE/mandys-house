@@ -24,13 +24,15 @@
   <a class="plate__link" href="{{ p.url | relative_url }}">
     <span class="plate__frame">
       {%- if include.img %}
-        <img
+        {%- assign stem = include.img | split: '/' | last | remove: '.jpg' -%}
+        {%-
+          include picture.html
+          name=stem
+          alt=include.alt
           class="plate__img"
-          src="{{ include.img | relative_url }}"
-          alt="{{ include.alt }}"
-          loading="lazy"
-          decoding="async"
-        >
+          width=1400
+          height=1750
+        %}
       {%- endif %}
       <svg class="plate__motif motif" aria-hidden="true" focusable="false">
         <use href="#m-{{ motif }}"></use>

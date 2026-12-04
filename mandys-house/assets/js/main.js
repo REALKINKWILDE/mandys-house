@@ -19,6 +19,28 @@
     btn.setAttribute("aria-pressed", currentScheme() === "dark" ? "true" : "false");
   }
 
+  /* Art direction follows the theme. Every <picture data-picture> carries
+     both URL sets; the markup already handles a dark system preference, and
+     this makes the manual toggle do the same thing. */
+  function paintPictures() {
+    var dark = currentScheme() === "dark";
+    doc.querySelectorAll("[data-picture]").forEach(function (picture) {
+      picture.querySelectorAll("source").forEach(function (source) {
+        var next = dark ? source.dataset.dark : source.dataset.light;
+        if (next && source.getAttribute("srcset") !== next) {
+          source.setAttribute("srcset", next);
+        }
+      });
+      var img = picture.querySelector("img");
+      if (img) {
+        var next = dark ? img.dataset.dark : img.dataset.light;
+        if (next && img.getAttribute("src") !== next) {
+          img.setAttribute("src", next);
+        }
+      }
+    });
+  }
+
   doc.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
     paintToggle(btn);
     btn.addEventListener("click", function () {
@@ -28,6 +50,7 @@
         localStorage.setItem("mh-theme", next);
       } catch (e) {}
       paintToggle(btn);
+      paintPictures();
     });
   });
 
@@ -35,8 +58,11 @@
   try {
     window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () {
       doc.querySelectorAll("[data-theme-toggle]").forEach(paintToggle);
+      paintPictures();
     });
   } catch (e) {}
+
+  paintPictures();
 
   /* ── 2. Mobile drawer: full-screen panel + accordions ────
      The panel, the expanders and the close control are all native

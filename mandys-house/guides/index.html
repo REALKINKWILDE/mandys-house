@@ -33,14 +33,13 @@ permalink: /guides/
         </p>
       </div>
       <figure class="opener__photo">
-        <img
-          src="{{ '/assets/images/lifestyle/model-bw.jpg' | relative_url }}"
-          width="1400"
-          height="1750"
+        {%-
+          include picture.html
+          name="model-bw"
+          width=1400
+          height=1750
           alt="A model in a black dress standing against a white studio wall."
-          loading="lazy"
-          decoding="async"
-        >
+        %}
         <figcaption>Starter → advanced</figcaption>
       </figure>
     </div>

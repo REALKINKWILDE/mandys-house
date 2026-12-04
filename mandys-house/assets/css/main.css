@@ -36,10 +36,15 @@
 
   img,
   svg,
-  picture,
   video {
     display: block;
     max-width: 100%;
+  }
+
+  /* <picture> is a source-selector, not a box: keeping it out of the box tree
+     means every existing img selector and grid/flex relationship still holds */
+  picture {
+    display: contents;
   }
 
   input,

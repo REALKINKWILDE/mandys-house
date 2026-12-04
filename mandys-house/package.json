@@ -2,7 +2,7 @@
   "name": "mandys-house",
   "version": "1.0.0",
   "private": true,
-  "description": "Static site for Mandy's House \u2014 Stripchat guides, journal and monthly roundups. Jekyll source, npm only for tooling.",
+  "description": "Static site for Mandy's House — Stripchat guides, journal and monthly roundups. Jekyll source, npm only for tooling.",
   "license": "UNLICENSED",
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
@@ -25,7 +25,8 @@
     "icons": "python3 _build/make_icons.py",
     "splash": "python3 _build/make_splash.py",
     "pwa": "node _build/pwa_check.js",
-    "content": "python3 _build/migrate.py && python3 _build/make_pages.py"
+    "content": "python3 _build/migrate.py && python3 _build/make_pages.py",
+    "images": "swift _build/make_image_variants.swift assets/images/lifestyle"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

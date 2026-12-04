@@ -32,15 +32,15 @@ layout: default
         </div>
 
         {%- if page.portrait %}
+          {%- assign portrait_stem = page.portrait | split: '/' | last | remove: '.jpg' -%}
           <figure class="opener__photo">
-            <img
-              src="{{ page.portrait | relative_url }}"
-              width="1400"
-              height="1750"
-              alt="{{ page.portrait_alt }}"
-              loading="lazy"
-              decoding="async"
-            >
+            {%-
+              include picture.html
+              name=portrait_stem
+              alt=page.portrait_alt
+              width=1400
+              height=1750
+            %}
             {%- if page.portrait_caption %}
               <figcaption>{{ page.portrait_caption }}</figcaption>
             {% endif %}

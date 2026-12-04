@@ -9,17 +9,11 @@
 -%}
 {%- assign n = photos.size -%}
 {%- assign pi = p.day | default: 1 | modulo: n -%}
+{%- assign card_photo = photos[pi] -%}
 <article class="card" data-cat="{{ p.category_slug }}">
   <a class="card__link" href="{{ p.url | relative_url }}">
     <span class="card__media" aria-hidden="true">
-      <img
-        src="{{ '/assets/images/lifestyle/' | append: photos[pi] | append: '.jpg' | relative_url }}"
-        alt=""
-        width="900"
-        height="506"
-        loading="lazy"
-        decoding="async"
-      >
+      {%- include picture.html name=card_photo alt="" width=900 height=506 %}
     </span>
     <span class="card__body">
       <span class="card__top">
