@@ -2,6 +2,11 @@
 layout: default
 ---
 {%- assign lead = paginator.posts | first -%}
+{%- assign lead_photos = 'model-red,model-studio,model-bw,model-pink,model-sparkle,heels,accessories,cafe,desk'
+  | split: ','
+-%}
+{%- assign lead_photo_index = lead.day | default: 1 | modulo: lead_photos.size -%}
+{%- assign lead_photo = lead_photos[lead_photo_index] -%}
 
 <main id="main">
   <header class="journal-head">
@@ -55,9 +60,15 @@ layout: default
               <span>{{ lead.reading_time }} min read</span>
             </p>
           </div>
-          <div class="lead-story__art" aria-hidden="true">
-            <span>{{ lead.day }}</span>
-          </div>
+          <figure class="lead-story__art" aria-hidden="true">
+            <img
+              src="{{ '/assets/images/lifestyle/' | append: lead_photo | append: '.jpg' | relative_url }}"
+              alt=""
+              width="1200"
+              height="900"
+              decoding="async"
+            >
+          </figure>
         </article>
       {%- endif -%}
 

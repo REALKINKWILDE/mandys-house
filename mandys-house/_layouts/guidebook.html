@@ -10,6 +10,8 @@ layout: default
   | split: ','
 -%}
 {%- assign mcount = motifs.size -%}
+{%- assign palette = 'tone-1,tone-2,tone-3,tone-4,tone-5,tone-6' | split: ',' -%}
+{%- assign pcount = palette.size -%}
 {%- assign total = starter.size
   | plus: intermediate.size
   | plus: advanced.size
@@ -136,7 +138,9 @@ layout: default
         {%- for g in starter %}
           {%- assign mi = forloop.index0 | modulo: mcount %}
           {%- assign mi_motif = motifs[mi] -%}
-          {%- include plate.html item=g kicker="Starter" motif=mi_motif num=g.order tone="starter" %}
+          {%- assign pidx = forloop.index0 | modulo: pcount -%}
+          {%- assign ptone = palette[pidx] -%}
+          {%- include plate.html item=g kicker="Starter" motif=mi_motif num=g.order tone=ptone %}
         {%- endfor %}
       </ul>
     </div>
@@ -157,7 +161,9 @@ layout: default
         {%- for g in intermediate %}
           {%- assign mi = forloop.index0 | plus: 5 | modulo: mcount %}
           {%- assign mi_motif = motifs[mi] -%}
-          {%- include plate.html item=g kicker="Intermediate" motif=mi_motif num=g.order tone="intermediate" %}
+          {%- assign pidx = forloop.index0 | plus: 1 | modulo: pcount -%}
+          {%- assign ptone = palette[pidx] -%}
+          {%- include plate.html item=g kicker="Intermediate" motif=mi_motif num=g.order tone=ptone %}
         {%- endfor %}
       </ul>
     </div>
@@ -178,7 +184,9 @@ layout: default
         {%- for g in advanced %}
           {%- assign mi = forloop.index0 | plus: 9 | modulo: mcount %}
           {%- assign mi_motif = motifs[mi] -%}
-          {%- include plate.html item=g kicker="Advanced" motif=mi_motif num=g.order tone="advanced" %}
+          {%- assign pidx = forloop.index0 | plus: 2 | modulo: pcount -%}
+          {%- assign ptone = palette[pidx] -%}
+          {%- include plate.html item=g kicker="Advanced" motif=mi_motif num=g.order tone=ptone %}
         {%- endfor %}
       </ul>
     </div>
@@ -212,7 +220,9 @@ layout: default
           {%- for g in items %}
             {%- assign mi = forloop.index0 | plus: 2 | modulo: mcount %}
             {%- assign mi_motif = motifs[mi] -%}
-            {%- include plate.html item=g kicker=p.name motif=mi_motif num=g.order tone=tone %}
+            {%- assign pidx = forloop.index0 | plus: 3 | modulo: pcount -%}
+            {%- assign ptone = palette[pidx] -%}
+            {%- include plate.html item=g kicker=p.name motif=mi_motif num=g.order tone=ptone %}
           {%- endfor %}
         </ul>
       {%- endfor %}
@@ -243,7 +253,9 @@ layout: default
           {%- for r in roundups %}
             {%- assign mi = forloop.index0 | plus: 3 | modulo: mcount %}
             {%- assign mi_motif = motifs[mi] -%}
-            {%- include plate.html item=r kicker="Roundup" motif=mi_motif wide=true tone="roundups" %}
+            {%- assign pidx = forloop.index0 | plus: 4 | modulo: pcount -%}
+            {%- assign ptone = palette[pidx] -%}
+            {%- include plate.html item=r kicker="Roundup" motif=mi_motif wide=true tone=ptone %}
           {%- endfor %}
         </ul>
       </div>
