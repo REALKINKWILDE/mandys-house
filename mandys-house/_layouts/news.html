@@ -2,7 +2,7 @@
 layout: default
 ---
 {%- assign lead = paginator.posts | first -%}
-{%- assign lead_photos = 'model-red,model-studio,model-bw,model-pink,model-sparkle,heels,accessories,cafe,desk'
+{%- assign lead_photos = 'model-red,model-studio,model-bw,model-pink,model-sparkle,heels,accessories,coffee,desk'
   | split: ','
 -%}
 {%- assign lead_photo_index = lead.day | default: 1 | modulo: lead_photos.size -%}
