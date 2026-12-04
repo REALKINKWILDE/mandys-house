@@ -2,7 +2,7 @@
   "name": "mandys-house",
   "version": "1.0.0",
   "private": true,
-  "description": "Static site for Mandy's House — Stripchat guides, journal and monthly roundups. Jekyll source, npm only for tooling.",
+  "description": "Static site for Mandy's House \u2014 Stripchat guides, journal and monthly roundups. Jekyll source, npm only for tooling.",
   "license": "UNLICENSED",
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
@@ -10,8 +10,9 @@
   "scripts": {
     "start": "bundle exec jekyll serve --livereload --future",
     "serve": "bundle exec jekyll serve",
-    "build": "bundle exec jekyll build",
-    "build:future": "bundle exec jekyll build --future",
+    "build": "bundle exec jekyll build && npm run css:prefix",
+    "build:future": "bundle exec jekyll build --future && npm run css:prefix",
+    "css:prefix": "postcss _site/assets/css/main.css -o _site/assets/css/main.css",
     "clean": "bundle exec jekyll clean",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -29,9 +30,12 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@shopify/prettier-plugin-liquid": "^1.11.8",
+    "autoprefixer": "^10.7.1",
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
     "markdownlint-cli2": "^0.24.2",
+    "postcss": "^8.5.34",
+    "postcss-cli": "^12.0.0",
     "prettier": "^3.10.2",
     "stylelint": "^18.2.0",
     "stylelint-config-standard": "^41.1.0"

@@ -1,0 +1,16 @@
+# What autoprefixer targets.
+#
+# The stylesheet leans on modern CSS on purpose — cascade layers, light-dark(),
+# color-mix(), individual transform properties — so anything that cannot run
+# those features is out of scope anyway. These queries keep the prefixes that
+# still earn their place (text-size-adjust, user-select, form appearance,
+# backdrop-filter) without dragging in IE-era noise.
+last 2 Chrome versions
+last 2 Firefox versions
+last 2 Safari versions
+last 2 iOS versions
+last 2 Edge versions
+last 2 Samsung versions
+Firefox ESR
+not dead
+not op_mini all

@@ -92,6 +92,20 @@ jobs:
           # Becomes the service-worker cache name and registration version.
           SW_VERSION: ${{ github.sha }}
 
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: mandys-house/package-lock.json
+
+      - name: Install Node tooling
+        working-directory: mandys-house
+        run: npm ci
+
+      - name: Add vendor prefixes
+        working-directory: mandys-house
+        run: npm run css:prefix
+
       - name: Audit links, ids, Liquid and sitemaps
         working-directory: mandys-house
         shell: bash
