@@ -667,6 +667,11 @@
     max-width: 46rem;
   }
 
+  /* reference pages run wider than a reading measure */
+  .page__inner--wide {
+    max-width: 60rem;
+  }
+
   .crumbs {
     font-size: var(--step--1);
     color: var(--ink-3);
@@ -2551,9 +2556,6 @@
   }
 
   .aside-card {
-    border: var(--border-w) solid var(--line);
-    border-radius: var(--radius-m);
-    background: var(--surface-2);
     padding: var(--space-m);
     font-size: var(--step--1);
   }
@@ -2736,34 +2738,6 @@
 
   .docs__list .is-current .docs__num {
     color: var(--accent);
-  }
-
-  .docs__head {
-    max-width: 68ch;
-    margin-bottom: var(--space-l);
-  }
-
-  .docs__title {
-    font-size: var(--step-4);
-    line-height: 1.06;
-    letter-spacing: -0.025em;
-    margin-block: var(--space-2xs) var(--space-s);
-  }
-
-  .docs__subtitle {
-    font-size: var(--step-1);
-    line-height: 1.5;
-    color: var(--ink-2);
-    max-width: 42rem;
-  }
-
-  .docs__meta {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    margin-top: var(--space-m);
-    font-size: var(--step--1);
-    color: var(--ink-3);
   }
 
   /* ────────────────────────────────────────────────────── pagination ── */
@@ -3096,26 +3070,8 @@
     display: flex;
     flex-direction: column;
     gap: 0.35rem;
-    padding: var(--space-m);
-    border-radius: var(--radius-m);
-    border: var(--border-w) solid var(--line);
-    background: var(--surface);
     text-decoration: none;
-    transition:
-      border-color 0.16s,
-      transform 0.16s,
-      box-shadow 0.16s;
-  }
-
-  .tip-card:hover {
-    border-color: var(--accent);
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-sm);
-  }
-
-  .tip-card__name {
-    font-weight: 650;
-    font-size: var(--step-1);
+    transition: background-color 0.16s ease;
   }
 
   .tip-card__blurb {
@@ -3597,28 +3553,35 @@
     list-style: none;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-    gap: var(--space-m);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 0;
+  }
+
+  .resource-grid > li {
+    border-block-start: 1px solid var(--line-strong);
+    border-block-end: 1px solid var(--line-strong);
+    border-inline-start: 1px solid var(--line-strong);
   }
 
   .resource-card {
     display: grid;
     gap: 0.4rem;
+    align-content: start;
     height: 100%;
-    padding: var(--space-l);
-    border: var(--border-w) solid var(--line);
-    border-radius: var(--radius-l);
-    background: var(--surface);
+    padding: var(--space-m);
+    color: var(--ink);
     text-decoration: none;
-    box-shadow: var(--shadow-sm);
-    transition:
-      border-color 0.16s,
-      transform 0.16s;
+    transition: background-color 0.16s ease;
   }
 
   .resource-card:hover {
-    border-color: var(--accent);
-    transform: translateY(-2px);
+    background: var(--bg-sunken);
+  }
+
+  .resource-card:hover h2 {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.12em;
   }
 
   .resource-card .icon {
@@ -3658,22 +3621,29 @@
 
   @media (min-width: 46rem) {
     .glossary {
-      grid-template-columns: 11.5rem minmax(0, 1fr);
-      column-gap: var(--space-m);
+      grid-template-columns: 12rem minmax(0, 1fr);
+      column-gap: var(--space-l);
+    }
+
+    .glossary dt,
+    .glossary dd {
+      border-block-start: 1px solid var(--line-strong);
     }
   }
 
   .glossary dt {
-    font-weight: 700;
-    font-size: var(--step--1);
-    padding-top: var(--space-m);
+    font-family: var(--font-display);
+    font-size: var(--step-1);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    padding-block: var(--space-m) var(--space-2xs);
     color: var(--ink);
   }
 
   .glossary dd {
     margin: 0;
-    padding: var(--space-m) 0 var(--space-m) var(--space-m);
-    border-left: 2px solid var(--line);
+    padding-block: var(--space-m);
     color: var(--ink-2);
     font-size: var(--step--1);
     line-height: 1.65;
@@ -3681,28 +3651,25 @@
 
   @media (max-width: 45.99rem) {
     .glossary dd {
-      border-left: 0;
-      padding-left: 0;
-      padding-top: 0;
+      padding-block: 0 var(--space-m);
+      padding-inline-start: var(--space-s);
+      border-inline-start: 2px solid var(--line);
     }
   }
 
-  /* FAQ ------------------------------------------------------- */
+  /* FAQ: a ruled index of questions, not a stack of accordion cards */
   .faq {
     display: grid;
-    gap: var(--space-2xs);
+    gap: 0;
+    margin-block: var(--space-m) var(--space-l);
+    border-block-start: 2px solid var(--ink);
   }
 
   .faq__item {
-    border: var(--border-w) solid var(--line);
-    border-radius: var(--radius-m);
-    background: var(--surface);
-    padding: var(--space-s) var(--space-m);
-  }
-
-  .faq__item[open] {
-    border-color: var(--line-strong);
-    background: var(--surface-2);
+    border: 0;
+    border-block-end: 1px solid var(--line-strong);
+    background: transparent;
+    padding: 0;
   }
 
   .faq__item summary {
@@ -3710,10 +3677,19 @@
     align-items: baseline;
     justify-content: space-between;
     gap: var(--space-s);
+    padding-block: var(--space-s);
     cursor: pointer;
     list-style: none;
-    font-weight: 600;
-    font-size: var(--step-0);
+    font-family: var(--font-display);
+    font-size: var(--step-2);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+
+  .faq__item summary:hover {
+    color: var(--accent);
   }
 
   .faq__item summary::-webkit-details-marker {
@@ -3722,11 +3698,11 @@
 
   .faq__item summary::after {
     content: "+";
-    font-family: var(--font-display);
-    font-size: 1.4rem;
+    flex: none;
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
     line-height: 1;
     color: var(--accent);
-    flex: none;
   }
 
   .faq__item[open] summary::after {
@@ -3736,9 +3712,9 @@
   .faq__body {
     display: grid;
     gap: 0.6rem;
-    padding-top: var(--space-s);
-    margin-top: var(--space-s);
-    border-top: var(--border-w) solid var(--line);
+    padding-block: 0 var(--space-m);
+    padding-inline-start: var(--space-m);
+    border-inline-start: 1px solid var(--line-strong);
     font-size: var(--step--1);
     line-height: 1.65;
     color: var(--ink-2);
@@ -3752,8 +3728,8 @@
     gap: var(--space-s) var(--space-m);
     margin-block: var(--space-m);
     padding: var(--space-m) var(--space-l);
-    border: var(--border-w) solid var(--line);
-    border-radius: var(--radius-m);
+    border: 0;
+    border-inline-start: 3px solid var(--accent);
     background: var(--surface-2);
   }
 
@@ -4512,27 +4488,6 @@
       var(--surface);
   }
 
-  /* guide cover -------------------------------------------------------- */
-  .docs__main[data-level="starter"] {
-    --level: hsl(18 58% 45%);
-  }
-
-  .docs__main[data-level="intermediate"] {
-    --level: hsl(266 45% 48%);
-  }
-
-  .docs__main[data-level="advanced"] {
-    --level: hsl(152 42% 36%);
-  }
-
-  .docs__main[data-level="safety-online"] {
-    --level: hsl(208 58% 42%);
-  }
-
-  .docs__main[data-level="safety-in-person"] {
-    --level: hsl(340 55% 45%);
-  }
-
   /* pathway cards reuse the level-card pattern with their own tone */
   .path--online {
     --cat: hsl(208 58% 42%);
@@ -4546,26 +4501,6 @@
   .path--in-person {
     border-block-start: 3px solid var(--cat);
     background: color-mix(in oklab, var(--cat) 10%, var(--surface));
-  }
-
-  .docs__head {
-    position: relative;
-    padding: var(--space-l) var(--space-m) var(--space-m);
-    border-top: 4px solid var(--level, var(--accent));
-    border-radius: 0 0 var(--radius-l) var(--radius-l);
-    background:
-      linear-gradient(
-        150deg,
-        color-mix(in oklab, var(--level, var(--accent)) 9%, transparent),
-        transparent 58%
-      ),
-      var(--surface);
-    overflow: hidden;
-  }
-
-  .docs__head > * {
-    position: relative;
-    z-index: 1;
   }
 
   /* roundup cover ------------------------------------------------------ */
@@ -7285,6 +7220,17 @@
     padding-block: var(--space-xl) var(--space-3xl);
   }
 
+  /* reference pages (FAQ, glossary) get a wider measure; prose stays readable */
+  .prose--wide {
+    max-width: none;
+  }
+
+  .prose--wide > p,
+  .prose--wide > ul,
+  .prose--wide > ol {
+    max-width: 64ch;
+  }
+
   .prose--page > p:first-of-type::first-letter {
     float: left;
     margin-inline-end: 0.09em;
@@ -8897,14 +8843,20 @@
     text-underline-offset: 0.1em;
   }
 
-  /* ── tip jars become colour blocks with a hard edge ──────────────────── */
+  /* ── tip jars: colour fields in a ruled grid ────────────────────────── */
   .tip-grid {
     display: grid;
-    gap: var(--space-s);
+    gap: 0;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
     margin: 0;
     padding: 0;
     list-style: none;
+    border-block-start: 2px solid var(--ink);
+  }
+
+  .tip-grid > li {
+    border-block-end: 1px solid var(--line-strong);
+    border-inline-end: 1px solid var(--line-strong);
   }
 
   .tip-card {
@@ -8912,12 +8864,9 @@
     flex-direction: column;
     gap: 0.4rem;
     height: 100%;
-    padding: var(--space-l);
+    padding: var(--space-m) var(--space-m) var(--space-l);
     color: var(--ink);
-    background: var(--surface);
-    border: 2px solid var(--ink);
-    border-radius: var(--radius-l);
-    box-shadow: none;
+    background: var(--bg);
     text-decoration: none;
   }
 
@@ -8949,8 +8898,6 @@
   .tip-card:hover {
     color: var(--on-block);
     background: var(--lime);
-    transform: translate(-2px, -2px);
-    box-shadow: none;
   }
 
   .tip-card:hover .tip-card__blurb,
@@ -9072,9 +9019,8 @@
   .aside-card {
     padding: var(--space-m);
     background: color-mix(in oklab, var(--lilac) 26%, var(--bg));
-    border: 2px solid var(--ink);
-    border-radius: var(--radius-l);
-    box-shadow: none;
+    border: 0;
+    border-inline-start: 3px solid var(--ink);
   }
 
   .aside-card__title {
@@ -9397,7 +9343,8 @@
   }
 
   .lead-story {
-    border: 1px solid var(--line-strong);
+    border: 0;
+    border-block: 1px solid var(--line-strong);
   }
 
   .spread__card {
@@ -9773,8 +9720,7 @@
   .tip-card,
   .aside-card,
   .feature,
-  .callout,
-  .docs__head {
+  .callout {
     border: 1px solid CanvasText;
   }
 

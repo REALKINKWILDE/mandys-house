@@ -5,6 +5,8 @@ subtitle: "Every term on this site, in plain English."
 description: "Stripchat terminology explained: tokens, StripScore, StripPoints, private shows, Fan Club, chargebacks and more."
 permalink: /resources/glossary/
 eyebrow: "Reference"
+wide: true
+prose_class: prose--wide
 ---
 Platform vocabulary is half the barrier when you're new. This is the working definition I
 use throughout the guides. Where something is platform-specific and changeable, I say so —

@@ -5,6 +5,8 @@ subtitle: "Short answers to the things that come up first."
 description: "FAQ for people starting on Stripchat: earnings, hours, safety, payouts, getting seen and what to expect in month one."
 permalink: /resources/faq/
 eyebrow: "FAQ"
+wide: true
+prose_class: prose--wide
 ---
 <div class="faq">
 
