@@ -314,9 +314,20 @@ and a genuinely usable no-JS fallback.
   `start_url` and icon paths), so it works at a domain root and at `/repo-name/` alike. It
   declares 192/512 icons in both `any` and `maskable` flavours plus four app shortcuts
   (guide 1, journal, roundups, search).
-- **`sw.js`** precaches the shell (CSS, JS, icons, offline page), serves navigations
-  network-first with a cache fallback, and uses stale-while-revalidate for assets. Its cache
-  name comes from the `v` query parameter on its own URL.
+- **`sw.js`** precaches the shell (CSS, JS, icons, offline page) on install, then warms
+  **the whole site** in the background: `_build/make_precache.py` lists every page and asset
+  in `_site/precache.json`, and the page posts `PRECACHE` once the worker is ready. Pages are
+  fetched first, images after, in small batches, so nothing blocks. One visit is enough to
+  read every guide and article offline. Navigations stay network-first with a cache fallback
+  (fresh content when online, instant when not); other assets are stale-while-revalidate.
+- **Warming is opt-in for the network.** `main.js` skips it when `navigator.connection`
+  reports `saveData` or a 2G-class connection, so a metered visitor is not made to download
+  ~11 MB. They still get the shell and anything they visit.
+- **The manifest is generated, not hand-listed.** `npm run precache` walks `_site` and
+  writes `precache.json` with scope-relative paths, skipping `sw.js`, `precache.json` and
+  the iOS splash screens. The deploy workflow runs the same step, so the list can never
+  drift from what was built.
+- **Its cache name** comes from the `v` query parameter on its own URL.
 - **Versions are automatic.** `_plugins/asset_version.rb` stamps each build with
   `SW_VERSION` (the commit SHA, set by the deploy workflow), falling back to the short git
   SHA, then the build time. `_includes/head.html` exposes it as
@@ -372,8 +383,10 @@ bundle exec jekyll build
 node _build/pwa_check.js
 ```
 
-Expected output: `OFFLINE MISS` resolves to *You're offline*, `OFFLINE HIT` resolves to
-the cached guide.
+Expected output: `OFFLINE WARM` resolves to the real page (a guide that was never opened,
+served from the background cache with the origin killed) and `OFFLINE HIT` resolves to the
+cached guide. If `OFFLINE WARM` shows *You're offline*, the warm pass did not finish — check
+that `precache.json` exists in `_site` and that the worker was sent `PRECACHE`.
 
 The app installs as a standalone window on Chrome/Edge/Android and via *Add to Home
 Screen* on iOS, where `apple-touch-icon` and the `apple-mobile-web-app-*` metas apply.

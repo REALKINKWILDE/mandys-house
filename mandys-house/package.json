@@ -10,8 +10,8 @@
   "scripts": {
     "start": "bundle exec jekyll serve --livereload --future",
     "serve": "bundle exec jekyll serve",
-    "build": "bundle exec jekyll build && npm run css:prefix",
-    "build:future": "bundle exec jekyll build --future && npm run css:prefix",
+    "build": "bundle exec jekyll build && npm run css:prefix && npm run precache",
+    "build:future": "bundle exec jekyll build --future && npm run css:prefix && npm run precache",
     "css:prefix": "postcss _site/assets/css/main.css -o _site/assets/css/main.css",
     "clean": "bundle exec jekyll clean",
     "format": "prettier --write .",
@@ -26,7 +26,8 @@
     "splash": "python3 _build/make_splash.py",
     "pwa": "node _build/pwa_check.js",
     "content": "python3 _build/migrate.py && python3 _build/make_pages.py",
-    "images": "swift _build/make_image_variants.swift assets/images/lifestyle"
+    "images": "swift _build/make_image_variants.swift assets/images/lifestyle",
+    "precache": "python3 _build/make_precache.py"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

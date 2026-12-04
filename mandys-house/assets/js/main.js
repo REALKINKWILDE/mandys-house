@@ -485,6 +485,27 @@
         .then(function (reg) {
           if (reg.waiting && navigator.serviceWorker.controller) showUpdate(reg);
 
+          /* Ask the worker to cache the rest of the site in the background, so
+             a single visit is enough to read everything offline. Skipped on
+             metered or very slow connections. */
+          var connection = navigator.connection || {};
+          var frugal =
+            connection.saveData === true || /(^|-)2g$/.test(connection.effectiveType || "");
+          if (!frugal) {
+            var warm = function () {
+              /* register() resolves before the worker activates, so wait for
+                 ready rather than trusting reg.active here. */
+              navigator.serviceWorker.ready.then(function (ready) {
+                if (ready.active) ready.active.postMessage({ type: "PRECACHE" });
+              });
+            };
+            if ("requestIdleCallback" in window) {
+              window.requestIdleCallback(warm, { timeout: 5000 });
+            } else {
+              setTimeout(warm, 3000);
+            }
+          }
+
           reg.addEventListener("updatefound", function () {
             var installing = reg.installing;
             if (!installing) return;

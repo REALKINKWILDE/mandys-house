@@ -78,6 +78,7 @@ exclude:
   - package.json
   - package-lock.json
   - eslint.config.mjs
+  - postcss.config.js
 
 # ── Markdown ───────────────────────────────────────────────
 markdown: kramdown

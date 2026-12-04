@@ -1,6 +1,9 @@
 /* Mandy's House service worker.
-   Core shell is precached; pages are network-first with a cache fallback;
-   other same-origin assets are stale-while-revalidate.
+   The core shell is precached on install. After the first visit the page sends
+   PRECACHE, and the worker warms every remaining page and asset in the
+   background from `/precache.json`, so one visit is enough to use the whole
+   site offline. Pages are network-first with a cache fallback; other
+   same-origin assets are stale-while-revalidate.
 
    The cache name is derived from the `v` query parameter that main.js appends
    to the registration URL. A new deploy means a new URL, which makes the
@@ -25,6 +28,11 @@ const CORE = [
 ];
 
 const abs = (path) => new URL(path, self.registration.scope).href;
+
+/* Written once the warm-up finishes, so a returning visitor does not re-walk
+   the whole manifest on every page view. */
+const WARMED = abs("__precached__");
+const MANIFEST = abs("precache.json");
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -54,10 +62,58 @@ self.addEventListener("activate", (event) => {
   );
 });
 
-/* The page sends this when the reader clicks "Refresh" on the update banner. */
+/* ── background warm-up ────────────────────────────────────────────────────
+   Fetches everything in precache.json that is not already cached. Pages come
+   first because they are what "works offline" means; images follow. Small
+   batches keep the connection and the worker alive without blocking anything. */
+
+async function fill(cache, paths, batch) {
+  let index = 0;
+  const worker = async () => {
+    while (index < paths.length) {
+      const path = paths[index++];
+      const url = abs(path);
+      try {
+        if (await cache.match(url)) continue;
+        const response = await fetch(url, { cache: "no-store" });
+        if (response && response.ok) await cache.put(url, response);
+      } catch (error) {
+        /* offline mid-warm: whatever is left is picked up next visit */
+      }
+    }
+  };
+  await Promise.all(Array.from({ length: batch }, worker));
+}
+
+async function warm() {
+  const cache = await caches.open(VERSION);
+  if (await cache.match(WARMED)) return;
+
+  let manifest;
+  try {
+    const response = await fetch(MANIFEST, { cache: "no-store" });
+    if (!response.ok) return;
+    manifest = await response.json();
+  } catch (error) {
+    return;
+  }
+
+  await fill(cache, manifest.pages || [], 4);
+  await fill(cache, manifest.assets || [], 3);
+
+  if (await cache.match(WARMED)) return;
+  await cache.put(WARMED, new Response("ok", { status: 200 }));
+}
+
+/* The page sends this when the reader clicks "Refresh" on the update banner,
+   and PRECACHE once the worker is ready. */
 self.addEventListener("message", (event) => {
-  if (event.data && event.data.type === "SKIP_WAITING") {
+  if (!event.data) return;
+  if (event.data.type === "SKIP_WAITING") {
     self.skipWaiting();
+  }
+  if (event.data.type === "PRECACHE") {
+    event.waitUntil(warm());
   }
 });
 

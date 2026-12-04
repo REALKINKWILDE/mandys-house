@@ -108,18 +108,28 @@ const evaluate = async (send, expression) => {
   );
   console.log("REGISTER  :", registered);
 
-  // Warm one guide into the runtime cache.
+  // Warm one guide into the runtime cache, then let the background pass finish
+  // so the whole site is cached from a single visit.
   await send("Page.navigate", { url: ORIGIN + "/guides/starter/how-stripchat-works/" });
   await sleep(2000);
+  for (let i = 0; i < 40; i++) {
+    const warmed = await evaluate(
+      send,
+      `(async()=>{const ks=await caches.keys();if(!ks.length)return false;const c=await caches.open(ks[0]);const keys=await c.keys();return keys.some(k=>k.url.endsWith("__precached__"))})()`
+    );
+    if (warmed) break;
+    await sleep(500);
+  }
 
   // Hard offline: the origin is gone, not merely throttled.
   server.kill("SIGTERM");
   await sleep(800);
 
+  // Never visited before this run: this is the proof that one visit warms the site.
   await send("Page.navigate", { url: ORIGIN + "/guides/advanced/retention-engineering/" });
   await sleep(2200);
   console.log(
-    "OFFLINE MISS:",
+    "OFFLINE WARM:",
     await evaluate(send, `document.title + " | " + ((document.querySelector("h1") || {}).textContent || "")`)
   );
 
