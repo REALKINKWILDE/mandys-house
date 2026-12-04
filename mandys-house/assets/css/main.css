@@ -392,8 +392,6 @@
     --on-cobalt: #faf6f0;
     --panel: #14100e;
     --panel-ink: #f6efe7;
-    --hard: 0.45rem 0.45rem 0 var(--on-block);
-    --hard-sm: 0.22rem 0.22rem 0 var(--on-block);
   }
 
   @supports (color: light-dark(#000, #fff)) {
@@ -4362,10 +4360,6 @@
     );
   }
 
-  .btn--lg {
-    box-shadow: 0 14px 26px -18px color-mix(in oklab, var(--accent) 75%, transparent);
-  }
-
   /* scroll-driven reveal (progressive enhancement) ----------------------- */
   @supports (animation-timeline: view()) {
     @media (prefers-reduced-motion: no-preference) {
@@ -5754,7 +5748,7 @@
     background: var(--on-block);
     color: var(--lime);
     border: 2px solid var(--on-block);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
   }
 
   .btn--accent:hover {
@@ -5782,7 +5776,7 @@
     color: var(--on-block);
     background: #fff;
     border: 2px solid var(--on-block);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
   }
 
   .hero .sticker--accent {
@@ -5796,7 +5790,7 @@
     background: var(--surface);
     border: 2px solid var(--on-block);
     border-radius: var(--radius-l);
-    box-shadow: var(--hard);
+    box-shadow: none;
     transform: rotate(-1.4deg);
   }
 
@@ -5822,12 +5816,12 @@
   .card {
     border: 2px solid var(--ink);
     border-radius: var(--radius-l);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
   }
 
   .card:hover {
     transform: translate(-2px, -2px);
-    box-shadow: var(--hard);
+    box-shadow: none;
   }
 
   .card__cat {
@@ -5845,7 +5839,7 @@
   /* level cards become colour blocks */
   .path {
     border: 2px solid var(--ink);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     background: var(--surface);
   }
 
@@ -5883,13 +5877,13 @@
   .tip-card {
     border: 2px solid var(--ink);
     border-radius: var(--radius-l);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
   }
 
   /* the guidebook plates join in too */
   .plate__frame {
     border: 2px solid var(--ink);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
   }
 
   .site-header {
@@ -5938,14 +5932,14 @@
 
   .promo {
     border: 2px solid var(--ink);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
   }
 
   .topic:hover,
   .topic-card:hover,
   .month-card:hover {
     transform: translate(-2px, -2px);
-    box-shadow: var(--hard);
+    box-shadow: none;
   }
 
   /* headings: bigger, tighter, with a colour tick */
@@ -6124,7 +6118,7 @@
     border: 2px solid var(--ink);
     border-radius: var(--radius-l);
     background: var(--surface);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     transition:
       translate 0.18s ease,
       box-shadow 0.18s ease;
@@ -6132,7 +6126,7 @@
 
   .bento__card:hover {
     translate: -2px -2px;
-    box-shadow: var(--hard);
+    box-shadow: none;
   }
 
   .bento__card--lead {
@@ -6615,7 +6609,7 @@
     background: var(--butter);
     border: 2px solid var(--on-block);
     border-radius: 2px;
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     font-size: var(--step--2);
     font-weight: 700;
     letter-spacing: 0.12em;
@@ -6787,7 +6781,7 @@
     background: color-mix(in oklab, var(--lilac) 62%, var(--bg));
     border: 2px solid var(--on-block);
     border-radius: var(--radius-l);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     font-family: var(--font-display);
     font-size: clamp(1.3rem, 1.05rem + 1vw, 1.85rem);
     font-style: normal;
@@ -6992,7 +6986,7 @@
     border: 2px solid var(--ink);
     border-radius: var(--radius-l);
     background: color-mix(in oklab, var(--lilac) 34%, var(--bg));
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     align-items: center;
   }
 
@@ -7041,7 +7035,7 @@
     background: var(--surface);
     border: 2px solid var(--ink);
     border-radius: var(--radius-l);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     counter-increment: pledge;
   }
 
@@ -7145,7 +7139,7 @@
     background: var(--surface);
     border: 2px solid var(--ink);
     border-radius: var(--radius-l);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
   }
 
   /* ── the guidebook index ──────────────────────────────────────────────── */
@@ -7184,7 +7178,7 @@
     background: var(--butter);
     border: 2px solid var(--on-block);
     border-radius: 2px;
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     font-size: var(--step--2);
     font-weight: 700;
     letter-spacing: 0.12em;
@@ -7284,7 +7278,7 @@
   .lead-story {
     border: 2px solid var(--ink);
     border-radius: var(--radius-l);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
   }
 
   .lead-story__title {
@@ -7411,7 +7405,7 @@
     background: var(--lime);
     border: 2px solid var(--on-block);
     border-radius: var(--radius-pill);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
   }
 
   .hero__title {
@@ -7527,7 +7521,7 @@
     background: var(--lilac);
     border: 2px solid var(--on-block);
     border-radius: 2px;
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     font-size: var(--step--2);
     font-weight: 700;
     letter-spacing: 0.14em;
@@ -7690,6 +7684,173 @@
     color: var(--bg);
     background: var(--ink);
     border-color: var(--ink);
+  }
+
+  /* ── the hero is a spread, not a collage ──────────────────────────────
+     Type on the left, a photograph bleeding off the right edge of the
+     viewport. Square corners, no shadow, no rotation. */
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 0;
+    background: var(--bg);
+    border-block-end: 1px solid var(--line-strong);
+  }
+
+  .hero::before,
+  .hero::after {
+    content: none;
+  }
+
+  .hero__copy {
+    display: grid;
+    align-items: center;
+    padding-block: var(--space-2xl);
+    padding-inline: var(--space-l);
+  }
+
+  .hero__copy-inner {
+    width: 100%;
+    max-width: 32rem;
+    margin-inline: auto;
+  }
+
+  .hero__kicker {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    color: var(--ink-3);
+    text-transform: uppercase;
+  }
+
+  .hero__dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  .hero__title {
+    max-width: 13ch;
+    margin-block: var(--space-m) var(--space-s);
+    font-family: var(--font-display);
+    font-size: clamp(2.6rem, 1.4rem + 4.6vw, 5.2rem);
+    font-weight: 400;
+    line-height: 0.9;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
+  .hero__title em {
+    font-style: italic;
+    color: var(--ink);
+    background: linear-gradient(transparent 62%, var(--butter) 62%);
+  }
+
+  .hero__lede {
+    max-width: 42ch;
+    color: var(--ink-2);
+    font-size: clamp(1rem, 0.95rem + 0.35vw, 1.18rem);
+    line-height: 1.6;
+  }
+
+  .hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s);
+    margin-block-start: var(--space-l);
+  }
+
+  .hero__media {
+    position: relative;
+    margin: 0;
+    padding-block-end: 0;
+    max-width: none;
+    margin-inline-start: 0;
+    overflow: hidden;
+  }
+
+  .hero__media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 22rem;
+    object-fit: cover;
+    object-position: 50% 40%;
+  }
+
+  .hero__facts-bar {
+    border-block-end: 1px solid var(--line-strong);
+    background: var(--bg);
+  }
+
+  .hero__facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .hero__facts p {
+    margin: 0;
+    padding-block: var(--space-s);
+    padding-inline: var(--space-s);
+    border-block-start: 1px solid var(--line);
+    border-inline-start: 1px solid var(--line);
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.12em;
+    color: var(--ink-3);
+    text-transform: uppercase;
+  }
+
+  .hero__facts p:first-child {
+    border-inline-start: 0;
+    padding-inline-start: 0;
+  }
+
+  .hero__facts strong {
+    display: block;
+    margin-block-end: 0.15rem;
+    font-family: var(--font-display);
+    font-size: 1.55rem;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 0;
+    color: var(--ink);
+    text-transform: none;
+  }
+
+  @media (min-width: 40rem) {
+    .hero__facts {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 62rem) {
+    .hero {
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      min-height: min(80vh, 44rem);
+    }
+
+    .hero__copy {
+      padding-inline: max(var(--space-l), calc((100vw - var(--wrap)) / 2)) var(--space-2xl);
+    }
+
+    .hero__copy-inner {
+      margin-inline: 0 auto;
+      max-width: 33rem;
+    }
+
+    .hero__media img {
+      min-height: 100%;
+    }
   }
 
   /* ══════════════════════════════════════════════════════════════════════════
@@ -7875,7 +8036,7 @@
     background: var(--butter);
     border: 2px solid var(--on-block);
     border-radius: 2px;
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     font-size: var(--step--2);
     font-weight: 700;
     letter-spacing: 0.12em;
@@ -8111,7 +8272,7 @@
     background: var(--surface);
     border: 2px solid var(--ink);
     border-radius: var(--radius-l);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     text-decoration: none;
     transition:
       background-color 0.16s ease,
@@ -8241,7 +8402,7 @@
     background: var(--lilac);
     border: 2px solid var(--on-block);
     border-radius: 2px;
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     font-size: var(--step--2);
     font-weight: 700;
     letter-spacing: 0.14em;
@@ -8275,7 +8436,7 @@
     background: var(--surface);
     border: 2px solid var(--ink);
     border-radius: var(--radius-pill);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     font-weight: 700;
   }
 
@@ -8778,7 +8939,7 @@
     background: var(--surface);
     border: 2px solid var(--ink);
     border-radius: var(--radius-l);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     text-decoration: none;
   }
 
@@ -8811,7 +8972,7 @@
     color: var(--on-block);
     background: var(--lime);
     transform: translate(-2px, -2px);
-    box-shadow: var(--hard);
+    box-shadow: none;
   }
 
   .tip-card:hover .tip-card__blurb,
@@ -8877,7 +9038,7 @@
     background: color-mix(in oklab, var(--butter) 34%, var(--bg));
     border: 2px solid var(--ink);
     border-radius: var(--radius-l);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     color: var(--ink);
     font-size: var(--step--1);
     line-height: 1.55;
@@ -8946,7 +9107,7 @@
     background: color-mix(in oklab, var(--lilac) 26%, var(--bg));
     border: 2px solid var(--ink);
     border-radius: var(--radius-l);
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
   }
 
   .aside-card__title {
@@ -9075,14 +9236,17 @@
    A three-column magazine spread: photograph, type, photograph. The images
    bleed past the wrap so the page breaks its own grid once.
    ══════════════════════════════════════════════════════════════════════════ */
+
+  /* a full-bleed photograph, then the copy on a solid ink band. Flat, no
+     card, no scrim guesswork — the contrast is structural. */
   .spread {
     position: relative;
-    padding-block-end: var(--space-2xl);
     background: var(--bg);
-    border-block: 3px solid var(--on-block);
+    border-block: 1px solid var(--line-strong);
   }
 
   .spread__bleed {
+    position: relative;
     margin: 0;
     overflow: hidden;
   }
@@ -9090,43 +9254,52 @@
   .spread__bleed img {
     display: block;
     width: 100%;
-    height: clamp(18rem, 34vw, 32rem);
+    height: clamp(20rem, 40vw, 34rem);
     object-fit: cover;
     object-position: 50% 26%;
     filter: saturate(0.95);
   }
 
+  .spread__bleed::after {
+    content: none;
+  }
+
   .spread__wrap {
-    position: relative;
-    z-index: 1;
-    margin-block-start: clamp(-7rem, -6vw, -3rem);
+    /* the band is full-bleed; the copy inside keeps the page measure */
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding-block: var(--space-2xl);
+    padding-inline: max(var(--space-l), calc((100vw - var(--wrap)) / 2));
+    background: var(--panel);
+    color: var(--panel-ink);
   }
 
   .spread__card {
     display: grid;
     gap: var(--space-s);
     justify-items: start;
-    max-width: 40rem;
-    padding: var(--space-xl);
-    background: var(--bg);
-    border: 3px solid var(--on-block);
-    border-radius: var(--radius-l);
-    box-shadow: 0.5rem 0.5rem 0 var(--on-block);
+    max-width: 46rem;
+    padding: 0;
+    color: var(--panel-ink);
+    background: none;
+    border: 0;
   }
 
   .spread__title {
     margin: 0;
     font-family: var(--font-display);
-    font-size: clamp(2rem, 1.2rem + 3.4vw, 3.6rem);
+    font-size: clamp(1.9rem, 1.2rem + 3vw, 3.2rem);
     font-weight: 400;
-    line-height: 0.94;
+    line-height: 0.96;
     letter-spacing: -0.03em;
+    color: var(--panel-ink);
     text-wrap: balance;
   }
 
   .spread__lede {
-    max-width: 44ch;
-    color: var(--ink-2);
+    max-width: 52ch;
+    color: color-mix(in oklab, var(--panel-ink) 86%, var(--panel));
     font-size: var(--step-1);
     line-height: 1.55;
   }
@@ -9137,11 +9310,11 @@
     gap: 0.35rem 0.9rem;
     align-items: center;
     padding-block-start: var(--space-s);
-    border-block-start: 1px solid var(--line);
+    border-block-start: 1px solid color-mix(in oklab, var(--panel-ink) 28%, var(--panel));
     font-family: var(--font-mono);
     font-size: var(--step--2);
     letter-spacing: 0.14em;
-    color: var(--ink-3);
+    color: color-mix(in oklab, var(--panel-ink) 82%, var(--panel));
     text-transform: uppercase;
   }
 
@@ -9159,7 +9332,7 @@
       color-mix(in oklab, var(--month-wash, var(--lilac)) 34%, var(--bg)),
       var(--surface) 62%
     );
-    box-shadow: var(--hard-sm);
+    box-shadow: none;
     transition:
       background-color 0.18s ease,
       translate 0.18s ease;
@@ -9191,7 +9364,7 @@
 
   .month-card:hover {
     translate: -2px -2px;
-    box-shadow: var(--hard);
+    box-shadow: none;
   }
 
   .month-card__num {
@@ -9228,6 +9401,254 @@
 
   .site-footer .brand__mark {
     color: #d9f45c;
+  }
+
+  /* ══════════════════════════════════════════════════════════════════════
+     FLAT EDITORIAL — photographs are square-edged and shadowless
+     No rounded cards, no offset shadows, no rotation on anything holding an
+     image. Separation comes from hairlines and space, the way a print
+     magazine does it. Hover states change colour, never position.
+     ══════════════════════════════════════════════════════════════════════ */
+  .hero__media,
+  .hero__media img,
+  .hero__strip,
+  .hero__strip figure,
+  .photo-band,
+  .photo-band figure,
+  .band-photo,
+  .opener__photo,
+  .opener__photo img,
+  .card,
+  .card__media,
+  .card__media img,
+  .lead-story,
+  .lead-story__art,
+  .plate,
+  .plate__frame,
+  .cover__photo,
+  .spread__bleed,
+  .spread__card,
+  .topic-card,
+  .month-card,
+  .tip-card,
+  .bento__card,
+  .promise__item,
+  .feature,
+  .pager__link,
+  .guide-pager__link,
+  .callout,
+  .aside-card {
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  /* photographs sit in the page, not on top of it */
+  .opener__photo img,
+  .lead-story__art,
+  .plate__frame,
+  .cover__photo,
+  .cover__photo--b,
+  .card,
+  .spread__card,
+  .btn,
+  .btn--lg {
+    box-shadow: none;
+  }
+
+  .opener__photo img,
+  .cover__photo,
+  .cover__photo--b {
+    rotate: none;
+  }
+
+  .opener__photo img {
+    border: 0;
+  }
+
+  /* bands run edge to edge with no seams between frames */
+  .hero__strip {
+    border-block-start: 1px solid var(--line-strong);
+  }
+
+  .hero__strip figure,
+  .photo-band figure {
+    border-inline-end: 0;
+  }
+
+  .photo-band {
+    border-block: 0;
+  }
+
+  .band-photo {
+    border-block-end: 0;
+  }
+
+  .hero__strip img {
+    filter: none;
+  }
+
+  .photo-band img {
+    filter: none;
+  }
+
+  /* cards lose the outline box: a hairline is enough */
+  .card__media {
+    border-block-end: 1px solid var(--line);
+  }
+
+  .card {
+    border: 0;
+    border-block-end: 1px solid var(--line-strong);
+    background: transparent;
+  }
+
+  .plate__frame {
+    border: 1px solid var(--line-strong);
+  }
+
+  .lead-story {
+    border: 1px solid var(--line-strong);
+  }
+
+  .spread__card {
+    border: 0;
+    border-block-start: 1px solid var(--line-strong);
+  }
+
+  /* hover is a colour change, never a lift */
+  .card:hover,
+  .bento__card:hover,
+  .month-card:hover,
+  .tip-card:hover,
+  .topic-card:hover,
+  .pager__link:hover,
+  .guide-pager__link:hover,
+  .promise__item:hover {
+    transform: none;
+    translate: none;
+  }
+
+  .card:hover .card__media img {
+    scale: 1;
+  }
+
+  .card:hover {
+    background: var(--bg-sunken);
+  }
+
+  .plate__link:hover .plate__art {
+    transform: none;
+  }
+
+  /* card internals: the photograph runs to the cell edge, labels are type */
+  .card__link {
+    padding: 0;
+  }
+
+  .card__body {
+    padding: var(--space-s) 0 var(--space-m);
+  }
+
+  .card__cat {
+    padding: 0;
+    color: var(--ink-3);
+    background: none;
+    border-radius: 0;
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .card__date {
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.08em;
+    color: var(--ink-3);
+    text-transform: uppercase;
+  }
+
+  .card__arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: auto;
+    height: auto;
+    color: var(--ink);
+    background: none;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .card__no {
+    font-family: var(--font-mono);
+    color: var(--ink-3);
+  }
+
+  .card:hover .card__arrow {
+    color: var(--accent);
+  }
+
+  /* captions sit under the photograph, they are not stickers on it */
+  .opener__photo figcaption {
+    position: static;
+    inset: auto;
+    margin-block-start: var(--space-2xs);
+    padding: 0;
+    color: var(--ink-3);
+    background: none;
+    border: 0;
+    box-shadow: none;
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    rotate: none;
+  }
+
+  .cover__photo,
+  .cover__photo--b {
+    border: 0;
+  }
+
+  .cover__photo--b {
+    box-shadow: none;
+  }
+
+  /* no offset shadows anywhere: depth was decoration, hairlines do the job */
+  .btn,
+  .btn--accent,
+  .btn--lg,
+  .chip,
+  .pin,
+  .article__stamp,
+  .article__month,
+  .social__link,
+  .level-switch,
+  .badge,
+  .plate__badge,
+  .to-top {
+    box-shadow: none;
+  }
+
+  /* content sits on the page; only floating UI (menus, back-to-top) lifts */
+  .card,
+  .card:hover,
+  .path,
+  .feature,
+  .topic:hover,
+  .topic-card,
+  .topic-card:hover,
+  .month-card,
+  .month-card:hover,
+  .tip-card:hover,
+  .resource-card,
+  .lead-story,
+  .slider,
+  .level-switch__item.is-active {
+    box-shadow: none;
   }
 }
 

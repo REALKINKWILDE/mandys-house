@@ -24,12 +24,13 @@ body_class: "home"
 
   {%- comment -%} ── HERO ───────────────────────────────────────────────{%- endcomment -%}
   <section class="hero">
-    <div class="wrap hero__inner">
-      <div class="hero__copy">
-        <p class="eyebrow">
-          <span class="eyebrow__dot"></span> By a former cam model, checked by working ones
+    <div class="hero__copy">
+      <div class="hero__copy-inner">
+        <p class="hero__kicker">
+          <span class="hero__dot" aria-hidden="true"></span>
+          By a former cam model, checked by working ones
         </p>
-        <h1 class="hero__title">The honest guide to <em>starting out</em> on Stripchat.</h1>
+        <h1 class="hero__title">The honest guide to starting on <em>Stripchat</em>.</h1>
         <p class="hero__lede">
           No hype, no invented earnings screenshots, no “just be confident”. Practical notes on
           getting set up, getting seen, and getting paid — written for people who have never
@@ -52,97 +53,88 @@ body_class: "home"
             Jump to the 30-day plan
           </a>
         </div>
-        <ul class="hero__facts">
-          <li>
-            <strong>{{ site.guides.size }}</strong> in-depth guides
-          </li>
-          <li><strong>1</strong> article a day</li>
-          <li><strong>0</strong> trackers or ads</li>
-        </ul>
-      </div>
-
-      <div class="hero__media">
-        <figure class="hero__main">
-          <img
-            src="{{ '/assets/images/lifestyle/heels.jpg' | relative_url }}"
-            width="1100"
-            height="1375"
-            alt="A pair of red high-heeled shoes on a dark floor, beside a white pair."
-            fetchpriority="high"
-            decoding="async"
-          >
-        </figure>
-        <figure class="hero__inset">
-          <img
-            src="{{ '/assets/images/lifestyle/accessories.jpg' | relative_url }}"
-            width="900"
-            height="1200"
-            alt="A flat-lay of a bow tie, a pocket square, sunglasses, a watch and a phone."
-            loading="lazy"
-            decoding="async"
-          >
-        </figure>
-        <p class="hero__tag">Heels optional</p>
       </div>
     </div>
 
-    <div class="hero__strip" role="group" aria-label="A look inside the guidebook" tabindex="0">
-      <figure>
-        <img
-          src="{{ '/assets/images/lifestyle/model-pink.jpg' | relative_url }}"
-          width="1400"
-          height="1750"
-          alt="A model in denim shorts and a pale top, holding a straw hat, against a pink wall."
-          loading="lazy"
-          decoding="async"
-        >
-        <figcaption>Getting ready</figcaption>
-      </figure>
-      <figure>
-        <img
-          src="{{ '/assets/images/lifestyle/model-bw.jpg' | relative_url }}"
-          width="1400"
-          height="1750"
-          alt="A model in a black dress photographed in black and white against a white wall."
-          loading="lazy"
-          decoding="async"
-        >
-        <figcaption>The look</figcaption>
-      </figure>
-      <figure>
-        <img
-          src="{{ '/assets/images/lifestyle/accessories.jpg' | relative_url }}"
-          width="900"
-          height="1200"
-          alt="A flat-lay of a bow tie, sunglasses, a watch and a phone."
-          loading="lazy"
-          decoding="async"
-        >
-        <figcaption>The finishing touch</figcaption>
-      </figure>
-      <figure>
-        <img
-          src="{{ '/assets/images/lifestyle/model-red.jpg' | relative_url }}"
-          width="1400"
-          height="1750"
-          alt="A model in a red tailored jacket photographed against a pale wall."
-          loading="lazy"
-          decoding="async"
-        >
-        <figcaption>On camera</figcaption>
-      </figure>
-      <figure>
-        <img
-          src="{{ '/assets/images/lifestyle/heels-wide.jpg' | relative_url }}"
-          width="1500"
-          height="844"
-          alt="Red high-heeled shoes on a dark surface."
-          loading="lazy"
-          decoding="async"
-        >
-        <figcaption>The shoes</figcaption>
-      </figure>
+    <figure class="hero__media">
+      <img
+        src="{{ '/assets/images/lifestyle/heels.jpg' | relative_url }}"
+        width="1100"
+        height="1375"
+        alt="A pair of red high-heeled shoes on a dark floor, beside a white pair."
+        fetchpriority="high"
+        decoding="async"
+      >
+    </figure>
+  </section>
+
+  <div class="hero__facts-bar">
+    <div class="wrap hero__facts">
+      <p>
+        <strong>{{ site.guides.size }}</strong> in-depth guides
+      </p>
+      <p><strong>1</strong> article a day</p>
+      <p><strong>0</strong> trackers or ads</p>
+      <p><strong>Stripchat</strong> only</p>
     </div>
+  </div>
+
+  <section class="hero__strip" aria-label="A look inside the guidebook" tabindex="0">
+    <figure>
+      <img
+        src="{{ '/assets/images/lifestyle/model-pink.jpg' | relative_url }}"
+        width="1400"
+        height="1750"
+        alt="A model in denim shorts and a pale top, holding a straw hat, against a pink wall."
+        loading="lazy"
+        decoding="async"
+      >
+      <figcaption>Getting ready</figcaption>
+    </figure>
+    <figure>
+      <img
+        src="{{ '/assets/images/lifestyle/model-bw.jpg' | relative_url }}"
+        width="1400"
+        height="1750"
+        alt="A model in a black dress photographed in black and white against a white wall."
+        loading="lazy"
+        decoding="async"
+      >
+      <figcaption>The look</figcaption>
+    </figure>
+    <figure>
+      <img
+        src="{{ '/assets/images/lifestyle/accessories.jpg' | relative_url }}"
+        width="900"
+        height="1200"
+        alt="A flat-lay of a bow tie, sunglasses, a watch and a phone."
+        loading="lazy"
+        decoding="async"
+      >
+      <figcaption>The finishing touch</figcaption>
+    </figure>
+    <figure>
+      <img
+        src="{{ '/assets/images/lifestyle/model-red.jpg' | relative_url }}"
+        width="1400"
+        height="1750"
+        alt="A model in a red tailored jacket photographed against a pale wall."
+        loading="lazy"
+        decoding="async"
+      >
+      <figcaption>On camera</figcaption>
+    </figure>
+    <figure>
+      <img
+        src="{{ '/assets/images/lifestyle/heels-wide.jpg' | relative_url }}"
+        width="1500"
+        height="844"
+        alt="Red high-heeled shoes on a dark surface."
+        loading="lazy"
+        decoding="async"
+      >
+      <figcaption>The shoes</figcaption>
+    </figure>
   </section>
 
   {%- comment -%} ── CHAPTER 01 · START HERE ──────────────────────────────{%- endcomment -%}
