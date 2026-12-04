@@ -525,6 +525,22 @@
     var lastY = window.scrollY;
     var headerHidden = false;
     var queued = false;
+    var headerDrawers = header.querySelectorAll(".drawer");
+    var megaOpen = false;
+
+    /* Whether a mega menu is being hovered is tracked with events instead of
+       being asked for with `querySelector('.nav__item--mega:hover')`. A
+       selector that depends on the stylesheet makes the browser resolve style
+       for the header before it can answer, on every scroll frame — a ~33 ms
+       task per scroll in profiling. Event flags cost nothing to read. */
+    header.querySelectorAll(".nav__item--mega").forEach(function (item) {
+      item.addEventListener("pointerenter", function () {
+        megaOpen = true;
+      });
+      item.addEventListener("pointerleave", function () {
+        megaOpen = false;
+      });
+    });
 
     var setHeader = function (hide) {
       if (hide === headerHidden) return;
@@ -532,12 +548,14 @@
       header.classList.toggle("is-hidden", hide);
     };
 
+    /* Keyboard focus and an open mobile drawer both mean "do not slide the
+       header away", but neither needs a selector engine to answer. */
     var headerBusy = function () {
-      return (
-        header.querySelector(".drawer[open]") !== null ||
-        header.querySelector(".nav__item--mega:hover") !== null ||
-        header.querySelector(".nav__item--mega:focus-within") !== null
-      );
+      if (megaOpen || header.contains(doc.activeElement)) return true;
+      for (var i = 0; i < headerDrawers.length; i++) {
+        if (headerDrawers[i].open) return true;
+      }
+      return false;
     };
 
     var onHeaderScroll = function () {
