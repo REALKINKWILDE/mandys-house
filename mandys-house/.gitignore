@@ -22,3 +22,6 @@ _build/*-preview.png
 
 # OS
 .DS_Store
+
+# Pristine photography, kept only on the authoring machine
+_build/originals/

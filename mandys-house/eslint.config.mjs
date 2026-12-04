@@ -54,4 +54,19 @@ export default [
       "no-empty": ["error", { allowEmptyCatch: true }],
     },
   },
+
+  /* Node build helpers written as ES modules */
+  {
+    files: ["_build/**/*.mjs"],
+    languageOptions: {
+      ecmaVersion: 2022,
+      sourceType: "module",
+      globals: { ...globals.node },
+    },
+    rules: {
+      "no-console": "off",
+      "no-unused-vars": ["error", { args: "none", caughtErrors: "none" }],
+      "no-empty": ["error", { allowEmptyCatch: true }],
+    },
+  },
 ];

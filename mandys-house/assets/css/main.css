@@ -462,7 +462,6 @@
     font-family: var(--font-body);
     font-size: var(--step-0);
     font-optical-sizing: auto;
-    text-rendering: optimizeLegibility;
   }
 
   h1,
@@ -475,7 +474,11 @@
     letter-spacing: -0.018em;
     text-wrap: balance;
     overflow-wrap: anywhere;
-    hyphens: auto;
+
+    /* Not `hyphens: auto`: Chrome pulls its hyphenation dictionary in
+       asynchronously, so any heading that re-breaks on arrival shifts the whole
+       page — a 0.15 CLS hit on articles. `overflow-wrap` already stops long
+       words from escaping their column. */
   }
 
   h1 {
@@ -839,6 +842,11 @@
     opacity: 0;
     visibility: hidden;
     transform: translateY(-0.4rem);
+
+    /* Closed panels are laid out for nothing otherwise — and the mega menus
+       hold roughly half the elements on the page. Skipping their contents
+       keeps the first layout cheap on desktop, where they are in the flow. */
+    content-visibility: hidden;
     transition:
       opacity 0.18s ease,
       transform 0.18s ease,
@@ -850,12 +858,14 @@
     opacity: 1;
     visibility: visible;
     transform: none;
+    content-visibility: visible;
   }
 
   .nav__item--mega.mega-dismissed > .mega {
     opacity: 0;
     visibility: hidden;
     transform: translateY(-0.4rem);
+    content-visibility: hidden;
   }
 
   .nav__item--mega:hover .nav__caret,
@@ -3001,6 +3011,13 @@
 
   .search__list li {
     border-bottom: var(--border-w) solid var(--line);
+
+    /* The index holds every page on the site, most of it far below the fold.
+       Letting the browser skip layout for off-screen rows keeps the first
+       frame cheap on phones; `auto` means each row remembers its real height
+       once measured, so nothing shifts. */
+    content-visibility: auto;
+    contain-intrinsic-size: auto 4.5rem;
   }
 
   .search__list li[hidden] {
