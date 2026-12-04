@@ -175,7 +175,9 @@
       var rect = article.getBoundingClientRect();
       var total = rect.height - window.innerHeight * 0.6;
       var done = Math.min(Math.max(-rect.top + window.innerHeight * 0.2, 0), Math.max(total, 1));
-      bar.style.width = (total > 0 ? (done / total) * 100 : 0).toFixed(1) + "%";
+      /* scaleX rather than width: a width change relayouts the document on
+         every scroll frame, a transform is composited on the GPU. */
+      bar.style.transform = "scaleX(" + (total > 0 ? done / total : 0).toFixed(4) + ")";
     };
     tick();
     window.addEventListener("scroll", tick, { passive: true });
