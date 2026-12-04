@@ -9650,6 +9650,100 @@
   .level-switch__item.is-active {
     box-shadow: none;
   }
+
+  /* ══════════════════════════════════════════════════════════════════════
+     CONTACT SHEET — the journal and topic listings run edge to edge
+     Cells are butted together and separated by a hairline, like a printed
+     contact sheet. Nothing floats: the page edge is the frame.
+     ══════════════════════════════════════════════════════════════════════ */
+  .lead-section {
+    padding-block: var(--space-xl) var(--space-2xl);
+  }
+
+  .sheet-section {
+    border-block-start: 1px solid var(--line-strong);
+  }
+
+  .contact-sheet {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    background: var(--line);
+  }
+
+  .contact-sheet > li {
+    display: flex;
+    background: var(--bg);
+  }
+
+  .contact-sheet .card {
+    width: 100%;
+    border: 0;
+    background: transparent;
+  }
+
+  .contact-sheet .card:hover {
+    background: var(--bg-sunken);
+  }
+
+  .contact-sheet .card__media {
+    aspect-ratio: 4 / 3;
+    border-block-end: 0;
+  }
+
+  /* the photograph keeps its own colour; the label carries the topic */
+  .contact-sheet .card__media::after {
+    opacity: 0.1;
+  }
+
+  .contact-sheet .card__body {
+    padding: var(--space-s) var(--space-s) var(--space-m);
+  }
+
+  .contact-sheet .card__title {
+    font-size: clamp(1.02rem, 0.95rem + 0.35vw, 1.25rem);
+  }
+
+  @media (min-width: 48rem) {
+    .contact-sheet {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 72rem) {
+    .contact-sheet {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  /* two columns on a phone is tight: stack the meta, shrink the type */
+  @media (max-width: 30rem) {
+    .contact-sheet .card__top {
+      display: block;
+    }
+
+    .contact-sheet .card__date {
+      display: block;
+      margin-block-start: 0.15rem;
+    }
+
+    .contact-sheet .card__title {
+      font-size: 1rem;
+      line-height: 1.15;
+    }
+
+    .contact-sheet .card__foot {
+      flex-wrap: wrap;
+      gap: 0.3rem 0.6rem;
+    }
+
+    .contact-sheet .card__no {
+      display: none;
+    }
+  }
 }
 
 @layer utilities {

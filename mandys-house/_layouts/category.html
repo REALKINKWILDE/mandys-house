@@ -38,14 +38,16 @@ layout: default
     </div>
   </header>
 
-  <div class="wrap page__body">
+  <section class="sheet-section" aria-label="Articles">
     <h2 class="sr-only">Articles</h2>
-    <ul class="card-grid">
+    <ul class="contact-sheet">
       {%- for post in paginator.posts %}
         <li>{% include card.html post=post %}</li>
       {%- endfor %}
     </ul>
+  </section>
 
+  <div class="wrap page__body">
     {% include pagination.html %}
   </div>
 </main>

@@ -42,9 +42,9 @@ layout: default
     </div>
   </header>
 
-  <section class="section" aria-label="Articles">
-    <div class="wrap">
-      {%- if paginator.page == 1 and lead %}
+  {%- if paginator.page == 1 and lead %}
+    <section class="lead-section" aria-label="Lead article">
+      <div class="wrap">
         <article class="lead-story" data-cat="{{ lead.category_slug }}">
           <div class="lead-story__body">
             <p class="lead-story__kicker">{{ lead.category }} · No. {{ lead.day }}</p>
@@ -70,32 +70,26 @@ layout: default
             >
           </figure>
         </article>
+      </div>
+    </section>
+  {%- endif %}
+
+  <section class="sheet-section" aria-label="More articles">
+    <h2 class="sr-only">More articles</h2>
+    <ul class="contact-sheet">
+      {%- if paginator.page == 1 -%}
+        {%- assign stream = paginator.posts | slice: 1, 40 -%}
+      {%- else -%}
+        {%- assign stream = paginator.posts -%}
       {%- endif -%}
 
-      <h2 class="sr-only">More articles</h2>
-
-      <div class="bento bento--journal">
-        {%- if paginator.page == 1 -%}
-          {%- assign stream = paginator.posts | slice: 1, 40 -%}
-        {%- else -%}
-          {%- assign stream = paginator.posts -%}
-        {%- endif -%}
-
-        {%- for post in stream %}
-          <article class="bento__card" data-cat="{{ post.category_slug }}">
-            <a class="bento__link" href="{{ post.url | relative_url }}">
-              <span class="bento__kicker">{{ post.category }}</span>
-              <span class="bento__title">{{ post.title }}</span>
-              <span class="bento__excerpt">{{ post.description | truncatewords: 22 }}</span>
-              <span class="bento__meta">
-                {{ post.date | date: '%-d %b' }} · {{ post.reading_time }} min
-              </span>
-            </a>
-          </article>
-        {%- endfor %}
-      </div>
-
-      {% include pagination.html %}
-    </div>
+      {%- for post in stream %}
+        <li>{% include card.html post=post %}</li>
+      {%- endfor %}
+    </ul>
   </section>
+
+  <div class="wrap page__body">
+    {% include pagination.html %}
+  </div>
 </main>
