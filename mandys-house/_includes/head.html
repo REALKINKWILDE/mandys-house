@@ -118,6 +118,23 @@
 {%- endcomment -%}
 <meta name="mh-sw-version" content="{{ site.asset_version }}">
 
+<!--
+  No resource hints, on purpose.
+
+  Every page here is single-origin: system font stacks with no @font-face, no
+  CDN, no analytics, no embeds. Lighthouse counts one origin and nine requests,
+  so there is nothing to preconnect or prefetch, and a hint to an origin we
+  never load is dead weight.
+
+  The footer's Telegram and Stripchat links are navigations, not subresources,
+  so they must not be preconnected or DNS-prefetched. A preconnect there would
+  open a connection to an adult platform on every page view — before the reader
+  has clicked anything — and hand that host, and whichever DNS resolver they
+  use, a log of the visit. That is the opposite of what this site is for.
+
+  `_build/check_links.py` fails the build if a third-party subresource or an
+  @font-face ever appears, so this stays true by accident as well as by intent.
+-->
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <link
   rel="alternate"

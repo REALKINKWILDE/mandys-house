@@ -7,6 +7,7 @@ Fails (exit 1) on any of:
   • unrendered Liquid ({{ site. / {% ... %})
   • future-dated posts leaking into the output
   • a sitemap index pointing at a missing child, or a <loc> with no file
+  • a page loading a font or other subresource from a third-party origin
 
 Run after `npm run build`. Exits 0 when clean.
 """
@@ -25,6 +26,19 @@ LINK_RE = re.compile(r'(?:href|src)="([^"]+)"')
 ID_RE = re.compile(r'\sid="([^"]+)"')
 LIQUID_RE = re.compile(r"\{\{|\{%")
 NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+
+# Subresource positions only. `<a href>` is navigation, not a load, so a footer
+# link to telegram or stripchat is not a third-party dependency.
+EXTERNAL_HTML = [
+    (re.compile(r'<link\b[^>]*\bhref="(https?://[^"]+)"', re.I), "link"),
+    (re.compile(r'<script\b[^>]*\bsrc="(https?://[^"]+)"', re.I), "script"),
+    (re.compile(r'<(?:img|iframe|video|audio)\b[^>]*\bsrc="(https?://[^"]+)"', re.I), "media"),
+    (re.compile(r'<(?:source|img)\b[^>]*\bsrcset="((?:[^"]*https?://)[^"]+)"', re.I), "srcset"),
+]
+EXTERNAL_CSS = [
+    (re.compile(r'@import\s+(?:url\()?["\']?(https?://[^"\')]+)', re.I), "import"),
+    (re.compile(r'url\(\s*["\']?(https?://[^"\')]+)', re.I), "url"),
+]
 
 
 def target_exists(url):
@@ -99,6 +113,57 @@ def check_sitemaps():
     return problems, stats
 
 
+def site_host():
+    """The project's own origin, so canonical/alternate links are not flagged."""
+    try:
+        with open(os.path.join(ROOT, "_config.yml"), encoding="utf-8") as handle:
+            for line in handle:
+                match = re.match(r'^url:\s*["\']?(https?://[^\s"\']+)', line)
+                if match:
+                    return urlparse(match.group(1)).netloc
+    except OSError:
+        pass
+    return ""
+
+
+def check_external():
+    """Flag third-party subresources and the hints that would accompany them.
+
+    The site is deliberately single-origin: system font stacks, no CDN, no
+    analytics, so there is nothing legitimate to preconnect to. A `preconnect`
+    to a host we never load is dead weight, and pointing one at the social links
+    in the footer would open a connection to an adult platform on every page
+    view before the reader has clicked anything.
+    """
+    findings = []
+    own = site_host()
+
+    for path in glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True):
+        src = open(path, encoding="utf-8", errors="ignore").read()
+        for pattern, kind in EXTERNAL_HTML:
+            for match in pattern.findall(src):
+                if own and urlparse(match).netloc == own:
+                    continue
+                findings.append((os.path.relpath(path, SITE), kind, match))
+
+    css_dir = os.path.join(SITE, "assets", "css")
+    for path in glob.glob(os.path.join(css_dir, "*.css")):
+        src = open(path, encoding="utf-8", errors="ignore").read()
+        for pattern, kind in EXTERNAL_CSS:
+            for match in pattern.findall(src):
+                if own and urlparse(match).netloc == own:
+                    continue
+                findings.append((os.path.relpath(path, SITE), kind, match))
+
+    # Fonts must be system stacks; a @font-face means a download was introduced.
+    for path in glob.glob(os.path.join(css_dir, "*.css")):
+        src = open(path, encoding="utf-8", errors="ignore").read()
+        if "@font-face" in src:
+            findings.append((os.path.relpath(path, SITE), "font-face", "webfont declared"))
+
+    return findings
+
+
 def main():
     if not os.path.isdir(SITE):
         print("! _site/ not found — run `npm run build` first")
@@ -136,12 +201,14 @@ def main():
             future.append(os.path.relpath(path, SITE))
 
     sm_problems, sm_stats = check_sitemaps()
+    external = check_external()
 
     print(f"pages checked      {len(pages)}")
     print(f"broken links       {len(broken)}")
     print(f"duplicate ids      {len(dup_ids)}")
     print(f"unrendered liquid  {len(liquid)}")
     print(f"future posts       {len(future)}")
+    print(f"third-party assets {len(external)}")
     for name, count in sm_stats:
         print(f"sitemap            {name}: {count} urls")
     print(f"sitemap problems   {len(sm_problems)}")
@@ -152,11 +219,12 @@ def main():
         ("LIQUID", liquid),
         ("FUTURE", future),
         ("SITEMAP", sm_problems),
+        ("EXTERNAL", external),
     ):
         for row in rows[:10]:
             print(f"  {label}: {row}")
 
-    problems = len(broken) + len(dup_ids) + len(liquid) + len(future) + len(sm_problems)
+    problems = len(broken) + len(dup_ids) + len(liquid) + len(future) + len(sm_problems) + len(external)
     if problems:
         print(f"\n{problems} problem(s) found")
         return 1
