@@ -319,6 +319,45 @@ body_class: "home"
     </div>
   </section>
 
+  {%- comment -%} ── SPREAD · THE HOUSE STYLE ─────────────────────────────{%- endcomment -%}
+  <section class="spread" aria-labelledby="spread-title">
+    <figure class="spread__bleed">
+      <img
+        src="{{ '/assets/images/lifestyle/model-studio.jpg' | relative_url }}"
+        width="1400"
+        height="1750"
+        alt="A model in a lilac suit seated on a chair between two potted plants."
+        loading="lazy"
+        decoding="async"
+      >
+    </figure>
+
+    <div class="wrap spread__wrap">
+      <div class="spread__card">
+        <p class="pin">The house style</p>
+        <h2 class="spread__title" id="spread-title">You don't need a studio. You need a corner.</h2>
+        <p class="spread__lede">
+          One lamp, one wall, a door that locks and a camera that isn't borrowed. The setup guides
+          cover what actually shows on screen — and what you can stop worrying about.
+        </p>
+        <p class="spread__meta">
+          <span>Starter · guide 04</span>
+          <span aria-hidden="true">·</span>
+          <span>3 min read</span>
+        </p>
+        <a
+          class="btn btn--accent"
+          href="{{ '/guides/starter/equipment-tech-setup/' | relative_url }}"
+        >
+          Read the setup guide
+          <svg class="icon icon--xs" aria-hidden="true">
+            <use href="#i-arrow"></use>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
   {%- comment -%} ── CHAPTER 04 · TOPICS ─────────────────────────────────{%- endcomment -%}
   <section class="field field--lilac chapter" aria-labelledby="topics-title">
     <div class="wrap">

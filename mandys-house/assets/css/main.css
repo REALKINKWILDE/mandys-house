@@ -9530,3 +9530,159 @@
     }
   }
 }
+
+/* ══════════════════════════════════════════════════════════════════════════
+   THE HOUSE EDITORIAL KIT — the spread
+   A three-column magazine spread: photograph, type, photograph. The images
+   bleed past the wrap so the page breaks its own grid once.
+   ══════════════════════════════════════════════════════════════════════════ */
+@layer components {
+  .spread {
+    position: relative;
+    padding-block-end: var(--space-2xl);
+    background: var(--bg);
+    border-block: 3px solid var(--on-block);
+  }
+
+  .spread__bleed {
+    margin: 0;
+    overflow: hidden;
+  }
+
+  .spread__bleed img {
+    display: block;
+    width: 100%;
+    height: clamp(18rem, 34vw, 32rem);
+    object-fit: cover;
+    object-position: 50% 26%;
+    filter: saturate(0.95);
+  }
+
+  .spread__wrap {
+    position: relative;
+    z-index: 1;
+    margin-block-start: clamp(-7rem, -6vw, -3rem);
+  }
+
+  .spread__card {
+    display: grid;
+    gap: var(--space-s);
+    justify-items: start;
+    max-width: 40rem;
+    padding: var(--space-xl);
+    background: var(--bg);
+    border: 3px solid var(--on-block);
+    border-radius: var(--chunk);
+    box-shadow: 0.5rem 0.5rem 0 var(--on-block);
+  }
+
+  .spread__title {
+    margin: 0;
+    font-family: var(--font-editorial);
+    font-size: clamp(2rem, 1.2rem + 3.4vw, 3.6rem);
+    font-weight: 400;
+    line-height: 0.94;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+
+  .spread__lede {
+    max-width: 44ch;
+    color: var(--ink-2);
+    font-size: var(--step-1);
+    line-height: 1.55;
+  }
+
+  .spread__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.9rem;
+    align-items: center;
+    padding-block-start: var(--space-s);
+    border-block-start: 1px solid var(--line);
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.14em;
+    color: var(--ink-3);
+    text-transform: uppercase;
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   THE HOUSE EDITORIAL KIT — the roundup shelf
+   ══════════════════════════════════════════════════════════════════════════ */
+@layer components {
+  .month-card {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+    border: 2px solid var(--ink);
+    border-radius: var(--chunk);
+    background: linear-gradient(
+      160deg,
+      color-mix(in oklab, var(--month-wash, var(--lilac)) 34%, var(--bg)),
+      var(--surface) 62%
+    );
+    box-shadow: var(--hard-sm);
+    transition:
+      background-color 0.18s ease,
+      translate 0.18s ease;
+  }
+
+  .month-card:nth-child(6n + 1) {
+    --month-wash: var(--lime);
+  }
+
+  .month-card:nth-child(6n + 2) {
+    --month-wash: var(--butter);
+  }
+
+  .month-card:nth-child(6n + 3) {
+    --month-wash: var(--lilac);
+  }
+
+  .month-card:nth-child(6n + 4) {
+    --month-wash: #f2a3c0;
+  }
+
+  .month-card:nth-child(6n + 5) {
+    --month-wash: #9fd3c7;
+  }
+
+  .month-card:nth-child(6n) {
+    --month-wash: #f4b8a0;
+  }
+
+  .month-card:hover {
+    translate: -2px -2px;
+    box-shadow: var(--hard);
+  }
+
+  .month-card__num {
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: var(--ink-3);
+    text-transform: uppercase;
+  }
+
+  .month-card__theme {
+    font-family: var(--font-editorial);
+    font-size: var(--step-2);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+
+  .month-card__sub {
+    font-size: var(--step--1);
+    color: var(--ink-2);
+    line-height: 1.5;
+  }
+
+  /* the ghost numeral behind the month card is gone */
+  .month-card::after {
+    content: none;
+  }
+}
