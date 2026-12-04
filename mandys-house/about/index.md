@@ -14,9 +14,10 @@ meta:
   - "Stripchat only"
 ---
 
-Mandy's House exists for one reason: to keep people safe while they make adult content
-online. It is built for the specific risks of webcamming, and it covers **one platform —
-Stripchat** — because general advice about "camming" is usually wrong in the specifics.
+<p class="standfirst">Mandy's House exists for one reason: to keep people safe while
+they make adult content online. It is built for the specific risks of webcamming, and it
+covers <strong>one platform — Stripchat</strong> — because general advice about "camming" is
+usually wrong in the specifics.</p>
 
 ## How this started
 
@@ -33,6 +34,18 @@ The information that should have caught those things was either vague ("just be 
 or written by someone selling something. So I started Mandy's House just over a year ago to
 be the resource I wished existed — safety first, no hype, no invented earnings, and honest
 about how much effort this work takes.
+
+<figure class="page-band bleed">
+  <img
+    src="{{ '/assets/images/lifestyle/model-red.jpg' | relative_url }}"
+    alt="A model in a red high-necked top photographed against a pale sky."
+    width="1400"
+    height="600"
+    loading="lazy"
+    decoding="async"
+  >
+  <figcaption>Mandy's House — written with working Stripchat models</figcaption>
+</figure>
 
 ## Why Stripchat only
 
@@ -125,6 +138,8 @@ every experience level.
 
 Corrections, disagreements and questions are all welcome — especially corrections. The
 [contact page]({{ '/contact/' | relative_url }}) has the details.
+
+<p class="signature">— Stephen “KINK” Wilde</p>
 
 <p class="callout"><strong>18+ only.</strong> This site discusses adult work in plain
 language. It contains no explicit imagery, but it is written for adults.</p>

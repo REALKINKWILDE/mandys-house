@@ -123,9 +123,6 @@
     --space-3xl: clamp(3.5rem, 2rem + 6vw, 7.5rem);
 
     /* shape */
-    --radius-s: 8px;
-    --radius-m: 14px;
-    --radius-l: 22px;
     --border-w: 1px;
     --wrap: 78rem;
     --wrap-narrow: 44rem;
@@ -534,7 +531,7 @@
     left: 0.75rem;
     z-index: 999;
     padding: 0.65rem 1rem;
-    border-radius: var(--radius-s);
+    border-radius: 0;
     background: var(--ink);
     color: var(--bg);
     font-weight: 650;
@@ -965,10 +962,10 @@
   .mega__feature {
     display: grid;
     gap: 0.35rem;
-    padding: var(--space-m);
-    border-radius: var(--radius-m);
-    background: var(--accent-soft);
-    border: var(--border-w) solid color-mix(in oklab, var(--accent) 25%, transparent);
+    padding: var(--space-m) 0 var(--space-s);
+    background: transparent;
+    border: 0;
+    border-block-start: 3px solid var(--accent);
     text-decoration: none;
   }
 
@@ -980,16 +977,15 @@
   }
 
   .mega__feature--alt {
-    background: var(--surface-2);
-    border-color: var(--line-strong);
+    border-block-start-color: var(--ink);
   }
 
   .mega__feature--alt:hover {
-    border-color: var(--ink-3);
+    border-block-start-color: var(--accent);
   }
 
   .mega__feature:hover {
-    border-color: var(--accent);
+    border-block-start-color: var(--accent);
   }
 
   .mega__feature-kicker {
@@ -1346,7 +1342,7 @@
     gap: var(--space-s);
     margin-top: var(--space-xl);
     padding: var(--space-m) var(--space-l);
-    border-radius: var(--radius-m);
+    border-radius: 0;
     background: var(--accent-soft);
     border: var(--border-w) solid color-mix(in oklab, var(--accent) 22%, transparent);
   }
@@ -1374,9 +1370,9 @@
     place-items: center;
     width: 2.75rem;
     height: 2.75rem;
-    border-radius: 50%;
-    background: var(--ink);
-    color: var(--bg);
+    border-radius: 0;
+    background: var(--on-block);
+    color: var(--lime);
     box-shadow: var(--shadow-md);
     opacity: 0;
     pointer-events: none;
@@ -1635,7 +1631,7 @@
   /* CSS-only slideshow -------------------------------------- */
   .slider {
     position: relative;
-    border-radius: var(--radius-l);
+    border-radius: 0;
     border: var(--border-w) solid var(--line);
     background: var(--surface);
     box-shadow: var(--shadow-md);
@@ -1778,7 +1774,7 @@
   .card {
     position: relative;
     height: 100%;
-    border-radius: var(--radius-m);
+    border-radius: 0;
     border: var(--border-w) solid var(--line);
     background: var(--surface);
     box-shadow: var(--shadow-sm);
@@ -1889,45 +1885,6 @@
     background: var(--accent-bg);
     color: var(--accent-ink);
     transform: translateX(2px);
-  }
-
-  /* horizontal rail ----------------------------------------- */
-  .rail {
-    display: grid;
-    grid-auto-flow: column;
-    grid-auto-columns: minmax(17rem, 1fr);
-    gap: var(--space-m);
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-padding-inline: var(--space-s);
-    padding-block-end: var(--space-s);
-    scrollbar-width: thin;
-    scrollbar-color: var(--line-strong) transparent;
-  }
-
-  .rail__item {
-    scroll-snap-align: start;
-  }
-
-  .rail::-webkit-scrollbar {
-    height: 6px;
-  }
-
-  .rail::-webkit-scrollbar-thumb {
-    background: var(--line-strong);
-    border-radius: 3px;
-  }
-
-  @media (min-width: 60rem) {
-    .rail {
-      grid-auto-columns: minmax(0, 1fr);
-      overflow: visible;
-    }
-
-    .rail.rail--scroll {
-      overflow-x: auto;
-      grid-auto-columns: minmax(18rem, 1fr);
-    }
   }
 
   /* three paths --------------------------------------------- */
@@ -2041,7 +1998,7 @@
     gap: var(--space-xl);
     align-items: center;
     padding: var(--space-xl);
-    border-radius: var(--radius-l);
+    border-radius: 0;
     border: var(--border-w) solid var(--line);
     background: linear-gradient(135deg, var(--accent-soft), transparent 60%), var(--surface);
     box-shadow: var(--shadow-sm);
@@ -2123,7 +2080,7 @@
     flex-direction: column;
     gap: 0.15rem;
     padding: var(--space-s) var(--space-m);
-    border-radius: var(--radius-m);
+    border-radius: 0;
     border: var(--border-w) solid var(--line);
     background: var(--surface);
     text-decoration: none;
@@ -2287,7 +2244,7 @@
   .prose pre {
     overflow-x: auto;
     padding: var(--space-m);
-    border-radius: var(--radius-m);
+    border-radius: 0;
     background: var(--surface-2);
     border: var(--border-w) solid var(--line);
     font-size: 0.86rem;
@@ -2329,7 +2286,7 @@
   }
 
   .prose img {
-    border-radius: var(--radius-m);
+    border-radius: 0;
   }
 
   .prose hr + h2 {
@@ -2498,7 +2455,7 @@
     justify-content: space-between;
     gap: var(--space-s);
     padding: var(--space-m) var(--space-l);
-    border-radius: var(--radius-m);
+    border-radius: 0;
     background: var(--accent-soft);
     border: var(--border-w) solid color-mix(in oklab, var(--accent) 22%, transparent);
   }
@@ -2516,7 +2473,7 @@
   /* table of contents --------------------------------------- */
   .toc {
     border: var(--border-w) solid var(--line);
-    border-radius: var(--radius-m);
+    border-radius: 0;
     background: var(--surface);
     padding: var(--space-m);
   }
@@ -2676,12 +2633,12 @@
   .level-switch__item.is-active {
     background: var(--surface);
     color: var(--accent);
-    box-shadow: var(--shadow-sm);
+    box-shadow: none;
   }
 
   .docs__nav {
     border: var(--border-w) solid var(--line);
-    border-radius: var(--radius-m);
+    border-radius: 0;
     background: var(--surface);
     padding: var(--space-s);
   }
@@ -2711,7 +2668,7 @@
     grid-template-columns: 1.3rem 1fr;
     gap: 0.45rem;
     padding: 0.42rem 0.35rem;
-    border-radius: var(--radius-s);
+    border-radius: 0;
     font-size: 0.85rem;
     line-height: 1.35;
     color: var(--ink-2);
@@ -2798,7 +2755,7 @@
     min-width: 2.15rem;
     height: 2.15rem;
     padding-inline: 0.4rem;
-    border-radius: var(--radius-s);
+    border-radius: 0;
     font-size: 0.86rem;
     font-variant-numeric: tabular-nums;
     text-decoration: none;
@@ -2910,7 +2867,7 @@
     align-items: baseline;
     gap: var(--space-s);
     padding: 0.5rem 0.4rem;
-    border-radius: var(--radius-s);
+    border-radius: 0;
   }
 
   .archive__list li:hover {
@@ -3024,7 +2981,7 @@
     gap: 0.15rem;
     padding: 0.85rem 0.5rem;
     text-decoration: none;
-    border-radius: var(--radius-s);
+    border-radius: 0;
   }
 
   .search__list a:hover {
@@ -3093,7 +3050,7 @@
 
   .tip-note {
     padding: var(--space-m);
-    border-radius: var(--radius-m);
+    border-radius: 0;
     border: 1px dashed var(--line-strong);
     background: var(--surface-2);
     font-size: var(--step--1);
@@ -3126,7 +3083,7 @@
   .form select {
     width: 100%;
     padding: 0.7rem 0.85rem;
-    border-radius: var(--radius-s);
+    border-radius: 0;
     border: var(--border-w) solid var(--line-strong);
     background: var(--surface);
     font-size: var(--step-0);
@@ -3152,7 +3109,7 @@
 
   .callout {
     padding: var(--space-m) var(--space-l);
-    border-radius: var(--radius-m);
+    border-radius: 0;
     border-left: 4px solid var(--accent);
     background: var(--surface-2);
     font-size: var(--step--1);
@@ -3275,14 +3232,13 @@
     place-items: center;
     width: 2.5rem;
     height: 2.5rem;
-    border-radius: 50%;
+    border-radius: 0;
     border: var(--border-w) solid var(--line-strong);
     color: var(--ink-3);
     transition:
       background-color 0.18s,
       color 0.18s,
-      border-color 0.18s,
-      transform 0.18s;
+      border-color 0.18s;
   }
 
   .guide-row:hover .guide-row__go {
@@ -3392,7 +3348,7 @@
     position: relative;
     height: 100%;
     border: var(--border-w) solid var(--line);
-    border-radius: var(--radius-m);
+    border-radius: 0;
     background: var(--surface);
     box-shadow: var(--shadow-sm);
     overflow: hidden;
@@ -3833,7 +3789,7 @@
     gap: var(--space-s);
     padding: 0.75rem 1rem;
     border: var(--border-w) solid var(--line-strong);
-    border-radius: var(--radius-m);
+    border-radius: 0;
     background: var(--surface);
     font-weight: 650;
     font-size: 0.92rem;
@@ -4058,7 +4014,7 @@
     margin-top: var(--space-s);
     padding: var(--space-s) var(--space-m);
     border: var(--border-w) solid var(--line);
-    border-radius: var(--radius-m);
+    border-radius: 0;
     background: var(--surface);
   }
 
@@ -4271,7 +4227,7 @@
     border-left: 0;
     margin-block: 1.9em;
     padding: 1.1rem 1.4rem 1.1rem 3.2rem;
-    border-radius: var(--radius-m);
+    border-radius: 0;
     background: color-mix(in oklab, var(--accent-soft) 62%, transparent);
   }
 
@@ -4578,7 +4534,7 @@
     grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
     margin-bottom: var(--space-xl);
     border: var(--border-w) solid var(--line);
-    border-radius: var(--radius-l);
+    border-radius: 0;
     background:
       linear-gradient(
         135deg,
@@ -4988,51 +4944,6 @@
     background-position: 0 0;
     background-repeat: repeat-x;
     background-size: 1.5rem 0.9rem;
-  }
-
-  /* ── stickers ───────────────────────────────────────────────────────── */
-  .stickers {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.7rem 0.9rem;
-    align-items: center;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .sticker {
-    display: inline-flex;
-    gap: 0.45rem;
-    align-items: center;
-    padding: 0.45rem 0.95rem;
-    font-size: var(--step--1);
-    font-weight: 600;
-    line-height: 1.3;
-    letter-spacing: 0.01em;
-    background: var(--surface);
-    border: 2px solid var(--ink);
-    border-radius: 0;
-    box-shadow: 0.14rem 0.14rem 0 var(--ink);
-    transform: rotate(-2deg);
-  }
-
-  .sticker:nth-child(2n) {
-    transform: rotate(1.6deg);
-  }
-
-  .sticker:nth-child(3n) {
-    transform: rotate(-0.8deg);
-  }
-
-  .sticker--accent {
-    background: var(--accent-soft);
-  }
-
-  .sticker .motif {
-    width: 1.1em;
-    height: 1.1em;
-    color: var(--accent);
   }
 
   /* ── the cover ──────────────────────────────────────────────────────── */
@@ -5492,7 +5403,7 @@
     overflow: hidden;
     background: var(--surface);
     border: 1px solid var(--line);
-    border-radius: var(--radius-l);
+    border-radius: 0;
   }
 
   .promo__art {
@@ -5693,24 +5604,13 @@
     font-size: 1.6em;
   }
 
-  .hero .sticker {
-    color: var(--on-block);
-    background: #fff;
-    border: 2px solid var(--on-block);
-    box-shadow: none;
-  }
-
-  .hero .sticker--accent {
-    background: var(--butter);
-  }
-
   /* the slider becomes a paper ticket taped to the poster */
   .hero .slider {
     position: relative;
     color: var(--ink);
     background: var(--surface);
     border: 2px solid var(--on-block);
-    border-radius: var(--radius-l);
+    border-radius: 0;
     box-shadow: none;
     transform: rotate(-1.4deg);
   }
@@ -5736,7 +5636,7 @@
 
   .card {
     border: 2px solid var(--ink);
-    border-radius: var(--radius-l);
+    border-radius: 0;
     box-shadow: none;
   }
 
@@ -5792,27 +5692,12 @@
   .topic-card,
   .tip-card {
     border: 2px solid var(--ink);
-    border-radius: var(--radius-l);
+    border-radius: 0;
     box-shadow: none;
   }
 
   .site-header {
     border-block-end: 2px solid var(--ink);
-  }
-
-  /* six narrow columns squeezed the cards: wrap them into rows instead */
-  @media (min-width: 60rem) {
-    .rail {
-      grid-auto-flow: row;
-      grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
-      overflow: visible;
-    }
-
-    .rail.rail--scroll {
-      grid-auto-flow: column;
-      grid-auto-columns: minmax(18rem, 1fr);
-      overflow-x: auto;
-    }
   }
 
   /* level cards: one ink colour on every block, so lilac and butter read too */
@@ -5992,12 +5877,11 @@
     width: 3.2rem;
     height: 3.2rem;
     border: 2px solid currentColor;
-    border-radius: 50%;
-    transition: translate 0.18s ease;
   }
 
   .ledger__link:hover .ledger__arrow {
-    translate: 4px 0;
+    background: var(--ink);
+    color: var(--bg);
   }
 
   @media (max-width: 52rem) {
@@ -6462,13 +6346,12 @@
     width: 2.6rem;
     height: 2.6rem;
     border: 2px solid currentColor;
-    border-radius: 50%;
-    transition: translate 0.16s ease;
   }
 
   .ix__link:hover .ix__go,
   .ix__link:focus-visible .ix__go {
-    translate: 4px 0;
+    background: var(--ink);
+    color: var(--bg);
   }
 
   .ix--starter .ix__link:hover,
@@ -6517,13 +6400,10 @@
     color: var(--on-block);
     background: var(--butter);
     border: 2px solid var(--on-block);
-    border-radius: 2px;
-    box-shadow: none;
     font-size: var(--step--2);
     font-weight: 700;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    transform: rotate(-2deg);
   }
 
   .pin--ink {
@@ -6689,7 +6569,7 @@
     color: var(--on-block);
     background: color-mix(in oklab, var(--lilac) 62%, var(--bg));
     border: 2px solid var(--on-block);
-    border-radius: var(--radius-l);
+    border-radius: 0;
     box-shadow: none;
     font-family: var(--font-display);
     font-size: clamp(1.3rem, 1.05rem + 1vw, 1.85rem);
@@ -7051,7 +6931,7 @@
     padding: var(--space-l);
     background: var(--surface);
     border: 2px solid var(--ink);
-    border-radius: var(--radius-l);
+    border-radius: 0;
     box-shadow: none;
   }
 
@@ -7190,7 +7070,7 @@
   /* the lead story: a colour block with a big number in the corner */
   .lead-story {
     border: 2px solid var(--ink);
-    border-radius: var(--radius-l);
+    border-radius: 0;
     box-shadow: none;
   }
 
@@ -7231,7 +7111,57 @@
     max-width: 64ch;
   }
 
-  .prose--page > p:first-of-type::first-letter {
+  /* a full-bleed band inside a narrow prose column ---------------------- */
+  .bleed {
+    width: 100vw;
+    margin-inline: calc(50% - 50vw);
+  }
+
+  .page-band {
+    margin-block: var(--space-xl);
+  }
+
+  .page-band img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 21 / 9;
+    object-fit: cover;
+    object-position: 50% 62%;
+  }
+
+  .page-band figcaption {
+    max-width: var(--wrap-narrow);
+    margin-inline: auto;
+    margin-block-start: var(--space-2xs);
+    padding-inline: var(--space-s);
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  /* the opening paragraph of a static page, set as a standfirst --------- */
+  .standfirst {
+    max-width: 34ch;
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 1.1rem + 1.5vw, 2.4rem);
+    font-weight: 400;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    text-wrap: pretty;
+  }
+
+  .signature {
+    margin-block-start: var(--space-m);
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: var(--step-1);
+    color: var(--ink-2);
+  }
+
+  .prose--page > p:first-of-type:not(.standfirst)::first-letter {
     float: left;
     margin-inline-end: 0.09em;
     padding-block-start: 0.04em;
@@ -7262,7 +7192,7 @@
     color: var(--on-block);
     background: color-mix(in oklab, var(--butter) 62%, var(--bg));
     border: 2px solid var(--on-block);
-    border-radius: var(--radius-l);
+    border-radius: 0;
     font-family: var(--font-display);
     font-size: clamp(1.3rem, 1.05rem + 1vw, 1.8rem);
     font-style: normal;
@@ -8130,7 +8060,7 @@
     height: 3.2rem;
     color: var(--hero-ink);
     border: 2px solid currentColor;
-    border-radius: 50%;
+    border-radius: 0;
     font-family: var(--font-display);
     font-size: 1.15rem;
     line-height: 1;
@@ -8191,22 +8121,17 @@
   .guide-pager__link {
     display: grid;
     gap: 0.35rem;
-    padding: var(--space-m);
+    padding: var(--space-m) var(--space-s);
     color: inherit;
-    background: var(--surface);
-    border: 2px solid var(--ink);
-    border-radius: var(--radius-l);
-    box-shadow: none;
+    background: transparent;
+    border: 0;
     text-decoration: none;
-    transition:
-      background-color 0.16s ease,
-      translate 0.16s ease;
+    transition: background-color 0.16s ease;
   }
 
   .guide-pager__link:hover {
     background: var(--lime);
     color: var(--on-block);
-    translate: -2px -2px;
   }
 
   .guide-pager__label {
@@ -8389,7 +8314,7 @@
     place-items: center;
     min-width: 44px;
     min-height: 44px;
-    border-radius: 50%;
+    border-radius: 0;
     font-family: var(--font-mono);
     font-size: var(--step--1);
     text-decoration: none;
@@ -9698,7 +9623,6 @@
   .cover__plate,
   .lace,
   .sparkle,
-  .sticker,
   .band,
   .sw-update {
     display: none;
@@ -9785,11 +9709,6 @@
 
   .scribble::after {
     border-color: CanvasText;
-  }
-
-  .sticker {
-    border: 2px solid CanvasText;
-    box-shadow: none;
   }
 
   :focus-visible {
