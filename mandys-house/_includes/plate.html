@@ -9,7 +9,7 @@
     num    — large numeral shown on the plate (optional)
 
   Real photography: pass img="…" and the plate renders a real image instead
-  of generated art. Art stays behind as the loading/fallback layer.
+  of the colour field. The field stays behind as the loading/fallback layer.
 {%- endcomment -%}
 {%- assign p = include.item -%}
 {%- assign cat = include.cat | default: p.category_slug -%}
@@ -23,7 +23,6 @@
 <li class="plate{% if include.wide %} plate--wide{% endif %}" data-cat="{{ tone }}" data-plate>
   <a class="plate__link" href="{{ p.url | relative_url }}">
     <span class="plate__frame">
-      <span class="plate__art" aria-hidden="true"></span>
       {%- if include.img %}
         <img
           class="plate__img"
