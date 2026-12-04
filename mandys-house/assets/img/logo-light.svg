@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Mandy's House">
+  <title>Mandy's House</title>
+  <rect width="512" height="512" rx="96" fill="#faf6f0"/>
+  <path d="M74 250 256 96l182 154" fill="none" stroke="#7c142c" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116 228v196h280V228" fill="none" stroke="#7c142c" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M206 424V310h100v114" fill="none" stroke="#7c142c" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

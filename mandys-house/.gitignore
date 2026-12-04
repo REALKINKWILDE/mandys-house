@@ -15,6 +15,7 @@ node_modules/
 _build/shots/
 _build/*.rb
 _build/icon*.html
+_build/favicon-*.html
 _build/splash.html
 _build/*-master.png
 _build/*-preview.png

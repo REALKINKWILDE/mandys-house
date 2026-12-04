@@ -31,27 +31,62 @@
 <meta name="theme-color" content="#faf6f0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14100e" media="(prefers-color-scheme: dark)">
 
-<!-- Icons: SVG first for modern browsers, then .ico, then PNG fallbacks -->
-<link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | relative_url }}">
+<!--
+  Icons: one set per colour scheme, with the brand tile as the fallback.
+  Media-qualified icon links are honoured by Chrome and Firefox; Safari
+  uses the pinned-tab mask, and iOS keeps the opaque touch icon.
+-->
+<link
+  rel="icon"
+  type="image/svg+xml"
+  href="{{ '/assets/img/favicon.svg' | relative_url }}"
+  media="(prefers-color-scheme: light)"
+>
+<link
+  rel="icon"
+  type="image/svg+xml"
+  href="{{ '/assets/img/favicon-dark.svg' | relative_url }}"
+  media="(prefers-color-scheme: dark)"
+>
 <link rel="icon" sizes="any" href="{{ '/favicon.ico' | relative_url }}">
 <link
   rel="icon"
   type="image/png"
   sizes="32x32"
-  href="{{ '/assets/icons/favicon-32.png' | relative_url }}"
+  href="{{ '/assets/icons/favicon-light-32.png' | relative_url }}"
+  media="(prefers-color-scheme: light)"
+>
+<link
+  rel="icon"
+  type="image/png"
+  sizes="32x32"
+  href="{{ '/assets/icons/favicon-dark-32.png' | relative_url }}"
+  media="(prefers-color-scheme: dark)"
 >
 <link
   rel="icon"
   type="image/png"
   sizes="16x16"
-  href="{{ '/assets/icons/favicon-16.png' | relative_url }}"
+  href="{{ '/assets/icons/favicon-light-16.png' | relative_url }}"
+  media="(prefers-color-scheme: light)"
+>
+<link
+  rel="icon"
+  type="image/png"
+  sizes="16x16"
+  href="{{ '/assets/icons/favicon-dark-16.png' | relative_url }}"
+  media="(prefers-color-scheme: dark)"
 >
 <link
   rel="apple-touch-icon"
   sizes="180x180"
   href="{{ '/assets/icons/apple-touch-icon.png' | relative_url }}"
 >
-<link rel="mask-icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" color="#a82144">
+<link
+  rel="mask-icon"
+  href="{{ '/assets/img/safari-pinned-tab.svg' | relative_url }}"
+  color="#7c142c"
+>
 
 <!-- iOS launch images: one pair per device, matched by CSS size + DPR -->
 {%- for s in site.data.splash %}

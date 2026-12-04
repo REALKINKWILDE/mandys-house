@@ -16,8 +16,15 @@ BUILD = os.path.join(ROOT, "_build")
 OUT = os.path.join(ROOT, "assets", "icons")
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
+# the brand tile: reads on both light and dark home screens
 ACCENT = "#a82144"
 CREAM = "#fff7f9"
+
+# the two scheme variants: paper + accent ink, then ink + lime
+PAPER = "#faf6f0"
+INK = "#14100e"
+DEEP = "#7c142c"
+LIME = "#d9f45c"
 
 HOUSE_OUTLINE = """
   <path d="M3.5 19 20 5.5 36.5 19" fill="none" stroke="{c}" stroke-width="3.4"
@@ -55,6 +62,32 @@ SOURCES = {
     "icon-small": dict(px=512, mark=430, bg=ACCENT,
                        art='<svg viewBox="0 0 64 64">%s</svg>'
                            % HOUSE_FILLED.format(c=CREAM, bg=ACCENT)),
+
+    # ── light scheme: paper tile, maroon mark ──────────────────────────────
+    "icon-light": dict(px=1024, mark=700, bg=PAPER,
+                       art='<svg viewBox="0 0 40 40">%s</svg>' % HOUSE_OUTLINE.format(c=DEEP)),
+    "icon-light-maskable": dict(px=1024, mark=540, bg=PAPER,
+                                art='<svg viewBox="0 0 40 40">%s</svg>'
+                                    % HOUSE_OUTLINE.format(c=DEEP)),
+    "favicon-light": dict(px=512, mark=430, bg=PAPER,
+                          art='<svg viewBox="0 0 64 64">%s</svg>'
+                              % HOUSE_FILLED.format(c=DEEP, bg=PAPER)),
+
+    # ── dark scheme: ink tile, lime mark ───────────────────────────────────
+    "icon-dark": dict(px=1024, mark=700, bg=INK,
+                      art='<svg viewBox="0 0 40 40">%s</svg>' % HOUSE_OUTLINE.format(c=LIME)),
+    "icon-dark-maskable": dict(px=1024, mark=540, bg=INK,
+                               art='<svg viewBox="0 0 40 40">%s</svg>'
+                                   % HOUSE_OUTLINE.format(c=LIME)),
+    "favicon-dark": dict(px=512, mark=430, bg=INK,
+                         art='<svg viewBox="0 0 64 64">%s</svg>'
+                             % HOUSE_FILLED.format(c=LIME, bg=INK)),
+
+    # Android 13+ themed icons: the launcher supplies the colour, so this is
+    # a transparent tile with an opaque silhouette.
+    "icon-monochrome": dict(px=512, mark=430, bg="transparent",
+                            art='<svg viewBox="0 0 64 64">%s</svg>'
+                                % HOUSE_FILLED.format(c="#000", bg="transparent")),
 }
 
 
@@ -69,6 +102,7 @@ def screenshot(src, dst, size):
     subprocess.run(
         [CHROME, "--headless=new", "--disable-gpu", "--no-sandbox",
          "--hide-scrollbars", "--force-device-scale-factor=1",
+         "--default-background-color=00000000",
          "--virtual-time-budget=1500",
          "--window-size=%d,%d" % (size, size),
          "--screenshot=" + dst, "file://" + src],
@@ -118,9 +152,24 @@ def main():
     # apple touch icon (iOS masks it itself, so full bleed)
     resize(masters["icon"], os.path.join(OUT, "apple-touch-icon.png"), 180)
 
-    # browser favicons
+    # browser favicons — brand tile, plus one set per colour scheme
     for size in (16, 32, 48):
         resize(masters["icon-small"], os.path.join(OUT, "favicon-%d.png" % size), size)
+        resize(masters["favicon-light"], os.path.join(OUT, "favicon-light-%d.png" % size), size)
+        resize(masters["favicon-dark"], os.path.join(OUT, "favicon-dark-%d.png" % size), size)
+
+    # scheme-specific app icons
+    for scheme in ("light", "dark"):
+        for size in (192, 512):
+            resize(masters["icon-" + scheme],
+                   os.path.join(OUT, "icon-%s-%d.png" % (scheme, size)), size)
+            resize(masters["icon-%s-maskable" % scheme],
+                   os.path.join(OUT, "icon-%s-maskable-%d.png" % (scheme, size)), size)
+
+    # themed icon for Android 13+
+    for size in (192, 512):
+        resize(masters["icon-monochrome"],
+               os.path.join(OUT, "icon-monochrome-%d.png" % size), size)
 
     make_ico([os.path.join(OUT, "favicon-%d.png" % s) for s in (16, 32, 48)],
              os.path.join(ROOT, "favicon.ico"))

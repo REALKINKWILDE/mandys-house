@@ -16,6 +16,7 @@ const CORE = [
   "assets/css/main.css",
   "assets/js/main.js",
   "assets/img/favicon.svg",
+  "assets/img/favicon-dark.svg",
   "assets/icons/icon-192.png",
   "assets/icons/icon-512.png",
   "assets/icons/apple-touch-icon.png",

@@ -8,11 +8,18 @@
   "start_url": "./?source=pwa",
   "scope": "./",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui"],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "any",
   "background_color": "#faf6f0",
   "theme_color": "#a82144",
-  "categories": ["education", "lifestyle", "books"],
+  "categories": [
+    "education",
+    "lifestyle",
+    "books"
+  ],
   "prefer_related_applications": false,
   "icons": [
     {
@@ -38,6 +45,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/icon-monochrome-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "monochrome"
     }
   ],
   "shortcuts": [

@@ -9221,6 +9221,14 @@
   .month-card::after {
     content: none;
   }
+
+  .brand__mark {
+    color: light-dark(#7c142c, #d9f45c);
+  }
+
+  .site-footer .brand__mark {
+    color: #d9f45c;
+  }
 }
 
 @layer utilities {

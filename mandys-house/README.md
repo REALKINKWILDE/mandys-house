@@ -331,6 +331,27 @@ and a genuinely usable no-JS fallback.
 - **`offline/`** is the fallback page: it lists the main sections and is precached.
 - **`favicon.ico`** (16/32/48) and the PNG set in `assets/icons/` are generated from
   vector sources — no binary assets need hand-editing.
+
+### Light and dark artwork
+
+Three variants ship for every surface that can adapt:
+
+| Variant | Tile | Mark | Used by |
+|---|---|---|---|
+| brand | `#a82144` maroon | cream | `favicon.ico`, manifest `any` + `maskable`, Apple touch icon, OG |
+| light | `#faf6f0` paper | `#7c142c` maroon | tab icon when the OS is light |
+| dark | `#14100e` ink | `#d9f45c` lime | tab icon when the OS is dark |
+
+- **Tab icons switch by scheme.** `head.html` emits `rel="icon"` pairs with
+  `media="(prefers-color-scheme: dark)"` — SVG first, then 32px and 16px PNGs. Chrome and
+  Firefox pick the matching one; Safari falls back to `safari-pinned-tab.svg` (a monochrome
+  silhouette it tints itself).
+- **Installed app icons cannot switch** — the web manifest has no colour-scheme switch. The
+  manifest therefore declares the brand tile, which reads on both light and dark home
+  screens, plus a `purpose: "monochrome"` icon so Android 13+ can tint the glyph to match
+  the system theme.
+- **The in-page mark follows the theme in CSS** (`.brand__mark`), maroon on paper and lime
+  on the dark field, so it matches the artwork without a second file.
 - **`assets/splash/`** holds iOS launch images for 17 device sizes in both orientations,
   rendered at native resolution from one vector template. `_data/splash.yml` carries the
   CSS size + DPR for each, and `_includes/head.html` emits the matching
@@ -339,7 +360,7 @@ and a genuinely usable no-JS fallback.
 Rebuild the icon and splash sets (macOS: uses Chrome + `sips`):
 
 ```bash
-python3 _build/make_icons.py    # favicons, app icons, maskable, apple-touch-icon
+python3 _build/make_icons.py    # brand + light + dark favicons, app icons, maskable, monochrome
 python3 _build/make_splash.py   # 34 iOS launch images + _data/splash.yml
 ```
 
