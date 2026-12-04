@@ -208,33 +208,59 @@
     var status = doc.querySelector("[data-search-status]");
     var empty = doc.querySelector("[data-search-empty]");
     var filters = doc.querySelector("[data-search-filters]");
+    var more = doc.querySelector("[data-search-more]");
     var items = list ? Array.prototype.slice.call(list.children) : [];
     var filter = "all";
     var timer;
+    var PAGE = 24;
+    var limit = PAGE;
 
-    var say = function (visible, total) {
+    var say = function (total, displayed) {
       if (!status) return;
-      if (!input.value.trim() && filter === "all") {
+      if (!input.value.trim() && filter === "all" && displayed === total) {
         status.textContent = "";
       } else {
-        status.textContent = visible + " of " + total + " results";
+        status.textContent = displayed + " of " + total + " results";
       }
     };
 
-    var run = function () {
+    var run = function (reset) {
+      if (reset) limit = PAGE;
       var term = input.value.trim().toLowerCase();
-      var shown = 0;
+      var total = 0;
+      var displayed = 0;
       items.forEach(function (li) {
         var typeOk = filter === "all" || li.dataset.type === filter;
         var hay = (li.dataset.search || "").toLowerCase();
         var match = !term || hay.indexOf(term) !== -1;
         var visible = typeOk && match;
-        li.hidden = !visible;
-        if (visible) shown++;
+        if (visible) {
+          total++;
+          if (total > limit) {
+            li.hidden = true;
+          } else {
+            li.hidden = false;
+            displayed++;
+          }
+        } else {
+          li.hidden = true;
+        }
       });
-      say(shown, items.length);
-      if (empty) empty.hidden = shown !== 0;
+      say(total, displayed);
+      if (empty) empty.hidden = total !== 0;
+      if (more) {
+        var remaining = total - displayed;
+        more.hidden = remaining <= 0;
+        more.textContent = "Show " + Math.min(PAGE, remaining) + " more";
+      }
     };
+
+    if (more) {
+      more.addEventListener("click", function () {
+        limit += PAGE;
+        run(false);
+      });
+    }
 
     if (filters) {
       filters.addEventListener("click", function (event) {
@@ -245,18 +271,20 @@
           b.classList.toggle("is-active", b === btn);
           b.setAttribute("aria-pressed", b === btn ? "true" : "false");
         });
-        run();
+        run(true);
       });
     }
 
     input.addEventListener("input", function () {
       clearTimeout(timer);
-      timer = setTimeout(run, 120);
+      timer = setTimeout(function () {
+        run(true);
+      }, 120);
     });
 
     form.addEventListener("submit", function (event) {
       event.preventDefault();
-      run();
+      run(true);
     });
 
     // Deep link: /search/?q=tip+menu
@@ -264,7 +292,7 @@
     if (q) {
       input.value = q;
     }
-    if (q || items.length) run();
+    if (q || items.length) run(false);
   }
 
   /* ── 7. Hero slideshow: autoplay + pause ───────────────── */
