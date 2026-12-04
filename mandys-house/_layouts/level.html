@@ -51,6 +51,19 @@ layout: default
     </div>
   </section>
 
+  {%- if lvl.image %}
+    <figure class="band-photo">
+      <img
+        src="{{ lvl.image | relative_url }}"
+        width="1400"
+        height="1750"
+        alt="{{ lvl.image_alt }}"
+        loading="lazy"
+        decoding="async"
+      >
+    </figure>
+  {%- endif %}
+
   <section class="section" aria-label="{{ lvl.name }} guides">
     <div class="wrap">
       <ol class="ix ix--{{ page.level }}" role="list">

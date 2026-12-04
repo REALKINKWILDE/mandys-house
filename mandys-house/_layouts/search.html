@@ -1,14 +1,18 @@
 ---
 layout: default
 ---
-<main id="main" class="page">
-  <div class="wrap search">
-    <header class="page__head">
-      <p class="eyebrow">Find things</p>
-      <h1 class="page__title">{{ page.title }}</h1>
-      <p class="page__lede">{{ page.subtitle }}</p>
-    </header>
+<main id="main">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner opener--solo">
+      <div class="opener__copy">
+        <p class="opener__kicker">Find things</p>
+        <h1 class="opener__title">{{ page.title }}</h1>
+        <p class="opener__lede">{{ page.subtitle }}</p>
+      </div>
+    </div>
+  </header>
 
+  <div class="wrap page__body search">
     <form
       class="search__form"
       role="search"

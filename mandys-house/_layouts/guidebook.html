@@ -50,10 +50,24 @@ layout: default
     </div>
 
     <div class="cover__plate" aria-hidden="true">
-      <div class="cover__art"></div>
-      <svg class="cover__motif motif" focusable="false">
-        <use href="#m-heel"></use>
-      </svg>
+      <img
+        class="cover__photo"
+        src="{{ '/assets/images/lifestyle/model-sparkle.jpg' | relative_url }}"
+        alt=""
+        width="1400"
+        height="1750"
+        loading="eager"
+        decoding="async"
+      >
+      <img
+        class="cover__photo cover__photo--b"
+        src="{{ '/assets/images/lifestyle/model-pink.jpg' | relative_url }}"
+        alt=""
+        width="1400"
+        height="1750"
+        loading="lazy"
+        decoding="async"
+      >
       <span class="cover__num">{{ total }}</span>
       <p class="cover__caption"><span>Mandy's House</span><span>Stripchat</span></p>
     </div>

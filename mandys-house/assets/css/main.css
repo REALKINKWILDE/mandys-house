@@ -4321,30 +4321,6 @@
       var(--surface);
   }
 
-  .path::after {
-    position: absolute;
-    z-index: -1;
-    inset-block-start: -0.45em;
-    inset-inline-end: 0.1em;
-    font-family: var(--font-display);
-    font-size: clamp(4.5rem, 9vw, 7rem);
-    line-height: 1;
-    color: color-mix(in oklab, var(--cat) 16%, transparent);
-    pointer-events: none;
-  }
-
-  .path:nth-child(1)::after {
-    content: "01" / "";
-  }
-
-  .path:nth-child(2)::after {
-    content: "02" / "";
-  }
-
-  .path:nth-child(3)::after {
-    content: "03" / "";
-  }
-
   /* topic tiles ---------------------------------------------------------- */
   .topic {
     position: relative;
@@ -4501,22 +4477,28 @@
       .card,
       .path,
       .topic,
-      .feature {
+      .feature,
+      .bento__card,
+      .topic-tile,
+      .promise__item,
+      .pager__link,
+      .opener__photo,
+      .photo-band figure,
+      .ix__row,
+      .ledger__item {
         animation: flare-rise linear both;
         animation-timeline: view();
-        animation-range: entry 0% entry 60%;
+        animation-range: entry 0% entry 55%;
       }
     }
   }
 
   @keyframes flare-rise {
     from {
-      opacity: 0;
       translate: 0 1rem;
     }
 
     to {
-      opacity: 1;
       translate: 0 0;
     }
   }
@@ -7990,7 +7972,7 @@
   @media (min-width: 48rem) {
     .hero__strip {
       grid-auto-flow: row;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
       overflow: visible;
     }
 
@@ -8196,5 +8178,708 @@
     .social__link::after {
       display: none;
     }
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   THE HOUSE EDITORIAL KIT
+   Openers, photo bands, guide heroes and pagers. Every page in the site is
+   built from this set, so one change lands everywhere.
+   ══════════════════════════════════════════════════════════════════════════ */
+@layer components {
+  /* ── page opener ─────────────────────────────────────────────────────── */
+  .opener {
+    padding-block: var(--space-xl) var(--space-l);
+    border-block-end: 2px solid var(--ink);
+  }
+
+  .opener__inner {
+    display: grid;
+    gap: var(--space-l);
+    align-items: end;
+  }
+
+  .opener__copy {
+    min-width: 0;
+  }
+
+  .opener__kicker {
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: var(--ink-3);
+    text-transform: uppercase;
+  }
+
+  .opener__title {
+    margin-block: 0.55rem var(--space-s);
+    font-family: var(--font-editorial);
+    font-size: clamp(2.4rem, 1.3rem + 4.6vw, 4.9rem);
+    font-weight: 400;
+    line-height: 0.92;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+
+  .opener__lede {
+    max-width: 56ch;
+    color: var(--ink-2);
+    font-size: var(--step-1);
+    line-height: 1.5;
+  }
+
+  .opener__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+    align-items: center;
+    margin-block-start: var(--space-m);
+    padding-block-start: var(--space-s);
+    border-block-start: 1px solid var(--line);
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.12em;
+    color: var(--ink-3);
+    text-transform: uppercase;
+  }
+
+  .opener__meta a {
+    color: inherit;
+  }
+
+  .opener__photo {
+    position: relative;
+    margin: 0;
+  }
+
+  .opener__photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border: 3px solid var(--on-block);
+    border-radius: 1.2rem 1.2rem 0.3rem;
+    box-shadow: 0.45rem 0.45rem 0 var(--on-block);
+    rotate: 1.4deg;
+  }
+
+  .opener__photo figcaption {
+    position: absolute;
+    inset-block-end: -0.7rem;
+    inset-inline-start: -0.7rem;
+    padding: 0.3rem 0.7rem;
+    color: var(--on-block);
+    background: var(--butter);
+    border: 2px solid var(--on-block);
+    border-radius: 2px;
+    box-shadow: var(--hard-sm);
+    font-size: var(--step--2);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    rotate: -3deg;
+  }
+
+  /* a topic-tinted opener — the wash comes from the category hue */
+  .opener--tinted {
+    --wash: var(--cat, var(--lilac));
+
+    position: relative;
+    background: color-mix(in oklab, var(--wash) 16%, var(--bg));
+  }
+
+  .opener--tinted::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 6px;
+    background: var(--wash);
+  }
+
+  @media (min-width: 56rem) {
+    .opener__inner {
+      grid-template-columns: minmax(0, 1fr) 19rem;
+      gap: var(--space-2xl);
+    }
+
+    .opener--solo .opener__inner {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  /* ── photo band ──────────────────────────────────────────────────────── */
+  .photo-band {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-block: 3px solid var(--on-block);
+  }
+
+  .photo-band figure {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    border-inline-end: 3px solid var(--on-block);
+  }
+
+  .photo-band figure:last-child {
+    border-inline-end: 0;
+  }
+
+  .photo-band img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    filter: saturate(0.94);
+  }
+
+  .photo-band figcaption {
+    position: absolute;
+    inset-inline: 0;
+    inset-block-end: 0;
+    padding: 2.4rem 0.9rem 0.8rem;
+    color: #fff;
+    background: linear-gradient(transparent, rgb(12 9 7 / 0.9));
+    font-size: var(--step--2);
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 48rem) {
+    .photo-band {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  /* ── guide hero: the coloured chapter head on a guide ────────────────── */
+  .guide-hero {
+    --hero-ink: var(--on-block);
+    --hero-ink-2: #2b221b;
+    --hero-line: rgb(20 16 14 / 0.32);
+    --tone: var(--lilac);
+
+    position: relative;
+    isolation: isolate;
+    padding-block: var(--space-l) var(--space-xl);
+    color: var(--hero-ink);
+    background: var(--tone);
+    border-block-end: 3px solid var(--on-block);
+  }
+
+  .guide-hero[data-level="starter"] {
+    --tone: var(--lime);
+  }
+
+  .guide-hero[data-level="intermediate"] {
+    --tone: var(--lilac);
+  }
+
+  .guide-hero[data-level="advanced"] {
+    --tone: var(--butter);
+  }
+
+  .guide-hero[data-level="safety-online"],
+  .guide-hero[data-level="safety-in-person"] {
+    --tone: var(--cobalt);
+    --hero-ink: var(--on-cobalt);
+    --hero-ink-2: color-mix(in oklab, var(--on-cobalt) 84%, var(--cobalt));
+    --hero-line: rgb(255 255 255 / 0.38);
+  }
+
+  .guide-hero__top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    align-items: center;
+    justify-content: space-between;
+    padding-block-end: var(--space-s);
+    border-block-end: 1px solid var(--hero-line);
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .guide-hero__top a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .guide-hero__top a:hover {
+    text-decoration: underline;
+  }
+
+  .guide-hero .crumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: var(--hero-ink-2);
+  }
+
+  .guide-hero .crumbs li + li::before {
+    content: "/";
+    margin-inline-end: 0.4rem;
+    opacity: 0.6;
+  }
+
+  .guide-hero__body {
+    display: grid;
+    gap: var(--space-s);
+    padding-block-start: var(--space-m);
+  }
+
+  .guide-hero__num {
+    display: inline-flex;
+    justify-self: start;
+    align-items: center;
+    justify-content: center;
+    width: 3.2rem;
+    height: 3.2rem;
+    color: var(--hero-ink);
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    font-family: var(--font-editorial);
+    font-size: 1.15rem;
+    line-height: 1;
+    font-variant-numeric: lining-nums;
+  }
+
+  .guide-hero__title {
+    max-width: 20ch;
+    margin: 0;
+    font-family: var(--font-editorial);
+    font-size: clamp(2.1rem, 1.2rem + 3.8vw, 4.2rem);
+    font-weight: 400;
+    line-height: 0.94;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+
+  .guide-hero__sub {
+    max-width: 46ch;
+    color: var(--hero-ink-2);
+    font-size: var(--step-1);
+    line-height: 1.45;
+  }
+
+  .guide-hero__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+    align-items: center;
+    padding-block-start: var(--space-s);
+    border-block-start: 1px solid var(--hero-line);
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  /* ── docs sidebar gets the tone too ──────────────────────────────────── */
+  .docs__list .is-current a {
+    background: color-mix(in oklab, var(--level-tone, var(--accent)) 22%, transparent);
+    color: var(--ink);
+    border-radius: 6px;
+  }
+
+  .guide-hero ~ .docs .docs__sidebar {
+    padding-block-start: var(--space-l);
+  }
+
+  /* ── pager: two physical cards ───────────────────────────────────────── */
+  .guide-pager {
+    display: grid;
+    gap: var(--space-s);
+    margin-block-start: var(--space-2xl);
+    padding-block-start: var(--space-l);
+    border-block-start: 2px solid var(--ink);
+  }
+
+  .guide-pager__link {
+    display: grid;
+    gap: 0.35rem;
+    padding: var(--space-m);
+    color: inherit;
+    background: var(--surface);
+    border: 2px solid var(--ink);
+    border-radius: var(--chunk);
+    box-shadow: var(--hard-sm);
+    text-decoration: none;
+    transition:
+      background-color 0.16s ease,
+      translate 0.16s ease;
+  }
+
+  .guide-pager__link:hover {
+    background: var(--lime);
+    color: var(--on-block);
+    translate: -2px -2px;
+  }
+
+  .guide-pager__label {
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.16em;
+    color: var(--ink-3);
+    text-transform: uppercase;
+  }
+
+  .guide-pager__link:hover .guide-pager__label {
+    color: var(--on-block);
+  }
+
+  .guide-pager__title {
+    font-family: var(--font-editorial);
+    font-size: var(--step-1);
+    line-height: 1.12;
+  }
+
+  .guide-pager__link--next {
+    text-align: end;
+  }
+
+  @media (min-width: 46rem) {
+    .guide-pager {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  /* ── archive: month spine ────────────────────────────────────────────── */
+  .archive__month {
+    display: grid;
+    grid-template-columns: 9rem minmax(0, 1fr);
+    gap: var(--space-s) var(--space-m);
+    padding-block: var(--space-m);
+    border-block-start: 1px solid var(--line);
+  }
+
+  .archive__month-title {
+    display: block;
+    margin: 0;
+    font-family: var(--font-editorial);
+    font-size: var(--step-1);
+    font-weight: 400;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+
+  .archive__month-title span {
+    display: block;
+    margin-block-start: 0.3rem;
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.1em;
+    color: var(--ink-3);
+    text-transform: uppercase;
+  }
+
+  .archive__year-title {
+    margin-block: var(--space-2xl) var(--space-s);
+    font-family: var(--font-editorial);
+    font-size: clamp(3rem, 2rem + 4vw, 5.5rem);
+    font-weight: 400;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+  }
+
+  @media (max-width: 40rem) {
+    .archive__month {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   THE HOUSE EDITORIAL KIT — second pass
+   ══════════════════════════════════════════════════════════════════════════ */
+@layer components {
+  /* a solo opener has no photo column */
+  .opener--solo .opener__inner,
+  .opener__inner.opener--solo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* a single full-bleed frame, used to open a level */
+  .band-photo {
+    margin: 0;
+    border-block-end: 3px solid var(--on-block);
+  }
+
+  .band-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 21 / 9;
+    object-fit: cover;
+    object-position: 50% 24%;
+    filter: saturate(0.96);
+  }
+
+  @media (max-width: 40rem) {
+    .band-photo img {
+      aspect-ratio: 4 / 3;
+    }
+  }
+
+  /* the roundup month becomes a stamped label, not a wall of type */
+  .article__month {
+    position: static;
+    inset: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-block-end: var(--space-s);
+    padding: 0.3rem 0.75rem;
+    color: var(--on-block);
+    background: var(--lilac);
+    border: 2px solid var(--on-block);
+    border-radius: 2px;
+    box-shadow: var(--hard-sm);
+    font-size: var(--step--2);
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    rotate: -2deg;
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   THE HOUSE EDITORIAL KIT — page bodies
+   `.page__inner` is the narrow measure for prose. Listing pages use the full
+   wrap instead.
+   ══════════════════════════════════════════════════════════════════════════ */
+@layer components {
+  .page__body {
+    padding-block: var(--space-l) var(--space-2xl);
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   THE HOUSE EDITORIAL KIT — pagination, article wash
+   ══════════════════════════════════════════════════════════════════════════ */
+@layer components {
+  /* ── pagination ──────────────────────────────────────────────────────── */
+  .pager {
+    border-block-start: 2px solid var(--ink);
+    padding-block-start: var(--space-m);
+  }
+
+  .pager__step {
+    min-height: 44px;
+    padding: 0.55rem 1.1rem;
+    color: var(--ink);
+    background: var(--surface);
+    border: 2px solid var(--ink);
+    border-radius: var(--radius-pill);
+    box-shadow: var(--hard-sm);
+    font-weight: 700;
+  }
+
+  .pager__step:hover {
+    color: var(--on-block);
+    background: var(--lime);
+  }
+
+  .pager__step--next svg {
+    rotate: 0deg;
+  }
+
+  .pager__pages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .pager__pages a,
+  .pager__pages span {
+    display: grid;
+    place-items: center;
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 50%;
+    font-family: var(--font-mono);
+    font-size: var(--step--1);
+    text-decoration: none;
+    color: var(--ink);
+  }
+
+  .pager__pages a:hover {
+    background: color-mix(in oklab, var(--accent) 14%, transparent);
+  }
+
+  .pager__pages .is-current {
+    color: var(--bg);
+    background: var(--ink);
+    font-weight: 700;
+  }
+
+  .pager__summary {
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.12em;
+    color: var(--ink-3);
+    text-transform: uppercase;
+  }
+
+  /* ── every article opens on its own topic colour ─────────────────────── */
+  .article .article__head {
+    position: relative;
+    background: color-mix(in oklab, var(--cat, var(--lilac)) 12%, var(--bg));
+    border-block-end: 2px solid var(--ink);
+  }
+
+  .article .article__head::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 6px;
+    background: var(--cat, var(--lilac));
+  }
+
+  .article .article__title {
+    max-width: 22ch;
+  }
+
+  @media (forced-colors: active) {
+    .article .article__head {
+      border-color: CanvasText;
+    }
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   THE HOUSE EDITORIAL KIT — the guidebook cover
+   ══════════════════════════════════════════════════════════════════════════ */
+@layer components {
+  .cover__plate {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 26rem;
+    overflow: hidden;
+  }
+
+  .cover__art,
+  .cover__motif {
+    display: none;
+  }
+
+  .cover__photo {
+    position: relative;
+    width: min(78%, 26rem);
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border: 3px solid var(--on-block);
+    border-radius: 2rem 2rem 0.4rem;
+    box-shadow: 0.7rem 0.7rem 0 var(--on-block);
+    rotate: 2deg;
+  }
+
+  .cover__photo--b {
+    position: absolute;
+    inset-block-end: 8%;
+    inset-inline-start: 3%;
+    width: min(38%, 12rem);
+    border-radius: 0.9rem;
+    box-shadow: 0.35rem 0.35rem 0 var(--on-block);
+    rotate: -6deg;
+  }
+
+  .cover__num {
+    position: absolute;
+    z-index: 2;
+    inset-block-start: 3%;
+    inset-inline-start: 2%;
+    margin: 0;
+    color: var(--ink);
+    opacity: 1;
+    font-family: var(--font-editorial);
+    font-size: clamp(2.2rem, 4vw, 3.4rem);
+    line-height: 1;
+    letter-spacing: -0.04em;
+    rotate: -4deg;
+  }
+
+  .cover__num::after {
+    content: " guides";
+    font-family: var(--font-mono);
+    font-size: 0.3em;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    vertical-align: 0.5em;
+  }
+
+  .cover__caption {
+    position: absolute;
+    z-index: 2;
+    inset-inline: 2%;
+    inset-block-end: 3%;
+    margin: 0;
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+}
+
+@layer components {
+  .docs__layout {
+    padding-block: var(--space-l) var(--space-2xl);
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   THE HOUSE EDITORIAL KIT — AAA corrections
+   ══════════════════════════════════════════════════════════════════════════ */
+@layer components {
+  /* colour-block level cards: one ink for every link, in both themes */
+  .path--starter .path__list li a,
+  .path--intermediate .path__list li a,
+  .path--advanced .path__list li a {
+    color: var(--on-block);
+  }
+
+  .path--starter .path__list li a:hover,
+  .path--intermediate .path__list li a:hover,
+  .path--advanced .path__list li a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.14em;
+  }
+
+  /* the roundup blurb sits on a tinted block — use the full ink */
+  .feature__lede {
+    color: var(--ink);
+  }
+}
+
+/* the final topic fills the row instead of leaving a hole */
+@layer components {
+  .topic-wall > li:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .topic-wall > li:last-child .topic-tile {
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: flex-start;
+    gap: var(--space-m);
+    min-height: 5rem;
+  }
+
+  .topic-wall > li:last-child .topic-tile__count {
+    margin-inline-start: auto;
   }
 }

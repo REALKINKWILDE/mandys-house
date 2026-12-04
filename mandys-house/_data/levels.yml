@@ -8,6 +8,8 @@
     sign-up and age verification to your first broadcast and your first payout.
   count_note: 13 guides · read in sequence
   icon: seed
+  image: /assets/images/lifestyle/model-pink.jpg
+  image_alt: A model in denim shorts and a pale top, holding a straw hat, against a pink wall.
 
 - key: intermediate
   name: Intermediate
@@ -18,6 +20,8 @@
     analytics loop that turns a hobby into a predictable income.
   count_note: 10 guides · pick by problem
   icon: growth
+  image: /assets/images/lifestyle/model-studio.jpg
+  image_alt: A model in a lilac suit seated on a chair between two potted plants.
 
 - key: advanced
   name: Advanced
@@ -28,3 +32,5 @@
     compliance and the sustainability work that keeps you in the game.
   count_note: 8 guides · reference material
   icon: crown
+  image: /assets/images/lifestyle/model-red.jpg
+  image_alt: A model in a red tailored jacket photographed against a pale wall.

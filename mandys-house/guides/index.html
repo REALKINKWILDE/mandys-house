@@ -7,24 +7,46 @@ permalink: /guides/
 {%- assign all_guides = site.guides | where_exp: 'g', "g.track != 'safety'" %}
 {%- assign safety = site.guides | where: 'track', 'safety' %}
 
-<main id="main" class="page">
-  <div class="wrap">
-    <header class="level-head">
-      <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
-        <ol>
-          <li><a href="{{ '/' | relative_url }}">Home</a></li>
-          <li>Guides</li>
-        </ol>
-      </nav>
-      <p class="eyebrow">The curriculum</p>
-      <h1 class="level-head__title">Guides</h1>
-      <p class="level-head__lede">
-        Thirty-one guides, written for one platform, plus a separate safety track. Start at the
-        beginning if you have never broadcast; skip to whichever level describes where you actually
-        are. Every guide is standalone, but they're sequenced so nothing assumes a jump.
-      </p>
-    </header>
+<main id="main">
+  <header class="opener">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li>Guides</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">The curriculum</p>
+        <h1 class="opener__title">Every guide, in reading order</h1>
+        <p class="opener__lede">
+          {{ all_guides.size }} guides written for one platform, plus a separate safety track. Start
+          at the beginning if you have never broadcast; skip to whichever level describes where you
+          actually are. Every guide is standalone, but they're sequenced so nothing assumes a jump.
+        </p>
+        <p class="opener__meta">
+          <span>{{ all_guides.size }} guides</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ site.data.levels.size }} levels</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ safety.size }} safety guides</span>
+        </p>
+      </div>
+      <figure class="opener__photo">
+        <img
+          src="{{ '/assets/images/lifestyle/model-bw.jpg' | relative_url }}"
+          width="1400"
+          height="1750"
+          alt="A model in a black dress standing against a white studio wall."
+          loading="lazy"
+          decoding="async"
+        >
+        <figcaption>Starter → advanced</figcaption>
+      </figure>
+    </div>
+  </header>
 
+  <div class="wrap page__body">
     <ul class="cover-stats" role="list">
       <li>
         <strong>{{ all_guides.size }}</strong><span>guides</span>

@@ -4,34 +4,46 @@ layout: default
 {%- assign safety = site.guides | where: 'track', 'safety' -%}
 {%- assign paths = site.data.safety.paths -%}
 
-<main id="main" class="page">
-  <div class="wrap">
-    <header class="level-head">
-      <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
-        <ol>
-          <li><a href="{{ '/' | relative_url }}">Home</a></li>
-          <li><a href="{{ '/guides/' | relative_url }}">Guides</a></li>
-          <li>Staying safe</li>
-        </ol>
-      </nav>
+<main id="main">
+  <header class="opener">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/guides/' | relative_url }}">Guides</a></li>
+            <li>Staying safe</li>
+          </ol>
+        </nav>
 
-      <p class="eyebrow">Safety</p>
-      <h1 class="level-head__title">Staying safe</h1>
-      <p class="level-head__lede">
-        The parts that protect everything else. Two pathways — one for the accounts and devices that
-        hold your life together, one for the people you meet in person — each with a starter,
-        intermediate and advanced guide.
-      </p>
-
-      <div class="level-head__meta">
-        <span>{{ safety.size }} guides</span>
-        <span aria-hidden="true">·</span>
-        <span>{{ paths.size }} pathways</span>
-        <span aria-hidden="true">·</span>
-        <span>Read either, then the other</span>
+        <p class="opener__kicker">Safety · {{ safety.size }} guides</p>
+        <h1 class="opener__title">Staying safe, online and in person</h1>
+        <p class="opener__lede">
+          The parts that protect everything else. Two pathways — one for the accounts and devices
+          that hold your life together, one for the people you meet in person — each with a starter,
+          intermediate and advanced guide.
+        </p>
+        <p class="opener__meta">
+          <span>{{ paths.size }} pathways</span>
+          <span aria-hidden="true">·</span>
+          <span>Read either, then the other</span>
+        </p>
       </div>
-    </header>
+      <figure class="opener__photo">
+        <img
+          src="{{ '/assets/images/lifestyle/model-red.jpg' | relative_url }}"
+          width="1400"
+          height="1750"
+          alt="A model in a red tailored jacket photographed against a pale wall."
+          loading="lazy"
+          decoding="async"
+        >
+        <figcaption>Protect the rest of your life</figcaption>
+      </figure>
+    </div>
+  </header>
 
+  <div class="wrap page__body">
     <div class="paths">
       {%- for p in paths %}
         {%- assign items = safety | where: 'pathway', p.key | sort: 'order' %}

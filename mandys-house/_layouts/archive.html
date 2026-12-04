@@ -1,14 +1,25 @@
 ---
 layout: default
 ---
-<main id="main" class="page">
-  <div class="wrap">
-    <header class="page__head">
-      <p class="eyebrow">The journal</p>
-      <h1 class="page__title">{{ page.title }}</h1>
-      <p class="page__lede">{{ page.subtitle }}</p>
-    </header>
+<main id="main">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner opener--solo">
+      <div class="opener__copy">
+        <p class="opener__kicker">The journal</p>
+        <h1 class="opener__title">{{ page.title }}</h1>
+        <p class="opener__lede">{{ page.subtitle }}</p>
+        <p class="opener__meta">
+          <span>{{ site.posts.size }} articles</span>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/news/' | relative_url }}">Latest first</a>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/news/categories/' | relative_url }}">By topic</a>
+        </p>
+      </div>
+    </div>
+  </header>
 
+  <div class="wrap page__body">
     {%- assign years = site.posts | group_by_exp: 'p', "p.date | date: '%Y'" %}
     <div class="archive">
       {%- for year in years %}

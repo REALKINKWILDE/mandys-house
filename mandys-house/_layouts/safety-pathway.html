@@ -9,78 +9,77 @@ layout: default
 -%}
 {%- assign other = site.data.safety.paths | where_exp: 'p', 'p.key != page.pathway' | first -%}
 
-<main id="main" class="page">
-  <div class="wrap">
-    <header class="level-head">
-      <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
-        <ol>
-          <li><a href="{{ '/' | relative_url }}">Home</a></li>
-          <li><a href="{{ '/guides/' | relative_url }}">Guides</a></li>
-          <li><a href="{{ '/guides/staying-safe/' | relative_url }}">Staying safe</a></li>
-          <li>{{ path.name }}</li>
-        </ol>
-      </nav>
+<main id="main">
+  <header class="opener opener--tinted" data-cat="safety-{{ page.pathway }}">
+    <div class="wrap opener__inner opener--solo">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/guides/' | relative_url }}">Guides</a></li>
+            <li><a href="{{ '/guides/staying-safe/' | relative_url }}">Staying safe</a></li>
+            <li>{{ path.name }}</li>
+          </ol>
+        </nav>
 
-      <p class="eyebrow">{{ path.kicker }}</p>
-      <h1 class="level-head__title">{{ path.name }} safety</h1>
-      <p class="level-head__lede">{{ path.blurb }}</p>
+        <p class="opener__kicker">{{ path.kicker }}</p>
+        <h1 class="opener__title">{{ path.name }} safety</h1>
+        <p class="opener__lede">{{ path.blurb }}</p>
+        <p class="opener__meta">
+          <span>{{ items.size }} guides</span>
+          <span aria-hidden="true">·</span>
+          <span>Starter, intermediate, advanced</span>
+        </p>
 
-      <div class="level-head__meta">
-        <span>{{ items.size }} guides</span>
-        <span aria-hidden="true">·</span>
-        <span>Starter, intermediate, advanced</span>
+        <div class="level-switch level-switch--wide" role="group" aria-label="Safety pathway">
+          {%- for p in site.data.safety.paths %}
+            <a
+              class="level-switch__item{% if p.key == page.pathway %} is-active{% endif %}"
+              href="{{ '/guides/staying-safe/' | append: p.key | append: '/' | relative_url }}"
+              {% if p.key == page.pathway %}
+                aria-current="true"
+              {% endif %}
+            >
+              {{- p.name -}}
+            </a>
+          {%- endfor %}
+        </div>
       </div>
+    </div>
+  </header>
 
-      <div class="level-switch level-switch--wide" role="group" aria-label="Safety pathway">
-        {%- for p in site.data.safety.paths %}
-          <a
-            class="level-switch__item{% if p.key == page.pathway %} is-active{% endif %}"
-            href="{{ '/guides/staying-safe/' | append: p.key | append: '/' | relative_url }}"
-            {% if p.key == page.pathway %}
-              aria-current="true"
-            {% endif %}
-          >
-            {{- p.name -}}
-          </a>
-        {%- endfor %}
-      </div>
-    </header>
-
-    <ol class="guide-index" role="list">
+  <div class="wrap page__body">
+    <ol class="ix ix--safety" role="list">
       {%- for g in items %}
         {%- assign stage = site.data.safety.stages | where: 'key', g.stage | first %}
-        <li class="guide-row">
-          <span class="guide-row__num" aria-hidden="true">{{ g.order }}</span>
-          <div class="guide-row__body">
-            <p class="plate__kicker" data-cat="safety-{{ page.pathway }}">{{ stage.name }}</p>
-            <h2 class="guide-row__title">
-              <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
-            </h2>
-            <p class="guide-row__desc">{{ g.description }}</p>
-            <p class="guide-row__meta">
-              <span>{{ g.reading_time }} min read</span>
-            </p>
-          </div>
-          <a
-            class="guide-row__go"
-            href="{{ g.url | relative_url }}"
-            aria-label="Read {{ g.title | escape }}"
-          >
-            <svg class="icon" aria-hidden="true">
-              <use href="#i-arrow"></use>
-            </svg>
+        <li class="ix__row">
+          <a class="ix__link" href="{{ g.url | relative_url }}">
+            <span class="ix__num" aria-hidden="true">
+              {{- g.order | prepend: '0' | slice: -2, 2 -}}
+            </span>
+            <span class="ix__body">
+              <span class="ix__meta">{{ stage.name }}</span>
+              <span class="ix__title">{{ g.title }}</span>
+              <span class="ix__desc">{{ g.description }}</span>
+              <span class="ix__meta">{{ g.reading_time }} min read</span>
+            </span>
+            <span class="ix__go" aria-hidden="true">
+              <svg class="icon" focusable="false">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
           </a>
         </li>
       {%- endfor %}
     </ol>
 
-    <aside class="callout mt-xl">
-      <strong>Also worth reading:</strong>
-      the
-      <a href="{{ '/guides/staying-safe/' | append: other.key | append: '/' | relative_url }}">
-        {{- other.name | downcase }} pathway</a
-      >
+    <aside class="callout callout--next mt-xl">
+      <p class="pin">Also worth reading</p>
+      <strong>The {{ other.name | downcase }} pathway</strong>
       covers {{ other.hint | downcase | replace: '.', '' }}.
+      <a href="{{ '/guides/staying-safe/' | append: other.key | append: '/' | relative_url }}">
+        Open it →
+      </a>
     </aside>
   </div>
 </main>

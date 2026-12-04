@@ -3,20 +3,48 @@ layout: default
 ---
 <main id="main" class="page">
   {%- if page.eyebrow or page.title %}
-    <header class="journal-head">
-      <div class="wrap">
-        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
-          <ol>
-            <li><a href="{{ '/' | relative_url }}">Home</a></li>
-            <li aria-current="page">{{ page.title }}</li>
-          </ol>
-        </nav>
-        {%- if page.eyebrow %}
-          <p class="eyebrow">{{ page.eyebrow }}</p>
-        {% endif %}
-        <h1 class="journal-head__title">{{ page.title }}</h1>
-        {%- if page.subtitle %}
-          <p class="chapter__lede">{{ page.subtitle }}</p>
+    <header class="opener{% unless page.image %} opener--solo{% endunless %}">
+      <div class="wrap opener__inner">
+        <div class="opener__copy">
+          <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+            <ol>
+              <li><a href="{{ '/' | relative_url }}">Home</a></li>
+              <li aria-current="page">{{ page.title }}</li>
+            </ol>
+          </nav>
+          {%- if page.eyebrow %}
+            <p class="opener__kicker">{{ page.eyebrow }}</p>
+          {% endif %}
+          <h1 class="opener__title">{{ page.title }}</h1>
+          {%- if page.subtitle %}
+            <p class="opener__lede">{{ page.subtitle }}</p>
+          {% endif %}
+          {%- if page.meta %}
+            <p class="opener__meta">
+              {%- for m in page.meta %}
+                <span>{{ m }}</span>
+                {%- unless forloop.last -%}
+                  <span aria-hidden="true">·</span>
+                {%- endunless %}
+              {%- endfor %}
+            </p>
+          {% endif %}
+        </div>
+
+        {%- if page.image %}
+          <figure class="opener__photo">
+            <img
+              src="{{ page.image | relative_url }}"
+              width="1400"
+              height="1750"
+              alt="{{ page.image_alt }}"
+              loading="lazy"
+              decoding="async"
+            >
+            {%- if page.image_caption %}
+              <figcaption>{{ page.image_caption }}</figcaption>
+            {% endif %}
+          </figure>
         {% endif %}
       </div>
     </header>
