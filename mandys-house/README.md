@@ -315,18 +315,20 @@ and a genuinely usable no-JS fallback.
   declares 192/512 icons in both `any` and `maskable` flavours plus four app shortcuts
   (guide 1, journal, roundups, search).
 - **`sw.js`** precaches the shell (CSS, JS, icons, offline page) on install, then warms
-  **the whole site** in the background: `_build/make_precache.py` lists every page and asset
-  in `_site/precache.json`, and the page posts `PRECACHE` once the worker is ready. Pages are
+  **the whole site** in the background: a Jekyll hook writes every page and asset into
+  `_site/precache.json`, and the page posts `PRECACHE` once the worker is ready. Pages are
   fetched first, images after, in small batches, so nothing blocks. One visit is enough to
   read every guide and article offline. Navigations stay network-first with a cache fallback
   (fresh content when online, instant when not); other assets are stale-while-revalidate.
 - **Warming is opt-in for the network.** `main.js` skips it when `navigator.connection`
   reports `saveData` or a 2G-class connection, so a metered visitor is not made to download
   ~11 MB. They still get the shell and anything they visit.
-- **The manifest is generated, not hand-listed.** `npm run precache` walks `_site` and
-  writes `precache.json` with scope-relative paths, skipping `sw.js`, `precache.json` and
-  the iOS splash screens. The deploy workflow runs the same step, so the list can never
-  drift from what was built.
+- **The manifest is generated, not hand-listed.** `_plugins/precache.rb` runs on
+  `:site, :post_write` — so it covers `jekyll build`, the deploy workflow and every rebuild
+  during `jekyll serve` — and writes `precache.json` with scope-relative paths, skipping
+  `sw.js`, `precache.json` and the iOS splash screens. Generating it after the build rather
+  than inside a template is what makes pagination pages appear and keeps the list from
+  drifting; doing it in the same process as the build is what stops `serve` 404-ing on it.
 - **Its cache name** comes from the `v` query parameter on its own URL.
 - **Versions are automatic.** `_plugins/asset_version.rb` stamps each build with
   `SW_VERSION` (the commit SHA, set by the deploy workflow), falling back to the short git
