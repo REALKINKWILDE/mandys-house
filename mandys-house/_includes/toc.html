@@ -1,7 +1,10 @@
 {%- assign parts = include.content | split: '<h2' -%}
 {%- if parts.size > 2 -%}
   {%- assign toc_id = include.id | default: 'toc' -%}
-  <nav class="toc" aria-labelledby="{{ toc_id }}-title">
+  <nav
+    class="toc{% if include.class %} {{ include.class }}{% endif %}"
+    aria-labelledby="{{ toc_id }}-title"
+  >
     <p class="toc__title" id="{{ toc_id }}-title">On this page</p>
     <ol class="toc__list">
       {%- for chunk in parts offset: 1 %}

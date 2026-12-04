@@ -57,6 +57,14 @@ layout: default
     </div>
   </section>
 
+  {%- comment -%}
+    The contents band, matching the curriculum guides: the sidebar keeps the
+    guide list, the page's own sections run across the page above the article.
+  {%- endcomment -%}
+  <div class="wrap">
+    {% include toc.html content=content id="guide-toc" class="toc--band" %}
+  </div>
+
   <div class="wrap docs__layout" data-level="safety-{{ page.pathway }}">
     <aside class="docs__sidebar" aria-label="Guide navigation">
       <div class="level-switch" role="group" aria-label="Safety pathway">
@@ -96,8 +104,6 @@ layout: default
             {%- endfor %}
           </ol>
         </nav>
-
-        {% include toc.html content=content id="guide-toc" %}
       </details>
     </aside>
     {% include docs-drawer-collapse.html %}

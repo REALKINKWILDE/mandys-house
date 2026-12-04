@@ -51,6 +51,15 @@ layout: default
     </div>
   </section>
 
+  {%- comment -%}
+    The contents band. It used to sit inside the sidebar, under a thirteen-item
+    guide list, where it was both unreachable and a second stacked list. Across
+    the page it works as a contents page and leaves the sidebar one job.
+  {%- endcomment -%}
+  <div class="wrap">
+    {% include toc.html content=content id="guide-toc" class="toc--band" %}
+  </div>
+
   <div class="wrap docs__layout" data-level="{{ page.level }}">
     <aside class="docs__sidebar" aria-label="Guide navigation">
       <div class="level-switch" role="group" aria-label="Guide level">
@@ -90,8 +99,6 @@ layout: default
             {%- endfor %}
           </ol>
         </nav>
-
-        {% include toc.html content=content id="guide-toc" %}
       </details>
     </aside>
     {% include docs-drawer-collapse.html %}

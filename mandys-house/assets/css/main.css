@@ -8645,6 +8645,34 @@
     border-radius: 0;
   }
 
+  /* Contents band: the same numbered index, laid across the page under the
+     hero instead of stacked beneath a thirteen-item guide list. */
+  .toc--band {
+    padding-block: var(--space-m) var(--space-l);
+    border-block-start: 0;
+    border-block-end: 1px solid var(--line-strong);
+  }
+
+  .toc--band .toc__list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: var(--space-l);
+    align-content: start;
+    margin-block-start: var(--space-xs);
+  }
+
+  @media (min-width: 40rem) {
+    .toc--band .toc__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 62rem) {
+    .toc--band .toc__list {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
   .toc__title {
     margin-block-end: var(--space-2xs);
     font-family: var(--font-mono);
