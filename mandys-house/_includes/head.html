@@ -17,7 +17,18 @@
   <meta property="article:section" content="{{ page.category | default: page.level | escape }}">
 {%- endif %}
 
-<meta name="rating" content="adult">
+{%- comment -%}
+  No `rating` meta. It is a legacy PICS-era self-label: browsers ignore it, and
+  Google/SafeSearch do not read it — SafeSearch classifies the page, it does not
+  trust a meta tag. So the only thing it ever influenced was third-party content
+  filters, and this site carries no explicit media. Labelling it "adult"
+  overstated the content and risked blocking the exact people it is written for
+  — someone looking for safety information on a work laptop or a shared device.
+
+  The human-facing signals stay: the 18+ badge in the footer, the 18+ callouts
+  on about and support, and the age statement in the terms. Those are the ones
+  that actually inform a reader.
+{%- endcomment -%}
 {%- comment -%}
   Indexing switch. `noindex_site` in _config.yml keeps the whole site out of
   search results while it is being prepared; per-page `noindex` still works
