@@ -499,10 +499,11 @@
     line-height: 1.3;
   }
 
-  p {
-    text-wrap: pretty;
-  }
-
+  /* Body copy is deliberately *not* `text-wrap: pretty`. Chrome re-breaks the
+     last lines of every paragraph to kill orphans, which on a text-heavy guide
+     cost about 200 ms of layout at mobile CPU speed. Ledes and standfirsts,
+     which are one or two sentences, still use it — see `.standfirst` and the
+     `.article__title` rule. */
   a {
     text-decoration-thickness: 0.08em;
     text-underline-offset: 0.18em;
