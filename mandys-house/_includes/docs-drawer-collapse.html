@@ -1,0 +1,19 @@
+{%- comment -%}
+  Collapse the guide drawer on small screens before the first paint.
+
+  This has to happen inline, during parsing, rather than in main.js: the article
+  is rendered after the drawer, so if a deferred script folded the drawer later
+  the article jumped up by the drawer's height on whichever loads happened to
+  paint first — an intermittent 0.148 CLS across the 44 guide pages.
+
+  It stays in the markup as `open`, so a visitor without JavaScript gets the
+  full guide list expanded, which is the better fallback. Desktop never runs
+  this, and CSS shows the drawer as a normal sidebar there either way.
+{%- endcomment -%}
+<script>
+  if (window.matchMedia('(max-width: 63.99rem)').matches) {
+    document.querySelectorAll('.docs__drawer[open]').forEach(function (drawer) {
+      drawer.open = false;
+    });
+  }
+</script>

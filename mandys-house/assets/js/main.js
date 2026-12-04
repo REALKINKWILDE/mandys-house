@@ -378,13 +378,6 @@
     play();
   }
 
-  /* ── 9. Collapse the guide sidebar on small screens ────── */
-  if (window.matchMedia("(max-width: 63.99rem)").matches) {
-    doc.querySelectorAll(".docs__drawer").forEach(function (d) {
-      d.open = false;
-    });
-  }
-
   /* ── 8. Copy-to-clipboard buttons ──────────────────────── */
   doc.querySelectorAll("[data-copy]").forEach(function (btn) {
     btn.addEventListener("click", function () {
