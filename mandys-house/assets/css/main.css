@@ -3710,13 +3710,18 @@
   .contact-card {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    gap: var(--space-s) var(--space-m);
+    align-items: start;
+    gap: var(--space-2xs) var(--space-m);
     margin-block: var(--space-m);
     padding: var(--space-m) var(--space-l);
     border: 0;
     border-inline-start: 3px solid var(--accent);
     background: var(--surface-2);
+  }
+
+  /* prose margins must not leak into the band's internal rhythm */
+  .prose .contact-card > * {
+    margin-block: 0;
   }
 
   .contact-card__label {
@@ -3731,6 +3736,18 @@
   .contact-card__address {
     font-family: var(--font-display);
     font-size: var(--step-2);
+  }
+
+  /* the social row reuses the footer component inside a contact band */
+  .contact-card .social {
+    margin-block: 0;
+  }
+
+  .contact-card a.social__link:hover,
+  .contact-card a.social__link:focus-visible {
+    color: var(--on-block);
+    background: var(--lime);
+    border-color: var(--on-block);
   }
 
   .form-wrap {

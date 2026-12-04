@@ -37,6 +37,23 @@ usually within a few days.
   {% endif %}
 </div>
 
+<div class="contact-card">
+  <p class="contact-card__label">Elsewhere</p>
+  <ul class="social" aria-label="Social channels">
+    {%- for s in site.data.social %}
+      <li>
+        <a class="social__link" href="{{ s.url }}" rel="me noopener" target="_blank">
+          <svg class="social__icon" aria-hidden="true" focusable="false">
+            <use href="#i-{{ s.icon }}"></use>
+          </svg>
+          <span class="social__name">{{ s.name }}</span>
+          <span class="sr-only">(opens in a new tab)</span>
+        </a>
+      </li>
+    {%- endfor %}
+  </ul>
+</div>
+
 ## What to write about
 
 - **A correction.** If a guide states something wrong about how Stripchat works, tell me
