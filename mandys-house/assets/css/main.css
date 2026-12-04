@@ -6652,73 +6652,51 @@
     margin-inline-start: auto;
   }
 
-  /* ── contents: the numbered table at the top of the guidebook ─────────── */
-  .contents {
+  /* ── contents: a jump index to the levels, not a second list of guides ── */
+  .book-jump {
     display: grid;
-    gap: var(--space-l);
-    margin-block-end: var(--space-2xl);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+    gap: 0;
+    border-inline-start: 1px solid var(--line-strong);
   }
 
-  .contents__group {
+  .book-jump__item {
     display: grid;
-    grid-template-columns: 8rem minmax(0, 1fr);
-    gap: var(--space-s) var(--space-l);
-    padding-block-start: var(--space-s);
-    border-block-start: 2px solid var(--ink);
+    gap: 0.25rem;
+    align-content: start;
+    padding: var(--space-s) var(--space-s) var(--space-m);
+    color: var(--ink);
+    text-decoration: none;
+    border-block: 1px solid var(--line-strong);
+    border-inline-end: 1px solid var(--line-strong);
+    transition: background-color 0.16s ease;
   }
 
-  .contents__label {
+  .book-jump__item:hover {
+    background: var(--bg-sunken);
+  }
+
+  .book-jump__item:hover .book-jump__name {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.1em;
+  }
+
+  .book-jump__name {
+    font-family: var(--font-display);
+    font-size: var(--step-1);
+    line-height: 1.05;
+  }
+
+  .book-jump__count {
     font-family: var(--font-mono);
     font-size: var(--step--2);
-    letter-spacing: 0.16em;
+    letter-spacing: 0.12em;
     color: var(--ink-3);
     text-transform: uppercase;
-    white-space: nowrap;
-  }
-
-  .contents__list {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
-    gap: 0 1.4rem;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .contents__list li {
-    display: flex;
-    gap: 0.6rem;
-    align-items: baseline;
-    padding-block: 0.4rem;
-    border-block-end: 1px solid var(--line);
-  }
-
-  .contents__n {
-    flex: none;
-    width: 2ch;
-    font-family: var(--font-mono);
-    font-size: var(--step--2);
-    color: var(--ink-3);
-    font-variant-numeric: tabular-nums;
-  }
-
-  .contents__list a {
-    color: inherit;
-    text-decoration: none;
-    font-weight: 500;
-  }
-
-  .contents__list a:hover {
-    text-decoration: underline;
-    text-decoration-thickness: 0.06em;
-    text-underline-offset: 0.14em;
   }
 
   @media (max-width: 46rem) {
-    .contents__group {
-      grid-template-columns: minmax(0, 1fr);
-    }
-
     .chapter__head {
       grid-template-columns: minmax(0, 1fr);
     }

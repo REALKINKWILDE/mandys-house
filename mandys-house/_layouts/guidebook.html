@@ -86,39 +86,31 @@ layout: default
         </p>
       </div>
 
-      <div class="contents">
+      {%- comment -%}
+        The plates below already list every guide, so this is a jump index only.
+        Repeating all 37 titles here would double the page for no extra use.
+      {%- endcomment -%}
+      <nav class="book-jump" aria-label="Jump to a level">
         {%- for lvl in site.data.levels %}
-          {%- assign items = site.guides | where: 'level', lvl.key | sort: 'order' %}
-          <div class="contents__group">
-            <p class="contents__label">{{ lvl.name }} · {{ items.size }}</p>
-            <ol class="contents__list">
-              {%- for g in items %}
-                <li>
-                  <span class="contents__n" aria-hidden="true">{{ g.order }}</span>
-                  <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
-                </li>
-              {%- endfor %}
-            </ol>
-          </div>
+          {%- assign items = site.guides | where: 'level', lvl.key -%}
+          <a class="book-jump__item" href="#lb-{{ lvl.key }}">
+            <span class="book-jump__name">{{ lvl.name }}</span>
+            <span class="book-jump__count">{{ items.size }} guides</span>
+          </a>
         {%- endfor %}
-
         {%- if safety.size > 0 %}
-          {%- for p in site.data.safety.paths %}
-            {%- assign pitems = safety | where: 'pathway', p.key | sort: 'order' %}
-            <div class="contents__group">
-              <p class="contents__label">Safe {{ p.name | downcase }} · {{ pitems.size }}</p>
-              <ol class="contents__list">
-                {%- for g in pitems %}
-                  <li>
-                    <span class="contents__n" aria-hidden="true">{{ g.order }}</span>
-                    <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
-                  </li>
-                {%- endfor %}
-              </ol>
-            </div>
-          {%- endfor %}
+          <a class="book-jump__item" href="#lb-safety">
+            <span class="book-jump__name">Staying safe</span>
+            <span class="book-jump__count">{{ safety.size }} guides</span>
+          </a>
         {%- endif %}
-      </div>
+        {%- if roundups.size > 0 %}
+          <a class="book-jump__item" href="#lb-roundups">
+            <span class="book-jump__name">The monthlies</span>
+            <span class="book-jump__count">{{ roundups.size }} roundups</span>
+          </a>
+        {%- endif %}
+      </nav>
     </div>
   </section>
 
