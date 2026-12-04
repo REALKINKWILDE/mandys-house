@@ -5,9 +5,9 @@ subtitle: "Who is behind it, how the guides are made, and what we won't do."
 description: "Mandy's House was started by Stephen 'KINK' Wilde (KINKWILDE), a former cam model, and is written with a small team of working Stripchat models. Here is why it exists and how it is made."
 permalink: /about/
 eyebrow: "About"
-image: /assets/images/lifestyle/model-studio.jpg
-image_alt: "A model in a lilac suit seated on a chair between two potted plants."
-image_caption: "Mandy's House"
+portrait: /assets/images/lifestyle/model-studio.jpg
+portrait_alt: "A model in a lilac suit seated on a chair between two potted plants."
+portrait_caption: "Mandy's House"
 meta:
   - "Founded 2025"
   - "Written with working models"

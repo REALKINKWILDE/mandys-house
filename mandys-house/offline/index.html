@@ -6,41 +6,47 @@ permalink: /offline/
 noindex: true
 sitemap: false
 ---
-<main id="main" class="page">
-  <div class="wrap">
-    <header class="level-head">
-      <p class="eyebrow">Offline</p>
-      <h1 class="level-head__title">You're offline.</h1>
-      <p class="level-head__lede">
-        This page hasn't been saved yet. Anything you've already opened on this device is still
-        available — everything else will load as soon as you're back online.
+<main id="main">
+  <section class="field field--lilac">
+    <div class="wrap">
+      <div class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">No connection</p>
+          <h1 class="chapter__title">You're offline.</h1>
+          <p class="chapter__lede">
+            This page hasn't been saved yet. Anything you've already opened on this device is still
+            available — everything else will load as soon as you're back online.
+          </p>
+        </div>
+      </div>
+
+      <ul class="related__list">
+        <li>
+          <a href="{{ '/' | relative_url }}"><span class="related__name">Home</span></a>
+        </li>
+        <li>
+          <a href="{{ '/guides/' | relative_url }}"
+            ><span class="related__name">All guides</span></a
+          >
+        </li>
+        <li>
+          <a href="{{ '/news/' | relative_url }}"
+            ><span class="related__name">Latest articles</span></a
+          >
+        </li>
+        <li>
+          <a href="{{ '/roundups/' | relative_url }}"
+            ><span class="related__name">Monthly roundups</span></a
+          >
+        </li>
+        <li>
+          <a href="{{ '/search/' | relative_url }}"><span class="related__name">Search</span></a>
+        </li>
+      </ul>
+
+      <p class="mt-xl">
+        <a class="btn btn--accent" href="{{ '/' | relative_url }}">Try again</a>
       </p>
-    </header>
-
-    <ul class="related__list">
-      <li>
-        <a href="{{ '/' | relative_url }}"><span class="related__name">Home</span></a>
-      </li>
-      <li>
-        <a href="{{ '/guides/' | relative_url }}"><span class="related__name">All guides</span></a>
-      </li>
-      <li>
-        <a href="{{ '/news/' | relative_url }}"
-          ><span class="related__name">Latest articles</span></a
-        >
-      </li>
-      <li>
-        <a href="{{ '/roundups/' | relative_url }}"
-          ><span class="related__name">Monthly roundups</span></a
-        >
-      </li>
-      <li>
-        <a href="{{ '/search/' | relative_url }}"><span class="related__name">Search</span></a>
-      </li>
-    </ul>
-
-    <p class="mt-xl">
-      <a class="btn btn--accent" href="{{ '/' | relative_url }}">Try again</a>
-    </p>
-  </div>
+    </div>
+  </section>
 </main>

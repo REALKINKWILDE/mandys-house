@@ -6,24 +6,35 @@ permalink: /news/categories/
 ---
 {%- assign topics = site.data.categories %}
 
-<main id="main" class="page">
-  <div class="wrap">
-    <header class="level-head">
-      <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
-        <ol>
-          <li><a href="{{ '/' | relative_url }}">Home</a></li>
-          <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
-          <li>Topics</li>
-        </ol>
-      </nav>
-      <p class="eyebrow">Browse</p>
-      <h1 class="level-head__title">Topics</h1>
-      <p class="level-head__lede">
-        The journal runs on a rotating set of themes. Each topic has its own archive and its own RSS
-        feed, so you can follow just the parts that matter to you.
-      </p>
-    </header>
+<main id="main">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner opener--solo">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
+            <li>Topics</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Browse</p>
+        <h1 class="opener__title">Thirteen running threads</h1>
+        <p class="opener__lede">
+          The journal runs on a rotating set of themes. Each topic has its own archive and its own
+          RSS feed, so you can follow just the parts that matter to you.
+        </p>
+        <p class="opener__meta">
+          <span>{{ topics.size }} topics</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ site.posts.size }} articles</span>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/news/archive/' | relative_url }}">By date instead</a>
+        </p>
+      </div>
+    </div>
+  </header>
 
+  <div class="wrap page__body">
     <ul class="topic-grid">
       {%- for c in topics %}
         {%- assign articles = site.posts | where: 'category_slug', c.slug %}
@@ -34,11 +45,17 @@ permalink: /news/categories/
               href="{{ '/news/category/' | append: c.slug | append: '/' | relative_url }}"
             >
               <h2 class="topic-card__name">{{ c.name }}</h2>
-              <p class="topic-card__count">{{ articles.size }} articles</p>
+              <p class="topic-card__count">
+                {%- if articles.size > 0 -%}
+                  {{ articles.size }} live
+                {%- else -%}
+                  {{ c.count }} queued
+                {%- endif -%}
+              </p>
               {%- if articles.size > 0 %}
                 <p class="topic-card__latest">Latest: {{ articles.first.title }}</p>
               {%- else %}
-                <p class="topic-card__latest muted">First articles land soon.</p>
+                <p class="topic-card__latest muted">Starts {{ c.starts | date: '%-d %B %Y' }}</p>
               {%- endif %}
             </a>
           </article>

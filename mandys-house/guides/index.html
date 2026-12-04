@@ -91,10 +91,10 @@ permalink: /guides/
     </div>
 
     <section class="section" aria-labelledby="all-title">
-      <header class="section__head section__head--row">
-        <div>
-          <p class="eyebrow">Everything</p>
-          <h2 class="section__title" id="all-title">All {{ all_guides.size }} guides</h2>
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Everything</p>
+          <h2 class="chapter__title" id="all-title">All {{ all_guides.size }} guides</h2>
         </div>
       </header>
 
@@ -121,14 +121,16 @@ permalink: /guides/
     </section>
 
     <section class="section" aria-labelledby="safety-title">
-      <header class="section__head">
-        <p class="eyebrow">Parallel track</p>
-        <h2 class="section__title" id="safety-title">Staying safe</h2>
-        <p class="section__lede">
-          {{ safety.size }} guides that run alongside the curriculum: two pathways, three stages
-          each. The levels teach you the platform; these teach you how to keep the rest of your life
-          out of it.
-        </p>
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Parallel track</p>
+          <h2 class="chapter__title" id="safety-title">Staying safe</h2>
+          <p class="chapter__lede">
+            {{ safety.size }} guides that run alongside the curriculum: two pathways, three stages
+            each. The levels teach you the platform; these teach you how to keep the rest of your
+            life out of it.
+          </p>
+        </div>
       </header>
 
       <div class="paths">

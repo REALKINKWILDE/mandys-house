@@ -18,36 +18,39 @@ sitemap: false
   {%- if cp.size > 0 -%}{%- assign live_cats = live_cats | plus: 1 -%}{%- endif -%}
 {%- endfor -%}
 
-<main id="main" class="page">
-  <div class="wrap">
-    <header class="level-head">
-      <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
-        <ol>
-          <li><a href="{{ '/' | relative_url }}">Home</a></li>
-          <li>Sitemap</li>
-        </ol>
-      </nav>
+<main id="main">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner opener--solo">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li>Sitemap</li>
+          </ol>
+        </nav>
 
-      <p class="eyebrow">Index</p>
-      <h1 class="level-head__title">Sitemap</h1>
-      <p class="level-head__lede">
-        Everything on the site, grouped the way it's organised. If you're looking for one specific
-        thing and don't want to browse, <a href="{{ '/search/' | relative_url }}">search</a>
-        is faster.
-      </p>
-      <p class="category__meta">
-        <span>{{ guides.size }} guides</span>
-        <span aria-hidden="true">·</span>
-        <span>{{ live_posts.size }} articles</span>
-        <span aria-hidden="true">·</span>
-        <span>{{ live_cats }} topics live</span>
-        <span aria-hidden="true">·</span>
-        <a href="{{ '/sitemap.xml' | relative_url }}">XML sitemap</a>
-        <span aria-hidden="true">·</span>
-        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
-      </p>
-    </header>
+        <p class="opener__kicker">Index</p>
+        <h1 class="opener__title">Everything, in one place</h1>
+        <p class="opener__lede">
+          The whole site, grouped the way it's organised. If you're looking for one specific thing
+          and don't want to browse, <a href="{{ '/search/' | relative_url }}">search</a> is faster.
+        </p>
+        <p class="opener__meta">
+          <span>{{ guides.size }} guides</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ live_posts.size }} articles</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ live_cats }} topics live</span>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/sitemap.xml' | relative_url }}">XML sitemap</a>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+        </p>
+      </div>
+    </div>
+  </header>
 
+  <div class="wrap page__body">
     <div class="sitemap">
       <section class="sitemap__section" aria-labelledby="sm-start">
         <h2 class="sitemap__title" id="sm-start">
