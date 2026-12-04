@@ -148,15 +148,26 @@ layout: default
           analytics loop that turns a stream into a business.
         </p>
       </div>
-      <ul class="plates">
+      {%- comment -%}
+        Ruled index, not a plate grid. Starter opens with photography, Advanced
+        follows with two large plates; if the middle used the same grid the page
+        would repeat one family three times and flatten out.
+      {%- endcomment -%}
+      <ol class="index-list">
         {%- for g in intermediate %}
-          {%- assign mi = forloop.index0 | plus: 5 | modulo: mcount %}
-          {%- assign mi_motif = motifs[mi] -%}
-          {%- assign pidx = forloop.index0 | plus: 1 | modulo: pcount -%}
+          {%- assign pidx = forloop.index0 | modulo: pcount -%}
           {%- assign ptone = palette[pidx] -%}
-          {%- include plate.html item=g kicker="Intermediate" motif=mi_motif num=g.order tone=ptone %}
+          <li class="index-list__item" data-cat="{{ ptone }}">
+            <a href="{{ g.url | relative_url }}">
+              <span class="index-list__num">{{ g.order }}</span>
+              <span class="index-list__title">{{ g.title }}</span>
+              <span class="index-list__meta">
+                {%- if g.reading_time %}{{ g.reading_time }} min{% else %}{{ g.level }}{% endif -%}
+              </span>
+            </a>
+          </li>
         {%- endfor %}
-      </ul>
+      </ol>
     </div>
   </section>
 
@@ -171,7 +182,7 @@ layout: default
           this long enough to make it pay.
         </p>
       </div>
-      <ul class="plates">
+      <ul class="plates plates--duo">
         {%- for g in advanced %}
           {%- assign mi = forloop.index0 | plus: 9 | modulo: mcount %}
           {%- assign mi_motif = motifs[mi] -%}

@@ -5180,6 +5180,83 @@
     list-style: none;
   }
 
+  /* Two large plates per row — the register the advanced level uses so it does
+     not repeat the starter grid for the third section running. */
+  @media (min-width: 56rem) {
+    .plates--duo {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  /* ── ruled index ───────────────────────────────────────────────────────
+     The middle level is a contents list, not a photo grid: number, title and
+     length on a hairline. Three levels, three different registers. */
+  .index-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .index-list__item {
+    border-block-start: 1px solid var(--line-strong);
+  }
+
+  .index-list__item:last-child {
+    border-block-end: 1px solid var(--line-strong);
+  }
+
+  .index-list__item > a {
+    display: grid;
+    grid-template-columns: 3.25rem minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: var(--space-s);
+    padding-block: var(--space-s);
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .index-list__num {
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.08em;
+    font-variant-numeric: tabular-nums;
+
+    /* the tone colours are pastels meant for rules and fields, not for text;
+       mixed toward --ink they inherit the theme's contrast direction and stay
+       legible in both schemes */
+    color: color-mix(in oklab, var(--cat, var(--accent)) 40%, var(--ink));
+  }
+
+  .index-list__title {
+    font-family: var(--font-display);
+    font-size: var(--step-1);
+    line-height: 1.2;
+  }
+
+  .index-list__item > a:hover .index-list__title,
+  .index-list__item > a:focus-visible .index-list__title {
+    color: var(--accent);
+  }
+
+  .index-list__meta {
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.04em;
+    color: var(--ink-3);
+    white-space: nowrap;
+  }
+
+  @media (max-width: 33rem) {
+    .index-list__item > a {
+      grid-template-columns: 2.5rem minmax(0, 1fr);
+      row-gap: 0.2rem;
+    }
+
+    .index-list__meta {
+      grid-column: 2;
+    }
+  }
+
   .plate {
     display: flex;
     min-width: 0;
@@ -7058,6 +7135,40 @@
     margin-block-start: var(--space-m);
     border-block-start: 0;
     padding-block-start: 0;
+  }
+
+  /* Masthead split, not a single left-hand column: the headline holds the
+     left, the standfirst sits under its own rule on the right, and the empty
+     half of the page stops being empty. */
+  @media (min-width: 60rem) {
+    .journal-head > .wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      column-gap: var(--space-2xl);
+      align-items: start;
+    }
+
+    .journal-head .running-head {
+      grid-column: 1 / -1;
+    }
+
+    .journal-head__title {
+      grid-column: 1;
+    }
+
+    .journal-head .chapter__lede {
+      grid-column: 2;
+      margin-block: 0;
+      padding-block-start: var(--space-s);
+      border-block-start: 2px solid var(--ink);
+      max-width: none;
+      font-size: var(--step-0);
+      line-height: 1.6;
+    }
+
+    .journal-head .article__dateline {
+      grid-column: 1;
+    }
   }
 
   .bento--journal {
@@ -9452,7 +9563,9 @@
      contact sheet. Nothing floats: the page edge is the frame.
      ══════════════════════════════════════════════════════════════════════ */
   .lead-section {
-    padding-block: var(--space-xl) var(--space-2xl);
+    /* was space-2xl, which left a dead cream band between the lead story and
+       the sheet below it */
+    padding-block: var(--space-xl) var(--space-l);
   }
 
   .sheet-section {
@@ -9461,7 +9574,7 @@
 
   .contact-sheet {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 0;
     margin: 0;
     padding: 0;
@@ -9505,9 +9618,83 @@
     font-size: clamp(1.02rem, 0.95rem + 0.35vw, 1.25rem);
   }
 
+  /* ── the sheet breaks its own rhythm ───────────────────────────────────
+     Four identical tiles repeating for forty rows was the one place the site
+     fell into a single layout family. Every sixth entry takes the full row and
+     turns on its side, so the page reads as a magazine sheet with occasional
+     spreads rather than a gallery of the same card. */
+  .contact-sheet > li.is-feature {
+    grid-column: 1 / -1;
+  }
+
+  .contact-sheet > li.is-feature .card__link {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 0;
+    padding: 0;
+  }
+
+  .contact-sheet > li.is-feature .card__media {
+    /* an explicit ratio, not height:100% inside an auto row — stretching was
+       letting the image push the row taller than the copy it sits beside */
+    aspect-ratio: 21 / 9;
+    height: auto;
+    min-height: 0;
+    border-block-end: 0;
+    border-inline-end: 1px solid var(--line);
+  }
+
+  .contact-sheet > li.is-feature .card__media img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .contact-sheet > li.is-feature .card__body {
+    align-self: center;
+    padding: var(--space-l) var(--space-m);
+  }
+
+  .contact-sheet > li.is-feature .card__title {
+    font-size: var(--step-2);
+    line-height: 1.12;
+  }
+
+  /* the topic carries the colour in the label, not across the whole card */
+  .contact-sheet .card__cat {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: var(--ink-2);
+  }
+
+  .contact-sheet .card__cat::before {
+    content: "";
+    flex: none;
+    width: 1.1rem;
+    height: 2px;
+    background: var(--cat, var(--accent));
+  }
+
+  @media (max-width: 47.99rem) {
+    .contact-sheet > li.is-feature .card__link {
+      grid-template-columns: 1fr;
+    }
+
+    .contact-sheet > li.is-feature .card__media {
+      min-height: 0;
+      aspect-ratio: 4 / 3;
+      border-inline-end: 0;
+      border-block-end: 1px solid var(--line);
+    }
+  }
+
+  /* One column on a phone: two columns of card copy at 390px wrapped every
+     title to three lines. Four single cells fill a row exactly at one, two and
+     four columns, so the full-row feature never leaves a gap at any width. */
   @media (min-width: 48rem) {
     .contact-sheet {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
 

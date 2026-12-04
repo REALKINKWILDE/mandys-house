@@ -85,7 +85,19 @@ layout: default
       {%- endif -%}
 
       {%- for post in stream %}
-        <li>{% include card.html post=post %}</li>
+        {%- comment -%}
+          Every fifth entry takes the full row. Four single cells then fill a row
+          exactly at both the two- and four-column widths, so the spread never
+          leaves a gap behind it.
+        {%- endcomment -%}
+        {%- assign slot = forloop.index0 | modulo: 5 -%}
+        <li
+          {% if slot == 0 %}
+            class="is-feature"
+          {% endif %}
+        >
+          {% include card.html post=post %}
+        </li>
       {%- endfor %}
     </ul>
   </section>
