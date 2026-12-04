@@ -388,6 +388,14 @@
     --on-cobalt: #faf6f0;
     --panel: #14100e;
     --panel-ink: #f6efe7;
+
+    /* the alternating band: lilac over paper. In dark it has to stay close to
+       the page or the muted text in it drops below 7:1. */
+    --band: #ece3f5;
+
+    /* the primary button inverts with the theme: ink on paper, lime on ink */
+    --btn-bg: #14100e;
+    --btn-ink: #d9f45c;
   }
 
   @supports (color: light-dark(#000, #fff)) {
@@ -397,6 +405,9 @@
       --lilac: light-dark(#cdbbff, #bda6ff);
       --cobalt: light-dark(#1f2fd1, #3d54ff);
       --panel: light-dark(#14100e, #0a0807);
+      --band: light-dark(#ece3f5, #28232b);
+      --btn-bg: light-dark(#14100e, #cbe94f);
+      --btn-ink: light-dark(#cbe94f, #14100e);
     }
   }
 
@@ -496,7 +507,7 @@
   :focus-visible {
     outline: 3px solid var(--focus);
     outline-offset: 3px;
-    border-radius: 3px;
+    border-radius: 0;
   }
 
   :focus:not(:focus-visible) {
@@ -1300,7 +1311,7 @@
     place-items: center;
     min-width: 2.1rem;
     padding: 0.15rem 0.4rem;
-    border-radius: 5px;
+    border-radius: 0;
     background: var(--accent-bg);
     color: var(--accent-ink);
     font-size: 0.66rem;
@@ -1663,7 +1674,7 @@
     display: block;
     width: 2.5rem;
     height: 3px;
-    border-radius: 2px;
+    border-radius: 0;
     background: var(--accent-bg);
   }
 
@@ -1729,7 +1740,7 @@
   .slider__dots label {
     flex: 1;
     height: 4px;
-    border-radius: 2px;
+    border-radius: 0;
     background: var(--line-strong);
     cursor: pointer;
     transition: background-color 0.2s;
@@ -2110,7 +2121,7 @@
     display: block;
     width: 1.5rem;
     height: 3px;
-    border-radius: 2px;
+    border-radius: 0;
     background: var(--cat);
     margin-bottom: 0.35rem;
   }
@@ -2236,7 +2247,7 @@
     font-family: var(--font-mono);
     font-size: 0.9em;
     padding: 0.12em 0.35em;
-    border-radius: 4px;
+    border-radius: 0;
     background: var(--surface-2);
     border: var(--border-w) solid var(--line);
   }
@@ -2257,12 +2268,21 @@
     padding: 0;
   }
 
+  /* `display: table` keeps the rows as wide as the column; on a phone the
+     table scrolls inside its own box instead of squeezing cells */
   .prose table {
     width: 100%;
     border-collapse: collapse;
     font-size: var(--step--1);
-    display: block;
-    overflow-x: auto;
+  }
+
+  @media (max-width: 47.99rem) {
+    .prose table {
+      display: block;
+      overflow-x: auto;
+      width: max-content;
+      min-width: 100%;
+    }
   }
 
   .prose th,
@@ -2454,10 +2474,10 @@
     align-items: center;
     justify-content: space-between;
     gap: var(--space-s);
-    padding: var(--space-m) var(--space-l);
-    background: var(--accent-soft);
+    padding-block: var(--space-m);
+    background: none;
     border: 0;
-    border-inline-start: 3px solid var(--accent);
+    border-block: 1px solid var(--line-strong);
   }
 
   .article__support h2 {
@@ -3059,12 +3079,12 @@
   }
 
   .tip-note {
-    padding: var(--space-m);
-    border-radius: 0;
-    border: 1px dashed var(--line-strong);
-    background: var(--surface-2);
+    padding: var(--space-m) var(--space-l);
+    border: 0;
+    border-inline-start: 3px solid var(--accent);
+    background: color-mix(in oklab, var(--butter) 34%, var(--bg));
     font-size: var(--step--1);
-    color: var(--ink-2);
+    color: var(--ink);
   }
 
   .form {
@@ -4020,22 +4040,45 @@
     padding-top: 0.12rem;
   }
 
+  /* the sitemap's disclosure matches the FAQ index, not a bordered card */
   .sitemap__fold {
     margin-top: var(--space-s);
-    padding: var(--space-s) var(--space-m);
-    border: var(--border-w) solid var(--line);
-    border-radius: 0;
-    background: var(--surface);
+    padding: 0;
+    border: 0;
+    border-block-start: 2px solid var(--ink);
+    background: none;
   }
 
   .sitemap__fold summary {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-s);
+    padding-block: var(--space-s);
     cursor: pointer;
-    font-size: var(--step--1);
-    font-weight: 600;
+    list-style: none;
+    font-family: var(--font-display);
+    font-size: var(--step-2);
+    font-weight: 400;
   }
 
-  .sitemap__fold summary::marker {
+  .sitemap__fold summary:hover {
     color: var(--accent);
+  }
+
+  .sitemap__fold summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .sitemap__fold summary::after {
+    content: "+";
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    color: var(--accent);
+  }
+
+  .sitemap__fold[open] summary::after {
+    content: "–";
   }
 
   .sitemap__year {
@@ -4267,6 +4310,7 @@
 
   .site-footer__wordmark {
     margin-bottom: var(--space-m);
+    padding-block-end: 0.16em;
     font-family: var(--font-display);
     font-size: clamp(3rem, 12vw, 9.5rem);
     line-height: 0.78;
@@ -4736,7 +4780,7 @@
     inset-block-start: 50%;
     height: 4px;
     transform: translateY(-50%);
-    border-radius: 2px;
+    border-radius: 0;
     background: var(--ink-3);
   }
 
@@ -5531,19 +5575,37 @@
     font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.3rem);
   }
 
-  /* buttons: chunky, outlined, with a hard shadow */
+  /* buttons: chunky, outlined. The fill follows the theme so the control
+     stays visible on paper in both light and dark. */
   .hero .btn--accent,
   .btn--accent {
-    background: var(--on-block);
-    color: var(--lime);
-    border: 2px solid var(--on-block);
+    background: var(--btn-bg);
+    color: var(--btn-ink);
+    border: 2px solid var(--btn-bg);
     box-shadow: none;
   }
 
   .btn--accent:hover {
-    background: #000;
-    transform: translate(-1px, -1px);
-    box-shadow: 0.3rem 0.3rem 0 #14100e;
+    background: var(--accent-bg);
+    color: var(--accent-ink);
+    border-color: var(--accent-bg);
+    transform: none;
+    box-shadow: none;
+  }
+
+  /* on a permanently dark surface the ink fill would disappear */
+  .spread .btn--accent,
+  .site-footer .btn--accent {
+    background: var(--lime);
+    color: var(--on-block);
+    border-color: var(--on-block);
+  }
+
+  .spread .btn--accent:hover,
+  .site-footer .btn--accent:hover {
+    background: var(--butter);
+    color: var(--on-block);
+    border-color: var(--on-block);
   }
 
   .hero .btn--ghost {
@@ -5588,7 +5650,7 @@
 
   /* ── sections and cards get outlines ───────────────────────────────── */
   .section--alt {
-    background-color: color-mix(in oklab, var(--lilac) 32%, var(--bg));
+    background-color: var(--band);
   }
 
   .card {
@@ -5696,16 +5758,15 @@
     line-height: 0.98;
   }
 
+  /* a section kicker is a mono label, not a chip */
   .section__head .eyebrow,
   .ed-head .eyebrow {
-    display: inline-flex;
-    gap: 0.5rem;
-    align-items: center;
-    padding: 0.3rem 0.75rem;
-    color: var(--on-block);
-    background: var(--butter);
-    border: 2px solid var(--ink);
-    border-radius: 0;
+    padding: 0;
+    color: var(--ink-3);
+    background: none;
+    border: 0;
+    font-family: var(--font-mono);
+    letter-spacing: 0.2em;
   }
 
   /* footer: a solid panel with a loud wordmark */
@@ -5783,6 +5844,7 @@
   }
 
   .ledger__num {
+    align-self: start;
     font-family: var(--font-display);
     font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2.3rem);
     line-height: 0.8;
@@ -6291,6 +6353,13 @@
     text-transform: uppercase;
   }
 
+  /* when the line wraps, a leading middot reads as a stray bullet */
+  @media (max-width: 48rem) {
+    .ix__meta > [aria-hidden="true"] {
+      display: none;
+    }
+  }
+
   .ix__go {
     align-self: center;
     display: grid;
@@ -6480,6 +6549,13 @@
     text-transform: uppercase;
   }
 
+  /* an icon link in the dateline keeps its label on the same line */
+  .article__dateline a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+  }
+
   .prose--article {
     counter-reset: sec;
   }
@@ -6568,6 +6644,7 @@
     letter-spacing: 0.16em;
     color: var(--ink-3);
     text-transform: uppercase;
+    white-space: nowrap;
   }
 
   .contents__list {
@@ -6899,7 +6976,7 @@
     color: var(--on-block);
     background: var(--butter);
     border: 2px solid var(--on-block);
-    border-radius: 2px;
+    border-radius: 0;
     box-shadow: none;
     font-size: var(--step--2);
     font-weight: 700;
@@ -7034,7 +7111,7 @@
     max-width: none;
   }
 
-  .prose--wide > p,
+  .prose--wide > p:not(.callout),
   .prose--wide > ul,
   .prose--wide > ol {
     max-width: 64ch;
@@ -7090,7 +7167,7 @@
     color: var(--ink-2);
   }
 
-  .prose--page > p:first-of-type:not(.standfirst)::first-letter {
+  .prose--page > p:first-of-type:not(.standfirst, .callout)::first-letter {
     float: left;
     margin-inline-end: 0.09em;
     padding-block-start: 0.04em;
@@ -7162,16 +7239,17 @@
     min-width: 0;
   }
 
+  /* the kicker is a mono label, the same as every other page opener */
   .eyebrow {
     display: inline-flex;
     gap: 0.5rem;
     align-items: center;
-    padding: 0.35rem 0.85rem;
-    color: var(--on-block);
-    background: var(--lime);
-    border: 2px solid var(--on-block);
-    border-radius: 0;
-    box-shadow: none;
+    padding: 0;
+    color: var(--ink-3);
+    background: none;
+    border: 0;
+    font-family: var(--font-mono);
+    letter-spacing: 0.2em;
   }
 
   .hero__title {
@@ -7241,7 +7319,7 @@
     margin: 0;
     overflow: hidden;
     border: 3px solid var(--on-block);
-    border-radius: 1.6rem 1.6rem 0.4rem;
+    border-radius: 0;
     box-shadow: 0.6rem 0.6rem 0 var(--on-block);
     rotate: 1.2deg;
   }
@@ -7264,7 +7342,7 @@
     overflow: hidden;
     background: var(--surface);
     border: 3px solid var(--on-block);
-    border-radius: 0.9rem;
+    border-radius: 0;
     box-shadow: 0.35rem 0.35rem 0 var(--on-block);
     rotate: -4deg;
   }
@@ -7286,7 +7364,7 @@
     color: var(--on-block);
     background: var(--lilac);
     border: 2px solid var(--on-block);
-    border-radius: 2px;
+    border-radius: 0;
     box-shadow: none;
     font-size: var(--step--2);
     font-weight: 700;
@@ -7324,13 +7402,15 @@
     filter: saturate(0.92) contrast(1.03);
   }
 
+  /* the label sits in the darkest end of a ramp that is opaque under the
+     text, so it holds 7:1 over any photograph */
   .hero__strip figcaption {
     position: absolute;
     inset-inline: 0;
     inset-block-end: 0;
-    padding: 1.8rem 0.9rem 0.7rem;
+    padding: 2.6rem 0.9rem 0.7rem;
     color: #fff;
-    background: linear-gradient(transparent, rgb(14 10 8 / 0.88));
+    background: linear-gradient(transparent 0%, rgb(14 10 8 / 0.86) 42%, rgb(14 10 8 / 0.96) 100%);
     font-size: var(--step--2);
     font-weight: 700;
     letter-spacing: 0.16em;
@@ -7788,7 +7868,7 @@
     aspect-ratio: 4 / 5;
     object-fit: cover;
     border: 3px solid var(--on-block);
-    border-radius: 1.2rem 1.2rem 0.3rem;
+    border-radius: 0;
     box-shadow: 0.45rem 0.45rem 0 var(--on-block);
     rotate: 1.4deg;
   }
@@ -7801,7 +7881,7 @@
     color: var(--on-block);
     background: var(--butter);
     border: 2px solid var(--on-block);
-    border-radius: 2px;
+    border-radius: 0;
     box-shadow: none;
     font-size: var(--step--2);
     font-weight: 700;
@@ -8014,7 +8094,7 @@
   .docs__list .is-current a {
     background: color-mix(in oklab, var(--level-tone, var(--accent)) 22%, transparent);
     color: var(--ink);
-    border-radius: 6px;
+    border-radius: 0;
   }
 
   .guide-hero ~ .docs .docs__sidebar {
@@ -8160,15 +8240,14 @@
     margin-block-end: var(--space-s);
     padding: 0.3rem 0.75rem;
     color: var(--on-block);
-    background: var(--lilac);
+    background: var(--butter);
     border: 2px solid var(--on-block);
-    border-radius: 2px;
+    border-radius: 0;
     box-shadow: none;
     font-size: var(--step--2);
     font-weight: 700;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    rotate: -2deg;
   }
 
   /* ══════════════════════════════════════════════════════════════════════════
@@ -8294,7 +8373,7 @@
     aspect-ratio: 3 / 4;
     object-fit: cover;
     border: 3px solid var(--on-block);
-    border-radius: 2rem 2rem 0.4rem;
+    border-radius: 0;
     box-shadow: 0.7rem 0.7rem 0 var(--on-block);
     rotate: 2deg;
   }
@@ -8304,7 +8383,7 @@
     inset-block-end: 8%;
     inset-inline-start: 3%;
     width: min(38%, 12rem);
-    border-radius: 0.9rem;
+    border-radius: 0;
     box-shadow: 0.35rem 0.35rem 0 var(--on-block);
     rotate: -6deg;
   }
@@ -8836,11 +8915,12 @@
     padding-inline: 0.85rem;
     border-radius: 0;
     font-weight: 600;
+    color: var(--ink);
   }
 
   .level-switch__item.is-active {
-    color: var(--bg);
-    background: var(--ink);
+    color: var(--on-cobalt);
+    background: var(--on-block);
   }
 
   .level-switch__item:not(.is-active):hover {
@@ -8850,10 +8930,10 @@
 
   /* the aside card under the article contents */
   .aside-card {
-    padding: var(--space-m);
-    background: color-mix(in oklab, var(--lilac) 26%, var(--bg));
+    padding: var(--space-m) 0 0;
+    background: none;
     border: 0;
-    border-inline-start: 3px solid var(--ink);
+    border-block-start: 2px solid var(--ink);
   }
 
   .aside-card__title {
@@ -9175,9 +9255,22 @@
     background: transparent;
   }
 
+  /* the lead runs the full width of the page, like the sheet beneath it */
+  .lead-section > .wrap {
+    width: 100%;
+    max-width: none;
+    padding-inline: 0;
+  }
+
+  /* the copy keeps the page gutter even though the frame is full width */
+  .lead-story__body {
+    padding-inline: max(calc(clamp(2rem, 6vw, 5rem) / 2), calc((100vw - var(--wrap)) / 2));
+  }
+
   .lead-story {
     border: 0;
     border-block: 1px solid var(--line-strong);
+    background: none;
   }
 
   .spread__card {
@@ -9333,16 +9426,19 @@
   .contact-sheet {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1px;
+    gap: 0;
     margin: 0;
     padding: 0;
     list-style: none;
-    background: var(--line);
   }
 
+  /* the cells draw their own hairlines, so a short last row leaves paper
+     rather than a block of rule colour */
   .contact-sheet > li {
     display: flex;
     background: var(--bg);
+    border-block-start: 1px solid var(--line);
+    border-inline-start: 1px solid var(--line);
   }
 
   .contact-sheet .card {

@@ -7,22 +7,26 @@ permalink: /resources/
 {%- assign starters = site.guides | where: 'level', 'starter' | sort: 'order' -%}
 
 <main id="main" class="page">
-  <div class="wrap">
-    <header class="level-head">
-      <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
-        <ol>
-          <li><a href="{{ '/' | relative_url }}">Home</a></li>
-          <li>Resources</li>
-        </ol>
-      </nav>
-      <p class="eyebrow">Reference</p>
-      <h1 class="level-head__title">Resources</h1>
-      <p class="level-head__lede">
-        The things you'll want to look up rather than read end to end: what a word means, what to do
-        in your first week, and the questions that come up again and again.
-      </p>
-    </header>
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li>Resources</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Reference</p>
+        <h1 class="opener__title">Resources</h1>
+        <p class="opener__lede">
+          The things you'll want to look up rather than read end to end: what a word means, what to
+          do in your first week, and the questions that come up again and again.
+        </p>
+      </div>
+    </div>
+  </header>
 
+  <div class="wrap page__body">
     <ul class="resource-grid">
       <li>
         <a class="resource-card" href="{{ '/resources/glossary/' | relative_url }}">
