@@ -1,6 +1,6 @@
 ---
 name: stripchat
-description: Write safety-first educational content for adult webcam performers using Stripchat, including platform features, creator strategy, setup, privacy, boundaries, payouts, and compliance. Use when creating or reviewing Stripchat model guides, checklists, or resource-site content.
+description: Write safety-first educational content for adult webcam performers using Stripchat, including platform features, creator strategy, setup, privacy, boundaries, payouts, and compliance. Written in plain English at CEFR A2–B1 so it translates cleanly for international readers, and free of AI-slop phrasing. Use when creating or reviewing Stripchat model guides, checklists, or resource-site content.
 ---
 
 # Stripchat Content Guide
@@ -57,6 +57,57 @@ Create practical, respectful educational content for adult performers using Stri
 - Encourage tracking earnings and keeping payout reports. Tax and legal duties vary by jurisdiction; Stripchat says models handle their own tax filing, but readers should consult local official guidance or a qualified adviser.
 - For studios, explain that account control, contracts, payout recipients, and transfers can differ. Encourage reading agreements, keeping personal access to email and records, and seeking independent advice; do not assume all performers are independent contractors in every jurisdiction.
 
+## Plain English for international readers
+
+Most readers of this site do not speak English as a first language. Many read it
+through Chrome Translate, DeepL, or a phone keyboard. Write for them from the
+first draft. Full rules and worked examples: `references/plain-english.md`.
+
+- **12–15 words per sentence on average, 25 maximum.** One idea per sentence.
+- **Active voice, actor first.** "Stripchat processes the payout on the 15th",
+  not "the payout is processed".
+- **One word per concept, every time.** Never rotate synonyms for a platform
+  term, and never replace it with "it" or "this". The glossary is the authority.
+- **No idioms, phrasal verbs, metaphor or humour.** "Get started" is already an
+  idiom; write "start". The substitution table in the reference covers 20 common
+  cases.
+- **Name what "this" and "it" refer to.** Vague pronouns are the most common
+  mistranslation in English source text.
+- **Say which kind of obligation you mean:** `must` for a platform rule,
+  `we recommend` for our advice, `you can` for an option. Do not leave it to the
+  reader to infer.
+- **Avoid contractions in instructions and safety rules.** Write "it is", "you
+  will". Conversational asides may keep them, but never `it's` where `its` could
+  be meant. No Latin: write "for example", not `e.g.`.
+- **Dates as 12 March 2026, money as USD 50.** Never `03/12/26`.
+
+## Deslop
+
+Fluency is not quality. Every rule here exists because a reader can feel the
+prose turn into a brochure. Full list and rewrite procedure: `references/deslop.md`.
+
+- **Read it aloud.** If you would not say the sentence to someone opposite you,
+  rewrite it.
+- **Delete test.** Delete the sentence. If no information is lost, it was
+  filler. Leave it deleted.
+- **Banned outright:** delve, dive into, deep dive, unlock, elevate, seamless,
+  robust, comprehensive, holistic, leverage, utilise, harness, navigate
+  (figurative), landscape, realm, journey, tapestry, myriad, pivotal, crucial,
+  truly, incredibly, essentially, "it's important to note", "when it comes to",
+  "in today's fast-paced world", "whether you're a beginner or an expert",
+  "this isn't just about X, it's about Y".
+- **Structural tells to cut:** every section the same length, every paragraph
+  three sentences, rule-of-three everywhere, bold lead-ins inside lists that
+  restate the line below, question headings answered in the next sentence,
+  definition openers, closing summaries.
+- **Delete the first sentence of each section and the last paragraph of the
+  page.** They are almost always a wind-up and a recap.
+- **Em dashes:** the house style uses them, so they are allowed — but more than
+  one per paragraph is a rhythm tic. Convert to full stops.
+
+Run `npm run lint:prose` before publishing. It reports banned phrases, sentences
+over 25 words, contractions, Latin abbreviations and a reading grade per file.
+
 ## Style and structure
 
 - Respectful, non-stigmatizing, non-exploitative language. Be inclusive without stereotypes; account for solo, couples/groups, trans and diverse performers, accessibility, language, and experience level where relevant.
@@ -77,4 +128,6 @@ Create practical, respectful educational content for adult performers using Stri
 
 - Platform support archive: `../../../stripchat-academy/support-center/README.md` and `index.json`.
 - Verified source links, dates, and platform-fact notes: `references/platform-basics.md`.
+- Plain English rules, translation hazards, and word substitution table: `references/plain-english.md`.
+- AI-slop ban list, structural tells, and before/after rewrites: `references/deslop.md`.
 - Refresh the local archive with `python3 scrape_stripchat_support.py` from the project root. Preserve source URLs and retrieval metadata; inspect the diff after refreshing.

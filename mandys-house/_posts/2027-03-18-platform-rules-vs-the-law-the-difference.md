@@ -37,10 +37,10 @@ If you break these, the consequence is a platform one. Nobody is arrested for me
 
 ## Where the law is stricter
 
-This is the dangerous direction, and it is the reason the Community Guidelines have a section titled
-**Your Local Laws**, which states plainly that all users and models are responsible for understanding
-and following the local laws that apply to them, and that the platform's privacy and safety tools do
-not remove that responsibility.
+This is the dangerous direction. It is why the Community Guidelines have a section titled
+**Your Local Laws**. That section says plainly that every user and model must understand and
+follow the local laws that apply to them. It also says that the platform's privacy and safety
+tools do not remove that responsibility.
 
 Examples of the pattern:
 

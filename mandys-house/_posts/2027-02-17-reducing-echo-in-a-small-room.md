@@ -63,7 +63,7 @@ Clap once, sharply, in the position you stream from. Then listen:
 - **A short tail** — there is some room, not enough to worry about.
 - **A distinct flutter or bounce** — you have a problem worth fixing.
 
-Do it before and after each change. It is a crude test and it is remarkably reliable.
+Do it before and after each change. It is a crude test, but it is reliable.
 
 ## Settings that help, and settings that lie
 

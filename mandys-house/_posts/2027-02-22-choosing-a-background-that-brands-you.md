@@ -79,7 +79,7 @@ A moving background signals effort and creates atmosphere. It also:
 
 - **Costs attention** — movement in peripheral vision competes with your content.
 - **Costs bandwidth** to load.
-- **Needs to loop seamlessly**, or the jump is distracting.
+- **The loop must be smooth**, or the jump is distracting.
 - **Must stay under 10 GB**, which is generous but not infinite.
 
 If you use one, keep the movement slow and the loop short. A gentle flicker is atmosphere; a busy

@@ -27,7 +27,7 @@ From the Help Centre:
 - **Verification is per account.** It does not carry over, and that applies to anyone appearing on
   camera, including on a screen in the background.
 
-That is already a robust regime by industry standards, and it is the baseline against which any new
+That is already a strict regime by industry standards, and it is the baseline against which any new
 requirement should be read.
 
 ## The documented example of legal change

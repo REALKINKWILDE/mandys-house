@@ -46,10 +46,10 @@ prose_class: prose--wide
   <summary>Can people find out who I am?</summary>
   <div class="faq__body">
     <p>It's possible, and no setting guarantees otherwise. Reduce the seams between your
-    work and personal life: use a separate email, phone number, payment account and
-    username; check your room for identifying details before you broadcast; and use
-    geo-blocking for places where being recognised would be dangerous — while remembering
-    that a block is a visibility control, not anonymity, and can be bypassed. The
+    work and personal life. Use a separate email, phone number, payment account and
+    username. Check your room for identifying details before you broadcast. Use
+    geo-blocking for places where being recognised would be dangerous. Remember that a
+    block is a visibility control, not anonymity, and it can be bypassed. The
     <a href="{{ '/guides/starter/legal-privacy-safety/' | relative_url }}">privacy
     guide</a> covers the full list.</p>
   </div>

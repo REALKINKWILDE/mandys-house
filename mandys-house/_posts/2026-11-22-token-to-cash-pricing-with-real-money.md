@@ -40,10 +40,11 @@ Stripchat's payout-percentage article explains the mechanism precisely:
 - So the percentage paid to the model depends on which package the viewer bought.
 - Stripchat says the average across the platform is **above 55%** of user spending.
 
-The article also notes that once free tokens from giveaways, contests and promotions are
-counted, the effective figure moves closer to 60%, and that if the costs Stripchat covers —
-payment processing, payout transaction fees, chargebacks, VAT and taxes, advertising — are
-included, the percentage exceeds 70%, and over 75% including fraud losses.
+The article also notes that free tokens from giveaways, contests and promotions change
+this figure. Once you count them, the effective share moves closer to 60%. Stripchat
+also covers payment processing, payout transaction fees, chargebacks, VAT, taxes and
+advertising. Once you count those costs, the percentage exceeds 70%. Including fraud
+losses, it passes 75%.
 
 The key sentence for you is the one buried in the middle: **your earnings stay the same, $0.05
 for every token you receive.** The percentage is a description of the platform's economics,
