@@ -1,0 +1,90 @@
+name: Content change
+description: Correct or improve something written on the site.
+title: "[Content]: "
+labels: ["content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for a wrong fact, unclear wording, a typo, a broken link, a safety
+        problem, or a topic we have not covered.
+
+        **Platform facts change.** If you are correcting a payout amount, a rule, a fee,
+        a feature, or a screen layout, include the official Stripchat source and the date
+        you checked it. A correction without a source cannot be published.
+
+  - type: input
+    id: page
+    attributes:
+      label: Page address
+      description: The full URL of the page with the problem.
+      placeholder: https://realkinkwilde.github.io/mandys-house/guides/...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of change
+      options:
+        - Outdated platform fact
+        - Unclear wording
+        - Typo or grammar
+        - Safety concern
+        - Broken link
+        - Missing topic
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Quote the sentence or section, and say what is incorrect or unclear.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed wording
+      description: Write the replacement text if you can. Short, plain sentences are best.
+    validations:
+      required: false
+
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: The official page that supports the change. Required for platform facts.
+      placeholder: https://stripchat.com/support/...
+    validations:
+      required: false
+
+  - type: input
+    id: checked
+    attributes:
+      label: Date you checked the source
+      description: The date you last confirmed the source is current.
+      placeholder: 7 December 2026
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, related pages, or extra context.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: If this corrects a platform fact, I added the official source and the date I checked it.
+          required: false
+        - label: This report contains no personal or account information.
+          required: true

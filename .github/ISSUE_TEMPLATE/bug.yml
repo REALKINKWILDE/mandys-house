@@ -1,0 +1,88 @@
+name: Bug report
+description: Something on the site is broken, missing, or behaves badly.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Give the page address so we can find it.
+        Do not paste passwords, account details, or anything private.
+
+  - type: input
+    id: page
+    attributes:
+      label: Page address
+      description: The full URL of the page where the problem appears.
+      placeholder: https://realkinkwilde.github.io/mandys-house/guides/...
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Describe the problem. Copy the exact text of any error message.
+      placeholder: The guide table runs off the screen on my phone and the last column cannot be read.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: What should have happened instead.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      description: Where did you see the problem?
+      options:
+        - Mobile phone
+        - Tablet
+        - Desktop or laptop
+        - Screen reader or other assistive technology
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      description: Optional, but it helps us reproduce the problem.
+      placeholder: Safari 18 on iPhone 15, or Chrome 131 on Windows 11
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that lead to the problem, if it repeats.
+      placeholder: |
+        1. Open ...
+        2. Scroll to ...
+        3. ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or recording
+      description: Drag in an image if it helps. Blur or remove any personal details first.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I reloaded the page, and the problem is still there.
+          required: false
+        - label: This report contains no personal or account information.
+          required: true

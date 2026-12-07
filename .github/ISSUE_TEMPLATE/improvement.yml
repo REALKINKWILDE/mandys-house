@@ -1,0 +1,66 @@
+name: Improvement
+description: Suggest a change to how the site looks, reads, or works.
+title: "[Improvement]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for a change that is not a bug: clearer wording, better layout,
+        faster loading, or a new idea. If something is broken, use the bug form.
+
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The page URL or the part of the site you want to change.
+      placeholder: https://realkinkwilde.github.io/mandys-house/...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Readability or typography
+        - Layout or spacing
+        - Navigation or menus
+        - Accessibility
+        - Performance or loading speed
+        - Design or visual style
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+      description: Describe the change as clearly as you can. A screenshot or rough sketch helps.
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it helps
+      description: What problem does this fix for the reader, and who benefits?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Any other way to solve the same problem.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: This change keeps the site free of trackers, ads, and third-party scripts.
+          required: true
