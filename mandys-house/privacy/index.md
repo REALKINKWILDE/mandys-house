@@ -40,6 +40,16 @@ I delete correspondence that no longer needs to be kept.
 Please don't send identifying details you wouldn't want stored — particularly anything
 linking your work identity to your legal name.
 
+{% if site.data.contact.endpoint and site.data.contact.endpoint != '' %}
+
+## Contact form
+
+The contact form sends your message through a third-party form service. That service
+receives your name, email address and message so it can pass them to me. It keeps its own
+privacy policy. I use your details only to reply, and I never add them to a mailing list.
+
+{% endif %}
+
 ## Outbound links
 
 The site links to external resources, and the support page links to payment providers.
