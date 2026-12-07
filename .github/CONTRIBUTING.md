@@ -20,6 +20,11 @@ Use the issue form that fits your report:
 Blank issues are turned off, so every report arrives with a label and enough
 detail to act on.
 
+## Code of Conduct
+
+Everyone who takes part agrees to the [Code of Conduct](CODE_OF_CONDUCT.md).
+It is short and written in plain English. Safety comes before everything else.
+
 ## Content rules
 
 - **Plain English.** Short sentences, 25 words or fewer. One idea per sentence.

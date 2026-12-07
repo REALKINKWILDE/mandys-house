@@ -1,0 +1,41 @@
+name: Triage new issues
+
+# Kept separate from the deploy workflow on purpose: opening an issue should
+# never start a site build. The issue forms already apply a top-level label;
+# this adds triage state and the extra labels a form cannot set on its own.
+#
+# A maintainer removes `needs-triage` once the issue has been reviewed.
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  triage:
+    name: Label and route
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Label the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ISSUE: ${{ github.event.issue.number }}
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          set -euo pipefail
+          labels="needs-triage"
+
+          if printf '%s' "$BODY" | grep -qi "Outdated platform fact"; then
+            labels="$labels,platform-fact"
+          fi
+
+          if printf '%s' "$BODY" | grep -qi "Safety concern"; then
+            labels="$labels,safety"
+          fi
+
+          gh issue edit "$ISSUE" --add-label "$labels"
