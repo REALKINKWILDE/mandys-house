@@ -1,5 +1,3 @@
-<!-- Owner: replace hello@mandyshouse.example with the live address before launch. -->
-
 # Code of Conduct
 
 ## Our pledge
@@ -42,7 +40,7 @@ also applies when you contact someone because of this project.
 ## Reporting
 
 If someone breaks this code, tell the maintainer. Email
-[hello@mandyshouse.example](mailto:hello@mandyshouse.example) with "Code of
+[realkinkwilde@gmail.com](mailto:realkinkwilde@gmail.com) with "Code of
 Conduct" in the subject. Include what happened, and where, if you can.
 
 You can also report a problem about code or account security through GitHub's

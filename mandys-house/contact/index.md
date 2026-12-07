@@ -8,7 +8,7 @@ eyebrow: "Contact"
 ---
 <!--
   OWNER NOTES (not rendered):
-  • Replace the email address below with a real one.
+  • The email address is set in `_data/contact.yml`.
   • To enable the contact form, set `endpoint:` in _data/contact.yml to a form
     service URL (Formspree, Basin, Getform…). It posts as a normal HTML form,
     so it works without JavaScript.

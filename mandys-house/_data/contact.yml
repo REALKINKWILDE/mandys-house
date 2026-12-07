@@ -1,7 +1,7 @@
 # Contact details
-# Set placeholder: false once the real address below is live.
-placeholder: true
-email: "hello@mandyshouse.example"
+# Set placeholder: true to hide the address while it is being changed.
+placeholder: false
+email: "realkinkwilde@gmail.com"
 
 # Leave empty to hide the form (email only).
 # Example: "https://formspree.io/f/xxxxxxxx"
