@@ -789,13 +789,20 @@
     text-overflow: ellipsis;
   }
 
+  /* The nav chain stretches to the full header height so a mega menu's hover
+     region is the whole column, not just the height of the link text. With the
+     items centred in a 4.25rem header the link box left a ~1.75rem dead band
+     between itself and the panel below, and moving the pointer into the menu
+     crossed it, dropped :hover, and closed the panel on the way. */
   .nav {
+    display: flex;
+    align-self: stretch;
     margin-inline-start: auto;
   }
 
   .nav__list {
     display: flex;
-    align-items: center;
+    align-items: stretch;
     gap: 0.15rem;
     list-style: none;
     padding: 0;
@@ -803,6 +810,8 @@
 
   .nav__item {
     position: static;
+    display: flex;
+    align-items: center;
   }
 
   .nav__link {
