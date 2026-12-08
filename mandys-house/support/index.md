@@ -54,6 +54,8 @@ I'd rather be upfront than grateful-and-vague: this isn't a charity and it isn't
 full-time income. It covers its costs, and when it does better than that, the extra buys
 research time for harder guides.
 
+{% include testimonial.html %}
+
 ## Other ways to help that cost nothing
 
 - **Share a guide with someone who needs it.** The person about to spend their first

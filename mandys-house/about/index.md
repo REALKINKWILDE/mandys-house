@@ -148,6 +148,8 @@ the harm lands and where the least reliable advice circulates. The guides are wr
 anyone doing the work: solo performers, couples, trans and non-binary models, and people of
 every experience level.
 
+{% include testimonial.html %}
+
 ## Say hello
 
 Corrections, disagreements and questions are all welcome — especially corrections. The

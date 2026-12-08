@@ -1,0 +1,11 @@
+{%- assign testimonials = site.data.testimonials -%}
+{%- if testimonials and testimonials.size > 0 -%}
+  {%- assign t = testimonials | sample -%}
+  <figure class="testimonial">
+    <span class="testimonial__mark" aria-hidden="true">&ldquo;</span>
+    <blockquote class="testimonial__quote">
+      <p>{{ t.quote }}</p>
+    </blockquote>
+    <figcaption class="testimonial__by">&mdash; {{ t.by }}</figcaption>
+  </figure>
+{%- endif -%}

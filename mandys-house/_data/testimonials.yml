@@ -1,0 +1,33 @@
+# Placeholder testimonials.
+#
+# Replace these with real, consented quotes before launch. Keep each one to a
+# sentence or two, specific about what helped, and free of earnings claims.
+# Use a role and experience level rather than a name or handle unless the
+# person has given permission to be named.
+#
+# Each placement picks one entry at build time. The site rebuilds daily, so the
+# quote changes on the next build without any JavaScript.
+
+- quote: "I read the pricing guide twice before my first stream. It saved me from undercharging for a month."
+  by: "Starter guide reader"
+
+- quote: "The privacy checklist was the part I did not know I needed. I changed my username and my background the same day."
+  by: "Model, first year"
+
+- quote: "Clear, calm, and not trying to sell me anything. That is rarer than it should be."
+  by: "Reader, two years in"
+
+- quote: "I wish this had existed when I started. The chargeback section alone would have saved me a bad week."
+  by: "Model, three years in"
+
+- quote: "It treats the work like work. That sounds small until you read the advice that does not."
+  by: "Solo performer"
+
+- quote: "The 30-day plan gave me a schedule I could actually keep. I stopped guessing what to do next."
+  by: "New model"
+
+- quote: "No hype, no fake numbers. I trusted it enough to send it to a friend."
+  by: "Reader"
+
+- quote: "The safety guide is the one I keep coming back to. It is the only place that explains the limits of geo-blocking honestly."
+  by: "Model, two years in"
