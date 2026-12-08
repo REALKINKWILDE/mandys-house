@@ -3,6 +3,7 @@ layout: default
 title: "Page not found"
 permalink: /404.html
 sitemap: false
+noindex: true
 ---
 {%- assign starters = site.guides | where: 'level', 'starter' | sort: 'order' -%}
 <main id="main">
@@ -11,7 +12,7 @@ sitemap: false
       <header class="chapter__head">
         <div class="chapter__heading">
           <p class="chapter__kicker">Wrong room</p>
-          <h1 class="chapter__title">That page isn't here.</h1>
+          <h1 class="chapter__title">That page isn&rsquo;t here.</h1>
           <p class="chapter__lede">
             Either it moved, or the link was wrong. Both happen. Try one of these instead.
           </p>
