@@ -1,0 +1,46 @@
+{%- comment -%}
+  Photo gallery with a progressive-enhancement lightbox.
+
+  Every item is a plain link to the full-size photograph, so the gallery works
+  with JavaScript off: the visitor gets the image on its own page. With
+  JavaScript on, `main.js` upgrades the link into the shared <dialog> viewer and
+  keeps previous/next inside this gallery only.
+
+  Params:
+    items  – list of hashes: name (stem), alt, caption (optional)
+    class  – optional extra class for the list
+{%- endcomment -%}
+{%- assign items = include.items -%}
+{%- if items and items.size > 0 -%}
+  <ul class="gallery{% if include.class %} {{ include.class }}{% endif %}" role="list" data-gallery>
+    {%- for item in items -%}
+      {%- assign stem = item.name | split: '/' | last | remove: '.jpg' -%}
+      {%- assign full = '/assets/images/lifestyle/'
+        | append: stem
+        | append: '.jpg'
+        | relative_url
+      -%}
+      <li class="gallery__item">
+        <a class="gallery__link" href="{{ full }}" data-lightbox>
+          <span class="sr-only">Open larger image: </span>
+          {%-
+            include picture.html
+            name=stem
+            alt=item.alt
+            width=900
+            height=1125
+            class="gallery__img"
+          -%}
+          <span class="gallery__zoom" aria-hidden="true">
+            <svg class="icon icon--xs">
+              <use href="#i-search"></use>
+            </svg>
+          </span>
+        </a>
+        {%- if item.caption %}
+          <p class="gallery__caption">{{ item.caption }}</p>
+        {%- endif -%}
+      </li>
+    {%- endfor -%}
+  </ul>
+{%- endif -%}

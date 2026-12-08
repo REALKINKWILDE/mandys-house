@@ -1,0 +1,81 @@
+---
+layout: default
+title: "Content ideas"
+description: "A picture gallery of content ideas for a Stripchat room: themes, colour, light and the quiet streams that still hold a room."
+permalink: /resources/content-ideas/
+gallery:
+  - name: model-studio
+    alt: "A person seated on a chair between two potted plants."
+    caption: "One room, one story. Build the set around a single idea."
+  - name: model-pink
+    alt: "A person in a pink top against a soft background."
+    caption: "Colour block. Pick one shade and repeat it from head to toe."
+  - name: model-red
+    alt: "A person in a red top against a pale sky."
+    caption: "A bold colour for a short, focused stream."
+  - name: model-sparkle
+    alt: "A person in a sparkly outfit."
+    caption: "Sparkle night. Announce it a day ahead."
+  - name: accessories
+    alt: "A close view of rings, a bracelet and a folded cloth."
+    caption: "Detail shots. Rings, cloth and texture fill a quiet minute."
+  - name: heels
+    alt: "A pair of high-heeled shoes on a wooden floor."
+    caption: "A shoe-led theme, framed tight."
+  - name: heels-wide
+    alt: "A wide view of high-heeled shoes on a wooden floor."
+    caption: "The wide shot. Show the whole set before you crop in."
+  - name: coffee
+    alt: "A cup of coffee on a saucer beside an open book."
+    caption: "Morning chat. Low effort, high comfort."
+  - name: desk
+    alt: "A writing desk with a notebook, a lamp and a cup of coffee."
+    caption: "Desk stream. Talk, plan and answer questions."
+  - name: model-bw
+    alt: "A black and white portrait of a person in a dark jacket."
+    caption: "Black and white. A calmer mood for a slower night."
+---
+<main id="main" class="page">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/resources/' | relative_url }}">Resources</a></li>
+            <li aria-current="page">Content ideas</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Reference</p>
+        <h1 class="opener__title">Content ideas</h1>
+        <p class="opener__lede">
+          A visual starting point for a stream. Each photograph is a mood or a theme you can build
+          on. None of them needs new equipment.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap page__body">
+    <div class="page__inner page__inner--wide stack">
+      <p class="standfirst">
+        Use these as prompts, not rules. Pick one idea that fits the energy you have today. A calm
+        stream with a clear theme is easier to hold than a busy one with no story.
+      </p>
+
+      <p>
+        Select any photograph to open it larger. Use the arrow keys, or the Previous and Next
+        buttons, to move through the set.
+      </p>
+
+      {% include gallery.html items=page.gallery %}
+
+      <p class="callout">
+        <strong>Keep it yours.</strong> A theme is not a costume you have to buy. Use what is
+        already in the room, and stop if an idea does not feel safe or comfortable.
+      </p>
+    </div>
+  </div>
+
+  {%- include lightbox.html %}
+</main>

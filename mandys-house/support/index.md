@@ -25,7 +25,7 @@ on the site is behind a paywall in the meantime.</p>
       <span class="tip-card__name">{{ option.name }}</span>
       <span class="tip-card__blurb">{{ option.blurb }}</span>
       <span class="tip-card__go">
-        Leave a tip
+        Leave a tip<span class="sr-only"> to {{ option.name }}</span>
         <svg class="icon icon--xs" aria-hidden="true"><use href="#i-external"></use></svg>
       </span>
     </a>

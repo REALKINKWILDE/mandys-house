@@ -1,0 +1,65 @@
+{%- comment -%}
+  The shared image viewer.
+
+  Rendered once per page. It is inert until `main.js` opens it from a
+  `[data-lightbox]` link, so with JavaScript off it never appears and the links
+  behave as ordinary image links.
+{%- endcomment -%}
+<dialog id="lightbox" class="lightbox" aria-label="Image viewer" aria-describedby="lightbox-hint">
+  <div class="lightbox__bar">
+    <p class="lightbox__caption" data-lightbox-caption></p>
+    <div class="lightbox__tools" role="group" aria-label="Image zoom">
+      <button class="lightbox__tool" type="button" data-lightbox-zoom-out aria-label="Zoom out">
+        &minus;
+      </button>
+      <button
+        class="lightbox__tool lightbox__zoom"
+        type="button"
+        data-lightbox-zoom-reset
+        aria-label="100% zoom. Reset to fit."
+      >
+        100%
+      </button>
+      <button class="lightbox__tool" type="button" data-lightbox-zoom-in aria-label="Zoom in">
+        +
+      </button>
+    </div>
+    <button
+      class="lightbox__close"
+      type="button"
+      data-lightbox-close
+      aria-label="Close image viewer"
+    >
+      Close
+    </button>
+  </div>
+  <div class="lightbox__stage" data-lightbox-stage>
+    <img
+      class="lightbox__img"
+      data-lightbox-img
+      alt=""
+      width="1200"
+      height="1500"
+      decoding="async"
+    >
+  </div>
+  <div class="lightbox__nav">
+    <button type="button" data-lightbox-prev aria-label="Previous image">
+      <svg class="icon icon--xs" aria-hidden="true">
+        <use href="#i-arrow-left"></use>
+      </svg>
+      Previous
+    </button>
+    <button type="button" data-lightbox-next aria-label="Next image">
+      Next
+      <svg class="icon icon--xs" aria-hidden="true">
+        <use href="#i-arrow"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="sr-only" aria-live="polite" data-lightbox-zoom-status></p>
+  <p id="lightbox-hint" class="sr-only">
+    Use the zoom buttons, or the plus and minus keys, to zoom. When the image is zoomed, drag it or
+    use the arrow keys to move it. At normal size, the left and right arrows change image.
+  </p>
+</dialog>

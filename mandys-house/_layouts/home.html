@@ -162,6 +162,12 @@ body_class: "home"
                 <span class="ledger__blurb">{{ lvl.blurb }}</span>
               </span>
               <span class="ledger__meta">{{ items.size }} guides</span>
+              <span class="ledger__cta">
+                Browse level<span class="sr-only"> : {{ lvl.name }}</span>
+                <svg class="icon icon--xs" aria-hidden="true">
+                  <use href="#i-arrow"></use>
+                </svg>
+              </span>
               <span class="ledger__arrow" aria-hidden="true">
                 <svg class="icon" focusable="false">
                   <use href="#i-arrow"></use>
@@ -199,7 +205,7 @@ body_class: "home"
             </p>
             <div class="hero__actions">
               <a class="btn btn--accent" href="{{ lead.url | relative_url }}">
-                Read it now
+                Read the guide<span class="sr-only"> : {{ lead.title }}</span>
                 <svg class="icon icon--xs" aria-hidden="true">
                   <use href="#i-arrow"></use>
                 </svg>
@@ -275,6 +281,12 @@ body_class: "home"
               <span class="bento__meta">
                 {{ post.date | date: '%-d %b' }} · {{ post.reading_time }} min
               </span>
+              <span class="bento__cta">
+                Read<span class="sr-only"> the article</span>
+                <svg class="icon icon--xs" aria-hidden="true">
+                  <use href="#i-arrow"></use>
+                </svg>
+              </span>
             </a>
           </article>
         {%- endfor %}
@@ -291,7 +303,9 @@ body_class: "home"
               {{ roundup.article_count }} articles from the month, distilled into the handful that
               actually change how you work.
             </p>
-            <a class="btn btn--accent" href="{{ roundup.url | relative_url }}">Read the roundup</a>
+            <a class="btn btn--accent" href="{{ roundup.url | relative_url }}"
+              >Read the roundup<span class="sr-only"> : {{ roundup.theme }}</span></a
+            >
           </div>
           <ol class="feature__list">
             {%- for hl in roundup.highlights limit: 5 %}
@@ -373,6 +387,9 @@ body_class: "home"
               <span class="topic-tile__name">{{ c.name }}</span>
               <span class="topic-tile__count">
                 {{- c.count }} article{% if c.count != 1 %}s{% endif -%}
+                <svg class="icon icon--xs" aria-hidden="true">
+                  <use href="#i-arrow"></use>
+                </svg>
               </span>
             </a>
           </li>

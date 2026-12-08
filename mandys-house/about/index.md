@@ -73,7 +73,7 @@ contribute to it.
 ## Who writes it
 
 A small team of working Stripchat models — people I've helped over the years, who now help
-write and check what appears here. They are not named individually, for the same reason this
+write and check what appears here. The wider team stays anonymous, for the same reason this
 site exists: their safety comes before our marketing.
 
 Their work is the reason the guides are practical rather than theoretical. They are the ones
@@ -84,6 +84,13 @@ platform appears on this site, they are part of why you can trust it.
 Beyond the writing, the team answers questions directly where it can and points people
 towards the right support — including when the problem is a studio arrangement, a chargeback,
 a leak, or a person who will not take no for an answer.
+
+## Meet who runs Mandy's House
+
+The people who run Mandy's House are listed below. Each profile says what they do here, what
+they write about, and how to reach them.
+
+{% include people.html %}
 
 <p class="eyebrow">In the house</p>
 

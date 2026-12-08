@@ -44,12 +44,14 @@ layout: default
           data-search-input
         >
       </div>
-      <button class="btn btn--accent" type="submit">Search</button>
+      <button class="btn btn--accent" type="submit">
+        Search<span class="sr-only"> the site</span>
+      </button>
     </form>
 
     <div class="search__filters" role="group" aria-label="Filter by type" data-search-filters>
       <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">
-        Everything
+        All results
       </button>
       <button type="button" class="chip" data-filter="guide" aria-pressed="false">Guides</button>
       <button type="button" class="chip" data-filter="post" aria-pressed="false">Journal</button>
@@ -122,7 +124,7 @@ layout: default
       hidden
       data-search-more
     >
-      Show more
+      Show more results
     </button>
   </div>
 </main>

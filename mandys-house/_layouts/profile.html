@@ -1,0 +1,142 @@
+---
+layout: default
+---
+{%- assign person = site.data.people | where: 'key', page.person | first -%}
+{%- if person -%}
+  <main id="main" class="page">
+    <header class="opener{% unless person.portrait %} opener--solo{% endunless %}">
+      <div class="wrap opener__inner">
+        <div class="opener__copy">
+          <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+            <ol>
+              <li><a href="{{ '/' | relative_url }}">Home</a></li>
+              <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+              <li aria-current="page">{{ person.name }}</li>
+            </ol>
+          </nav>
+          <p class="opener__kicker">{{ person.kicker | default: person.role }}</p>
+          <h1 class="opener__title">{{ person.name }}</h1>
+          <p class="opener__lede">{{ person.summary }}</p>
+          {%- if person.pronouns or person.role %}
+            <p class="opener__meta">
+              <span>{{ person.role }}</span>
+              {%- if person.pronouns %}
+                <span aria-hidden="true">·</span>
+                <span>{{ person.pronouns }}</span>
+              {%- endif %}
+            </p>
+          {%- endif %}
+        </div>
+
+        {%- if person.portrait %}
+          <figure class="opener__photo">
+            {%-
+              include picture.html
+              name=person.portrait
+              alt=person.portrait_alt
+              width=1400
+              height=1750
+            %}
+            <figcaption>{{ person.name }}</figcaption>
+          </figure>
+        {%- endif %}
+      </div>
+    </header>
+
+    <div class="wrap page__inner page__inner--wide">
+      <div class="profile">
+        {%- if person.dummy %}
+          <p class="profile__notice" role="note">
+            <strong>Placeholder profile.</strong> This person is not real. The entry exists so the
+            layout can be reviewed with more than one voice. Replace it before the site is indexed.
+          </p>
+        {%- endif -%}
+
+        <div class="profile__intro">
+          <div class="profile__bio prose">{{ person.bio | markdownify }}</div>
+
+          {%- if person.facts and person.facts.size > 0 %}
+            <dl class="profile__facts">
+              {%- for fact in person.facts %}
+                <div>
+                  <dt>{{ fact.label }}</dt>
+                  <dd>{{ fact.value }}</dd>
+                </div>
+              {%- endfor %}
+            </dl>
+          {%- endif %}
+        </div>
+
+        {%- if person.lists and person.lists.size > 0 %}
+          <div class="profile__lists">
+            {%- for block in person.lists %}
+              <section class="profile__block" aria-labelledby="profile-list-{{ forloop.index }}">
+                <h2 id="profile-list-{{ forloop.index }}">{{ block.title }}</h2>
+                <ul>
+                  {%- for item in block.items %}
+                    <li>{{ item }}</li>
+                  {%- endfor %}
+                </ul>
+              </section>
+            {%- endfor %}
+          </div>
+        {%- endif %}
+
+        {%- if person.gallery and person.gallery.size > 0 %}
+          <section class="profile__block" aria-labelledby="profile-gallery">
+            <h2 id="profile-gallery">{{ person.gallery_title | default: 'Photographs' }}</h2>
+            <p class="profile__gallery-note">
+              Select any photograph to see it larger. Use the arrow keys or the buttons to move
+              between images.
+            </p>
+            {%- include gallery.html items=person.gallery %}
+          </section>
+        {%- endif %}
+
+        {%- if person.socials and person.socials.size > 0 %}
+          <section class="profile__contact" aria-labelledby="profile-contact">
+            <h2 id="profile-contact">Say hello</h2>
+            <p class="profile__contact-lede">
+              Questions, corrections and disagreements are welcome. The house reads every message.
+            </p>
+            <ul class="social" aria-label="Contact and social links">
+              {%- for s in person.socials %}
+                <li>
+                  <a
+                    class="social__link"
+                    href="{% if s.url contains '://' %}{{ s.url }}{% else %}{{ s.url | relative_url }}{% endif %}"
+                    {% if s.url contains '://' %}
+                      rel="me noopener" target="_blank"
+                    {% endif %}
+                  >
+                    <svg class="social__icon" aria-hidden="true" focusable="false">
+                      <use href="#i-{{ s.icon }}"></use>
+                    </svg>
+                    <span class="social__name">{{ s.name }}</span>
+                    {%- if s.note -%}
+                      <span class="sr-only"> — {{ s.note }}</span>
+                    {%- endif %}
+                    {%- if s.url contains '://' -%}
+                      <span class="sr-only">(opens in a new tab)</span>
+                    {%- endif %}
+                  </a>
+                </li>
+              {%- endfor %}
+            </ul>
+            <p class="profile__back">
+              <a href="{{ '/about/' | relative_url }}">Back to about Mandy's House</a>
+            </p>
+          </section>
+        {%- endif %}
+      </div>
+    </div>
+
+    {%- include lightbox.html %}
+  </main>
+{%- else -%}
+  <main id="main" class="page">
+    <div class="wrap page__inner">
+      <p>That profile could not be found.</p>
+    </div>
+  </main>
+{%- endif -%}

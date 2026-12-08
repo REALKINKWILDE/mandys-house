@@ -1,0 +1,40 @@
+{%- comment -%}
+  Card grid of the people who run the house. Reads _data/people.yml and links
+  each card to its profile page at /about/<key>/.
+{%- endcomment -%}
+{%- assign people = site.data.people -%}
+{%- if people and people.size > 0 -%}
+  <ul class="people" role="list">
+    {%- for p in people -%}
+      <li class="people__item">
+        <a class="people__card" href="{{ '/about/' | append: p.key | append: '/' | relative_url }}">
+          {%- if p.portrait %}
+            <span class="people__photo">
+              {%-
+                include picture.html
+                name=p.portrait
+                alt=p.portrait_alt
+                width=900
+                height=1125
+              -%}
+            </span>
+          {%- endif %}
+          <span class="people__body">
+            <span class="people__kicker">{{ p.kicker | default: p.role }}</span>
+            <span class="people__name">{{ p.name }}</span>
+            <span class="people__role">{{ p.role }}</span>
+            {%- if p.dummy %}
+              <span class="people__badge">Placeholder</span>
+            {%- endif %}
+            <span class="people__go">
+              Read the profile<span class="sr-only"> of {{ p.name }}</span>
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </span>
+        </a>
+      </li>
+    {%- endfor -%}
+  </ul>
+{%- endif -%}

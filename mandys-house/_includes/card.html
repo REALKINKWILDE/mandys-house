@@ -33,10 +33,13 @@
         {%- if p.day %}
           <span class="card__no" aria-hidden="true">No. {{ p.day }}</span>
         {%- endif %}
-        <span class="card__arrow" aria-hidden="true">
-          <svg class="icon icon--xs">
-            <use href="#i-arrow"></use>
-          </svg>
+        <span class="card__actions">
+          <span class="card__cta">Read<span class="sr-only"> the article</span></span>
+          <span class="card__arrow" aria-hidden="true">
+            <svg class="icon icon--xs">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
         </span>
       </span>
     </span>

@@ -9,7 +9,7 @@
         <svg class="icon icon--xs" aria-hidden="true">
           <use href="#i-arrow"></use>
         </svg>
-        Newer
+        Newer<span class="sr-only"> articles</span>
       </a>
     {%- else %}
       <span class="pager__step pager__step--prev is-disabled" aria-hidden="true"></span>
@@ -20,15 +20,19 @@
         {%- for trail in paginator.page_trail %}
           <li>
             {%- if trail.num == paginator.page %}
-              <span class="is-current" aria-current="page">{{ trail.num }}</span>
+              <span class="is-current" aria-current="page"
+                ><span class="sr-only">Page </span>{{ trail.num -}}
+              </span>
             {%- else %}
-              <a href="{{ trail.path | relative_url }}">{{ trail.num }}</a>
+              <a href="{{ trail.path | relative_url }}"
+                ><span class="sr-only">Page </span>{{ trail.num -}}
+              </a>
             {%- endif %}
           </li>
         {%- endfor %}
       {%- else %}
         <li>
-          <span class="is-current">{{ paginator.page }}</span>
+          <span class="is-current"><span class="sr-only">Page </span>{{ paginator.page }}</span>
         </li>
       {%- endif %}
     </ol>
@@ -39,7 +43,7 @@
         href="{{ paginator.next_page_path | relative_url }}"
         rel="next"
       >
-        Older
+        Older<span class="sr-only"> articles</span>
         <svg class="icon icon--xs" aria-hidden="true">
           <use href="#i-arrow"></use>
         </svg>

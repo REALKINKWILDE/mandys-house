@@ -57,6 +57,12 @@ permalink: /news/categories/
               {%- else %}
                 <p class="topic-card__latest muted">Starts {{ c.starts | date: '%-d %B %Y' }}</p>
               {%- endif %}
+              <span class="topic-card__cta">
+                Browse topic<span class="sr-only"> : {{ c.name }}</span>
+                <svg class="icon icon--xs" aria-hidden="true">
+                  <use href="#i-arrow"></use>
+                </svg>
+              </span>
             </a>
           </article>
         </li>

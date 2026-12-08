@@ -149,7 +149,7 @@
                     <li><a href="{{ '/roundups/' | relative_url }}">Monthly roundups</a></li>
                     <li><a href="{{ '/news/archive/' | relative_url }}">Full archive</a></li>
                     <li><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
-                    <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
+                    <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
                   </ul>
                 </div>
               </div>
@@ -187,6 +187,11 @@
                     </li>
                     <li>
                       <a href="{{ '/resources/faq/' | relative_url }}">Questions new models ask</a>
+                    </li>
+                    <li>
+                      <a href="{{ '/resources/content-ideas/' | relative_url }}"
+                        >Content ideas gallery</a
+                      >
                     </li>
                   </ul>
                 </div>
@@ -236,7 +241,7 @@
     </nav>
 
     <div class="header-tools">
-      <a class="icon-btn" href="{{ '/search/' | relative_url }}" aria-label="Search">
+      <a class="icon-btn" href="{{ '/search/' | relative_url }}" aria-label="Search the site">
         <svg class="icon" aria-hidden="true">
           <use href="#i-search"></use>
         </svg>
@@ -246,7 +251,7 @@
         class="icon-btn theme-toggle"
         type="button"
         data-theme-toggle
-        aria-label="Switch colour scheme"
+        aria-label="Switch between light and dark themes"
       >
         <svg class="icon theme-toggle__sun" aria-hidden="true">
           <use href="#i-sun"></use>
@@ -260,7 +265,7 @@
         <svg class="icon icon--xs" aria-hidden="true">
           <use href="#i-heart"></use>
         </svg>
-        Support
+        Support<span class="sr-only"> the site</span>
       </a>
 
       <details class="drawer" data-drawer>
@@ -390,7 +395,10 @@
                   <a href="{{ '/resources/first-week/' | relative_url }}">First-week checklist</a>
                 </li>
                 <li><a href="{{ '/resources/faq/' | relative_url }}">FAQ</a></li>
-                <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
+                <li>
+                  <a href="{{ '/resources/content-ideas/' | relative_url }}">Content ideas</a>
+                </li>
+                <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
               </ul>
             </div>
 

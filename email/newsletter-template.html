@@ -3,10 +3,11 @@
 
   This file is not part of the Jekyll site. Keep it outside `mandys-house/`.
 
-  Design: 600px, single column, table-based, all styles inline. No images and no
-  web fonts, so it reads with remote images blocked and loads nothing from a
-  third party. The button is a VML roundrect in Outlook and a normal link
-  everywhere else.
+  Design: 600px, single column, table-based, all styles inline. No web fonts.
+  The only image is the optional hero banner below. It points at the site's own
+  assets, and its alt text carries the message when a client blocks remote
+  images. The button is a VML roundrect in Outlook and a normal link everywhere
+  else.
 
   Placeholders to replace with your provider's merge tags:
     {{ preview_text }}    hidden inbox preview line
@@ -19,13 +20,17 @@
     {{ story1_title }} {{ story1_desc }} {{ story1_url }}   (and 2, 3)
     {{ quote }}           pull quote
     {{ secondary_url }} {{ secondary_label }}
-    {{ browser_url }}     view in browser
+    {{ browser_url }}     view this email in your browser
     {{ preferences_url }} {{ unsubscribe_url }}
     {{ postal_address }}  required by CAN-SPAM
     {{ year }}
 
   Test in Gmail, Apple Mail, Outlook 2016/2019 desktop and Outlook.com before
   the first send. See newsletters.md for the provider mapping table.
+
+  The hero banner is a worked example, not a merge tag. Replace its src, alt and
+  href with your own before sending. The src must be an absolute URL, because an
+  email has no page to resolve a relative path against.
 -->
 <!doctype html>
 <html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
@@ -115,6 +120,12 @@
         }
 
         .issue {
+          display: none !important;
+        }
+
+        /* The utility note is too long for a narrow screen; the footer still
+           carries the same promise. The action stays visible. */
+        .bar-note {
           display: none !important;
         }
       }
@@ -216,6 +227,52 @@
               </td>
             </tr>
 
+            <!-- Secondary action bar: a thin utility strip above the header -->
+            <tr>
+              <td
+                class="px soft line"
+                style="
+                  padding: 8px 36px;
+                  background-color: #fbe7ec;
+                  border-bottom: 1px solid #e6dbcd;
+                "
+              >
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td
+                      class="bar-note ink-2"
+                      style="
+                        font-family: Arial, Helvetica, sans-serif;
+                        font-size: 11px;
+                        line-height: 16px;
+                        letter-spacing: 1px;
+                        text-transform: uppercase;
+                        color: #4b403a;
+                      "
+                    >
+                      Free to read &middot; No ads &middot; No tracking
+                    </td>
+                    <td
+                      align="right"
+                      style="
+                        font-family: Arial, Helvetica, sans-serif;
+                        font-size: 11px;
+                        line-height: 16px;
+                        white-space: nowrap;
+                      "
+                    >
+                      <a
+                        href="{{ browser_url }}"
+                        class="accent-text"
+                        style="color: #8b1937; text-decoration: underline"
+                        >View this email in your browser</a
+                      >
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
             <!-- Header -->
             <tr>
               <td
@@ -251,6 +308,45 @@
                     </td>
                   </tr>
                 </table>
+              </td>
+            </tr>
+
+            <!--
+              Hero banner — example.
+
+              Replace the src, alt and href below. Keep the image at 600px wide
+              (or a clean multiple of it) and leave the background colour on
+              the img: when a client blocks remote images, the alt text sits on
+              that colour instead of on an empty gap.
+
+              Write the alt as a sentence, not a filename. It is the only copy
+              some readers will see for this block.
+            -->
+            <tr>
+              <td style="padding: 0; font-size: 0; line-height: 0">
+                <a
+                  href="https://realkinkwilde.github.io/mandys-house/"
+                  style="display: block; text-decoration: none"
+                >
+                  <img
+                    src="https://realkinkwilde.github.io/mandys-house/assets/images/lifestyle/heels-wide.jpg"
+                    alt="High-heeled shoes on a wooden floor, photographed from above."
+                    width="600"
+                    height="337"
+                    border="0"
+                    style="
+                      display: block;
+                      width: 100%;
+                      max-width: 600px;
+                      height: auto;
+                      border: 0;
+                      outline: none;
+                      text-decoration: none;
+                      -ms-interpolation-mode: bicubic;
+                      background-color: #f2ebe1;
+                    "
+                  >
+                </a>
               </td>
             </tr>
 
@@ -730,7 +826,7 @@
                     href="{{ browser_url }}"
                     class="accent-text"
                     style="color: #8b1937; text-decoration: underline"
-                    >View in browser</a
+                    >View this email in your browser</a
                   >
                 </p>
                 <p

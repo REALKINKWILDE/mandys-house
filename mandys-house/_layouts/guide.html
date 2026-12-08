@@ -114,7 +114,7 @@ layout: default
             class="guide-pager__link guide-pager__link--prev"
             href="{{ prevg.url | relative_url }}"
           >
-            <span class="guide-pager__label">← Previous</span>
+            <span class="guide-pager__label">← Previous guide</span>
             <span class="guide-pager__title">{{ prevg.title }}</span>
           </a>
         {%- else -%}
@@ -126,7 +126,7 @@ layout: default
             class="guide-pager__link guide-pager__link--next"
             href="{{ nextg.url | relative_url }}"
           >
-            <span class="guide-pager__label">Next →</span>
+            <span class="guide-pager__label">Next guide →</span>
             <span class="guide-pager__title">{{ nextg.title }}</span>
           </a>
         {%- else %}

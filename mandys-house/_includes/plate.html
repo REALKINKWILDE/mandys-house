@@ -54,6 +54,15 @@
           {{ p.date | date: '%-d %b %Y' }}
         {%- endif -%}
       </span>
+      <span class="plate__cta">
+        Read
+        <span class="sr-only">
+          {%- if p.category == 'Roundup' %} the roundup{% else %} the guide{% endif -%}
+        </span>
+        <svg class="icon icon--xs" aria-hidden="true">
+          <use href="#i-arrow"></use>
+        </svg>
+      </span>
     </span>
   </a>
 </li>

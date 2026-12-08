@@ -1,0 +1,217 @@
+# People who run Mandy's House.
+#
+# The first entry is Stephen, the founder. The other two are clearly marked
+# placeholders: they exist so the profile layout and the people grid can be
+# reviewed before real team members are added. Replace them, or delete them,
+# before the site is indexed.
+#
+# Each gallery item reuses the lifestyle photography in
+# assets/images/lifestyle. Swap the stems for real portraits when they exist.
+# Keep alt text specific: it is the only description a screen reader gets.
+
+- key: stephen
+  name: "Stephen “KINK” Wilde"
+  role: "Founder and editor"
+  kicker: "KINKWILDE"
+  pronouns: "he/him"
+  dummy: false
+  portrait: desk
+  portrait_alt: "A writing desk with a notebook, a lamp and a cup of coffee."
+  summary: >-
+    I started Mandy's House after two years camming on Chaturbate. I write the
+    guides, check the platform details, and answer the messages that come in.
+  facts:
+    - label: "Founded"
+      value: "2025"
+    - label: "Camming"
+      value: "Two years on Chaturbate"
+    - label: "Based"
+      value: "United Kingdom"
+    - label: "Writes about"
+      value: "Privacy, pricing and platform rules"
+  lists:
+    - title: "What I write about"
+      items:
+        - "Privacy: what a room shows, and how to keep your life out of it."
+        - "Money: token values, payout timing and the quiet cost of chargebacks."
+        - "Safety: boundaries, moderation tools and what to do when a viewer will not stop."
+        - "Platform rules: what Stripchat allows, what it does not, and where the line moves."
+    - title: "How I work"
+      items:
+        - "Primary sources first. Stripchat's own documentation is the starting point."
+        - "Then working models. They tell me when the dashboard, the fees or the mood has changed."
+        - "Then a sceptical pass. If a claim cannot be traced, it is framed as opinion or cut."
+        - "Then a real test. Anything about setup or pricing is tried before it is written up."
+  bio: |
+    I cammed for two years on Chaturbate. Most of what I know about this work
+    came from doing it, and from getting it wrong in ways that cost me money,
+    sleep or privacy.
+
+    I started Mandy's House because the advice I found was either vague or
+    written by someone selling a course. It rarely named the platform. It rarely
+    admitted that a bad month is normal. So I built the resource I wanted: plain
+    language, one platform, and no invented earnings.
+
+    Today I write most of the guides. I check the platform details against
+    Stripchat's own pages. When something changes, I correct it in public rather
+    than delete it. I also answer the messages that arrive through the contact
+    page, including the hard ones about leaks, studios and chargebacks.
+
+    I am not a lawyer, an accountant or a doctor. The guides say what to ask a
+    professional, not what the answer will be.
+  gallery_title: "In the house"
+  gallery:
+    - name: coffee
+      alt: "A cup of coffee on a saucer beside an open book."
+      caption: "Reading before writing."
+    - name: accessories
+      alt: "A close view of rings, a bracelet and a folded cloth."
+      caption: "The details that stay in frame."
+    - name: heels
+      alt: "A pair of high-heeled shoes on a wooden floor."
+      caption: "A detail from the house."
+  socials:
+    - name: "Telegram"
+      icon: telegram
+      url: "https://t.me/"
+      note: "Channel and questions"
+    - name: "Stripchat"
+      icon: stripchat
+      url: "https://stripchat.com/"
+      note: "Where to find the house"
+    - name: "Contact the house"
+      icon: mail
+      url: "/contact/"
+      note: "Corrections and questions"
+
+- key: alex
+  name: "Alex Rivera"
+  role: "Guide writer"
+  kicker: "Mandy's House team"
+  pronouns: "they/them"
+  dummy: true
+  portrait: model-pink
+  portrait_alt: "Placeholder portrait of a person in a pink top against a soft background."
+  summary: >-
+    Placeholder profile. Alex stands in for a working model who writes and
+    checks guides for the house.
+  facts:
+    - label: "Role"
+      value: "Guide writer"
+    - label: "Experience"
+      value: "Three years on Stripchat"
+    - label: "Covers"
+      value: "Chat, tips and room setup"
+    - label: "Status"
+      value: "Placeholder — replace before launch"
+  lists:
+    - title: "What Alex covers"
+      items:
+        - "Room setup: lighting, camera angles and a background that gives nothing away."
+        - "Chat: opening lines, boundaries and how to end a conversation cleanly."
+        - "Tips: what a tip actually buys, and when to say no."
+        - "Energy: shifts, breaks and the cost of streaming when you are tired."
+    - title: "How Alex checks a guide"
+      items:
+        - "Read the platform's current rules before writing a single line."
+        - "Test the advice in a real room, not in theory."
+        - "Ask a second model to read it for gaps."
+        - "Date the claim, so a future reader knows how old it is."
+  bio: |
+    This is a placeholder profile. Alex is not a real person.
+
+    The entry exists so the profile layout can be reviewed with more than one
+    person in the grid. It shows how a profile reads when the subject is a
+    working model rather than the founder.
+
+    Replace this text with a real, consented biography before the site is
+    indexed. Keep it short. Say what the person does here, not how impressive
+    they are.
+
+    The same rule applies to the lists, the facts and the photographs.
+  gallery_title: "A day in the room"
+  gallery:
+    - name: model-pink
+      alt: "Placeholder portrait of a person in a pink top."
+      caption: "Portrait placeholder."
+    - name: accessories
+      alt: "A close view of rings, a bracelet and a folded cloth."
+      caption: "Details that stay out of frame."
+    - name: model-sparkle
+      alt: "Placeholder portrait of a person in a sparkly outfit."
+      caption: "Placeholder photograph."
+  socials:
+    - name: "Telegram"
+      icon: telegram
+      url: "https://t.me/"
+      note: "Placeholder link"
+    - name: "Stripchat"
+      icon: stripchat
+      url: "https://stripchat.com/"
+      note: "Placeholder link"
+
+- key: sam
+  name: "Sam Okafor"
+  role: "Safety editor"
+  kicker: "Mandy's House team"
+  pronouns: "she/her"
+  dummy: true
+  portrait: model-red
+  portrait_alt: "Placeholder portrait of a person in a red top against a pale sky."
+  summary: >-
+    Placeholder profile. Sam stands in for a team member who checks the safety
+    advice before it is published.
+  facts:
+    - label: "Role"
+      value: "Safety editor"
+    - label: "Experience"
+      value: "Two years on Stripchat"
+    - label: "Covers"
+      value: "Privacy, blocking and reporting"
+    - label: "Status"
+      value: "Placeholder — replace before launch"
+  lists:
+    - title: "What Sam checks"
+      items:
+        - "Privacy: account separation, geo-blocking and what a screenshot can expose."
+        - "Harassment: how to block, report and keep a record."
+        - "Leaks: what to do in the first hour, and what not to do."
+        - "Support: which route reaches a human, and which one does not."
+    - title: "What Sam will not do"
+      items:
+        - "Promise that a block is permanent."
+        - "Say a platform rule will never change."
+        - "Blame a model for a viewer's behaviour."
+        - "Publish a screenshot that identifies anyone."
+  bio: |
+    This is a placeholder profile. Sam is not a real person.
+
+    The entry shows how a safety-focused profile looks next to the founder's.
+    It gives the layout a second voice and a different set of lists.
+
+    Replace this text with a real, consented biography before the site is
+    indexed. The safety editor role is a real one, and it should be held by
+    someone who has done the work.
+
+    Keep the tone calm. The guides are read by people who may be having a bad
+    week.
+  gallery_title: "Safety in practice"
+  gallery:
+    - name: model-red
+      alt: "Placeholder portrait of a person in a red top."
+      caption: "Portrait placeholder."
+    - name: model-studio
+      alt: "A person seated on a chair between two potted plants."
+      caption: "A room that gives little away."
+    - name: heels-wide
+      alt: "A wide view of high-heeled shoes on a wooden floor."
+      caption: "Placeholder photograph."
+  socials:
+    - name: "Telegram"
+      icon: telegram
+      url: "https://t.me/"
+      note: "Placeholder link"
+    - name: "Stripchat"
+      icon: stripchat
+      url: "https://stripchat.com/"
+      note: "Placeholder link"

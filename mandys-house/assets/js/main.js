@@ -302,7 +302,7 @@
       if (more) {
         var remaining = total - displayed;
         more.hidden = remaining <= 0;
-        more.textContent = "Show " + Math.min(PAGE, remaining) + " more";
+        more.textContent = "Show " + Math.min(PAGE, remaining) + " more results";
       }
     };
 
@@ -430,7 +430,396 @@
     });
   });
 
-  /* ── 10. Service worker: offline reading + update prompt ──
+  /* ── 10. Photo lightbox ──────────────────────────────────
+     Progressive enhancement for gallery links. Without this file the links
+     open the full-size image; with it they open the shared <dialog>. Each
+     gallery is independent, so previous and next never leave the set. */
+  var lightbox = doc.getElementById("lightbox");
+  var lbImg = lightbox ? lightbox.querySelector("[data-lightbox-img]") : null;
+  var lbStage = lightbox ? lightbox.querySelector("[data-lightbox-stage]") : null;
+
+  if (lightbox && lbImg && lbStage && typeof lightbox.showModal === "function") {
+    var lbCaption = lightbox.querySelector("[data-lightbox-caption]");
+    var lbPrev = lightbox.querySelector("[data-lightbox-prev]");
+    var lbNext = lightbox.querySelector("[data-lightbox-next]");
+    var lbStatus = lightbox.querySelector("[data-lightbox-zoom-status]");
+    var lbZoomOut = lightbox.querySelector("[data-lightbox-zoom-out]");
+    var lbZoomIn = lightbox.querySelector("[data-lightbox-zoom-in]");
+    var lbZoomReset = lightbox.querySelector("[data-lightbox-zoom-reset]");
+    var ZOOM_STEPS = [1, 1.5, 2, 3, 4];
+    var ZOOM_MAX = 4;
+    var current = [];
+    var lastTrigger = null;
+    var zoom = 1;
+    var panX = 0;
+    var panY = 0;
+    var pointers = {};
+    var drag = null;
+    var pinch = null;
+    var suppressClick = false;
+
+    function clamp(value, min, max) {
+      return Math.max(min, Math.min(max, value));
+    }
+
+    function pointerList() {
+      var list = [];
+      Object.keys(pointers).forEach(function (id) {
+        list.push(pointers[id]);
+      });
+      return list;
+    }
+
+    function pointerCount() {
+      return Object.keys(pointers).length;
+    }
+
+    function firstPointerId() {
+      var ids = Object.keys(pointers);
+      return ids.length ? Number(ids[0]) : null;
+    }
+
+    function pointDistance(a, b) {
+      var dx = a.x - b.x;
+      var dy = a.y - b.y;
+      return Math.sqrt(dx * dx + dy * dy);
+    }
+
+    function pointMid(a, b) {
+      return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+    }
+
+    function stageRect() {
+      return lbStage.getBoundingClientRect();
+    }
+
+    /* The image's layout size at 100%. A CSS transform does not change
+       offsetWidth, so this stays the base for every zoom level. */
+    function baseSize() {
+      var w = lbImg.offsetWidth;
+      var h = lbImg.offsetHeight;
+      if (w && h) return { w: w, h: h };
+      var rect = lbImg.getBoundingClientRect();
+      if (rect.width && zoom) return { w: rect.width / zoom, h: rect.height / zoom };
+      var nw = lbImg.naturalWidth;
+      var nh = lbImg.naturalHeight;
+      var stage = stageRect();
+      if (nw && nh && stage.width && stage.height) {
+        var fit = Math.min(stage.width / nw, stage.height / nh);
+        return { w: nw * fit, h: nh * fit };
+      }
+      return { w: 0, h: 0 };
+    }
+
+    function updateZoomControls(announce) {
+      var percent = Math.round(zoom * 100);
+      if (lbZoomOut) lbZoomOut.disabled = zoom <= 1;
+      if (lbZoomIn) lbZoomIn.disabled = zoom >= ZOOM_MAX;
+      if (lbZoomReset) {
+        lbZoomReset.textContent = percent + "%";
+        lbZoomReset.setAttribute("aria-label", percent + "% zoom. Reset to fit.");
+      }
+      if (announce && lbStatus) {
+        lbStatus.textContent =
+          percent === 100
+            ? "Zoom reset to 100 percent."
+            : "Zoom " + percent + " percent. Drag or use the arrow keys to move the image.";
+      }
+    }
+
+    function applyTransform(nextZoom, nextX, nextY, announce) {
+      zoom = clamp(nextZoom, 1, ZOOM_MAX);
+      if (zoom <= 1.001) {
+        zoom = 1;
+        panX = 0;
+        panY = 0;
+      } else {
+        var rect = stageRect();
+        var size = baseSize();
+        var limitX = Math.max(0, (size.w * zoom - rect.width) / 2);
+        var limitY = Math.max(0, (size.h * zoom - rect.height) / 2);
+        panX = clamp(nextX, -limitX, limitX);
+        panY = clamp(nextY, -limitY, limitY);
+      }
+      lbImg.style.transform =
+        zoom === 1 ? "" : "translate3d(" + panX + "px, " + panY + "px, 0) scale(" + zoom + ")";
+      lbStage.classList.toggle("is-zoomed", zoom > 1);
+      if (zoom === 1) lbStage.classList.remove("is-dragging");
+      updateZoomControls(announce);
+    }
+
+    function resetZoom(announce) {
+      applyTransform(1, 0, 0, announce);
+    }
+
+    function zoomAt(target, clientX, clientY) {
+      var rect = stageRect();
+      var next = clamp(target, 1, ZOOM_MAX);
+      var fx = typeof clientX === "number" ? clientX - rect.left : rect.width / 2;
+      var fy = typeof clientY === "number" ? clientY - rect.top : rect.height / 2;
+      var px = (fx - rect.width / 2 - panX) / zoom;
+      var py = (fy - rect.height / 2 - panY) / zoom;
+      applyTransform(next, fx - rect.width / 2 - px * next, fy - rect.height / 2 - py * next, true);
+    }
+
+    function stepZoom(direction) {
+      var target = zoom;
+      var i;
+      if (direction > 0) {
+        for (i = 0; i < ZOOM_STEPS.length; i += 1) {
+          if (ZOOM_STEPS[i] > zoom + 0.01) {
+            target = ZOOM_STEPS[i];
+            break;
+          }
+        }
+      } else {
+        for (i = ZOOM_STEPS.length - 1; i >= 0; i -= 1) {
+          if (ZOOM_STEPS[i] < zoom - 0.01) {
+            target = ZOOM_STEPS[i];
+            break;
+          }
+        }
+      }
+      if (target !== zoom) zoomAt(target);
+    }
+
+    function show(index) {
+      if (!current.length) return;
+      index = clamp(index, 0, current.length - 1);
+      var trigger = current[index];
+      var thumb = trigger.querySelector("img");
+      var item = trigger.closest("li");
+      var caption = item ? item.querySelector(".gallery__caption") : null;
+      var figure = trigger.closest("figure");
+      var figcaption = figure ? figure.querySelector("figcaption") : null;
+      var text = caption ? caption.textContent.replace(/\s+/g, " ").trim() : "";
+
+      if (thumb) {
+        lbImg.src = thumb.getAttribute("src") || trigger.getAttribute("href") || "";
+        lbImg.alt = thumb.getAttribute("alt") || "";
+        var width = thumb.getAttribute("width");
+        var height = thumb.getAttribute("height");
+        if (width && height) {
+          lbImg.setAttribute("width", width);
+          lbImg.setAttribute("height", height);
+        }
+      } else {
+        lbImg.src = trigger.getAttribute("href") || "";
+        lbImg.alt = "";
+      }
+
+      if (!text && figcaption) text = figcaption.textContent.replace(/\s+/g, " ").trim();
+      if (!text && thumb) text = thumb.alt;
+      if (lbCaption) lbCaption.textContent = text;
+
+      lightbox.dataset.index = String(index);
+      if (lbPrev) lbPrev.disabled = index === 0;
+      if (lbNext) lbNext.disabled = index === current.length - 1;
+      resetZoom(false);
+    }
+
+    function open(trigger) {
+      var gallery = trigger.closest("[data-gallery]");
+      var list = gallery
+        ? gallery.querySelectorAll("[data-lightbox]")
+        : doc.querySelectorAll("[data-lightbox]");
+      current = Array.prototype.slice.call(list);
+      lastTrigger = trigger;
+      show(current.indexOf(trigger));
+      lightbox.showModal();
+      var close = lightbox.querySelector("[data-lightbox-close]");
+      if (close) close.focus();
+    }
+
+    doc.addEventListener(
+      "click",
+      function (event) {
+        var target = event.target;
+        if (!target || !target.closest) return;
+
+        var trigger = target.closest("[data-lightbox]");
+        if (trigger) {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          open(trigger);
+          return;
+        }
+
+        if (!lightbox.open) return;
+        if (suppressClick) {
+          suppressClick = false;
+          if (target === lightbox || target === lbStage) return;
+        }
+
+        if (target.closest("[data-lightbox-zoom-in]")) stepZoom(1);
+        else if (target.closest("[data-lightbox-zoom-out]")) stepZoom(-1);
+        else if (target.closest("[data-lightbox-zoom-reset]")) resetZoom(true);
+        else if (target.closest("[data-lightbox-close]")) lightbox.close();
+        else if (target.closest("[data-lightbox-prev]")) {
+          show(Number(lightbox.dataset.index || 0) - 1);
+        } else if (target.closest("[data-lightbox-next]")) {
+          show(Number(lightbox.dataset.index || 0) + 1);
+        } else if ((target === lightbox || target === lbStage) && zoom === 1) {
+          lightbox.close();
+        }
+      },
+      true
+    );
+
+    doc.addEventListener("keydown", function (event) {
+      if (!lightbox.open) return;
+      if (event.altKey || event.ctrlKey || event.metaKey) return;
+      var key = event.key;
+
+      if (key === "+" || key === "=") {
+        event.preventDefault();
+        stepZoom(1);
+        return;
+      }
+      if (key === "-" || key === "_") {
+        event.preventDefault();
+        stepZoom(-1);
+        return;
+      }
+      if (key === "0") {
+        event.preventDefault();
+        resetZoom(true);
+        return;
+      }
+
+      if (key === "ArrowRight" || key === "ArrowLeft" || key === "ArrowUp" || key === "ArrowDown") {
+        event.preventDefault();
+        if (zoom > 1) {
+          var step = event.shiftKey ? 120 : 40;
+          var dx = key === "ArrowRight" ? step : key === "ArrowLeft" ? -step : 0;
+          var dy = key === "ArrowDown" ? step : key === "ArrowUp" ? -step : 0;
+          applyTransform(zoom, panX + dx, panY + dy, false);
+        } else if (key === "ArrowRight" || key === "ArrowLeft") {
+          show(Number(lightbox.dataset.index || 0) + (key === "ArrowRight" ? 1 : -1));
+        }
+      }
+    });
+
+    lbStage.addEventListener(
+      "pointerdown",
+      function (event) {
+        if (event.target.closest && event.target.closest("button, a")) return;
+        pointers[event.pointerId] = { x: event.clientX, y: event.clientY };
+        try {
+          lbStage.setPointerCapture(event.pointerId);
+        } catch (e) {}
+        suppressClick = false;
+
+        if (pointerCount() === 1) {
+          drag = {
+            id: event.pointerId,
+            x: event.clientX,
+            y: event.clientY,
+            panX: panX,
+            panY: panY,
+          };
+          pinch = null;
+        } else if (pointerCount() === 2) {
+          var points = pointerList();
+          pinch = {
+            distance: pointDistance(points[0], points[1]),
+            mid: pointMid(points[0], points[1]),
+            scale: zoom,
+            panX: panX,
+            panY: panY,
+          };
+          drag = null;
+          suppressClick = true;
+        }
+      },
+      { passive: true }
+    );
+
+    lbStage.addEventListener(
+      "pointermove",
+      function (event) {
+        if (!Object.prototype.hasOwnProperty.call(pointers, event.pointerId)) return;
+        pointers[event.pointerId] = { x: event.clientX, y: event.clientY };
+
+        if (pinch && pointerCount() >= 2) {
+          var list = pointerList();
+          var distance = pointDistance(list[0], list[1]);
+          var mid = pointMid(list[0], list[1]);
+          if (pinch.distance > 0) {
+            var target = clamp(pinch.scale * (distance / pinch.distance), 1, ZOOM_MAX);
+            var rect = stageRect();
+            var px = (pinch.mid.x - rect.left - rect.width / 2 - pinch.panX) / pinch.scale;
+            var py = (pinch.mid.y - rect.top - rect.height / 2 - pinch.panY) / pinch.scale;
+            applyTransform(
+              target,
+              mid.x - rect.left - rect.width / 2 - px * target,
+              mid.y - rect.top - rect.height / 2 - py * target,
+              false
+            );
+            event.preventDefault();
+          }
+          return;
+        }
+
+        if (drag && drag.id === event.pointerId) {
+          var dx = event.clientX - drag.x;
+          var dy = event.clientY - drag.y;
+          if (Math.abs(dx) > 3 || Math.abs(dy) > 3) {
+            suppressClick = true;
+            lbStage.classList.add("is-dragging");
+          }
+          if (zoom > 1) {
+            applyTransform(zoom, drag.panX + dx, drag.panY + dy, false);
+            event.preventDefault();
+          }
+        }
+      },
+      { passive: false }
+    );
+
+    function endPointer(event) {
+      if (!Object.prototype.hasOwnProperty.call(pointers, event.pointerId)) return;
+      delete pointers[event.pointerId];
+      lbStage.classList.remove("is-dragging");
+      if (pinch && pointerCount() < 2) pinch = null;
+      if (drag && drag.id === event.pointerId) drag = null;
+      if (pointerCount() === 1 && zoom > 1) {
+        var points = pointerList();
+        drag = {
+          id: firstPointerId(),
+          x: points[0].x,
+          y: points[0].y,
+          panX: panX,
+          panY: panY,
+        };
+      }
+    }
+
+    lbStage.addEventListener("pointerup", endPointer);
+    lbStage.addEventListener("pointercancel", endPointer);
+
+    lbImg.addEventListener("dblclick", function (event) {
+      event.preventDefault();
+      if (zoom > 1) resetZoom(true);
+      else zoomAt(2, event.clientX, event.clientY);
+    });
+
+    lbImg.addEventListener("load", function () {
+      if (lightbox.open) applyTransform(zoom, panX, panY, false);
+    });
+
+    window.addEventListener("resize", function () {
+      if (lightbox.open && zoom > 1) applyTransform(zoom, panX, panY, false);
+    });
+
+    lightbox.addEventListener("close", function () {
+      resetZoom(false);
+      if (lastTrigger && lastTrigger.focus) lastTrigger.focus();
+      lastTrigger = null;
+    });
+  }
+
+  /* ── 11. Service worker: offline reading + update prompt ──
      The worker URL carries the build version, so a new deploy is a new script
      URL and the browser installs it. The new worker waits instead of taking
      over mid-read; we offer a Refresh button when it is ready. */
@@ -457,12 +846,12 @@
     var refresh = doc.createElement("button");
     refresh.type = "button";
     refresh.className = "btn btn--accent btn--sm";
-    refresh.textContent = "Refresh";
+    refresh.textContent = "Refresh now";
 
     var later = doc.createElement("button");
     later.type = "button";
     later.className = "btn btn--ghost btn--sm";
-    later.textContent = "Later";
+    later.textContent = "Not now";
 
     function dismiss() {
       bar.remove();

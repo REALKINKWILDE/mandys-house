@@ -75,6 +75,14 @@ layout: default
               <span aria-hidden="true">·</span>
               <span>{{ lead.reading_time }} min read</span>
             </p>
+            <p class="lead-story__cta">
+              <a class="btn btn--accent" href="{{ lead.url | relative_url }}">
+                Read the article<span class="sr-only"> : {{ lead.title }}</span>
+                <svg class="icon icon--xs" aria-hidden="true">
+                  <use href="#i-arrow"></use>
+                </svg>
+              </a>
+            </p>
           </div>
           <figure class="lead-story__art" aria-hidden="true">
             {%-
