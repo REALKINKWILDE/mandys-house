@@ -3131,6 +3131,23 @@
     min-height: 1.4em;
   }
 
+  /* Without JavaScript the form and filters cannot filter anything,
+     so they are hidden and the <noscript> note takes their place. */
+  .no-js .search__form,
+  .no-js .search__filters {
+    display: none;
+  }
+
+  .search__note {
+    max-width: 46rem;
+    margin-bottom: var(--space-m);
+    padding: var(--space-s) var(--space-m);
+    border: var(--border-w) solid var(--line-strong);
+    background: var(--surface-2);
+    color: var(--ink-2);
+    font-size: var(--step--1);
+  }
+
   .search__list {
     list-style: none;
     padding: 0;
