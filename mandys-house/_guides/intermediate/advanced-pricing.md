@@ -74,9 +74,9 @@ one. Ratings are a listed StripScore factor and a visible trust signal.
 
 ## Fan Club tier pricing
 
-- Three tiers, with the **middle** designed as the best value.
+- Three tiers — Soldier, Lord, and Prince — with the **middle** designed as the best value.
 - Define **concrete perks** per tier — attention, content, early access — that you can
-  deliver every month.
+  deliver every month. The platform already adds a badge and private messaging.
 
 - Price for **retention**: a slightly lower price that renews beats a high price that
   churns.
@@ -119,6 +119,7 @@ happened.
 
 ## Sources
 
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 8 December 2026).
 - Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).

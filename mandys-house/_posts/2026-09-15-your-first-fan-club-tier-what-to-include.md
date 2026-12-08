@@ -24,9 +24,11 @@ Start simple and deliverable.
 
 ## Design one tier first
 
-Stripchat's Fan Club supports tiers you define (currently up to three — check the current
-Help Centre for your account). A beginner should launch **one** done well rather than three
-done badly.
+Stripchat's Fan Club has three tiers: **Soldier**, **Lord**, and **Prince**. You set the
+perks and the price for each one. Fans pay monthly, or upfront for three, six, or twelve
+months. Check the current Help Centre for your account.
+
+A beginner should launch **one** done well rather than three done badly.
 
 Ask yourself:
 
@@ -43,6 +45,10 @@ Ask yourself:
 - **Belonging:** a badge and a shout-out.
 
 Pick two or three. Don't promise daily content if you already know you won't.
+
+Stripchat adds the room badge and private messaging for you. It also lets you switch on
+discounts for your Tip Menu and Private Shows, and access to exclusive Fan Club photos and
+videos. All of those are optional.
 
 ## Onboarding
 
@@ -79,5 +85,6 @@ Recurring revenue is a compounding game, and churn is the leak.
 
 ## Sources
 
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 8 December 2026).
 - Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 3 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).

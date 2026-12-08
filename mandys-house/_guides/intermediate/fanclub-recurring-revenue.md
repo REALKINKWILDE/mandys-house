@@ -21,16 +21,26 @@ one you can actually run, and keeps it from leaking.
 
 ## Designing the tiers
 
-Stripchat's Fan Club supports tiers you define — currently up to three. Check the current
-Help Centre for what your account offers before you plan around a number.
+Stripchat's Fan Club has three tiers: **Soldier**, **Lord**, and **Prince**. You choose the
+perks for each one, and you set the price. Prices come from a list of suggested values, or
+you can enter your own. Check the current Help Centre for what your account offers before
+you plan around a number.
 
-Structure them so the **middle** is the obvious best value:
+Fans pay monthly, or upfront for three, six, or twelve months. You receive tokens based on
+the price you set for that tier.
+
+The platform gives every member a badge for their tier, plus private messaging. It also
+lets you switch on discounts for your Tip Menu and Private Shows, and access to exclusive
+Fan Club photos and videos. Those are optional, and the rest of the value is whatever you
+deliver.
+
+Structure the tiers so the **middle** is the obvious best value:
 
 | Tier | Purpose | Example perks |
 |---|---|---|
-| Basic | Low barrier | Badge, members' chat, occasional posts |
-| Middle | Best value | Everything above, plus exclusive content and priority attention |
-| Top | Superfan | Everything above, plus 1:1 perks, customs, early access |
+| Soldier | Low barrier | Occasional posts, members' chat |
+| Lord | Best value | Everything above, plus exclusive photos and clips |
+| Prince | Superfan | Everything above, plus 1:1 perks, customs, early access |
 
 The governing rule: **only promise perks you can deliver every single month.** A modest
 club that renews beats an ambitious one that disappoints in week three.
@@ -75,7 +85,9 @@ resentment.
 
 - A slightly lower price with high retention usually beats a high price with heavy churn.
 - Use the middle tier as the obvious value.
-- Change one price at a time, and give it a couple of months before judging.
+- Change one price at a time, and give it a couple of months before judging. The platform
+  lets you edit a price whenever you like — the limit is your members' patience, not the
+  settings page.
 
 ## Metrics
 
@@ -103,5 +115,6 @@ resentment.
 
 ## Sources
 
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 8 December 2026).
 - Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 3 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
