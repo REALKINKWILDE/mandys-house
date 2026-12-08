@@ -1,0 +1,762 @@
+<!--
+  Mandy's House — newsletter email template
+
+  This file is not part of the Jekyll site. Keep it outside `mandys-house/`.
+
+  Design: 600px, single column, table-based, all styles inline. No images and no
+  web fonts, so it reads with remote images blocked and loads nothing from a
+  third party. The button is a VML roundrect in Outlook and a normal link
+  everywhere else.
+
+  Placeholders to replace with your provider's merge tags:
+    {{ preview_text }}    hidden inbox preview line
+    {{ issue_label }}     e.g. "Issue 04 · December 2026"
+    {{ kicker }}          e.g. "The weekly note"
+    {{ headline }}        the main headline
+    {{ intro }}           one short paragraph
+    {{ primary_url }}     main call to action
+    {{ primary_label }}   button label
+    {{ story1_title }} {{ story1_desc }} {{ story1_url }}   (and 2, 3)
+    {{ quote }}           pull quote
+    {{ secondary_url }} {{ secondary_label }}
+    {{ browser_url }}     view in browser
+    {{ preferences_url }} {{ unsubscribe_url }}
+    {{ postal_address }}  required by CAN-SPAM
+    {{ year }}
+
+  Test in Gmail, Apple Mail, Outlook 2016/2019 desktop and Outlook.com before
+  the first send. See newsletters.md for the provider mapping table.
+-->
+<!doctype html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="x-apple-disable-message-reformatting">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>Mandy&rsquo;s House</title>
+
+    <!--[if mso]>
+      <noscript>
+        <xml>
+          <o:OfficeDocumentSettings>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+          </o:OfficeDocumentSettings>
+        </xml>
+      </noscript>
+    <![endif]-->
+
+    <style>
+      /* Client resets */
+      html,
+      body {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+      }
+
+      body {
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+
+      table {
+        border-collapse: collapse;
+        mso-table-lspace: 0pt;
+        mso-table-rspace: 0pt;
+      }
+
+      img {
+        border: 0;
+        outline: none;
+        text-decoration: none;
+        -ms-interpolation-mode: bicubic;
+      }
+
+      a {
+        text-decoration: none;
+      }
+
+      /* Mobile */
+      @media screen and (max-width: 600px) {
+        .container {
+          width: 100% !important;
+          max-width: 100% !important;
+        }
+
+        .px {
+          padding-left: 22px !important;
+          padding-right: 22px !important;
+        }
+
+        .h1 {
+          font-size: 30px !important;
+          line-height: 35px !important;
+        }
+
+        .h2 {
+          font-size: 21px !important;
+          line-height: 27px !important;
+        }
+
+        .intro {
+          font-size: 16px !important;
+          line-height: 25px !important;
+        }
+
+        .btn {
+          display: block !important;
+        }
+
+        .btn a {
+          display: block !important;
+          width: auto !important;
+        }
+
+        .issue {
+          display: none !important;
+        }
+      }
+
+      /* Dark mode: best effort. Inline styles win in most clients, so this is
+         for the ones that honour a head stylesheet and prefers-color-scheme. */
+      @media (prefers-color-scheme: dark) {
+        .email-bg {
+          background-color: #14100e !important;
+        }
+
+        .card {
+          background-color: #1c1714 !important;
+        }
+
+        .ink {
+          color: #f6efe7 !important;
+        }
+
+        .ink-2 {
+          color: #cdbdb1 !important;
+        }
+
+        .line {
+          border-color: #352b24 !important;
+        }
+
+        .soft {
+          background-color: #2c1319 !important;
+        }
+
+        .footer-bg {
+          background-color: #100d0b !important;
+        }
+
+        .accent-text {
+          color: #ffb3c6 !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="email-bg" style="margin: 0; padding: 0; background-color: #faf6f0">
+    <!-- Preheader: shows in the inbox list, hidden in the body -->
+    <div
+      style="
+        display: none;
+        font-size: 1px;
+        color: #faf6f0;
+        line-height: 1px;
+        max-height: 0;
+        max-width: 0;
+        opacity: 0;
+        overflow: hidden;
+        mso-hide: all;
+      "
+    >
+      {{ preview_text }}
+    </div>
+
+    <table
+      role="presentation"
+      width="100%"
+      cellpadding="0"
+      cellspacing="0"
+      border="0"
+      class="email-bg"
+      style="background-color: #faf6f0"
+    >
+      <tr>
+        <td align="center" style="padding: 24px 12px">
+          <!--[if mso]>
+            <table role="presentation" align="center" width="600" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td>
+          <![endif]-->
+
+          <table
+            role="presentation"
+            class="container card"
+            width="600"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            style="
+              width: 600px;
+              max-width: 600px;
+              background-color: #fffdfa;
+              border: 1px solid #e6dbcd;
+            "
+          >
+            <!-- Accent bar -->
+            <tr>
+              <td
+                height="6"
+                style="height: 6px; background-color: #8b1937; font-size: 0; line-height: 0"
+              >
+                &nbsp;
+              </td>
+            </tr>
+
+            <!-- Header -->
+            <tr>
+              <td
+                class="px line"
+                style="padding: 26px 36px 20px 36px; border-bottom: 1px solid #e6dbcd"
+              >
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td
+                      class="ink"
+                      style="
+                        font-family: Georgia, 'Times New Roman', Times, serif;
+                        font-size: 22px;
+                        line-height: 26px;
+                        color: #1c1613;
+                      "
+                    >
+                      Mandy&rsquo;s House
+                    </td>
+                    <td
+                      class="issue ink-2"
+                      align="right"
+                      style="
+                        font-family: Arial, Helvetica, sans-serif;
+                        font-size: 11px;
+                        line-height: 16px;
+                        letter-spacing: 1.4px;
+                        text-transform: uppercase;
+                        color: #4b403a;
+                      "
+                    >
+                      {{ issue_label }}
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Kicker and headline -->
+            <tr>
+              <td class="px" style="padding: 32px 36px 0 36px">
+                <p
+                  class="accent-text"
+                  style="
+                    margin: 0 0 12px 0;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 12px;
+                    line-height: 18px;
+                    letter-spacing: 1.8px;
+                    text-transform: uppercase;
+                    font-weight: bold;
+                    color: #8b1937;
+                  "
+                >
+                  {{ kicker }}
+                </p>
+                <h1
+                  class="h1 ink"
+                  style="
+                    margin: 0;
+                    font-family: Georgia, 'Times New Roman', Times, serif;
+                    font-size: 38px;
+                    line-height: 43px;
+                    font-weight: normal;
+                    color: #1c1613;
+                  "
+                >
+                  {{ headline }}
+                </h1>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="px" style="padding: 18px 36px 26px 36px">
+                <p
+                  class="intro ink-2"
+                  style="
+                    margin: 0;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 17px;
+                    line-height: 28px;
+                    color: #4b403a;
+                  "
+                >
+                  {{ intro }}
+                </p>
+              </td>
+            </tr>
+
+            <!-- Primary button -->
+            <tr>
+              <td class="px" style="padding: 0 36px 34px 36px">
+                <!--[if mso]>
+                  <v:roundrect
+                    xmlns:v="urn:schemas-microsoft-com:vml"
+                    xmlns:w="urn:schemas-microsoft-com:office:word"
+                    href="{{ primary_url }}"
+                    style="height: 48px; v-text-anchor: middle; width: 230px"
+                    arcsize="0%"
+                    stroke="f"
+                    fillcolor="#8b1937"
+                  >
+                    <w:anchorlock />
+                    <center
+                      style="
+                        color: #fff7f9;
+                        font-family: Arial, Helvetica, sans-serif;
+                        font-size: 15px;
+                        font-weight: bold;
+                      "
+                    >
+                      {{ primary_label }}
+                    </center>
+                  </v:roundrect>
+                <![endif]-->
+                <!--[if !mso]><!-->
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
+                  <tr>
+                    <td align="center" bgcolor="#8b1937" style="background-color: #8b1937">
+                      <a
+                        href="{{ primary_url }}"
+                        style="
+                          display: inline-block;
+                          padding: 15px 28px;
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 15px;
+                          line-height: 18px;
+                          font-weight: bold;
+                          color: #fff7f9;
+                          text-decoration: none;
+                        "
+                      >
+                        {{ primary_label }}
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+                <!--<![endif]-->
+              </td>
+            </tr>
+
+            <!-- Rule -->
+            <tr>
+              <td class="px" style="padding: 0 36px">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td
+                      class="line"
+                      style="border-top: 1px solid #e6dbcd; font-size: 0; line-height: 0"
+                    >
+                      &nbsp;
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- This week -->
+            <tr>
+              <td class="px" style="padding: 28px 36px 6px 36px">
+                <p
+                  class="ink-2"
+                  style="
+                    margin: 0;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 12px;
+                    line-height: 18px;
+                    letter-spacing: 1.8px;
+                    text-transform: uppercase;
+                    font-weight: bold;
+                    color: #4b403a;
+                  "
+                >
+                  This week
+                </p>
+              </td>
+            </tr>
+
+            <!-- Story 1 -->
+            <tr>
+              <td class="px" style="padding: 14px 36px 0 36px">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td
+                      width="36"
+                      valign="top"
+                      class="accent-text"
+                      style="
+                        width: 36px;
+                        font-family: Georgia, 'Times New Roman', Times, serif;
+                        font-size: 13px;
+                        line-height: 22px;
+                        color: #8b1937;
+                      "
+                    >
+                      01
+                    </td>
+                    <td valign="top" style="padding-bottom: 22px">
+                      <h2
+                        class="h2"
+                        style="
+                          margin: 0 0 6px 0;
+                          font-family: Georgia, 'Times New Roman', Times, serif;
+                          font-size: 22px;
+                          line-height: 28px;
+                          font-weight: normal;
+                        "
+                      >
+                        <a
+                          href="{{ story1_url }}"
+                          class="ink"
+                          style="color: #1c1613; text-decoration: none"
+                          >{{ story1_title }}</a
+                        >
+                      </h2>
+                      <p
+                        class="ink-2"
+                        style="
+                          margin: 0 0 8px 0;
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 15px;
+                          line-height: 24px;
+                          color: #4b403a;
+                        "
+                      >
+                        {{ story1_desc }}
+                      </p>
+                      <a
+                        href="{{ story1_url }}"
+                        class="accent-text"
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 14px;
+                          line-height: 20px;
+                          font-weight: bold;
+                          color: #8b1937;
+                          text-decoration: none;
+                        "
+                        >Read it &rarr;</a
+                      >
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Story 2 -->
+            <tr>
+              <td class="px" style="padding: 0 36px">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td
+                      class="line"
+                      style="border-top: 1px solid #e6dbcd; font-size: 0; line-height: 0"
+                    >
+                      &nbsp;
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td class="px" style="padding: 22px 36px 0 36px">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td
+                      width="36"
+                      valign="top"
+                      class="accent-text"
+                      style="
+                        width: 36px;
+                        font-family: Georgia, 'Times New Roman', Times, serif;
+                        font-size: 13px;
+                        line-height: 22px;
+                        color: #8b1937;
+                      "
+                    >
+                      02
+                    </td>
+                    <td valign="top" style="padding-bottom: 22px">
+                      <h2
+                        class="h2"
+                        style="
+                          margin: 0 0 6px 0;
+                          font-family: Georgia, 'Times New Roman', Times, serif;
+                          font-size: 22px;
+                          line-height: 28px;
+                          font-weight: normal;
+                        "
+                      >
+                        <a
+                          href="{{ story2_url }}"
+                          class="ink"
+                          style="color: #1c1613; text-decoration: none"
+                          >{{ story2_title }}</a
+                        >
+                      </h2>
+                      <p
+                        class="ink-2"
+                        style="
+                          margin: 0 0 8px 0;
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 15px;
+                          line-height: 24px;
+                          color: #4b403a;
+                        "
+                      >
+                        {{ story2_desc }}
+                      </p>
+                      <a
+                        href="{{ story2_url }}"
+                        class="accent-text"
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 14px;
+                          line-height: 20px;
+                          font-weight: bold;
+                          color: #8b1937;
+                          text-decoration: none;
+                        "
+                        >Read it &rarr;</a
+                      >
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Story 3 -->
+            <tr>
+              <td class="px" style="padding: 0 36px">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td
+                      class="line"
+                      style="border-top: 1px solid #e6dbcd; font-size: 0; line-height: 0"
+                    >
+                      &nbsp;
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td class="px" style="padding: 22px 36px 0 36px">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td
+                      width="36"
+                      valign="top"
+                      class="accent-text"
+                      style="
+                        width: 36px;
+                        font-family: Georgia, 'Times New Roman', Times, serif;
+                        font-size: 13px;
+                        line-height: 22px;
+                        color: #8b1937;
+                      "
+                    >
+                      03
+                    </td>
+                    <td valign="top" style="padding-bottom: 22px">
+                      <h2
+                        class="h2"
+                        style="
+                          margin: 0 0 6px 0;
+                          font-family: Georgia, 'Times New Roman', Times, serif;
+                          font-size: 22px;
+                          line-height: 28px;
+                          font-weight: normal;
+                        "
+                      >
+                        <a
+                          href="{{ story3_url }}"
+                          class="ink"
+                          style="color: #1c1613; text-decoration: none"
+                          >{{ story3_title }}</a
+                        >
+                      </h2>
+                      <p
+                        class="ink-2"
+                        style="
+                          margin: 0 0 8px 0;
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 15px;
+                          line-height: 24px;
+                          color: #4b403a;
+                        "
+                      >
+                        {{ story3_desc }}
+                      </p>
+                      <a
+                        href="{{ story3_url }}"
+                        class="accent-text"
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 14px;
+                          line-height: 20px;
+                          font-weight: bold;
+                          color: #8b1937;
+                          text-decoration: none;
+                        "
+                        >Read it &rarr;</a
+                      >
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Quote -->
+            <tr>
+              <td class="px" style="padding: 6px 36px 28px 36px">
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  class="soft"
+                  style="background-color: #fbe7ec"
+                >
+                  <tr>
+                    <td
+                      class="soft accent-text"
+                      style="
+                        padding: 22px 24px;
+                        font-family: Georgia, 'Times New Roman', Times, serif;
+                        font-size: 20px;
+                        line-height: 30px;
+                        color: #5c0c1f;
+                      "
+                    >
+                      &ldquo;{{ quote }}&rdquo;
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Secondary link -->
+            <tr>
+              <td class="px" style="padding: 0 36px 30px 36px">
+                <p
+                  class="ink-2"
+                  style="
+                    margin: 0;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 15px;
+                    line-height: 24px;
+                    color: #4b403a;
+                  "
+                >
+                  <a
+                    href="{{ secondary_url }}"
+                    class="accent-text"
+                    style="color: #8b1937; font-weight: bold; text-decoration: underline"
+                    >{{ secondary_label }}</a
+                  >
+                </p>
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td
+                class="px footer-bg line"
+                style="
+                  padding: 24px 36px 28px 36px;
+                  background-color: #f7f0e7;
+                  border-top: 1px solid #e6dbcd;
+                "
+              >
+                <p
+                  class="ink-2"
+                  style="
+                    margin: 0 0 8px 0;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 12px;
+                    line-height: 19px;
+                    color: #4b403a;
+                  "
+                >
+                  You are receiving this because you signed up at Mandy&rsquo;s House. No ads, no
+                  tracking, no sharing.
+                </p>
+                <p
+                  class="ink-2"
+                  style="
+                    margin: 0 0 8px 0;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 12px;
+                    line-height: 19px;
+                    color: #4b403a;
+                  "
+                >
+                  <a
+                    href="{{ preferences_url }}"
+                    class="accent-text"
+                    style="color: #8b1937; text-decoration: underline"
+                    >Email preferences</a
+                  >
+                  &nbsp;&middot;&nbsp;
+                  <a
+                    href="{{ unsubscribe_url }}"
+                    class="accent-text"
+                    style="color: #8b1937; text-decoration: underline"
+                    >Unsubscribe</a
+                  >
+                  &nbsp;&middot;&nbsp;
+                  <a
+                    href="{{ browser_url }}"
+                    class="accent-text"
+                    style="color: #8b1937; text-decoration: underline"
+                    >View in browser</a
+                  >
+                </p>
+                <p
+                  class="ink-2"
+                  style="
+                    margin: 0;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 12px;
+                    line-height: 19px;
+                    color: #4b403a;
+                  "
+                >
+                  {{ postal_address }}<br>
+                  &copy; {{ year }} Mandy&rsquo;s House
+                </p>
+              </td>
+            </tr>
+          </table>
+
+          <!--[if mso]>
+                </td>
+              </tr>
+            </table>
+          <![endif]-->
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
