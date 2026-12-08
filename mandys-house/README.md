@@ -25,15 +25,15 @@ npm start          # jekyll serve --livereload --future → http://127.0.0.1:400
 `npm start` includes `--future` so the scheduled articles are visible locally. Use
 `npm run serve` for a build with production dates, or `npm run build` for a one-off build.
 
-`npm run build` runs Jekyll and then **Autoprefixer** over the generated stylesheet, so
-`_site/assets/css/main.css` carries the vendor prefixes the browserslist targets still need.
-Editing CSS in `assets/css/main.css` never adds prefixes by hand; targets live in
-`.browserslistrc` and the plugin list in `postcss.config.js`. `npm run serve` skips the
-prefix step (it is a dev loop only) — use `npm run build` when you want to inspect the
-shipped CSS.
+`npm run build` runs Jekyll, then **Autoprefixer** and the minifiers over the generated
+assets. They produce `_site/assets/css/main.css` with the vendor prefixes the browserslist
+targets still need, plus minified CSS, JavaScript and HTML. Editing CSS in
+`assets/css/main.css` never adds prefixes by hand; targets live in `.browserslistrc` and the
+plugin list in `postcss.config.js`. `npm run serve` skips the asset build (it is a dev loop
+only) — use `npm run build` when you want to inspect what ships.
 
 The site itself has **no runtime npm dependencies** — Node is only used for formatting,
-linting and the CSS prefix step.
+linting and the asset build.
 
 If you use a project site (username.github.io/**repo**), serve with the base path:
 
@@ -49,7 +49,7 @@ bundle exec jekyll serve --baseurl /repo-name
 |---|---|
 | `npm start` | Serve with live reload and scheduled posts |
 | `npm run serve` | Serve exactly what production would show |
-| `npm run build` / `build:future` | One-off build into `_site/`, then Autoprefixer |
+| `npm run build` / `build:future` | One-off build into `_site/`, then Autoprefixer and minification |
 | `npm run css:prefix` | Prefix `_site/assets/css/main.css` only |
 | `npm run format` | Prettier across templates, JS, CSS, YAML, JSON |
 | `npm run format:check` | Fail if anything is unformatted (CI) |

@@ -102,9 +102,9 @@ jobs:
         working-directory: mandys-house
         run: npm ci
 
-      - name: Add vendor prefixes
+      - name: Minify CSS, JavaScript and HTML
         working-directory: mandys-house
-        run: npm run css:prefix
+        run: npm run assets
 
       - name: Audit links, ids, Liquid and sitemaps
         working-directory: mandys-house
