@@ -1516,13 +1516,13 @@
 
   @media (max-width: 60rem) {
     .site-footer__grid {
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-  }
 
-  @media (max-width: 34rem) {
-    .site-footer__grid {
-      grid-template-columns: 1fr;
+    /* The brand is the tallest block. Letting it use the full width keeps
+       the link columns two-up without a cramped first row. */
+    .site-footer__brand {
+      grid-column: 1 / -1;
     }
   }
 
