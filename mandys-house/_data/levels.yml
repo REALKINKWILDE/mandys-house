@@ -9,7 +9,7 @@
   count_note: 13 guides · read in sequence
   icon: seed
   image: /assets/images/lifestyle/model-pink.jpg
-  image_alt: A model in denim shorts and a pale top, holding a straw hat, against a pink wall.
+  image_alt: "Illustration: a model in denim shorts and a straw hat against a pink wall, showing a simple, approachable starter look."
 
 - key: intermediate
   name: Intermediate
@@ -21,7 +21,7 @@
   count_note: 10 guides · pick by problem
   icon: growth
   image: /assets/images/lifestyle/model-studio.jpg
-  image_alt: A model in a lilac suit seated on a chair between two potted plants.
+  image_alt: "Illustration: a model in a lilac suit seated between potted plants, showing a composed, branded room setup."
 
 - key: advanced
   name: Advanced
@@ -33,4 +33,4 @@
   count_note: 8 guides · reference material
   icon: crown
   image: /assets/images/lifestyle/model-red.jpg
-  image_alt: A model in a red tailored jacket photographed against a pale wall.
+  image_alt: "Illustration: a model in a red tailored jacket against a pale wall, showing a polished, high-contrast on-camera look."

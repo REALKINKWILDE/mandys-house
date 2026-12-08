@@ -6,8 +6,8 @@ description: "Mandy's House was started by Stephen 'KINK' Wilde (KINKWILDE), a f
 permalink: /about/
 eyebrow: "About"
 portrait: /assets/images/lifestyle/model-studio.jpg
-portrait_alt: "A model in a lilac suit seated on a chair between two potted plants."
-portrait_caption: "Mandy's House"
+portrait_alt: "Illustration: a model in a lilac suit seated between potted plants, representing the calm, domestic style of the house."
+portrait_caption: "Calm, plain and private."
 meta:
   - "Founded 2025"
   - "Written with working models"
@@ -38,11 +38,11 @@ about how much effort this work takes.
 <figure class="page-band bleed">
   {%- include picture.html
     name="model-red"
-    alt="A model in a red high-necked top photographed against a pale sky."
+    alt="Illustration: a model in a red high-necked top against a pale sky, representing the direct, plain-spoken tone of the guides."
     width=1400
     height=600
   %}
-  <figcaption>Mandy's House — written with working Stripchat models</figcaption>
+  <figcaption>Illustrative photography: the house style.</figcaption>
 </figure>
 
 <section class="about-band bleed">
@@ -95,9 +95,15 @@ they write about, and how to reach them.
 <p class="eyebrow">In the house</p>
 
 <ul class="photo-grid bleed" role="list">
-  <li>{%- include picture.html name="model-studio" alt="" width=900 height=1125 %}</li>
-  <li>{%- include picture.html name="heels" alt="" width=900 height=1125 %}</li>
-  <li>{%- include picture.html name="accessories" alt="" width=900 height=1125 %}</li>
+  <li>
+    {%- include picture.html name="model-studio" alt="Illustration: a model seated between potted plants, showing the plain, domestic style the house writes about." width=900 height=1125 %}
+  </li>
+  <li>
+    {%- include picture.html name="heels" alt="Illustration: a pair of high-heeled shoes on a wooden floor, showing a styled detail used in the house photography." width=900 height=1125 %}
+  </li>
+  <li>
+    {%- include picture.html name="accessories" alt="Illustration: rings, a bracelet and a folded cloth, showing the small details that can read on camera." width=900 height=1125 %}
+  </li>
 </ul>
 
 ## How the guides are made

@@ -54,6 +54,17 @@ The writing on this site is mine. You're welcome to quote short excerpts with at
 and a link; please don't republish whole guides. If you see this content reposted
 somewhere it shouldn't be, let me know.
 
+## Stock imagery and illustrative media
+
+All photographs, videos and visual depictions of people on Mandy's House are licensed
+stock media or illustrative graphics. They are used for education, editorial context and
+visual demonstration only.
+
+Unless a page says otherwise, the people in our photographs are professional stock models.
+They are not affiliated with, endorsed by or employed as performers in the adult
+entertainment or live webcam industry. Their likeness does not mean they take part in,
+endorse or are associated with any platform, service or activity discussed in our guides.
+
 ## External links
 
 Links to other sites are provided because they're relevant, not because they're endorsed.

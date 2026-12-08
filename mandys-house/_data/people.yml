@@ -16,7 +16,7 @@
   pronouns: "he/him"
   dummy: false
   portrait: desk
-  portrait_alt: "A writing desk with a notebook, a lamp and a cup of coffee."
+  portrait_alt: "Illustration: a writing desk with a notebook, a lamp and a cup of coffee, representing the research and drafting behind the guides."
   summary: >-
     I started Mandy's House after two years camming on Chaturbate. I write the
     guides, check the platform details, and answer the messages that come in.
@@ -62,14 +62,14 @@
   gallery_title: "In the house"
   gallery:
     - name: coffee
-      alt: "A cup of coffee on a saucer beside an open book."
-      caption: "Reading before writing."
+      alt: "Illustration: a cup of coffee beside an open book, showing the reading-and-notes routine behind a guide."
+      caption: "Reading first: every guide starts with the platform's own documentation."
     - name: accessories
-      alt: "A close view of rings, a bracelet and a folded cloth."
-      caption: "The details that stay in frame."
+      alt: "Illustration: rings, a bracelet and a folded cloth, showing the small details that can stay in frame."
+      caption: "Details matter: the small objects that read on camera."
     - name: heels
-      alt: "A pair of high-heeled shoes on a wooden floor."
-      caption: "A detail from the house."
+      alt: "Illustration: a pair of high-heeled shoes on a wooden floor, showing a styled detail used in the house photography."
+      caption: "A styled detail, not a requirement."
   socials:
     - name: "Telegram"
       icon: telegram
@@ -91,7 +91,7 @@
   pronouns: "they/them"
   dummy: true
   portrait: model-pink
-  portrait_alt: "Placeholder portrait of a person in a pink top against a soft background."
+  portrait_alt: "Placeholder illustration: a model in a pink top against a soft background, standing in for a guide writer's portrait."
   summary: >-
     Placeholder profile. Alex stands in for a working model who writes and
     checks guides for the house.
@@ -132,14 +132,14 @@
   gallery_title: "A day in the room"
   gallery:
     - name: model-pink
-      alt: "Placeholder portrait of a person in a pink top."
-      caption: "Portrait placeholder."
+      alt: "Placeholder illustration: a model in a pink top, standing in for a profile portrait."
+      caption: "Placeholder: replace with a consented portrait."
     - name: accessories
-      alt: "A close view of rings, a bracelet and a folded cloth."
+      alt: "Illustration: rings, a bracelet and a folded cloth, showing the kind of detail a room-set guide might discuss."
       caption: "Details that stay out of frame."
     - name: model-sparkle
-      alt: "Placeholder portrait of a person in a sparkly outfit."
-      caption: "Placeholder photograph."
+      alt: "Placeholder illustration: a model in a sparkly outfit, standing in for a styled stream look."
+      caption: "Placeholder: replace with a consented photograph."
   socials:
     - name: "Telegram"
       icon: telegram
@@ -157,7 +157,7 @@
   pronouns: "she/her"
   dummy: true
   portrait: model-red
-  portrait_alt: "Placeholder portrait of a person in a red top against a pale sky."
+  portrait_alt: "Placeholder illustration: a model in a red top against a pale sky, standing in for a safety editor's portrait."
   summary: >-
     Placeholder profile. Sam stands in for a team member who checks the safety
     advice before it is published.
@@ -198,14 +198,14 @@
   gallery_title: "Safety in practice"
   gallery:
     - name: model-red
-      alt: "Placeholder portrait of a person in a red top."
-      caption: "Portrait placeholder."
+      alt: "Placeholder illustration: a model in a red top, standing in for a profile portrait."
+      caption: "Placeholder: replace with a consented portrait."
     - name: model-studio
-      alt: "A person seated on a chair between two potted plants."
-      caption: "A room that gives little away."
+      alt: "Illustration: a model seated between potted plants, showing a plain room that gives little away."
+      caption: "A plain room gives little away."
     - name: heels-wide
-      alt: "A wide view of high-heeled shoes on a wooden floor."
-      caption: "Placeholder photograph."
+      alt: "Placeholder illustration: a wide view of high-heeled shoes on a wooden floor, standing in for a styling detail."
+      caption: "Placeholder: replace with a consented photograph."
   socials:
     - name: "Telegram"
       icon: telegram

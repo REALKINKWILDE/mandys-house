@@ -113,19 +113,20 @@
       sans-serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
 
-    /* Type ramp. Nothing sits below 1rem except the disclaimer size, which is
-       opt-in per component and never used for body copy, labels or metadata.
-       The smallest two steps are deliberately close to body size: they carry
-       uppercase kickers, dates and captions that people actually have to read. */
-    --step--2: clamp(1rem, 0.96rem + 0.16vw, 1.0625rem);
-    --step--1: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
-    --step-0: clamp(1.0625rem, 1rem + 0.28vw, 1.1875rem);
-    --step-1: clamp(1.25rem, 1.12rem + 0.55vw, 1.5rem);
-    --step-2: clamp(1.5rem, 1.26rem + 1.05vw, 1.95rem);
-    --step-3: clamp(1.8rem, 1.4rem + 1.7vw, 2.45rem);
-    --step-4: clamp(2.15rem, 1.55rem + 2.6vw, 3.15rem);
-    --step-5: clamp(2.55rem, 1.65rem + 4vw, 4.25rem);
-    --step-6: clamp(3rem, 1.75rem + 5.6vw, 5.6rem);
+    /* Type ramp. Tailwind's size names anchor every step: each starts at one
+       Tailwind size on a phone and ends at the next size on a wide screen.
+       The body step follows NHS guidance instead: 16px on mobile and 19px on
+       desktop, so it is never below 18px from tablet width up. Nothing sits
+       below 1rem except the disclaimer size, which is opt-in per component. */
+    --step--2: clamp(1rem, 0.9rem + 0.25vw, 1.0625rem); /* 16 → 17 */
+    --step--1: clamp(1rem, 0.87rem + 0.5vw, 1.125rem); /* 16 → 18 */
+    --step-0: clamp(1rem, 0.87rem + 0.54vw, 1.1875rem); /* 16 → 19, NHS body */
+    --step-1: clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem); /* 20 → 24, text-xl → 2xl */
+    --step-2: clamp(1.5rem, 1.36rem + 0.57vw, 1.875rem); /* 24 → 30, 2xl → 3xl */
+    --step-3: clamp(1.875rem, 1.74rem + 0.57vw, 2.25rem); /* 30 → 36, 3xl → 4xl */
+    --step-4: clamp(2.25rem, 1.97rem + 1.14vw, 3rem); /* 36 → 48, 4xl → 5xl */
+    --step-5: clamp(3rem, 2.72rem + 1.14vw, 3.75rem); /* 48 → 60, 5xl → 6xl */
+    --step-6: clamp(3.75rem, 3.47rem + 1.14vw, 4.5rem); /* 60 → 72, 6xl → 7xl */
 
     /* The only sub-1rem step, for legal/disclaimer lines and small promotional
        footnotes — the two cases where small type is the point. */
@@ -1369,7 +1370,7 @@
     border-radius: 0;
     background: var(--accent-bg);
     color: var(--accent-ink);
-    font-size: 0.75rem;
+    font-size: var(--step--2);
     font-weight: 800;
     letter-spacing: 0.06em;
   }
@@ -1423,7 +1424,7 @@
     border-top: var(--border-w) solid var(--line);
     display: grid;
     gap: 0.4rem;
-    font-size: var(--step--2);
+    font-size: var(--step-disclaimer);
     color: var(--ink-3);
   }
 
@@ -1992,7 +1993,7 @@
 
   .path__title {
     font-family: var(--font-display);
-    font-size: clamp(1.9rem, 1.3rem + 2vw, 2.9rem);
+    font-size: clamp(1.875rem, 1.3rem + 2vw, 3rem);
     font-weight: 400;
     line-height: 0.94;
     letter-spacing: -0.025em;
@@ -2458,7 +2459,7 @@
     max-width: 24ch;
     color: var(--panel-ink);
     font-family: var(--font-display);
-    font-size: clamp(1.9rem, 1.2rem + 3.2vw, 3.4rem);
+    font-size: clamp(2.25rem, 1.5rem + 3vw, 3.75rem);
     line-height: 1.02;
     letter-spacing: -0.025em;
   }
@@ -2805,6 +2806,13 @@
     background: var(--surface);
     color: var(--accent);
     box-shadow: none;
+  }
+
+  /* The guide sidebar is narrower than the level-hub header. Three columns
+     clipped "Intermediate" at the new body size, so the sidebar control
+     stacks instead. */
+  .docs__sidebar .level-switch {
+    grid-template-columns: 1fr;
   }
 
   .docs__nav {
@@ -3632,7 +3640,7 @@
     grid-column: 2;
     margin: 0;
     font-family: var(--font-display);
-    font-size: clamp(1.4rem, 1rem + 1.4vw, 2.2rem);
+    font-size: clamp(1.5rem, 1.1rem + 1.3vw, 2.25rem);
     font-weight: 400;
     line-height: 1;
     letter-spacing: -0.02em;
@@ -4525,7 +4533,7 @@
     background: transparent;
     color: var(--ink);
     font-family: var(--font-display);
-    font-size: clamp(1.2rem, 1rem + 0.9vw, 1.7rem);
+    font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
     font-style: italic;
     line-height: 1.32;
     text-wrap: pretty;
@@ -5241,7 +5249,7 @@
 
   .cover__title {
     font-family: var(--font-display);
-    font-size: clamp(2.6rem, 1.4rem + 5.6vw, 6rem);
+    font-size: clamp(3rem, 1.5rem + 5vw, 6rem);
     font-weight: 400;
     line-height: 0.8;
     letter-spacing: -0.02em;
@@ -5538,7 +5546,7 @@
     margin-inline: auto;
     margin-block-start: 0.75rem;
     font-family: var(--font-display);
-    font-size: clamp(1.5rem, 1rem + 2.6vw, 2.6rem);
+    font-size: clamp(1.5rem, 1.1rem + 2vw, 2.5rem);
     line-height: 1.2;
     text-wrap: balance;
   }
@@ -5675,7 +5683,7 @@
 
   .ed-head__title {
     font-family: var(--font-display);
-    font-size: clamp(1.9rem, 1.2rem + 3vw, 3.4rem);
+    font-size: clamp(1.875rem, 1.3rem + 2.2vw, 3rem);
     font-weight: 400;
     line-height: 1.04;
     letter-spacing: -0.015em;
@@ -5814,7 +5822,7 @@
   .hero__title {
     max-width: 13ch;
     margin-block: 0.9rem 1.2rem;
-    font-size: clamp(3.1rem, 1.6rem + 7vw, 7.2rem);
+    font-size: clamp(2.75rem, 1.5rem + 5vw, 5rem);
     line-height: 0.9;
     letter-spacing: -0.03em;
   }
@@ -5831,7 +5839,7 @@
     max-width: 42ch;
     margin-block-start: 0.3rem;
     color: var(--on-block-soft);
-    font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.3rem);
+    font-size: clamp(1rem, 0.9rem + 0.4vw, 1.25rem);
   }
 
   /* buttons: chunky, outlined. The fill follows the theme so the control
@@ -6013,7 +6021,7 @@
   /* headings: bigger, tighter, with a colour tick */
   .section__title,
   .ed-head__title {
-    font-size: clamp(2.1rem, 1.3rem + 3.4vw, 3.9rem);
+    font-size: clamp(2.25rem, 1.4rem + 3vw, 3.75rem);
     line-height: 0.98;
   }
 
@@ -6127,7 +6135,7 @@
 
   .ledger__name {
     font-family: var(--font-display);
-    font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3.3rem);
+    font-size: clamp(1.875rem, 1.3rem + 2vw, 3rem);
     line-height: 0.98;
     letter-spacing: -0.02em;
   }
@@ -6232,7 +6240,7 @@
   }
 
   .bento__card--lead .bento__title {
-    font-size: clamp(1.7rem, 1.1rem + 1.9vw, 2.8rem);
+    font-size: clamp(1.5rem, 1rem + 2.2vw, 3rem);
     line-height: 0.98;
   }
 
@@ -6428,7 +6436,7 @@
   .chapter__title {
     margin: 0;
     font-family: var(--font-display);
-    font-size: clamp(2.2rem, 1.2rem + 4.4vw, 4.6rem);
+    font-size: clamp(2.25rem, 1.4rem + 3.5vw, 4.5rem);
     font-weight: 400;
     line-height: 0.94;
     letter-spacing: -0.03em;
@@ -6468,7 +6476,7 @@
   .fold__title {
     margin: 0;
     font-family: var(--font-display);
-    font-size: clamp(2.1rem, 1.2rem + 3.8vw, 4.4rem);
+    font-size: clamp(2.25rem, 1.4rem + 3.5vw, 4.5rem);
     font-weight: 400;
     line-height: 0.94;
     letter-spacing: -0.03em;
@@ -6584,7 +6592,7 @@
   .ix__title {
     margin: 0;
     font-family: var(--font-display);
-    font-size: clamp(1.25rem, 1rem + 1.1vw, 1.85rem);
+    font-size: clamp(1.25rem, 1rem + 1vw, 1.875rem);
     font-weight: 400;
     line-height: 1.1;
     letter-spacing: -0.01em;
@@ -6827,7 +6835,7 @@
   }
 
   .prose--article > p:first-of-type {
-    font-size: clamp(1.08rem, 1rem + 0.45vw, 1.26rem);
+    font-size: clamp(1.125rem, 1rem + 0.4vw, 1.25rem);
     line-height: 1.62;
     color: var(--ink-2);
   }
@@ -7014,7 +7022,7 @@
 
   .feature__title {
     font-family: var(--font-display);
-    font-size: clamp(1.8rem, 1.3rem + 2vw, 3rem);
+    font-size: clamp(1.875rem, 1.3rem + 2vw, 3rem);
     font-weight: 400;
     line-height: 0.98;
     letter-spacing: -0.02em;
@@ -7187,7 +7195,7 @@
   .book-index__title {
     margin: 0;
     font-family: var(--font-display);
-    font-size: clamp(1.8rem, 1.2rem + 2.4vw, 3.2rem);
+    font-size: clamp(1.875rem, 1.3rem + 2vw, 3rem);
     font-weight: 400;
     line-height: 1;
     letter-spacing: -0.02em;
@@ -7356,7 +7364,7 @@
   .standfirst {
     max-width: 34ch;
     font-family: var(--font-display);
-    font-size: clamp(1.5rem, 1.1rem + 1.5vw, 2.4rem);
+    font-size: clamp(1.5rem, 1.1rem + 1.3vw, 2.25rem);
     font-weight: 400;
     line-height: 1.18;
     letter-spacing: -0.02em;
@@ -7460,7 +7468,7 @@
     max-width: 15ch;
     margin-block: var(--space-m) var(--space-s);
     font-family: var(--font-display);
-    font-size: clamp(2.9rem, 1.5rem + 6vw, 6.4rem);
+    font-size: clamp(2.75rem, 1.5rem + 5vw, 5rem);
     font-weight: 400;
     line-height: 0.88;
     letter-spacing: -0.035em;
@@ -7481,7 +7489,7 @@
     max-width: 44ch;
     margin-block-start: var(--space-s);
     color: var(--ink-2);
-    font-size: clamp(1.02rem, 0.95rem + 0.4vw, 1.22rem);
+    font-size: clamp(1rem, 0.9rem + 0.4vw, 1.25rem);
     line-height: 1.6;
   }
 
@@ -7793,7 +7801,7 @@
     max-width: 13ch;
     margin-block: var(--space-m) var(--space-s);
     font-family: var(--font-display);
-    font-size: clamp(2.6rem, 1.4rem + 4.6vw, 5.2rem);
+    font-size: clamp(2.75rem, 1.5rem + 5vw, 5rem);
     font-weight: 400;
     line-height: 0.9;
     letter-spacing: -0.035em;
@@ -7809,7 +7817,7 @@
   .hero__lede {
     max-width: 42ch;
     color: var(--ink-2);
-    font-size: clamp(1rem, 0.95rem + 0.35vw, 1.18rem);
+    font-size: clamp(1rem, 0.9rem + 0.4vw, 1.25rem);
     line-height: 1.6;
   }
 
@@ -8032,7 +8040,7 @@
   .opener__title {
     margin-block: 0.55rem var(--space-s);
     font-family: var(--font-display);
-    font-size: clamp(2.4rem, 1.3rem + 4.6vw, 4.9rem);
+    font-size: clamp(2.25rem, 1.4rem + 3.5vw, 4.5rem);
     font-weight: 400;
     line-height: 0.92;
     letter-spacing: -0.03em;
@@ -8266,7 +8274,7 @@
     max-width: 20ch;
     margin: 0;
     font-family: var(--font-display);
-    font-size: clamp(2.1rem, 1.2rem + 3.8vw, 4.2rem);
+    font-size: clamp(2.25rem, 1.4rem + 3.5vw, 4.5rem);
     font-weight: 400;
     line-height: 0.94;
     letter-spacing: -0.03em;
@@ -8389,7 +8397,7 @@
   .archive__year-title {
     margin-block: var(--space-2xl) var(--space-s);
     font-family: var(--font-display);
-    font-size: clamp(3rem, 2rem + 4vw, 5.5rem);
+    font-size: clamp(3rem, 1.8rem + 4vw, 4.5rem);
     font-weight: 400;
     line-height: 0.9;
     letter-spacing: -0.04em;
@@ -8954,7 +8962,7 @@
   .topic-card__name {
     margin: 0;
     font-family: var(--font-display);
-    font-size: clamp(1.35rem, 1.1rem + 0.8vw, 1.8rem);
+    font-size: var(--step-1);
     font-weight: 400;
     line-height: 1.02;
     letter-spacing: -0.015em;
@@ -9330,7 +9338,7 @@
   .spread__title {
     margin: 0;
     font-family: var(--font-display);
-    font-size: clamp(1.9rem, 1.2rem + 3vw, 3.2rem);
+    font-size: clamp(1.875rem, 1.3rem + 2.2vw, 3rem);
     font-weight: 400;
     line-height: 0.96;
     letter-spacing: -0.03em;
@@ -9685,7 +9693,7 @@
   }
 
   .contact-sheet .card__title {
-    font-size: clamp(1.02rem, 0.95rem + 0.35vw, 1.25rem);
+    font-size: clamp(1rem, 0.9rem + 0.4vw, 1.25rem);
   }
 
   /* One column on a phone: two columns of card copy at 390px wrapped every

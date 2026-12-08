@@ -41,7 +41,11 @@ self.addEventListener("install", (event) => {
       await Promise.all(
         CORE.map(async (path) => {
           try {
-            await cache.add(abs(path));
+            /* no-store: a new worker must not precache the previous deploy's
+               CSS/JS from the HTTP cache. This is the difference between an
+               update that looks applied and one that is applied. */
+            const response = await fetch(abs(path), { cache: "no-store" });
+            if (response && response.ok) await cache.put(abs(path), response);
           } catch (error) {
             /* a single missing asset must not fail the install */
           }
@@ -56,7 +60,11 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     (async () => {
       const keys = await caches.keys();
-      await Promise.all(keys.filter((key) => key !== VERSION).map((key) => caches.delete(key)));
+      await Promise.all(
+        keys
+          .filter((key) => key.startsWith("mh-") && key !== VERSION)
+          .map((key) => caches.delete(key))
+      );
       await self.clients.claim();
     })()
   );
@@ -110,7 +118,7 @@ async function warm() {
 self.addEventListener("message", (event) => {
   if (!event.data) return;
   if (event.data.type === "SKIP_WAITING") {
-    self.skipWaiting();
+    event.waitUntil(self.skipWaiting());
   }
   if (event.data.type === "PRECACHE") {
     event.waitUntil(warm());
@@ -130,7 +138,7 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(
       (async () => {
         try {
-          const response = await fetch(request);
+          const response = await fetch(request, { cache: "reload" });
           if (response && response.ok) {
             const cache = await caches.open(VERSION);
             cache.put(request, response.clone());
@@ -158,7 +166,7 @@ self.addEventListener("fetch", (event) => {
       const cache = await caches.open(VERSION);
       const cached = await cache.match(request);
 
-      const network = fetch(request)
+      const network = fetch(request, { cache: "no-cache" })
         .then((response) => {
           if (response && response.ok && response.type === "basic") {
             cache.put(request, response.clone());

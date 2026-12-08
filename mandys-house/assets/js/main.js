@@ -833,6 +833,24 @@
     return base + (base.indexOf("?") === -1 ? "?" : "&") + "v=" + encodeURIComponent(version);
   }
 
+  /* Only this app's caches. Cache Storage is origin-wide, so a broad
+     `caches.keys()` delete would also wipe other projects hosted on the same
+     GitHub Pages origin. */
+  function clearAppCaches() {
+    if (!("caches" in window)) return Promise.resolve();
+    return caches.keys().then(function (keys) {
+      return Promise.all(
+        keys
+          .filter(function (key) {
+            return key.indexOf("mh-") === 0;
+          })
+          .map(function (key) {
+            return caches.delete(key);
+          })
+      );
+    });
+  }
+
   function showUpdate(reg) {
     if (doc.querySelector(".sw-update")) return;
 
@@ -863,14 +881,32 @@
       if (event.key === "Escape") dismiss();
     }
 
+    function hardReload() {
+      var reload = function () {
+        window.location.reload();
+      };
+      clearAppCaches().then(reload, reload);
+    }
+
     later.addEventListener("click", dismiss);
     refresh.addEventListener("click", function () {
+      if (refresh.disabled) return;
+      refresh.disabled = true;
+      refresh.textContent = "Updating…";
+      swReload = true;
+
       if (reg.waiting) {
-        swReload = true;
         reg.waiting.postMessage({ type: "SKIP_WAITING" });
-      } else {
-        window.location.reload();
+        /* controllerchange normally reloads first. If the worker is stuck,
+           clear the caches and reload anyway. */
+        setTimeout(function () {
+          if (swReload) hardReload();
+        }, 3000);
+        return;
       }
+
+      /* No waiting worker: clear this app's caches and reload from network. */
+      hardReload();
     });
 
     bar.appendChild(text);
@@ -888,9 +924,30 @@
 
     window.addEventListener("load", function () {
       navigator.serviceWorker
-        .register(swUrl(swMeta.getAttribute("content")))
+        .register(swUrl(swMeta.getAttribute("content")), { updateViaCache: "none" })
         .then(function (reg) {
+          var watchWorker = function (worker) {
+            if (!worker) return;
+            worker.addEventListener("statechange", function () {
+              if (worker.state === "installed" && navigator.serviceWorker.controller) {
+                showUpdate(reg);
+              }
+            });
+          };
+
           if (reg.waiting && navigator.serviceWorker.controller) showUpdate(reg);
+          watchWorker(reg.installing);
+          reg.addEventListener("updatefound", function () {
+            watchWorker(reg.installing);
+          });
+
+          /* Check for a new worker on every load, and when a long-lived tab
+             becomes visible again. updateViaCache above makes this a network
+             check rather than a cached-script check. */
+          reg.update().catch(function () {});
+          doc.addEventListener("visibilitychange", function () {
+            if (doc.visibilityState === "visible") reg.update().catch(function () {});
+          });
 
           /* Ask the worker to cache the rest of the site in the background, so
              a single visit is enough to read everything offline. Skipped on
@@ -912,16 +969,6 @@
               setTimeout(warm, 3000);
             }
           }
-
-          reg.addEventListener("updatefound", function () {
-            var installing = reg.installing;
-            if (!installing) return;
-            installing.addEventListener("statechange", function () {
-              if (installing.state === "installed" && navigator.serviceWorker.controller) {
-                showUpdate(reg);
-              }
-            });
-          });
         })
         .catch(function () {
           /* offline support is an enhancement; ignore failures */
