@@ -1200,27 +1200,45 @@
     color: var(--ink-3);
   }
 
-  /* accordion groups inside the panel */
+  /* accordion groups inside the panel: the page link and the
+     expander are separate controls, so both are reachable by touch */
   .mn-group {
     border-bottom: var(--border-w) solid var(--line);
   }
 
-  .mn-group__toggle {
+  .mn-group__head {
     display: flex;
     align-items: center;
-    justify-content: space-between;
     gap: var(--space-s);
     min-height: 60px;
-    padding-block: 0.9rem;
-    list-style: none;
-    cursor: pointer;
+  }
+
+  .mn-group__label {
+    flex: 1;
+    padding: 0.9rem 0;
     font-family: var(--font-display);
     font-size: 1.3rem;
     letter-spacing: -0.01em;
+    text-decoration: none;
   }
 
-  .mn-group__toggle::-webkit-details-marker {
-    display: none;
+  .mn-group__label--button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    text-align: start;
+  }
+
+  .mn-group__toggle {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    margin-inline-end: -0.6rem;
+    color: var(--ink-3);
   }
 
   .mn-group__caret {
@@ -1229,8 +1247,15 @@
     transition: rotate 0.18s ease;
   }
 
-  .mn-group[open] .mn-group__caret {
+  .mn-group.is-open .mn-group__caret {
     rotate: 180deg;
+  }
+
+  /* Without JavaScript every list stays open, so the standalone
+     expander and its arrow would be dead weight. */
+  .no-js .mn-group__toggle,
+  .no-js .mn-group__caret {
+    display: none;
   }
 
   .mn-list {

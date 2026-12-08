@@ -167,6 +167,28 @@
     open.addEventListener("focusin", clear);
   });
 
+  /* ── 2c. Mobile menu groups: link and expander are separate ─
+     Every list ships open so the menu works without JavaScript.
+     This collapses the groups that are not open and wires each
+     expander, without turning the group title into a toggle. */
+  doc.querySelectorAll("[data-mn-group]").forEach(function (group) {
+    var toggle = group.querySelector("[data-mn-toggle]");
+    var panel = group.querySelector("[data-mn-panel]");
+    if (!toggle || !panel) return;
+
+    function setOpen(open) {
+      group.classList.toggle("is-open", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      panel.hidden = !open;
+    }
+
+    setOpen(group.classList.contains("is-open"));
+
+    toggle.addEventListener("click", function () {
+      setOpen(!group.classList.contains("is-open"));
+    });
+  });
+
   /* ── 3. Reading progress ───────────────────────────────── */
   var bar = doc.querySelector("[data-progress]");
   var article = doc.querySelector(".article__body .prose, .docs__main .prose");

@@ -287,14 +287,31 @@
           </div>
 
           <nav aria-label="Mobile">
-            <details class="mn-group" open>
-              <summary class="mn-group__toggle">
-                <span>Guides</span>
-                <svg class="icon icon--xs mn-group__caret" aria-hidden="true">
-                  <use href="#i-chevron"></use>
-                </svg>
-              </summary>
-              <ul class="mn-list">
+            <div class="mn-group is-open" data-mn-group>
+              <div class="mn-group__head">
+                <a
+                  class="mn-group__label"
+                  href="{{ '/guides/' | relative_url }}"
+                  {% if page.url contains '/guides' %}
+                    aria-current="page"
+                  {% endif %}
+                >
+                  Guides
+                </a>
+                <button
+                  class="mn-group__toggle"
+                  type="button"
+                  aria-expanded="true"
+                  aria-controls="mn-guides"
+                  aria-label="Guides menu"
+                  data-mn-toggle
+                >
+                  <svg class="icon icon--xs mn-group__caret" aria-hidden="true">
+                    <use href="#i-chevron"></use>
+                  </svg>
+                </button>
+              </div>
+              <ul class="mn-list" id="mn-guides" data-mn-panel>
                 {%- for lvl in site.data.levels %}
                   <li>
                     <a href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}">
@@ -306,31 +323,68 @@
                 <li><a href="{{ '/guides/staying-safe/' | relative_url }}">Staying safe</a></li>
                 <li><a href="{{ '/guides/' | relative_url }}">All guides</a></li>
               </ul>
-            </details>
+            </div>
 
-            <details class="mn-group">
-              <summary class="mn-group__toggle">
-                <span>Journal</span>
-                <svg class="icon icon--xs mn-group__caret" aria-hidden="true">
-                  <use href="#i-chevron"></use>
-                </svg>
-              </summary>
-              <ul class="mn-list">
+            <div class="mn-group" data-mn-group>
+              <div class="mn-group__head">
+                <a
+                  class="mn-group__label"
+                  href="{{ '/news/' | relative_url }}"
+                  {% if page.url contains '/news'
+                    or page.layout == 'post'
+                    or page.layout == 'roundup'
+                  %}
+                    aria-current="page"
+                  {% endif %}
+                >
+                  Journal
+                </a>
+                <button
+                  class="mn-group__toggle"
+                  type="button"
+                  aria-expanded="true"
+                  aria-controls="mn-journal"
+                  aria-label="Journal menu"
+                  data-mn-toggle
+                >
+                  <svg class="icon icon--xs mn-group__caret" aria-hidden="true">
+                    <use href="#i-chevron"></use>
+                  </svg>
+                </button>
+              </div>
+              <ul class="mn-list" id="mn-journal" data-mn-panel>
                 <li><a href="{{ '/news/' | relative_url }}">Latest articles</a></li>
                 <li><a href="{{ '/news/categories/' | relative_url }}">By topic</a></li>
                 <li><a href="{{ '/roundups/' | relative_url }}">Monthly roundups</a></li>
                 <li><a href="{{ '/news/archive/' | relative_url }}">Full archive</a></li>
               </ul>
-            </details>
+            </div>
 
-            <details class="mn-group">
-              <summary class="mn-group__toggle">
-                <span>Resources</span>
-                <svg class="icon icon--xs mn-group__caret" aria-hidden="true">
-                  <use href="#i-chevron"></use>
-                </svg>
-              </summary>
-              <ul class="mn-list">
+            <div class="mn-group" data-mn-group>
+              <div class="mn-group__head">
+                <a
+                  class="mn-group__label"
+                  href="{{ '/resources/' | relative_url }}"
+                  {% if page.url contains '/resources' %}
+                    aria-current="page"
+                  {% endif %}
+                >
+                  Resources
+                </a>
+                <button
+                  class="mn-group__toggle"
+                  type="button"
+                  aria-expanded="true"
+                  aria-controls="mn-resources"
+                  aria-label="Resources menu"
+                  data-mn-toggle
+                >
+                  <svg class="icon icon--xs mn-group__caret" aria-hidden="true">
+                    <use href="#i-chevron"></use>
+                  </svg>
+                </button>
+              </div>
+              <ul class="mn-list" id="mn-resources" data-mn-panel>
                 <li><a href="{{ '/resources/glossary/' | relative_url }}">Glossary</a></li>
                 <li>
                   <a href="{{ '/resources/first-week/' | relative_url }}">First-week checklist</a>
@@ -338,22 +392,30 @@
                 <li><a href="{{ '/resources/faq/' | relative_url }}">FAQ</a></li>
                 <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
               </ul>
-            </details>
+            </div>
 
-            <details class="mn-group">
-              <summary class="mn-group__toggle">
-                <span>Elsewhere</span>
-                <svg class="icon icon--xs mn-group__caret" aria-hidden="true">
-                  <use href="#i-chevron"></use>
-                </svg>
-              </summary>
-              <ul class="mn-list">
+            <div class="mn-group" data-mn-group>
+              <div class="mn-group__head">
+                <button
+                  class="mn-group__label mn-group__label--button"
+                  type="button"
+                  aria-expanded="true"
+                  aria-controls="mn-elsewhere"
+                  data-mn-toggle
+                >
+                  <span>Elsewhere</span>
+                  <svg class="icon icon--xs mn-group__caret" aria-hidden="true">
+                    <use href="#i-chevron"></use>
+                  </svg>
+                </button>
+              </div>
+              <ul class="mn-list" id="mn-elsewhere" data-mn-panel>
                 <li><a href="{{ '/guidebook/' | relative_url }}">The guidebook</a></li>
                 <li><a href="{{ '/about/' | relative_url }}">About</a></li>
                 <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
                 <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
               </ul>
-            </details>
+            </div>
           </nav>
 
           <div class="drawer__foot">
