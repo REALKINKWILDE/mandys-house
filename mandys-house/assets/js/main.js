@@ -217,8 +217,9 @@
     toTop.addEventListener("click", function (event) {
       event.preventDefault();
       window.scrollTo({ top: 0, behavior: "smooth" });
-      var first = doc.querySelector(".skip-link");
-      if (first) first.focus({ preventScroll: true });
+      /* Focusing the skip link would reveal it on screen. Blurring returns
+         focus to the document, so the next Tab still starts at the top. */
+      toTop.blur();
     });
   }
 
