@@ -218,8 +218,11 @@ index, category pages, sitemap and feeds all reflect only what is live.
 - **Colour** uses `light-dark()` with `color-scheme`, so light and dark are declared once
   and the OS preference is followed. `html[data-theme]` overrides it; the choice is saved
   in `localStorage`. Older browsers fall back to the light palette.
-- **Type** is a system stack: an editorial serif for headings, a UI sans for body. No
-  webfonts are loaded, which is faster and leaks nothing to third parties.
+- **Type** is two self-hosted webfonts: Atkinson Hyperlegible for body text and UI, Literata
+  for the serif and display role. Both are OFL, latin-subset, served from `assets/fonts/`
+  with no third-party request, and cached for offline. The reading toggle in the header
+  switches on the wider letter and word spacing some readers need. `check_links.py` fails
+  the build if a `@font-face` points off-origin or at a file that is not shipped.
 - **Category colours** come from `--hue` set by `[data-cat]`, so every topic keeps a
   consistent accent without per-topic CSS.
 

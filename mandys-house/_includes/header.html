@@ -241,11 +241,25 @@
     </nav>
 
     <div class="header-tools">
-      <a class="icon-btn" href="{{ '/search/' | relative_url }}" aria-label="Search the site">
+      <a
+        class="icon-btn header-search"
+        href="{{ '/search/' | relative_url }}"
+        aria-label="Search the site"
+      >
         <svg class="icon" aria-hidden="true">
           <use href="#i-search"></use>
         </svg>
       </a>
+
+      <button
+        class="icon-btn text-toggle"
+        type="button"
+        data-spacing-toggle
+        aria-pressed="false"
+        aria-label="Wider text spacing"
+      >
+        <span class="text-toggle__glyph" aria-hidden="true">Aa</span>
+      </button>
 
       <button
         class="icon-btn theme-toggle"

@@ -64,6 +64,34 @@
 
   paintPictures();
 
+  /* ── 1b. Wider text spacing ─────────────────────────────
+     A reading preference rather than a theme. The values come from the British
+     Dyslexia Association guidance; 12% tracking is too wide to impose on
+     everyone, so it is a switch. The inline script in <head> restores it before
+     first paint, the same way the theme is restored. */
+  function paintSpacing(btn) {
+    btn.setAttribute(
+      "aria-pressed",
+      root.getAttribute("data-spacing") === "wide" ? "true" : "false"
+    );
+  }
+
+  doc.querySelectorAll("[data-spacing-toggle]").forEach(function (btn) {
+    paintSpacing(btn);
+    btn.addEventListener("click", function () {
+      var wide = root.getAttribute("data-spacing") === "wide";
+      if (wide) {
+        root.removeAttribute("data-spacing");
+      } else {
+        root.setAttribute("data-spacing", "wide");
+      }
+      try {
+        localStorage.setItem("mh-spacing", wide ? "normal" : "wide");
+      } catch (e) {}
+      paintSpacing(btn);
+    });
+  });
+
   /* ── 2. Mobile drawer: full-screen panel + accordions ────
      The panel, the expanders and the close control are all native
      <details>/<summary>, so the menu works with JavaScript off. This

@@ -8,6 +8,7 @@ Fails (exit 1) on any of:
   • future-dated posts leaking into the output
   • a sitemap index pointing at a missing child, or a <loc> with no file
   • a page loading a font or other subresource from a third-party origin
+  • a @font-face pointing at a remote URL or a file that is not shipped
 
 Run after `npm run build`. Exits 0 when clean.
 """
@@ -129,11 +130,11 @@ def site_host():
 def check_external():
     """Flag third-party subresources and the hints that would accompany them.
 
-    The site is deliberately single-origin: system font stacks, no CDN, no
-    analytics, so there is nothing legitimate to preconnect to. A `preconnect`
-    to a host we never load is dead weight, and pointing one at the social links
-    in the footer would open a connection to an adult platform on every page
-    view before the reader has clicked anything.
+    The site is deliberately single-origin: no CDN, no analytics, nothing to
+    preconnect to. A `preconnect` to a host we never load is dead weight, and
+    pointing one at the social links in the footer would open a connection to
+    an adult platform on every page view before the reader has clicked anything.
+    Fonts are self-hosted, so a font URL leaving this origin is still a failure.
     """
     findings = []
     own = site_host()
@@ -155,11 +156,22 @@ def check_external():
                     continue
                 findings.append((os.path.relpath(path, SITE), kind, match))
 
-    # Fonts must be system stacks; a @font-face means a download was introduced.
+    # Webfonts are allowed only when they are served from this site's own
+    # assets/fonts/ directory. The invariant is "no third-party request", not
+    # "no webfont": a remote URL here would reintroduce the dependency the rest
+    # of this check exists to prevent, and a missing file would mean the
+    # stylesheet points at a download that never arrives.
+    font_face = re.compile(r"@font-face\s*\{([^}]*)\}", re.S)
+    font_url = re.compile(r"url\(\s*[\"']?([^\"')]+)[\"']?\s*\)")
     for path in glob.glob(os.path.join(css_dir, "*.css")):
         src = open(path, encoding="utf-8", errors="ignore").read()
-        if "@font-face" in src:
-            findings.append((os.path.relpath(path, SITE), "font-face", "webfont declared"))
+        rel = os.path.relpath(path, SITE)
+        for block in font_face.findall(src):
+            for ref in font_url.findall(block):
+                if re.match(r"(?:https?:)?//", ref):
+                    findings.append((rel, "font-face", ref))
+                elif not os.path.isfile(os.path.normpath(os.path.join(css_dir, ref))):
+                    findings.append((rel, "font-face", "missing " + ref))
 
     return findings
 

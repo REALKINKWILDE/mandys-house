@@ -91,27 +91,102 @@
 }
 
 @layer tokens {
+  /* ── webfonts ─────────────────────────────────────────────────────────────
+     Two families, self-hosted, latin subset only. Nothing is fetched from a
+     third-party origin: the files sit in this site's own assets/fonts/, so the
+     "no third-party request" rule still holds, and check_links.py enforces
+     exactly that rather than banning @font-face outright.
+
+     Atkinson Hyperlegible (Braille Institute, OFL) is the body face. It
+     exaggerates the distinctions between the characters people confuse —
+     I l 1, 0 O, b d p q — and keeps apertures open.
+
+     Literata (OFL) is the serif, for display and titles. Open counters, low
+     stroke contrast, and an optical-size axis, which is the opposite of the
+     Didot that was here: a didone's hairlines vanish at reading sizes and
+     crowd letters together, the two things dyslexic readers notice first.
+
+     Licences travel with the files. Regenerate with the Google Fonts API if
+     you ever need a different subset. */
+  @font-face {
+    font-family: "Atkinson Hyperlegible";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/atkinson-hyperlegible-400-normal.woff2") format("woff2");
+    unicode-range:
+      U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+      U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  @font-face {
+    font-family: "Atkinson Hyperlegible";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/atkinson-hyperlegible-400-italic.woff2") format("woff2");
+    unicode-range:
+      U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+      U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  @font-face {
+    font-family: "Atkinson Hyperlegible";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/atkinson-hyperlegible-700-normal.woff2") format("woff2");
+    unicode-range:
+      U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+      U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  @font-face {
+    font-family: "Atkinson Hyperlegible";
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/atkinson-hyperlegible-700-italic.woff2") format("woff2");
+    unicode-range:
+      U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+      U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  @font-face {
+    font-family: Literata;
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("../fonts/literata-var-normal.woff2") format("woff2");
+    unicode-range:
+      U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+      U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
   /* ─────────────────────────────────────────────────────────── tokens ── */
   :root {
     color-scheme: light dark;
 
     /* type */
 
-    /* one serif for the whole site: a didone where the machine has one, with
-       old-style serifs as honest fallbacks rather than a webfont download */
+    /* One serif for the whole site. Literata is drawn for long-form reading
+       and has an optical-size axis, so the display sizes get display drawing
+       and the body-ish serif roles get sturdier strokes, from one file. */
     --font-display:
-      "Didot", "Bodoni 72", "Bodoni MT", "Playfair Display", "Iowan Old Style", "Palatino Linotype",
-      Palatino, Georgia, ui-serif, serif;
-
-    /* Didone hairlines are a display face: at the sizes titles and notes are set
-       in here they lose their thin strokes. This stack keeps the bookish voice
-       but is drawn for reading, so serif set below display size uses it. */
+      "Literata", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, ui-serif, serif;
     --font-serif-text:
-      "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, ui-serif, serif;
+      "Literata", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, ui-serif, serif;
+
+    /* Atkinson first; the system UI stack is a close-enough fallback. */
     --font-body:
-      ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial,
-      sans-serif;
+      "Atkinson Hyperlegible", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+    /* Display weight. Light text on a dark ground reads thinner than dark text
+       on a light one, so the serif gains a little weight in dark mode rather
+       than growing a second file. */
+    --weight-display: 600;
 
     /* Type ramp. Tailwind's size names anchor every step: each starts at one
        Tailwind size on a phone and ends at the next size on a wide screen.
@@ -463,6 +538,24 @@
   [data-cat="tone-6"] {
     --cat: hsl(14 82% 70%);
   }
+
+  /* Dark mode: light type on a dark ground reads thinner, so the serif display
+     face gains weight instead of gaining a second file. Atkinson has no
+     intermediate weight, so body text is left as it is. The manual toggle wins
+     over the system preference by specificity. */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --weight-display: 640;
+    }
+  }
+
+  html[data-theme="light"] {
+    --weight-display: 600;
+  }
+
+  html[data-theme="dark"] {
+    --weight-display: 640;
+  }
 }
 
 @layer base {
@@ -485,7 +578,7 @@
   h3,
   h4 {
     font-family: var(--font-display);
-    font-weight: 600;
+    font-weight: var(--weight-display);
     line-height: 1.1;
     letter-spacing: -0.018em;
     text-wrap: balance;
@@ -1103,6 +1196,7 @@
   }
 
   .no-js .theme-toggle,
+  .no-js .text-toggle,
   .no-js .to-top {
     display: none;
   }
@@ -10557,6 +10651,45 @@
     letter-spacing: 0.16em;
     text-transform: uppercase;
     color: var(--accent);
+  }
+
+  /* ── reading preferences ──────────────────────────────────────────────────
+     Body copy runs without the common ligatures: a fused `fi` or `fl` is the
+     exact effect the reading guidance warns about. Headings keep theirs. */
+  .prose :is(p, li, dd, dt, td, th, figcaption, blockquote) {
+    font-variant-ligatures: none;
+  }
+
+  /* Wider text spacing, opt-in. The British Dyslexia Association numbers are
+     the right answer for some readers and the wrong default for everyone: 12%
+     tracking on every paragraph widens the measure and slows ordinary reading.
+     So it is a switch, remembered like the theme is. */
+  html[data-spacing="wide"] .prose :is(p, li, dd, dt, td, th, figcaption, blockquote) {
+    letter-spacing: 0.12em;
+    word-spacing: 0.16em;
+    line-height: 1.8;
+  }
+
+  .text-toggle__glyph {
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 650;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+
+  .text-toggle[aria-pressed="true"] {
+    background: var(--surface-2);
+    color: var(--ink);
+  }
+
+  /* On a narrow phone the header holds four controls, and four is one too
+     many: the wordmark was being cut to "Mandy…". Search is in the drawer and
+     the footer, so the icon steps aside there and the name stays whole. */
+  @media (max-width: 30rem) {
+    .header-search {
+      display: none;
+    }
   }
 }
 

@@ -18,7 +18,7 @@ module MandysHouse
     # Never cache the worker itself, or the manifest describing what to cache.
     SKIP_FILES = ["sw.js", "precache.json"].freeze
 
-    ASSET_EXTENSIONS = %w[.css .js .webmanifest .svg .png .ico].freeze
+    ASSET_EXTENSIONS = %w[.css .js .webmanifest .svg .png .ico .woff2].freeze
     ASSET_PREFIXES = ["assets/images/", "assets/icons/", "assets/img/"].freeze
 
     def self.url_for(relative)

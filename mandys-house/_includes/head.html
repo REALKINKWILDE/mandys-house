@@ -6,6 +6,9 @@
     if (saved === 'light' || saved === 'dark') {
       document.documentElement.setAttribute('data-theme', saved);
     }
+    if (localStorage.getItem('mh-spacing') === 'wide') {
+      document.documentElement.setAttribute('data-spacing', 'wide');
+    }
   } catch (e) {}
 </script>
 
@@ -130,22 +133,37 @@
 <meta name="mh-sw-version" content="{{ site.asset_version }}">
 
 <!--
-  No resource hints, on purpose.
+  No resource hints to third-party origins, on purpose.
 
-  Every page here is single-origin: system font stacks with no @font-face, no
-  CDN, no analytics, no embeds. Lighthouse counts one origin and nine requests,
-  so there is nothing to preconnect or prefetch, and a hint to an origin we
-  never load is dead weight.
+  Every page here is single-origin: the two webfonts are served from
+  assets/fonts/ on this host, and there is no CDN, no analytics and no embed.
+  That leaves nothing to preconnect or DNS-prefetch. A preconnect to the
+  footer's Telegram or Stripchat link would open a connection to an adult
+  platform on every page view, before the reader has clicked anything, and
+  hand that host and their DNS resolver a log of the visit.
 
-  The footer's Telegram and Stripchat links are navigations, not subresources,
-  so they must not be preconnected or DNS-prefetched. A preconnect there would
-  open a connection to an adult platform on every page view — before the reader
-  has clicked anything — and hand that host, and whichever DNS resolver they
-  use, a log of the visit. That is the opposite of what this site is for.
+  The two woff2 files below are preloaded because they are needed for first
+  paint and the browser only discovers them once it has parsed the stylesheet.
+  `crossorigin` is required on font preloads even same-origin, or the file is
+  fetched twice.
 
-  `_build/check_links.py` fails the build if a third-party subresource or an
-  @font-face ever appears, so this stays true by accident as well as by intent.
+  `_build/check_links.py` fails the build on any third-party subresource, and
+  on a @font-face whose src is not a local file under assets/fonts/.
 -->
+<link
+  rel="preload"
+  href="{{ '/assets/fonts/atkinson-hyperlegible-400-normal.woff2' | relative_url }}"
+  as="font"
+  type="font/woff2"
+  crossorigin
+>
+<link
+  rel="preload"
+  href="{{ '/assets/fonts/literata-var-normal.woff2' | relative_url }}"
+  as="font"
+  type="font/woff2"
+  crossorigin
+>
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <link
   rel="alternate"
