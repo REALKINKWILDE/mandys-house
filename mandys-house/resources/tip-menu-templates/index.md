@@ -2,7 +2,7 @@
 layout: page
 title: "Tip menu templates"
 subtitle: "Three complete menus you can copy, cut down and price as your own."
-description: "Worked tip menu templates for Stripchat models: a non-nude menu, a teasing-to-nude ladder and a kink and roleplay menu, with token prices and what each item pays you."
+description: "Worked tip menu templates for Stripchat models: non-nude, teasing and kink menus with token prices and earnings, plus the same ladder in sporty, elegant and soft-domme voices."
 permalink: /resources/tip-menu-templates/
 eyebrow: "Templates"
 ---
@@ -122,10 +122,40 @@ anything on it, on any day.
 
 ---
 
+## The same ladder in three voices
+
+Persona changes the wording, not the economics. These three menus use identical token
+prices and the same non-nude content — only the language moves. Rename the rows in the
+first menu and you have any of them.
+
+Earnings are tokens × $0.05, as above.
+
+| Tokens | Sporty | Elegant | Soft-domme |
+| ---: | --- | --- | --- |
+| 5 | Say hey | Good evening, by name | Say hello |
+| 12 | Flex for you | A slow smile | Use my title |
+| 20 | Show my kit | Show my dress | Ask permission |
+| 30 | Team pose | Turn in the light | Sit and listen |
+| 50 | Ten-second sprint dance | One sip of wine | One instruction |
+| 75 | Stretch and hold | Slow waltz | Two-minute scene |
+| 100 | Choose my drill | Choose my next pose | Choose my next order |
+| 150 | One minute of coaching | One minute of undivided attention | Ten-minute scene |
+| 250 | Pick my next move | Choose the music | Write your own rule |
+| 500 | You are my MVP | You are my favourite tonight | You are mine for the evening |
+
+The point is that none of these cost more to deliver than the others. A voice is free; the
+ladder is what you are actually pricing. If a persona menu needs different prices, that is a
+signal you have changed the content, not just the language.
+
+Soft-domme here is verbal roleplay — titles, permissions, instructions. Agree the limits
+with yourself before you publish it, and price only what you will do on a bad day, the same
+as any other item.
+
 ## Turning a template into your menu
 
 1. **Pick one template**, not three. A menu that mixes a playful tier, a nude tier and a
-   kink tier in one list reads as an argument with itself.
+   kink tier in one list reads as an argument with itself. Pick the voice that matches your
+   persona, and keep the prices.
 2. **Cut it to twelve to eighteen items.** Long menus cause decision fatigue and cost you
    sales.
 3. **Delete anything you would resent doing** on a bad day. This is the only rule that has

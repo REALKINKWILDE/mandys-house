@@ -76,7 +76,10 @@ If you can't complete it, you don't have positioning yet — you have a profile.
 - Same **name, colours, and tone** on Stripchat and everywhere else.
 - Bio and Topic use the **same words** a viewer would search.
 - Your **menu and shows match the promise**. A mismatch between the bio and the room is
-  the fastest way to lose trust, and trust is what converts.
+  the fastest way to lose trust, and trust is what converts. The
+  [tip menu templates]({{ '/resources/tip-menu-templates/#the-same-ladder-in-three-voices' | relative_url }})
+  show the same ladder written in three different voices, which is what this looks like in
+  practice.
 
 - Your **schedule reinforces the identity** — a "late-night" brand that streams at 10am
   is a contradiction.
