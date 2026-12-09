@@ -59,10 +59,15 @@ resentment.
 
 ## Onboarding
 
-- Welcome members **by name**, ideally on stream.
-- Tell them **exactly** what they get, and when.
-- Deliver the **first perk quickly**, so membership feels real rather than theoretical.
-- Set expectations: how often content drops, how to reach you within platform rules.
+The first week decides whether they renew.
+
+{:.steps}
+
+1. **Welcome members by name**, ideally on stream.
+2. **Tell them exactly what they get**, and when.
+3. **Deliver the first perk quickly**, so membership feels real rather than theoretical.
+4. **Set expectations**: how often content drops, and how to reach you within platform
+   rules.
 
 ## Reducing churn
 

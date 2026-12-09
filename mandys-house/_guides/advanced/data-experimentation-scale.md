@@ -35,6 +35,8 @@ good stream.
 
 ## Experiment design
 
+{:.steps}
+
 1. **Hypothesis** — specific and falsifiable: "raising the wheel to 40 tokens keeps usage
    roughly flat and lifts revenue per hour."
 

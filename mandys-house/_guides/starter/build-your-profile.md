@@ -24,15 +24,17 @@ This guide builds a profile that ranks, and more importantly converts.
 
 ## The fields, in priority order
 
-Fill all of these before you stream:
+Fill all of these before you stream, in this order — later fields lean on earlier ones.
 
-- **Bio** — what the show is, in the words a viewer would use.
-- **Tip Menu** — described activities with prices (guide 6).
-- **Goal and Topic** — set per broadcast.
-- **Background photo or video** — on-brand and uncluttered.
-- **Gallery** — public photos and at least one video.
-- **Schedule** — when you're actually live.
-- **Social links** — no personal information.
+{:.steps}
+
+1. **Write the bio** — what the show is, in the words a viewer would use.
+2. **Build the Tip Menu** — described activities with prices (guide 6).
+3. **Set the Goal and Topic** — per broadcast, not once for all time.
+4. **Add a background** — a photo or video, on-brand and uncluttered.
+5. **Fill the gallery** — public photos and at least one video.
+6. **Publish the schedule** — the hours you actually keep.
+7. **Add social links** — with no personal information in them.
 
 ## Writing the bio
 

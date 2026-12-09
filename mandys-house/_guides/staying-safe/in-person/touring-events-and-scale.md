@@ -16,6 +16,16 @@ you're tired.
 
 This guide is about the systems that hold up when you're not at your best.
 
+{:.steps}
+
+1. **Decide whether the trip makes sense** before you book anything.
+2. **Book accommodation you control**, so your room stays your base.
+3. **Plan arrival and movement**, and make sure someone knows where you are.
+4. **Set the rules for events and meetups** before you are in the room.
+5. **Agree terms with security, assistants and drivers** in advance.
+6. **Carry a money and health plan** that survives a bad week.
+7. **Write the emergency plan** before you need it.
+
 ## Before you book anything
 
 The first question isn't where to stay. It's whether the trip makes sense at all.

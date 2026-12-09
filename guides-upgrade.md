@@ -22,7 +22,7 @@ Two components fix that without rewriting the guides:
 2. **A figure** — an inline SVG diagram between two hairlines, with a numbered caption.
    Just over 1 KB of markup, no extra request, recolours with the theme, prints.
 
-Both are now in `assets/css/main.css` and demonstrated in the equipment guide.
+Both are now in `assets/css/main.css` and used across 21 of the 37 guides.
 
 ---
 
@@ -230,33 +230,66 @@ is visible text and does the teaching:
 
 ---
 
-## What to do next, guide by guide
+## What was changed
 
-| Guide | Add | Why |
+21 of the 37 guides were updated. Three figures were drawn and one is reused.
+
+### Step sequences (20 guides)
+
+| Level | Guides |
+| --- | --- |
+| Starter | `signup-verification-security`, `equipment-tech-setup`, `build-your-profile`, `first-broadcast`, `getting-discovered`, `converting-viewers` |
+| Intermediate | `stream-production`, `content-social-funnel`, `analytics-experimentation`, `fanclub-recurring-revenue`, `financial-management` |
+| Advanced | `brand-content-scale`, `data-experimentation-scale`, `legal-tax-compliance`, `studio-agency-operations` |
+| Staying safe | `meeting-someone-for-the-first-time`, `collaborating-in-person`, `touring-events-and-scale`, `accounts-devices-trail`, `doxxing-harassment-and-leaks` |
+
+Six of these already had a numbered list — the change was ordering it, tightening the
+wording and adding the class. The rest gained a sequence that the sections already implied:
+the sign-up flow, the studio set-up, the first broadcast, the meeting, the tour.
+
+### Figures (3 drawn, 4 placements)
+
+| Figure | Used in | Shows |
 | --- | --- | --- |
-| `equipment-tech-setup` | **Done** — 6-step setup order, 1 figure | The most physical guide on the site |
-| `signup-verification-security` | **Done** — 3-step account sequence | The flow was written as one prose sentence |
-| `first-broadcast` | Steps for the run-up and shutdown; figure of framing (headroom, eye line) | Steps exist but stop at "going live" |
-| `30-day-launch-plan` | Timeline figure, weeks 1–4 | 28 checkboxes with no shape around them |
-| `tokens-pricing-tip-menu` | Ladder figure: impulse → mid → anchor | The table shows tiers; the drawing shows the shape people buy |
-| `build-your-profile` | Steps for the build order | Seven numbered items already; make them a sequence |
-| `meeting-someone-for-the-first-time` | Steps: before, at, after | The order is the safety mechanism |
-| `collaborating-in-person` | Steps: agree, meet, follow up | Same |
-| `touring-events-and-scale` | Steps: book, travel, on the day, after | Same |
-| `accounts-devices-trail` | Steps for building the inventory | It is literally a list you build |
-| `legal-tax-compliance` | Steps for registration order | Order changes what you can do next |
+| `studio-light` | `equipment-tech-setup`, `stream-production` | Where the light sits relative to camera and background |
+| `frame` | `first-broadcast` | Headroom, eye line and shoulders inside the frame |
+| `menu-ladder` | `tokens-pricing-tip-menu` | Impulse → mid → anchor, and where the money is |
 
-Deliberately left alone: the conceptual advanced guides, `offer-architecture` (its table
-is already the diagram), and every `## Checklist`.
+`studio-light` is reused rather than redrawn: the equipment guide explains the setup, and
+the production guide references it from the lighting section.
 
-### Suggested order of work
+### Left alone, deliberately (16 guides)
 
-1. The starter set — those guides are read by people doing the thing for the first time,
-   which is when a sequence helps most.
-2. The safety set — longest guides, most consequential, most procedural.
-3. Everything else, if it earns its place.
+`how-stripchat-works`, `legal-privacy-safety`, `understanding-stripscore`,
+`money-payouts-burnout`, `retention-community`, `30-day-launch-plan`, `advanced-pricing`,
+`chat-moderation`, `collaborations-cross-promo`, `offer-architecture`,
+`persona-brand-positioning`, `business-model-strategy`, `lifecycle-conversion`,
+`longevity-sustainability`, `retention-engineering`, `opsec-as-a-system`.
 
-Roughly three guides an hour once the pattern is familiar.
+Why, in four groups:
+
+- **Conceptual.** They argue a position — how scoring works, why retention beats reach, what
+  the lifecycle looks like. A numbered list would imply a procedure that does not exist.
+- **Already ordered.** `30-day-launch-plan` is four weeks with checkboxes; the order is the
+  document. Adding a summary sequence would duplicate it.
+- **Already a diagram.** `offer-architecture`'s ladder table does the job a drawing would do.
+- **Orderless by nature.** `opsec-as-a-system` asks four questions; `chat-moderation` supplies
+  scripts to use when needed, not a sequence to follow.
+
+Every `## Checklist` is untouched. They are verification lists, not instructions, and
+converting them would destroy the one thing they are good at.
+
+---
+
+## If you add another one
+
+1. Read the guide and ask whether the reader has an *order* to follow, or merely a set of
+   things to know. Only the first gets a sequence.
+2. Write the steps as one action per line, verb first, bold phrase carrying the action.
+3. Point each step at the section that explains it, rather than restating the section.
+4. For a figure, start from the canvas size and label size in the section above, then draw
+   only what the caption needs to explain.
+5. Run `npm run check`, then look at it at 390 and 1440.
 
 ---
 

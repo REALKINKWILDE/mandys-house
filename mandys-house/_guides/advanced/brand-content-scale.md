@@ -24,6 +24,8 @@ One page is enough, and it's what keeps the brand intact when you're tired or de
 
 A pipeline, not a mood:
 
+{:.steps}
+
 1. **Ideas** — a running bank, sorted by your pillars (I6).
 2. **Batch creation** — one session, many assets.
 3. **Edit and repurpose** — clips, stills, quotes, stories.

@@ -14,6 +14,8 @@ This guide goes past "buy a mic" into configuring a reliable broadcast.
 
 ## The quality stack, in order of impact
 
+{:.steps}
+
 1. **Audio** — clean, close, no echo. The fastest way to empty a room.
 2. **Lighting** — flattering and consistent.
 3. **Stability** — no buffering, no dropped frames.
@@ -43,6 +45,8 @@ Spend in that order. Upgrading the camera while the audio is bad is the classic 
 - **Match colour temperature** across lights. Warm and cool together look cheap.
 - Avoid a window behind you; you become a silhouette.
 - Check the result on the camera preview, not with your eyes.
+
+{% include figures/studio-light.html caption="Side view of a basic setup. The key light sits between you and the camera, slightly above eye level; a window behind you turns you into a silhouette." %}
 
 ## Camera
 

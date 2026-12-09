@@ -56,14 +56,18 @@ before you build a habit around one.
 
 ## The repurposing engine
 
-One shoot should produce a week of posts:
+One shoot should produce a week of posts.
 
-- One long clip → several short ones.
-- One photo set → stills for social, your gallery, and an album.
-- One idea → a text post, a clip, and a story.
+{:.steps}
 
-Batch the creation so you're not inventing content daily. Batching is also what makes a
-sustainable cadence possible.
+1. **Plan the shoot around its outputs** — one long clip, one photo set, a few talking
+   points.
+2. **Cut the long clip into short ones**, each with its own hook.
+3. **Pull stills from the set** for social, your gallery, and an album.
+4. **Turn one idea into three things** — a text post, a clip, and a story.
+5. **Schedule the week in one sitting**, so you are not inventing content daily.
+
+Batching is also what makes a sustainable cadence possible.
 
 ## Teasers that convert
 

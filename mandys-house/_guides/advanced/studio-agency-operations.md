@@ -52,6 +52,8 @@ depends on your contract and your jurisdiction. Ask someone qualified.
 
 ## Hiring, in order
 
+{:.steps}
+
 1. **Editor** — clips, thumbnails, repurposing. Biggest leverage first.
 2. **Assistant** — scheduling, admin, first-pass replies.
 3. **Moderator** — chat and community safety.

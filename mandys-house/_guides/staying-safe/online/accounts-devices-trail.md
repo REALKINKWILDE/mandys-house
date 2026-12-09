@@ -135,6 +135,8 @@ metadata. Uploading the original hands that over.
 
 Move quickly and in this order. Panic is normal; the sequence still works.
 
+{:.steps}
+
 1. **Change the email password** and enable 2FA on it if it isn't on.
 2. **Change the Stripchat password** and check the email address on the account hasn't moved.
 3. **Check payout and payment settings** for details you didn't set. Report anything wrong to

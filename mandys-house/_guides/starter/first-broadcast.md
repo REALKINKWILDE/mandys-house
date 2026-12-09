@@ -31,7 +31,11 @@ Treat the first few streams as practice with an audience, not a performance revi
 - [ ] Background loaded.
 - [ ] Phone silenced; notifications off.
 
+{% include figures/frame.html caption="Example: eye-level framing. Keep a strip of headroom above the head, put the eyes in the upper part of the frame, and let the shoulders fill the bottom." %}
+
 ## Going live
+
+{:.steps}
 
 1. Start the broadcast and check the preview actually looks and sounds right.
 2. Confirm your chat and moderation settings.

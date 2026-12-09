@@ -19,6 +19,17 @@ mention a third person would be filming, someone thought the split was different
 
 This guide is about making those problems unlikely, and survivable when they happen anyway.
 
+{:.steps}
+
+1. **Verify before you meet** — who they are, who else will be there, and what the rules
+   require.
+2. **Agree it in writing**, even if it is five lines.
+3. **Treat consent as ongoing**, not as a yes you collected once.
+4. **Settle the space and the logistics** before the day arrives.
+5. **Settle the footage** — who can post what, where, and for how long.
+6. **Settle the money** the same way you settled the footage.
+7. **Debrief afterwards**, including when it went wrong.
+
 ## Verify before you meet
 
 This is the part people skip because it feels rude. It isn't. Every serious collaborator

@@ -23,19 +23,18 @@ This guide is organised by time, because the order matters more than the intensi
 
 ## The first hour: stop, capture, don't engage
 
-- **Don't reply.** Not to the harasser, not to the extortionist, not to the account that
-  "just wants to warn you". Replying gives them the reaction they wanted and confirms the
-  account is live.
+{:.steps}
 
-- **Capture everything before you report it.** Screenshot with the URL bar, the timestamp and
-  the username visible. Save the page address, not just the picture.
-
-- **Don't delete your own posts yet.** If someone is building a story out of your content,
-  deleting it can look like a confession and destroys your own record. Hide or archive first,
-  delete later.
-
-- **Write down the timeline.** What you saw, when you saw it, where. A plain text file with
-  dates beats memory at 3am.
+1. **Don't reply.** Not to the harasser, not to the extortionist, not to the account that
+   "just wants to warn you". Replying gives them the reaction they wanted and confirms the
+   account is live.
+2. **Capture everything before you report it.** Screenshot with the URL bar, the timestamp
+   and the username visible. Save the page address, not just the picture.
+3. **Don't delete your own posts yet.** If someone is building a story out of your content,
+   deleting it can look like a confession and destroys your own record. Hide or archive
+   first, delete later.
+4. **Write down the timeline.** What you saw, when you saw it, where. A plain text file with
+   dates beats memory at 3am.
 
 ## The next few hours: contain
 

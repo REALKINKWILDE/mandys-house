@@ -1,0 +1,41 @@
+{%- comment -%}
+  Guide figure: the shape of a tip menu.
+
+  Three bars, drawn as outlines so they read in either theme. Deliberately no
+  prices: the drawing shows the shape people buy, and the guide supplies the
+  numbers.
+
+  Params:
+    caption – sentence describing what the diagram shows (required)
+{%- endcomment -%}
+<figure class="figure">
+  <div class="figure__art">
+    <svg
+      viewBox="0 0 420 240"
+      role="img"
+      aria-labelledby="fig-menu-ladder-title"
+      focusable="false"
+    >
+      <title id="fig-menu-ladder-title">
+        Three menu tiers drawn as ascending bars: impulse, mid, anchor, with most sales in the
+        middle tier.
+      </title>
+
+      <g fill="none" stroke="currentColor" stroke-width="1.5">
+        <!-- baseline -->
+        <path d="M30 200h360" />
+
+        <!-- bars -->
+        <rect x="60" y="130" width="70" height="70" />
+        <rect x="175" y="80" width="70" height="120" />
+        <rect x="290" y="30" width="70" height="170" />
+      </g>
+
+      <text class="figure__label" x="210" y="72" text-anchor="middle">MOST SALES</text>
+      <text x="95" y="222" text-anchor="middle">impulse</text>
+      <text x="210" y="222" text-anchor="middle">mid</text>
+      <text x="325" y="222" text-anchor="middle">anchor</text>
+    </svg>
+  </div>
+  <figcaption>{{ include.caption }}</figcaption>
+</figure>

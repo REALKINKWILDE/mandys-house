@@ -59,7 +59,10 @@ Keep records good enough that an accountant can work with them.
 
 ## Reinvestment order
 
-Put profit back into whatever raises revenue per hour or removes a bottleneck:
+Put profit back into whatever raises revenue per hour or removes a bottleneck, in this
+order:
+
+{:.steps}
 
 1. **Audio** — the best return per pound, by a distance.
 2. **Lighting** — cheap, immediate visual gain.

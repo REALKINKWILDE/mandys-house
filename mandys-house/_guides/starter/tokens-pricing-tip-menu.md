@@ -66,6 +66,8 @@ Then:
 - **Use a Goal** to give spending a target, and note that an Epic Goal can keep
   accumulating while you're offline.
 
+{% include figures/menu-ladder.html caption="Example: the shape of a menu. The middle tier does most of the selling, and the anchor above it makes the middle look reasonable." %}
+
 ## An example menu (adapt the items and prices)
 
 | Item | Price | Role |

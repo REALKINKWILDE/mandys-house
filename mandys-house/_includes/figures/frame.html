@@ -1,0 +1,46 @@
+{%- comment -%}
+  Guide figure: eye-level framing.
+
+  Canvas 420 × 240 with 19–21 unit labels, capped at 28rem in the stylesheet,
+  so the type stays at or above body size on a phone. The eye line is drawn in
+  two segments so it does not cut across the face.
+
+  Params:
+    caption – sentence describing what the diagram shows (required)
+{%- endcomment -%}
+<figure class="figure">
+  <div class="figure__art">
+    <svg
+      viewBox="0 0 420 240"
+      role="img"
+      aria-labelledby="fig-frame-title"
+      focusable="false"
+    >
+      <title id="fig-frame-title">
+        Eye-level framing: a strip of headroom above the head, the eyes in the upper part of the
+        frame, and the shoulders filling the bottom.
+      </title>
+
+      <g fill="none" stroke="currentColor" stroke-width="1.5">
+        <!-- frame -->
+        <rect x="30" y="36" width="360" height="200" />
+
+        <!-- head and shoulders -->
+        <circle cx="210" cy="121" r="45" />
+        <path d="M150 236C150 140 270 140 270 236" />
+
+        <!-- headroom dimension -->
+        <path d="M46 36v40M40 36h12M40 76h12" />
+      </g>
+
+      <g stroke="currentColor" stroke-width="1" stroke-dasharray="4 5">
+        <path d="M30 112h130" />
+        <path d="M290 112h100" />
+      </g>
+
+      <text class="figure__label" x="60" y="66">HEADROOM</text>
+      <text x="384" y="104" text-anchor="end">eye line</text>
+    </svg>
+  </div>
+  <figcaption>{{ include.caption }}</figcaption>
+</figure>

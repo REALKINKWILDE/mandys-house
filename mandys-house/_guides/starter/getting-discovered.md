@@ -95,6 +95,8 @@ compliant:
 
 ## A simple discovery routine
 
+{:.steps}
+
 1. **Before launch:** finished profile, honest tags, clear Topic, populated gallery, three
    teaser posts, link-in-bio live.
 

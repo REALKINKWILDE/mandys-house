@@ -39,6 +39,8 @@ any given moment.
 
 You're not selling; you're making it easy to say yes.
 
+{:.steps}
+
 1. **Greet** people by name as they arrive.
 2. **Ask** something simple: what they like, how they found you.
 3. **Recommend** the relevant option — a menu item, a private, the Fan Club — based on

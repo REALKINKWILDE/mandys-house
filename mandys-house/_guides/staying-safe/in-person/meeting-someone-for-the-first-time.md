@@ -19,6 +19,19 @@ All three deserve the same preparation, and the first rule is the one people ski
 > because you said "maybe" six weeks ago. Changing your mind is allowed at any point, including
 > on the way there.
 
+The order matters more than any single item in it.
+
+{:.steps}
+
+1. **Decide what the meeting is** before you agree to it — a date, a collab, or a business
+   meeting.
+2. **Screen the person** and confirm they are who they say they are.
+3. **Choose the venue and the time** for a clean exit, not for their convenience.
+4. **Tell someone** where you will be, with whom, and when to check in.
+5. **Settle the money rules** in advance, so nothing is negotiated at the table.
+6. **Decide how you leave**, and use it the moment something feels wrong.
+7. **Debrief afterwards**, while the details are still fresh.
+
 ## Decide what the meeting is before you agree to it
 
 "Meet up" covers a lot of ground, and ambiguity is where people get pressured.

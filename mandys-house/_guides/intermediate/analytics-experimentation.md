@@ -79,10 +79,12 @@ These are the numbers that decide whether growth is real or just turnover.
 
 ## The twenty-minute weekly review
 
-- Update the spreadsheet.
-- Compute revenue per hour and the key conversions.
-- Write down **one** win and **one** problem.
-- Choose **one** change for next week.
+{:.steps}
+
+1. **Update the spreadsheet.**
+2. **Compute revenue per hour** and the key conversions.
+3. **Write down one win and one problem.**
+4. **Choose one change** for next week.
 
 That ritual alone puts you ahead of most of the platform — not because the numbers are
 magic, but because most people never look.

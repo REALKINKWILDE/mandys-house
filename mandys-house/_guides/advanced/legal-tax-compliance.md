@@ -12,6 +12,21 @@ maps the areas to get right and when to pay for professional help.
 It is **general information, not legal or tax advice**. Your obligations depend on where
 you live, and no website can tell you what they are.
 
+## The order most people tackle this in
+
+Local rules decide the detail. This is the sequence that keeps one step from blocking the
+next.
+
+{:.steps}
+
+1. **Decide the business structure**, and register it if your country requires that.
+2. **Open a separate bank account** for the work, before the first payment lands.
+3. **Start the records** — income, expenses, and the date each one arrived.
+4. **Put contracts in writing**, including the ones with collaborators.
+5. **Register for tax** once you pass the threshold where you live.
+6. **Keep verification and consent records** with the rest of the paperwork.
+7. **Pay for professional advice** when the numbers justify it.
+
 ## Business structure
 
 - **Sole trader or individual** — simplest. You and the business are the same legal
