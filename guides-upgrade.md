@@ -1,0 +1,295 @@
+# Guides: steps, diagrams, and what to add
+
+An audit of the 37 guides plus the instructional patterns worth adopting. Written for
+whoever edits the guides next, not for visitors.
+
+Audited 8 December 2026. Numbers come from `_guides/**/*.md` and the built site.
+
+---
+
+## The short version
+
+The prose is fine. Reading age, sentence length and structure all sit where they should.
+What the guides lack is **shape**: 21 of 37 have no ordered sequence, and **none of the 37
+contains a single image**. Instructions are written as sentences inside sections, which
+works when you are reading and fails when you are setting up a ring light with both hands
+busy.
+
+Two components fix that without rewriting the guides:
+
+1. **A step sequence** — an `<ol>` with the number in the margin. Ten minutes per guide,
+   no new bytes.
+2. **A figure** — an inline SVG diagram between two hairlines, with a numbered caption.
+   Just over 1 KB of markup, no extra request, recolours with the theme, prints.
+
+Both are now in `assets/css/main.css` and demonstrated in the equipment guide.
+
+---
+
+## What is there now
+
+| Measure | Value |
+| --- | --- |
+| Guides | 37 (13 starter, 8 intermediate, 8 advanced, 8 safety) |
+| Total words | 31,563 |
+| Mean length | 853 words (range 563–1,479) |
+| H2 sections per guide | 7–13 |
+| Guides with a numbered sequence | 16 |
+| Guides with no sequence at all | 21 |
+| Guides with a table | 14 |
+| Guides ending in a checklist | 37 |
+| **Images in any guide** | **0** |
+
+Two more figures worth knowing:
+
+- The six safety guides run 1,382–1,479 words, roughly double a starter guide, and carry
+  the most consequential content on the site.
+- `analytics-experimentation` and `studio-agency-operations` already run to ten numbered
+  items each. The appetite for sequence exists; it just is not standardised.
+
+The site-wide prose stats (`npm run lint:prose`) are healthy: mean sentence 9.4 words,
+reading ease 67, grade 6.2. The problem is not the words. It is that a reader with flour
+on their hands cannot see where they are in a procedure.
+
+### Where a sequence already exists
+
+`first-broadcast`, `build-your-profile`, `converting-viewers`, `getting-discovered`,
+`advanced-pricing`, `analytics-experimentation`, `financial-management`,
+`offer-architecture`, `persona-brand-positioning`, `stream-production`,
+`accounts-devices-trail`, `opsec-as-a-system`, `brand-content-scale`,
+`business-model-strategy`, `data-experimentation-scale`, `studio-agency-operations`.
+
+Most are partial: one numbered list in an otherwise bulleted guide.
+
+### Where it is missing and clearly needed
+
+| Guide | Why |
+| --- | --- |
+| `signup-verification-security` | A literal sequence — account, verification, 2FA — written as prose ("The flow is roughly…") |
+| `equipment-tech-setup` | Physical setup order; each step changes what the next one looks like |
+| `first-broadcast` | Has steps inside "Going live" but no run-up or shutdown sequence |
+| `accounts-devices-trail` | An inventory you build in a fixed order |
+| `meeting-someone-for-the-first-time` | Before, at the meeting, after — the order is the safety mechanism |
+| `collaborating-in-person` | Same shape, longer |
+| `touring-events-and-scale` | Before booking, on the day, after |
+| `legal-tax-compliance` | Registration order changes what you can do next |
+
+### Where it would be wrong
+
+`longevity-sustainability`, `retention-engineering`, `chat-moderation`,
+`legal-privacy-safety`, `lifecycle-conversion` are conceptual. They argue a position; a
+numbered list would imply a procedure that does not exist. Leave them.
+
+---
+
+## What the research actually says
+
+Four sources set the rules below. They agree with each other more than they disagree.
+
+**GOV.UK Design System, step-by-step navigation.** Use the pattern when a journey has a
+specific start and end point, needs several pieces of guidance, and is easier when done in
+a particular order. Do **not** use it when the reader only needs to read, or when there is
+no helpful order. That is exactly the split in the table above.
+
+Two details from their research are worth copying: steps are numbered because users
+navigate by number, and any step that is optional or conditional should be a sub-heading
+inside a step rather than an extra number in the sequence.
+
+**GOV.UK content design, Images.** Diagrams belong in SVG, because they scale for people
+who zoom. Do not use colour alone to carry meaning. Draw with as few shapes as possible,
+show where the process starts, and keep it black and white. Above all: *do not use the
+image to convey information without also explaining it in the text*. Infographics get a
+plain-text version next to them.
+
+**W3C WAI, Complex Images.** A diagram needs two parts: a short description naming it and,
+where the drawing carries real information, a longer description in the page. They also
+make the point that long descriptions are difficult for people with low vision or limited
+subject knowledge, so simplifying the drawing is itself an accessibility fix.
+
+**Google Search Central changelog.** The How-to rich result was removed on 14 September
+2023, and the documentation with it. The FAQ rich result followed in May 2026. So:
+
+- Do not add `HowTo` structured data. It buys nothing and will not render.
+- A step sequence is for humans. Its value is in the markup (`<ol>` announces "2 of 5")
+  and in the reader's eye, not in a search feature.
+- The site currently carries no JSON-LD at all. That is a separate question from this one.
+
+**One thing the research does not support:** stock photography as instruction. A photo of
+a stranger at a desk teaches nothing about *your* desk. On this site, photographs are
+atmosphere and diagrams are instruction, and the two should not be swapped.
+
+---
+
+## Pattern 1: the step sequence
+
+### When to use it
+
+- There is an order, and getting it wrong wastes the reader's time.
+- Each step is something the reader *does*, not something they *know*.
+- The steps are short enough to scan. Three to seven is the useful range.
+
+If the list is a set of equal options, a set of principles, or a checklist to tick off at
+the end, keep bullets. The existing `## Checklist` sections stay exactly as they are —
+they are a verification list, and converting them to steps would destroy that.
+
+### Markup
+
+Plain Markdown with one attribute line after the list. Kramdown emits the class:
+
+```markdown
+{:.steps}
+1. **Position the camera** at eye level ([camera](#camera)).
+2. **Add the microphone** and record thirty seconds ([audio](#audio)).
+3. **Light your face** from the front, then check it on camera ([light](#light)).
+```
+
+### Rules
+
+- **Start with a verb.** "Position the camera", not "Camera position".
+- **One action per step.** If a step needs "and then", it is two steps.
+- **Bold the action, explain in the same line.** The bold phrase is what a scanning reader
+  picks up; the rest is why.
+- **Link forward, not sideways.** A step should point at the section that explains it in
+  detail, so the sequence stays short.
+- **Do not repeat the section.** The sequence is a map; the sections are the territory.
+
+### Accessibility
+
+An `<ol>` announces the position ("2 of 5") to a screen reader, which a row of bullets does
+not. The numeral is decorative — it comes from a CSS counter, not from the text — so it is
+never read out twice, and it does not end up in a copied selection.
+
+---
+
+## Pattern 2: the figure
+
+### When to use it
+
+Only when the drawing makes something clearer than a sentence does:
+
+- **Placement** — where objects sit relative to each other (light, camera, background).
+- **Sequence over time** — a timeline for a 30-day plan.
+- **Proportion** — a cost or volume split the reader should feel rather than read.
+
+Not for decoration, not for a diagram that repeats a table, and not for anything that
+depends on knowing which menu item to click: the platform's interface changes and a
+drawing of it will be wrong within the year.
+
+### How it is built
+
+The drawing is an **inline SVG** inside `_includes/figures/`. Inline rather than `<img>`
+because the strokes use `currentColor` and the label uses `var(--accent)`, so the manual
+theme toggle recolours the diagram with the rest of the page. An `<img>` SVG would follow
+the operating system instead, which is not the same thing on this site.
+
+A guide includes one with a caption:
+
+```liquid
+{% include figures/studio-light.html caption="Side view of a basic setup. The light sits
+between you and the camera; move it behind you and you become a silhouette." %}
+```
+
+The stylesheet does the rest: hairline rules above and below, the caption numbered
+automatically (`Figure 1`, `Figure 2`, per page), and a maximum width of 28rem.
+
+### The sizing rule that matters
+
+Draw on a **420 × 240 canvas with 21px labels**. At the 28rem cap the labels render at
+roughly 22px on desktop and 17px in a 390px phone column. Scale the canvas up without
+scaling the type and the labels drop below body size on a phone, which is the one thing
+this site does not do.
+
+One idea per drawing. If you need two, use two figures: a reader on a phone sees the
+second one straight after the first anyway.
+
+### The accessible name
+
+Each figure carries a `<title>` giving the short description, and `role="img"` so it is
+announced as an image rather than read as a pile of geometry. The `<figcaption>` under it
+is visible text and does the teaching:
+
+- The `<title>` names it: "Side view of a basic setup…".
+- The caption says what it means: "…move it behind you and you become a silhouette."
+- The section text says it in words, so a reader who never sees the drawing loses nothing.
+
+### Colour and theme
+
+- Strokes are `currentColor`; one accent label at most.
+- Never colour alone: the light is labelled `LIGHT`, not merely tinted.
+- No fills except where a shape needs to read as solid. Flat, hairline, square — the same
+  language as the rest of the site.
+
+### What not to do
+
+- Do not put the only explanation in the drawing.
+- Do not use a photograph where a diagram is needed, or a diagram where a sentence will
+  do. A drawing of a ring light is worse than the words "at face height".
+- Do not draw platform UI. Screenshots of Stripchat's menus date quickly, and the guides
+  already tell readers to check the current Help Centre instead.
+- Do not add `HowTo` or `FAQPage` markup to a step sequence.
+
+---
+
+## What to do next, guide by guide
+
+| Guide | Add | Why |
+| --- | --- | --- |
+| `equipment-tech-setup` | **Done** — 6-step setup order, 1 figure | The most physical guide on the site |
+| `signup-verification-security` | **Done** — 3-step account sequence | The flow was written as one prose sentence |
+| `first-broadcast` | Steps for the run-up and shutdown; figure of framing (headroom, eye line) | Steps exist but stop at "going live" |
+| `30-day-launch-plan` | Timeline figure, weeks 1–4 | 28 checkboxes with no shape around them |
+| `tokens-pricing-tip-menu` | Ladder figure: impulse → mid → anchor | The table shows tiers; the drawing shows the shape people buy |
+| `build-your-profile` | Steps for the build order | Seven numbered items already; make them a sequence |
+| `meeting-someone-for-the-first-time` | Steps: before, at, after | The order is the safety mechanism |
+| `collaborating-in-person` | Steps: agree, meet, follow up | Same |
+| `touring-events-and-scale` | Steps: book, travel, on the day, after | Same |
+| `accounts-devices-trail` | Steps for building the inventory | It is literally a list you build |
+| `legal-tax-compliance` | Steps for registration order | Order changes what you can do next |
+
+Deliberately left alone: the conceptual advanced guides, `offer-architecture` (its table
+is already the diagram), and every `## Checklist`.
+
+### Suggested order of work
+
+1. The starter set — those guides are read by people doing the thing for the first time,
+   which is when a sequence helps most.
+2. The safety set — longest guides, most consequential, most procedural.
+3. Everything else, if it earns its place.
+
+Roughly three guides an hour once the pattern is familiar.
+
+---
+
+## Testing
+
+Run before shipping any guide change:
+
+```sh
+npm run check          # format, lint, build, links
+npm run shots -- guides/starter/equipment-tech-setup/ --width=390
+npm run shots -- guides/starter/equipment-tech-setup/ --width=1440
+```
+
+Then confirm by eye:
+
+- [ ] Steps read as one sentence per number, with the bold phrase carrying the action.
+- [ ] No step needs a second read to work out the order.
+- [ ] Figure labels are legible at 390px, light and dark.
+- [ ] The caption makes sense without the drawing.
+- [ ] The drawing makes the section clearer, not merely prettier.
+- [ ] Screen reader announces the sequence position, and the figure by name.
+- [ ] Print preview keeps numbers and does not split a figure across pages.
+
+Page weight: the light figure adds 1,185 bytes of markup, or about 0.6 KB gzipped, and
+nothing to the precache manifest, because the SVG lives inside the page rather than beside
+it. That is the main reason not to move diagrams to separate files.
+
+---
+
+## Why not images in the existing `picture.html` style
+
+The site's photograph include renders four variants per image (desktop/mobile ×
+light/dark). For a drawing that is four files, four cache entries and a hand-made dark
+grade, to show one diagram. For a photograph it is right; for a diagram it is wasteful.
+
+Use `picture.html` for photographs. Use a figure for drawings. Do not mix them.

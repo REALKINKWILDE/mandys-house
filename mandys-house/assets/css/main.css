@@ -10438,6 +10438,126 @@
   .card__no {
     font-family: var(--font-serif-text);
   }
+
+  /* ── guide steps ─────────────────────────────────────────────────────────
+     A sequence, not a bullet list. The order lives in the markup as <ol>, so a
+     screen reader announces "2 of 5" and printing keeps the numbers. The rule
+     and the serif numeral are decoration on top of that. */
+  .prose .steps {
+    counter-reset: step;
+    list-style: none;
+    padding-inline-start: 0;
+    margin-block: var(--space-m);
+  }
+
+  .prose .steps > li {
+    counter-increment: step;
+
+    --step-pad: var(--space-s);
+
+    position: relative;
+    margin-block-start: 0;
+    padding-block: var(--step-pad);
+    padding-inline-start: 2.5rem;
+    border-block-start: var(--border-w) solid var(--line);
+  }
+
+  .prose .steps > li:first-child {
+    --step-pad: 0;
+
+    border-block-start: 0;
+  }
+
+  /* Absolutely positioned, not a grid cell: a tight list keeps its text inline
+     (no <p>), and grid placement would split the bold lead-in from its
+     sentence into separate items. */
+  .prose .steps > li::before {
+    content: counter(step);
+    position: absolute;
+    inset-block-start: calc(var(--step-pad) + 0.1em);
+    inset-inline-start: 0;
+    font-family: var(--font-serif-text);
+    font-size: var(--step-1);
+    font-variant-numeric: lining-nums tabular-nums;
+    line-height: 1;
+    color: var(--accent);
+  }
+
+  .prose .steps > li > p {
+    margin-block: 0;
+  }
+
+  .prose .steps > li > p + p {
+    margin-block-start: var(--space-2xs);
+  }
+
+  /* ── guide figures ────────────────────────────────────────────────────────
+     An inline SVG diagram between two hairlines, with the caption carrying the
+     number. Inline rather than <img> so the drawing inherits currentColor and
+     the theme toggle recolours it with the page.
+
+     The drawing is capped at 28rem so label text never drops below body size: a
+     420-unit canvas at that width renders 21px labels at roughly 22px on desktop
+     and 17px in a 390px phone column. Scale the canvas without scaling the type
+     and the labels fall under 1rem, which is the one thing this site does not do. */
+  .prose {
+    counter-reset: figure;
+  }
+
+  .prose .figure {
+    counter-increment: figure;
+    margin-inline: 0;
+    margin-block: var(--space-l);
+  }
+
+  .prose .figure__art {
+    max-width: 28rem;
+    margin-inline: auto;
+    padding-block: var(--space-m);
+    border-block: var(--border-w) solid var(--line);
+  }
+
+  .prose .figure__art svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    color: var(--ink-2);
+  }
+
+  .prose .figure__art text {
+    font-family: var(--font-body);
+    font-size: 21px;
+    fill: var(--ink-2);
+  }
+
+  .prose .figure__art .figure__label {
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    fill: var(--accent);
+  }
+
+  .prose .figure figcaption {
+    max-width: 28rem;
+    margin-inline: auto;
+    margin-block-start: var(--space-s);
+    font-size: var(--step--1);
+    line-height: 1.5;
+    color: var(--ink-2);
+  }
+
+  .prose .figure figcaption::before {
+    content: "Figure " counter(figure);
+    display: block;
+    margin-block-end: var(--space-3xs);
+    font-family: var(--font-body);
+    font-size: var(--step--2);
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
 }
 
 @layer utilities {

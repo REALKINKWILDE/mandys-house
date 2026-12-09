@@ -21,17 +21,19 @@ worth doing before you ever go live.
 
 ## Creating the account
 
-The flow is roughly: create a free account, then choose the model sign-up path rather
-than the viewer one. Model membership doesn't cost you anything.
+Three steps, in this order.
 
-Choose your username as if it were a brand, because it is one:
+{:.steps}
 
-- Pronounceable and easy to spell aloud.
-- Not your real name, nickname, or usual handle.
-- Compatible with the social handles you might want later.
+1. **Create the free account**, then choose the model sign-up path rather than the viewer
+   one. Model membership doesn't cost you anything.
+2. **Choose the username as if it were a brand**, because it is one: pronounceable, easy to
+   spell aloud, and not your real name, nickname, or usual handle. Check it leaves room for
+   the social handles you might want later.
+3. **Use the dedicated email**, not the address tied to your personal socials, your
+   banking, or your family.
 
-Use the dedicated email here — not the address tied to your personal socials, your
-banking, or your family.
+Then move on to verification below before you do anything else.
 
 ## Age verification and approval
 

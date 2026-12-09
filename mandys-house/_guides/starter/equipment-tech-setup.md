@@ -13,6 +13,24 @@ article lists broadcast quality and having a microphone on among its factors.
 This guide covers the minimum that works, the settings worth checking, and the failures
 that waste a stream.
 
+## Set up in this order
+
+Gear matters less than order. Do these in sequence, because each one is easier once the
+step before it is settled.
+
+{:.steps}
+
+1. **Position the camera** at eye level, framed the way you want to be seen ([camera](#camera)).
+2. **Add the microphone** and record thirty seconds to hear what a viewer hears
+   ([audio](#audio)).
+3. **Light your face** from the front, then check it on camera, not with your eyes
+   ([light](#light)).
+4. **Sort the background** — upload one, or clear the room behind you
+   ([background](#background)).
+5. **Free the machine**: wired connection, speed test done, other apps closed
+   ([connection and machine](#connection-and-machine)).
+6. **Run the five-minute check** in the first-broadcast guide before you go live.
+
 ## The minimum that actually works
 
 - A **phone or laptop** you already own, with a camera that isn't smeared.
@@ -52,6 +70,8 @@ Bad audio loses viewers faster than a soft image, and the fix is usually cheap.
 - A **ring light or a soft lamp** at face height is plenty to start.
 - Avoid a single harsh overhead bulb; it casts shadows under the eyes.
 - Check the result on camera, not with your eyes — screens lie less than you'd think.
+
+{% include figures/studio-light.html caption="Side view of a basic setup. The light sits between you and the camera; move it behind you and you become a silhouette." %}
 
 ## Connection and machine
 

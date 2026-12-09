@@ -1,0 +1,62 @@
+{%- comment -%}
+  Guide figure: studio light placement.
+
+  Inline SVG rather than an <img> so the drawing inherits `currentColor` and
+  the manual theme toggle recolours it with the page. The canvas is 420 units
+  wide and the text is 21 units, so at the 28rem cap in the stylesheet the
+  labels land between 16px and 22px — never below body size.
+
+  The caption is passed in from the guide, so the wording lives next to the
+  prose it explains. The <title> is the short name a screen reader announces;
+  everything the drawing teaches is also in the body text, which is the rule
+  for instructional images.
+
+  Params:
+    caption – sentence describing what the diagram shows (required)
+{%- endcomment -%}
+<figure class="figure">
+  <div class="figure__art">
+    <svg
+      viewBox="0 0 420 240"
+      role="img"
+      aria-labelledby="fig-studio-light-title"
+      focusable="false"
+    >
+      <title id="fig-studio-light-title">
+        Side view of a basic setup: camera on the left, you in the middle, background behind you,
+        and the light between you and the camera.
+      </title>
+
+      <g fill="none" stroke="currentColor" stroke-width="1.5">
+        <!-- floor -->
+        <path d="M20 200h380" />
+
+        <!-- background panel -->
+        <rect x="330" y="64" width="40" height="136" />
+
+        <!-- camera body, lens and stand -->
+        <rect x="56" y="104" width="40" height="26" />
+        <rect x="96" y="112" width="9" height="11" />
+        <path d="M76 130v70M62 200h28" />
+
+        <!-- subject: head and shoulders -->
+        <circle cx="248" cy="118" r="16" />
+        <path d="M220 200v-24a28 28 0 0 1 56 0v24" />
+
+        <!-- key light -->
+        <rect x="150" y="34" width="34" height="34" />
+      </g>
+
+      <g stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity="0.75">
+        <path d="M186 46l42 52" />
+        <path d="M186 51l46 56" />
+        <path d="M186 56l42 52" />
+      </g>
+
+      <text class="figure__label" x="150" y="24">LIGHT</text>
+      <text x="76" y="224" text-anchor="middle">camera</text>
+      <text x="350" y="224" text-anchor="middle">background</text>
+    </svg>
+  </div>
+  <figcaption>{{ include.caption }}</figcaption>
+</figure>
