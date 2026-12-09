@@ -2,13 +2,13 @@
 layout: page
 title: "Terms & disclaimer"
 subtitle: "The boring page that keeps everyone honest."
-description: "Terms of use for Mandy's House: educational content only, 18+, no legal or financial advice, accuracy caveats."
+description: "Terms of use for Mandy’s House: educational content only, 18+, no legal or financial advice, accuracy caveats."
 permalink: /terms/
 eyebrow: "Legal"
 ---
 ## Who this is for
 
-Mandy's House is written for **adults aged 18 or over** who are considering or already
+Mandy’s House is written for **adults aged 18 or over** who are considering or already
 working as models on Stripchat. By reading it you confirm you are over 18.
 
 The site contains no explicit imagery. It discusses adult work in plain language, which
@@ -56,7 +56,7 @@ somewhere it shouldn't be, let me know.
 
 ## Stock imagery and illustrative media
 
-All photographs, videos and visual depictions of people on Mandy's House are licensed
+All photographs, videos and visual depictions of people on Mandy’s House are licensed
 stock media or illustrative graphics. They are used for education, editorial context and
 visual demonstration only.
 

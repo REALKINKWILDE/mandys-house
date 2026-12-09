@@ -2,11 +2,11 @@
 layout: page
 title: "Accessibility"
 subtitle: "How accessible this site is, how it was tested, and what I know is still missing."
-description: "Accessibility statement for Mandy's House: WCAG 2.2 targets, testing method, known gaps, and how to report an accessibility problem."
+description: "Accessibility statement for Mandy’s House: WCAG 2.2 targets, testing method, known gaps, and how to report an accessibility problem."
 permalink: /accessibility/
 eyebrow: "Legal"
 ---
-Mandy's House is committed to making this site usable by everyone who needs it, including
+Mandy’s House is committed to making this site usable by everyone who needs it, including
 people who use screen readers, magnification, keyboard-only navigation, or a high-contrast
 or dark display. The advice here is aimed at people who are already dealing with enough
 friction; the site should not add to it.
@@ -119,7 +119,7 @@ propose to do and when, and let you know when it is fixed.
 
 ## Enforcement
 
-Mandy's House is an independent educational site, not a public sector body, so the Public
+Mandy’s House is an independent educational site, not a public sector body, so the Public
 Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018 do
 not apply to it. **This statement is published voluntarily** because it is the right way to
 work, not because a regulator requires it.

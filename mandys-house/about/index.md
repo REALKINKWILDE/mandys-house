@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "About Mandy's House"
+title: "About Mandy’s House"
 subtitle: "Who is behind it, how the guides are made, and what we won't do."
-description: "Mandy's House was started by Stephen 'KINK' Wilde (KINKWILDE), a former cam model, and is written with a small team of working Stripchat models. Here is why it exists and how it is made."
+description: "Mandy’s House was started by Stephen 'KINK' Wilde (KINKWILDE), a former cam model, and is written with a small team of working Stripchat models. Here is why it exists and how it is made."
 permalink: /about/
 eyebrow: "About"
 portrait: /assets/images/lifestyle/model-studio.jpg
@@ -14,7 +14,7 @@ meta:
   - "Stripchat only"
 ---
 
-<p class="standfirst">Mandy's House exists for one reason: to keep people safe while
+<p class="standfirst">Mandy’s House exists for one reason: to keep people safe while
 they make adult content online. It is built for the specific risks of webcamming, and it
 covers <strong>one platform — Stripchat</strong> — because general advice about "camming" is
 usually wrong in the specifics.</p>
@@ -31,7 +31,7 @@ something they didn't want because a stranger had tipped well. People treating a
 schedule as a salary and a bad month as a personal failure.
 
 The information that should have caught those things was either vague ("just be consistent!")
-or written by someone selling something. So I started Mandy's House just over a year ago to
+or written by someone selling something. So I started Mandy’s House just over a year ago to
 be the resource I wished existed — safety first, no hype, no invented earnings, and honest
 about how much effort this work takes.
 
@@ -65,7 +65,7 @@ own documentation and checked against it.
 
 ## The name
 
-"Mandy" isn't a person you can email. Mandy's House is the name of the project — the idea of
+"Mandy" isn't a person you can email. Mandy’s House is the name of the project — the idea of
 a house where someone new can be shown the ropes by people who have already done it. The name
 on the door is a house name; the experience behind the writing belongs to the models who
 contribute to it.
@@ -85,9 +85,9 @@ Beyond the writing, the team answers questions directly where it can and points 
 towards the right support — including when the problem is a studio arrangement, a chargeback,
 a leak, or a person who will not take no for an answer.
 
-## Meet who runs Mandy's House
+## Meet who runs Mandy’s House
 
-The people who run Mandy's House are listed below. Each profile says what they do here, what
+The people who run Mandy’s House are listed below. Each profile says what they do here, what
 they write about, and how to reach them.
 
 {% include people.html %}

@@ -1,4 +1,4 @@
-# People who run Mandy's House.
+# People who run Mandy’s House.
 #
 # The first entry is Stephen, the founder. The other two are clearly marked
 # placeholders: they exist so the profile layout and the people grid can be
@@ -18,7 +18,7 @@
   portrait: desk
   portrait_alt: "Illustration: a writing desk with a notebook, a lamp and a cup of coffee, representing the research and drafting behind the guides."
   summary: >-
-    I started Mandy's House after two years camming on Chaturbate. I write the
+    I started Mandy’s House after two years camming on Chaturbate. I write the
     guides, check the platform details, and answer the messages that come in.
   facts:
     - label: "Founded"
@@ -47,7 +47,7 @@
     came from doing it, and from getting it wrong in ways that cost me money,
     sleep or privacy.
 
-    I started Mandy's House because the advice I found was either vague or
+    I started Mandy’s House because the advice I found was either vague or
     written by someone selling a course. It rarely named the platform. It rarely
     admitted that a bad month is normal. So I built the resource I wanted: plain
     language, one platform, and no invented earnings.
@@ -87,7 +87,7 @@
 - key: alex
   name: "Alex Rivera"
   role: "Guide writer"
-  kicker: "Mandy's House team"
+  kicker: "Mandy’s House team"
   pronouns: "they/them"
   dummy: true
   portrait: model-pink
@@ -153,7 +153,7 @@
 - key: sam
   name: "Sam Okafor"
   role: "Safety editor"
-  kicker: "Mandy's House team"
+  kicker: "Mandy’s House team"
   pronouns: "she/her"
   dummy: true
   portrait: model-red

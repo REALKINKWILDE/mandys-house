@@ -2,7 +2,7 @@
 layout: page
 title: "Contact"
 subtitle: "Corrections, questions, and things I got wrong."
-description: "How to contact Mandy's House — corrections, guide requests and press."
+description: "How to contact Mandy’s House — corrections, guide requests and press."
 permalink: /contact/
 eyebrow: "Contact"
 ---

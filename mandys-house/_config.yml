@@ -1,10 +1,10 @@
 # ─────────────────────────────────────────────────────────────
-#  Mandy's House — Jekyll configuration
+#  Mandy’s House — Jekyll configuration
 #  Docs: https://jekyllrb.com/docs/configuration/
 # ─────────────────────────────────────────────────────────────
 
 # ── Identity ────────────────────────────────────────────────
-title: "Mandy's House"
+title: "Mandy’s House"
 tagline: "Straight-talking guides for new Stripchat models"
 description: >-
   Practical, safety-first guides for people starting out on Stripchat:
@@ -29,7 +29,7 @@ noindex_site: true
 # ── Author / publisher ─────────────────────────────────────
 author:
   name: "KINKWILDE"
-  bio: "Founder of Mandy's House. Former cam model, writing with a small team of working Stripchat models."
+  bio: "Founder of Mandy’s House. Former cam model, writing with a small team of working Stripchat models."
 
 # ── Permalinks ─────────────────────────────────────────────
 permalink: /news/:title/
@@ -44,7 +44,7 @@ defaults:
       path: ""
     values:
       image: /assets/img/og.png
-      image_alt: "Mandy's House — honest guides for new Stripchat models"
+      image_alt: "Mandy’s House — honest guides for new Stripchat models"
   - scope:
       type: posts
     values:
@@ -99,7 +99,7 @@ plugins:
 
 # ── SEO ────────────────────────────────────────────────────
 social:
-  name: "Mandy's House"
+  name: "Mandy’s House"
   links: []
 
 logo: /assets/img/logo.svg
@@ -132,7 +132,7 @@ ui:
 # ── Defaults for the SEO tag ───────────────────────────────
 seo:
   type: WebSite
-  name: "Mandy's House"
+  name: "Mandy’s House"
 
 # ── Journal photography ────────────────────────────────────────────────────
 # One canonical list, indexed by the article's edition number. The listing

@@ -2,7 +2,7 @@
 layout: page
 title: "Privacy"
 subtitle: "What this site knows about you, which is almost nothing."
-description: "Mandy's House privacy policy: no analytics, no cookies, no tracking, no newsletter. Just a theme preference stored in your browser."
+description: "Mandy’s House privacy policy: no analytics, no cookies, no tracking, no newsletter. Just a theme preference stored in your browser."
 permalink: /privacy/
 eyebrow: "Legal"
 ---
