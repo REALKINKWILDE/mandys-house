@@ -1196,7 +1196,6 @@
   }
 
   .no-js .theme-toggle,
-  .no-js .text-toggle,
   .no-js .to-top {
     display: none;
   }
@@ -10658,38 +10657,6 @@
      exact effect the reading guidance warns about. Headings keep theirs. */
   .prose :is(p, li, dd, dt, td, th, figcaption, blockquote) {
     font-variant-ligatures: none;
-  }
-
-  /* Wider text spacing, opt-in. The British Dyslexia Association numbers are
-     the right answer for some readers and the wrong default for everyone: 12%
-     tracking on every paragraph widens the measure and slows ordinary reading.
-     So it is a switch, remembered like the theme is. */
-  html[data-spacing="wide"] .prose :is(p, li, dd, dt, td, th, figcaption, blockquote) {
-    letter-spacing: 0.12em;
-    word-spacing: 0.16em;
-    line-height: 1.8;
-  }
-
-  .text-toggle__glyph {
-    font-family: var(--font-body);
-    font-size: 0.95rem;
-    font-weight: 650;
-    line-height: 1;
-    letter-spacing: -0.02em;
-  }
-
-  .text-toggle[aria-pressed="true"] {
-    background: var(--surface-2);
-    color: var(--ink);
-  }
-
-  /* On a narrow phone the header holds four controls, and four is one too
-     many: the wordmark was being cut to "Mandy…". Search is in the drawer and
-     the footer, so the icon steps aside there and the name stays whole. */
-  @media (max-width: 30rem) {
-    .header-search {
-      display: none;
-    }
   }
 }
 
