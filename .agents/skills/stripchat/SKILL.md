@@ -108,11 +108,30 @@ prose turn into a brochure. Full list and rewrite procedure: `references/deslop.
 Run `npm run lint:prose` before publishing. It reports banned phrases, sentences
 over 25 words, contractions, Latin abbreviations and a reading grade per file.
 
+## Guide structure
+
+A guide either has an order or it does not. Only the first gets numbered steps. Full
+rules, markup and caption examples: `references/guide-structure.md`.
+
+- **A sequence is an `<ol>` with `{:.steps}`.** Three to seven steps, verb first,
+  bold action, one action per step, pointing at the section that explains it.
+- **Do not number conceptual content.** Options, principles, questions and plans
+  that already carry their own order stay as prose or bullets.
+- **A figure must earn its place:** placement, proportion or composition. Never
+  platform UI, never decoration, never a second copy of a table.
+- **Figures are inline SVG** in `_includes/figures/`, named by a `<title>`, with the
+  caption passed in from the guide so the wording sits beside the prose.
+- **Captions teach.** "Example: eye-level framing…", not "Lighting setup". The body
+  text must still make the point, so a reader who never sees the drawing loses
+  nothing.
+- **Photographs are atmosphere.** `alt=""` when decorative, an "Illustration: …"
+  description when the frame is doing work.
+
 ## Style and structure
 
 - Respectful, non-stigmatizing, non-exploitative language. Be inclusive without stereotypes; account for solo, couples/groups, trans and diverse performers, accessibility, language, and experience level where relevant.
 - Use concise headings, short paragraphs, actionable checklists, and concrete examples. Label examples as examples.
-- For a guide: realistic framing; core steps; optional examples; common pitfalls; relevant safety and policy notes; cited next steps.
+- For a guide: realistic framing; core steps; optional examples; common pitfalls; relevant safety and policy notes; cited next steps. Shape the steps and any figures with `references/guide-structure.md`.
 - Include safety content proportionate to the topic; do not force irrelevant boilerplate into every short answer.
 - Keep evergreen guidance separate from dated platform specifics. Do not describe obsolete UI as current.
 
@@ -130,4 +149,5 @@ over 25 words, contractions, Latin abbreviations and a reading grade per file.
 - Verified source links, dates, and platform-fact notes: `references/platform-basics.md`.
 - Plain English rules, translation hazards, and word substitution table: `references/plain-english.md`.
 - AI-slop ban list, structural tells, and before/after rewrites: `references/deslop.md`.
+- Step sequences, figure rules, caption voice and the pre-publish check: `references/guide-structure.md`.
 - Refresh the local archive with `python3 scrape_stripchat_support.py` from the project root. Preserve source URLs and retrieval metadata; inspect the diff after refreshing.
