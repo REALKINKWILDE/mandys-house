@@ -5,6 +5,10 @@ order: 3
 subtitle: "The unglamorous guide that protects everything else."
 description: "Camming exposes you to two kinds of risk: legal and financial, and personal exposure."
 reading_time: 3
+related:
+  - accounts-devices-trail
+  - doxxing-harassment-and-leaks
+  - opsec-as-a-system
 ---
 Camming exposes you to two kinds of risk: **legal and financial**, and **personal
 exposure**. Neither is unusual, and both are manageable if you decide how you'll handle

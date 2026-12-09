@@ -5,6 +5,10 @@ order: 9
 subtitle: "A profile nobody finds earns nothing."
 description: "Discovery happens in two places: inside Stripchat, where people search and browse, and outside it, where social content sends people back."
 reading_time: 3
+related:
+  - build-your-profile
+  - content-social-funnel
+  - persona-brand-positioning
 ---
 Discovery happens in two places: inside Stripchat, where people search and browse, and
 outside it, where social content sends people back. Both reward the same thing — being
@@ -30,7 +34,7 @@ them; inaccurate ones bring clicks that bounce, which is worse than no clicks at
 
 Completeness is one of the listed StripScore factors, and it's also the difference between
 a listing someone clicks and one they scroll past. Bio, menu, Goal, Topic, background,
-gallery, schedule — all of it, before the promotion window opens (guide 5).
+gallery, schedule — all of it, before the promotion window opens ([profile guide]({{ '/guides/starter/build-your-profile/' | relative_url }})).
 
 ### Use the new-model window deliberately
 
@@ -46,7 +50,7 @@ reason to follow rather than forget you.
 ### Keep a rhythm
 
 Regular live time is the most reliable discovery you can generate without spending money.
-It also builds the follower habit that drives return visits (guide 11).
+It also builds the follower habit that drives return visits ([retention guide]({{ '/guides/starter/retention-community/' | relative_url }})).
 
 ## Outside the platform
 

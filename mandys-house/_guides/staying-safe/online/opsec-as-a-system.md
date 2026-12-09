@@ -8,6 +8,10 @@ subtitle: "Turning good habits into something that survives a bad day."
 description: "The first two guides in this pathway are responses: set the locks, then handle the incident."
 reading_time: 6
 layout: guide-safety
+related:
+  - accounts-devices-trail
+  - legal-privacy-safety
+  - chat-moderation
 ---
 The first two guides in this pathway are responses: set the locks, then handle the incident. This
 one is about the machine underneath — the arrangement of identities, devices, money and people

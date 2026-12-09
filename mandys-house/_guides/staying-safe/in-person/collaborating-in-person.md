@@ -8,6 +8,10 @@ subtitle: "Two people, one room, one camera, and a lot of assumptions."
 description: "A collab looks like a shoot. It's actually a small business arrangement between two people whose bodies are involved, whose faces are in the footage, and whose expectations are usually…"
 reading_time: 6
 layout: guide-safety
+related:
+  - collaborations-cross-promo
+  - doxxing-harassment-and-leaks
+  - legal-privacy-safety
 ---
 A collab looks like a shoot. It's actually a small business arrangement between two people
 whose bodies are involved, whose faces are in the footage, and whose expectations are usually

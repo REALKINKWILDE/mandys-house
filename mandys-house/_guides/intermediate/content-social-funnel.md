@@ -5,6 +5,11 @@ order: 6
 subtitle: "Build a traffic system that feeds the room — within the rules."
 description: "Stripchat supplies traffic, but the models who build a following usually bring some of their own."
 reading_time: 3
+related:
+  - getting-discovered
+  - brand-content-scale
+  - analytics-experimentation
+  - persona-brand-positioning
 ---
 Stripchat supplies traffic, but the models who build a following usually bring some of
 their own. This guide builds a **social funnel**: content that creates awareness,

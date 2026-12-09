@@ -10658,6 +10658,20 @@
   .prose :is(p, li, dd, dt, td, th, figcaption, blockquote) {
     font-variant-ligatures: none;
   }
+
+  /* ── related guides ───────────────────────────────────────────────────────
+     Three links chosen per guide in front matter, sitting between the last
+     section and the pager. The numbered list is the one the journal already
+     uses, so the rhythm is familiar. */
+  .related--guides {
+    margin-block: var(--space-xl) var(--space-l);
+  }
+
+  .related__meta {
+    font-size: var(--step--2);
+    color: var(--ink-3);
+    white-space: nowrap;
+  }
 }
 
 @layer utilities {

@@ -8,6 +8,10 @@ subtitle: "The first meet is a decision, not an obligation."
 description: "Sooner or later someone asks. A regular who's in your city. A viewer who wants to take you for dinner. Another creator passing through."
 reading_time: 6
 layout: guide-safety
+related:
+  - collaborations-cross-promo
+  - doxxing-harassment-and-leaks
+  - legal-privacy-safety
 ---
 Sooner or later someone asks. A regular who's in your city. A viewer who wants to take you for
 dinner. Another creator passing through. Sometimes it's a collab, sometimes it's a date,

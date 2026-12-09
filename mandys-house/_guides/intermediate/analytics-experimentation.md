@@ -5,6 +5,10 @@ order: 7
 subtitle: "Replace guesswork with a measurement habit you'll actually keep."
 description: "Most models never learn what works, because they never write anything down. This guide sets up a deliberately small analytics system — one spreadsheet, a few metrics, twenty minutes a week…"
 reading_time: 3
+related:
+  - getting-discovered
+  - data-experimentation-scale
+  - financial-management
 ---
 Most models never learn what works, because they never write anything down. This guide
 sets up a deliberately small analytics system — one spreadsheet, a few metrics, twenty

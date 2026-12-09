@@ -5,6 +5,10 @@ order: 13
 subtitle: "Guides 1–12, arranged into four weeks."
 description: "This is the plan you actually follow. It assumes you've read the others. Do the weeks in order; each assumes the last is finished."
 reading_time: 3
+related:
+  - first-broadcast
+  - build-your-profile
+  - tokens-pricing-tip-menu
 ---
 This is the plan you actually follow. It assumes you've read the others. Do the weeks in
 order; each assumes the last is finished.
@@ -14,23 +18,23 @@ can keep, and numbers you understand. Not a specific income.
 
 ## Before day one (once)
 
-- [ ] Account created, verified, 2FA on (guide 2).
-- [ ] Privacy settings, country blocking, and takedown route located (guide 3).
-- [ ] Camera, mic, light, and connection tested (guide 4).
+- [ ] Account created, verified, 2FA on ([sign-up and security guide]({{ '/guides/starter/signup-verification-security/' | relative_url }})).
+- [ ] Privacy settings, country blocking, and takedown route located ([privacy and safety guide]({{ '/guides/starter/legal-privacy-safety/' | relative_url }})).
+- [ ] Camera, mic, light, and connection tested ([equipment guide]({{ '/guides/starter/equipment-tech-setup/' | relative_url }})).
 - [ ] Limits written down. This is the week to decide them, not during a stream.
 
 ## Week 1 — Build the shopfront
 
 **Goal:** everything a viewer sees is finished before you stream.
 
-- [ ] Bio written: hook, niche, show, schedule, one CTA (guide 5).
-- [ ] Tip Menu built in tiers, every item described (guide 6).
+- [ ] Bio written: hook, niche, show, schedule, one CTA ([profile guide]({{ '/guides/starter/build-your-profile/' | relative_url }})).
+- [ ] Tip Menu built in tiers, every item described ([pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
 - [ ] Goal and Topic set.
 - [ ] Background uploaded; gallery populated.
 - [ ] Schedule posted — one you can actually hold.
 - [ ] One private-style offer chosen and priced.
 - [ ] Fan Club tiers and perks defined.
-- [ ] Socials and link-in-bio live; two or three teasers posted (guide 9).
+- [ ] Socials and link-in-bio live; two or three teasers posted ([discovery guide]({{ '/guides/starter/getting-discovered/' | relative_url }})).
 
 **Don't stream yet.** The new-model promotion is a limited window — up to 30 days and up
 to 80 streaming hours, whichever ends first — and it lands on whatever page exists when it
@@ -40,9 +44,9 @@ starts. Make that page finished.
 
 **Goal:** get comfortable live and learn the controls.
 
-- [ ] Three or four short streams on your schedule (guide 7).
+- [ ] Three or four short streams on your schedule ([first-broadcast guide]({{ '/guides/starter/first-broadcast/' | relative_url }})).
 - [ ] Greet every arrival by name; keep talking when it's quiet.
-- [ ] Practise the flow: greet → ask → recommend → invite → deliver (guide 10).
+- [ ] Practise the flow: greet → ask → recommend → invite → deliver ([conversion guide]({{ '/guides/starter/converting-viewers/' | relative_url }})).
 - [ ] Use the Goal; notice what people actually spend on.
 - [ ] End each stream with a next-time call-out.
 - [ ] Note one improvement after each session.
@@ -53,11 +57,11 @@ starts. Make that page finished.
 
 **Goal:** start moving revenue per hour and discovery.
 
-- [ ] Keep the schedule; add one recurring ritual or segment (guide 11).
+- [ ] Keep the schedule; add one recurring ritual or segment ([retention guide]({{ '/guides/starter/retention-community/' | relative_url }})).
 - [ ] Test **one** pricing change — a menu price or a goal amount — and compare revenue
-      per hour over a comparable stretch (guide 6).
+      per hour over a comparable stretch ([pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
 
-- [ ] Post three to five teasers this week (guide 9).
+- [ ] Post three to five teasers this week ([discovery guide]({{ '/guides/starter/getting-discovered/' | relative_url }})).
 - [ ] Check which topics and teasers brought follows.
 - [ ] Start recognising regulars by name; mention the Fan Club once per stream.
 

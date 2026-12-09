@@ -5,6 +5,11 @@ order: 2
 subtitle: "Do this once, carefully."
 description: "Approval is usually quick. What takes longer to fix is a sloppy setup: a username tied to your real name, an email that links your accounts, or 2FA skipped \"for now\" and forgotten."
 reading_time: 3
+related:
+  - legal-privacy-safety
+  - equipment-tech-setup
+  - accounts-devices-trail
+  - opsec-as-a-system
 ---
 Approval is usually quick. What takes longer to fix is a sloppy setup: a username tied to
 your real name, an email that links your accounts, or 2FA skipped "for now" and

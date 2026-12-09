@@ -1,0 +1,146 @@
+---
+layout: page
+title: "Tip menu templates"
+subtitle: "Three complete menus you can copy, cut down and price as your own."
+description: "Worked tip menu templates for Stripchat models: a non-nude menu, a teasing-to-nude ladder and a kink and roleplay menu, with token prices and what each item pays you."
+permalink: /resources/tip-menu-templates/
+eyebrow: "Templates"
+---
+A menu is a price list, not a performance. These are three shapes that work, priced in
+tokens, so you can see how the entry point, the middle and the anchor relate to each other.
+Take one, delete half of it, and replace the rest with what you will actually do.
+
+Read [the pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})
+first if you have not. It covers the rule that matters more than any price: once a menu item
+is paid for, Stripchat expects it to be performed.
+
+## How to read the tables
+
+- **Tokens** is what the viewer spends. **You receive** is tokens × $0.05, the value Stripchat
+  publishes for models. Check that figure before you publish anything.
+- Prices here are shapes, not market rates. Two performers with the same menu can price it
+  differently and both be right.
+- There is no viewer-price column, on purpose. What a token costs the viewer depends on the
+  package they bought, it changes, and it is not your number to quote.
+
+None of these menus are explicit. They price a structure, and you choose the wording.
+
+---
+
+## Non-nude, playful
+
+For a room built on personality, chat and teasing. Nothing comes off, which means the menu
+has to carry the energy itself.
+
+| Activity | Tokens | You receive |
+| --- | ---: | ---: |
+| Say hello, by name | 5 | $0.25 |
+| Blow a kiss | 8 | $0.40 |
+| Wink at you | 12 | $0.60 |
+| Show my outfit | 15 | $0.75 |
+| Heart hands | 20 | $1.00 |
+| Come closer to the camera | 25 | $1.25 |
+| Hold eye contact for ten seconds | 30 | $1.50 |
+| Play with my hair | 45 | $2.25 |
+| Cheeky lip bite | 50 | $2.50 |
+| Slow hip sway | 60 | $3.00 |
+| Show off my legs | 70 | $3.50 |
+| Thirty-second dance | 100 | $5.00 |
+| Outfit change, still dressed | 125 | $6.25 |
+| One minute of personal attention | 150 | $7.50 |
+| Choose my next pose | 175 | $8.75 |
+| Three minutes of attention | 300 | $15.00 |
+| You are my favourite today | 500 | $25.00 |
+
+**Why it works.** The first four items cost less than a coffee, so a first-time tipper can
+join in. The $2.50–$6 band is where most of the money is. The last three exist to make
+everything above them look reasonable, and to give a regular somewhere to go.
+
+**Adapt it.** A persona menu (catgirl, sporty, elegant) swaps the wording and keeps the
+prices. Rename eight items and the same ladder reads as a completely different show.
+
+---
+
+## Teasing, then nude
+
+The same ladder, with the clothes coming off in stages. Each step up is roughly double the
+one below it, so the jump never feels arbitrary.
+
+| Activity | Tokens | You receive |
+| --- | ---: | ---: |
+| Say hello | 5 | $0.25 |
+| Slow wink | 15 | $0.75 |
+| Show my outfit | 20 | $1.00 |
+| Bite my lip | 30 | $1.50 |
+| Playful hip sway | 45 | $2.25 |
+| Adjust my top | 55 | $2.75 |
+| Thirty-second dance | 75 | $3.75 |
+| Turn around and pose | 85 | $4.25 |
+| Show my thighs | 95 | $4.75 |
+| Change into lingerie | 120 | $6.00 |
+| Topless | 200 | $10.00 |
+| Choose my next pose | 250 | $12.50 |
+| Nude pose of your choice | 300 | $15.00 |
+| Shower show, five minutes | 500 | $25.00 |
+
+**Why it works.** It is the same skill as menu one, with more room between the rungs. The
+$6 lingerie change is the obvious value: it costs more than a pose and much less than
+topless, so it sells.
+
+**Adapt it.** If you never go fully nude, stop at the level you are happy with and let the
+top item be a long private instead. A menu that ends at "lingerie" is not a worse menu.
+
+---
+
+## Kink and roleplay
+
+Priced by scene length and by count, because that is how the work actually scales. Every
+item here is something you can decline on a bad day, which is the test for any menu item.
+
+| Activity | Tokens | You receive |
+| --- | ---: | ---: |
+| Say hello | 5 | $0.25 |
+| Call you a pet name | 15 | $0.75 |
+| Collar on | 50 | $2.50 |
+| Leash on | 75 | $3.75 |
+| Blindfold on | 100 | $5.00 |
+| Soft wrist restraint | 150 | $7.50 |
+| Spanking, per ten strokes | 175 | $8.75 |
+| Foot worship, two minutes | 200 | $10.00 |
+| A set of verbal instructions | 250 | $12.50 |
+| Roleplay scene, five minutes | 400 | $20.00 |
+| Custom scene outline | 500 | $25.00 |
+| Roleplay scene, ten minutes | 700 | $35.00 |
+| Full scene, fifteen minutes | 1,000 | $50.00 |
+
+**Why it works.** Counting things — strokes, minutes — makes the price easy to understand
+and easy to repeat, and it protects you from an open-ended request.
+
+**Adapt it.** Keep the scene lengths and change the content. Whatever you offer, write your
+limits down before you publish the menu. A price list is not a promise to be available for
+anything on it, on any day.
+
+---
+
+## Turning a template into your menu
+
+1. **Pick one template**, not three. A menu that mixes a playful tier, a nude tier and a
+   kink tier in one list reads as an argument with itself.
+2. **Cut it to twelve to eighteen items.** Long menus cause decision fatigue and cost you
+   sales.
+3. **Delete anything you would resent doing** on a bad day. This is the only rule that has
+   no exceptions.
+4. **Put your best value in the middle.** The middle is what most people buy.
+5. **Keep one anchor at the top** so the middle looks reasonable.
+6. **Re-price once a quarter**, one change at a time.
+
+When you are ready to test prices rather than set them, read
+[Advanced pricing]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) and
+[Offer architecture]({{ '/guides/intermediate/offer-architecture/' | relative_url }}).
+
+## Where a menu stops
+
+The menu is rung two of the offer ladder. Rungs three to five — private shows, content and
+the Fan Club — are priced separately, and
+[the offer architecture guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }})
+explains how to keep them from competing with each other.

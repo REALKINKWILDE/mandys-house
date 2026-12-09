@@ -5,6 +5,10 @@ order: 6
 subtitle: "Where the money is actually made."
 description: "Pricing is the part new models rush. It's also the part that decides whether a busy room earns anything."
 reading_time: 4
+related:
+  - advanced-pricing
+  - offer-architecture
+  - fanclub-recurring-revenue
 ---
 Pricing is the part new models rush. It's also the part that decides whether a busy room
 earns anything. This guide covers what a token is worth, how to build a Tip Menu people
@@ -70,15 +74,22 @@ Then:
 
 ## An example menu (adapt the items and prices)
 
-| Item | Price | Role |
-|---|---|---|
-| Shout-out and a hello | 10 tk | Impulse |
-| Pick the music | 20 tk | Impulse |
-| Small request | 30 tk | Mid |
-| Spin the wheel or a dare | 50 tk | Mid |
-| Toy control, if you use one | 75 tk | Mid |
-| Extended request | 100 tk | Anchor |
-| Private show | your rate | Separate offer |
+| Item | Tokens | You receive | Role |
+| --- | ---: | ---: | --- |
+| Shout-out and a hello | 10 | $0.50 | Impulse |
+| Pick the music | 20 | $1.00 | Impulse |
+| Small request | 30 | $1.50 | Mid |
+| Spin the wheel or a dare | 50 | $2.50 | Mid |
+| Toy control, if you use one | 75 | $3.75 | Mid |
+| Extended request | 100 | $5.00 | Anchor |
+| Private show | your rate | your rate | Separate offer |
+
+The shape matters more than the items: three cheap things, three that do the work, one that
+makes the rest look reasonable. Convert each row to cash before you publish it, so you know
+what a “small” request actually pays.
+
+Three complete menus — non-nude, teasing, and kink — priced line by line and ready to cut
+down, are in [tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}).
 
 Treat this as a shape, not a script. Your prices should reflect your comfort, your time,
 and what your audience actually buys.

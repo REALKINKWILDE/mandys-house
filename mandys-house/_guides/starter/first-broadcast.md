@@ -5,6 +5,10 @@ order: 7
 subtitle: "The first stream is for learning, not earning."
 description: "Your first broadcast will feel awkward, and the people watching will not notice nearly as much as you think."
 reading_time: 3
+related:
+  - equipment-tech-setup
+  - converting-viewers
+  - retention-community
 ---
 Your first broadcast will feel awkward, and the people watching will not notice nearly as
 much as you think. The goal is to get through it, learn the controls, and build a routine
@@ -14,8 +18,8 @@ Treat the first few streams as practice with an audience, not a performance revi
 
 ## The night before
 
-- Finish the profile: bio, menu, Goal and Topic, gallery, background, schedule (guide 5).
-- Do a **private test** of camera, microphone, light, and connection (guide 4).
+- Finish the profile: bio, menu, Goal and Topic, gallery, background, schedule ([profile guide]({{ '/guides/starter/build-your-profile/' | relative_url }})).
+- Do a **private test** of camera, microphone, light, and connection ([equipment guide]({{ '/guides/starter/equipment-tech-setup/' | relative_url }})).
 - Decide your **limits for this stream** and write them down.
 - Write your **room rules** — they save you improvising later.
 - Put water and something to eat within reach. You'll talk more than you expect.

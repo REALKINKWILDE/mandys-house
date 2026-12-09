@@ -5,6 +5,10 @@ order: 3
 subtitle: "Make loyalty a system, not an accident."
 description: "Acquisition costs you time; retention compounds. This guide turns \"be nice to regulars\" into something repeatable: cohorts you can see, VIP treatment that's defined, community that has a…"
 reading_time: 3
+related:
+  - retention-community
+  - converting-viewers
+  - fanclub-recurring-revenue
 ---
 Acquisition costs you time; retention compounds. This guide turns "be nice to regulars"
 into something repeatable: cohorts you can see, VIP treatment that's defined, community

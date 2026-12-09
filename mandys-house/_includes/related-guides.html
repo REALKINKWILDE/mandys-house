@@ -1,0 +1,32 @@
+{%- comment -%}
+  Related guides, declared in a guide's front matter as a list of slugs:
+
+    related:
+      - tokens-pricing-tip-menu
+      - advanced-pricing
+
+  Slugs are file names without `.md`, so the list survives a permalink change.
+  Any slug that matches the previous or next guide is skipped, because the pager
+  directly below already offers those two. A slug that no longer resolves is
+  skipped rather than breaking the build.
+{%- endcomment -%}
+{%- if include.items -%}
+  <section class="related related--guides" aria-labelledby="related-guides-title">
+    <h2 class="related__title" id="related-guides-title">Related guides</h2>
+    <ul class="related__list">
+      {%- for slug in include.items -%}
+        {%- assign guide = site.guides | where: 'slug', slug | first -%}
+        {%- if guide -%}
+          {%- unless guide.url == include.skip or guide.url == include.skip2 -%}
+            <li>
+              <a href="{{ guide.url | relative_url }}">
+                <span class="related__name">{{ guide.title }}</span>
+                <span class="related__meta">{{ guide.reading_time }} min</span>
+              </a>
+            </li>
+          {%- endunless -%}
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+  </section>
+{%- endif -%}

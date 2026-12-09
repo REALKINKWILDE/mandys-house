@@ -5,6 +5,10 @@ order: 1
 subtitle: "Build an identity people can remember, search for, and choose."
 description: "Most rooms are forgettable because they answer no question. Positioning is how a viewer answers three things in five seconds: What is this? Is it for me?"
 reading_time: 3
+related:
+  - build-your-profile
+  - brand-content-scale
+  - getting-discovered
 ---
 Most rooms are forgettable because they answer no question. Positioning is how a viewer
 answers three things in five seconds: *What is this? Is it for me? Why this person rather

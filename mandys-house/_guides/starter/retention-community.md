@@ -5,6 +5,10 @@ order: 11
 subtitle: "Keeping people is cheaper than finding them."
 description: "A viewer who returns every week spends more over a year than a hundred people who watch once — and they cost you nothing extra to acquire."
 reading_time: 3
+related:
+  - fanclub-recurring-revenue
+  - retention-engineering
+  - lifecycle-conversion
 ---
 A viewer who returns every week spends more over a year than a hundred people who watch
 once — and they cost you nothing extra to acquire. That's the whole argument for retention

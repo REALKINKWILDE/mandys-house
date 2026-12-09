@@ -108,6 +108,10 @@ layout: default
         {{ content }}
       </div>
 
+      {%- if page.related %}
+        {% include related-guides.html items=page.related skip=prevg.url skip2=nextg.url %}
+      {%- endif %}
+
       <nav class="guide-pager" aria-label="Guide pagination">
         {%- if prevg != false %}
           <a

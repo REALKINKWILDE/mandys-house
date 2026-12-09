@@ -5,6 +5,10 @@ order: 2
 subtitle: "Meet each viewer where they are, and move them one step."
 description: "A first-time lurker and a two-year member need completely different things from you. Send them the same message and both leave: one because it's too much, the other because it's not enough."
 reading_time: 3
+related:
+  - converting-viewers
+  - retention-community
+  - fanclub-recurring-revenue
 ---
 A first-time lurker and a two-year member need completely different things from you. Send
 them the same message and both leave: one because it's too much, the other because it's

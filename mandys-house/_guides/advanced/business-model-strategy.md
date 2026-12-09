@@ -5,6 +5,10 @@ order: 1
 subtitle: "Decide what business you're in, then steer it with numbers."
 description: "At this level you're not optimising one stream. You're running a channel with a strategy: a defined audience, a revenue mix you chose rather than fell into, and a small number of numbers…"
 reading_time: 3
+related:
+  - financial-management
+  - offer-architecture
+  - longevity-sustainability
 ---
 At this level you're not optimising one stream. You're running a channel with a strategy:
 a defined audience, a revenue mix you chose rather than fell into, and a small number of

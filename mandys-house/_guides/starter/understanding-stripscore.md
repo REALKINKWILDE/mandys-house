@@ -5,6 +5,10 @@ order: 8
 subtitle: "Work with what the platform actually says, and ignore the rest."
 description: "Stripchat ranks rooms with an internal score called StripScore. The full formula isn't public, and anyone who tells you they've reverse-engineered it is guessing."
 reading_time: 3
+related:
+  - how-stripchat-works
+  - analytics-experimentation
+  - tokens-pricing-tip-menu
 ---
 Stripchat ranks rooms with an internal score called **StripScore**. The full formula
 isn't public, and anyone who tells you they've reverse-engineered it is guessing. But

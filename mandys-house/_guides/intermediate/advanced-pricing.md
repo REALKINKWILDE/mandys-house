@@ -5,6 +5,11 @@ order: 3
 subtitle: "Price for profit, then let the data adjust it."
 description: "Stripchat's StripScore article puts revenue in the 50–80% band of its own scoring description, so pricing is the most consequential decision you make repeatedly."
 reading_time: 3
+related:
+  - tokens-pricing-tip-menu
+  - offer-architecture
+  - financial-management
+  - analytics-experimentation
 ---
 Stripchat's StripScore article puts revenue in the 50–80% band of its own scoring
 description, so pricing is the most consequential decision you make repeatedly. This guide
@@ -51,6 +56,22 @@ You can't calculate an optimal price in advance. You find it:
   album.
 
 - **Use Goals** to give spending a purpose instead of a price.
+
+### What those tiers look like in tokens
+
+| Band | Examples | Tokens |
+| --- | --- | ---: |
+| Impulse | hello, wink, pick the music | 5–25 |
+| Mid | a request, a dance, toy control | 30–100 |
+| Anchor | extended request, a custom set | 120–300 |
+| Premium | a long private, a bundle | 400–1,000 |
+
+The numbers matter less than the gaps. Each band should be roughly double the one below,
+so the step up feels like a decision rather than a mistake. If your menu has nothing between
+100 and 1,000 tokens, that is where you are losing money.
+
+Three complete menus priced this way are in
+[tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}).
 
 ## Goals and their economics
 

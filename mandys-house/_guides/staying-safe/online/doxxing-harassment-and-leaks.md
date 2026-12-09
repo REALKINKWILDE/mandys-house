@@ -8,6 +8,10 @@ subtitle: "What to do in the hours after the thing you hoped wouldn't happen."
 description: "Almost everyone who does this work for long enough has a bad week. Someone finds a personal account. A recording turns up somewhere. A viewer decides the word \"no\" doesn't apply to him."
 reading_time: 6
 layout: guide-safety
+related:
+  - signup-verification-security
+  - legal-privacy-safety
+  - chat-moderation
 ---
 Almost everyone who does this work for long enough has a bad week. Someone finds a personal
 account. A recording turns up somewhere. A viewer decides the word "no" doesn't apply to him.

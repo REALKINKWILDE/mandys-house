@@ -5,6 +5,10 @@ order: 1
 subtitle: "Understand the machine before you sign up to it."
 description: "Stripchat is a live cam platform: models broadcast, viewers watch and chat, and viewers spend tokens to tip, take someone private, or unlock content. Joining is free on both sides."
 reading_time: 4
+related:
+  - legal-privacy-safety
+  - understanding-stripscore
+  - tokens-pricing-tip-menu
 ---
 Stripchat is a live cam platform: models broadcast, viewers watch and chat, and viewers
 spend **tokens** to tip, take someone private, or unlock content. Joining is free on both

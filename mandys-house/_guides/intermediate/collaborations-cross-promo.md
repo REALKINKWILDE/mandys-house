@@ -5,6 +5,10 @@ order: 9
 subtitle: "Borrow an audience safely — and give value back."
 description: "Working with another model puts you in front of people who already watch this kind of show. Done well, it's the cheapest reach available. Done badly, it's awkward, risky, or rule-breaking."
 reading_time: 3
+related:
+  - brand-content-scale
+  - collaborating-in-person
+  - legal-tax-compliance
 ---
 Working with another model puts you in front of people who already watch this kind of
 show. Done well, it's the cheapest reach available. Done badly, it's awkward, risky, or

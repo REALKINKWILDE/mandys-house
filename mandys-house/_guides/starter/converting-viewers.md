@@ -5,6 +5,10 @@ order: 10
 subtitle: "Traffic is worthless if nobody spends."
 description: "Most people who watch will never spend, and that's normal. The job isn't to convert everyone — it's to make the path to spending obvious, low-friction, and worth it for the people who are…"
 reading_time: 3
+related:
+  - tokens-pricing-tip-menu
+  - offer-architecture
+  - lifecycle-conversion
 ---
 Most people who watch will never spend, and that's normal. The job isn't to convert
 everyone — it's to make the path to spending obvious, low-friction, and worth it for the
@@ -74,6 +78,9 @@ also a trust signal for future buyers.
 
 - **Structure, not tricks.** A clear low, middle, and high option makes the middle feel
   reasonable without anyone being deceived.
+
+- **Name the number when you invite.** “Want me to start that? It’s 50 tokens” lands better
+  than a vague offer, and it saves the awkwardness of asking later.
 
 - **Bundle honestly** — three of something at a small saving, or a Goal that unlocks a set.
 - **Scarcity only when true.** "Tonight only" that happens every night is just noise.

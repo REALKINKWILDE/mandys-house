@@ -5,6 +5,10 @@ order: 10
 subtitle: "Turn irregular income into a business you can read."
 description: "Cam income is lumpy: strong weeks, dead weeks, payout timing that doesn't match your rent. Without a system, money disappears and you can't tell whether you're actually profitable."
 reading_time: 3
+related:
+  - money-payouts-burnout
+  - legal-tax-compliance
+  - advanced-pricing
 ---
 Cam income is lumpy: strong weeks, dead weeks, payout timing that doesn't match your rent.
 Without a system, money disappears and you can't tell whether you're actually profitable.

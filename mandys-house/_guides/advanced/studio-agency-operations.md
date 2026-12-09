@@ -5,6 +5,12 @@ order: 6
 subtitle: "Add people and process without losing quality or control."
 description: "Growing beyond solo means one of three things: hiring freelancers around your own account, working with a studio, or signing with an agency."
 reading_time: 4
+related:
+  - legal-tax-compliance
+  - brand-content-scale
+  - collaborations-cross-promo
+  - financial-management
+  - business-model-strategy
 ---
 Growing beyond solo means one of three things: hiring freelancers around your own account,
 working with a studio, or signing with an agency. Each changes who controls what — and

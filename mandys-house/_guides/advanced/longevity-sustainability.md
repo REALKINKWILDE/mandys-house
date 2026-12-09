@@ -5,6 +5,10 @@ order: 8
 subtitle: "The final advantage is still being here in five years."
 description: "The models who last aren't the ones who sprint hardest. They're the ones who avoid burnout, keep boundaries that hold, and build options outside the room."
 reading_time: 3
+related:
+  - money-payouts-burnout
+  - chat-moderation
+  - business-model-strategy
 ---
 The models who last aren't the ones who sprint hardest. They're the ones who avoid burnout,
 keep boundaries that hold, and build options outside the room.

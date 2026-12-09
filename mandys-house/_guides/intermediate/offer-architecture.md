@@ -5,6 +5,11 @@ order: 2
 subtitle: "Design how money flows, instead of hoping for tips."
 description: "Beginners have one price point and hope. A working account has an architecture: a deliberate sequence of offers at rising price points, each with a clear reason to exist."
 reading_time: 3
+related:
+  - tokens-pricing-tip-menu
+  - advanced-pricing
+  - converting-viewers
+  - fanclub-recurring-revenue
 ---
 Beginners have one price point and hope. A working account has an **architecture**: a
 deliberate sequence of offers at rising price points, each with a clear reason to exist.
@@ -28,6 +33,14 @@ Every viewer is somewhere on this ladder, moving up or leaving:
 
 Nobody climbs all of it, and you shouldn't expect them to. The job is to make each step
 **obvious, affordable, and worth taking** for the people already inclined.
+
+Priced in tokens, the same ladder looks like this: a tip at 10–25 tokens, a menu request at
+30–100, a private at several hundred, an album or custom set at 300–500, and a Fan Club tier
+that costs less than one private per month. The gaps matter more than the numbers — each rung
+should be a clear step, not a rounding error.
+
+Three complete menu examples, priced rung by rung, are in
+[tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}).
 
 ## Designing each rung
 

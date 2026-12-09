@@ -8,6 +8,11 @@ subtitle: "When the risk multiplies because you're the one travelling."
 description: "A single meeting you can prepare for. A week of them, in an unfamiliar city, with a suitcase, a shooting schedule and a hotel room booked by someone else, is a different problem."
 reading_time: 6
 layout: guide-safety
+related:
+  - collaborating-in-person
+  - money-payouts-burnout
+  - legal-tax-compliance
+  - doxxing-harassment-and-leaks
 ---
 A single meeting you can prepare for. A week of them, in an unfamiliar city, with a suitcase,
 a shooting schedule and a hotel room booked by someone else, is a different problem. Touring

@@ -5,6 +5,10 @@ order: 4
 subtitle: "Get the basics right once, then stop thinking about them."
 description: "You don't need a studio. You do need to be watchable and audible, because those are the two things a viewer judges in the first ten seconds — and because Stripchat's StripScore article…"
 reading_time: 3
+related:
+  - first-broadcast
+  - stream-production
+  - 30-day-launch-plan
 ---
 You don't need a studio. You do need to be watchable and audible, because those are the
 two things a viewer judges in the first ten seconds — and because Stripchat's StripScore

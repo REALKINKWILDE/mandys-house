@@ -5,6 +5,10 @@ order: 5
 subtitle: "The room is the product. Host it, don't just occupy it."
 description: "Production gets someone to stay for a minute. Chat is what keeps them, converts them, and makes the room feel like somewhere rather than something."
 reading_time: 3
+related:
+  - retention-community
+  - legal-privacy-safety
+  - converting-viewers
 ---
 Production gets someone to stay for a minute. **Chat** is what keeps them, converts them,
 and makes the room feel like somewhere rather than something. It's also where most

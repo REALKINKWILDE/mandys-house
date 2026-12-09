@@ -5,6 +5,10 @@ order: 4
 subtitle: "Look and sound professional, and never fail on you."
 description: "Stripchat's StripScore article lists stream quality, having a microphone on, and a background among its factors — but the everyday reason production matters is simpler: people stay for a…"
 reading_time: 3
+related:
+  - equipment-tech-setup
+  - first-broadcast
+  - analytics-experimentation
 ---
 Stripchat's StripScore article lists stream quality, having a microphone on, and a
 background among its factors — but the everyday reason production matters is simpler:

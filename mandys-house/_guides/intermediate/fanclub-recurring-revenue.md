@@ -5,6 +5,10 @@ order: 8
 subtitle: "Trade one-off tips for income that doesn't restart from zero."
 description: "Tips spike and crash. A Fan Club — Stripchat's subscription feature — gives you a baseline: a core of members who pay whether or not they catch you live."
 reading_time: 3
+related:
+  - tokens-pricing-tip-menu
+  - retention-community
+  - lifecycle-conversion
 ---
 Tips spike and crash. A **Fan Club** — Stripchat's subscription feature — gives you a
 baseline: a core of members who pay whether or not they catch you live. This guide designs
@@ -41,6 +45,17 @@ Structure the tiers so the **middle** is the obvious best value:
 | Soldier | Low barrier | Occasional posts, members' chat |
 | Lord | Best value | Everything above, plus exclusive photos and clips |
 | Prince | Superfan | Everything above, plus 1:1 perks, customs, early access |
+
+What that can look like priced, per month:
+
+| Tier | Per month | You receive |
+| --- | ---: | ---: |
+| Soldier | 200 tk | $10 |
+| Lord | 500 tk | $25 |
+| Prince | 900 tk | $45 |
+
+Keep the top tier under the price of one private show. A member who has to choose between
+renewing and booking you will usually book you, and you lose the recurring income.
 
 The governing rule: **only promise perks you can deliver every single month.** A modest
 club that renews beats an ambitious one that disappoints in week three.

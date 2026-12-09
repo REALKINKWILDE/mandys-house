@@ -5,6 +5,10 @@ order: 5
 subtitle: "Your profile is the shopfront. The built-in fields are enough."
 description: "Custom panel themes are a nice-to-have, and they may not be available to you at all. They also aren't what the platform measures."
 reading_time: 3
+related:
+  - getting-discovered
+  - persona-brand-positioning
+  - first-broadcast
 ---
 Custom panel themes are a nice-to-have, and they may not be available to you at all.
 They also aren't what the platform measures. Stripchat's StripScore article lists
@@ -29,7 +33,7 @@ Fill all of these before you stream, in this order — later fields lean on earl
 {:.steps}
 
 1. **Write the bio** — what the show is, in the words a viewer would use.
-2. **Build the Tip Menu** — described activities with prices (guide 6).
+2. **Build the Tip Menu** — described activities with prices ([pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
 3. **Set the Goal and Topic** — per broadcast, not once for all time.
 4. **Add a background** — a photo or video, on-brand and uncluttered.
 5. **Fill the gallery** — public photos and at least one video.
@@ -86,7 +90,7 @@ Both are listed factors and both are conversion tools.
 ## Schedule
 
 Post your real schedule and keep it honest. Followers can be told when you go live, and
-predictability is the single biggest driver of return visits (guide 11). A schedule you
+predictability is the single biggest driver of return visits ([retention guide]({{ '/guides/starter/retention-community/' | relative_url }})). A schedule you
 abandon is worse than no schedule at all.
 
 ## Social links
