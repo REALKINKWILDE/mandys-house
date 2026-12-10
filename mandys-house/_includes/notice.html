@@ -1,0 +1,17 @@
+{%- comment -%}
+  Sitewide notice bar, above the header.
+
+  The words live in `_config.yml` under `ui.notice`; set that to an empty
+  string to remove the bar without touching a template. It is a static
+  message, not a live region: `role="status"` or `role="alert"` would announce
+  it on every single page load, which is noise, so this is an `aside` with a
+  label instead.
+{%- endcomment -%}
+{%- assign notice = site.ui.notice -%}
+{%- if notice and notice != '' -%}
+  <aside class="notice" aria-label="Site notice">
+    <div class="wrap">
+      <p class="notice__text">{{ notice }}</p>
+    </div>
+  </aside>
+{%- endif -%}

@@ -10672,6 +10672,26 @@
     color: var(--ink-3);
     white-space: nowrap;
   }
+
+  /* ── site notice ──────────────────────────────────────────────────────────
+     One line above the header, for the state the site is in rather than for
+     news. Butter rather than accent: a notice, not a warning, and dark ink on
+     it clears AA comfortably in both themes. */
+  .notice {
+    background: var(--butter);
+    color: var(--on-block);
+    border-block-end: var(--border-w) solid var(--line-strong);
+  }
+
+  .notice__text {
+    padding-block: 0.55rem;
+    margin-block: 0;
+    font-size: var(--step--1);
+    font-weight: 600;
+    line-height: 1.35;
+    text-align: center;
+    text-wrap: balance;
+  }
 }
 
 @layer utilities {
@@ -10746,6 +10766,7 @@
 
   .site-header,
   .site-footer,
+  .notice,
   .to-top,
   .progress,
   .article__aside,

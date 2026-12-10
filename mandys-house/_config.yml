@@ -129,6 +129,9 @@ ui:
   show_reading_time: true
   show_age_notice: true
 
+  # One-line notice above the header. Leave the string empty to remove the bar.
+  notice: "This website is still under construction, so pages and guides may change."
+
 # ── Defaults for the SEO tag ───────────────────────────────
 seo:
   type: WebSite
