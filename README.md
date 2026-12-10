@@ -9,14 +9,14 @@ the website is the `mandys-house/` folder and deploys to GitHub Pages from here.
 
 ## What's in the repo
 
-| Path | What it is |
-| --- | --- |
-| `mandys-house/` | The Jekyll site that gets published. This is what you edit to change the website. |
-| `cam-guides/` | Source guides (starter / intermediate / advanced / safety) as plain Markdown. Original writing. |
-| `cam-news/` | Source daily articles and monthly roundups. Original writing. |
-| `scrape_*.py` | Re-scrape helpers for the research corpora. |
-| `pages.md` | Design brief for the site. |
-| `.agents/skills/stripchat/` | The editorial skill that governs tone and sourcing rules for the writing. |
+| Path                        | What it is                                                                                      |
+| --------------------------- | ----------------------------------------------------------------------------------------------- |
+| `mandys-house/`             | The Jekyll site that gets published. This is what you edit to change the website.               |
+| `cam-guides/`               | Source guides (starter / intermediate / advanced / safety) as plain Markdown. Original writing. |
+| `cam-news/`                 | Source daily articles and monthly roundups. Original writing.                                   |
+| `scrape_*.py`               | Re-scrape helpers for the research corpora.                                                     |
+| `pages.md`                  | Design brief for the site.                                                                      |
+| `.agents/skills/stripchat/` | The editorial skill that governs tone and sourcing rules for the writing.                       |
 
 Everything outside `mandys-house/` is source material. Only the site is deployed.
 
@@ -92,18 +92,19 @@ while it is being prepared. It emits a site-wide `noindex, nofollow` meta tag an
 `Disallow: /` robots file. Set it to `false`, commit and push to launch — the deploy log
 tells you which state you are in either way.
 
-The published URL depends on the repository name:
+The site is served at **<https://mandys.house>**, published from the `mandys-house/`
+folder in this repository. GitHub Pages still does the building; the custom domain is set in
+the repository's Pages settings, so the deployment's base path is `/` and the `url` in
+`mandys-house/_config.yml` is `https://mandys.house`.
 
-| Repository name | Site URL |
-| --- | --- |
-| `mandys-house` | `https://realkinkwilde.github.io/mandys-house/` |
-| `REALKINKWILDE.github.io` | `https://realkinkwilde.github.io/` (root) |
-| anything else | `https://realkinkwilde.github.io/<repo-name>/` |
+The GitHub project URL (`https://realkinkwilde.github.io/mandys-house/`) redirects to the
+custom domain. Nothing in `_config.yml` needs to change again unless the domain changes, in
+which case `url` moves with it — canonical tags, sitemaps, feeds, `robots.txt` and social
+cards all derive from that one value.
 
-No configuration needs to change: the base path is supplied by `actions/configure-pages`,
-and the manifest and service worker use path-relative URLs. Only `url` in
-`mandys-house/_config.yml` is fixed, and it is the host (`https://realkinkwilde.github.io`)
-— change it only if you attach a custom domain.
+Email for the project lives on Migadu at `mandys.house`: `info@` is the public contact,
+`admin@` is technical and abuse reports, and `stephen@` is the founder's address. None of it
+is hosted here, and nothing in this repository receives mail.
 
 See `mandys-house/README.md` for the full site documentation: content structure, the
 design system, the accessibility baseline and the pre-launch checklist.

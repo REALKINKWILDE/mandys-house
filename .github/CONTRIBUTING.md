@@ -6,15 +6,15 @@ trackers.
 
 ## Before you open an issue
 
-Check the [guides](https://realkinkwilde.github.io/mandys-house/guides/) first.
+Check the [guides](https://mandys.house/guides/) first.
 The answer may already be published.
 
 Use the issue form that fits your report:
 
-| Form | Use it for |
-| --- | --- |
-| Bug report | A page is broken, missing, or behaves badly. |
-| Improvement | A change to looks, reading, speed, or navigation. |
+| Form           | Use it for                                                           |
+| -------------- | -------------------------------------------------------------------- |
+| Bug report     | A page is broken, missing, or behaves badly.                         |
+| Improvement    | A change to looks, reading, speed, or navigation.                    |
 | Content change | A wrong fact, unclear wording, typo, broken link, or safety problem. |
 
 Blank issues are turned off, so every report arrives with a label and enough

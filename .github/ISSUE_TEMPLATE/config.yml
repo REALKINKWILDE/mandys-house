@@ -3,8 +3,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Read the guides first
-    url: https://realkinkwilde.github.io/mandys-house/guides/
+    url: https://mandys.house/guides/
     about: The answer may already be published. Check the guides before opening an issue.
   - name: About Mandy's House
-    url: https://realkinkwilde.github.io/mandys-house/about/
+    url: https://mandys.house/about/
     about: Who writes the site, how sources are checked, and how to get in touch.

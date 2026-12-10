@@ -14,7 +14,7 @@ body:
     attributes:
       label: Where
       description: The page URL or the part of the site you want to change.
-      placeholder: https://realkinkwilde.github.io/mandys-house/...
+      placeholder: https://mandys.house/...
     validations:
       required: true
 

@@ -14,7 +14,7 @@ body:
     attributes:
       label: Page address
       description: The full URL of the page where the problem appears.
-      placeholder: https://realkinkwilde.github.io/mandys-house/guides/...
+      placeholder: https://mandys.house/guides/...
     validations:
       required: true
 

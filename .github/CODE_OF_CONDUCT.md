@@ -40,7 +40,7 @@ also applies when you contact someone because of this project.
 ## Reporting
 
 If someone breaks this code, tell the maintainer. Email
-[realkinkwilde@gmail.com](mailto:realkinkwilde@gmail.com) with "Code of
+[admin@mandys.house](mailto:admin@mandys.house) with "Code of
 Conduct" in the subject. Include what happened, and where, if you can.
 
 You can also report a problem about code or account security through GitHub's
