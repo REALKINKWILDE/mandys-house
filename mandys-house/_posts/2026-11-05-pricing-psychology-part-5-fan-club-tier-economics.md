@@ -1,10 +1,10 @@
 ---
-title: "Pricing Psychology Part 5: Fan Club tier economics"
+title: "Pricing Psychology 5: Fan Club tiers"
 date: 2026-11-05
 category: "Monetisation"
 category_slug: monetisation
 day: 65
-description: "A Fan Club is the only part of your income that arrives without you being live. That makes its economics different from everything else on this list: you are not pricing a moment, you are…"
+description: "A Fan Club earns without you being live, so its maths is different. How to price tiers, and what each tier should give the member."
 reading_time: 4
 layout: post
 ---

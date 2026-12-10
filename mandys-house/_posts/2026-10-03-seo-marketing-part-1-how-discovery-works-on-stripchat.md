@@ -1,10 +1,10 @@
 ---
-title: "SEO & Marketing Part 1: How discovery works on Stripchat"
+title: "SEO & Marketing 1: how discovery works"
 date: 2026-10-03
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 32
-description: "Before you optimise anything, know where viewers actually come from. On Stripchat there are two separate machines running at once: discovery inside the platform and attention from outside…"
+description: "Know where viewers come from before you change anything. Two machines run at once: discovery inside Stripchat and attention from outside."
 reading_time: 4
 layout: post
 ---

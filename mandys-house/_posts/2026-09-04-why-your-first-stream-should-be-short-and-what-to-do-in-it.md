@@ -1,10 +1,10 @@
 ---
-title: "Why your first stream should be short (and what to do in it)"
+title: "Why your first stream should be short"
 date: 2026-09-04
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 3
-description: "New models often plan a marathon first stream \"to make the most of it\". The opposite is true. A short first stream is better — and not because of any algorithm trick."
+description: "New models plan a long first stream to make the most of it. A short one works better, and not because of an algorithm trick. Here is why."
 reading_time: 2
 layout: post
 ---

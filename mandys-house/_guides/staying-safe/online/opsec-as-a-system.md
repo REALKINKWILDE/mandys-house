@@ -12,6 +12,7 @@ related:
   - accounts-devices-trail
   - legal-privacy-safety
   - chat-moderation
+date: 2026-12-10
 ---
 The first two guides in this pathway are responses: set the locks, then handle the incident. This
 one is about the machine underneath — the arrangement of identities, devices, money and people

@@ -1,10 +1,10 @@
 ---
-title: "Pricing Psychology Part 4: Private show pricing per minute"
+title: "Pricing Psychology 4: private pricing"
 date: 2026-11-04
 category: "Monetisation"
 category_slug: monetisation
 day: 64
-description: "Private pricing is the least forgiving number on your account, because it is the one that compounds — into your rating, your StripScore, and how long each session actually lasts."
+description: "Private show pricing is the least forgiving number on your account. It shapes your rating, your StripScore, and how long each session lasts."
 reading_time: 4
 layout: post
 ---

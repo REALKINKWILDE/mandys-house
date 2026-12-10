@@ -9,6 +9,7 @@ related:
   - retention-community
   - legal-privacy-safety
   - converting-viewers
+date: 2026-12-10
 ---
 Production gets someone to stay for a minute. **Chat** is what keeps them, converts them,
 and makes the room feel like somewhere rather than something. It's also where most

@@ -1,10 +1,10 @@
 ---
-title: "The 5-minute pre-stream test that prevents disasters"
+title: "The 5-minute pre-stream test"
 date: 2026-09-05
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 4
-description: "Almost every \"my stream broke\" story is preventable. Five minutes before you go live will catch the four failures that ruin a night: no audio, black video, buffering, and missing alerts."
+description: "Almost every broken stream is preventable. Five minutes before you go live catches the faults that ruin a night: no audio, black video, buffering, missed alerts."
 reading_time: 1
 layout: post
 ---

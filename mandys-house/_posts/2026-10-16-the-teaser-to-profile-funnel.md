@@ -4,7 +4,7 @@ date: 2026-10-16
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 45
-description: "A teaser has one job: get a click to your profile. A profile has one job: get a click into your room. Most people optimise neither, then wonder why a viral clip produced no income."
+description: "A teaser has one job: earn a click to your profile. A profile has one job: earn a click into your room. Most people improve neither."
 reading_time: 3
 layout: post
 ---

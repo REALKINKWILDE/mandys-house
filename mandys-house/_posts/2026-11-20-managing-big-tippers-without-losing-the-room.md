@@ -4,7 +4,7 @@ date: 2026-11-20
 category: "Monetisation"
 category_slug: monetisation
 day: 80
-description: "A generous viewer can quietly hollow out a room. It is not their fault and it is rarely deliberate: attention goes to the person spending, the rest of the chat goes quiet, and the people…"
+description: "One big tipper can empty a room without meaning to. How to reward big spenders and still keep the rest of the chat talking and tipping."
 reading_time: 4
 layout: post
 ---

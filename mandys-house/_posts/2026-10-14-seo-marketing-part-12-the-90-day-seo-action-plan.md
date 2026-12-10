@@ -1,5 +1,5 @@
 ---
-title: "SEO & Marketing Part 12: The 90-day SEO action plan"
+title: "SEO & Marketing 12: a 90-day plan"
 date: 2026-10-14
 category: "SEO & Marketing"
 category_slug: seo-and-marketing

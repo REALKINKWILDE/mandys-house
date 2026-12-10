@@ -10,6 +10,7 @@ related:
   - brand-content-scale
   - analytics-experimentation
   - persona-brand-positioning
+date: 2026-12-10
 ---
 Stripchat supplies traffic, but the models who build a following usually bring some of
 their own. This guide builds a **social funnel**: content that creates awareness,

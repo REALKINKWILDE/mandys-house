@@ -12,6 +12,7 @@ related:
   - legal-privacy-safety
   - signup-verification-security
   - opsec-as-a-system
+date: 2026-12-10
 ---
 Most safety advice for cam models starts with the dramatic stuff — stalkers, leaks, doxxing.
 Most of the actual harm starts somewhere smaller: a reused password, a stage email that

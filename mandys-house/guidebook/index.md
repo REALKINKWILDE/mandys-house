@@ -1,7 +1,7 @@
 ---
 layout: guidebook
-title: "The Guidebook — every guide and roundup at a glance"
-description: "The whole Mandy’s House curriculum laid out as a magazine: 37 Stripchat guides across three levels, the six-guide safety track and every monthly roundup, in one place."
+title: "The guidebook: every guide at a glance"
+description: "All 37 Mandy's House guides in one place: three skill levels, the six-guide safety track and every monthly journal roundup, with short summaries."
 permalink: /guidebook/
 body_class: "guidebook-page"
 sitemap: true

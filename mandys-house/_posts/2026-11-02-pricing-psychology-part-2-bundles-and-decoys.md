@@ -1,10 +1,10 @@
 ---
-title: "Pricing Psychology Part 2: Bundles and decoys"
+title: "Pricing Psychology 2: bundles and decoys"
 date: 2026-11-02
 category: "Monetisation"
 category_slug: monetisation
 day: 62
-description: "Bundling is the practice of selling two or three things together at a price that is clearly better than buying them separately. It is genuinely useful — for you and for the viewer."
+description: "Bundles and decoy prices are useful when they are honest. How to group two or three items at a price that works for you and the viewer."
 reading_time: 4
 layout: post
 ---

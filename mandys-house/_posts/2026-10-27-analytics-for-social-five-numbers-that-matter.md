@@ -4,7 +4,7 @@ date: 2026-10-27
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 56
-description: "Every platform gives you a dashboard full of numbers that feel like progress. Impressions, reach, likes, saves, shares — none of them pay you. Five do. Track those and ignore the rest."
+description: "Most social numbers feel like progress but do not pay you. Five do. Track those, ignore the rest, and spend your time on what brings people in."
 reading_time: 3
 layout: post
 ---

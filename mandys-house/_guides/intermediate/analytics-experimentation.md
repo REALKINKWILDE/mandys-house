@@ -3,12 +3,13 @@ title: "Analytics & Experimentation"
 level: intermediate
 order: 7
 subtitle: "Replace guesswork with a measurement habit you'll actually keep."
-description: "Most models never learn what works, because they never write anything down. This guide sets up a deliberately small analytics system — one spreadsheet, a few metrics, twenty minutes a week…"
+description: "A small analytics setup you will actually keep: one spreadsheet, a few numbers, twenty minutes a week, and simple tests that show what works."
 reading_time: 3
 related:
   - getting-discovered
   - data-experimentation-scale
   - financial-management
+date: 2026-12-10
 ---
 Most models never learn what works, because they never write anything down. This guide
 sets up a deliberately small analytics system — one spreadsheet, a few metrics, twenty

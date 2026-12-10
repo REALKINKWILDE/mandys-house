@@ -7,9 +7,8 @@
 title: "Mandy’s House"
 tagline: "Straight-talking guides for new Stripchat models"
 description: >-
-  Practical, safety-first guides for people starting out on Stripchat:
-  getting set up, understanding StripScore, pricing, privacy, and building
-  a sustainable income without burning out.
+  Practical, safety-first guides for new Stripchat models: getting set up,
+  understanding StripScore, pricing, privacy, and building a lasting income.
 
 # ── URLs ────────────────────────────────────────────────────
 # Set `url` to your live origin. Leave `baseurl` empty for a user/org site
@@ -100,7 +99,11 @@ plugins:
 # ── SEO ────────────────────────────────────────────────────
 social:
   name: "Mandy’s House"
-  links: []
+  # Emitted as `sameAs` in the site's structured data, which is how a search
+  # engine ties this domain to the accounts that speak for it.
+  links:
+    - "https://t.me/mandyshousechannel"
+    - "https://stripchat.com/user/kinkwilde"
 
 logo: /assets/img/logo.svg
 image: /assets/img/og.png

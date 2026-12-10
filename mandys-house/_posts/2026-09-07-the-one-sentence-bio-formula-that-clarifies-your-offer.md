@@ -1,5 +1,5 @@
 ---
-title: "The one-sentence bio formula that clarifies your offer"
+title: "The one-sentence bio formula"
 date: 2026-09-07
 category: "Tips & Tricks"
 category_slug: tips-and-tricks

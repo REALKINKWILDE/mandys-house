@@ -10,6 +10,7 @@ related:
   - studio-agency-operations
   - brand-content-scale
   - business-model-strategy
+date: 2026-12-10
 ---
 At a certain size, intuition stops being enough. You need a measurement system and enough
 discipline to tell a real win from a good week. Both are cheap to build.

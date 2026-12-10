@@ -5,13 +5,14 @@ pathway: online
 stage: intermediate
 order: 2
 subtitle: "What to do in the hours after the thing you hoped wouldn't happen."
-description: "Almost everyone who does this work for long enough has a bad week. Someone finds a personal account. A recording turns up somewhere. A viewer decides the word \"no\" doesn't apply to him."
+description: "What to do in the first 48 hours after a leak, a doxxing attempt or harassment: who to tell, what to remove, and how to keep records."
 reading_time: 6
 layout: guide-safety
 related:
   - signup-verification-security
   - legal-privacy-safety
   - chat-moderation
+date: 2026-12-10
 ---
 Almost everyone who does this work for long enough has a bad week. Someone finds a personal
 account. A recording turns up somewhere. A viewer decides the word "no" doesn't apply to him.

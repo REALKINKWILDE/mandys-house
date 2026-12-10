@@ -6,12 +6,12 @@
   <body id="top" class="{% if page.body_class %}{{ page.body_class }}{% endif %}">
     {% include sprite.html %}
     {% include motifs.html %}
-    {% include notice.html %}
     {% include header.html %}
 
     {{ content }}
 
     {% include footer.html %}
+    {% include notice.html %}
 
     <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
   </body>

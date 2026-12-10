@@ -9,6 +9,7 @@ related:
   - money-payouts-burnout
   - chat-moderation
   - business-model-strategy
+date: 2026-12-10
 ---
 The models who last aren't the ones who sprint hardest. They're the ones who avoid burnout,
 keep boundaries that hold, and build options outside the room.

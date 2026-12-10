@@ -2,7 +2,7 @@
 layout: page
 title: "Tip menu templates"
 subtitle: "Three complete menus you can copy, cut down and price as your own."
-description: "Worked tip menu templates for Stripchat models: non-nude, teasing and kink menus with token prices and earnings, plus the same ladder in sporty, elegant and soft-domme voices."
+description: "Worked tip menu templates with token prices and earnings: non-nude, teasing and kink menus, plus sporty, elegant and soft-domme versions."
 permalink: /resources/tip-menu-templates/
 eyebrow: "Templates"
 ---

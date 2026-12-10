@@ -1,10 +1,10 @@
 ---
-title: "StripScore vs StripPoints vs contests: what's the difference"
+title: "StripScore vs StripPoints vs contests"
 date: 2026-09-11
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 10
-description: "New models hear three terms and assume they're the same thing. They're not, and confusing them leads to the wrong strategy: chasing a leaderboard when you should be fixing a profile, or…"
+description: "StripScore, StripPoints and contests are three different things. Mixing them up sends you after the wrong goal. Here is what each one does."
 reading_time: 2
 layout: post
 ---

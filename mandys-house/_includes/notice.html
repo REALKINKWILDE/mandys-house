@@ -1,5 +1,9 @@
 {%- comment -%}
-  Sitewide notice bar, above the header.
+  Sitewide notice bar, rendered after the footer at the end of the document.
+
+  It is deliberately last in the DOM rather than first: crawlers read in order,
+  and a temporary "under construction" line should not be the first thing a
+  search engine sees on every page. Visually it still reads as a footer strip.
 
   The words live in `_config.yml` under `ui.notice`; set that to an empty
   string to remove the bar without touching a template. It is a static

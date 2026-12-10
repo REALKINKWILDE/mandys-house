@@ -4,7 +4,7 @@ date: 2026-12-03
 category: "Content"
 category_slug: content
 day: 93
-description: "Batch shooting is the difference between content being a daily tax and content being an hour on a Sunday. You shoot once, post for a week, and stop thinking about it."
+description: "Batch shooting turns content from a daily tax into one hour on Sunday. You shoot once, post for a week, and stop thinking about it."
 reading_time: 3
 layout: post
 ---

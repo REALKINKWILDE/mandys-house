@@ -4,7 +4,7 @@ date: 2026-09-29
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 28
-description: "A collaboration can introduce you to a new audience quickly. It can also go badly wrong if you skip the preparation — and the preparation is almost entirely about consent and clarity, not…"
+description: "A collab can bring a new audience quickly, or go bad if you skip the preparation. Most of that work is consent, clear terms and a written plan."
 reading_time: 2
 layout: post
 ---

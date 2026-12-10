@@ -4,7 +4,7 @@ date: 2026-09-30
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 29
-description: "Nobody tells new models the truth about the first month, so the disappointment lands harder than it needs to. Here's the honest version — and what to measure instead."
+description: "Nobody tells new models the truth about month one, so the disappointment hurts more than it should. Here is the honest version, and what to track."
 reading_time: 2
 layout: post
 ---

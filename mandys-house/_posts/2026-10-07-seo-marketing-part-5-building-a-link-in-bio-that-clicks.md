@@ -1,5 +1,5 @@
 ---
-title: "SEO & Marketing Part 5: Building a link-in-bio that clicks"
+title: "SEO & Marketing 5: a link-in-bio that clicks"
 date: 2026-10-07
 category: "SEO & Marketing"
 category_slug: seo-and-marketing

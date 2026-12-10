@@ -1,17 +1,18 @@
 ---
-title: "Collaborating in person: consent, verification and shared space"
+title: "Collaborating in person: consent and safety"
 track: safety
 pathway: in-person
 stage: intermediate
 order: 2
 subtitle: "Two people, one room, one camera, and a lot of assumptions."
-description: "A collab looks like a shoot. It's actually a small business arrangement between two people whose bodies are involved, whose faces are in the footage, and whose expectations are usually…"
+description: "A collab looks like a shoot but is a business deal between two people. Agree the content, the money and the limits before anyone travels."
 reading_time: 6
 layout: guide-safety
 related:
   - collaborations-cross-promo
   - doxxing-harassment-and-leaks
   - legal-privacy-safety
+date: 2026-12-10
 ---
 A collab looks like a shoot. It's actually a small business arrangement between two people
 whose bodies are involved, whose faces are in the footage, and whose expectations are usually

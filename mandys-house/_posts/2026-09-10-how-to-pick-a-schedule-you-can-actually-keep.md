@@ -4,7 +4,7 @@ date: 2026-09-10
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 9
-description: "The best schedule isn't the one with the most hours. It's the one you'll still be keeping in three months. Consistency beats intensity — and it only compounds if it survives a bad week."
+description: "The best schedule is not the one with the most hours. It is the one you still keep in three months. Consistency beats intensity, every time."
 reading_time: 2
 layout: post
 ---

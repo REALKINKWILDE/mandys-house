@@ -9,6 +9,7 @@ related:
   - tokens-pricing-tip-menu
   - retention-community
   - lifecycle-conversion
+date: 2026-12-10
 ---
 Tips spike and crash. A **Fan Club** — Stripchat's subscription feature — gives you a
 baseline: a core of members who pay whether or not they catch you live. This guide designs

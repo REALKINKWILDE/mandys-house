@@ -3,13 +3,14 @@ title: "Offer Architecture & the Upsell Ladder"
 level: intermediate
 order: 2
 subtitle: "Design how money flows, instead of hoping for tips."
-description: "Beginners have one price point and hope. A working account has an architecture: a deliberate sequence of offers at rising price points, each with a clear reason to exist."
+description: "Build an offer ladder: tips, private shows, albums and Fan Club tiers that fit together, each at a higher price with a clear reason to exist."
 reading_time: 3
 related:
   - tokens-pricing-tip-menu
   - advanced-pricing
   - converting-viewers
   - fanclub-recurring-revenue
+date: 2026-12-10
 ---
 Beginners have one price point and hope. A working account has an **architecture**: a
 deliberate sequence of offers at rising price points, each with a clear reason to exist.

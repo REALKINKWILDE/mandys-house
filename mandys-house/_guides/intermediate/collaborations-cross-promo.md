@@ -3,12 +3,13 @@ title: "Collaborations & Cross-Promotion"
 level: intermediate
 order: 9
 subtitle: "Borrow an audience safely — and give value back."
-description: "Working with another model puts you in front of people who already watch this kind of show. Done well, it's the cheapest reach available. Done badly, it's awkward, risky, or rule-breaking."
+description: "How to work with another model without awkwardness or rule breaks: finding the right partner, agreeing terms, and promoting each other fairly."
 reading_time: 3
 related:
   - brand-content-scale
   - collaborating-in-person
   - legal-tax-compliance
+date: 2026-12-10
 ---
 Working with another model puts you in front of people who already watch this kind of
 show. Done well, it's the cheapest reach available. Done badly, it's awkward, risky, or

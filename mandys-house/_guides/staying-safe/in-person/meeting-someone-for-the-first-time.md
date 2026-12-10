@@ -1,5 +1,5 @@
 ---
-title: "Meeting someone from the internet for the first time"
+title: "Meeting someone from the internet"
 track: safety
 pathway: in-person
 stage: starter
@@ -12,6 +12,7 @@ related:
   - collaborations-cross-promo
   - doxxing-harassment-and-leaks
   - legal-privacy-safety
+date: 2026-12-10
 ---
 Sooner or later someone asks. A regular who's in your city. A viewer who wants to take you for
 dinner. Another creator passing through. Sometimes it's a collab, sometimes it's a date,

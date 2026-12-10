@@ -4,7 +4,7 @@ date: 2026-09-20
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 19
-description: "You do not need a studio to look professional. A simple setup, done deliberately, beats random overhead light — and it makes the whole room feel more considered than it is."
+description: "You do not need a studio to look professional. A simple, cheap lighting setup beats overhead light, and it changes how your whole room reads."
 reading_time: 2
 layout: post
 ---

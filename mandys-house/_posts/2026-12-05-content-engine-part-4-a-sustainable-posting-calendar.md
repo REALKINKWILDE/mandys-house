@@ -1,10 +1,10 @@
 ---
-title: "Content Engine Part 4: a sustainable posting calendar"
+title: "Content Engine 4: a calendar that lasts"
 date: 2026-12-05
 category: "Content"
 category_slug: content
 day: 95
-description: "A calendar that assumes your best week is not a calendar. It is a plan for the version of you that exists in January and disappears by March. Build for the tired Tuesday version instead."
+description: "A calendar built for your best week will fail. Build one for the tired Tuesday version of you, and it will still work in three months."
 reading_time: 3
 layout: post
 ---

@@ -3,12 +3,13 @@ title: "Equipment & Tech Setup"
 level: starter
 order: 4
 subtitle: "Get the basics right once, then stop thinking about them."
-description: "You don't need a studio. You do need to be watchable and audible, because those are the two things a viewer judges in the first ten seconds — and because Stripchat's StripScore article…"
+description: "You do not need a studio. A camera, a microphone and light that make you clear are enough. What to buy first, and how to test it before you go live."
 reading_time: 3
 related:
   - first-broadcast
   - stream-production
   - 30-day-launch-plan
+date: 2026-12-10
 ---
 You don't need a studio. You do need to be watchable and audible, because those are the
 two things a viewer judges in the first ten seconds — and because Stripchat's StripScore

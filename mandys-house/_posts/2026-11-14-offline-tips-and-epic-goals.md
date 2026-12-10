@@ -4,7 +4,7 @@ date: 2026-11-14
 category: "Monetisation"
 category_slug: monetisation
 day: 74
-description: "Most of your income requires you to be present. Two features do not: viewers can tip while you are offline, and an Epic goal sits on your profile accepting contributions around the clock."
+description: "Two features earn while you are away: offline tips and an Epic goal on your profile. How they work, and how to set them up so they convert."
 reading_time: 4
 layout: post
 ---

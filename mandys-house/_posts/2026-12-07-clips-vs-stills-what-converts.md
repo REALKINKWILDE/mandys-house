@@ -4,7 +4,7 @@ date: 2026-12-07
 category: "Content"
 category_slug: content
 day: 97
-description: "The argument about clips versus photos is usually conducted as if one is better. They do different jobs, in different places, and the practical answer is almost always both — but not at the…"
+description: "Clips and photos do different jobs in different places. Here is when each one brings people in, where to post it, and why most accounts need both."
 reading_time: 3
 layout: post
 ---

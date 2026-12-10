@@ -1,5 +1,5 @@
 ---
-title: "Your first-week checklist: from approval to first stream"
+title: "Your first-week checklist"
 date: 2026-09-03
 category: "Tips & Tricks"
 category_slug: tips-and-tricks

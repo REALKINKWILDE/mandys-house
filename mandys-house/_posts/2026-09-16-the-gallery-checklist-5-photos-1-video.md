@@ -4,7 +4,7 @@ date: 2026-09-16
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 15
-description: "Your gallery works while you're offline. It gives first-time visitors a reason to follow, and Stripchat's StripScore article lists public albums and videos among its factors."
+description: "Your gallery works while you are offline. Five photos and one video give a first-time visitor a reason to follow. A simple checklist."
 reading_time: 2
 layout: post
 ---

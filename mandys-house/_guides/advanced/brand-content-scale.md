@@ -3,13 +3,14 @@ title: "Brand & Content at Scale"
 level: advanced
 order: 5
 subtitle: "Build a content engine that runs without burning you out."
-description: "At scale, content stops being \"post when inspired\" and becomes a system: a repeatable pipeline that produces on-brand assets without you inventing something from scratch every morning."
+description: "How to turn content into a system instead of a daily scramble. Build a repeatable pipeline that keeps your brand consistent as you grow."
 reading_time: 3
 related:
   - content-social-funnel
   - persona-brand-positioning
   - studio-agency-operations
   - getting-discovered
+date: 2026-12-10
 ---
 At scale, content stops being "post when inspired" and becomes a system: a repeatable
 pipeline that produces on-brand assets without you inventing something from scratch every

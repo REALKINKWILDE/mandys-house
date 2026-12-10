@@ -9,6 +9,7 @@ related:
   - build-your-profile
   - brand-content-scale
   - getting-discovered
+date: 2026-12-10
 ---
 Most rooms are forgettable because they answer no question. Positioning is how a viewer
 answers three things in five seconds: *What is this? Is it for me? Why this person rather

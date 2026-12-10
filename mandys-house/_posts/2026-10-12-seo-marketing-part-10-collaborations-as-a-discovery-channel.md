@@ -1,10 +1,10 @@
 ---
-title: "SEO & Marketing Part 10: Collaborations as a discovery channel"
+title: "SEO & Marketing 10: collaborations"
 date: 2026-10-12
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 41
-description: "A collaboration is the only marketing channel where the audience is already warm. Someone else has spent a year building trust with those people, and for one evening you get to be in the…"
+description: "A collab is the only channel where the audience is already warm. Someone else built that trust, and for one evening you share it."
 reading_time: 4
 layout: post
 ---

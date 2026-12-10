@@ -223,6 +223,24 @@
     });
   }
 
+  /* ── 4b. Notice bar clearance ────────────────────────────
+     The notice sits at the end of the document, so the back-to-top control
+     has to float above it rather than over it. Measuring keeps the offset
+     right when the message wraps onto a second line at narrow widths. */
+  var notice = doc.querySelector(".notice");
+  if (notice) {
+    var measureNotice = function () {
+      doc.documentElement.style.setProperty("--notice-h", notice.offsetHeight + "px");
+    };
+    measureNotice();
+    if ("ResizeObserver" in window) {
+      var noticeWatcher = new ResizeObserver(measureNotice);
+      noticeWatcher.observe(notice);
+    } else {
+      window.addEventListener("resize", measureNotice);
+    }
+  }
+
   /* ── 5. Table-of-contents scrollspy ────────────────────── */
   var tocLinks = doc.querySelectorAll(".toc__list a[href^='#']");
   if (tocLinks.length && "IntersectionObserver" in window) {

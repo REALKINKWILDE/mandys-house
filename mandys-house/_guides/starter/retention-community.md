@@ -1,5 +1,5 @@
 ---
-title: "Retention & Community: Turning First-Timers into Regulars"
+title: "Retention: Turning First-Timers into Regulars"
 level: starter
 order: 11
 subtitle: "Keeping people is cheaper than finding them."
@@ -9,6 +9,7 @@ related:
   - fanclub-recurring-revenue
   - retention-engineering
   - lifecycle-conversion
+date: 2026-12-10
 ---
 A viewer who returns every week spends more over a year than a hundred people who watch
 once — and they cost you nothing extra to acquire. That's the whole argument for retention

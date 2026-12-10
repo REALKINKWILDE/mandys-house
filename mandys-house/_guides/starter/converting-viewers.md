@@ -3,12 +3,13 @@ title: "Converting Viewers into Paying Fans"
 level: starter
 order: 10
 subtitle: "Traffic is worthless if nobody spends."
-description: "Most people who watch will never spend, and that's normal. The job isn't to convert everyone — it's to make the path to spending obvious, low-friction, and worth it for the people who are…"
+description: "Most viewers never spend, and that is normal. Make the path to paying clear and easy for the people who are ready, without pushing the rest away."
 reading_time: 3
 related:
   - tokens-pricing-tip-menu
   - offer-architecture
   - lifecycle-conversion
+date: 2026-12-10
 ---
 Most people who watch will never spend, and that's normal. The job isn't to convert
 everyone — it's to make the path to spending obvious, low-friction, and worth it for the

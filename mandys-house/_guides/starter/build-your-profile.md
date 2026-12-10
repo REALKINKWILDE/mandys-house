@@ -1,5 +1,5 @@
 ---
-title: "Build a Profile That Gets You Found (No Themes Needed)"
+title: "Build a Profile That Gets You Found"
 level: starter
 order: 5
 subtitle: "Your profile is the shopfront. The built-in fields are enough."
@@ -9,6 +9,7 @@ related:
   - getting-discovered
   - persona-brand-positioning
   - first-broadcast
+date: 2026-12-10
 ---
 Custom panel themes are a nice-to-have, and they may not be available to you at all.
 They also aren't what the platform measures. Stripchat's StripScore article lists

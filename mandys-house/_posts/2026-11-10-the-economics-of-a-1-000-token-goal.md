@@ -4,7 +4,7 @@ date: 2026-11-10
 category: "Monetisation"
 category_slug: monetisation
 day: 70
-description: "A 1,000-token goal sounds like a big number and is a modest one. Understanding what it actually represents changes how you design it, price it, and how disappointed you should be when it…"
+description: "A 1,000-token goal sounds big and is modest. Knowing what it really is in cash changes how you design it, price it and judge the result."
 reading_time: 4
 layout: post
 ---

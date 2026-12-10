@@ -1,10 +1,10 @@
 ---
-title: "Pricing Psychology Part 3: Goal design and reward framing"
+title: "Pricing Psychology 3: goal design"
 date: 2026-11-03
 category: "Monetisation"
 category_slug: monetisation
 day: 63
-description: "A Goal is a promise with a price tag: if enough people tip, something specific happens. That structure is powerful, and it comes with a binding condition most models underestimate."
+description: "A Goal is a promise with a price tag. That is powerful, and it comes with one duty many models underestimate. How to design one you can keep."
 reading_time: 5
 layout: post
 ---

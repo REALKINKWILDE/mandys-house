@@ -4,7 +4,7 @@ date: 2026-10-31
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 60
-description: "Month two ends with a single page you can reuse every quarter. Print it, or copy it into a note. The goal is a profile where every field either describes you accurately or gets deleted."
+description: "A single checklist you can reuse every quarter. Every field on your profile should either describe you accurately or be deleted."
 reading_time: 3
 layout: post
 ---

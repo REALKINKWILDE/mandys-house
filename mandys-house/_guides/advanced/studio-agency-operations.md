@@ -11,6 +11,7 @@ related:
   - collaborations-cross-promo
   - financial-management
   - business-model-strategy
+date: 2026-12-10
 ---
 Growing beyond solo means one of three things: hiring freelancers around your own account,
 working with a studio, or signing with an agency. Each changes who controls what — and

@@ -4,7 +4,7 @@ date: 2026-12-10
 category: "Content"
 category_slug: content
 day: 100
-description: "An audience that has seen the mess believes the polish. Behind-the-scenes content is the cheapest trust you can manufacture, because the material already exists — you are just pointing the…"
+description: "People who have seen the messy side believe the polished side. Behind-the-scenes posts are cheap trust, because the material already exists."
 reading_time: 3
 layout: post
 ---

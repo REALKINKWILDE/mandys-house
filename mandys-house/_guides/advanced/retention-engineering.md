@@ -3,12 +3,13 @@ title: "Retention Engineering & Community Systems"
 level: advanced
 order: 3
 subtitle: "Make loyalty a system, not an accident."
-description: "Acquisition costs you time; retention compounds. This guide turns \"be nice to regulars\" into something repeatable: cohorts you can see, VIP treatment that's defined, community that has a…"
+description: "Turn being nice to regulars into a system: clear VIP tiers, cohorts you can measure, and a community that keeps people coming back."
 reading_time: 3
 related:
   - retention-community
   - converting-viewers
   - fanclub-recurring-revenue
+date: 2026-12-10
 ---
 Acquisition costs you time; retention compounds. This guide turns "be nice to regulars"
 into something repeatable: cohorts you can see, VIP treatment that's defined, community

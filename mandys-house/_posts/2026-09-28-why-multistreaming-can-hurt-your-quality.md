@@ -4,7 +4,7 @@ date: 2026-09-28
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 27
-description: "Broadcasting to several platforms at once looks like free reach. In practice it usually costs more than it earns, particularly when your connection or your attention can't support it."
+description: "Streaming to several platforms at once looks like free reach. In practice it often costs more than it earns. When it helps, and when it hurts."
 reading_time: 2
 layout: post
 ---

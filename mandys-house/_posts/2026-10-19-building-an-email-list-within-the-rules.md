@@ -4,7 +4,7 @@ date: 2026-10-19
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 48
-description: "An email list is the only audience you own outright. Platforms can change their algorithms, their policies, or their existence; a list of people who asked to hear from you keeps working."
+description: "An email list is the only audience you own. Platforms change their rules and algorithms, but people who asked to hear from you keep working."
 reading_time: 3
 layout: post
 ---

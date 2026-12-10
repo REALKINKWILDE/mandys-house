@@ -3,12 +3,13 @@ title: "Financial Management & Reinvestment"
 level: intermediate
 order: 10
 subtitle: "Turn irregular income into a business you can read."
-description: "Cam income is lumpy: strong weeks, dead weeks, payout timing that doesn't match your rent. Without a system, money disappears and you can't tell whether you're actually profitable."
+description: "Cam income is uneven. Set up simple cash flow, tax and reinvestment habits so you always know what you earn and what you can spend."
 reading_time: 3
 related:
   - money-payouts-burnout
   - legal-tax-compliance
   - advanced-pricing
+date: 2026-12-10
 ---
 Cam income is lumpy: strong weeks, dead weeks, payout timing that doesn't match your rent.
 Without a system, money disappears and you can't tell whether you're actually profitable.

@@ -9,6 +9,7 @@ related:
   - financial-management
   - legal-tax-compliance
   - longevity-sustainability
+date: 2026-12-10
 ---
 You can run a good room and still get caught out by payout timing, a tax deadline, or
 exhaustion. This guide covers what you're actually earning, how to get paid without

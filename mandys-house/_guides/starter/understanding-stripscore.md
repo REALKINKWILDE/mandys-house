@@ -9,6 +9,7 @@ related:
   - how-stripchat-works
   - analytics-experimentation
   - tokens-pricing-tip-menu
+date: 2026-12-10
 ---
 Stripchat ranks rooms with an internal score called **StripScore**. The full formula
 isn't public, and anyone who tells you they've reverse-engineered it is guessing. But

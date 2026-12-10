@@ -1548,6 +1548,15 @@
     transform: rotate(180deg);
   }
 
+  /* The site notice is the last block in the document, so at the end of a
+     page the fixed back-to-top control floats over it and hides the words.
+     main.js measures the bar and sets `--notice-h`; the fallback is a safe
+     over-estimate for the no-JavaScript case, where the control never
+     appears anyway. */
+  body:has(.notice) .to-top {
+    inset-block-end: calc(1.25rem + var(--notice-h, 4rem));
+  }
+
   /* ── service-worker update bar ──────────────────────────────────────
      Appears only when a new build is waiting. Dismissible, announced
      politely, and it never traps the reader. */
@@ -10674,13 +10683,14 @@
   }
 
   /* ── site notice ──────────────────────────────────────────────────────────
-     One line above the header, for the state the site is in rather than for
-     news. Butter rather than accent: a notice, not a warning, and dark ink on
-     it clears AA comfortably in both themes. */
+     Last element in the document, so a crawler meets it after the content
+     rather than before it. Fixed positioning would not change that order and
+     would fight the back-to-top button, so it sits in flow as a closing strip.
+     Butter rather than accent: a notice, not a warning. */
   .notice {
     background: var(--butter);
     color: var(--on-block);
-    border-block-end: var(--border-w) solid var(--line-strong);
+    border-block-start: var(--border-w) solid var(--line-strong);
   }
 
   .notice__text {

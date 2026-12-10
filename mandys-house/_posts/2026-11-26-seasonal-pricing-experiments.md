@@ -4,7 +4,7 @@ date: 2026-11-26
 category: "Monetisation"
 category_slug: monetisation
 day: 86
-description: "Seasons change demand, and demand changes what a price means. Used well, the calendar is a free experiment schedule. Used badly, it is a set of excuses for discounting in December."
+description: "Seasons change demand, and demand changes what a price means. Use the calendar as a free test schedule instead of an excuse to discount."
 reading_time: 4
 layout: post
 ---

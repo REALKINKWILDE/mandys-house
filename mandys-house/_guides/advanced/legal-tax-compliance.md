@@ -9,6 +9,7 @@ related:
   - money-payouts-burnout
   - financial-management
   - signup-verification-security
+date: 2026-12-10
 ---
 As income and complexity grow, informal arrangements turn into liabilities. This guide
 maps the areas to get right and when to pay for professional help.

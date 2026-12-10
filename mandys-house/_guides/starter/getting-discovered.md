@@ -1,5 +1,5 @@
 ---
-title: "Getting Discovered: Search, Tags, Topics & Promotion"
+title: "Getting Discovered: Tags, Topics and Search"
 level: starter
 order: 9
 subtitle: "A profile nobody finds earns nothing."
@@ -9,6 +9,7 @@ related:
   - build-your-profile
   - content-social-funnel
   - persona-brand-positioning
+date: 2026-12-10
 ---
 Discovery happens in two places: inside Stripchat, where people search and browse, and
 outside it, where social content sends people back. Both reward the same thing — being

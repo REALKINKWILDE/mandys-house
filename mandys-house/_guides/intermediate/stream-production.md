@@ -3,12 +3,13 @@ title: "Stream Production Deep Dive"
 level: intermediate
 order: 4
 subtitle: "Look and sound professional, and never fail on you."
-description: "Stripchat's StripScore article lists stream quality, having a microphone on, and a background among its factors — but the everyday reason production matters is simpler: people stay for a…"
+description: "Sound, light, camera and background: the production basics that decide whether people stay. What matters, what to buy, and what to skip."
 reading_time: 3
 related:
   - equipment-tech-setup
   - first-broadcast
   - analytics-experimentation
+date: 2026-12-10
 ---
 Stripchat's StripScore article lists stream quality, having a microphone on, and a
 background among its factors — but the everyday reason production matters is simpler:

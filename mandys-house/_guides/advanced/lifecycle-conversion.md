@@ -3,12 +3,13 @@ title: "Lifecycle Conversion & Sales Psychology"
 level: advanced
 order: 2
 subtitle: "Meet each viewer where they are, and move them one step."
-description: "A first-time lurker and a two-year member need completely different things from you. Send them the same message and both leave: one because it's too much, the other because it's not enough."
+description: "A new viewer and a two-year member need different things. How to write offers and messages for each stage, so both stay instead of leaving."
 reading_time: 3
 related:
   - converting-viewers
   - retention-community
   - fanclub-recurring-revenue
+date: 2026-12-10
 ---
 A first-time lurker and a two-year member need completely different things from you. Send
 them the same message and both leave: one because it's too much, the other because it's

@@ -4,7 +4,7 @@ date: 2026-11-25
 category: "Monetisation"
 category_slug: monetisation
 day: 85
-description: "Tips, private shows and albums are one-off sales. A Fan Club is a subscription. They are different businesses with different costs, and the mistake is treating the subscription as \"tips…"
+description: "Tips and private shows are one-off sales. A Fan Club is a subscription. They are different businesses, and treating one like the other costs money."
 reading_time: 4
 layout: post
 ---

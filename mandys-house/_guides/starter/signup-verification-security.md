@@ -3,13 +3,14 @@ title: "Sign-Up, Age Verification & Account Security"
 level: starter
 order: 2
 subtitle: "Do this once, carefully."
-description: "Approval is usually quick. What takes longer to fix is a sloppy setup: a username tied to your real name, an email that links your accounts, or 2FA skipped \"for now\" and forgotten."
+description: "Get approved, pass age verification, and set up an account that does not link back to your real name. Includes two-factor and password basics."
 reading_time: 3
 related:
   - legal-privacy-safety
   - equipment-tech-setup
   - accounts-devices-trail
   - opsec-as-a-system
+date: 2026-12-10
 ---
 Approval is usually quick. What takes longer to fix is a sloppy setup: a username tied to
 your real name, an email that links your accounts, or 2FA skipped "for now" and

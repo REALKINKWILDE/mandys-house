@@ -10,6 +10,7 @@ related:
   - offer-architecture
   - financial-management
   - analytics-experimentation
+date: 2026-12-10
 ---
 Stripchat's StripScore article puts revenue in the 50–80% band of its own scoring
 description, so pricing is the most consequential decision you make repeatedly. This guide

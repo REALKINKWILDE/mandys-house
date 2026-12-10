@@ -2,7 +2,7 @@
 layout: page
 title: "About Mandy’s House"
 subtitle: "Who is behind it, how the guides are made, and what we won't do."
-description: "Mandy’s House was started by Stephen 'KINK' Wilde (KINKWILDE), a former cam model, and is written with a small team of working Stripchat models. Here is why it exists and how it is made."
+description: "Who runs Mandy's House, why it exists, and how the guides are written. Started by KINKWILDE, a former cam model, with working Stripchat models."
 permalink: /about/
 eyebrow: "About"
 portrait: /assets/images/lifestyle/model-studio.jpg
@@ -87,8 +87,9 @@ a leak, or a person who will not take no for an answer.
 
 ## Meet who runs Mandy’s House
 
-The people who run Mandy’s House are listed below. Each profile says what they do here, what
-they write about, and how to reach them.
+Each profile below says what that person does here, what they write about, and how to
+reach them. Model contributors who write anonymously are credited in the guides
+themselves, not here.
 
 {% include people.html %}
 

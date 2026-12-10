@@ -9,6 +9,7 @@ related:
   - accounts-devices-trail
   - doxxing-harassment-and-leaks
   - opsec-as-a-system
+date: 2026-12-10
 ---
 Camming exposes you to two kinds of risk: **legal and financial**, and **personal
 exposure**. Neither is unusual, and both are manageable if you decide how you'll handle

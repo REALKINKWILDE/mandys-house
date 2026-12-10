@@ -9,6 +9,7 @@ related:
   - equipment-tech-setup
   - converting-viewers
   - retention-community
+date: 2026-12-10
 ---
 Your first broadcast will feel awkward, and the people watching will not notice nearly as
 much as you think. The goal is to get through it, learn the controls, and build a routine

@@ -1,10 +1,10 @@
 ---
-title: "SEO & Marketing Part 8: Content calendars that don't burn you out"
+title: "SEO & Marketing 8: calendars that last"
 date: 2026-10-10
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 39
-description: "A content calendar is not a productivity flex. It is a device for making decisions in advance so that on a tired Tuesday you are not inventing a strategy from scratch."
+description: "A content calendar is not a flex. It makes decisions in advance, so a tired Tuesday does not force you to invent a strategy from scratch."
 reading_time: 3
 layout: post
 ---

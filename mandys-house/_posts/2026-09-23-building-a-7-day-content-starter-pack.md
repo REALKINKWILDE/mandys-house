@@ -4,7 +4,7 @@ date: 2026-09-23
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 22
-description: "Posting consistently is hard when you are creating from scratch every day. The fix is a starter pack: one batch session that produces a week of content you can drip out."
+description: "Posting every day is hard when you start from nothing each time. Build a starter pack in one session, then release it slowly over a week."
 reading_time: 2
 layout: post
 ---

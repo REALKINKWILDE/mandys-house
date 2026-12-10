@@ -4,7 +4,7 @@ date: 2026-10-26
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 55
-description: "A thread is the only format on X that lets you say more than one thing without being ignored. Used well, it builds authority and sends a steady trickle of people to your profile."
+description: "A thread is the only format on X where you can say more than one thing. Used well, it builds trust and sends people to your profile."
 reading_time: 3
 layout: post
 ---

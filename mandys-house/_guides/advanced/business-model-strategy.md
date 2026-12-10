@@ -3,12 +3,13 @@ title: "Business Model & Long-Term Strategy"
 level: advanced
 order: 1
 subtitle: "Decide what business you're in, then steer it with numbers."
-description: "At this level you're not optimising one stream. You're running a channel with a strategy: a defined audience, a revenue mix you chose rather than fell into, and a small number of numbers…"
+description: "Run your channel as a business: choose an audience, choose a revenue mix on purpose, and track a small set of numbers you can actually act on."
 reading_time: 3
 related:
   - financial-management
   - offer-architecture
   - longevity-sustainability
+date: 2026-12-10
 ---
 At this level you're not optimising one stream. You're running a channel with a strategy:
 a defined audience, a revenue mix you chose rather than fell into, and a small number of

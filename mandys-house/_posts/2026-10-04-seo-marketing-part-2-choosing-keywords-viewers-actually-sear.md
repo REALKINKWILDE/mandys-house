@@ -1,5 +1,5 @@
 ---
-title: "SEO & Marketing Part 2: Choosing keywords viewers actually search"
+title: "SEO & Marketing 2: keywords viewers search"
 date: 2026-10-04
 category: "SEO & Marketing"
 category_slug: seo-and-marketing

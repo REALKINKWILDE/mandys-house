@@ -4,7 +4,7 @@ date: 2026-10-01
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 30
-description: "Improvement doesn't come from streaming more. It comes from reviewing and adjusting. A thirty-minute weekly review is the highest-leverage habit most models never build."
+description: "Streaming more is not how you improve. A thirty-minute weekly review is, and most models never build the habit. Here is a simple version."
 reading_time: 2
 layout: post
 ---

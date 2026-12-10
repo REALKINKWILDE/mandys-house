@@ -1,5 +1,5 @@
 ---
-title: "SEO & Marketing Part 4: Tags, topics and categories done right"
+title: "SEO & Marketing 4: tags and categories"
 date: 2026-10-06
 category: "SEO & Marketing"
 category_slug: seo-and-marketing

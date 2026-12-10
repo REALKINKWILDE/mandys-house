@@ -1,10 +1,10 @@
 ---
-title: "Pricing Psychology Part 1: Anchoring your menu"
+title: "Pricing Psychology 1: anchoring your menu"
 date: 2026-11-01
 category: "Monetisation"
 category_slug: monetisation
 day: 61
-description: "Every price you set is read in relation to another price. Your Tip Menu is not fifty independent decisions — it is one document, read top to bottom, in about four seconds."
+description: "Every price is read next to another price. Your Tip Menu is one document, read top to bottom in four seconds. Here is how to order it."
 reading_time: 4
 layout: post
 ---

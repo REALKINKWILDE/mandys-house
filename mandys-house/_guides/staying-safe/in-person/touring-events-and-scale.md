@@ -5,7 +5,7 @@ pathway: in-person
 stage: advanced
 order: 3
 subtitle: "When the risk multiplies because you're the one travelling."
-description: "A single meeting you can prepare for. A week of them, in an unfamiliar city, with a suitcase, a shooting schedule and a hotel room booked by someone else, is a different problem."
+description: "Touring and events bring several meetings in an unfamiliar city. How to plan travel, check-ins, money and a way home that you control."
 reading_time: 6
 layout: guide-safety
 related:
@@ -13,6 +13,7 @@ related:
   - money-payouts-burnout
   - legal-tax-compliance
   - doxxing-harassment-and-leaks
+date: 2026-12-10
 ---
 A single meeting you can prepare for. A week of them, in an unfamiliar city, with a suitcase,
 a shooting schedule and a hotel room booked by someone else, is a different problem. Touring

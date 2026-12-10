@@ -4,7 +4,7 @@ date: 2026-11-22
 category: "Monetisation"
 category_slug: monetisation
 day: 82
-description: "Tokens are a clever design decision and a terrible pricing tool. They make small amounts feel abstract, they grow in satisfying round numbers, and they hide the only figure that matters:…"
+description: "Tokens make small amounts feel abstract and hide the number that matters: what you earn. Price in real money first, then convert."
 reading_time: 4
 layout: post
 ---

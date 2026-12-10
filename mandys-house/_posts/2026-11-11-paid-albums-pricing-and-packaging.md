@@ -4,7 +4,7 @@ date: 2026-11-11
 category: "Monetisation"
 category_slug: monetisation
 day: 71
-description: "A paid album is the only product you sell that does not require you to be awake. That makes the packaging more important than the price: a badly organised album is a refund request, and a…"
+description: "A paid album sells while you are asleep, so packaging matters more than price. How to group, price and describe an album people buy."
 reading_time: 4
 layout: post
 ---

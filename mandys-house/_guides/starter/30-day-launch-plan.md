@@ -9,6 +9,7 @@ related:
   - first-broadcast
   - build-your-profile
   - tokens-pricing-tip-menu
+date: 2026-12-10
 ---
 This is the plan you actually follow. It assumes you've read the others. Do the weeks in
 order; each assumes the last is finished.

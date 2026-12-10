@@ -9,6 +9,7 @@ related:
   - advanced-pricing
   - offer-architecture
   - fanclub-recurring-revenue
+date: 2026-12-10
 ---
 Pricing is the part new models rush. It's also the part that decides whether a busy room
 earns anything. This guide covers what a token is worth, how to build a Tip Menu people
