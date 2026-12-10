@@ -96,10 +96,11 @@ This repository is set up for **`REALKINKWILDE/mandys-house`** and serves
 3. Pages itself is enabled once with `build_type: workflow`, and the workflow keeps reading
    its settings from then on.
 
-The workflow passes `--baseurl "${{ steps.pages.outputs.base_path }}"`, so the project
-sub-path is applied automatically — do **not** hard-code `baseurl` in `_config.yml`.
-`manifest.webmanifest` and the service worker use path-relative URLs for the same reason,
-so the PWA installs correctly at `/mandys-house/` as well as at a custom domain root.
+The workflow passes `--baseurl "${{ steps.pages.outputs.base_path }}"`, so the sub-path is
+applied automatically — do **not** hard-code `baseurl` in `_config.yml`. With a custom domain
+the base path is empty and the site serves from `/`; on a project site it is `/<repo>/`.
+`manifest.webmanifest` and the service worker use path-relative URLs for the same reason, so
+the PWA installs correctly in either position without a code change.
 
 If you rename the repository, nothing needs editing: the base path comes from Pages.
 
