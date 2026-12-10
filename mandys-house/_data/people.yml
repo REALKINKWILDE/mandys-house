@@ -73,16 +73,12 @@
   socials:
     - name: "Telegram"
       icon: telegram
-      url: "https://t.me/"
+      url: "https://t.me/kinkwilde"
       note: "Channel and questions"
     - name: "Stripchat"
       icon: stripchat
-      url: "https://stripchat.com/"
-      note: "Where to find the house"
-    - name: "Contact the house"
-      icon: mail
-      url: "/contact/"
-      note: "Corrections and questions"
+      url: "https://stripchat.com/user/kinkwilde"
+      note: "Where to find me"
     - name: "Email Stephen"
       icon: mail
       url: "mailto:stephen@mandys.house"
