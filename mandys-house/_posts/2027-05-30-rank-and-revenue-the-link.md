@@ -4,7 +4,7 @@ date: 2027-05-30
 category: "StripScore"
 category_slug: stripscore
 day: 271
-description: "Revenue is the largest input to StripScore, and placement is a plausible input to revenue. That makes a loop, and loops are worth understanding because they explain both growth and plateaus."
+description: "Revenue is the largest input to StripScore, and placement plausibly feeds revenue. That loop explains both steady growth and long plateaus."
 reading_time: 3
 layout: post
 ---

@@ -4,7 +4,7 @@ date: 2027-03-31
 category: "Safety"
 category_slug: safety
 day: 211
-description: "Reporting to the wrong place is the most common reason nothing happens. There are three separate systems — platform, platform trust & safety, and the state — and each handles different…"
+description: "Reporting to the wrong place is why nothing happens. Three systems handle abuse: the platform, its trust and safety team, and the police. Each does different work."
 reading_time: 3
 layout: post
 ---

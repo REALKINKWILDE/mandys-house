@@ -4,7 +4,7 @@ date: 2027-06-21
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 293
-description: "This job hands you a number after every stream, and numbers are terrible at making you feel good. A good night gets absorbed within a day; a bad one can linger for a week."
+description: "This work hands you a number after every stream, and numbers are bad at making you feel good. A good night fades in a day; a bad one can last a week."
 reading_time: 3
 layout: post
 ---

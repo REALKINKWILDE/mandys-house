@@ -4,7 +4,7 @@ date: 2026-12-28
 category: "Content"
 category_slug: content
 day: 118
-description: "Monthly planning sounds like a corporate ritual. It is actually the single highest-leverage afternoon in the month: three hours now removes roughly three hundred small decisions later."
+description: "Monthly planning is not a corporate ritual. Three hours in one afternoon removes roughly three hundred small decisions later in the month."
 reading_time: 3
 layout: post
 ---

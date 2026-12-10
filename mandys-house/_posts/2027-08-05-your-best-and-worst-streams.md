@@ -4,7 +4,7 @@ date: 2027-08-05
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 338
-description: "Your best and worst streams are the two most informative sessions of the year, and most people remember neither accurately. The best gets attributed to talent; the worst to bad luck."
+description: "Your best and worst streams are the most useful sessions of the year, and most people remember neither accurately. What to write down instead."
 reading_time: 3
 layout: post
 ---

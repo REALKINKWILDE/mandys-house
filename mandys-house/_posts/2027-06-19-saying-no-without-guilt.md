@@ -4,7 +4,7 @@ date: 2027-06-19
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 291
-description: "Saying no is the core skill of this work. You say it to requests, to extra hours, to viewers who push, to your own impulse to keep going, and to the small voice that says you owe someone…"
+description: "Saying no is the core skill of this work, and you say it to requests, to extra hours, to pushy viewers, and to the voice that says you owe someone."
 reading_time: 3
 layout: post
 ---

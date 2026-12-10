@@ -4,7 +4,7 @@ date: 2027-03-29
 category: "Safety"
 category_slug: safety
 day: 209
-description: "Privacy work decays. Settings change, platforms update defaults, you post something in a hurry, and the gap you closed in March is open again in June. A quarterly review is how you notice."
+description: "Privacy work decays. Settings change, platforms move defaults, you post in a hurry, and a gap you closed in March is open again in June."
 reading_time: 3
 layout: post
 ---

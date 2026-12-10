@@ -4,7 +4,7 @@ date: 2027-08-31
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 364
-description: "The first weeks of a year are usually ruined by ambition. A plan with ten goals, a new schedule, a rebrand, and a promise to work harder arrives at the same time as post-holiday fatigue and…"
+description: "The first weeks of a year are usually ruined by ambition: ten goals, a new schedule, a rebrand, and a promise to work harder, all arriving at once."
 reading_time: 3
 layout: post
 ---

@@ -4,7 +4,7 @@ date: 2027-05-03
 category: "Industry"
 category_slug: industry
 day: 244
-description: "A month of trend articles ends where it should: with a method, not a list. Here is how to decide what deserves your attention next quarter, and what deserves to be ignored."
+description: "A month of trend articles should end with a method, not a list. How to decide what deserves your attention next quarter and what to ignore."
 reading_time: 3
 layout: post
 ---

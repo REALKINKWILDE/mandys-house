@@ -20,7 +20,7 @@ highlights:
   - title: "A personal safety checklist"
     slug: "a-personal-safety-checklist"
 subtitle: "Month 7 in review — 31 articles distilled to the ones that matter"
-description: "Safety work is invisible when it succeeds. This month covers the controls that exist, the ones that only look like controls, the difference between platform rules and the law, and the…"
+description: "Month seven: the controls that exist, the ones that only look like controls, the gap between platform rules and the law, and what to do when something breaks."
 reading_time: 3
 layout: roundup
 permalink: /roundups/safety-privacy-and-legal/

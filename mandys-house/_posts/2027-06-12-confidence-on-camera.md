@@ -4,7 +4,7 @@ date: 2027-06-12
 category: "Wellbeing"
 category_slug: wellbeing
 day: 284
-description: "Confidence on camera is usually described as a feeling. It behaves much more like a set of habits: things you do before the stream, in the first minute, and when something goes wrong."
+description: "Confidence on camera is described as a feeling. It behaves like habits instead: what you do before the stream, in the first minute, and after a fault."
 reading_time: 3
 layout: post
 ---

@@ -4,7 +4,7 @@ date: 2027-02-13
 category: "Tech"
 category_slug: tech
 day: 165
-description: "\"Colour grading\" sounds like a professional step with a professional price. In practice, most of what makes a stream look polished is correction, not grading — and correction is free."
+description: "Colour grading sounds like a paid professional step. Most of what makes a stream look polished is correction, not grading, and correction is free."
 reading_time: 3
 layout: post
 ---

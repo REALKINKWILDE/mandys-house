@@ -4,7 +4,7 @@ date: 2027-05-07
 category: "StripScore"
 category_slug: stripscore
 day: 248
-description: "Six of the eight factors Stripchat lists for StripScore are completeness items. They are the cheapest points available anywhere, and most accounts are missing at least two."
+description: "Six of the eight factors Stripchat lists for StripScore are completeness items. They are the cheapest points available, and most accounts miss two."
 reading_time: 4
 layout: post
 ---

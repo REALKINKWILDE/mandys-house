@@ -4,7 +4,7 @@ date: 2027-07-02
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 304
-description: "Five years is long enough for small decisions to compound and short enough to imagine. Most models never draw the picture, which is why the work can drift for years without a direction."
+description: "Five years is long enough for small decisions to compound and short enough to imagine. Most models never draw the picture, so the years drift."
 reading_time: 3
 layout: post
 ---

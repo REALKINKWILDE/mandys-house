@@ -4,7 +4,7 @@ date: 2027-08-06
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 339
-description: "Data is not a verdict. It is a set of questions with numbers attached. A year of earnings statistics and payout reports can tell you where the income came from, what it cost, and how stable…"
+description: "Data is not a verdict. It is a set of questions with numbers attached. A year of earnings reports shows where income came from and what it cost."
 reading_time: 3
 layout: post
 ---

@@ -4,7 +4,7 @@ date: 2027-04-22
 category: "Industry"
 category_slug: industry
 day: 233
-description: "\"Attention economy\" is a phrase used to describe something simple: there is more content than there is attention, so attention goes to whatever is easiest to give it to."
+description: "There is more content than there is attention, so attention goes where it is easiest to give. What that means for a live room and a tired viewer."
 reading_time: 3
 layout: post
 ---

@@ -4,7 +4,7 @@ date: 2027-08-25
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 358
-description: "Most dashboards show too much. When everything is measured, nothing is watched. If you had to pick one number to track for a year, which would tell you the most about whether the work is…"
+description: "Most dashboards show too much, and when everything is measured nothing is watched. If you tracked one number for a year, which tells you the most?"
 reading_time: 3
 layout: post
 ---

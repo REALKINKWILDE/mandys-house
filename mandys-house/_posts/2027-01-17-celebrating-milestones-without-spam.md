@@ -4,7 +4,7 @@ date: 2027-01-17
 category: "Retention"
 category_slug: retention
 day: 138
-description: "A milestone is worth marking. It is also the moment accounts most often turn into a campaign, and the audience can tell the difference between a celebration and a push."
+description: "A milestone is worth marking. It is also the moment an account usually turns into a campaign, and an audience can tell the difference."
 reading_time: 3
 layout: post
 ---

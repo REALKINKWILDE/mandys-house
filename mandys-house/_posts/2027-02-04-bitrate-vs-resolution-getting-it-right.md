@@ -4,7 +4,7 @@ date: 2027-02-04
 category: "Tech"
 category_slug: tech
 day: 156
-description: "Everyone wants 1080p. Almost nobody checks whether their connection can carry it. Resolution and bitrate are two halves of one decision, and choosing the wrong pair is the most common cause…"
+description: "Everyone wants 1080p. Few check whether their connection can carry it. Resolution and bitrate are one decision, and the wrong pair breaks a stream."
 reading_time: 3
 layout: post
 ---

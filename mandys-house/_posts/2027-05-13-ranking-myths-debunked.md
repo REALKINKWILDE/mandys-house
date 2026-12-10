@@ -4,7 +4,7 @@ date: 2027-05-13
 category: "StripScore"
 category_slug: stripscore
 day: 254
-description: "StripScore attracts folklore because it is partly opaque. Each myth below is checked against what the platform actually publishes, and replaced with the version you can act on."
+description: "StripScore collects folklore because it is partly opaque. Each myth here is checked against what the platform publishes, then replaced with something usable."
 reading_time: 4
 layout: post
 ---

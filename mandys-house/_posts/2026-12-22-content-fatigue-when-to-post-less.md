@@ -4,7 +4,7 @@ date: 2026-12-22
 category: "Content"
 category_slug: content
 day: 112
-description: "Content fatigue is not laziness. It is what happens when the output requirements of a schedule outgrow the reasons you started. The fix is usually to post less, not to try harder."
+description: "Content fatigue is not laziness. It happens when the schedule outgrows the reasons you started. The fix is usually to post less, not to try harder."
 reading_time: 3
 layout: post
 ---

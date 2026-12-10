@@ -4,7 +4,7 @@ date: 2027-01-14
 category: "Retention"
 category_slug: retention
 day: 135
-description: "You will miss streams. Illness, family, a dead router, a day when you simply cannot. What determines whether that costs you a week or a regular is not the absence — it is the recovery."
+description: "You will miss streams. Whether that costs you a week or one regular depends less on the absence than on what you do when you come back."
 reading_time: 3
 layout: post
 ---

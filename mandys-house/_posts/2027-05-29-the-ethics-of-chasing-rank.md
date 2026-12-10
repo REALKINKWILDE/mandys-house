@@ -4,7 +4,7 @@ date: 2027-05-29
 category: "StripScore"
 category_slug: stripscore
 day: 270
-description: "Ranking pressure produces shortcuts, and the shortcuts are almost all forbidden. This is a short list of where the line sits, and why crossing it is also bad strategy."
+description: "Ranking pressure produces shortcuts, and nearly all of them are forbidden. Where the line sits, and why crossing it is also poor strategy."
 reading_time: 3
 layout: post
 ---

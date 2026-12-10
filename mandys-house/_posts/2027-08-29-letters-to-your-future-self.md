@@ -4,7 +4,7 @@ date: 2027-08-29
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 362
-description: "A letter to your future self is a small, strange, useful tool. It captures what you know now — the lessons, the fears, the things you are proud of — and delivers them to a person who will…"
+description: "A letter to your future self captures what you know now: the lessons, the fears, the things you are proud of. A small, strange, useful tool."
 reading_time: 3
 layout: post
 ---

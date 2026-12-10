@@ -4,7 +4,7 @@ date: 2027-06-09
 category: "Wellbeing"
 category_slug: wellbeing
 day: 281
-description: "This is not a privacy article. It is about the other half of the problem: when your work becomes the only thing you are, the work gets heavier and the rest of your life gets thinner."
+description: "This is not a privacy article. When the work becomes the only thing you are, the work gets heavier and the rest of your life gets thinner."
 reading_time: 3
 layout: post
 ---

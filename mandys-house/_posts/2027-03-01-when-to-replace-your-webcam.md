@@ -4,7 +4,7 @@ date: 2027-03-01
 category: "Tech"
 category_slug: tech
 day: 181
-description: "Cameras fail slowly. There is no moment where a webcam stops working — it just gets worse, and you adapt to it without noticing. Here are the signs that it is time, and the reasons to wait."
+description: "Cameras fail slowly. Nothing breaks outright; the picture just gets worse and you adapt without noticing. The signs it is time, and the reasons to wait."
 reading_time: 3
 layout: post
 ---

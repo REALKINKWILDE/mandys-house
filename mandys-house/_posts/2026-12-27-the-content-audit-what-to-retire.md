@@ -4,7 +4,7 @@ date: 2026-12-27
 category: "Content"
 category_slug: content
 day: 117
-description: "Old content is not neutral. It sits on your profile teaching new visitors what you are like, and it often teaches them the wrong thing — an old price, an old look, a schedule you stopped…"
+description: "Old content is not neutral. It teaches new visitors what to expect, and it often teaches the wrong thing: an old price, an old look, a schedule you dropped."
 reading_time: 3
 layout: post
 ---

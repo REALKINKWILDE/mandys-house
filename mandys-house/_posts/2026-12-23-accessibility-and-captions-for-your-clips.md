@@ -4,7 +4,7 @@ date: 2026-12-23
 category: "Content"
 category_slug: content
 day: 113
-description: "Captions are usually treated as a chore for other people. They are also the single best decision you can make for your own reach: most people watch video with the sound off, and a captioned…"
+description: "Captions are not only a kindness to other people. Most video is watched with the sound off, so a captioned clip reaches more viewers than a silent one."
 reading_time: 3
 layout: post
 ---

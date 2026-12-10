@@ -4,7 +4,7 @@ date: 2027-06-30
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 302
-description: "This is general information, not financial advice. The point is to explain how the money in this work is structured, so you can ask better questions of a qualified local adviser."
+description: "General information, not financial advice. How money in this work is structured, so you can ask a qualified local adviser better questions."
 reading_time: 3
 layout: post
 ---

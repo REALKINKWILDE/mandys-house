@@ -4,7 +4,7 @@ date: 2027-04-27
 category: "Industry"
 category_slug: industry
 day: 238
-description: "Predicting regulation is a losing game. Reading how platforms respond to regulation is not, because the response pattern is public and it tells you what to expect when your jurisdiction…"
+description: "Predicting regulation is a losing game. Reading how platforms answer it is not, because the pattern is public and it repeats across countries."
 reading_time: 3
 layout: post
 ---

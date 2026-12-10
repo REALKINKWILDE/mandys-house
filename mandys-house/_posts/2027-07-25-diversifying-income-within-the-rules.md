@@ -4,7 +4,7 @@ date: 2027-07-25
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 327
-description: "Diversification is usually described as safety: many streams, no single point of failure. In this work it is only useful if every stream stays inside the platform's rules."
+description: "Diversification is usually sold as safety: more streams, no single failure point. Here it only works if every stream stays inside the platform rules."
 reading_time: 3
 layout: post
 ---

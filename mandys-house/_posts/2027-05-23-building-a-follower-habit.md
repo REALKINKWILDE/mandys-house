@@ -4,7 +4,7 @@ date: 2027-05-23
 category: "StripScore"
 category_slug: stripscore
 day: 264
-description: "Followers are the only audience the platform lets you notify for free. That makes them the cheapest retention mechanism available — and most models treat them as a vanity number instead of…"
+description: "Followers are the only audience the platform lets you notify for free, which makes them the cheapest retention tool you have. How to earn them."
 reading_time: 3
 layout: post
 ---

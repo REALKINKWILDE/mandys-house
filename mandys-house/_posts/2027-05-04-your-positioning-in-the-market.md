@@ -4,7 +4,7 @@ date: 2027-05-04
 category: "Industry"
 category_slug: industry
 day: 245
-description: "Positioning is a marketing word for a simple question: what are you, compared with the alternatives someone could choose instead? Answer it badly and every other decision gets harder."
+description: "Positioning is a marketing word for a simple question: what are you, next to what a viewer could choose instead? Get it wrong and everything gets harder."
 reading_time: 3
 layout: post
 ---

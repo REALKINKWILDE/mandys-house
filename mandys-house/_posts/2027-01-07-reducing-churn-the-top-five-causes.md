@@ -4,7 +4,7 @@ date: 2027-01-07
 category: "Retention"
 category_slug: retention
 day: 128
-description: "Churn is quiet. Nobody writes to say they have stopped coming; they simply stop. Which means the diagnosis has to be inferred, and inference is much easier if you know the five usual causes."
+description: "Churn is quiet. Nobody writes to say they have stopped coming, so the diagnosis has to be inferred. The five usual causes make that much easier."
 reading_time: 4
 layout: post
 ---

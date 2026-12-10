@@ -20,7 +20,7 @@ highlights:
   - title: "The content calendar template"
     slug: "the-content-calendar-template"
 subtitle: "Month 4 in review — 31 articles distilled to the ones that matter"
-description: "Consistency is a system, not a personality trait. This month builds a content engine: pillars, batch shooting, the repurposing grid, a calendar built on your worst week, and the small…"
+description: "Month four: consistency as a system rather than a personality trait. Pillars, batch shooting, the repurposing grid, and a calendar built on your worst week."
 reading_time: 3
 layout: roundup
 permalink: /roundups/content-and-social/

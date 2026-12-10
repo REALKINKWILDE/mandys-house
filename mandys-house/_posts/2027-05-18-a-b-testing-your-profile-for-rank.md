@@ -4,7 +4,7 @@ date: 2027-05-18
 category: "StripScore"
 category_slug: stripscore
 day: 259
-description: "You cannot A/B test a ranking you cannot see. You can test the things that feed it, and you can do it properly with a small audience if you are disciplined about one variable."
+description: "You cannot test a ranking you cannot see, but you can test what feeds it. How to change one thing at a time, even with a small audience."
 reading_time: 3
 layout: post
 ---

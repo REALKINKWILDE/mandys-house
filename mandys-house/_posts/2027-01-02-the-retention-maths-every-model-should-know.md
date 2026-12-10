@@ -4,7 +4,7 @@ date: 2027-01-02
 category: "Retention"
 category_slug: retention
 day: 123
-description: "Retention sounds like a corporate word for \"being nice\". It is actually arithmetic, and the arithmetic is unusually favourable: keeping someone is almost always cheaper than finding someone…"
+description: "Retention sounds like a polite word for being nice. It is arithmetic, and the arithmetic is unusually kind: keeping someone costs less than finding someone."
 reading_time: 3
 layout: post
 ---

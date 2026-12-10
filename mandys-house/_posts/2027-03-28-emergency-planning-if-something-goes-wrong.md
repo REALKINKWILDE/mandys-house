@@ -4,7 +4,7 @@ date: 2027-03-28
 category: "Safety"
 category_slug: safety
 day: 208
-description: "An emergency plan is not a sign that you expect disaster. It is the thing that saves you from making decisions at the worst possible moment. One page, written on a calm afternoon, is enough."
+description: "An emergency plan does not mean you expect disaster. It means you will not be making decisions at the worst possible moment. One page is enough."
 reading_time: 4
 layout: post
 ---

@@ -4,7 +4,7 @@ date: 2027-03-21
 category: "Safety"
 category_slug: safety
 day: 201
-description: "A collaboration between two models does not need a lawyer. It does need a written agreement, because memory is unreliable and friendships are worth more than an argument about a photo set."
+description: "A collab between two models does not need a lawyer. It needs a written agreement, because memory is unreliable and a friendship is worth more."
 reading_time: 3
 layout: post
 ---

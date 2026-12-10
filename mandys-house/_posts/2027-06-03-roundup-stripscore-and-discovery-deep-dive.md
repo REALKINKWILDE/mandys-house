@@ -20,7 +20,7 @@ highlights:
   - title: "A 90-day rank improvement plan"
     slug: "a-90-day-rank-improvement-plan"
 subtitle: "Month 9 in review — 30 articles distilled to the ones that matter"
-description: "StripScore is the most discussed and least understood number on the platform. This month works from the one article that actually defines it — eight factors, a 50–80% revenue share, and a…"
+description: "Month nine works from the one article that defines StripScore: eight factors, a revenue share, and a ranking you can influence without tricks."
 reading_time: 3
 layout: roundup
 permalink: /roundups/stripscore-and-discovery-deep-dive/

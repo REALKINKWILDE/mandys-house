@@ -4,7 +4,7 @@ date: 2027-03-09
 category: "Safety"
 category_slug: safety
 day: 189
-description: "Nothing prevents leaks entirely. Someone can always record a screen. What you can do is reduce how much exists, how useful it is to a reposter, and how badly it identifies you — and that is…"
+description: "Nothing prevents leaks entirely, because anyone can record a screen. You can reduce what exists, how useful it is to a reposter, and how much it identifies you."
 reading_time: 3
 layout: post
 ---

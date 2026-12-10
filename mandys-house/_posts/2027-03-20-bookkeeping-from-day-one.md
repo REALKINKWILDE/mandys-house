@@ -4,7 +4,7 @@ date: 2027-03-20
 category: "Safety"
 category_slug: safety
 day: 200
-description: "Bookkeeping sounds like a January problem. It is actually a ten-minutes-a-month habit that removes the January problem entirely — and it is much easier to start in month one than to…"
+description: "Bookkeeping sounds like a January problem. Ten minutes a month removes it, and starting in month one is far easier than rebuilding a year later."
 reading_time: 3
 layout: post
 ---

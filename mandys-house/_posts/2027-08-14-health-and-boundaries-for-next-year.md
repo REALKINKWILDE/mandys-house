@@ -4,7 +4,7 @@ date: 2027-08-14
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 347
-description: "Every plan you make for next year depends on a body and a mind that can carry it. That is not a wellness platitude; it is the constraint that decides whether the rest of the plan is…"
+description: "Every plan for next year depends on a body and a mind that can carry it. Not a platitude: it is the constraint that decides whether the plan happens."
 reading_time: 3
 layout: post
 ---

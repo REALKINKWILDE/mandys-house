@@ -4,7 +4,7 @@ date: 2027-02-01
 category: "Retention"
 category_slug: retention
 day: 153
-description: "Retention is invisible day to day. You cannot feel a repeat rate. So it helps to know what the end state looks like, because otherwise a year of small decisions reads as nothing happening."
+description: "Retention is invisible day to day. Knowing what a healthy year looks like helps, because otherwise small decisions read as nothing happening."
 reading_time: 3
 layout: post
 ---

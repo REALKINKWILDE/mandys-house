@@ -4,7 +4,7 @@ date: 2027-01-28
 category: "Retention"
 category_slug: retention
 day: 149
-description: "Most models who say \"my churn is bad\" are not measuring churn. They are noticing that someone stopped coming, which is an anecdote. Actual churn is a rate, and a rate requires a denominator."
+description: "Noticing that someone stopped coming is an anecdote, not a measurement. Real churn is a rate, and a rate needs a denominator. How to work it out."
 reading_time: 3
 layout: post
 ---

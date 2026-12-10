@@ -4,7 +4,7 @@ date: 2027-08-12
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 345
-description: "A KPI is a number you agree to watch so you can tell whether a decision worked. Most people set KPIs that are either unmeasurable (\"grow my brand\") or outside their control (\"get more…"
+description: "A KPI is a number you agree to watch so you can tell whether a decision worked. Most people pick ones that cannot be measured or cannot be controlled."
 reading_time: 3
 layout: post
 ---

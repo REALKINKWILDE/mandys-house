@@ -4,7 +4,7 @@ date: 2027-04-03
 category: "Safety"
 category_slug: safety
 day: 214
-description: "A year of safety work is invisible when it succeeds. Nothing happens. That is the point, and it is also why people stop doing it — there is no feedback loop telling you it worked."
+description: "A year of safety work is invisible when it succeeds. Nothing happens, which is the point, and also why people stop. How to review it honestly."
 reading_time: 3
 layout: post
 ---

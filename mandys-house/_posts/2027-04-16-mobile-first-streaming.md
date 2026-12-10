@@ -4,7 +4,7 @@ date: 2027-04-16
 category: "Industry"
 category_slug: industry
 day: 227
-description: "Mobile is no longer the fallback rig. For a meaningful number of models it is the primary one, and the platform has built for that — with specific caveats that matter more than the…"
+description: "Mobile is no longer the backup rig. For many models it is the main one, and the platform has built for it, with caveats that matter more than the camera."
 reading_time: 3
 layout: post
 ---

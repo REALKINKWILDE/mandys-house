@@ -4,7 +4,7 @@ date: 2027-05-19
 category: "StripScore"
 category_slug: stripscore
 day: 260
-description: "The schedule is the largest single variable you control, and most models change it for the wrong reasons: a bad night, a comment, a mood. Here is what a justified change looks like."
+description: "The schedule is the largest variable you control, and most changes are made for the wrong reasons: one bad night, one comment, one mood."
 reading_time: 3
 layout: post
 ---

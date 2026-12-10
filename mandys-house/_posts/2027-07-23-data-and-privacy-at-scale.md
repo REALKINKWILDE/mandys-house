@@ -4,7 +4,7 @@ date: 2027-07-23
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 325
-description: "When you work alone, privacy is mostly a matter of what you show on camera. As the operation grows, it becomes a data problem: files on shared drives, editors with raw footage, moderators…"
+description: "Alone, privacy is mostly about what you show on camera. As the operation grows it becomes a data problem: shared drives, raw footage, and moderators."
 reading_time: 3
 layout: post
 ---

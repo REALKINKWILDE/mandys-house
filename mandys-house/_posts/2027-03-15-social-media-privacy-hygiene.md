@@ -4,7 +4,7 @@ date: 2027-03-15
 category: "Safety"
 category_slug: safety
 day: 195
-description: "Social accounts are where the work identity lives in public. They are also where most accidental disclosures happen, because they are designed to encourage sharing and privacy is an…"
+description: "Social accounts are where your work identity lives in public, and where most accidental disclosures happen. They are designed to encourage sharing."
 reading_time: 3
 layout: post
 ---

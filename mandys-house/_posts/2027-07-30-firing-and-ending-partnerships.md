@@ -4,7 +4,7 @@ date: 2027-07-30
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 332
-description: "Ending a working relationship is a normal part of running a business. It is also the part most people avoid until it becomes a crisis. Handled early and cleanly, it is administrative."
+description: "Ending a working relationship is normal in business and the part most people avoid until it becomes a crisis. Handled early, it is administrative."
 reading_time: 3
 layout: post
 ---

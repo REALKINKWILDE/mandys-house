@@ -4,7 +4,7 @@ date: 2027-04-19
 category: "Industry"
 category_slug: industry
 day: 230
-description: "Piracy in this industry is not a failure of any one platform. It is a consequence of content being copyable, and the honest question is not \"how do we stop it\" but \"what does the platform…"
+description: "Piracy is not the failure of one platform. It follows from content being copyable, so the honest question is what a platform does when it happens."
 reading_time: 3
 layout: post
 ---

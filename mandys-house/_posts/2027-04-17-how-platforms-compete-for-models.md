@@ -4,7 +4,7 @@ date: 2027-04-17
 category: "Industry"
 category_slug: industry
 day: 228
-description: "Platforms compete on four things: payout structure, promotions, features, and the quality of the audience they have already built. Only some of that is comparable before you sign up."
+description: "Platforms compete on payout structure, promotions, features, and the audience they already built. Only some of that is comparable before you sign up."
 reading_time: 4
 layout: post
 ---

@@ -4,7 +4,7 @@ date: 2027-04-08
 category: "Industry"
 category_slug: industry
 day: 219
-description: "Every few months someone declares that AI will replace live camming. The claim is worth taking seriously enough to examine, because some of it is true — and the part that is not true tells…"
+description: "Someone declares every few months that AI will replace live camming. The claim deserves examination, because part of it is true and the rest is informative."
 reading_time: 3
 layout: post
 ---

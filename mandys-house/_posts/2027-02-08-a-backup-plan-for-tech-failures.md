@@ -4,7 +4,7 @@ date: 2027-02-08
 category: "Tech"
 category_slug: tech
 day: 160
-description: "Something will fail. A cable, a camera, a router, a browser update, a fuse. The only variable is whether you find out at 7:59pm or whether you already know what you will do."
+description: "Something will fail: a cable, a camera, a router, a browser update. The only question is whether you find out at 7:59pm or already know the answer."
 reading_time: 3
 layout: post
 ---

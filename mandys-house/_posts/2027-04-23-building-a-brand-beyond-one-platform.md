@@ -4,7 +4,7 @@ date: 2027-04-23
 category: "Industry"
 category_slug: industry
 day: 234
-description: "\"Build a brand, not an account\" is good advice with a trap in it. The trap is that most people read it as \"move to another platform\", which is both a rules question and usually a bad idea."
+description: "Build a brand, not an account, is good advice with a trap inside. Most people read it as move to another platform, which is a rules question."
 reading_time: 3
 layout: post
 ---

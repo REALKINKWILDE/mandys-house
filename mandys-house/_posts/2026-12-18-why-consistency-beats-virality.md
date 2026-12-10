@@ -4,7 +4,7 @@ date: 2026-12-18
 category: "Content"
 category_slug: content
 day: 108
-description: "A viral post feels like the goal. It is usually a distraction — a spike of attention with nowhere to land, followed by a return to baseline and a quiet sense that you failed."
+description: "A viral post feels like the goal. It is usually a distraction: a spike of attention with nowhere to land, then a return to normal. Build what lasts instead."
 reading_time: 3
 layout: post
 ---

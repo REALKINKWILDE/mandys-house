@@ -4,7 +4,7 @@ date: 2027-03-06
 category: "Safety"
 category_slug: safety
 day: 186
-description: "Every adult platform has scammers, and they are not subtle once you know the shape. Most run one of five plays. Learning them takes ten minutes and saves a great deal of money and grief."
+description: "Every adult platform has scammers, and they are not subtle once you know the shape. Most run one of five plays. Ten minutes of reading saves money."
 reading_time: 4
 layout: post
 ---

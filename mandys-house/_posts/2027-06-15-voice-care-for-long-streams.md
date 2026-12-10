@@ -4,7 +4,7 @@ date: 2027-06-15
 category: "Wellbeing"
 category_slug: wellbeing
 day: 287
-description: "Your voice is the instrument most of this work runs on: greeting, chat, jokes, the tone that makes a room feel alive. It is also the thing most models never think about until it hurts."
+description: "Your voice carries most of this work: greeting, chat, jokes, the tone that makes a room feel alive. It is also the last thing anyone thinks about."
 reading_time: 3
 layout: post
 ---

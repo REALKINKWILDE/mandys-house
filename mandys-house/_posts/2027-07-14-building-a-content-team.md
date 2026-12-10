@@ -4,7 +4,7 @@ date: 2027-07-14
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 316
-description: "A content team is not a studio and it is not a staff of ten. For most independent performers it means one or two people who handle a defined slice of the work: editing, design, scheduling,…"
+description: "A content team is not a studio or a staff of ten. For most independent performers it is one or two people handling a defined slice of the work."
 reading_time: 3
 layout: post
 ---

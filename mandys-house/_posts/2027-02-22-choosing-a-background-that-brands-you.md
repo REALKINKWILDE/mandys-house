@@ -4,7 +4,7 @@ date: 2027-02-22
 category: "Tech"
 category_slug: tech
 day: 174
-description: "Your profile background is one of the few design decisions Stripchat rewards twice: it is the first thing a visitor sees, and the platform states that adding one positively affects your…"
+description: "Your background is one of the few design choices Stripchat rewards twice: visitors see it first, and the platform says adding one helps your StripScore."
 reading_time: 3
 layout: post
 ---

@@ -20,7 +20,7 @@ highlights:
   - title: "Scaling without burnout"
     slug: "scaling-without-burnout"
 subtitle: "Month 11 in review — 30 articles distilled to the ones that matter"
-description: "The month the channel becomes a business. We covered the first hire, SOPs that survive absence, a one-page plan, revenue mix, pricing your time, contracts and confidentiality, studio versus…"
+description: "Month eleven, where the channel becomes a business: the first hire, procedures that survive absence, revenue mix, pricing your time, and studio choices."
 reading_time: 2
 layout: roundup
 permalink: /roundups/scaling-and-business/

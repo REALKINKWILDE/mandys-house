@@ -4,7 +4,7 @@ date: 2027-03-30
 category: "Safety"
 category_slug: safety
 day: 210
-description: "You will probably be in a data breach at some point, because almost everyone is. What determines the damage is not the breach itself but whether your accounts were reusable elsewhere."
+description: "You will probably be in a data breach at some point. What decides the damage is not the breach but whether your passwords worked anywhere else."
 reading_time: 3
 layout: post
 ---

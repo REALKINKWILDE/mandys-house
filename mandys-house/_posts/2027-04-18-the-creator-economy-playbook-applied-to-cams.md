@@ -4,7 +4,7 @@ date: 2027-04-18
 category: "Industry"
 category_slug: industry
 day: 229
-description: "The general creator playbook — pillars, funnel, owned audience, products, consistency — mostly applies here, with two differences: the room is live, and the rules constrain where your…"
+description: "The general creator playbook mostly applies here, with two differences: the room is live, and the rules decide where your audience can follow you."
 reading_time: 3
 layout: post
 ---

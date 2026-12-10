@@ -4,7 +4,7 @@ date: 2027-01-01
 category: "Content"
 category_slug: content
 day: 122
-description: "Everything in this month collapses into one page. This is that page. Copy it, print it, or retype it in a note — the format matters less than the habit of filling it in."
+description: "Everything from this month on one page: the calendar you can copy, print or retype. The format matters less than the habit of filling it in."
 reading_time: 3
 layout: post
 ---

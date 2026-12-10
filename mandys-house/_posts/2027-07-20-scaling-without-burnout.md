@@ -4,7 +4,7 @@ date: 2027-07-20
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 322
-description: "Growth has a cost, and the cost is usually paid in hours first. That is why so many channels expand and then collapse: the business grows faster than the person can recover."
+description: "Growth has a cost, and the cost is usually paid in hours first. That is why channels expand and then collapse: the business outgrows the person."
 reading_time: 3
 layout: post
 ---

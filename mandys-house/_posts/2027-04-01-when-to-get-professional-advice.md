@@ -4,7 +4,7 @@ date: 2027-04-01
 category: "Safety"
 category_slug: safety
 day: 212
-description: "There is a category of question that this series, any help centre, and any forum cannot answer: the one that depends on where you live, what you earn, and what kind of entity you are."
+description: "Some questions no guide can answer, because the answer depends on where you live, what you earn, and how your work is set up. When to pay for advice."
 reading_time: 4
 layout: post
 ---

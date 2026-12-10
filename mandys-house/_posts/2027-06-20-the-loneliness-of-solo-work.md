@@ -4,7 +4,7 @@ date: 2027-06-20
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 292
-description: "You can finish a four-hour stream with hundreds of people watching, dozens talking, and a handful tipping, and still sit in the quiet afterwards feeling completely alone."
+description: "You can finish a four-hour stream with hundreds watching and still sit in the quiet afterwards feeling alone. What helps, and what does not."
 reading_time: 3
 layout: post
 ---

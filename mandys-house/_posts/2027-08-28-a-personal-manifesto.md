@@ -4,7 +4,7 @@ date: 2027-08-28
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 361
-description: "A personal manifesto is a short statement of what you are for, what you are against, and how you will behave when it is inconvenient. It is not a brand slogan and it is not a business plan."
+description: "A manifesto is a short statement of what you are for, what you are against, and how you behave when it is inconvenient. Not a slogan or a business plan."
 reading_time: 3
 layout: post
 ---

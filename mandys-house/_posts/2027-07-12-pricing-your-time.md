@@ -4,7 +4,7 @@ date: 2027-07-12
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 314
-description: "Pricing is not a personality trait. It is a calculation, a boundary, and a message. Most performers price by copying someone else or by guessing, then wonder why the number feels wrong."
+description: "Pricing is not a personality trait. It is a calculation, a boundary and a message. Most people copy a number or guess, then wonder why it feels wrong."
 reading_time: 3
 layout: post
 ---

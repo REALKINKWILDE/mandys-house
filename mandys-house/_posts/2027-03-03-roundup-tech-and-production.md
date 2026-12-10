@@ -20,7 +20,7 @@ highlights:
   - title: "Budget vs premium gear: what matters"
     slug: "budget-vs-premium-gear-what-matters"
 subtitle: "Month 6 in review — 30 articles distilled to the ones that matter"
-description: "Good audio and a stable stream are cheap wins that compound. This month covers mics, OBS scenes, bitrate versus resolution, lighting for different skin tones, echo, backups, and a…"
+description: "Month six: audio and a stable stream are cheap wins that compound. Mics, OBS scenes, bitrate, lighting for different skin tones, echo and backups."
 reading_time: 3
 layout: roundup
 permalink: /roundups/tech-and-production/

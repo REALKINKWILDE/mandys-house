@@ -4,7 +4,7 @@ date: 2027-03-25
 category: "Safety"
 category_slug: safety
 day: 205
-description: "Manipulation is not always obvious, and it does not always feel bad at the time. It often arrives as generosity, then concern, then obligation — and by the time it feels wrong, you are…"
+description: "Manipulation is not always obvious and does not always feel wrong at the time. It often arrives as generosity, then concern, then obligation."
 reading_time: 4
 layout: post
 ---

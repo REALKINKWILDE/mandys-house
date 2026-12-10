@@ -4,7 +4,7 @@ date: 2027-03-05
 category: "Safety"
 category_slug: safety
 day: 185
-description: "Two different problems get called \"blocking\", and confusing them wastes time. One is you choosing who cannot see you. The other is a country choosing that the site cannot be reached."
+description: "Two different problems get called blocking. One is you choosing who cannot see you. The other is a country blocking the site. They need different answers."
 reading_time: 3
 layout: post
 ---

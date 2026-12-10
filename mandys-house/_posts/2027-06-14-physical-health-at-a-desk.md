@@ -4,7 +4,7 @@ date: 2027-06-14
 category: "Wellbeing"
 category_slug: wellbeing
 day: 286
-description: "A three-hour stream is three hours in one position, usually leaning towards a camera. That is a physical workload, and it accumulates in the neck, shoulders and lower back before you notice."
+description: "A three-hour stream is three hours in one position, leaning towards a camera. That is a physical workload, and it collects in the neck and back."
 reading_time: 3
 layout: post
 ---

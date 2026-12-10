@@ -4,7 +4,7 @@ date: 2026-12-19
 category: "Content"
 category_slug: content
 day: 109
-description: "Every few months a new social channel appears and someone insists you must be on it. Most models either ignore it entirely or spend a month building an account that produces nothing."
+description: "A new social channel appears every few months. Most models either ignore it or lose a month building something that produces nothing. Try three posts first."
 reading_time: 3
 layout: post
 ---

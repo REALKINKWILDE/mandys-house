@@ -4,7 +4,7 @@ date: 2027-07-18
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 320
-description: "Once more than one person contributes, the calendar becomes the operating system. It decides when you stream, when an editor delivers, when moderation is covered, and when nobody is…"
+description: "Once more than one person contributes, the calendar becomes the operating system. It decides when you stream, when an editor delivers, and who covers chat."
 reading_time: 3
 layout: post
 ---

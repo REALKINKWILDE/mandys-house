@@ -4,7 +4,7 @@ date: 2027-02-07
 category: "Tech"
 category_slug: tech
 day: 159
-description: "This is the least interesting article in the month and the one most likely to fix your stream. Wi-Fi is the single most common cause of the problems people blame on their camera."
+description: "The least interesting article of the month and the one most likely to fix your stream. Wi-Fi causes most faults that people blame on their camera."
 reading_time: 3
 layout: post
 ---

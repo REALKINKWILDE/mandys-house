@@ -4,7 +4,7 @@ date: 2026-12-15
 category: "Content"
 category_slug: content
 day: 105
-description: "Cross-posting is sensible. It is also the fastest way to look like an account that schedules and forgets. The difference between the two is about four minutes of extra work per post."
+description: "Cross-posting is sensible, but it can look like an account that schedules and forgets. The difference is about four minutes of extra work per post."
 reading_time: 3
 layout: post
 ---

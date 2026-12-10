@@ -4,7 +4,7 @@ date: 2027-08-08
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 341
-description: "A brand is what people expect before they arrive. It is the tone in your bio, the look of your thumbnails, the way you greet a newcomer, and the thing viewers tell a friend about you."
+description: "A brand is what people expect before they arrive: the tone of your bio, the look of your thumbnails, the way you greet a newcomer."
 reading_time: 3
 layout: post
 ---

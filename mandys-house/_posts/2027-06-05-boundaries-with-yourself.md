@@ -4,7 +4,7 @@ date: 2027-06-05
 category: "Wellbeing"
 category_slug: wellbeing
 day: 277
-description: "Boundaries are usually described as something you set with other people. The harder version is the one nobody talks about: the rules you set with yourself, and then break at 11pm because…"
+description: "Boundaries are usually described as rules for other people. The harder version is the rules you set for yourself and then break at 11pm."
 reading_time: 3
 layout: post
 ---

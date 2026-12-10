@@ -4,7 +4,7 @@ date: 2027-04-12
 category: "Industry"
 category_slug: industry
 day: 223
-description: "Crypto payout advice is everywhere in creator communities, and most of it skips three things: whether the platform offers it, what it does to your tax position, and what happens when you…"
+description: "Crypto payout advice skips three questions: does the platform offer it, what it does to your tax, and what happens when you must explain the income."
 reading_time: 3
 layout: post
 ---

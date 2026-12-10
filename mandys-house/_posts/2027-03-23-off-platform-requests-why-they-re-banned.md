@@ -4,7 +4,7 @@ date: 2027-03-23
 category: "Safety"
 category_slug: safety
 day: 203
-description: "\"Could we just do it privately?\" is the most common request you will receive, and the answer is no — not because the platform is being difficult, but because the arrangement it replaces is…"
+description: "The request you will hear most is: can we do it privately? The answer is no, not to be difficult, but because the arrangement it replaces is unsafe."
 reading_time: 4
 layout: post
 ---

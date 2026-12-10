@@ -4,7 +4,7 @@ date: 2027-07-08
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 310
-description: "A channel with one revenue source is a channel with one point of failure. Revenue mix is the deliberate balance between the ways money arrives, so that a quiet week in one stream does not…"
+description: "A channel with one revenue source has one point of failure. Revenue mix is the deliberate balance between them, so a quiet week does not sink a month."
 reading_time: 3
 layout: post
 ---

@@ -4,7 +4,7 @@ date: 2027-06-16
 category: "Wellbeing"
 category_slug: wellbeing
 day: 288
-description: "The ten minutes before a stream are the worst ten minutes of the day for a lot of models. The work is public, unpredictable, and there is no colleague to hide behind."
+description: "The ten minutes before a stream are the hardest of the day for many models. The work is public, unpredictable, and there is no colleague to hide behind."
 reading_time: 3
 layout: post
 ---

@@ -4,7 +4,7 @@ date: 2027-04-07
 category: "Industry"
 category_slug: industry
 day: 218
-description: "Age verification is the clearest example of a \"trend\" you can actually verify, because the platform documents what it does and, in at least one case, documents how it responded to a…"
+description: "Age verification is the clearest trend you can verify, because the platform documents what it does and, in at least one case, how it answered a law."
 reading_time: 4
 layout: post
 ---

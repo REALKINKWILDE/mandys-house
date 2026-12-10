@@ -4,7 +4,7 @@ date: 2027-04-11
 category: "Industry"
 category_slug: industry
 day: 222
-description: "Every year someone announces the death of short-form video. Every year it remains the cheapest way for a stranger to meet you. The format changes; the function does not."
+description: "Short-form video is declared dead every year and stays the cheapest way for a stranger to meet you. The format changes; the job does not."
 reading_time: 3
 layout: post
 ---

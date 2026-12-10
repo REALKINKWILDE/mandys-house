@@ -4,7 +4,7 @@ date: 2027-04-21
 category: "Industry"
 category_slug: industry
 day: 232
-description: "Trends are visible and consistency is not. That asymmetry is why people chase the first and neglect the second, and why the accounts that last rarely look like they are doing anything…"
+description: "Trends are visible and consistency is not, which is why people chase the first and neglect the second. The accounts that last rarely look busy."
 reading_time: 3
 layout: post
 ---

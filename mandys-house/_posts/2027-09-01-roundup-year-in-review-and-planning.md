@@ -20,7 +20,7 @@ highlights:
   - title: "Your first week of the new year"
     slug: "your-first-week-of-the-new-year"
 subtitle: "Month 12 in review — 29 articles distilled to the ones that matter"
-description: "The final month closed the loop. We turned the year into lessons, read the data honestly, rebuilt the profile and brand, audited the offer ladder and prices, set realistic KPIs, planned a…"
+description: "Month twelve turns the year into lessons: the data read honestly, the profile rebuilt, prices audited, realistic KPIs set, and the next year planned."
 reading_time: 3
 layout: roundup
 permalink: /roundups/year-in-review-and-planning/

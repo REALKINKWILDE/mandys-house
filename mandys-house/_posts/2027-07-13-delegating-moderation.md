@@ -4,7 +4,7 @@ date: 2027-07-13
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 315
-description: "Moderation is the task that most often gets done badly while you are mid-performance. You cannot hold a conversation, watch a room, and police a chat at the same time."
+description: "Moderation is the job most often done badly while you are performing. You cannot hold a conversation, watch a room and police a chat at once."
 reading_time: 3
 layout: post
 ---

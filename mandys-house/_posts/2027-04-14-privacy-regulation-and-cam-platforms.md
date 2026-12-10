@@ -4,7 +4,7 @@ date: 2027-04-14
 category: "Industry"
 category_slug: industry
 day: 225
-description: "Privacy law is usually discussed as something that constrains platforms. For a model, it is also something that constrains you — and, occasionally, something that protects you."
+description: "Privacy law is usually described as a limit on platforms. For a model it is also a limit on you, and sometimes a protection. What the rules give you."
 reading_time: 4
 layout: post
 ---

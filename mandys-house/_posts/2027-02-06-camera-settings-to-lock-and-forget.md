@@ -4,7 +4,7 @@ date: 2027-02-06
 category: "Tech"
 category_slug: tech
 day: 158
-description: "Webcams are designed to make a good-looking still photo, not a consistent three-hour video. Left to their own devices they will hunt, drift and re-expose mid-sentence."
+description: "Webcams are built for a still photo, not a three-hour video. Left alone they hunt, drift and re-expose mid-sentence. The settings worth fixing."
 reading_time: 3
 layout: post
 ---

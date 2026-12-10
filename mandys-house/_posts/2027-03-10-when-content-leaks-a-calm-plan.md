@@ -4,7 +4,7 @@ date: 2027-03-10
 category: "Safety"
 category_slug: safety
 day: 190
-description: "The first time it happens, it feels like being robbed in public. The plan below exists so that the first hour is a procedure rather than a panic — and so that the decisions you make that…"
+description: "The first time it happens it feels like being robbed in public. A written plan means the first hour is a procedure, not a panic."
 reading_time: 4
 layout: post
 ---

@@ -4,7 +4,7 @@ date: 2027-07-22
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 324
-description: "A stage name is a brand asset. It is how viewers find you, how collaborators refer to you, and how your content is attributed. Protecting it is part brand strategy and part legal question."
+description: "A stage name is an asset. It is how viewers find you, how collaborators refer to you, and how your work is credited. Protecting it is part branding, part law."
 reading_time: 3
 layout: post
 ---

@@ -4,7 +4,7 @@ date: 2027-05-02
 category: "Industry"
 category_slug: industry
 day: 243
-description: "Events and awards sit at the intersection of genuine opportunity and expensive theatre. Sorting one from the other is a matter of asking what actually changes afterwards."
+description: "Events and awards sit between real opportunity and expensive theatre. Telling them apart means asking what actually changes after the night."
 reading_time: 3
 layout: post
 ---

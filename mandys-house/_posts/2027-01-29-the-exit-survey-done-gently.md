@@ -4,7 +4,7 @@ date: 2027-01-29
 category: "Retention"
 category_slug: retention
 day: 150
-description: "Asking why someone left is one of the most useful things you can do, and one of the easiest to get wrong. The difference is whether the question is an invitation or an interrogation."
+description: "Asking why someone left is useful and easy to get wrong. The difference is whether the question reads as an invitation or as an interrogation."
 reading_time: 3
 layout: post
 ---

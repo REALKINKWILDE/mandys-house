@@ -4,7 +4,7 @@ date: 2027-06-27
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 299
-description: "Thinking in circles feels like thinking. Writing does not allow it. A journal is the cheapest tool in this job: it turns vague worry into specific sentences, and specific sentences are much…"
+description: "Thinking in circles feels like thinking. Writing does not allow it. A journal turns vague worry into specific sentences, and sentences can be answered."
 reading_time: 3
 layout: post
 ---

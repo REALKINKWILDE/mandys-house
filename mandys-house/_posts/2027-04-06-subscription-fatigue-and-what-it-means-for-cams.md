@@ -4,7 +4,7 @@ date: 2027-04-06
 category: "Industry"
 category_slug: industry
 day: 217
-description: "\"Subscription fatigue\" describes a real behaviour without needing a market study: people have a limited number of monthly charges they are willing to keep, and each new one has to displace…"
+description: "Subscription fatigue is real: people keep a limited number of monthly charges, and a new one has to replace an old one. What that means for your tiers."
 reading_time: 3
 layout: post
 ---

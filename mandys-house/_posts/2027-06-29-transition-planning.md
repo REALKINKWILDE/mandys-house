@@ -4,7 +4,7 @@ date: 2027-06-29
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 301
-description: "Planning an exit is not disloyalty to the work. It is the same skill as planning a stream: decide where you are going, what you need to get there, and what you will not compromise."
+description: "Planning an exit is not disloyalty. It is the same skill as planning a stream: know where you are going, what it costs, and what you will not trade."
 reading_time: 3
 layout: post
 ---

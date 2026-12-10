@@ -20,7 +20,7 @@ highlights:
   - title: "A kinder year ahead"
     slug: "a-kinder-year-ahead"
 subtitle: "Month 10 in review — 31 articles distilled to the ones that matter"
-description: "A month for the person behind the stream. We covered sleep and burnout, boundaries with viewers and with yourself, the comparison trap, money mindset on irregular income, confidence, voice…"
+description: "Month ten is for the person behind the stream: sleep, burnout, boundaries with viewers and with yourself, the comparison trap, confidence and voice care."
 reading_time: 3
 layout: roundup
 permalink: /roundups/mindset-health-and-sustainability/

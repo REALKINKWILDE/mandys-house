@@ -4,7 +4,7 @@ date: 2027-02-17
 category: "Tech"
 category_slug: tech
 day: 169
-description: "Small hard rooms are echo machines. Bare walls, hard floors, a bed, a wardrobe and a window: every one of them bounces sound back at your microphone a fraction of a second late."
+description: "Small hard rooms are echo machines. Bare walls, hard floors and a window each bounce sound back at your microphone a fraction of a second late."
 reading_time: 3
 layout: post
 ---

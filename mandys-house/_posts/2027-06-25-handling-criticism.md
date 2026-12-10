@@ -4,7 +4,7 @@ date: 2027-06-25
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 297
-description: "Criticism in this work arrives in three very different forms, and treating them all the same is why it hurts more than it should. Some of it is useful. Some is bad faith."
+description: "Criticism arrives in three very different forms, and treating them the same is why it hurts more than it should. How to sort which is which."
 reading_time: 3
 layout: post
 ---

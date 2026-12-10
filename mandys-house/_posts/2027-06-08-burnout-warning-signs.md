@@ -4,7 +4,7 @@ date: 2027-06-08
 category: "Wellbeing"
 category_slug: wellbeing
 day: 280
-description: "Burnout does not arrive suddenly. It accumulates over weeks, in small accommodations you make without noticing, until the work you used to manage becomes something you dread."
+description: "Burnout does not arrive suddenly. It builds over weeks in small accommodations you make without noticing, until the work becomes something you dread."
 reading_time: 3
 layout: post
 ---

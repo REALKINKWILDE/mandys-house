@@ -4,7 +4,7 @@ date: 2027-04-09
 category: "Industry"
 category_slug: industry
 day: 220
-description: "Payments are the least glamorous part of the industry and the one that shapes it most. Processors decide what platforms can permit, and platforms pass those decisions down to you as rules."
+description: "Payments are the least glamorous part of the industry and the one that shapes it most. Processors decide what platforms allow, and platforms pass that on to you."
 reading_time: 4
 layout: post
 ---

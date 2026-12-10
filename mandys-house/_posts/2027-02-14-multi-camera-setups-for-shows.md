@@ -4,7 +4,7 @@ date: 2027-02-14
 category: "Tech"
 category_slug: tech
 day: 166
-description: "A second camera is one of the few upgrades that changes what a show can be, rather than how it looks. It also doubles the number of things that can fail. Worth doing deliberately."
+description: "A second camera changes what a show can be, not just how it looks. It also doubles the things that can fail. Worth doing on purpose."
 reading_time: 3
 layout: post
 ---

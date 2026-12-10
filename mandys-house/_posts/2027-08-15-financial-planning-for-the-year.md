@@ -4,7 +4,7 @@ date: 2027-08-15
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 348
-description: "This is general information, not financial advice. The aim is to give you a structure for planning a year of variable income, so that a quiet month is inconvenient rather than catastrophic."
+description: "General information, not financial advice. A structure for planning a year of variable income, so a quiet month is inconvenient rather than catastrophic."
 reading_time: 3
 layout: post
 ---

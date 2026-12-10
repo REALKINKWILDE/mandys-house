@@ -4,7 +4,7 @@ date: 2027-05-25
 category: "StripScore"
 category_slug: stripscore
 day: 266
-description: "The first fortnight on a new account — or after a relaunch — is the only period when you have a clear baseline to measure against. Most people spend it panicking instead of collecting."
+description: "The first fortnight on a new account is the only time you have a clear baseline. Most people spend it panicking instead of collecting numbers."
 reading_time: 3
 layout: post
 ---
