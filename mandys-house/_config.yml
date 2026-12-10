@@ -129,6 +129,10 @@ ui:
   show_reading_time: true
   show_age_notice: true
 
+  # Social links under the footer brand. The contact page keeps its own list
+  # from the same data file, so this hides the footer only.
+  show_socials: false
+
   # One-line notice above the header. Leave the string empty to remove the bar.
   notice: "This website is still under construction, so pages and guides may change."
 
