@@ -1,8 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mandy’s House">
-  <title>Mandy’s House</title>
-  <rect width="64" height="64" rx="14" fill="#faf6f0"/>
+<rect width="64" height="64" rx="14" fill="#faf6f0"/>
   <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#7c142c" stroke-opacity=".18" stroke-width="1"/>
-  <path d="M10 30 32 11l22 19" fill="none" stroke="#7c142c" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M15.5 27.5V52h33V27.5" fill="none" stroke="#7c142c" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M26 52V38.5h12V52" fill="none" stroke="#7c142c" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#7c142c" transform="translate(1.09 10.61) scale(0.06183)">
+    <path d="M 500 50 L 160 250 C 138 263 128 282 128 308 L 128 375 C 148 346 177 324 212 308 L 500 139 L 788 308 C 823 324 852 346 872 375 L 872 308 C 872 282 862 263 840 250 L 785 218 L 785 100 C 785 89 776 80 765 80 L 700 80 C 689 80 680 89 680 100 L 680 156 L 500 50 Z"/>
+    <path d="M 128 398 L 128 522 C 128 569 164 603 212 603 L 311 603 C 293 583 279 561 269 537 L 212 537 C 196 537 188 527 188 511 L 188 355 C 163 367 144 381 128 398 Z"/>
+    <path d="M 872 398 C 856 381 837 367 812 355 L 812 511 C 812 527 804 537 788 537 L 731 537 C 721 561 707 583 689 603 L 788 603 C 836 603 872 569 872 522 L 872 398 Z"/>
+    <path d="M 500 214 C 382 214 286 310 286 428 C 286 546 382 642 500 642 C 618 642 714 546 714 428 C 714 310 618 214 500 214 Z M 500 278 C 583 278 650 345 650 428 C 650 511 583 578 500 578 C 417 578 350 511 350 428 C 350 345 417 278 500 278 Z" fill-rule="evenodd"/>
+    <path d="M 484 315 C 425 318 381 367 385 428 C 386 440 397 444 403 433 C 414 410 428 397 446 391 C 455 388 459 379 459 370 C 459 354 472 339 490 333 C 501 329 498 314 484 315 Z"/>
+  </g>
 </svg>

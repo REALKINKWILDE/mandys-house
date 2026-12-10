@@ -9,6 +9,13 @@ stripscore-guide/
 webcam-bio-seo/
 stripchat-bio-themes/
 
+# ── Supplied logo artwork ───────────────────────────────────────────────────
+# The vector source of truth lives in mandys-house/_build/logo-source.svg.
+# These are the raw exports as they arrived: 3 MB of PNG when a 5 KB SVG
+# already carries the same drawing.
+Gemini_Generated_Image_*.png
+gemini-svg.svg
+
 # ── Operating system + Python ───────────────────────────────────────────────
 .DS_Store
 __pycache__/

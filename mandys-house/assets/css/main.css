@@ -867,7 +867,9 @@
   }
 
   .brand__mark {
-    width: 2.1rem;
+    /* the mark is wider than it is tall (744 by 592), so a square box would
+       letterbox it; keep the box on the drawing's aspect instead */
+    width: 2.62rem;
     height: 2.1rem;
     color: var(--accent);
     flex: none;
@@ -1272,7 +1274,7 @@
 
   .drawer__mark {
     flex: none;
-    width: 2rem;
+    width: 2.5rem;
     height: 2rem;
     color: var(--accent);
   }

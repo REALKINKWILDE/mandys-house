@@ -4,12 +4,17 @@
 Renders vector sources with headless Chrome, downsizes with macOS `sips`,
 then packs a multi-size favicon.ico by hand (ICO accepts embedded PNGs).
 
+The artwork is the house-and-lens mark from `_build/logo-source.svg`, read
+through make_logo so the icons and the inline header mark cannot drift apart.
+
 Run from the repo root:  python3 _build/make_icons.py
 macOS only (uses Google Chrome + sips).
 """
 import os
 import struct
 import subprocess
+
+import make_logo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUILD = os.path.join(ROOT, "_build")
@@ -26,19 +31,34 @@ INK = "#14100e"
 DEEP = "#7c142c"
 LIME = "#d9f45c"
 
-HOUSE_OUTLINE = """
-  <path d="M3.5 19 20 5.5 36.5 19" fill="none" stroke="{c}" stroke-width="3.4"
-        stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M7.5 17.5V34h25V17.5" fill="none" stroke="{c}" stroke-width="3.4"
-        stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M15 34V24.5h10V34" fill="none" stroke="{c}" stroke-width="3.4"
-        stroke-linecap="round" stroke-linejoin="round"/>
-"""
+MARK_PATHS = make_logo.read_paths()
 
-HOUSE_FILLED = """
-  <path d="M32 6.5 58.5 29.5H51.5V55.5H13V29.5H6.5Z" fill="{c}"/>
-  <path d="M26 55.5V40h12v15.5Z" fill="{bg}"/>
-"""
+# The drawing is wider than tall, and the icon box is square. Chrome fits the
+# viewBox inside the box, so `mark` ends up as the art's width and about 80%
+# of that as its height.
+MARK_VB = make_logo.VB
+
+
+def outline(colour):
+    """The mark as drawn: house bands, lens ring, highlight."""
+    return '<svg viewBox="%s">%s</svg>' % (
+        MARK_VB, make_logo.path_tags(MARK_PATHS, fill=colour, indent="  ")
+    )
+
+
+def solid(colour):
+    """Solid house with the lens knocked out.
+
+    Below roughly 24px the outline bands merge into a smudge, so tab-sized
+    icons use this instead. The counter is the lens, so the shape still says
+    house and still says camera.
+    """
+    return (
+        '<svg viewBox="110 30 780 600">'
+        '<path fill="%s" fill-rule="evenodd" d="%s"/></svg>'
+        % (colour, make_logo.SOLID)
+    )
+
 
 TEMPLATE = """<!doctype html>
 <html><head><meta charset="utf-8">
@@ -53,41 +73,25 @@ TEMPLATE = """<!doctype html>
 
 SOURCES = {
     # full-bleed square, outline mark — the standard app icon
-    "icon": dict(px=1024, mark=700, bg=ACCENT,
-                 art='<svg viewBox="0 0 40 40">%s</svg>' % HOUSE_OUTLINE.format(c=CREAM)),
+    "icon": dict(px=1024, mark=650, bg=ACCENT, art=outline(CREAM)),
     # extra padding keeps the mark inside the maskable safe zone
-    "icon-maskable": dict(px=1024, mark=540, bg=ACCENT,
-                          art='<svg viewBox="0 0 40 40">%s</svg>' % HOUSE_OUTLINE.format(c=CREAM)),
+    "icon-maskable": dict(px=1024, mark=500, bg=ACCENT, art=outline(CREAM)),
     # chunky filled mark so 16px stays legible
-    "icon-small": dict(px=512, mark=430, bg=ACCENT,
-                       art='<svg viewBox="0 0 64 64">%s</svg>'
-                           % HOUSE_FILLED.format(c=CREAM, bg=ACCENT)),
+    "icon-small": dict(px=512, mark=390, bg=ACCENT, art=solid(CREAM)),
 
     # ── light scheme: paper tile, maroon mark ──────────────────────────────
-    "icon-light": dict(px=1024, mark=700, bg=PAPER,
-                       art='<svg viewBox="0 0 40 40">%s</svg>' % HOUSE_OUTLINE.format(c=DEEP)),
-    "icon-light-maskable": dict(px=1024, mark=540, bg=PAPER,
-                                art='<svg viewBox="0 0 40 40">%s</svg>'
-                                    % HOUSE_OUTLINE.format(c=DEEP)),
-    "favicon-light": dict(px=512, mark=430, bg=PAPER,
-                          art='<svg viewBox="0 0 64 64">%s</svg>'
-                              % HOUSE_FILLED.format(c=DEEP, bg=PAPER)),
+    "icon-light": dict(px=1024, mark=650, bg=PAPER, art=outline(DEEP)),
+    "icon-light-maskable": dict(px=1024, mark=500, bg=PAPER, art=outline(DEEP)),
+    "favicon-light": dict(px=512, mark=390, bg=PAPER, art=solid(DEEP)),
 
     # ── dark scheme: ink tile, lime mark ───────────────────────────────────
-    "icon-dark": dict(px=1024, mark=700, bg=INK,
-                      art='<svg viewBox="0 0 40 40">%s</svg>' % HOUSE_OUTLINE.format(c=LIME)),
-    "icon-dark-maskable": dict(px=1024, mark=540, bg=INK,
-                               art='<svg viewBox="0 0 40 40">%s</svg>'
-                                   % HOUSE_OUTLINE.format(c=LIME)),
-    "favicon-dark": dict(px=512, mark=430, bg=INK,
-                         art='<svg viewBox="0 0 64 64">%s</svg>'
-                             % HOUSE_FILLED.format(c=LIME, bg=INK)),
+    "icon-dark": dict(px=1024, mark=650, bg=INK, art=outline(LIME)),
+    "icon-dark-maskable": dict(px=1024, mark=500, bg=INK, art=outline(LIME)),
+    "favicon-dark": dict(px=512, mark=390, bg=INK, art=solid(LIME)),
 
     # Android 13+ themed icons: the launcher supplies the colour, so this is
     # a transparent tile with an opaque silhouette.
-    "icon-monochrome": dict(px=512, mark=430, bg="transparent",
-                            art='<svg viewBox="0 0 64 64">%s</svg>'
-                                % HOUSE_FILLED.format(c="#000", bg="transparent")),
+    "icon-monochrome": dict(px=512, mark=390, bg="transparent", art=solid("#000")),
 }
 
 

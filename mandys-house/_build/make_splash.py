@@ -12,6 +12,8 @@ macOS only (uses Google Chrome).
 import os
 import subprocess
 
+import make_logo
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUILD = os.path.join(ROOT, "_build")
 OUT = os.path.join(ROOT, "assets", "splash")
@@ -59,7 +61,7 @@ TEMPLATE = """<!doctype html>
     background: radial-gradient(120% 90% at 50% 38%,
       rgba(255,255,255,.10), rgba(0,0,0,.06) 70%, rgba(0,0,0,.12));
   }}
-  svg {{ width: 25vmin; height: 25vmin; position: relative; }}
+  svg {{ width: 28vmin; height: 28vmin; position: relative; }}
   .name {{
     position: relative;
     font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
@@ -75,14 +77,7 @@ TEMPLATE = """<!doctype html>
   }}
 </style></head>
 <body>
-  <svg viewBox="0 0 40 40" aria-hidden="true">
-    <path d="M3.5 19 20 5.5 36.5 19" fill="none" stroke="{fg}" stroke-width="2.6"
-          stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M7.5 17.5V34h25V17.5" fill="none" stroke="{fg}" stroke-width="2.6"
-          stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M15 34V24.5h10V34" fill="none" stroke="{fg}" stroke-width="2.6"
-          stroke-linecap="round" stroke-linejoin="round"/>
-  </svg>
+  <svg viewBox="{vb}" aria-hidden="true">{art}</svg>
   <div class="name">Mandy's House</div>
   <div class="tag">Stripchat guides</div>
 </body></html>
@@ -91,8 +86,9 @@ TEMPLATE = """<!doctype html>
 
 def build_source():
     path = os.path.join(BUILD, "splash.html")
+    art = make_logo.path_tags(make_logo.read_paths(), fill=CREAM, indent="")
     with open(path, "w", encoding="utf-8") as fh:
-        fh.write(TEMPLATE.format(bg=ACCENT, fg=CREAM))
+        fh.write(TEMPLATE.format(bg=ACCENT, fg=CREAM, vb=make_logo.VB, art=art))
     return path
 
 

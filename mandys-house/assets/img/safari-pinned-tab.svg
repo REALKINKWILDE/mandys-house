@@ -1,4 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mandy’s House">
-  <path d="M32 5.5 60.5 29.8h-6V58H9.5V29.8h-6Z" fill="#000"/>
-  <path d="M26 58V41h12v17Z" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="128 50 744 592" role="img" aria-label="Mandy’s House">
+  <path fill="#000" fill-rule="evenodd" d="M500 44 L878 290 V515 C878 564 838 604 789 604 H211 C162 604 122 564 122 515 V290 ZM500 278 A150 150 0 1 0 500 578 A150 150 0 1 0 500 278 Z"/>
 </svg>

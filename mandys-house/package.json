@@ -28,6 +28,7 @@
     "check:links": "python3 _build/check_links.py",
     "check": "npm run format:check && npm run lint && npm run build && npm run check:links",
     "icons": "python3 _build/make_icons.py",
+    "logo": "python3 _build/make_logo.py",
     "splash": "python3 _build/make_splash.py",
     "pwa": "node _build/pwa_check.js",
     "content": "python3 _build/migrate.py && python3 _build/make_pages.py",

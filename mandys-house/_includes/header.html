@@ -3,10 +3,8 @@
 <header class="site-header">
   <div class="wrap site-header__inner">
     <a class="brand" href="{{ '/' | relative_url }}">
-      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-        <path d="M3.5 19 20 5.5 36.5 19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M7.5 17.5V34h25V17.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M15 34V24.5h10V34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <svg class="brand__mark" aria-hidden="true" focusable="false">
+        <use href="#brand-mark"></use>
       </svg>
       <span class="brand__text">
         <strong>{{ site.title }}</strong>
@@ -285,10 +283,8 @@
 
         <div class="drawer__panel" data-drawer-panel>
           <div class="drawer__head" aria-hidden="true">
-            <svg class="drawer__mark" viewBox="0 0 40 40" focusable="false">
-              <path d="M3.5 19 20 5.5 36.5 19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M7.5 17.5V34h25V17.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M15 34V24.5h10V34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <svg class="drawer__mark" focusable="false">
+              <use href="#brand-mark"></use>
             </svg>
             <p class="drawer__title">
               {{ site.title }}
