@@ -7,16 +7,16 @@
       <span aria-hidden="true">·</span>
       <span>{{ site.guides.size }} guides</span>
     </p>
-    <div class="site-footer__wordmark" aria-hidden="true">{{ site.title }}</div>
     <div class="site-footer__grid">
       <div class="site-footer__brand">
-        <a class="brand brand--footer" href="{{ '/' | relative_url }}">
+        <a
+          class="brand brand--footer"
+          href="{{ '/' | relative_url }}"
+          aria-label="{{ site.title }}"
+        >
           <svg class="brand__mark" aria-hidden="true" focusable="false">
-            <use href="#brand-mark"></use>
+            <use href="#brand-lockup"></use>
           </svg>
-          <span class="brand__text"
-            ><strong>{{ site.title }}</strong></span
-          >
         </a>
         <p>{{ site.description }}</p>
         {%- if site.ui.show_socials %}

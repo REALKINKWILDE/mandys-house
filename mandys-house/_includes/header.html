@@ -2,13 +2,10 @@
 
 <header class="site-header">
   <div class="wrap site-header__inner">
-    <a class="brand" href="{{ '/' | relative_url }}">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }}">
       <svg class="brand__mark" aria-hidden="true" focusable="false">
-        <use href="#brand-mark"></use>
+        <use href="#brand-lockup"></use>
       </svg>
-      <span class="brand__text">
-        <strong>{{ site.title }}</strong>
-      </span>
     </a>
 
     <nav class="nav" aria-label="Main">
@@ -284,10 +281,9 @@
         <div class="drawer__panel" data-drawer-panel>
           <div class="drawer__head" aria-hidden="true">
             <svg class="drawer__mark" focusable="false">
-              <use href="#brand-mark"></use>
+              <use href="#brand-lockup"></use>
             </svg>
             <p class="drawer__title">
-              {{ site.title }}
               <span>{{ site.tagline }}</span>
             </p>
           </div>

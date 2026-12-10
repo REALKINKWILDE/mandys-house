@@ -53,7 +53,7 @@ TEMPLATE = """<!doctype html>
     background: {bg};
     display: flex; flex-direction: column;
     align-items: center; justify-content: center;
-    gap: 3.4vmin;
+    gap: 4.6vmin;
     position: relative;
   }}
   .glow {{
@@ -61,14 +61,7 @@ TEMPLATE = """<!doctype html>
     background: radial-gradient(120% 90% at 50% 38%,
       rgba(255,255,255,.10), rgba(0,0,0,.06) 70%, rgba(0,0,0,.12));
   }}
-  svg {{ width: 28vmin; height: 28vmin; position: relative; }}
-  .name {{
-    position: relative;
-    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-    font-size: 6.6vmin; line-height: 0.9;
-    letter-spacing: -0.02em;
-    color: {fg};
-  }}
+  svg {{ width: 70vmin; height: 16vmin; position: relative; }}
   .tag {{
     position: relative;
     font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
@@ -77,8 +70,7 @@ TEMPLATE = """<!doctype html>
   }}
 </style></head>
 <body>
-  <svg viewBox="{vb}" aria-hidden="true">{art}</svg>
-  <div class="name">Mandy's House</div>
+  {lockup}
   <div class="tag">Stripchat guides</div>
 </body></html>
 """
@@ -86,9 +78,10 @@ TEMPLATE = """<!doctype html>
 
 def build_source():
     path = os.path.join(BUILD, "splash.html")
-    art = make_logo.path_tags(make_logo.read_paths(), fill=CREAM, indent="")
     with open(path, "w", encoding="utf-8") as fh:
-        fh.write(TEMPLATE.format(bg=ACCENT, fg=CREAM, vb=make_logo.VB, art=art))
+        fh.write(TEMPLATE.format(
+            bg=ACCENT, fg=CREAM, lockup=make_logo.lockup_svg(CREAM)
+        ))
     return path
 
 

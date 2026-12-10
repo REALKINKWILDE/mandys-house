@@ -867,27 +867,14 @@
   }
 
   .brand__mark {
-    /* the mark is wider than it is tall (744 by 592), so a square box would
-       letterbox it; keep the box on the drawing's aspect instead */
-    width: 2.62rem;
-    height: 2.1rem;
+    /* The lockup's ratio lives in its viewBox (437.47 x 100, written by
+       _build/make_logo.py). Both axes are stated here: an inline <svg> with
+       only a height falls back to the 300px replaced-element default and
+       centres the drawing in a box that is far too wide. */
+    width: 11.37rem;
+    height: 2.6rem;
     color: var(--accent);
     flex: none;
-  }
-
-  .brand__text {
-    display: grid;
-    line-height: 1.05;
-    min-width: 0;
-  }
-
-  .brand__text strong {
-    font-family: var(--font-display);
-    font-size: 1.12rem;
-    letter-spacing: -0.02em;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
   }
 
   /* The nav chain stretches to the full header height so a mega menu's hover
@@ -1263,8 +1250,9 @@
 
   .drawer__head {
     display: flex;
-    align-items: center;
-    gap: 0.7rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
     padding-block: 0.3rem 1.1rem;
 
     /* clear the floating close control */
@@ -1274,7 +1262,7 @@
 
   .drawer__mark {
     flex: none;
-    width: 2.5rem;
+    width: 8.75rem;
     height: 2rem;
     color: var(--accent);
   }
@@ -4671,18 +4659,6 @@
     overflow: hidden;
   }
 
-  .site-footer__wordmark {
-    margin-bottom: var(--space-m);
-    padding-block-end: 0.16em;
-    font-family: var(--font-display);
-    font-size: clamp(3rem, 12vw, 9.5rem);
-    line-height: 0.78;
-    letter-spacing: -0.045em;
-    white-space: nowrap;
-    color: color-mix(in oklab, var(--ink) 9%, transparent);
-    user-select: none;
-  }
-
   /* small refinements ---------------------------------------------------- */
   .brand__mark {
     transition: rotate 0.25s ease;
@@ -5256,11 +5232,6 @@
   /* text resizing: allow button labels to wrap (1.4.4) ------------------ */
   .btn {
     white-space: normal;
-  }
-
-  /* decorative footer wordmark is a brand name; keep it legible --------- */
-  .site-footer__wordmark {
-    color: color-mix(in oklab, var(--ink) 70%, var(--surface));
   }
 
   /* empty disabled pager slots carry no visible text ------------------- */
@@ -6165,11 +6136,6 @@
   .site-footer h2,
   .site-footer .site-footer__bottom {
     color: var(--panel-ink);
-  }
-
-  .site-footer__wordmark {
-    /* large display type: kept above 4.5:1 so it still passes AAA */
-    color: color-mix(in oklab, var(--panel-ink) 62%, var(--panel));
   }
 
   /* ── the level ledger replaces the three cards ─────────────────────── */
@@ -8880,15 +8846,6 @@
     display: none;
   }
 
-  /* the wordmark becomes a masthead, not a nav label */
-  .brand__text strong {
-    font-family: var(--font-display);
-    font-size: 1.22rem;
-    font-weight: 400;
-    line-height: 1;
-    letter-spacing: -0.02em;
-  }
-
   /* ══════════════════════════════════════════════════════════════════════════
    THE HOUSE EDITORIAL KIT — marginalia
    ══════════════════════════════════════════════════════════════════════════ */
@@ -10531,7 +10488,6 @@
   .manifesto__note,
   .mega__title,
   .mega__feature strong,
-  .brand__text strong,
   .drawer__title,
   .hero__facts strong,
   .docs__num,

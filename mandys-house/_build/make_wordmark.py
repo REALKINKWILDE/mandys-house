@@ -1,0 +1,153 @@
+#!/usr/bin/env python3
+"""Outline the wordmark so the logo is vector, not type.
+
+The supplied artwork sets "MANDY'S" and "HOUSE" as SVG <text> naming
+Montserrat. Text in a logo is a liability: the font may not exist on the
+viewer's machine, tracking renders differently in every engine, and a
+header that depends on a webfont flashes the wrong shape before the font
+arrives. This script converts the two lines to paths once, and
+make_logo.py then composes the lockup from them.
+
+Run only when the name or the typeface changes:
+
+    python3 -m venv /tmp/logoenv
+    /tmp/logoenv/bin/pip install fonttools brotli
+    /tmp/logoenv/bin/python _build/make_wordmark.py
+
+Writes _build/wordmark.svg. Montserrat is under the SIL Open Font
+Licence; see _build/OFL-Montserrat.txt. Only the glyph outlines for the
+eight letters in the wordmark are copied out, not the font itself.
+"""
+import os
+import urllib.request
+
+from fontTools.ttLib import TTFont
+from fontTools.varLib.instancer import instantiateVariableFont
+from fontTools.pens.svgPathPen import SVGPathPen
+from fontTools.pens.boundsPen import BoundsPen
+from fontTools.pens.transformPen import TransformPen
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CACHE = os.path.join(ROOT, "_build", "originals")
+OUT = os.path.join(ROOT, "_build", "wordmark.svg")
+
+FONT_URL = (
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/montserrat/"
+    "Montserrat%5Bwght%5D.ttf"
+)
+
+# Tracked exactly as the source artwork sets them: 22/112 em on the first
+# line, 38/68 on the second. The second line is spaced wide so it runs the
+# same width as the first, which is the look of the supplied logo.
+LINES = [
+    {"text": "MANDY\u2019S", "em": 100.0, "weight": 700, "tracking": 0.196},
+    {"text": "HOUSE", "em": 70.0, "weight": 600, "tracking": 0.559},
+]
+
+GAP = 26.0  # space between the two cap lines, in first-line units
+PAD = 3.0   # slack so antialiasing never shaves an edge
+
+
+def load_font():
+    os.makedirs(CACHE, exist_ok=True)
+    path = os.path.join(CACHE, "Montserrat-VF.ttf")
+    if not os.path.exists(path):
+        print("downloading Montserrat ...")
+        urllib.request.urlretrieve(FONT_URL, path)
+    return TTFont(path)
+
+
+def draw_line(font, text, em, tracking):
+    """Lay out one line.
+
+    Returns the path data, the advance width (the pen position after the
+    last letter, which is what the design centres on) and the ink bounds,
+    which are what the viewBox has to contain. They are not the same thing:
+    a letter's ink can sit inside or outside its advance box.
+    """
+    upem = font["head"].unitsPerEm
+    scale = em / upem
+    cmap = font.getBestCmap()
+    glyphs = font.getGlyphSet()
+    hmtx = font["hmtx"]
+
+    parts = []
+    x = 0.0
+    ink = [float("inf"), float("inf"), float("-inf"), float("-inf")]
+
+    for i, ch in enumerate(text):
+        name = cmap[ord(ch)]
+
+        pen = SVGPathPen(glyphs, ntos=lambda v: "%g" % round(v, 2))
+        glyphs[name].draw(TransformPen(pen, (scale, 0, 0, -scale, x, 0)))
+        d = pen.getCommands()
+        if d:
+            parts.append(d)
+
+        bp = BoundsPen(glyphs)
+        glyphs[name].draw(bp)
+        if bp.bounds:
+            x0, y0, x1, y1 = bp.bounds
+            ink[0] = min(ink[0], x + x0 * scale)
+            ink[2] = max(ink[2], x + x1 * scale)
+            ink[1] = min(ink[1], -y1 * scale)   # y is flipped, so the top
+            ink[3] = max(ink[3], -y0 * scale)   # of the glyph is -y1
+
+        x += hmtx[name][0] * scale
+        if i < len(text) - 1:
+            x += tracking * em
+
+    # x is the pen position after the final letter: the last tracking step
+    # was never added, so this is the advance width. Do not subtract again.
+    return " ".join(parts), x, ink
+
+
+def main():
+    base = load_font()
+    upem = base["head"].unitsPerEm
+    cap_unit = base["OS/2"].sCapHeight / upem
+
+    measured = []
+    for spec in LINES:
+        font = instantiateVariableFont(base, {"wght": spec["weight"]}, inplace=False)
+        d, advance, ink = draw_line(font, spec["text"], spec["em"], spec["tracking"])
+        measured.append({"d": d, "advance": advance, "ink": ink, "em": spec["em"]})
+
+    cap1 = cap_unit * LINES[0]["em"]
+    cap2 = cap_unit * LINES[1]["em"]
+    baselines = [cap1, cap1 + GAP + cap2]
+
+    # Centre each line on the widest advance, the way the source artwork does.
+    box_w = max(m["advance"] for m in measured)
+
+    xs, ys = [], []
+    groups = []
+    for m, baseline in zip(measured, baselines):
+        dx = (box_w - m["advance"]) / 2
+        groups.append(
+            '<g transform="translate(%.2f %.2f)"><path d="%s"/></g>'
+            % (dx, baseline, m["d"])
+        )
+        xs += [dx + m["ink"][0], dx + m["ink"][2]]
+        ys += [baseline + m["ink"][1], baseline + m["ink"][3]]
+
+    x0, x1 = min(xs) - PAD, max(xs) + PAD
+    y0, y1 = min(ys) - PAD, max(ys) + PAD
+
+    doc = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        "<!-- Generated by _build/make_wordmark.py from Montserrat. Do not edit. -->\n"
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="%.2f %.2f %.2f %.2f">\n'
+        "%s\n"
+        "</svg>\n" % (x0, y0, x1 - x0, y1 - y0, "\n".join(groups))
+    )
+    with open(OUT, "w", encoding="utf-8") as fh:
+        fh.write(doc)
+
+    print("viewBox %.2f %.2f %.2f %.2f" % (x0, y0, x1 - x0, y1 - y0))
+    print("ink right edge %.2f, advance %.2f" % (max(xs), box_w))
+    print("wrote", OUT, os.path.getsize(OUT), "bytes")
+
+
+if __name__ == "__main__":
+    main()
