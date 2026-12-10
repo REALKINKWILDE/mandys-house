@@ -1,12 +1,12 @@
-# Social links shown in the footer and on the contact page.
+# Social links shown on the contact page, and in the footer when
+# `ui.show_socials` is on.
 #
-# These are the house's accounts, which are Stephen's: Telegram channel and the
-# Stripchat profile. Swap the URLs here if the house ever gets its own handles.
+# The channel is the public one, not the group. A group shows every member to
+# every other member, which is the worst default for this audience; invite
+# people to the group from inside the channel if you want that second layer.
+#
+# Swap the URL for https://t.me/mandyshousegroup to share the group instead.
 - name: Telegram
   icon: telegram
-  url: "https://t.me/kinkwilde"
+  url: "https://t.me/mandyshousechannel"
   note: "Channel & questions"
-- name: Stripchat
-  icon: stripchat
-  url: "https://stripchat.com/user/kinkwilde"
-  note: "Where to find me"
