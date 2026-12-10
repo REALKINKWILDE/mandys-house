@@ -84,8 +84,9 @@ CI runs formatting and all three linters on every push via `.github/workflows/li
 
 ## Deploying to GitHub Pages
 
-This repository is set up for **`REALKINKWILDE/mandys-house`** and deploys to
-<https://realkinkwilde.github.io/mandys-house/>.
+This repository is set up for **`REALKINKWILDE/mandys-house`** and serves
+<https://mandys.house/>. The GitHub project URL
+(<https://realkinkwilde.github.io/mandys-house/>) redirects to the custom domain.
 
 1. Create the repository (public — Pages on a private repo needs a paid plan), then push
    this folder to `main`.
@@ -112,10 +113,10 @@ the site to search engines; the deploy log reports the current state on every ru
 
 | Thing | Where | What to change |
 |---|---|---|
-| Canonical origin | `_config.yml` → `url` | Currently `https://realkinkwilde.github.io`. Change it only if you attach a custom domain. Canonical URLs, sitemaps, feeds, `robots.txt` and social cards all derive from it. |
-| Email address | `_data/contact.yml` → `email` | Still a placeholder. Set a real address, then `placeholder: false`. |
+| Canonical origin | `_config.yml` → `url` | `https://mandys.house`. Canonical URLs, sitemaps, feeds, `robots.txt` and social cards all derive from it, so keep it in step with the custom domain. |
+| Email address | `_data/contact.yml` → `email` | `info@mandys.house`. `stephen@mandys.house` is on the founder's profile in `_data/people.yml`; `admin@mandys.house` is the technical and abuse address and is not published. |
 | Tip links | `_data/support.yml` | Replace the placeholder URLs, then set `placeholder: false`. |
-| Custom domain | repo root | Add a `CNAME` file with the domain, point DNS at GitHub, and change `url` in `_config.yml` to match. |
+| Custom domain | GitHub → Settings → Pages | The domain is set there, not by a `CNAME` file in this repo: the Pages action takes the base path from the deployment, so moving to `mandys.house` also empties the project-path prefix. |
 | Repo description / topics | GitHub repo settings | Optional, but helps discoverability. |
 
 Nothing else needs editing for a first deploy.

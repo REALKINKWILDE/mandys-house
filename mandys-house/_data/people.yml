@@ -83,6 +83,10 @@
       icon: mail
       url: "/contact/"
       note: "Corrections and questions"
+    - name: "Email Stephen"
+      icon: mail
+      url: "mailto:stephen@mandys.house"
+      note: "Direct, for editorial and corrections"
 
 - key: alex
   name: "Alex Rivera"

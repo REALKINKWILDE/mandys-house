@@ -15,7 +15,7 @@ description: >-
 # Set `url` to your live origin. Leave `baseurl` empty for a user/org site
 # (https://name.github.io) or a custom domain; set it to "/repo-name" for a
 # project site. The deploy workflow overrides baseurl automatically.
-url: "https://realkinkwilde.github.io"
+url: "https://mandys.house"
 baseurl: ""
 lang: en-GB
 timezone: Europe/London
