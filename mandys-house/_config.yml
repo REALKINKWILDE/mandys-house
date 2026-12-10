@@ -20,10 +20,10 @@ lang: en-GB
 timezone: Europe/London
 
 # ── Indexing ────────────────────────────────────────────────
-# The site is deliberately not indexed while it is being prepared.
-# This emits a site-wide noindex meta tag and a disallow-all robots.txt.
-# Set to false (and redeploy) when you want search engines to find it.
-noindex_site: true
+# Live and open to search engines. Setting this back to true emits a
+# site-wide noindex meta tag and a disallow-all robots.txt, which is the
+# switch to use if the site ever needs to come down politely.
+noindex_site: false
 
 # ── Author / publisher ─────────────────────────────────────
 author:
