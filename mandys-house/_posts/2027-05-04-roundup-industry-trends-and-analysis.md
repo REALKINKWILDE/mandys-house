@@ -1,7 +1,6 @@
 ---
 title: "Month 8 roundup: Industry Trends & Analysis"
 date: 2027-05-04
-updated: 2027-05-04
 category: Roundup
 category_slug: roundups
 month: 8

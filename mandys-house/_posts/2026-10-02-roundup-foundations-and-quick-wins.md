@@ -1,7 +1,6 @@
 ---
 title: "Month 1 roundup: Foundations & Quick Wins"
 date: 2026-10-02
-updated: 2026-10-02
 category: Roundup
 category_slug: roundups
 month: 1

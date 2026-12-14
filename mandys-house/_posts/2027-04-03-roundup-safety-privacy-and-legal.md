@@ -1,7 +1,6 @@
 ---
 title: "Month 7 roundup: Safety, Privacy & Legal"
 date: 2027-04-03
-updated: 2027-04-03
 category: Roundup
 category_slug: roundups
 month: 7

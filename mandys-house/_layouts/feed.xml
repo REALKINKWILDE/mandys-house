@@ -21,7 +21,7 @@ sitemap: false
     <link href="{{ post.url | absolute_url }}" rel="alternate" type="text/html"/>
     <id>{{ post.url | absolute_url }}</id>
     <published>{{ post.date | date_to_xmlschema }}</published>
-    <updated>{{ post.date | date_to_xmlschema }}</updated>
+    <updated>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</updated>
     <summary type="text">{{ post.description | default: post.title | xml_escape }}</summary>
     <category term="{{ post.category | xml_escape }}"/>
   </entry>

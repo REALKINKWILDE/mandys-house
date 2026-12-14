@@ -1,7 +1,6 @@
 ---
 title: "Month 12 roundup: Year in Review & Planning"
 date: 2027-09-01
-updated: 2027-09-01
 category: Roundup
 category_slug: roundups
 month: 12

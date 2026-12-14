@@ -1,7 +1,6 @@
 ---
 title: "Month 10 roundup: Mindset, Health & Sustainability"
 date: 2027-07-04
-updated: 2027-07-04
 category: Roundup
 category_slug: roundups
 month: 10

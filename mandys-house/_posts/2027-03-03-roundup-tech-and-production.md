@@ -1,7 +1,6 @@
 ---
 title: "Month 6 roundup: Tech & Production"
 date: 2027-03-03
-updated: 2027-03-03
 category: Roundup
 category_slug: roundups
 month: 6
