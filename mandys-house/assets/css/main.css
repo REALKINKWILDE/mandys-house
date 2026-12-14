@@ -6893,6 +6893,24 @@
     text-transform: uppercase;
   }
 
+  /* Dates sit together and the meta sits together, so a narrow column breaks
+     between the two groups rather than stranding a separator or a byline. */
+  .article__dateline-set {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.75rem;
+    align-items: center;
+    min-width: 0;
+  }
+
+  /* Below this the two dates stack, so a separator would end up marooned at
+     the end of the first line. Above it they sit side by side and need one. */
+  @media (max-width: 30rem) {
+    .article__dateline-sep {
+      display: none;
+    }
+  }
+
   /* an icon link in the dateline keeps its label on the same line */
   .article__dateline a {
     display: inline-flex;
