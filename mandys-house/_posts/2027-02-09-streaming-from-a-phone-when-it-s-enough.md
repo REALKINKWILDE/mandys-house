@@ -1,6 +1,7 @@
 ---
 title: "Streaming from a phone: when it's enough"
 date: 2027-02-09
+updated: 2027-02-09
 category: "Tech"
 category_slug: tech
 day: 161

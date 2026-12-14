@@ -1,6 +1,7 @@
 ---
 title: "The New Model window, step by step"
 date: 2027-05-11
+updated: 2027-05-11
 category: "StripScore"
 category_slug: stripscore
 day: 252

@@ -1,6 +1,7 @@
 ---
 title: "Burnout warning signs"
 date: 2027-06-08
+updated: 2027-06-08
 category: "Wellbeing"
 category_slug: wellbeing
 day: 280

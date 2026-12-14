@@ -1,6 +1,7 @@
 ---
 title: "When to run a sale (and when not to)"
 date: 2026-11-18
+updated: 2026-11-18
 category: "Monetisation"
 category_slug: monetisation
 day: 78

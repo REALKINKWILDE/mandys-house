@@ -1,6 +1,7 @@
 ---
 title: "Seasonality in discovery"
 date: 2027-05-27
+updated: 2027-05-27
 category: "StripScore"
 category_slug: stripscore
 day: 268

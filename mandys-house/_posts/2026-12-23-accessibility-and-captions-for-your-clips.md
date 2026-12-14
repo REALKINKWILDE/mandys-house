@@ -1,6 +1,7 @@
 ---
 title: "Accessibility and captions for your clips"
 date: 2026-12-23
+updated: 2026-12-23
 category: "Content"
 category_slug: content
 day: 113

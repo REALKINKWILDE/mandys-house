@@ -1,6 +1,7 @@
 ---
 title: "Dealing with judgment from others"
 date: 2027-06-11
+updated: 2027-06-11
 category: "Wellbeing"
 category_slug: wellbeing
 day: 283

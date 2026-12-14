@@ -1,6 +1,7 @@
 ---
 title: "International payouts and tax"
 date: 2027-07-21
+updated: 2027-07-21
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 323

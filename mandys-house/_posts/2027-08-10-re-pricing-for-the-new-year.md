@@ -1,6 +1,7 @@
 ---
 title: "Re-pricing for the new year"
 date: 2027-08-10
+updated: 2027-08-10
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 343

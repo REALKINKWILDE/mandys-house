@@ -1,6 +1,7 @@
 ---
 title: "How to end a stream so people come back"
 date: 2026-09-21
+updated: 2026-09-21
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 20

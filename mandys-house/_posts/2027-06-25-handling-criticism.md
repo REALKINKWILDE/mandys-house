@@ -1,6 +1,7 @@
 ---
 title: "Handling criticism"
 date: 2027-06-25
+updated: 2027-06-25
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 297

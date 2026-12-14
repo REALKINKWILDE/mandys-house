@@ -1,6 +1,7 @@
 ---
 title: "Screen sharing safely"
 date: 2027-02-24
+updated: 2027-02-24
 category: "Tech"
 category_slug: tech
 day: 176

@@ -1,6 +1,7 @@
 ---
 title: "The profile refresh checklist"
 date: 2026-10-31
+updated: 2026-10-31
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 60

@@ -1,6 +1,7 @@
 ---
 title: "Month 11 roundup: Scaling & Business"
 date: 2027-08-03
+updated: 2027-08-03
 category: Roundup
 category_slug: roundups
 month: 11

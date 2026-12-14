@@ -1,6 +1,7 @@
 ---
 title: "Reading your stats without obsession"
 date: 2027-05-17
+updated: 2027-05-17
 category: "StripScore"
 category_slug: stripscore
 day: 258

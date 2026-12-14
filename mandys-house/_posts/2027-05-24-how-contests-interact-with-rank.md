@@ -1,6 +1,7 @@
 ---
 title: "How contests interact with rank"
 date: 2027-05-24
+updated: 2027-05-24
 category: "StripScore"
 category_slug: stripscore
 day: 265

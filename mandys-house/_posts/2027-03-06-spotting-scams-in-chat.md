@@ -1,6 +1,7 @@
 ---
 title: "Spotting scams in chat"
 date: 2027-03-06
+updated: 2027-03-06
 category: "Safety"
 category_slug: safety
 day: 186

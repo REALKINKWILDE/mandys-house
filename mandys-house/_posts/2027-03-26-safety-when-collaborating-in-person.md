@@ -1,6 +1,7 @@
 ---
 title: "Safety when collaborating in person"
 date: 2027-03-26
+updated: 2027-03-26
 category: "Safety"
 category_slug: safety
 day: 206

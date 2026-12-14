@@ -1,6 +1,7 @@
 ---
 title: "The anatomy of a high-click profile photo"
 date: 2026-10-21
+updated: 2026-10-21
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 50

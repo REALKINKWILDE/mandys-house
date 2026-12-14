@@ -1,6 +1,7 @@
 ---
 title: "Why 'I'm live' posts underperform"
 date: 2026-10-15
+updated: 2026-10-15
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 44

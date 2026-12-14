@@ -1,6 +1,7 @@
 ---
 title: "Subscription vs one-off: the trade-off"
 date: 2026-11-25
+updated: 2026-11-25
 category: "Monetisation"
 category_slug: monetisation
 day: 85

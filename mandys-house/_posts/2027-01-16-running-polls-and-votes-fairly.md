@@ -1,6 +1,7 @@
 ---
 title: "Running polls and votes fairly"
 date: 2027-01-16
+updated: 2027-01-16
 category: "Retention"
 category_slug: retention
 day: 137

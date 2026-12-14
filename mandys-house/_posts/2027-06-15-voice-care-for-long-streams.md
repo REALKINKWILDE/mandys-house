@@ -1,6 +1,7 @@
 ---
 title: "Voice care for long streams"
 date: 2027-06-15
+updated: 2027-06-15
 category: "Wellbeing"
 category_slug: wellbeing
 day: 287

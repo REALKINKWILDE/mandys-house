@@ -1,6 +1,7 @@
 ---
 title: "Internet upgrades that actually help"
 date: 2027-02-18
+updated: 2027-02-18
 category: "Tech"
 category_slug: tech
 day: 170

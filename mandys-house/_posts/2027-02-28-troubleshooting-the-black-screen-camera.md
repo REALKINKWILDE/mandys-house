@@ -1,6 +1,7 @@
 ---
 title: "Troubleshooting the black-screen camera"
 date: 2027-02-28
+updated: 2027-02-28
 category: "Tech"
 category_slug: tech
 day: 180

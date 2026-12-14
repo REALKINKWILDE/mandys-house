@@ -1,6 +1,7 @@
 ---
 title: "The 30-day retention experiment"
 date: 2027-01-22
+updated: 2027-01-22
 category: "Retention"
 category_slug: retention
 day: 143

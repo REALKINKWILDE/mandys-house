@@ -1,6 +1,7 @@
 ---
 title: "Token-to-cash: pricing with real money"
 date: 2026-11-22
+updated: 2026-11-22
 category: "Monetisation"
 category_slug: monetisation
 day: 82

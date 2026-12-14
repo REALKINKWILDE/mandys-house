@@ -1,6 +1,7 @@
 ---
 title: "SEO & Marketing 6: platform playbooks"
 date: 2026-10-08
+updated: 2026-10-08
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 37

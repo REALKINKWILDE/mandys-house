@@ -1,6 +1,7 @@
 ---
 title: "StripScore Part 5: the weekly scoreboard"
 date: 2027-05-09
+updated: 2027-05-09
 category: "StripScore"
 category_slug: stripscore
 day: 250

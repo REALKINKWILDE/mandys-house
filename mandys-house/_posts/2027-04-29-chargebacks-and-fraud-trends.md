@@ -1,6 +1,7 @@
 ---
 title: "Chargebacks and fraud trends"
 date: 2027-04-29
+updated: 2027-04-29
 category: "Industry"
 category_slug: industry
 day: 240

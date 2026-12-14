@@ -1,6 +1,7 @@
 ---
 title: "Diversifying income within the rules"
 date: 2027-07-25
+updated: 2027-07-25
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 327

@@ -1,6 +1,7 @@
 ---
 title: "When content leaks: a calm plan"
 date: 2027-03-10
+updated: 2027-03-10
 category: "Safety"
 category_slug: safety
 day: 190

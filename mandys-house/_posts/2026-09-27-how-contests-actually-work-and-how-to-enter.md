@@ -1,6 +1,7 @@
 ---
 title: "How contests actually work (and how to enter)"
 date: 2026-09-27
+updated: 2026-09-27
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 26

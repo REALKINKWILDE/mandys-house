@@ -1,6 +1,7 @@
 ---
 title: "When to take a break"
 date: 2027-06-17
+updated: 2027-06-17
 category: "Wellbeing"
 category_slug: wellbeing
 day: 289

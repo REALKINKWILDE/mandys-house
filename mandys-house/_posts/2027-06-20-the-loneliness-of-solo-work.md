@@ -1,6 +1,7 @@
 ---
 title: "The loneliness of solo work"
 date: 2027-06-20
+updated: 2027-06-20
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 292

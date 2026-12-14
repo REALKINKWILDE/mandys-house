@@ -1,6 +1,7 @@
 ---
 title: "Banned countries and region controls"
 date: 2027-03-05
+updated: 2027-03-05
 category: "Safety"
 category_slug: safety
 day: 185

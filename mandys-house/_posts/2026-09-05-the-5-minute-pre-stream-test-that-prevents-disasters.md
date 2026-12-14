@@ -1,6 +1,7 @@
 ---
 title: "The 5-minute pre-stream test"
 date: 2026-09-05
+updated: 2026-09-05
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 4

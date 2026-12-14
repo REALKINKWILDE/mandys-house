@@ -1,6 +1,7 @@
 ---
 title: "Saying no without guilt"
 date: 2027-06-19
+updated: 2027-06-19
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 291

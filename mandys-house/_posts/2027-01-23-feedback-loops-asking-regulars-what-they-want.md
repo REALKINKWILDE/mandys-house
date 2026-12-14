@@ -1,6 +1,7 @@
 ---
 title: "Feedback loops: asking regulars what they want"
 date: 2027-01-23
+updated: 2027-01-23
 category: "Retention"
 category_slug: retention
 day: 144

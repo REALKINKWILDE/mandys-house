@@ -1,6 +1,7 @@
 ---
 title: "Green screen: pros and cons"
 date: 2027-02-12
+updated: 2027-02-12
 category: "Tech"
 category_slug: tech
 day: 164

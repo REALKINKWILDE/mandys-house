@@ -1,6 +1,7 @@
 ---
 title: "Financial planning for the year"
 date: 2027-08-15
+updated: 2027-08-15
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 348

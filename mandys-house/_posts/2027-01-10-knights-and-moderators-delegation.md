@@ -1,6 +1,7 @@
 ---
 title: "Knights and moderators: delegation"
 date: 2027-01-10
+updated: 2027-01-10
 category: "Retention"
 category_slug: retention
 day: 131

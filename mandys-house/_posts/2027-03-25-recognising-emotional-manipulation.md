@@ -1,6 +1,7 @@
 ---
 title: "Recognising emotional manipulation"
 date: 2027-03-25
+updated: 2027-03-25
 category: "Safety"
 category_slug: safety
 day: 205

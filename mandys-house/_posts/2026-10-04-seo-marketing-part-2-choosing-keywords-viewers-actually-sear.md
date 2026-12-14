@@ -1,6 +1,7 @@
 ---
 title: "SEO & Marketing 2: keywords viewers search"
 date: 2026-10-04
+updated: 2026-10-04
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 33

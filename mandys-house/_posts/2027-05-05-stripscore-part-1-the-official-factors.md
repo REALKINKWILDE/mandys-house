@@ -1,6 +1,7 @@
 ---
 title: "StripScore Part 1: the official factors"
 date: 2027-05-05
+updated: 2027-05-05
 category: "StripScore"
 category_slug: stripscore
 day: 246

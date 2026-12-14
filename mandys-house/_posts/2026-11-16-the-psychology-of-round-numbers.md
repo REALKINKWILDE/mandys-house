@@ -1,6 +1,7 @@
 ---
 title: "The psychology of round numbers"
 date: 2026-11-16
+updated: 2026-11-16
 category: "Monetisation"
 category_slug: monetisation
 day: 76

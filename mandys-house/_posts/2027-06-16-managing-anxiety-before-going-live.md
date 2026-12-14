@@ -1,6 +1,7 @@
 ---
 title: "Managing anxiety before going live"
 date: 2027-06-16
+updated: 2027-06-16
 category: "Wellbeing"
 category_slug: wellbeing
 day: 288

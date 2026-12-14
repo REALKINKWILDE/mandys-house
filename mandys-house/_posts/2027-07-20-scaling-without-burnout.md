@@ -1,6 +1,7 @@
 ---
 title: "Scaling without burnout"
 date: 2027-07-20
+updated: 2027-07-20
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 322

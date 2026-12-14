@@ -1,6 +1,7 @@
 ---
 title: "Content Engine Part 2: batch shooting for a week"
 date: 2026-12-03
+updated: 2026-12-03
 category: "Content"
 category_slug: content
 day: 93

@@ -1,6 +1,7 @@
 ---
 title: "Group vs ticket shows: which to run"
 date: 2026-11-13
+updated: 2026-11-13
 category: "Monetisation"
 category_slug: monetisation
 day: 73

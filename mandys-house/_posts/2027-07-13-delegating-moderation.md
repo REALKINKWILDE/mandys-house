@@ -1,6 +1,7 @@
 ---
 title: "Delegating moderation"
 date: 2027-07-13
+updated: 2027-07-13
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 315

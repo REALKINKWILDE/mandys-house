@@ -1,6 +1,7 @@
 ---
 title: "Money mindset for irregular income"
 date: 2027-06-10
+updated: 2027-06-10
 category: "Wellbeing"
 category_slug: wellbeing
 day: 282

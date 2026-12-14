@@ -1,6 +1,7 @@
 ---
 title: "Building a 7-day content starter pack"
 date: 2026-09-23
+updated: 2026-09-23
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 22

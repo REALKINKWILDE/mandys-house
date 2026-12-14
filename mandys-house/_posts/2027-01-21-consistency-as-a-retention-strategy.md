@@ -1,6 +1,7 @@
 ---
 title: "Consistency as a retention strategy"
 date: 2027-01-21
+updated: 2027-01-21
 category: "Retention"
 category_slug: retention
 day: 142

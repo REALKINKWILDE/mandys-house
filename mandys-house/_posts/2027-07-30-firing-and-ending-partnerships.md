@@ -1,6 +1,7 @@
 ---
 title: "Firing and ending partnerships"
 date: 2027-07-30
+updated: 2027-07-30
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 332

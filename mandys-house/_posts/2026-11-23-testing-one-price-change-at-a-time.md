@@ -1,6 +1,7 @@
 ---
 title: "Testing one price change at a time"
 date: 2026-11-23
+updated: 2026-11-23
 category: "Monetisation"
 category_slug: monetisation
 day: 83

@@ -1,6 +1,7 @@
 ---
 title: "Your first week of the new year"
 date: 2027-09-01
+updated: 2027-09-01
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 365

@@ -1,6 +1,7 @@
 ---
 title: "The future of token economies"
 date: 2027-04-25
+updated: 2027-04-25
 category: "Industry"
 category_slug: industry
 day: 236

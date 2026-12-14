@@ -1,6 +1,7 @@
 ---
 title: "The privacy setup every model needs"
 date: 2027-03-04
+updated: 2027-03-04
 category: "Tech"
 category_slug: tech
 day: 184

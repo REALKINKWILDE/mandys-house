@@ -1,6 +1,7 @@
 ---
 title: "Reading demand signals from chat"
 date: 2026-11-29
+updated: 2026-11-29
 category: "Monetisation"
 category_slug: monetisation
 day: 89

@@ -1,6 +1,7 @@
 ---
 title: "The attention economy and live rooms"
 date: 2027-04-22
+updated: 2027-04-22
 category: "Industry"
 category_slug: industry
 day: 233

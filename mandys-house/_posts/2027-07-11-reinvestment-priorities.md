@@ -1,6 +1,7 @@
 ---
 title: "Reinvestment priorities"
 date: 2027-07-11
+updated: 2027-07-11
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 313

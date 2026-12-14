@@ -1,6 +1,7 @@
 ---
 title: "Building a content bank for slow weeks"
 date: 2026-12-16
+updated: 2026-12-16
 category: "Content"
 category_slug: content
 day: 106

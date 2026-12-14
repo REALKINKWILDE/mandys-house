@@ -1,6 +1,7 @@
 ---
 title: "Clips vs stills: what converts"
 date: 2026-12-07
+updated: 2026-12-07
 category: "Content"
 category_slug: content
 day: 97

@@ -1,6 +1,7 @@
 ---
 title: "Building rituals that create appointments"
 date: 2027-01-04
+updated: 2027-01-04
 category: "Retention"
 category_slug: retention
 day: 125

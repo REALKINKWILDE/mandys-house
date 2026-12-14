@@ -1,6 +1,7 @@
 ---
 title: "Learning one new skill"
 date: 2027-08-19
+updated: 2027-08-19
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 352

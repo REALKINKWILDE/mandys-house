@@ -1,6 +1,7 @@
 ---
 title: "Setting yearly goals"
 date: 2027-06-23
+updated: 2027-06-23
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 295

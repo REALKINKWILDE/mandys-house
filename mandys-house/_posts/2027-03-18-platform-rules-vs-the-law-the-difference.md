@@ -1,6 +1,7 @@
 ---
 title: "Platform rules vs the law: the difference"
 date: 2027-03-18
+updated: 2027-03-18
 category: "Safety"
 category_slug: safety
 day: 198

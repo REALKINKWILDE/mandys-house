@@ -1,6 +1,7 @@
 ---
 title: "Pricing your time"
 date: 2027-07-12
+updated: 2027-07-12
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 314

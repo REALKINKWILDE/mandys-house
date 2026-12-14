@@ -1,6 +1,7 @@
 ---
 title: "Raising prices without losing regulars"
 date: 2026-11-06
+updated: 2026-11-06
 category: "Monetisation"
 category_slug: monetisation
 day: 66

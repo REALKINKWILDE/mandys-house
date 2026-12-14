@@ -1,6 +1,7 @@
 ---
 title: "Privacy settings to lock before day one"
 date: 2026-09-25
+updated: 2026-09-25
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 24

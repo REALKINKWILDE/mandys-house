@@ -1,6 +1,7 @@
 ---
 title: "Interactive toys: setup and safety"
 date: 2027-02-15
+updated: 2027-02-15
 category: "Tech"
 category_slug: tech
 day: 167

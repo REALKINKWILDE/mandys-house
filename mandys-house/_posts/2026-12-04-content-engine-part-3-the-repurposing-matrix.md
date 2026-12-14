@@ -1,6 +1,7 @@
 ---
 title: "Content Engine Part 3: the repurposing matrix"
 date: 2026-12-04
+updated: 2026-12-04
 category: "Content"
 category_slug: content
 day: 94

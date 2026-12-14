@@ -1,6 +1,7 @@
 ---
 title: "Rank plateaus: what to do"
 date: 2027-05-26
+updated: 2027-05-26
 category: "StripScore"
 category_slug: stripscore
 day: 267

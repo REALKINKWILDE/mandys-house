@@ -1,6 +1,7 @@
 ---
 title: "Why multistreaming can hurt your quality"
 date: 2026-09-28
+updated: 2026-09-28
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 27

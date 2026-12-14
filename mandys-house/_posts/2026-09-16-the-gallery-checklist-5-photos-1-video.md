@@ -1,6 +1,7 @@
 ---
 title: "The gallery checklist: 5 photos + 1 video"
 date: 2026-09-16
+updated: 2026-09-16
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 15

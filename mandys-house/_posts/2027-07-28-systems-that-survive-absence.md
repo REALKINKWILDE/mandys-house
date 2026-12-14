@@ -1,6 +1,7 @@
 ---
 title: "Systems that survive absence"
 date: 2027-07-28
+updated: 2027-07-28
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 330

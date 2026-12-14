@@ -1,6 +1,7 @@
 ---
 title: "When to hire your first editor"
 date: 2027-07-05
+updated: 2027-07-05
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 307

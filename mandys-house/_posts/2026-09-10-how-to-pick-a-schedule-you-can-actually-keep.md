@@ -1,6 +1,7 @@
 ---
 title: "How to pick a schedule you can actually keep"
 date: 2026-09-10
+updated: 2026-09-10
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 9

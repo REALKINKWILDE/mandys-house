@@ -1,6 +1,7 @@
 ---
 title: "The power of routine"
 date: 2027-06-13
+updated: 2027-06-13
 category: "Wellbeing"
 category_slug: wellbeing
 day: 285

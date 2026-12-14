@@ -1,6 +1,7 @@
 ---
 title: "Overlays that don't clutter"
 date: 2027-02-10
+updated: 2027-02-10
 category: "Tech"
 category_slug: tech
 day: 162

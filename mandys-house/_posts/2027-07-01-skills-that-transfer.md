@@ -1,6 +1,7 @@
 ---
 title: "Skills that transfer"
 date: 2027-07-01
+updated: 2027-07-01
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 303

@@ -1,6 +1,7 @@
 ---
 title: "Why viewer count misleads"
 date: 2027-05-12
+updated: 2027-05-12
 category: "StripScore"
 category_slug: stripscore
 day: 253

@@ -1,6 +1,7 @@
 ---
 title: "Choosing a background that brands you"
 date: 2027-02-22
+updated: 2027-02-22
 category: "Tech"
 category_slug: tech
 day: 174

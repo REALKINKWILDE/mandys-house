@@ -1,6 +1,7 @@
 ---
 title: "Upselling after a good moment"
 date: 2026-11-09
+updated: 2026-11-09
 category: "Monetisation"
 category_slug: monetisation
 day: 69

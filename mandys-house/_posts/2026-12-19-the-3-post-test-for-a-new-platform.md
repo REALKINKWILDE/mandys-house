@@ -1,6 +1,7 @@
 ---
 title: "The 3-post test for a new platform"
 date: 2026-12-19
+updated: 2026-12-19
 category: "Content"
 category_slug: content
 day: 109

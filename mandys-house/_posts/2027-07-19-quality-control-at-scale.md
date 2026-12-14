@@ -1,6 +1,7 @@
 ---
 title: "Quality control at scale"
 date: 2027-07-19
+updated: 2027-07-19
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 321

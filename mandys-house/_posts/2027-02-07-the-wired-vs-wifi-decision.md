@@ -1,6 +1,7 @@
 ---
 title: "The wired-vs-wifi decision"
 date: 2027-02-07
+updated: 2027-02-07
 category: "Tech"
 category_slug: tech
 day: 159

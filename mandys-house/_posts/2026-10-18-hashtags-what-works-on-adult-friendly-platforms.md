@@ -1,6 +1,7 @@
 ---
 title: "Hashtags: what works on adult-friendly platforms"
 date: 2026-10-18
+updated: 2026-10-18
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 47

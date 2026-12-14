@@ -1,6 +1,7 @@
 ---
 title: "Your first chargeback scare: what to know"
 date: 2026-09-24
+updated: 2026-09-24
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 23

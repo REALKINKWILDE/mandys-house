@@ -1,6 +1,7 @@
 ---
 title: "Data and privacy at scale"
 date: 2027-07-23
+updated: 2027-07-23
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 325

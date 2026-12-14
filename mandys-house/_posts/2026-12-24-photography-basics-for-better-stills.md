@@ -1,6 +1,7 @@
 ---
 title: "Photography basics for better stills"
 date: 2026-12-24
+updated: 2026-12-24
 category: "Content"
 category_slug: content
 day: 114

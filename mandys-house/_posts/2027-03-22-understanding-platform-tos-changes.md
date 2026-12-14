@@ -1,6 +1,7 @@
 ---
 title: "Understanding platform ToS changes"
 date: 2027-03-22
+updated: 2027-03-22
 category: "Safety"
 category_slug: safety
 day: 202

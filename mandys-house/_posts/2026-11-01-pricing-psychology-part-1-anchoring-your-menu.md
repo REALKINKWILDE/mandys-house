@@ -1,6 +1,7 @@
 ---
 title: "Pricing Psychology 1: anchoring your menu"
 date: 2026-11-01
+updated: 2026-11-01
 category: "Monetisation"
 category_slug: monetisation
 day: 61

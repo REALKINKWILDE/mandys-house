@@ -1,6 +1,7 @@
 ---
 title: "Studio vs solo: trade-offs"
 date: 2027-07-16
+updated: 2027-07-16
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 318

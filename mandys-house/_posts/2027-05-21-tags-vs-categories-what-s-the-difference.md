@@ -1,6 +1,7 @@
 ---
 title: "Tags vs categories: what's the difference"
 date: 2027-05-21
+updated: 2027-05-21
 category: "StripScore"
 category_slug: stripscore
 day: 262

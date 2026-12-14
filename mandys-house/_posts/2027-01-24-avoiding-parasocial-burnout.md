@@ -1,6 +1,7 @@
 ---
 title: "Avoiding parasocial burnout"
 date: 2027-01-24
+updated: 2027-01-24
 category: "Retention"
 category_slug: retention
 day: 145

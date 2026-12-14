@@ -1,6 +1,7 @@
 ---
 title: "Choosing a business structure"
 date: 2027-07-09
+updated: 2027-07-09
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 311

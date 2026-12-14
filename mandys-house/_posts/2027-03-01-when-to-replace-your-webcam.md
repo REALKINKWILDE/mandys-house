@@ -1,6 +1,7 @@
 ---
 title: "When to replace your webcam"
 date: 2027-03-01
+updated: 2027-03-01
 category: "Tech"
 category_slug: tech
 day: 181

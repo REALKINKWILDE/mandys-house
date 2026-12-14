@@ -1,6 +1,7 @@
 ---
 title: "Handling leaks of your teasers"
 date: 2026-12-11
+updated: 2026-12-11
 category: "Content"
 category_slug: content
 day: 101

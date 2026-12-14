@@ -1,6 +1,7 @@
 ---
 title: "Community boundaries at scale"
 date: 2027-01-31
+updated: 2027-01-31
 category: "Retention"
 category_slug: retention
 day: 152

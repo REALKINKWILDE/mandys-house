@@ -1,6 +1,7 @@
 ---
 title: "Trademarking your stage name"
 date: 2027-07-22
+updated: 2027-07-22
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 324

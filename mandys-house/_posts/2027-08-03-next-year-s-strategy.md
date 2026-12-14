@@ -1,6 +1,7 @@
 ---
 title: "Next year's strategy"
 date: 2027-08-03
+updated: 2027-08-03
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 336

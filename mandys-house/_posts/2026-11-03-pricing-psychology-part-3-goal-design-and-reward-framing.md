@@ -1,6 +1,7 @@
 ---
 title: "Pricing Psychology 3: goal design"
 date: 2026-11-03
+updated: 2026-11-03
 category: "Monetisation"
 category_slug: monetisation
 day: 63

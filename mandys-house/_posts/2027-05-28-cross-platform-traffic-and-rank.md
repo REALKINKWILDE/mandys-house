@@ -1,6 +1,7 @@
 ---
 title: "Cross-platform traffic and rank"
 date: 2027-05-28
+updated: 2027-05-28
 category: "StripScore"
 category_slug: stripscore
 day: 269

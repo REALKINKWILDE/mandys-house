@@ -1,6 +1,7 @@
 ---
 title: "Collaborating on content safely"
 date: 2026-12-12
+updated: 2026-12-12
 category: "Content"
 category_slug: content
 day: 102

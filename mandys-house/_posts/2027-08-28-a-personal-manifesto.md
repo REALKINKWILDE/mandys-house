@@ -1,6 +1,7 @@
 ---
 title: "A personal manifesto"
 date: 2027-08-28
+updated: 2027-08-28
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 361

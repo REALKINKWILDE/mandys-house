@@ -1,6 +1,7 @@
 ---
 title: "Camera settings to lock and forget"
 date: 2027-02-06
+updated: 2027-02-06
 category: "Tech"
 category_slug: tech
 day: 158

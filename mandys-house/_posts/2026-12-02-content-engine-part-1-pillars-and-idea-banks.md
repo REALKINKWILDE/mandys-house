@@ -1,6 +1,7 @@
 ---
 title: "Content Engine Part 1: pillars and idea banks"
 date: 2026-12-02
+updated: 2026-12-02
 category: "Content"
 category_slug: content
 day: 92

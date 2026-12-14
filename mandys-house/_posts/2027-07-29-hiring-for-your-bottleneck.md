@@ -1,6 +1,7 @@
 ---
 title: "Hiring for your bottleneck"
 date: 2027-07-29
+updated: 2027-07-29
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 331

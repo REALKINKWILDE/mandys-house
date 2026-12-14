@@ -1,6 +1,7 @@
 ---
 title: "Risk management"
 date: 2027-08-01
+updated: 2027-08-01
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 334

@@ -1,6 +1,7 @@
 ---
 title: "Setting your first Goal (and a realistic amount)"
 date: 2026-09-09
+updated: 2026-09-09
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 8

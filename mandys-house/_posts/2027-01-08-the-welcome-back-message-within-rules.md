@@ -1,6 +1,7 @@
 ---
 title: "The welcome-back message (within rules)"
 date: 2027-01-08
+updated: 2027-01-08
 category: "Retention"
 category_slug: retention
 day: 129

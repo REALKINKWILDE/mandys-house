@@ -1,6 +1,7 @@
 ---
 title: "The ethics of urgency and scarcity"
 date: 2026-11-28
+updated: 2026-11-28
 category: "Monetisation"
 category_slug: monetisation
 day: 88

@@ -1,6 +1,7 @@
 ---
 title: "The VIP experience blueprint"
 date: 2027-01-12
+updated: 2027-01-12
 category: "Retention"
 category_slug: retention
 day: 133

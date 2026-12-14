@@ -1,6 +1,7 @@
 ---
 title: "Seasonal events for retention"
 date: 2027-01-26
+updated: 2027-01-26
 category: "Retention"
 category_slug: retention
 day: 147

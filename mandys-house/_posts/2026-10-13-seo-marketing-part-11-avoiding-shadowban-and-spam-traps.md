@@ -1,6 +1,7 @@
 ---
 title: "SEO & Marketing 11: shadowbans"
 date: 2026-10-13
+updated: 2026-10-13
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 42

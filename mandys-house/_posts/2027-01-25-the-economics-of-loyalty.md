@@ -1,6 +1,7 @@
 ---
 title: "The economics of loyalty"
 date: 2027-01-25
+updated: 2027-01-25
 category: "Retention"
 category_slug: retention
 day: 146

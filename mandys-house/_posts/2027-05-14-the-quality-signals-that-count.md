@@ -1,6 +1,7 @@
 ---
 title: "The quality signals that count"
 date: 2027-05-14
+updated: 2027-05-14
 category: "StripScore"
 category_slug: stripscore
 day: 255

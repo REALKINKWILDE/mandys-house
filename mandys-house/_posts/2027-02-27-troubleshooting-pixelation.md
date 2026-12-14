@@ -1,6 +1,7 @@
 ---
 title: "Troubleshooting pixelation"
 date: 2027-02-27
+updated: 2027-02-27
 category: "Tech"
 category_slug: tech
 day: 179

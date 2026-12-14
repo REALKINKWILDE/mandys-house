@@ -1,6 +1,7 @@
 ---
 title: "Taxes for cam models: the basics"
 date: 2027-03-19
+updated: 2027-03-19
 category: "Safety"
 category_slug: safety
 day: 199

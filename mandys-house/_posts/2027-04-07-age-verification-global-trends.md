@@ -1,6 +1,7 @@
 ---
 title: "Age verification: global trends"
 date: 2027-04-07
+updated: 2027-04-07
 category: "Industry"
 category_slug: industry
 day: 218

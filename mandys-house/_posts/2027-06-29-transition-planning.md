@@ -1,6 +1,7 @@
 ---
 title: "Transition planning"
 date: 2027-06-29
+updated: 2027-06-29
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 301

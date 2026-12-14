@@ -1,6 +1,7 @@
 ---
 title: "The 7 profile fields that move StripScore most"
 date: 2026-09-02
+updated: 2026-09-02
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 1

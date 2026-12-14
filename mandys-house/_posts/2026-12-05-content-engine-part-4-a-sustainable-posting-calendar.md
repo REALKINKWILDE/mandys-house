@@ -1,6 +1,7 @@
 ---
 title: "Content Engine 4: a calendar that lasts"
 date: 2026-12-05
+updated: 2026-12-05
 category: "Content"
 category_slug: content
 day: 95

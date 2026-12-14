@@ -1,6 +1,7 @@
 ---
 title: "SEO & Marketing 8: calendars that last"
 date: 2026-10-10
+updated: 2026-10-10
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 39

@@ -1,6 +1,7 @@
 ---
 title: "Physical health at a desk"
 date: 2027-06-14
+updated: 2027-06-14
 category: "Wellbeing"
 category_slug: wellbeing
 day: 286

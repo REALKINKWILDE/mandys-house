@@ -1,6 +1,7 @@
 ---
 title: "The 14-day launch experiment"
 date: 2027-05-25
+updated: 2027-05-25
 category: "StripScore"
 category_slug: stripscore
 day: 266

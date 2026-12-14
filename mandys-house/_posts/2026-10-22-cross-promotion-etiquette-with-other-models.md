@@ -1,6 +1,7 @@
 ---
 title: "Cross-promotion etiquette with other models"
 date: 2026-10-22
+updated: 2026-10-22
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 51

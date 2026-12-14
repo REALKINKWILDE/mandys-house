@@ -1,6 +1,7 @@
 ---
 title: "Seasonal pricing experiments"
 date: 2026-11-26
+updated: 2026-11-26
 category: "Monetisation"
 category_slug: monetisation
 day: 86

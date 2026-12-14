@@ -1,6 +1,7 @@
 ---
 title: "When a regular leaves: healthy detachment"
 date: 2027-01-18
+updated: 2027-01-18
 category: "Retention"
 category_slug: retention
 day: 139

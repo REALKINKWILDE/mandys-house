@@ -1,6 +1,7 @@
 ---
 title: "X/Twitter threads that convert"
 date: 2026-10-26
+updated: 2026-10-26
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 55

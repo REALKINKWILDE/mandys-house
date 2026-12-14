@@ -1,6 +1,7 @@
 ---
 title: "How platforms compete for models"
 date: 2027-04-17
+updated: 2027-04-17
 category: "Industry"
 category_slug: industry
 day: 228

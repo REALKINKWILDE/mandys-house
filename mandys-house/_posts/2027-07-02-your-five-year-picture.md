@@ -1,6 +1,7 @@
 ---
 title: "Your five-year picture"
 date: 2027-07-02
+updated: 2027-07-02
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 304

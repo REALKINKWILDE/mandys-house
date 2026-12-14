@@ -1,6 +1,7 @@
 ---
 title: "SEO & Marketing 10: collaborations"
 date: 2026-10-12
+updated: 2026-10-12
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 41

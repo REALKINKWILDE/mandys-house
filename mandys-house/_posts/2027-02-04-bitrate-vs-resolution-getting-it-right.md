@@ -1,6 +1,7 @@
 ---
 title: "Bitrate vs resolution: getting it right"
 date: 2027-02-04
+updated: 2027-02-04
 category: "Tech"
 category_slug: tech
 day: 156

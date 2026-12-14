@@ -1,6 +1,7 @@
 ---
 title: "Testing a new rig before going live"
 date: 2027-02-19
+updated: 2027-02-19
 category: "Tech"
 category_slug: tech
 day: 171

@@ -1,6 +1,7 @@
 ---
 title: "Age verification: why it's non-negotiable"
 date: 2027-03-12
+updated: 2027-03-12
 category: "Safety"
 category_slug: safety
 day: 192

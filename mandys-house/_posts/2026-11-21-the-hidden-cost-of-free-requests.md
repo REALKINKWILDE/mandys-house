@@ -1,6 +1,7 @@
 ---
 title: "The hidden cost of free requests"
 date: 2026-11-21
+updated: 2026-11-21
 category: "Monetisation"
 category_slug: monetisation
 day: 81

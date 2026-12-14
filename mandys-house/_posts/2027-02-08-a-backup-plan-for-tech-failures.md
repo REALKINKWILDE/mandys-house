@@ -1,6 +1,7 @@
 ---
 title: "A backup plan for tech failures"
 date: 2027-02-08
+updated: 2027-02-08
 category: "Tech"
 category_slug: tech
 day: 160

@@ -1,6 +1,7 @@
 ---
 title: "Content piracy and platform responses"
 date: 2027-04-19
+updated: 2027-04-19
 category: "Industry"
 category_slug: industry
 day: 230

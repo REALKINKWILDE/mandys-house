@@ -1,6 +1,7 @@
 ---
 title: "Referral income: worth it or not"
 date: 2026-11-15
+updated: 2026-11-15
 category: "Monetisation"
 category_slug: monetisation
 day: 75

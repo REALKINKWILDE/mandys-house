@@ -1,6 +1,7 @@
 ---
 title: "The economics of freemium camming"
 date: 2027-04-13
+updated: 2027-04-13
 category: "Industry"
 category_slug: industry
 day: 224

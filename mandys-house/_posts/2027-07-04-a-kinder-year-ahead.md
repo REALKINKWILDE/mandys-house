@@ -1,6 +1,7 @@
 ---
 title: "A kinder year ahead"
 date: 2027-07-04
+updated: 2027-07-04
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 306

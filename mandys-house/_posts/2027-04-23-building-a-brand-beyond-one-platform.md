@@ -1,6 +1,7 @@
 ---
 title: "Building a brand beyond one platform"
 date: 2027-04-23
+updated: 2027-04-23
 category: "Industry"
 category_slug: industry
 day: 234

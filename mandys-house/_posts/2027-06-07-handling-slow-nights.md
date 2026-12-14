@@ -1,6 +1,7 @@
 ---
 title: "Handling slow nights"
 date: 2027-06-07
+updated: 2027-06-07
 category: "Wellbeing"
 category_slug: wellbeing
 day: 279

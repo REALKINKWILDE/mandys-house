@@ -1,6 +1,7 @@
 ---
 title: "Agency contracts: what to check"
 date: 2027-07-17
+updated: 2027-07-17
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 319

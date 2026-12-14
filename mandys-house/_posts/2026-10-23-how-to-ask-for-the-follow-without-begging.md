@@ -1,6 +1,7 @@
 ---
 title: "How to ask for the follow without begging"
 date: 2026-10-23
+updated: 2026-10-23
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 52

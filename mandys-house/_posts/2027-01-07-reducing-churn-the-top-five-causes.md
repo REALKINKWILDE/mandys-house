@@ -1,6 +1,7 @@
 ---
 title: "Reducing churn: the top five causes"
 date: 2027-01-07
+updated: 2027-01-07
 category: "Retention"
 category_slug: retention
 day: 128

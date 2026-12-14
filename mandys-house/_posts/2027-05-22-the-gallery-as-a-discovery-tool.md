@@ -1,6 +1,7 @@
 ---
 title: "The gallery as a discovery tool"
 date: 2027-05-22
+updated: 2027-05-22
 category: "StripScore"
 category_slug: stripscore
 day: 263

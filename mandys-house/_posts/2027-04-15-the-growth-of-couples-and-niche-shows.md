@@ -1,6 +1,7 @@
 ---
 title: "The growth of couples and niche shows"
 date: 2027-04-15
+updated: 2027-04-15
 category: "Industry"
 category_slug: industry
 day: 226

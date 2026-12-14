@@ -1,6 +1,7 @@
 ---
 title: "A 10-point pre-stream tech checklist"
 date: 2027-02-26
+updated: 2027-02-26
 category: "Tech"
 category_slug: tech
 day: 178

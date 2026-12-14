@@ -1,6 +1,7 @@
 ---
 title: "The comparison trap"
 date: 2027-06-06
+updated: 2027-06-06
 category: "Wellbeing"
 category_slug: wellbeing
 day: 278

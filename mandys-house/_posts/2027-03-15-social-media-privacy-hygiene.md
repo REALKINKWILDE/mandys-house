@@ -1,6 +1,7 @@
 ---
 title: "Social media privacy hygiene"
 date: 2027-03-15
+updated: 2027-03-15
 category: "Safety"
 category_slug: safety
 day: 195

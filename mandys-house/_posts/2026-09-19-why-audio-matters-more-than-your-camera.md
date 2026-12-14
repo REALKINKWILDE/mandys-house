@@ -1,6 +1,7 @@
 ---
 title: "Why audio matters more than your camera"
 date: 2026-09-19
+updated: 2026-09-19
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 18

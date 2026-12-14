@@ -1,6 +1,7 @@
 ---
 title: "Month 4 roundup: Content & Social"
 date: 2027-01-01
+updated: 2027-01-01
 category: Roundup
 category_slug: roundups
 month: 4

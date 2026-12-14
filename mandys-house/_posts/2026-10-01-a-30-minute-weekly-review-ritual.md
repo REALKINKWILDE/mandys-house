@@ -1,6 +1,7 @@
 ---
 title: "A 30-minute weekly review ritual"
 date: 2026-10-01
+updated: 2026-10-01
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 30

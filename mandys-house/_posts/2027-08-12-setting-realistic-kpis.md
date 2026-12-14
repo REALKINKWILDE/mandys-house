@@ -1,6 +1,7 @@
 ---
 title: "Setting realistic KPIs"
 date: 2027-08-12
+updated: 2027-08-12
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 345

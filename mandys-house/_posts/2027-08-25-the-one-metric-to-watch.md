@@ -1,6 +1,7 @@
 ---
 title: "The one metric to watch"
 date: 2027-08-25
+updated: 2027-08-25
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 358

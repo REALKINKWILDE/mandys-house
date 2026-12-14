@@ -1,6 +1,7 @@
 ---
 title: "Offline tips and Epic goals"
 date: 2026-11-14
+updated: 2026-11-14
 category: "Monetisation"
 category_slug: monetisation
 day: 74

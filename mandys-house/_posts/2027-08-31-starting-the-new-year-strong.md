@@ -1,6 +1,7 @@
 ---
 title: "Starting the new year strong"
 date: 2027-08-31
+updated: 2027-08-31
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 364

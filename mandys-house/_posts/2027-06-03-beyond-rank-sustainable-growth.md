@@ -1,6 +1,7 @@
 ---
 title: "Beyond rank: sustainable growth"
 date: 2027-06-03
+updated: 2027-06-03
 category: "StripScore"
 category_slug: stripscore
 day: 275

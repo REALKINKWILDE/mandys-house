@@ -1,6 +1,7 @@
 ---
 title: "Pricing Psychology 5: Fan Club tiers"
 date: 2026-11-05
+updated: 2026-11-05
 category: "Monetisation"
 category_slug: monetisation
 day: 65

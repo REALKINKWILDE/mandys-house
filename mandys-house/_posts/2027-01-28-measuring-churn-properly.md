@@ -1,6 +1,7 @@
 ---
 title: "Measuring churn properly"
 date: 2027-01-28
+updated: 2027-01-28
 category: "Retention"
 category_slug: retention
 day: 149

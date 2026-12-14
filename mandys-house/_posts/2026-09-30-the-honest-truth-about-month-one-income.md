@@ -1,6 +1,7 @@
 ---
 title: "The honest truth about month-one income"
 date: 2026-09-30
+updated: 2026-09-30
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 29

@@ -1,6 +1,7 @@
 ---
 title: "Content fatigue: when to post less"
 date: 2026-12-22
+updated: 2026-12-22
 category: "Content"
 category_slug: content
 day: 112

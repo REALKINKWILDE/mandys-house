@@ -1,6 +1,7 @@
 ---
 title: "Why returning viewers beat new ones"
 date: 2027-01-03
+updated: 2027-01-03
 category: "Retention"
 category_slug: retention
 day: 124

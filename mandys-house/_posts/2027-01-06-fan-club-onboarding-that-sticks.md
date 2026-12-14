@@ -1,6 +1,7 @@
 ---
 title: "Fan Club onboarding that sticks"
 date: 2027-01-06
+updated: 2027-01-06
 category: "Retention"
 category_slug: retention
 day: 127

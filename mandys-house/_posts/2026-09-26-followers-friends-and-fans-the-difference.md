@@ -1,6 +1,7 @@
 ---
 title: "Followers, friends and fans: the difference"
 date: 2026-09-26
+updated: 2026-09-26
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 25

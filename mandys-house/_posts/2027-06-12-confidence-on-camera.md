@@ -1,6 +1,7 @@
 ---
 title: "Confidence on camera"
 date: 2027-06-12
+updated: 2027-06-12
 category: "Wellbeing"
 category_slug: wellbeing
 day: 284

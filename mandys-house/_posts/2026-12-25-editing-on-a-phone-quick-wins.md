@@ -1,6 +1,7 @@
 ---
 title: "Editing on a phone: quick wins"
 date: 2026-12-25
+updated: 2026-12-25
 category: "Content"
 category_slug: content
 day: 115

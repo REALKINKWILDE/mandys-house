@@ -1,6 +1,7 @@
 ---
 title: "SEO & Marketing 12: a 90-day plan"
 date: 2026-10-14
+updated: 2026-10-14
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 43

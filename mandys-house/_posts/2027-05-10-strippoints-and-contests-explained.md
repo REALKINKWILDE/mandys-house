@@ -1,6 +1,7 @@
 ---
 title: "StripPoints and contests explained"
 date: 2027-05-10
+updated: 2027-05-10
 category: "StripScore"
 category_slug: stripscore
 day: 251

@@ -1,6 +1,7 @@
 ---
 title: "Re-engagement campaigns that aren't needy"
 date: 2027-01-27
+updated: 2027-01-27
 category: "Retention"
 category_slug: retention
 day: 148

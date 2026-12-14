@@ -1,6 +1,7 @@
 ---
 title: "Updating software without breaking things"
 date: 2027-02-25
+updated: 2027-02-25
 category: "Tech"
 category_slug: tech
 day: 177

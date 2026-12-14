@@ -1,6 +1,7 @@
 ---
 title: "OBS scenes every model should build"
 date: 2027-02-03
+updated: 2027-02-03
 category: "Tech"
 category_slug: tech
 day: 155

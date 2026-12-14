@@ -1,6 +1,7 @@
 ---
 title: "The cost of a data breach"
 date: 2027-03-30
+updated: 2027-03-30
 category: "Safety"
 category_slug: safety
 day: 210

@@ -1,6 +1,7 @@
 ---
 title: "Your first collaboration: how to prepare"
 date: 2026-09-29
+updated: 2026-09-29
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 28

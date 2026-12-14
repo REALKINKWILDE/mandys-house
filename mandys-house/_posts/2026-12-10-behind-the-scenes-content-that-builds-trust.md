@@ -1,6 +1,7 @@
 ---
 title: "Behind-the-scenes content that builds trust"
 date: 2026-12-10
+updated: 2026-12-10
 category: "Content"
 category_slug: content
 day: 100

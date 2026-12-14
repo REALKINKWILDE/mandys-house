@@ -1,6 +1,7 @@
 ---
 title: "StripScore Part 4: consistency and decay"
 date: 2027-05-08
+updated: 2027-05-08
 category: "StripScore"
 category_slug: stripscore
 day: 249

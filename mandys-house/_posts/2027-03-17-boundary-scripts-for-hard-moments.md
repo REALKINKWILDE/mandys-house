@@ -1,6 +1,7 @@
 ---
 title: "Boundary scripts for hard moments"
 date: 2027-03-17
+updated: 2027-03-17
 category: "Safety"
 category_slug: safety
 day: 197

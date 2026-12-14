@@ -1,6 +1,7 @@
 ---
 title: "When to say no: scripts for awkward requests"
 date: 2026-09-14
+updated: 2026-09-14
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 13

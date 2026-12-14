@@ -1,6 +1,7 @@
 ---
 title: "When to hire an editor"
 date: 2026-12-30
+updated: 2026-12-30
 category: "Content"
 category_slug: content
 day: 120

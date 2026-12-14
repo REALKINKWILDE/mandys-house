@@ -1,6 +1,7 @@
 ---
 title: "AI companions vs live camming"
 date: 2027-04-08
+updated: 2027-04-08
 category: "Industry"
 category_slug: industry
 day: 219

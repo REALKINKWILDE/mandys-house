@@ -1,6 +1,7 @@
 ---
 title: "Discounts that don't devalue you"
 date: 2026-11-17
+updated: 2026-11-17
 category: "Monetisation"
 category_slug: monetisation
 day: 77

@@ -1,6 +1,7 @@
 ---
 title: "The one-page business plan"
 date: 2027-07-07
+updated: 2027-07-07
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 309

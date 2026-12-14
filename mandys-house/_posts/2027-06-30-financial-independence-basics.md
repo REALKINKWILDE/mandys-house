@@ -1,6 +1,7 @@
 ---
 title: "Financial independence basics"
 date: 2027-06-30
+updated: 2027-06-30
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 302

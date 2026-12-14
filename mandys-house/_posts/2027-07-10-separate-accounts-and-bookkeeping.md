@@ -1,6 +1,7 @@
 ---
 title: "Separate accounts and bookkeeping"
 date: 2027-07-10
+updated: 2027-07-10
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 312

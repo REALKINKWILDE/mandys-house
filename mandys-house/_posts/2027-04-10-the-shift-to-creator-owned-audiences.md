@@ -1,6 +1,7 @@
 ---
 title: "The shift to creator-owned audiences"
 date: 2027-04-10
+updated: 2027-04-10
 category: "Industry"
 category_slug: industry
 day: 221

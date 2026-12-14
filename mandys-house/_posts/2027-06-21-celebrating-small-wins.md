@@ -1,6 +1,7 @@
 ---
 title: "Celebrating small wins"
 date: 2027-06-21
+updated: 2027-06-21
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 293

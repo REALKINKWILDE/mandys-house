@@ -1,6 +1,7 @@
 ---
 title: "Your revenue mix target for month three"
 date: 2026-11-30
+updated: 2026-11-30
 category: "Monetisation"
 category_slug: monetisation
 day: 90

@@ -1,6 +1,7 @@
 ---
 title: "The content audit: what to retire"
 date: 2026-12-27
+updated: 2026-12-27
 category: "Content"
 category_slug: content
 day: 117

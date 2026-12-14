@@ -1,6 +1,7 @@
 ---
 title: "StripScore vs StripPoints vs contests"
 date: 2026-09-11
+updated: 2026-09-11
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 10

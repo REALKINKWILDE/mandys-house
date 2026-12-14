@@ -1,6 +1,7 @@
 ---
 title: "The long tail: evergreen content"
 date: 2026-10-30
+updated: 2026-10-30
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 59

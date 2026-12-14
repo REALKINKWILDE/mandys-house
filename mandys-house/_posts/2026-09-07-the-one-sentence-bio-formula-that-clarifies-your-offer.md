@@ -1,6 +1,7 @@
 ---
 title: "The one-sentence bio formula"
 date: 2026-09-07
+updated: 2026-09-07
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 6

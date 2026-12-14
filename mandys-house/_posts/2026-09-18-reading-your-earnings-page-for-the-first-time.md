@@ -1,6 +1,7 @@
 ---
 title: "Reading your earnings page for the first time"
 date: 2026-09-18
+updated: 2026-09-18
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 17

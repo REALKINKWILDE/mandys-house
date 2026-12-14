@@ -1,6 +1,7 @@
 ---
 title: "Rank and revenue: the link"
 date: 2027-05-30
+updated: 2027-05-30
 category: "StripScore"
 category_slug: stripscore
 day: 271

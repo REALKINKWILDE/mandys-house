@@ -1,6 +1,7 @@
 ---
 title: "Colour grading on a budget"
 date: 2027-02-13
+updated: 2027-02-13
 category: "Tech"
 category_slug: tech
 day: 165

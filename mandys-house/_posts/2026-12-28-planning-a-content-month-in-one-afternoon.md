@@ -1,6 +1,7 @@
 ---
 title: "Planning a content month in one afternoon"
 date: 2026-12-28
+updated: 2026-12-28
 category: "Content"
 category_slug: content
 day: 118

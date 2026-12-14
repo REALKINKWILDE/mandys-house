@@ -1,6 +1,7 @@
 ---
 title: "The menu audit: cutting dead items"
 date: 2026-11-24
+updated: 2026-11-24
 category: "Monetisation"
 category_slug: monetisation
 day: 84

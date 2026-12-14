@@ -1,6 +1,7 @@
 ---
 title: "Power backup for outages"
 date: 2027-02-20
+updated: 2027-02-20
 category: "Tech"
 category_slug: tech
 day: 172

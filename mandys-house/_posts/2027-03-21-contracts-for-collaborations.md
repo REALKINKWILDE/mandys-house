@@ -1,6 +1,7 @@
 ---
 title: "Contracts for collaborations"
 date: 2027-03-21
+updated: 2027-03-21
 category: "Safety"
 category_slug: safety
 day: 201

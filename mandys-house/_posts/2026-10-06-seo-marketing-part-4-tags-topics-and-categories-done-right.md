@@ -1,6 +1,7 @@
 ---
 title: "SEO & Marketing 4: tags and categories"
 date: 2026-10-06
+updated: 2026-10-06
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 35

@@ -1,6 +1,7 @@
 ---
 title: "Building a whale-worthy VIP experience"
 date: 2026-11-19
+updated: 2026-11-19
 category: "Monetisation"
 category_slug: monetisation
 day: 79

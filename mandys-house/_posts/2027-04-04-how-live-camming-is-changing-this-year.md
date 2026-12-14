@@ -1,6 +1,7 @@
 ---
 title: "How live camming is changing this year"
 date: 2027-04-04
+updated: 2027-04-04
 category: "Industry"
 category_slug: industry
 day: 215

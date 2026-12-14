@@ -1,6 +1,7 @@
 ---
 title: "Frame rates: what to use"
 date: 2027-02-23
+updated: 2027-02-23
 category: "Tech"
 category_slug: tech
 day: 175

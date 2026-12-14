@@ -1,6 +1,7 @@
 ---
 title: "A 12-month content calendar"
 date: 2027-08-13
+updated: 2027-08-13
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 346

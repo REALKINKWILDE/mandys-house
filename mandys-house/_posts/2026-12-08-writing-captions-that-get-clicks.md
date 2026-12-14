@@ -1,6 +1,7 @@
 ---
 title: "Writing captions that get clicks"
 date: 2026-12-08
+updated: 2026-12-08
 category: "Content"
 category_slug: content
 day: 98

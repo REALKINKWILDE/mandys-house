@@ -1,6 +1,7 @@
 ---
 title: "Why consistency beats virality"
 date: 2026-12-18
+updated: 2026-12-18
 category: "Content"
 category_slug: content
 day: 108

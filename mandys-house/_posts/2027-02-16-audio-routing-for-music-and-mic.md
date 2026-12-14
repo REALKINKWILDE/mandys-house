@@ -1,6 +1,7 @@
 ---
 title: "Audio routing for music and mic"
 date: 2027-02-16
+updated: 2027-02-16
 category: "Tech"
 category_slug: tech
 day: 168

@@ -1,6 +1,7 @@
 ---
 title: "When to post vs when to go live"
 date: 2026-10-20
+updated: 2026-10-20
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 49

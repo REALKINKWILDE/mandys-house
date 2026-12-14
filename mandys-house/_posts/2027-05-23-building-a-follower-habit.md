@@ -1,6 +1,7 @@
 ---
 title: "Building a follower habit"
 date: 2027-05-23
+updated: 2027-05-23
 category: "StripScore"
 category_slug: stripscore
 day: 264

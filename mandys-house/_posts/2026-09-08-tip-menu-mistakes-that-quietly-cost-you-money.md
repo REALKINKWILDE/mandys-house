@@ -1,6 +1,7 @@
 ---
 title: "Tip menu mistakes that quietly cost you money"
 date: 2026-09-08
+updated: 2026-09-08
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 7

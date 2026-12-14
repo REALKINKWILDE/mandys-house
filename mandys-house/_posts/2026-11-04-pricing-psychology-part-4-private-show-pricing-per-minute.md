@@ -1,6 +1,7 @@
 ---
 title: "Pricing Psychology 4: private pricing"
 date: 2026-11-04
+updated: 2026-11-04
 category: "Monetisation"
 category_slug: monetisation
 day: 64

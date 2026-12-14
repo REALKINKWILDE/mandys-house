@@ -1,6 +1,7 @@
 ---
 title: "The ethics of chasing rank"
 date: 2027-05-29
+updated: 2027-05-29
 category: "StripScore"
 category_slug: stripscore
 day: 270

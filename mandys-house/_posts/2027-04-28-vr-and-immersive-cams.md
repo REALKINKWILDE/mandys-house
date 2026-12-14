@@ -1,6 +1,7 @@
 ---
 title: "VR and immersive cams"
 date: 2027-04-28
+updated: 2027-04-28
 category: "Industry"
 category_slug: industry
 day: 239

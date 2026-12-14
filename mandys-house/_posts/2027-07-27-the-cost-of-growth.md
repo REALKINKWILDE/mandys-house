@@ -1,6 +1,7 @@
 ---
 title: "The cost of growth"
 date: 2027-07-27
+updated: 2027-07-27
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 329

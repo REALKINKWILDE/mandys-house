@@ -1,6 +1,7 @@
 ---
 title: "Revenue mix targets"
 date: 2027-07-08
+updated: 2027-07-08
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 310

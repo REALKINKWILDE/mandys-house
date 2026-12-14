@@ -1,6 +1,7 @@
 ---
 title: "The exit survey (done gently)"
 date: 2027-01-29
+updated: 2027-01-29
 category: "Retention"
 category_slug: retention
 day: 150

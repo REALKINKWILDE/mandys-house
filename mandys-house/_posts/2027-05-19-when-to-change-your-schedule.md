@@ -1,6 +1,7 @@
 ---
 title: "When to change your schedule"
 date: 2027-05-19
+updated: 2027-05-19
 category: "StripScore"
 category_slug: stripscore
 day: 260

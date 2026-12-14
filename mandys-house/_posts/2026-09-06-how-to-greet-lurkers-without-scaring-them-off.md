@@ -1,6 +1,7 @@
 ---
 title: "How to greet lurkers without scaring them off"
 date: 2026-09-06
+updated: 2026-09-06
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 5

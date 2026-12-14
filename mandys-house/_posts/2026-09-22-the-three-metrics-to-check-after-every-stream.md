@@ -1,6 +1,7 @@
 ---
 title: "The three metrics to check after every stream"
 date: 2026-09-22
+updated: 2026-09-22
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 21

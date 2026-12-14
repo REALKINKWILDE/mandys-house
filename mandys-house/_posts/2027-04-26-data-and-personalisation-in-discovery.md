@@ -1,6 +1,7 @@
 ---
 title: "Data and personalisation in discovery"
 date: 2027-04-26
+updated: 2027-04-26
 category: "Industry"
 category_slug: industry
 day: 237

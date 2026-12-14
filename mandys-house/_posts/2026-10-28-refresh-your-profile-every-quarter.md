@@ -1,6 +1,7 @@
 ---
 title: "Refresh your profile every quarter"
 date: 2026-10-28
+updated: 2026-10-28
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 57

@@ -1,6 +1,7 @@
 ---
 title: "A personal safety checklist"
 date: 2027-04-02
+updated: 2027-04-02
 category: "Safety"
 category_slug: safety
 day: 213

@@ -1,6 +1,7 @@
 ---
 title: "Discovery through show topics"
 date: 2027-05-20
+updated: 2027-05-20
 category: "StripScore"
 category_slug: stripscore
 day: 261

@@ -1,6 +1,7 @@
 ---
 title: "Paid albums: pricing and packaging"
 date: 2026-11-11
+updated: 2026-11-11
 category: "Monetisation"
 category_slug: monetisation
 day: 71

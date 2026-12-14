@@ -1,6 +1,7 @@
 ---
 title: "SEO & Marketing 7: one shoot, ten posts"
 date: 2026-10-09
+updated: 2026-10-09
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 38

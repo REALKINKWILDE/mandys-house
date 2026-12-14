@@ -1,6 +1,7 @@
 ---
 title: "Pricing Psychology 2: bundles and decoys"
 date: 2026-11-02
+updated: 2026-11-02
 category: "Monetisation"
 category_slug: monetisation
 day: 62

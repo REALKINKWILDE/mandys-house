@@ -1,6 +1,7 @@
 ---
 title: "The creator-economy playbook applied to cams"
 date: 2027-04-18
+updated: 2027-04-18
 category: "Industry"
 category_slug: industry
 day: 229

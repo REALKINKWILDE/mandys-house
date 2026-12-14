@@ -1,6 +1,7 @@
 ---
 title: "SEO & Marketing 9: measuring what works"
 date: 2026-10-11
+updated: 2026-10-11
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 40

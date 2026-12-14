@@ -1,6 +1,7 @@
 ---
 title: "What new regulations could mean"
 date: 2027-04-27
+updated: 2027-04-27
 category: "Industry"
 category_slug: industry
 day: 238

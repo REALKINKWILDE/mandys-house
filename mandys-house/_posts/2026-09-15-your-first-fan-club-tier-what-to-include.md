@@ -1,6 +1,7 @@
 ---
 title: "Your first Fan Club tier: what to include"
 date: 2026-09-15
+updated: 2026-09-15
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 14

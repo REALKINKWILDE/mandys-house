@@ -1,6 +1,7 @@
 ---
 title: "Privacy regulation and cam platforms"
 date: 2027-04-14
+updated: 2027-04-14
 category: "Industry"
 category_slug: industry
 day: 225

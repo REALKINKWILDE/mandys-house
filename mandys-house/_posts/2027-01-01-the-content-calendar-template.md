@@ -1,6 +1,7 @@
 ---
 title: "The content calendar template"
 date: 2027-01-01
+updated: 2027-01-01
 category: "Content"
 category_slug: content
 day: 122

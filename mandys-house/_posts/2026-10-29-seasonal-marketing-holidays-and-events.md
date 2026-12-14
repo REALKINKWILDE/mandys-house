@@ -1,6 +1,7 @@
 ---
 title: "Seasonal marketing: holidays and events"
 date: 2026-10-29
+updated: 2026-10-29
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 58

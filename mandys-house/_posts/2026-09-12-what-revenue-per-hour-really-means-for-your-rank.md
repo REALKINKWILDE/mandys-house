@@ -1,6 +1,7 @@
 ---
 title: "What revenue per hour really means for your rank"
 date: 2026-09-12
+updated: 2026-09-12
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 11

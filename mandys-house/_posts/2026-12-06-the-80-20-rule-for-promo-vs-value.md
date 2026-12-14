@@ -1,6 +1,7 @@
 ---
 title: "The 80/20 rule for promo vs value"
 date: 2026-12-06
+updated: 2026-12-06
 category: "Content"
 category_slug: content
 day: 96

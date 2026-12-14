@@ -1,6 +1,7 @@
 ---
 title: "StripScore Part 3: profile completeness points"
 date: 2027-05-07
+updated: 2027-05-07
 category: "StripScore"
 category_slug: stripscore
 day: 248

@@ -1,6 +1,7 @@
 ---
 title: "Multi-camera setups for shows"
 date: 2027-02-14
+updated: 2027-02-14
 category: "Tech"
 category_slug: tech
 day: 166

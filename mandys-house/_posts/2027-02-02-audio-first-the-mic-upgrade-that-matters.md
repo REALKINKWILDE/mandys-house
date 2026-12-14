@@ -1,6 +1,7 @@
 ---
 title: "Audio first: the mic upgrade that matters"
 date: 2027-02-02
+updated: 2027-02-02
 category: "Tech"
 category_slug: tech
 day: 154

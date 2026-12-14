@@ -1,6 +1,7 @@
 ---
 title: "Delegation goals"
 date: 2027-08-26
+updated: 2027-08-26
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 359

@@ -1,6 +1,7 @@
 ---
 title: "Refreshing your brand"
 date: 2027-08-08
+updated: 2027-08-08
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 341

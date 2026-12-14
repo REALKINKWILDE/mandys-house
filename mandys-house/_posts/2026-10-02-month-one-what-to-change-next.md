@@ -1,6 +1,7 @@
 ---
 title: "Month one: what to change next"
 date: 2026-10-02
+updated: 2026-10-02
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 31

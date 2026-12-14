@@ -1,6 +1,7 @@
 ---
 title: "Building an email list within the rules"
 date: 2026-10-19
+updated: 2026-10-19
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 48

@@ -1,6 +1,7 @@
 ---
 title: "Why short-form video still matters"
 date: 2027-04-11
+updated: 2027-04-11
 category: "Industry"
 category_slug: industry
 day: 222

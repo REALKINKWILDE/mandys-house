@@ -1,6 +1,7 @@
 ---
 title: "Boundaries with yourself"
 date: 2027-06-05
+updated: 2027-06-05
 category: "Wellbeing"
 category_slug: wellbeing
 day: 277

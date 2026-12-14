@@ -1,6 +1,7 @@
 ---
 title: "Your positioning in the market"
 date: 2027-05-04
+updated: 2027-05-04
 category: "Industry"
 category_slug: industry
 day: 245

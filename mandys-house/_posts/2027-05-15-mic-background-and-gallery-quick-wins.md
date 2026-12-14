@@ -1,6 +1,7 @@
 ---
 title: "Mic, background and gallery: quick wins"
 date: 2027-05-15
+updated: 2027-05-15
 category: "StripScore"
 category_slug: stripscore
 day: 256

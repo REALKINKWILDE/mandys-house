@@ -1,6 +1,7 @@
 ---
 title: "The teaser length that works"
 date: 2026-12-13
+updated: 2026-12-13
 category: "Content"
 category_slug: content
 day: 103

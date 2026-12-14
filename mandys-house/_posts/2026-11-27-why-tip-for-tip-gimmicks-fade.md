@@ -1,6 +1,7 @@
 ---
 title: "Why 'tip for tip' gimmicks fade"
 date: 2026-11-27
+updated: 2026-11-27
 category: "Monetisation"
 category_slug: monetisation
 day: 87

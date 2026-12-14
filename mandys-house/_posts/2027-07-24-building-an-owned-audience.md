@@ -1,6 +1,7 @@
 ---
 title: "Building an owned audience"
 date: 2027-07-24
+updated: 2027-07-24
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 326

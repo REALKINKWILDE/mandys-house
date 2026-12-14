@@ -1,6 +1,7 @@
 ---
 title: "Retention review: your numbers"
 date: 2027-01-30
+updated: 2027-01-30
 category: "Retention"
 category_slug: retention
 day: 151

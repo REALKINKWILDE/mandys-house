@@ -1,6 +1,7 @@
 ---
 title: "SEO & Marketing 5: a link-in-bio that clicks"
 date: 2026-10-07
+updated: 2026-10-07
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 36

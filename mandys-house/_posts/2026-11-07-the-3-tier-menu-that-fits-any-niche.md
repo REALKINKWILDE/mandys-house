@@ -1,6 +1,7 @@
 ---
 title: "The 3-tier menu that fits any niche"
 date: 2026-11-07
+updated: 2026-11-07
 category: "Monetisation"
 category_slug: monetisation
 day: 67

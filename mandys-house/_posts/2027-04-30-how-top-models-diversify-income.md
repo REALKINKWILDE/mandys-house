@@ -1,6 +1,7 @@
 ---
 title: "How top models diversify income"
 date: 2027-04-30
+updated: 2027-04-30
 category: "Industry"
 category_slug: industry
 day: 241

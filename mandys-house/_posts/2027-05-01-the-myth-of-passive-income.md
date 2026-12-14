@@ -1,6 +1,7 @@
 ---
 title: "The myth of passive income"
 date: 2027-05-01
+updated: 2027-05-01
 category: "Industry"
 category_slug: industry
 day: 242

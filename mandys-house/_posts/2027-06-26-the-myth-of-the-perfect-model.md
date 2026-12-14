@@ -1,6 +1,7 @@
 ---
 title: "The myth of the perfect model"
 date: 2027-06-26
+updated: 2027-06-26
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 298

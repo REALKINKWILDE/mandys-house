@@ -1,6 +1,7 @@
 ---
 title: "Letters to your future self"
 date: 2027-08-29
+updated: 2027-08-29
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 362

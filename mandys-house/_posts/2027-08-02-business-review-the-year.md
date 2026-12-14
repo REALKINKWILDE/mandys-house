@@ -1,6 +1,7 @@
 ---
 title: "Business review: the year"
 date: 2027-08-02
+updated: 2027-08-02
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 335

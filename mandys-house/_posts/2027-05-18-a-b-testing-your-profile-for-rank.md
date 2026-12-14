@@ -1,6 +1,7 @@
 ---
 title: "A/B testing your profile for rank"
 date: 2027-05-18
+updated: 2027-05-18
 category: "StripScore"
 category_slug: stripscore
 day: 259

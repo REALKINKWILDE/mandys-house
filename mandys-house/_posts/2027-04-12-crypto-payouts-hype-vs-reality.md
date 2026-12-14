@@ -1,6 +1,7 @@
 ---
 title: "Crypto payouts: hype vs reality"
 date: 2027-04-12
+updated: 2027-04-12
 category: "Industry"
 category_slug: industry
 day: 223

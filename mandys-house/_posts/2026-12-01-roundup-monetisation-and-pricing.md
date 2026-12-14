@@ -1,6 +1,7 @@
 ---
 title: "Month 3 roundup: Monetisation & Pricing"
 date: 2026-12-01
+updated: 2026-12-01
 category: Roundup
 category_slug: roundups
 month: 3

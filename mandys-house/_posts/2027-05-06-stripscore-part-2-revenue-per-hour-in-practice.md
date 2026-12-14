@@ -1,6 +1,7 @@
 ---
 title: "StripScore Part 2: revenue per hour in practice"
 date: 2027-05-06
+updated: 2027-05-06
 category: "StripScore"
 category_slug: stripscore
 day: 247

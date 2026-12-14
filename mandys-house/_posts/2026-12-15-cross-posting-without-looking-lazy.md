@@ -1,6 +1,7 @@
 ---
 title: "Cross-posting without looking lazy"
 date: 2026-12-15
+updated: 2026-12-15
 category: "Content"
 category_slug: content
 day: 105

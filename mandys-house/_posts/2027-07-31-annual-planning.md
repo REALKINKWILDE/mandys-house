@@ -1,6 +1,7 @@
 ---
 title: "Annual planning"
 date: 2027-07-31
+updated: 2027-07-31
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 333

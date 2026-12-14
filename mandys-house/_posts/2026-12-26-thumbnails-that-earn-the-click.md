@@ -1,6 +1,7 @@
 ---
 title: "Thumbnails that earn the click"
 date: 2026-12-26
+updated: 2026-12-26
 category: "Content"
 category_slug: content
 day: 116

@@ -1,6 +1,7 @@
 ---
 title: "Ranking myths debunked"
 date: 2027-05-13
+updated: 2027-05-13
 category: "StripScore"
 category_slug: stripscore
 day: 254

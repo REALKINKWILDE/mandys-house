@@ -1,6 +1,7 @@
 ---
 title: "The economics of a 1,000-token goal"
 date: 2026-11-10
+updated: 2026-11-10
 category: "Monetisation"
 category_slug: monetisation
 day: 70

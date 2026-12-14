@@ -1,6 +1,7 @@
 ---
 title: "The year in camming: lessons"
 date: 2027-08-04
+updated: 2027-08-04
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 337

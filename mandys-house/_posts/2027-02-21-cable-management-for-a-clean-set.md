@@ -1,6 +1,7 @@
 ---
 title: "Cable management for a clean set"
 date: 2027-02-21
+updated: 2027-02-21
 category: "Tech"
 category_slug: tech
 day: 173

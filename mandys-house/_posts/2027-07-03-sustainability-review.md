@@ -1,6 +1,7 @@
 ---
 title: "Sustainability review"
 date: 2027-07-03
+updated: 2027-07-03
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 305

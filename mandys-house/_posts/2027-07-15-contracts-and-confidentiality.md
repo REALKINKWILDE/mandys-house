@@ -1,6 +1,7 @@
 ---
 title: "Contracts and confidentiality"
 date: 2027-07-15
+updated: 2027-07-15
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 317

@@ -1,6 +1,7 @@
 ---
 title: "Rank review: your numbers"
 date: 2027-06-02
+updated: 2027-06-02
 category: "StripScore"
 category_slug: stripscore
 day: 274

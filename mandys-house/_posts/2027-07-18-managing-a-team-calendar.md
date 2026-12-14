@@ -1,6 +1,7 @@
 ---
 title: "Managing a team calendar"
 date: 2027-07-18
+updated: 2027-07-18
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 320

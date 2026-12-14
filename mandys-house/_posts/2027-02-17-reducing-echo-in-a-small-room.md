@@ -1,6 +1,7 @@
 ---
 title: "Reducing echo in a small room"
 date: 2027-02-17
+updated: 2027-02-17
 category: "Tech"
 category_slug: tech
 day: 169

@@ -1,6 +1,7 @@
 ---
 title: "Community norms that protect you"
 date: 2027-01-09
+updated: 2027-01-09
 category: "Retention"
 category_slug: retention
 day: 130

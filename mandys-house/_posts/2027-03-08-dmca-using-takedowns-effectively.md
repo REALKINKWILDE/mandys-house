@@ -1,6 +1,7 @@
 ---
 title: "DMCA: using takedowns effectively"
 date: 2027-03-08
+updated: 2027-03-08
 category: "Safety"
 category_slug: safety
 day: 188

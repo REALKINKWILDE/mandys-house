@@ -1,6 +1,7 @@
 ---
 title: "Month 9 roundup: StripScore & Discovery Deep Dive"
 date: 2027-06-03
+updated: 2027-06-03
 category: Roundup
 category_slug: roundups
 month: 9

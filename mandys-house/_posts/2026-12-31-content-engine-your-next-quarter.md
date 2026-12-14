@@ -1,6 +1,7 @@
 ---
 title: "Content Engine: your next quarter"
 date: 2026-12-31
+updated: 2026-12-31
 category: "Content"
 category_slug: content
 day: 121

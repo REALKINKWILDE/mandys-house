@@ -1,6 +1,7 @@
 ---
 title: "How to use the New Model window properly"
 date: 2026-09-17
+updated: 2026-09-17
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 16

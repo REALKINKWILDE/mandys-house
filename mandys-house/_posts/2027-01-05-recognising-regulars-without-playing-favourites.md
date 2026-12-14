@@ -1,6 +1,7 @@
 ---
 title: "Recognising regulars without playing favourites"
 date: 2027-01-05
+updated: 2027-01-05
 category: "Retention"
 category_slug: retention
 day: 126

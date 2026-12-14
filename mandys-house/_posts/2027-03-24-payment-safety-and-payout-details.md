@@ -1,6 +1,7 @@
 ---
 title: "Payment safety and payout details"
 date: 2027-03-24
+updated: 2027-03-24
 category: "Safety"
 category_slug: safety
 day: 204

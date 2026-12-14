@@ -1,6 +1,7 @@
 ---
 title: "SEO & Marketing 3: a bio that converts"
 date: 2026-10-05
+updated: 2026-10-05
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 34

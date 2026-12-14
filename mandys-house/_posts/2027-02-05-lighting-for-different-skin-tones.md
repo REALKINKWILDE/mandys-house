@@ -1,6 +1,7 @@
 ---
 title: "Lighting for different skin tones"
 date: 2027-02-05
+updated: 2027-02-05
 category: "Tech"
 category_slug: tech
 day: 157

@@ -1,6 +1,7 @@
 ---
 title: "A beginner's guide to private shows"
 date: 2026-09-13
+updated: 2026-09-13
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 12

@@ -1,6 +1,7 @@
 ---
 title: "Trends review: what to watch next"
 date: 2027-05-03
+updated: 2027-05-03
 category: "Industry"
 category_slug: industry
 day: 244

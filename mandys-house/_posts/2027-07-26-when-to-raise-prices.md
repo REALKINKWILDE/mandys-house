@@ -1,6 +1,7 @@
 ---
 title: "When to raise prices"
 date: 2027-07-26
+updated: 2027-07-26
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 328

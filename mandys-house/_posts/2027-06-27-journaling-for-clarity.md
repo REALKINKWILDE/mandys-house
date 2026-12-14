@@ -1,6 +1,7 @@
 ---
 title: "Journaling for clarity"
 date: 2027-06-27
+updated: 2027-06-27
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 299

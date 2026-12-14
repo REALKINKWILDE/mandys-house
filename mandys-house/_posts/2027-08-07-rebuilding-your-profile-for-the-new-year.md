@@ -1,6 +1,7 @@
 ---
 title: "Rebuilding your profile for the new year"
 date: 2027-08-07
+updated: 2027-08-07
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 340

@@ -1,6 +1,7 @@
 ---
 title: "Budget vs premium gear: what matters"
 date: 2027-03-02
+updated: 2027-03-02
 category: "Tech"
 category_slug: tech
 day: 182

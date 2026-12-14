@@ -1,6 +1,7 @@
 ---
 title: "Seasonal content ideas"
 date: 2026-12-17
+updated: 2026-12-17
 category: "Content"
 category_slug: content
 day: 107

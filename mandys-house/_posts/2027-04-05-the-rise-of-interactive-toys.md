@@ -1,6 +1,7 @@
 ---
 title: "The rise of interactive toys"
 date: 2027-04-05
+updated: 2027-04-05
 category: "Industry"
 category_slug: industry
 day: 216

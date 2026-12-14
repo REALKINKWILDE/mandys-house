@@ -1,6 +1,7 @@
 ---
 title: "Bookkeeping from day one"
 date: 2027-03-20
+updated: 2027-03-20
 category: "Safety"
 category_slug: safety
 day: 200

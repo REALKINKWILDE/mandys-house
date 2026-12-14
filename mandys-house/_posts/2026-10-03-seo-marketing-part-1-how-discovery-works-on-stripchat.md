@@ -1,6 +1,7 @@
 ---
 title: "SEO & Marketing 1: how discovery works"
 date: 2026-10-03
+updated: 2026-10-03
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 32

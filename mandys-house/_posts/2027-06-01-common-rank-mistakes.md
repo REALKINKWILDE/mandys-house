@@ -1,6 +1,7 @@
 ---
 title: "Common rank mistakes"
 date: 2027-06-01
+updated: 2027-06-01
 category: "StripScore"
 category_slug: stripscore
 day: 273

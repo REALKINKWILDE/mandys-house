@@ -1,6 +1,7 @@
 ---
 title: "Building a content team"
 date: 2027-07-14
+updated: 2027-07-14
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 316

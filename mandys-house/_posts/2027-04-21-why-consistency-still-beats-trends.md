@@ -1,6 +1,7 @@
 ---
 title: "Why consistency still beats trends"
 date: 2027-04-21
+updated: 2027-04-21
 category: "Industry"
 category_slug: industry
 day: 232

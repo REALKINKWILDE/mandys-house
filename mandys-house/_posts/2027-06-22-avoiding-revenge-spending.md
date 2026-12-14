@@ -1,6 +1,7 @@
 ---
 title: "Avoiding revenge spending"
 date: 2027-06-22
+updated: 2027-06-22
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 294

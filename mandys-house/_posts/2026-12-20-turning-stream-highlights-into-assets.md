@@ -1,6 +1,7 @@
 ---
 title: "Turning stream highlights into assets"
 date: 2026-12-20
+updated: 2026-12-20
 category: "Content"
 category_slug: content
 day: 110

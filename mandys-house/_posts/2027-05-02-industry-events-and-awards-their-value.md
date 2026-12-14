@@ -1,6 +1,7 @@
 ---
 title: "Industry events and awards: their value"
 date: 2027-05-02
+updated: 2027-05-02
 category: "Industry"
 category_slug: industry
 day: 243
