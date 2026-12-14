@@ -1,6 +1,7 @@
 ---
 day: 264
 date: "2027-08-24"
+updated: "2027-08-24"
 category: "StripScore"
 title: "Building a follower habit"
 status: "published"

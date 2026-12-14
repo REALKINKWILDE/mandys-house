@@ -1,6 +1,7 @@
 ---
 day: 51
 date: "2027-01-23"
+updated: "2027-01-23"
 category: "SEO & Marketing"
 title: "Cross-promotion etiquette with other models"
 status: "published"

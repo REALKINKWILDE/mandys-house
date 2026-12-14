@@ -1,6 +1,7 @@
 ---
 day: 188
 date: "2027-06-09"
+updated: "2027-06-09"
 category: "Safety"
 title: "DMCA: using takedowns effectively"
 status: "published"

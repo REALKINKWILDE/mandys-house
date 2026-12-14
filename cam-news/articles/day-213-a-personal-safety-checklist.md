@@ -1,6 +1,7 @@
 ---
 day: 213
 date: "2027-07-04"
+updated: "2027-07-04"
 category: "Safety"
 status: "published"
 title: "A personal safety checklist"

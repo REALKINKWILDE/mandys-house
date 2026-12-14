@@ -1,6 +1,7 @@
 ---
 day: 86
 date: "2027-02-27"
+updated: "2027-02-27"
 category: "Monetisation"
 title: "Seasonal pricing experiments"
 status: "published"

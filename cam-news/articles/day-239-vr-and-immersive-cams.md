@@ -1,6 +1,7 @@
 ---
 day: 239
 date: "2027-07-30"
+updated: "2027-07-30"
 category: "Industry"
 title: "VR and immersive cams"
 status: "published"

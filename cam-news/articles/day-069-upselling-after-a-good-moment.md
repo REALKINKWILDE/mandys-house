@@ -1,6 +1,7 @@
 ---
 day: 69
 date: "2027-02-10"
+updated: "2027-02-10"
 category: "Monetisation"
 title: "Upselling after a good moment"
 status: "published"

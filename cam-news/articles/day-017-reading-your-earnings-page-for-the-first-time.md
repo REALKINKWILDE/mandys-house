@@ -1,6 +1,7 @@
 ---
 day: 17
 date: "2026-12-20"
+updated: "2026-12-20"
 category: "Tips & Tricks"
 title: "Reading your earnings page for the first time"
 status: "published"

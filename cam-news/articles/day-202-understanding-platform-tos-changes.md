@@ -1,6 +1,7 @@
 ---
 day: 202
 date: "2027-06-23"
+updated: "2027-06-23"
 category: "Safety"
 status: "published"
 title: "Understanding platform ToS changes"

@@ -1,6 +1,7 @@
 ---
 day: 323
 date: "2027-10-22"
+updated: "2027-10-22"
 category: "Business & Scaling"
 title: "International payouts and tax"
 status: "published"

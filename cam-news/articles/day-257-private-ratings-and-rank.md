@@ -1,6 +1,7 @@
 ---
 day: 257
 date: "2027-08-17"
+updated: "2027-08-17"
 category: "StripScore"
 title: "Private ratings and rank"
 status: "published"

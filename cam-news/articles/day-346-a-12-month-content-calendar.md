@@ -1,6 +1,7 @@
 ---
 day: 346
 date: "2027-11-14"
+updated: "2027-11-14"
 category: "Review & Planning"
 title: "A 12-month content calendar"
 status: "published"

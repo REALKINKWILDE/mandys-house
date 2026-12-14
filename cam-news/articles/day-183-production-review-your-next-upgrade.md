@@ -1,6 +1,7 @@
 ---
 day: 183
 date: "2027-06-04"
+updated: "2027-06-04"
 category: "Tech"
 title: "Production review: your next upgrade"
 status: "published"

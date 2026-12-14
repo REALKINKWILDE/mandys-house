@@ -1,6 +1,7 @@
 ---
 day: 186
 date: "2027-06-07"
+updated: "2027-06-07"
 category: "Safety"
 title: "Spotting scams in chat"
 status: "published"

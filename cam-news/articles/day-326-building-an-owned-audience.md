@@ -1,6 +1,7 @@
 ---
 day: 326
 date: "2027-10-25"
+updated: "2027-10-25"
 category: "Business & Scaling"
 title: "Building an owned audience"
 status: "published"

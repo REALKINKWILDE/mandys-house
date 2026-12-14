@@ -1,6 +1,7 @@
 ---
 day: 237
 date: "2027-07-28"
+updated: "2027-07-28"
 category: "Industry"
 title: "Data and personalisation in discovery"
 status: "published"

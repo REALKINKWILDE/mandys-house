@@ -1,6 +1,7 @@
 ---
 day: 165
 date: "2027-05-17"
+updated: "2027-05-17"
 category: "Tech"
 title: "Colour grading on a budget"
 status: "published"

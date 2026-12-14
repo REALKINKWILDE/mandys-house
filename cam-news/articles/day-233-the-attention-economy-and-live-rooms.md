@@ -1,6 +1,7 @@
 ---
 day: 233
 date: "2027-07-24"
+updated: "2027-07-24"
 category: "Industry"
 title: "The attention economy and live rooms"
 status: "published"

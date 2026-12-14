@@ -1,6 +1,7 @@
 ---
 day: 66
 date: "2027-02-07"
+updated: "2027-02-07"
 category: "Monetisation"
 title: "Raising prices without losing regulars"
 status: "published"

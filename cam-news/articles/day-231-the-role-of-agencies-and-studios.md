@@ -1,6 +1,7 @@
 ---
 day: 231
 date: "2027-07-22"
+updated: "2027-07-22"
 category: "Industry"
 title: "The role of agencies and studios"
 status: "published"

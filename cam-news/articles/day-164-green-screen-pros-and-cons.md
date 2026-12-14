@@ -1,6 +1,7 @@
 ---
 day: 164
 date: "2027-05-16"
+updated: "2027-05-16"
 category: "Tech"
 title: "Green screen: pros and cons"
 status: "published"

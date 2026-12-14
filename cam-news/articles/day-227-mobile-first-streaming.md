@@ -1,6 +1,7 @@
 ---
 day: 227
 date: "2027-07-18"
+updated: "2027-07-18"
 category: "Industry"
 title: "Mobile-first streaming"
 status: "published"

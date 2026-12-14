@@ -1,6 +1,7 @@
 ---
 day: 46
 date: "2027-01-18"
+updated: "2027-01-18"
 category: "SEO & Marketing"
 title: "Choosing a stage name that's searchable"
 status: "published"

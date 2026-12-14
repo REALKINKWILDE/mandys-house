@@ -1,6 +1,7 @@
 ---
 day: 47
 date: "2027-01-19"
+updated: "2027-01-19"
 category: "SEO & Marketing"
 title: "Hashtags: what works on adult-friendly platforms"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 71
 date: "2027-02-12"
+updated: "2027-02-12"
 category: "Monetisation"
 title: "Paid albums: pricing and packaging"
 status: "published"

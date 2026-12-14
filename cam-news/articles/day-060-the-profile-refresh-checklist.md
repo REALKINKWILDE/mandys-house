@@ -1,6 +1,7 @@
 ---
 day: 60
 date: "2027-02-01"
+updated: "2027-02-01"
 category: "SEO & Marketing"
 title: "The profile refresh checklist"
 status: "published"

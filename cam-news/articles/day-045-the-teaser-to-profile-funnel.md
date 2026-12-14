@@ -1,6 +1,7 @@
 ---
 day: 45
 date: "2027-01-17"
+updated: "2027-01-17"
 category: "SEO & Marketing"
 title: "The teaser-to-profile funnel"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 312
 date: "2027-10-11"
+updated: "2027-10-11"
 category: "Business & Scaling"
 title: "Separate accounts and bookkeeping"
 status: "published"

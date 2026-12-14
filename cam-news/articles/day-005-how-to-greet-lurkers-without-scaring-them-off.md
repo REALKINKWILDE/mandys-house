@@ -1,6 +1,7 @@
 ---
 day: 5
 date: "2026-12-08"
+updated: "2026-12-08"
 category: "Tips & Tricks"
 title: "How to greet lurkers without scaring them off"
 status: "published"

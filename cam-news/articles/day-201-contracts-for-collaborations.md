@@ -1,6 +1,7 @@
 ---
 day: 201
 date: "2027-06-22"
+updated: "2027-06-22"
 category: "Safety"
 status: "published"
 title: "Contracts for collaborations"

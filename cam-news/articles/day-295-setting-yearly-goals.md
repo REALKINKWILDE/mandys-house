@@ -1,6 +1,7 @@
 ---
 day: 295
 date: "2027-09-24"
+updated: "2027-09-24"
 category: "Mindset & Health"
 title: "Setting yearly goals"
 status: "published"

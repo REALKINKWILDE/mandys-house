@@ -1,6 +1,7 @@
 ---
 day: 331
 date: "2027-10-30"
+updated: "2027-10-30"
 category: "Business & Scaling"
 title: "Hiring for your bottleneck"
 status: "published"

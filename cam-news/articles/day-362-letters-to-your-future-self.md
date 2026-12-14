@@ -1,6 +1,7 @@
 ---
 day: 362
 date: "2027-11-30"
+updated: "2027-11-30"
 category: "Review & Planning"
 title: "Letters to your future self"
 status: "published"

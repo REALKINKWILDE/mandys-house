@@ -1,6 +1,7 @@
 ---
 day: 263
 date: "2027-08-23"
+updated: "2027-08-23"
 category: "StripScore"
 title: "The gallery as a discovery tool"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 356
 date: "2027-11-24"
+updated: "2027-11-24"
 category: "Review & Planning"
 title: "Avoiding the January slump"
 status: "published"

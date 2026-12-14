@@ -1,6 +1,7 @@
 ---
 day: 243
 date: "2027-08-03"
+updated: "2027-08-03"
 category: "Industry"
 title: "Industry events and awards: their value"
 status: "published"

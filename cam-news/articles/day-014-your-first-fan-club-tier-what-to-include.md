@@ -1,6 +1,7 @@
 ---
 day: 14
 date: "2026-12-17"
+updated: "2026-12-17"
 category: "Tips & Tricks"
 title: "Your first Fan Club tier: what to include"
 status: "published"

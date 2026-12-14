@@ -1,6 +1,7 @@
 ---
 day: 99
 date: "2027-03-12"
+updated: "2027-03-12"
 category: "Content"
 title: "Your visual identity across platforms"
 status: "published"

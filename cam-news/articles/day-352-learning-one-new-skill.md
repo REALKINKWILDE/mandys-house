@@ -1,6 +1,7 @@
 ---
 day: 352
 date: "2027-11-20"
+updated: "2027-11-20"
 category: "Review & Planning"
 title: "Learning one new skill"
 status: "published"

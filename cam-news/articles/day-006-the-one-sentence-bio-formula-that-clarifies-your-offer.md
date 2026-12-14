@@ -1,6 +1,7 @@
 ---
 day: 6
 date: "2026-12-09"
+updated: "2026-12-09"
 category: "Tips & Tricks"
 title: "The one-sentence bio formula that clarifies your offer"
 status: "published"

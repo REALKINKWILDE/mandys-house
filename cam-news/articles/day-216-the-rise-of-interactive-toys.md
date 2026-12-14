@@ -1,6 +1,7 @@
 ---
 day: 216
 date: "2027-07-07"
+updated: "2027-07-07"
 category: "Industry"
 title: "The rise of interactive toys"
 status: "published"

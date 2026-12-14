@@ -1,6 +1,7 @@
 ---
 day: 148
 date: "2027-04-30"
+updated: "2027-04-30"
 category: "Retention"
 title: "Re-engagement campaigns that aren't needy"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 44
 date: "2027-01-16"
+updated: "2027-01-16"
 category: "SEO & Marketing"
 title: "Why 'I'm live' posts underperform"
 status: "published"

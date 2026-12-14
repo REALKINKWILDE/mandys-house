@@ -1,6 +1,7 @@
 ---
 day: 360
 date: "2027-11-28"
+updated: "2027-11-28"
 category: "Review & Planning"
 title: "Risk checklist for the year"
 status: "published"

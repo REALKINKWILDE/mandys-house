@@ -1,6 +1,7 @@
 ---
 day: 272
 date: "2027-09-01"
+updated: "2027-09-01"
 category: "StripScore"
 status: "published"
 title: "A 90-day rank improvement plan"

@@ -1,6 +1,7 @@
 ---
 day: 125
 date: "2027-04-07"
+updated: "2027-04-07"
 category: "Retention"
 title: "Building rituals that create appointments"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 265
 date: "2027-08-25"
+updated: "2027-08-25"
 category: "StripScore"
 status: "published"
 title: "How contests interact with rank"

@@ -1,6 +1,7 @@
 ---
 day: 146
 date: "2027-04-28"
+updated: "2027-04-28"
 category: "Retention"
 title: "The economics of loyalty"
 status: "published"

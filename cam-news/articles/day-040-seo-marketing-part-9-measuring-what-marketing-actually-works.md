@@ -1,6 +1,7 @@
 ---
 day: 40
 date: "2027-01-12"
+updated: "2027-01-12"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 9"
 title: "SEO & Marketing Part 9: Measuring what marketing actually works"

@@ -1,6 +1,7 @@
 ---
 day: 324
 date: "2027-10-23"
+updated: "2027-10-23"
 category: "Business & Scaling"
 title: "Trademarking your stage name"
 status: "published"

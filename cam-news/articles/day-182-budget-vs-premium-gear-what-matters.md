@@ -1,6 +1,7 @@
 ---
 day: 182
 date: "2027-06-03"
+updated: "2027-06-03"
 category: "Tech"
 title: "Budget vs premium gear: what matters"
 status: "published"

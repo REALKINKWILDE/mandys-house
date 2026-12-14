@@ -1,6 +1,7 @@
 ---
 day: 120
 date: "2027-04-02"
+updated: "2027-04-02"
 category: "Content"
 title: "When to hire an editor"
 status: "published"

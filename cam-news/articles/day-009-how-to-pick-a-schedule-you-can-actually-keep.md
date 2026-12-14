@@ -1,6 +1,7 @@
 ---
 day: 9
 date: "2026-12-12"
+updated: "2026-12-12"
 category: "Tips & Tricks"
 title: "How to pick a schedule you can actually keep"
 status: "published"

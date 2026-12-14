@@ -1,6 +1,7 @@
 ---
 day: 317
 date: "2027-10-16"
+updated: "2027-10-16"
 category: "Business & Scaling"
 title: "Contracts and confidentiality"
 status: "published"

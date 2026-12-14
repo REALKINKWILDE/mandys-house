@@ -1,6 +1,7 @@
 ---
 day: 293
 date: "2027-09-22"
+updated: "2027-09-22"
 category: "Mindset & Health"
 title: "Celebrating small wins"
 status: "published"

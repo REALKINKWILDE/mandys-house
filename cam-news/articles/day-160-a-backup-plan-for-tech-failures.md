@@ -1,6 +1,7 @@
 ---
 day: 160
 date: "2027-05-12"
+updated: "2027-05-12"
 category: "Tech"
 title: "A backup plan for tech failures"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 43
 date: "2027-01-15"
+updated: "2027-01-15"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 12"
 title: "SEO & Marketing Part 12: The 90-day SEO action plan"

@@ -1,6 +1,7 @@
 ---
 day: 112
 date: "2027-03-25"
+updated: "2027-03-25"
 category: "Content"
 title: "Content fatigue: when to post less"
 status: "published"

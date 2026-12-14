@@ -1,6 +1,7 @@
 ---
 day: 145
 date: "2027-04-27"
+updated: "2027-04-27"
 category: "Retention"
 title: "Avoiding parasocial burnout"
 status: "published"

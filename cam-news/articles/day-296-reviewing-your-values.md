@@ -1,6 +1,7 @@
 ---
 day: 296
 date: "2027-09-25"
+updated: "2027-09-25"
 category: "Mindset & Health"
 title: "Reviewing your values"
 status: "published"

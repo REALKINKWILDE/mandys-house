@@ -1,6 +1,7 @@
 ---
 day: 20
 date: "2026-12-23"
+updated: "2026-12-23"
 category: "Tips & Tricks"
 title: "How to end a stream so people come back"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 325
 date: "2027-10-24"
+updated: "2027-10-24"
 category: "Business & Scaling"
 title: "Data and privacy at scale"
 status: "published"

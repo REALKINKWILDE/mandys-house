@@ -1,6 +1,7 @@
 ---
 day: 316
 date: "2027-10-15"
+updated: "2027-10-15"
 category: "Business & Scaling"
 title: "Building a content team"
 status: "published"

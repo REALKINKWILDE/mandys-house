@@ -1,6 +1,7 @@
 ---
 day: 358
 date: "2027-11-26"
+updated: "2027-11-26"
 category: "Review & Planning"
 title: "The one metric to watch"
 status: "published"

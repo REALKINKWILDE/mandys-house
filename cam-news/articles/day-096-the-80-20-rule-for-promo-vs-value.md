@@ -1,6 +1,7 @@
 ---
 day: 96
 date: "2027-03-09"
+updated: "2027-03-09"
 category: "Content"
 title: "The 80/20 rule for promo vs value"
 status: "published"

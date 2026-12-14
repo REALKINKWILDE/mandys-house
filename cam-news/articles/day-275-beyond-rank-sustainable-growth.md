@@ -1,6 +1,7 @@
 ---
 day: 275
 date: "2027-09-04"
+updated: "2027-09-04"
 category: "StripScore"
 title: "Beyond rank: sustainable growth"
 status: "published"

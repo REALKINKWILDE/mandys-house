@@ -1,6 +1,7 @@
 ---
 day: 133
 date: "2027-04-15"
+updated: "2027-04-15"
 category: "Retention"
 title: "The VIP experience blueprint"
 status: "published"

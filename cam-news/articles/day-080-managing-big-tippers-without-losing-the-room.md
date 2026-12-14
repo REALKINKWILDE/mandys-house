@@ -1,6 +1,7 @@
 ---
 day: 80
 date: "2027-02-21"
+updated: "2027-02-21"
 category: "Monetisation"
 title: "Managing big tippers without losing the room"
 status: "published"

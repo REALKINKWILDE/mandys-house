@@ -1,6 +1,7 @@
 ---
 day: 363
 date: "2027-12-01"
+updated: "2027-12-01"
 category: "Review & Planning"
 title: "Year-end checklist"
 status: "published"

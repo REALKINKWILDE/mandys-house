@@ -1,6 +1,7 @@
 ---
 day: 116
 date: "2027-03-29"
+updated: "2027-03-29"
 category: "Content"
 title: "Thumbnails that earn the click"
 status: "published"

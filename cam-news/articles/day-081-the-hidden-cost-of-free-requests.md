@@ -1,6 +1,7 @@
 ---
 day: 81
 date: "2027-02-22"
+updated: "2027-02-22"
 category: "Monetisation"
 title: "The hidden cost of free requests"
 status: "published"

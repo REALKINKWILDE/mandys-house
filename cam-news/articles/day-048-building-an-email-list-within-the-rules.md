@@ -1,6 +1,7 @@
 ---
 day: 48
 date: "2027-01-20"
+updated: "2027-01-20"
 category: "SEO & Marketing"
 title: "Building an email list within the rules"
 status: "published"

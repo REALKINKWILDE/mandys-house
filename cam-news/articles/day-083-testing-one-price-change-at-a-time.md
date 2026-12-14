@@ -1,6 +1,7 @@
 ---
 day: 83
 date: "2027-02-24"
+updated: "2027-02-24"
 category: "Monetisation"
 title: "Testing one price change at a time"
 status: "published"

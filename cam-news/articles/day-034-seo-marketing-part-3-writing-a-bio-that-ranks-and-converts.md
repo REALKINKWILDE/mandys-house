@@ -1,6 +1,7 @@
 ---
 day: 34
 date: "2027-01-06"
+updated: "2027-01-06"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 3"
 title: "SEO & Marketing Part 3: Writing a bio that ranks and converts"

@@ -1,6 +1,7 @@
 ---
 day: 359
 date: "2027-11-27"
+updated: "2027-11-27"
 category: "Review & Planning"
 title: "Delegation goals"
 status: "published"

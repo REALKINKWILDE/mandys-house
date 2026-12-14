@@ -1,6 +1,7 @@
 ---
 day: 303
 date: "2027-10-02"
+updated: "2027-10-02"
 category: "Mindset & Health"
 title: "Skills that transfer"
 status: "published"

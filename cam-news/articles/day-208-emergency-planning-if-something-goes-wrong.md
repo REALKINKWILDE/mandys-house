@@ -1,6 +1,7 @@
 ---
 day: 208
 date: "2027-06-29"
+updated: "2027-06-29"
 category: "Safety"
 status: "published"
 title: "Emergency planning: if something goes wrong"

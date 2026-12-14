@@ -1,6 +1,7 @@
 ---
 day: 89
 date: "2027-03-02"
+updated: "2027-03-02"
 category: "Monetisation"
 title: "Reading demand signals from chat"
 status: "published"

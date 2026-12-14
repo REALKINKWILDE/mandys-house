@@ -1,6 +1,7 @@
 ---
 day: 135
 date: "2027-04-17"
+updated: "2027-04-17"
 category: "Retention"
 title: "Service recovery when you miss a stream"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 205
 date: "2027-06-26"
+updated: "2027-06-26"
 category: "Safety"
 status: "published"
 title: "Recognising emotional manipulation"

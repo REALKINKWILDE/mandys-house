@@ -1,6 +1,7 @@
 ---
 day: 185
 date: "2027-06-06"
+updated: "2027-06-06"
 category: "Safety"
 title: "Banned countries and region controls"
 status: "published"

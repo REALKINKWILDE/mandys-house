@@ -1,6 +1,7 @@
 ---
 day: 88
 date: "2027-03-01"
+updated: "2027-03-01"
 category: "Monetisation"
 title: "The ethics of urgency and scarcity"
 status: "published"

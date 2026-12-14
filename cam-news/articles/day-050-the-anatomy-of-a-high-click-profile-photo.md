@@ -1,6 +1,7 @@
 ---
 day: 50
 date: "2027-01-22"
+updated: "2027-01-22"
 category: "SEO & Marketing"
 title: "The anatomy of a high-click profile photo"
 status: "published"

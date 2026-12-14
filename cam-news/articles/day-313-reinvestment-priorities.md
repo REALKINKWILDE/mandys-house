@@ -1,6 +1,7 @@
 ---
 day: 313
 date: "2027-10-12"
+updated: "2027-10-12"
 category: "Business & Scaling"
 title: "Reinvestment priorities"
 status: "published"

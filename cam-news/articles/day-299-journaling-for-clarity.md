@@ -1,6 +1,7 @@
 ---
 day: 299
 date: "2027-09-28"
+updated: "2027-09-28"
 category: "Mindset & Health"
 title: "Journaling for clarity"
 status: "published"

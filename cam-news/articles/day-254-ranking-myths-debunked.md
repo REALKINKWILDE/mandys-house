@@ -1,6 +1,7 @@
 ---
 day: 254
 date: "2027-08-14"
+updated: "2027-08-14"
 category: "StripScore"
 title: "Ranking myths debunked"
 status: "published"

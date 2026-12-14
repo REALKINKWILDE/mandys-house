@@ -1,6 +1,7 @@
 ---
 day: 289
 date: "2027-09-18"
+updated: "2027-09-18"
 category: "Wellbeing"
 title: "When to take a break"
 status: "published"

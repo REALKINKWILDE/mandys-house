@@ -1,6 +1,7 @@
 ---
 day: 341
 date: "2027-11-09"
+updated: "2027-11-09"
 category: "Review & Planning"
 title: "Refreshing your brand"
 status: "published"

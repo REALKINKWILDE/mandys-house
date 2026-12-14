@@ -1,6 +1,7 @@
 ---
 day: 269
 date: "2027-08-29"
+updated: "2027-08-29"
 category: "StripScore"
 status: "published"
 title: "Cross-platform traffic and rank"

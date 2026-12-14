@@ -1,6 +1,7 @@
 ---
 day: 142
 date: "2027-04-24"
+updated: "2027-04-24"
 category: "Retention"
 title: "Consistency as a retention strategy"
 status: "published"

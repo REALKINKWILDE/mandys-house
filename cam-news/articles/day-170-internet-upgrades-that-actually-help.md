@@ -1,6 +1,7 @@
 ---
 day: 170
 date: "2027-05-22"
+updated: "2027-05-22"
 category: "Tech"
 title: "Internet upgrades that actually help"
 status: "published"

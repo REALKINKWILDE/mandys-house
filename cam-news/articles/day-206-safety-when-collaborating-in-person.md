@@ -1,6 +1,7 @@
 ---
 day: 206
 date: "2027-06-27"
+updated: "2027-06-27"
 category: "Safety"
 status: "published"
 title: "Safety when collaborating in person"

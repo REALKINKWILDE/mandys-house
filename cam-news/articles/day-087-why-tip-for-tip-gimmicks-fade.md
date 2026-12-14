@@ -1,6 +1,7 @@
 ---
 day: 87
 date: "2027-02-28"
+updated: "2027-02-28"
 category: "Monetisation"
 title: "Why 'tip for tip' gimmicks fade"
 status: "published"

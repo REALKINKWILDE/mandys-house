@@ -1,6 +1,7 @@
 ---
 day: 7
 date: "2026-12-10"
+updated: "2026-12-10"
 category: "Tips & Tricks"
 title: "Tip menu mistakes that quietly cost you money"
 status: "published"

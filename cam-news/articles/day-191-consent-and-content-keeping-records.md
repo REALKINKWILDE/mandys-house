@@ -1,6 +1,7 @@
 ---
 day: 191
 date: "2027-06-12"
+updated: "2027-06-12"
 category: "Safety"
 title: "Consent and content: keeping records"
 status: "published"

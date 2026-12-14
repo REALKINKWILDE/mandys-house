@@ -1,6 +1,7 @@
 ---
 day: 97
 date: "2027-03-10"
+updated: "2027-03-10"
 category: "Content"
 title: "Clips vs stills: what converts"
 status: "published"

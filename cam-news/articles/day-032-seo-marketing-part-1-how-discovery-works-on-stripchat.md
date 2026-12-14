@@ -1,6 +1,7 @@
 ---
 day: 32
 date: "2027-01-04"
+updated: "2027-01-04"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 1"
 title: "SEO & Marketing Part 1: How discovery works on Stripchat"

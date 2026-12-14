@@ -1,6 +1,7 @@
 ---
 day: 338
 date: "2027-11-06"
+updated: "2027-11-06"
 category: "Review & Planning"
 title: "Your best and worst streams"
 status: "published"

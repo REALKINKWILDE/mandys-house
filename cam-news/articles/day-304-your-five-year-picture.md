@@ -1,6 +1,7 @@
 ---
 day: 304
 date: "2027-10-03"
+updated: "2027-10-03"
 category: "Mindset & Health"
 title: "Your five-year picture"
 status: "published"

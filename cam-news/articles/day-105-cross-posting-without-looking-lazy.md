@@ -1,6 +1,7 @@
 ---
 day: 105
 date: "2027-03-18"
+updated: "2027-03-18"
 category: "Content"
 title: "Cross-posting without looking lazy"
 status: "published"

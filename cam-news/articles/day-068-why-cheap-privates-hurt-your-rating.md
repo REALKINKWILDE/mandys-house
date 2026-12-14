@@ -1,6 +1,7 @@
 ---
 day: 68
 date: "2027-02-09"
+updated: "2027-02-09"
 category: "Monetisation"
 title: "Why cheap privates hurt your rating"
 status: "published"

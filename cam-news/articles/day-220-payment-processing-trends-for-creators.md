@@ -1,6 +1,7 @@
 ---
 day: 220
 date: "2027-07-11"
+updated: "2027-07-11"
 category: "Industry"
 title: "Payment processing trends for creators"
 status: "published"

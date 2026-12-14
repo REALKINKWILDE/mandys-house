@@ -1,6 +1,7 @@
 ---
 day: 340
 date: "2027-11-08"
+updated: "2027-11-08"
 category: "Review & Planning"
 title: "Rebuilding your profile for the new year"
 status: "published"

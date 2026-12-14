@@ -1,6 +1,7 @@
 ---
 day: 13
 date: "2026-12-16"
+updated: "2026-12-16"
 category: "Tips & Tricks"
 title: "When to say no: scripts for awkward requests"
 status: "published"

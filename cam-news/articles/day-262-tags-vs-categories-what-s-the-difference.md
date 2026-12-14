@@ -1,6 +1,7 @@
 ---
 day: 262
 date: "2027-08-22"
+updated: "2027-08-22"
 category: "StripScore"
 title: "Tags vs categories: what's the difference"
 status: "published"

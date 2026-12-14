@@ -1,6 +1,7 @@
 ---
 day: 103
 date: "2027-03-16"
+updated: "2027-03-16"
 category: "Content"
 title: "The teaser length that works"
 status: "published"

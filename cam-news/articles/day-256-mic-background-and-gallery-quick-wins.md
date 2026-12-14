@@ -1,6 +1,7 @@
 ---
 day: 256
 date: "2027-08-16"
+updated: "2027-08-16"
 category: "StripScore"
 title: "Mic, background and gallery: quick wins"
 status: "published"

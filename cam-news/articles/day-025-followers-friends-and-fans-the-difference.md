@@ -1,6 +1,7 @@
 ---
 day: 25
 date: "2026-12-28"
+updated: "2026-12-28"
 category: "Tips & Tricks"
 title: "Followers, friends and fans: the difference"
 status: "published"

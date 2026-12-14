@@ -1,6 +1,7 @@
 ---
 day: 311
 date: "2027-10-10"
+updated: "2027-10-10"
 category: "Business & Scaling"
 title: "Choosing a business structure"
 status: "published"

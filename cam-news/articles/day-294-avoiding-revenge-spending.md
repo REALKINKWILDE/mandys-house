@@ -1,6 +1,7 @@
 ---
 day: 294
 date: "2027-09-23"
+updated: "2027-09-23"
 category: "Mindset & Health"
 title: "Avoiding revenge spending"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 174
 date: "2027-05-26"
+updated: "2027-05-26"
 category: "Tech"
 title: "Choosing a background that brands you"
 status: "published"

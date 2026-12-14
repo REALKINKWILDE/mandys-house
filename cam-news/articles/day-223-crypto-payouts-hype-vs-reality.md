@@ -1,6 +1,7 @@
 ---
 day: 223
 date: "2027-07-14"
+updated: "2027-07-14"
 category: "Industry"
 title: "Crypto payouts: hype vs reality"
 status: "published"

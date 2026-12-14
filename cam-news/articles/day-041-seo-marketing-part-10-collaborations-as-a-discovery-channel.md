@@ -1,6 +1,7 @@
 ---
 day: 41
 date: "2027-01-13"
+updated: "2027-01-13"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 10"
 title: "SEO & Marketing Part 10: Collaborations as a discovery channel"

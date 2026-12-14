@@ -1,6 +1,7 @@
 ---
 day: 138
 date: "2027-04-20"
+updated: "2027-04-20"
 category: "Retention"
 title: "Celebrating milestones without spam"
 status: "published"

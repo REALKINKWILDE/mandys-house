@@ -1,6 +1,7 @@
 ---
 day: 329
 date: "2027-10-28"
+updated: "2027-10-28"
 category: "Business & Scaling"
 title: "The cost of growth"
 status: "published"

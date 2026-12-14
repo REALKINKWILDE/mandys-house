@@ -1,6 +1,7 @@
 ---
 day: 261
 date: "2027-08-21"
+updated: "2027-08-21"
 category: "StripScore"
 title: "Discovery through show topics"
 status: "published"

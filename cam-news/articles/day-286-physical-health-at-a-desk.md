@@ -1,6 +1,7 @@
 ---
 day: 286
 date: "2027-09-15"
+updated: "2027-09-15"
 category: "Wellbeing"
 title: "Physical health at a desk"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 128
 date: "2027-04-10"
+updated: "2027-04-10"
 category: "Retention"
 title: "Reducing churn: the top five causes"
 status: "published"

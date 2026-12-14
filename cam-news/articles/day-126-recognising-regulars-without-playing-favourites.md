@@ -1,6 +1,7 @@
 ---
 day: 126
 date: "2027-04-08"
+updated: "2027-04-08"
 category: "Retention"
 title: "Recognising regulars without playing favourites"
 status: "published"

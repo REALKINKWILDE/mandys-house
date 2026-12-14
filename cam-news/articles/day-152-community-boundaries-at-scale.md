@@ -1,6 +1,7 @@
 ---
 day: 152
 date: "2027-05-04"
+updated: "2027-05-04"
 category: "Retention"
 title: "Community boundaries at scale"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 315
 date: "2027-10-14"
+updated: "2027-10-14"
 category: "Business & Scaling"
 title: "Delegating moderation"
 status: "published"

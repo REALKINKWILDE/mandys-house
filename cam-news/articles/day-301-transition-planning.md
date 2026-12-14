@@ -1,6 +1,7 @@
 ---
 day: 301
 date: "2027-09-30"
+updated: "2027-09-30"
 category: "Mindset & Health"
 title: "Transition planning"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 26
 date: "2026-12-29"
+updated: "2026-12-29"
 category: "Tips & Tricks"
 title: "How contests actually work (and how to enter)"
 status: "published"

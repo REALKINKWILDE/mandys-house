@@ -1,6 +1,7 @@
 ---
 day: 67
 date: "2027-02-08"
+updated: "2027-02-08"
 category: "Monetisation"
 title: "The 3-tier menu that fits any niche"
 status: "published"

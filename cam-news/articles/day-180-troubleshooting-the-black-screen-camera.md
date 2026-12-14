@@ -1,6 +1,7 @@
 ---
 day: 180
 date: "2027-06-01"
+updated: "2027-06-01"
 category: "Tech"
 title: "Troubleshooting the black-screen camera"
 status: "published"

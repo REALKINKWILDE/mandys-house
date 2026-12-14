@@ -1,6 +1,7 @@
 ---
 day: 280
 date: "2027-09-09"
+updated: "2027-09-09"
 category: "Wellbeing"
 title: "Burnout warning signs"
 status: "published"

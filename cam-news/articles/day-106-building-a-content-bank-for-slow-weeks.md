@@ -1,6 +1,7 @@
 ---
 day: 106
 date: "2027-03-19"
+updated: "2027-03-19"
 category: "Content"
 title: "Building a content bank for slow weeks"
 status: "published"

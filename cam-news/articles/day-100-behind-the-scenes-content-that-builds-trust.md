@@ -1,6 +1,7 @@
 ---
 day: 100
 date: "2027-03-13"
+updated: "2027-03-13"
 category: "Content"
 title: "Behind-the-scenes content that builds trust"
 status: "published"

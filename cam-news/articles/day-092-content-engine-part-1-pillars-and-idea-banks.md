@@ -1,6 +1,7 @@
 ---
 day: 92
 date: "2027-03-05"
+updated: "2027-03-05"
 category: "Content"
 series: "Content Engine — Part 1"
 title: "Content Engine Part 1: pillars and idea banks"

@@ -1,6 +1,7 @@
 ---
 day: 285
 date: "2027-09-14"
+updated: "2027-09-14"
 category: "Wellbeing"
 title: "The power of routine"
 status: "published"

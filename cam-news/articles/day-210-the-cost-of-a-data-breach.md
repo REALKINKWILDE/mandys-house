@@ -1,6 +1,7 @@
 ---
 day: 210
 date: "2027-07-01"
+updated: "2027-07-01"
 category: "Safety"
 status: "published"
 title: "The cost of a data breach"

@@ -1,6 +1,7 @@
 ---
 day: 181
 date: "2027-06-02"
+updated: "2027-06-02"
 category: "Tech"
 title: "When to replace your webcam"
 status: "published"

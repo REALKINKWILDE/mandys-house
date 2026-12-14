@@ -444,6 +444,7 @@ def main():
         if os.path.exists(path):
             continue
         front = ["---", f'day: {r["day"]}', f'date: "{r["date"]}"',
+                 f'updated: "{r["date"]}"',
                  f'category: "{r["category"]}"']
         if r["series"]:
             front.append(f'series: "{r["series"]}"')

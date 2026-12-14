@@ -1,6 +1,7 @@
 ---
 day: 198
 date: "2027-06-19"
+updated: "2027-06-19"
 category: "Safety"
 title: "Platform rules vs the law: the difference"
 status: "published"

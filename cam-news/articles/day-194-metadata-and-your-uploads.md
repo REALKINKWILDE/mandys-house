@@ -1,6 +1,7 @@
 ---
 day: 194
 date: "2027-06-15"
+updated: "2027-06-15"
 category: "Safety"
 title: "Metadata and your uploads"
 status: "published"

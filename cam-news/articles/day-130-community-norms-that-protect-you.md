@@ -1,6 +1,7 @@
 ---
 day: 130
 date: "2027-04-12"
+updated: "2027-04-12"
 category: "Retention"
 title: "Community norms that protect you"
 status: "published"

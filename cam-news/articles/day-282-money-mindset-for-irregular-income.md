@@ -1,6 +1,7 @@
 ---
 day: 282
 date: "2027-09-11"
+updated: "2027-09-11"
 category: "Wellbeing"
 title: "Money mindset for irregular income"
 status: "published"

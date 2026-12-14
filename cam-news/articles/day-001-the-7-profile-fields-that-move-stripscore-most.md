@@ -1,6 +1,7 @@
 ---
 day: 1
 date: "2026-12-04"
+updated: "2026-12-04"
 category: "Tips & Tricks"
 title: "The 7 profile fields that move StripScore most"
 status: "published"

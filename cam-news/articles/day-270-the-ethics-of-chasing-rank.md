@@ -1,6 +1,7 @@
 ---
 day: 270
 date: "2027-08-30"
+updated: "2027-08-30"
 category: "StripScore"
 status: "published"
 title: "The ethics of chasing rank"

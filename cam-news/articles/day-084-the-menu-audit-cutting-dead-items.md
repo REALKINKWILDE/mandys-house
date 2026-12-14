@@ -1,6 +1,7 @@
 ---
 day: 84
 date: "2027-02-25"
+updated: "2027-02-25"
 category: "Monetisation"
 title: "The menu audit: cutting dead items"
 status: "published"

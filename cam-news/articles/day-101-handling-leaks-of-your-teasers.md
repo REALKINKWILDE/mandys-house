@@ -1,6 +1,7 @@
 ---
 day: 101
 date: "2027-03-14"
+updated: "2027-03-14"
 category: "Content"
 title: "Handling leaks of your teasers"
 status: "published"

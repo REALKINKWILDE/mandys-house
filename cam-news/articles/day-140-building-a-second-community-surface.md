@@ -1,6 +1,7 @@
 ---
 day: 140
 date: "2027-04-22"
+updated: "2027-04-22"
 category: "Retention"
 title: "Building a second community surface"
 status: "published"

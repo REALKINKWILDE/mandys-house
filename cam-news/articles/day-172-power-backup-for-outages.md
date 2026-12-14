@@ -1,6 +1,7 @@
 ---
 day: 172
 date: "2027-05-24"
+updated: "2027-05-24"
 category: "Tech"
 title: "Power backup for outages"
 status: "published"

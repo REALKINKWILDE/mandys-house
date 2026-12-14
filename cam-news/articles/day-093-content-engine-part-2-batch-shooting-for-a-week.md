@@ -1,6 +1,7 @@
 ---
 day: 93
 date: "2027-03-06"
+updated: "2027-03-06"
 category: "Content"
 series: "Content Engine — Part 2"
 title: "Content Engine Part 2: batch shooting for a week"

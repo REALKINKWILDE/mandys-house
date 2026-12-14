@@ -1,6 +1,7 @@
 ---
 day: 314
 date: "2027-10-13"
+updated: "2027-10-13"
 category: "Business & Scaling"
 title: "Pricing your time"
 status: "published"

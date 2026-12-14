@@ -1,6 +1,7 @@
 ---
 day: 58
 date: "2027-01-30"
+updated: "2027-01-30"
 category: "SEO & Marketing"
 title: "Seasonal marketing: holidays and events"
 status: "published"

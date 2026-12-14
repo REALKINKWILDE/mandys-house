@@ -1,6 +1,7 @@
 ---
 day: 153
 date: "2027-05-05"
+updated: "2027-05-05"
 category: "Retention"
 title: "What great retention looks like in a year"
 status: "published"

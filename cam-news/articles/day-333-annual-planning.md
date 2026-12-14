@@ -1,6 +1,7 @@
 ---
 day: 333
 date: "2027-11-01"
+updated: "2027-11-01"
 category: "Business & Scaling"
 title: "Annual planning"
 status: "published"

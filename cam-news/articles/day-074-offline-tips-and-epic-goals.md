@@ -1,6 +1,7 @@
 ---
 day: 74
 date: "2027-02-15"
+updated: "2027-02-15"
 category: "Monetisation"
 title: "Offline tips and Epic goals"
 status: "published"

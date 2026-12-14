@@ -1,6 +1,7 @@
 ---
 day: 318
 date: "2027-10-17"
+updated: "2027-10-17"
 category: "Business & Scaling"
 title: "Studio vs solo: trade-offs"
 status: "published"

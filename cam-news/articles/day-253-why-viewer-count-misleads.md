@@ -1,6 +1,7 @@
 ---
 day: 253
 date: "2027-08-13"
+updated: "2027-08-13"
 category: "StripScore"
 title: "Why viewer count misleads"
 status: "published"

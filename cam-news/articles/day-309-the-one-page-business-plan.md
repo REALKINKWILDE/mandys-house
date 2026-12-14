@@ -1,6 +1,7 @@
 ---
 day: 309
 date: "2027-10-08"
+updated: "2027-10-08"
 category: "Business & Scaling"
 title: "The one-page business plan"
 status: "published"

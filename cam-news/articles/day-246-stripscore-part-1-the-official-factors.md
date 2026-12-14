@@ -1,6 +1,7 @@
 ---
 day: 246
 date: "2027-08-06"
+updated: "2027-08-06"
 category: "StripScore"
 series: "StripScore Deep Dive — Part 1"
 title: "StripScore Part 1: the official factors"

@@ -1,6 +1,7 @@
 ---
 day: 54
 date: "2027-01-26"
+updated: "2027-01-26"
 category: "SEO & Marketing"
 title: "Reddit: finding your niche communities"
 status: "published"

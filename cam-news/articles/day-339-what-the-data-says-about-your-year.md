@@ -1,6 +1,7 @@
 ---
 day: 339
 date: "2027-11-07"
+updated: "2027-11-07"
 category: "Review & Planning"
 title: "What the data says about your year"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 90
 date: "2027-03-03"
+updated: "2027-03-03"
 category: "Monetisation"
 title: "Your revenue mix target for month three"
 status: "published"

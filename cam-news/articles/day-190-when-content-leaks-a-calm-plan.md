@@ -1,6 +1,7 @@
 ---
 day: 190
 date: "2027-06-11"
+updated: "2027-06-11"
 category: "Safety"
 title: "When content leaks: a calm plan"
 status: "published"

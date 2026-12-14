@@ -1,6 +1,7 @@
 ---
 day: 72
 date: "2027-02-13"
+updated: "2027-02-13"
 category: "Monetisation"
 title: "Custom content: pricing your time"
 status: "published"

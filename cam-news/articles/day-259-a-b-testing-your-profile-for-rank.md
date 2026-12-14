@@ -1,6 +1,7 @@
 ---
 day: 259
 date: "2027-08-19"
+updated: "2027-08-19"
 category: "StripScore"
 title: "A/B testing your profile for rank"
 status: "published"

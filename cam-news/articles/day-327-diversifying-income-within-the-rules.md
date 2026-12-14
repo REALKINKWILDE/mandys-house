@@ -1,6 +1,7 @@
 ---
 day: 327
 date: "2027-10-26"
+updated: "2027-10-26"
 category: "Business & Scaling"
 title: "Diversifying income within the rules"
 status: "published"

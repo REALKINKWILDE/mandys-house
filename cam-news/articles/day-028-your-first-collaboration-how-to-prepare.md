@@ -1,6 +1,7 @@
 ---
 day: 28
 date: "2026-12-31"
+updated: "2026-12-31"
 category: "Tips & Tricks"
 title: "Your first collaboration: how to prepare"
 status: "published"

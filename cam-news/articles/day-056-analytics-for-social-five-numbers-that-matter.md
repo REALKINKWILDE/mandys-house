@@ -1,6 +1,7 @@
 ---
 day: 56
 date: "2027-01-28"
+updated: "2027-01-28"
 category: "SEO & Marketing"
 title: "Analytics for social: five numbers that matter"
 status: "published"

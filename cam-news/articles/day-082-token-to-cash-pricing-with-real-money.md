@@ -1,6 +1,7 @@
 ---
 day: 82
 date: "2027-02-23"
+updated: "2027-02-23"
 category: "Monetisation"
 title: "Token-to-cash: pricing with real money"
 status: "published"

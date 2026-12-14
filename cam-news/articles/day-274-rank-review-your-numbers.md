@@ -1,6 +1,7 @@
 ---
 day: 274
 date: "2027-09-03"
+updated: "2027-09-03"
 category: "StripScore"
 title: "Rank review: your numbers"
 status: "published"

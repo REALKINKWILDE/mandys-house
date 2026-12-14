@@ -1,6 +1,7 @@
 ---
 day: 30
 date: "2027-01-02"
+updated: "2027-01-02"
 category: "Tips & Tricks"
 title: "A 30-minute weekly review ritual"
 status: "published"

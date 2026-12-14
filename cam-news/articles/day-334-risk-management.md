@@ -1,6 +1,7 @@
 ---
 day: 334
 date: "2027-11-02"
+updated: "2027-11-02"
 category: "Business & Scaling"
 title: "Risk management"
 status: "published"

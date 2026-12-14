@@ -1,6 +1,7 @@
 ---
 day: 344
 date: "2027-11-12"
+updated: "2027-11-12"
 category: "Review & Planning"
 title: "Planning your content year"
 status: "published"

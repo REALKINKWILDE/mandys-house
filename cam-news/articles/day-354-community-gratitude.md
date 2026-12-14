@@ -1,6 +1,7 @@
 ---
 day: 354
 date: "2027-11-22"
+updated: "2027-11-22"
 category: "Review & Planning"
 title: "Community gratitude"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 235
 date: "2027-07-26"
+updated: "2027-07-26"
 category: "Industry"
 title: "Community-led growth"
 status: "published"

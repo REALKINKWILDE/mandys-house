@@ -1,6 +1,7 @@
 ---
 day: 287
 date: "2027-09-16"
+updated: "2027-09-16"
 category: "Wellbeing"
 title: "Voice care for long streams"
 status: "published"

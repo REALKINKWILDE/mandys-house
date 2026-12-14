@@ -1,6 +1,7 @@
 ---
 day: 197
 date: "2027-06-18"
+updated: "2027-06-18"
 category: "Safety"
 title: "Boundary scripts for hard moments"
 status: "published"

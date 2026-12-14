@@ -1,6 +1,7 @@
 ---
 day: 184
 date: "2027-06-05"
+updated: "2027-06-05"
 category: "Tech"
 title: "The privacy setup every model needs"
 status: "published"

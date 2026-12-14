@@ -1,6 +1,7 @@
 ---
 day: 330
 date: "2027-10-29"
+updated: "2027-10-29"
 category: "Business & Scaling"
 title: "Systems that survive absence"
 status: "published"

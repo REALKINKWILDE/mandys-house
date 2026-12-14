@@ -1,6 +1,7 @@
 ---
 day: 226
 date: "2027-07-17"
+updated: "2027-07-17"
 category: "Industry"
 title: "The growth of couples and niche shows"
 status: "published"

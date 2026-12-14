@@ -1,6 +1,7 @@
 ---
 day: 104
 date: "2027-03-17"
+updated: "2027-03-17"
 category: "Content"
 title: "Scheduling tools for creators"
 status: "published"

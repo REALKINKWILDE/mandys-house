@@ -1,6 +1,7 @@
 ---
 day: 248
 date: "2027-08-08"
+updated: "2027-08-08"
 category: "StripScore"
 series: "StripScore Deep Dive — Part 3"
 title: "StripScore Part 3: profile completeness points"

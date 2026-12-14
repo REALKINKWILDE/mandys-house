@@ -1,6 +1,7 @@
 ---
 day: 42
 date: "2027-01-14"
+updated: "2027-01-14"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 11"
 title: "SEO & Marketing Part 11: Avoiding shadowban and spam traps"

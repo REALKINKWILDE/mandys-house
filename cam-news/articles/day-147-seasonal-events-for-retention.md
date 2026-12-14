@@ -1,6 +1,7 @@
 ---
 day: 147
 date: "2027-04-29"
+updated: "2027-04-29"
 category: "Retention"
 title: "Seasonal events for retention"
 status: "published"

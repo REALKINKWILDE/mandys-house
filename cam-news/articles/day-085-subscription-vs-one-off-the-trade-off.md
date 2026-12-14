@@ -1,6 +1,7 @@
 ---
 day: 85
 date: "2027-02-26"
+updated: "2027-02-26"
 category: "Monetisation"
 title: "Subscription vs one-off: the trade-off"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 77
 date: "2027-02-18"
+updated: "2027-02-18"
 category: "Monetisation"
 title: "Discounts that don't devalue you"
 status: "published"

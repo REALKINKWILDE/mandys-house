@@ -1,6 +1,7 @@
 ---
 day: 94
 date: "2027-03-07"
+updated: "2027-03-07"
 category: "Content"
 series: "Content Engine — Part 3"
 title: "Content Engine Part 3: the repurposing matrix"

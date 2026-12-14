@@ -1,6 +1,7 @@
 ---
 day: 10
 date: "2026-12-13"
+updated: "2026-12-13"
 category: "Tips & Tricks"
 title: "StripScore vs StripPoints vs contests: what's the difference"
 status: "published"

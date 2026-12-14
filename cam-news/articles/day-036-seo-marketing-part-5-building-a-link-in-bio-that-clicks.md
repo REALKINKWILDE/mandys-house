@@ -1,6 +1,7 @@
 ---
 day: 36
 date: "2027-01-08"
+updated: "2027-01-08"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 5"
 title: "SEO & Marketing Part 5: Building a link-in-bio that clicks"

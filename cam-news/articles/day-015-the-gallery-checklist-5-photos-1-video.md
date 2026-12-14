@@ -1,6 +1,7 @@
 ---
 day: 15
 date: "2026-12-18"
+updated: "2026-12-18"
 category: "Tips & Tricks"
 title: "The gallery checklist: 5 photos + 1 video"
 status: "published"

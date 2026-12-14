@@ -1,6 +1,7 @@
 ---
 day: 228
 date: "2027-07-19"
+updated: "2027-07-19"
 category: "Industry"
 title: "How platforms compete for models"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 175
 date: "2027-05-27"
+updated: "2027-05-27"
 category: "Tech"
 title: "Frame rates: what to use"
 status: "published"

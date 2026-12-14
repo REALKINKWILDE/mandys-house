@@ -1,6 +1,7 @@
 ---
 day: 166
 date: "2027-05-18"
+updated: "2027-05-18"
 category: "Tech"
 title: "Multi-camera setups for shows"
 status: "published"

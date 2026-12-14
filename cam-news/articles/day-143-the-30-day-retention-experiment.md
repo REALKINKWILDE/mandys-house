@@ -1,6 +1,7 @@
 ---
 day: 143
 date: "2027-04-25"
+updated: "2027-04-25"
 category: "Retention"
 title: "The 30-day retention experiment"
 status: "published"

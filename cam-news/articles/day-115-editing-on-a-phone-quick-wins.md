@@ -1,6 +1,7 @@
 ---
 day: 115
 date: "2027-03-28"
+updated: "2027-03-28"
 category: "Content"
 title: "Editing on a phone: quick wins"
 status: "published"

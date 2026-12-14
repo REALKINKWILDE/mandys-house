@@ -1,6 +1,7 @@
 ---
 day: 158
 date: "2027-05-10"
+updated: "2027-05-10"
 category: "Tech"
 title: "Camera settings to lock and forget"
 status: "published"

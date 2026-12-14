@@ -1,6 +1,7 @@
 ---
 day: 319
 date: "2027-10-18"
+updated: "2027-10-18"
 category: "Business & Scaling"
 title: "Agency contracts: what to check"
 status: "published"

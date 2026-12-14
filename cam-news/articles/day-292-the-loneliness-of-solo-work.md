@@ -1,6 +1,7 @@
 ---
 day: 292
 date: "2027-09-21"
+updated: "2027-09-21"
 category: "Mindset & Health"
 title: "The loneliness of solo work"
 status: "published"

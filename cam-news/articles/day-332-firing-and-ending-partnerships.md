@@ -1,6 +1,7 @@
 ---
 day: 332
 date: "2027-10-31"
+updated: "2027-10-31"
 category: "Business & Scaling"
 title: "Firing and ending partnerships"
 status: "published"

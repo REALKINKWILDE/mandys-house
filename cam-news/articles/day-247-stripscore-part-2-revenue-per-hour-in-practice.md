@@ -1,6 +1,7 @@
 ---
 day: 247
 date: "2027-08-07"
+updated: "2027-08-07"
 category: "StripScore"
 series: "StripScore Deep Dive — Part 2"
 title: "StripScore Part 2: revenue per hour in practice"

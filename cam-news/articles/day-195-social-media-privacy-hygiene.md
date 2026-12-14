@@ -1,6 +1,7 @@
 ---
 day: 195
 date: "2027-06-16"
+updated: "2027-06-16"
 category: "Safety"
 title: "Social media privacy hygiene"
 status: "published"

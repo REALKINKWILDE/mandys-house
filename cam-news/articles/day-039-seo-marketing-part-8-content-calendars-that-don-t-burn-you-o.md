@@ -1,6 +1,7 @@
 ---
 day: 39
 date: "2027-01-11"
+updated: "2027-01-11"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 8"
 title: "SEO & Marketing Part 8: Content calendars that don't burn you out"

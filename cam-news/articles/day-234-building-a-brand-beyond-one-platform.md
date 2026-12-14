@@ -1,6 +1,7 @@
 ---
 day: 234
 date: "2027-07-25"
+updated: "2027-07-25"
 category: "Industry"
 title: "Building a brand beyond one platform"
 status: "published"

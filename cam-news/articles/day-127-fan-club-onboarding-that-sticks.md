@@ -1,6 +1,7 @@
 ---
 day: 127
 date: "2027-04-09"
+updated: "2027-04-09"
 category: "Retention"
 title: "Fan Club onboarding that sticks"
 status: "published"

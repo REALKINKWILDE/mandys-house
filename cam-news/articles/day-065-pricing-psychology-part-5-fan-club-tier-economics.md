@@ -1,6 +1,7 @@
 ---
 day: 65
 date: "2027-02-06"
+updated: "2027-02-06"
 category: "Monetisation"
 series: "Pricing Psychology — Part 5"
 title: "Pricing Psychology Part 5: Fan Club tier economics"

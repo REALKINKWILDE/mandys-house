@@ -1,6 +1,7 @@
 ---
 day: 157
 date: "2027-05-09"
+updated: "2027-05-09"
 category: "Tech"
 title: "Lighting for different skin tones"
 status: "published"

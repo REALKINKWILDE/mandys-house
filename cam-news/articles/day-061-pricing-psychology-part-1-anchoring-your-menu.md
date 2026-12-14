@@ -1,6 +1,7 @@
 ---
 day: 61
 date: "2027-02-02"
+updated: "2027-02-02"
 category: "Monetisation"
 series: "Pricing Psychology — Part 1"
 title: "Pricing Psychology Part 1: Anchoring your menu"

@@ -1,6 +1,7 @@
 ---
 day: 305
 date: "2027-10-04"
+updated: "2027-10-04"
 category: "Mindset & Health"
 title: "Sustainability review"
 status: "published"

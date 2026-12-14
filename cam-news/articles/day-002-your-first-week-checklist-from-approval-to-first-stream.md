@@ -1,6 +1,7 @@
 ---
 day: 2
 date: "2026-12-05"
+updated: "2026-12-05"
 category: "Tips & Tricks"
 title: "Your first-week checklist: from approval to first stream"
 status: "published"

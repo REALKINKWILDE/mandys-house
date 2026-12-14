@@ -1,6 +1,7 @@
 ---
 day: 288
 date: "2027-09-17"
+updated: "2027-09-17"
 category: "Wellbeing"
 title: "Managing anxiety before going live"
 status: "published"

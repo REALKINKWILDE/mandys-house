@@ -1,6 +1,7 @@
 ---
 day: 200
 date: "2027-06-21"
+updated: "2027-06-21"
 category: "Safety"
 status: "published"
 title: "Bookkeeping from day one"

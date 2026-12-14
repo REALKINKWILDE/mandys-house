@@ -1,6 +1,7 @@
 ---
 day: 215
 date: "2027-07-06"
+updated: "2027-07-06"
 category: "Industry"
 title: "How live camming is changing this year"
 status: "published"

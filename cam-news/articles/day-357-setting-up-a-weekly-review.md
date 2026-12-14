@@ -1,6 +1,7 @@
 ---
 day: 357
 date: "2027-11-25"
+updated: "2027-11-25"
 category: "Review & Planning"
 title: "Setting up a weekly review"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 245
 date: "2027-08-05"
+updated: "2027-08-05"
 category: "Industry"
 title: "Your positioning in the market"
 status: "published"

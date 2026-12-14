@@ -1,6 +1,7 @@
 ---
 day: 62
 date: "2027-02-03"
+updated: "2027-02-03"
 category: "Monetisation"
 series: "Pricing Psychology — Part 2"
 title: "Pricing Psychology Part 2: Bundles and decoys"

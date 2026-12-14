@@ -1,6 +1,7 @@
 ---
 day: 337
 date: "2027-11-05"
+updated: "2027-11-05"
 category: "Review & Planning"
 title: "The year in camming: lessons"
 status: "published"

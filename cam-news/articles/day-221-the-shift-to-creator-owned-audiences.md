@@ -1,6 +1,7 @@
 ---
 day: 221
 date: "2027-07-12"
+updated: "2027-07-12"
 category: "Industry"
 title: "The shift to creator-owned audiences"
 status: "published"

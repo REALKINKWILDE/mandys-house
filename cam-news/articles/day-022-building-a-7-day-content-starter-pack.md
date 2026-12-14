@@ -1,6 +1,7 @@
 ---
 day: 22
 date: "2026-12-25"
+updated: "2026-12-25"
 category: "Tips & Tricks"
 title: "Building a 7-day content starter pack"
 status: "published"

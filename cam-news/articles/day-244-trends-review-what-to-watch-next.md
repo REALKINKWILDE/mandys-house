@@ -1,6 +1,7 @@
 ---
 day: 244
 date: "2027-08-04"
+updated: "2027-08-04"
 category: "Industry"
 title: "Trends review: what to watch next"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 154
 date: "2027-05-06"
+updated: "2027-05-06"
 category: "Tech"
 title: "Audio first: the mic upgrade that matters"
 status: "published"

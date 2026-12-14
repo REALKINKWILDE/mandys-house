@@ -1,6 +1,7 @@
 ---
 day: 31
 date: "2027-01-03"
+updated: "2027-01-03"
 category: "Tips & Tricks"
 title: "Month one: what to change next"
 status: "published"

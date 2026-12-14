@@ -1,6 +1,7 @@
 ---
 day: 124
 date: "2027-04-06"
+updated: "2027-04-06"
 category: "Retention"
 title: "Why returning viewers beat new ones"
 status: "published"

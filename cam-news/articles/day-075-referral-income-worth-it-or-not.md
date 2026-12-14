@@ -1,6 +1,7 @@
 ---
 day: 75
 date: "2027-02-16"
+updated: "2027-02-16"
 category: "Monetisation"
 title: "Referral income: worth it or not"
 status: "published"

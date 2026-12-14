@@ -1,6 +1,7 @@
 ---
 day: 35
 date: "2027-01-07"
+updated: "2027-01-07"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 4"
 title: "SEO & Marketing Part 4: Tags, topics and categories done right"

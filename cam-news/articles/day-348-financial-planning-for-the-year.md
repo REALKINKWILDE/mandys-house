@@ -1,6 +1,7 @@
 ---
 day: 348
 date: "2027-11-16"
+updated: "2027-11-16"
 category: "Review & Planning"
 title: "Financial planning for the year"
 status: "published"

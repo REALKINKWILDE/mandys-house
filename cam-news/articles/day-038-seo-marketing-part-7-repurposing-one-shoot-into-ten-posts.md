@@ -1,6 +1,7 @@
 ---
 day: 38
 date: "2027-01-10"
+updated: "2027-01-10"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 7"
 title: "SEO & Marketing Part 7: Repurposing one shoot into ten posts"

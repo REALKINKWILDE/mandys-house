@@ -1,6 +1,7 @@
 ---
 day: 173
 date: "2027-05-25"
+updated: "2027-05-25"
 category: "Tech"
 title: "Cable management for a clean set"
 status: "published"

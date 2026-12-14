@@ -1,6 +1,7 @@
 ---
 day: 12
 date: "2026-12-15"
+updated: "2026-12-15"
 category: "Tips & Tricks"
 title: "A beginner's guide to private shows"
 status: "published"

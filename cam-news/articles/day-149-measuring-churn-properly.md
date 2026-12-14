@@ -1,6 +1,7 @@
 ---
 day: 149
 date: "2027-05-01"
+updated: "2027-05-01"
 category: "Retention"
 title: "Measuring churn properly"
 status: "published"

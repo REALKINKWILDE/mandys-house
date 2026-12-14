@@ -1,6 +1,7 @@
 ---
 day: 277
 date: "2027-09-06"
+updated: "2027-09-06"
 category: "Wellbeing"
 title: "Boundaries with yourself"
 status: "published"

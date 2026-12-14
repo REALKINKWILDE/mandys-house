@@ -1,6 +1,7 @@
 ---
 day: 307
 date: "2027-10-06"
+updated: "2027-10-06"
 category: "Business & Scaling"
 title: "When to hire your first editor"
 status: "published"

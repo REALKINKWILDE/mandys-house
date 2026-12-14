@@ -1,6 +1,7 @@
 ---
 day: 187
 date: "2027-06-08"
+updated: "2027-06-08"
 category: "Safety"
 title: "Chargebacks: what you're protected from"
 status: "published"

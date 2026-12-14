@@ -1,6 +1,7 @@
 ---
 day: 273
 date: "2027-09-02"
+updated: "2027-09-02"
 category: "StripScore"
 status: "published"
 title: "Common rank mistakes"

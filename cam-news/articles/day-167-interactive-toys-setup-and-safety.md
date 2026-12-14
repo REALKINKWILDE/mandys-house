@@ -1,6 +1,7 @@
 ---
 day: 167
 date: "2027-05-19"
+updated: "2027-05-19"
 category: "Tech"
 title: "Interactive toys: setup and safety"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 79
 date: "2027-02-20"
+updated: "2027-02-20"
 category: "Monetisation"
 title: "Building a whale-worthy VIP experience"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 347
 date: "2027-11-15"
+updated: "2027-11-15"
 category: "Review & Planning"
 title: "Health and boundaries for next year"
 status: "published"

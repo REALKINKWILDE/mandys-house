@@ -1,6 +1,7 @@
 ---
 day: 271
 date: "2027-08-31"
+updated: "2027-08-31"
 category: "StripScore"
 status: "published"
 title: "Rank and revenue: the link"

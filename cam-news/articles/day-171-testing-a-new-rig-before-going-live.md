@@ -1,6 +1,7 @@
 ---
 day: 171
 date: "2027-05-23"
+updated: "2027-05-23"
 category: "Tech"
 title: "Testing a new rig before going live"
 status: "published"

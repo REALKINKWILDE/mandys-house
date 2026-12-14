@@ -1,6 +1,7 @@
 ---
 day: 110
 date: "2027-03-23"
+updated: "2027-03-23"
 category: "Content"
 title: "Turning stream highlights into assets"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 291
 date: "2027-09-20"
+updated: "2027-09-20"
 category: "Mindset & Health"
 title: "Saying no without guilt"
 status: "published"

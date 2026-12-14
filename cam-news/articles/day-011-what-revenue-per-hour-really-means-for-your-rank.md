@@ -1,6 +1,7 @@
 ---
 day: 11
 date: "2026-12-14"
+updated: "2026-12-14"
 category: "Tips & Tricks"
 title: "What revenue per hour really means for your rank"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 4
 date: "2026-12-07"
+updated: "2026-12-07"
 category: "Tips & Tricks"
 title: "The 5-minute pre-stream test that prevents disasters"
 status: "published"

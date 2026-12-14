@@ -1,6 +1,7 @@
 ---
 day: 267
 date: "2027-08-27"
+updated: "2027-08-27"
 category: "StripScore"
 status: "published"
 title: "Rank plateaus: what to do"

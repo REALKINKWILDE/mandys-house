@@ -1,6 +1,7 @@
 ---
 day: 59
 date: "2027-01-31"
+updated: "2027-01-31"
 category: "SEO & Marketing"
 title: "The long tail: evergreen content that keeps giving"
 status: "published"

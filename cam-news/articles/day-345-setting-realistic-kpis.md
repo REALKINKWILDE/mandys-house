@@ -1,6 +1,7 @@
 ---
 day: 345
 date: "2027-11-13"
+updated: "2027-11-13"
 category: "Review & Planning"
 title: "Setting realistic KPIs"
 status: "published"

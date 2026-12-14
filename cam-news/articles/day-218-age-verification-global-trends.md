@@ -1,6 +1,7 @@
 ---
 day: 218
 date: "2027-07-09"
+updated: "2027-07-09"
 category: "Industry"
 title: "Age verification: global trends"
 status: "published"

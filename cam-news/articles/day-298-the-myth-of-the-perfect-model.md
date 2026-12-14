@@ -1,6 +1,7 @@
 ---
 day: 298
 date: "2027-09-27"
+updated: "2027-09-27"
 category: "Mindset & Health"
 title: "The myth of the perfect model"
 status: "published"

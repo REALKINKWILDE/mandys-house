@@ -1,6 +1,7 @@
 ---
 day: 255
 date: "2027-08-15"
+updated: "2027-08-15"
 category: "StripScore"
 title: "The quality signals that count"
 status: "published"

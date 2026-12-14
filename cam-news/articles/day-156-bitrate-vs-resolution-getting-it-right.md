@@ -1,6 +1,7 @@
 ---
 day: 156
 date: "2027-05-08"
+updated: "2027-05-08"
 category: "Tech"
 title: "Bitrate vs resolution: getting it right"
 status: "published"

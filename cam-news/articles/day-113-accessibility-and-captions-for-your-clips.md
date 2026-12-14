@@ -1,6 +1,7 @@
 ---
 day: 113
 date: "2027-03-26"
+updated: "2027-03-26"
 category: "Content"
 title: "Accessibility and captions for your clips"
 status: "published"

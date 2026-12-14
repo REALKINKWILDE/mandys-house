@@ -1,6 +1,7 @@
 ---
 day: 49
 date: "2027-01-21"
+updated: "2027-01-21"
 category: "SEO & Marketing"
 title: "When to post vs when to go live"
 status: "published"

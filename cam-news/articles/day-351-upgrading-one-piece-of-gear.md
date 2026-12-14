@@ -1,6 +1,7 @@
 ---
 day: 351
 date: "2027-11-19"
+updated: "2027-11-19"
 category: "Review & Planning"
 title: "Upgrading one piece of gear"
 status: "published"

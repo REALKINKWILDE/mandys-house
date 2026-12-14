@@ -1,6 +1,7 @@
 ---
 day: 251
 date: "2027-08-11"
+updated: "2027-08-11"
 category: "StripScore"
 title: "StripPoints and contests explained"
 status: "published"

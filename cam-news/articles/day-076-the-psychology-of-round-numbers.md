@@ -1,6 +1,7 @@
 ---
 day: 76
 date: "2027-02-17"
+updated: "2027-02-17"
 category: "Monetisation"
 title: "The psychology of round numbers"
 status: "published"

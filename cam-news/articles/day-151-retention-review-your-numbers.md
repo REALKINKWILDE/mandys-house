@@ -1,6 +1,7 @@
 ---
 day: 151
 date: "2027-05-03"
+updated: "2027-05-03"
 category: "Retention"
 title: "Retention review: your numbers"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 177
 date: "2027-05-29"
+updated: "2027-05-29"
 category: "Tech"
 title: "Updating software without breaking things"
 status: "published"

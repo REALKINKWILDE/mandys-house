@@ -1,6 +1,7 @@
 ---
 day: 24
 date: "2026-12-27"
+updated: "2026-12-27"
 category: "Tips & Tricks"
 title: "Privacy settings to lock before day one"
 status: "published"

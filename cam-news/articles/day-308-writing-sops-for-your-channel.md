@@ -1,6 +1,7 @@
 ---
 day: 308
 date: "2027-10-07"
+updated: "2027-10-07"
 category: "Business & Scaling"
 title: "Writing SOPs for your channel"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 57
 date: "2027-01-29"
+updated: "2027-01-29"
 category: "SEO & Marketing"
 title: "Refresh your profile every quarter"
 status: "published"

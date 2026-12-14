@@ -1,6 +1,7 @@
 ---
 day: 134
 date: "2027-04-16"
+updated: "2027-04-16"
 category: "Retention"
 title: "Lifecycle messaging: new to lapsed"
 status: "published"

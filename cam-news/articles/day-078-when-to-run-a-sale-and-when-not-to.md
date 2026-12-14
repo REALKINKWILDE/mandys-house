@@ -1,6 +1,7 @@
 ---
 day: 78
 date: "2027-02-19"
+updated: "2027-02-19"
 category: "Monetisation"
 title: "When to run a sale (and when not to)"
 status: "published"

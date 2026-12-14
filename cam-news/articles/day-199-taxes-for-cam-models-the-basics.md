@@ -1,6 +1,7 @@
 ---
 day: 199
 date: "2027-06-20"
+updated: "2027-06-20"
 category: "Safety"
 title: "Taxes for cam models: the basics"
 status: "published"

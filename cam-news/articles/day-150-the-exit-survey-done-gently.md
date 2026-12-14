@@ -1,6 +1,7 @@
 ---
 day: 150
 date: "2027-05-02"
+updated: "2027-05-02"
 category: "Retention"
 title: "The exit survey (done gently)"
 status: "published"

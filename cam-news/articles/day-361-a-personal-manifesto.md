@@ -1,6 +1,7 @@
 ---
 day: 361
 date: "2027-11-29"
+updated: "2027-11-29"
 category: "Review & Planning"
 title: "A personal manifesto"
 status: "published"

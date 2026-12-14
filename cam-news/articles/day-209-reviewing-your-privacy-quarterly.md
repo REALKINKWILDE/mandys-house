@@ -1,6 +1,7 @@
 ---
 day: 209
 date: "2027-06-30"
+updated: "2027-06-30"
 category: "Safety"
 status: "published"
 title: "Reviewing your privacy quarterly"

@@ -1,6 +1,7 @@
 ---
 day: 276
 date: "2027-09-05"
+updated: "2027-09-05"
 category: "Wellbeing"
 title: "Camming and your sleep"
 status: "published"

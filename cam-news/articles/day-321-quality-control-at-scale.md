@@ -1,6 +1,7 @@
 ---
 day: 321
 date: "2027-10-20"
+updated: "2027-10-20"
 category: "Business & Scaling"
 title: "Quality control at scale"
 status: "published"

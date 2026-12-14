@@ -1,6 +1,7 @@
 ---
 day: 196
 date: "2027-06-17"
+updated: "2027-06-17"
 category: "Safety"
 title: "Dealing with harassment"
 status: "published"

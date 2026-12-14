@@ -1,6 +1,7 @@
 ---
 day: 114
 date: "2027-03-27"
+updated: "2027-03-27"
 category: "Content"
 title: "Photography basics for better stills"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 336
 date: "2027-11-04"
+updated: "2027-11-04"
 category: "Business & Scaling"
 title: "Next year's strategy"
 status: "published"

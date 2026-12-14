@@ -1,6 +1,7 @@
 ---
 day: 131
 date: "2027-04-13"
+updated: "2027-04-13"
 category: "Retention"
 title: "Knights and moderators: delegation"
 status: "published"

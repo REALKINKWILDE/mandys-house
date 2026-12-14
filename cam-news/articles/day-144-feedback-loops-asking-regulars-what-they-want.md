@@ -1,6 +1,7 @@
 ---
 day: 144
 date: "2027-04-26"
+updated: "2027-04-26"
 category: "Retention"
 title: "Feedback loops: asking regulars what they want"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 252
 date: "2027-08-12"
+updated: "2027-08-12"
 category: "StripScore"
 title: "The New Model window, step by step"
 status: "published"

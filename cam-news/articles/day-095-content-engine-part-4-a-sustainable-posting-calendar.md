@@ -1,6 +1,7 @@
 ---
 day: 95
 date: "2027-03-08"
+updated: "2027-03-08"
 category: "Content"
 series: "Content Engine — Part 4"
 title: "Content Engine Part 4: a sustainable posting calendar"

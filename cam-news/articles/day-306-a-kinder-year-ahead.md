@@ -1,6 +1,7 @@
 ---
 day: 306
 date: "2027-10-05"
+updated: "2027-10-05"
 category: "Mindset & Health"
 title: "A kinder year ahead"
 status: "published"

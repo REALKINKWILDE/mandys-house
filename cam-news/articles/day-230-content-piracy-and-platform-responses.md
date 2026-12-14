@@ -1,6 +1,7 @@
 ---
 day: 230
 date: "2027-07-21"
+updated: "2027-07-21"
 category: "Industry"
 title: "Content piracy and platform responses"
 status: "published"

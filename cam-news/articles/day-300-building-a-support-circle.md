@@ -1,6 +1,7 @@
 ---
 day: 300
 date: "2027-09-29"
+updated: "2027-09-29"
 category: "Mindset & Health"
 title: "Building a support circle"
 status: "published"

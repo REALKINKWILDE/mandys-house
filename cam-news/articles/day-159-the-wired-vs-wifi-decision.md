@@ -1,6 +1,7 @@
 ---
 day: 159
 date: "2027-05-11"
+updated: "2027-05-11"
 category: "Tech"
 title: "The wired-vs-wifi decision"
 status: "published"

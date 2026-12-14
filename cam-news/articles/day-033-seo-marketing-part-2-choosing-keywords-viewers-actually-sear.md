@@ -1,6 +1,7 @@
 ---
 day: 33
 date: "2027-01-05"
+updated: "2027-01-05"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 2"
 title: "SEO & Marketing Part 2: Choosing keywords viewers actually search"

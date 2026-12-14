@@ -1,6 +1,7 @@
 ---
 day: 169
 date: "2027-05-21"
+updated: "2027-05-21"
 category: "Tech"
 title: "Reducing echo in a small room"
 status: "published"

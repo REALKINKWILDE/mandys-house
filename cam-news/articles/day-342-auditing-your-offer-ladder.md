@@ -1,6 +1,7 @@
 ---
 day: 342
 date: "2027-11-10"
+updated: "2027-11-10"
 category: "Review & Planning"
 title: "Auditing your offer ladder"
 status: "published"

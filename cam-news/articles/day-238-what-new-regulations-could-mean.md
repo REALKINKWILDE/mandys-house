@@ -1,6 +1,7 @@
 ---
 day: 238
 date: "2027-07-29"
+updated: "2027-07-29"
 category: "Industry"
 title: "What new regulations could mean"
 status: "published"

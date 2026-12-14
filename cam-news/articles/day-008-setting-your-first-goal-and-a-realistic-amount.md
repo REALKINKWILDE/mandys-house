@@ -1,6 +1,7 @@
 ---
 day: 8
 date: "2026-12-11"
+updated: "2026-12-11"
 category: "Tips & Tricks"
 title: "Setting your first Goal (and a realistic amount)"
 status: "published"

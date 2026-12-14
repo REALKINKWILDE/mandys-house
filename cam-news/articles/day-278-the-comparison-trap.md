@@ -1,6 +1,7 @@
 ---
 day: 278
 date: "2027-09-07"
+updated: "2027-09-07"
 category: "Wellbeing"
 title: "The comparison trap"
 status: "published"

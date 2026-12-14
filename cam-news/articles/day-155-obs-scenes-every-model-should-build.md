@@ -1,6 +1,7 @@
 ---
 day: 155
 date: "2027-05-07"
+updated: "2027-05-07"
 category: "Tech"
 title: "OBS scenes every model should build"
 status: "published"

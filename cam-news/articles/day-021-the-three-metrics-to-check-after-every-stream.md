@@ -1,6 +1,7 @@
 ---
 day: 21
 date: "2026-12-24"
+updated: "2026-12-24"
 category: "Tips & Tricks"
 title: "The three metrics to check after every stream"
 status: "published"

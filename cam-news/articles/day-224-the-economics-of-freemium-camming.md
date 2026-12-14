@@ -1,6 +1,7 @@
 ---
 day: 224
 date: "2027-07-15"
+updated: "2027-07-15"
 category: "Industry"
 title: "The economics of freemium camming"
 status: "published"

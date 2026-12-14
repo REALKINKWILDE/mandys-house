@@ -1,6 +1,7 @@
 ---
 day: 297
 date: "2027-09-26"
+updated: "2027-09-26"
 category: "Mindset & Health"
 title: "Handling criticism"
 status: "published"

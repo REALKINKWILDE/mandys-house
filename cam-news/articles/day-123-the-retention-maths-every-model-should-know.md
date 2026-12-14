@@ -1,6 +1,7 @@
 ---
 day: 123
 date: "2027-04-05"
+updated: "2027-04-05"
 category: "Retention"
 title: "The retention maths every model should know"
 status: "published"

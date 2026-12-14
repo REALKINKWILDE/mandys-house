@@ -1,6 +1,7 @@
 ---
 day: 70
 date: "2027-02-11"
+updated: "2027-02-11"
 category: "Monetisation"
 title: "The economics of a 1,000-token goal"
 status: "published"

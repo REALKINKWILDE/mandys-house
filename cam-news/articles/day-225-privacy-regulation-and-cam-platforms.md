@@ -1,6 +1,7 @@
 ---
 day: 225
 date: "2027-07-16"
+updated: "2027-07-16"
 category: "Industry"
 status: "published"
 title: "Privacy regulation and cam platforms"

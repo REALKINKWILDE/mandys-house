@@ -1,6 +1,7 @@
 ---
 day: 27
 date: "2026-12-30"
+updated: "2026-12-30"
 category: "Tips & Tricks"
 title: "Why multistreaming can hurt your quality"
 status: "published"

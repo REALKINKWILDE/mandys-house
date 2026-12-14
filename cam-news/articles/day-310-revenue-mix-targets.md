@@ -1,6 +1,7 @@
 ---
 day: 310
 date: "2027-10-09"
+updated: "2027-10-09"
 category: "Business & Scaling"
 title: "Revenue mix targets"
 status: "published"

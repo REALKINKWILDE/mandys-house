@@ -1,6 +1,7 @@
 ---
 day: 102
 date: "2027-03-15"
+updated: "2027-03-15"
 category: "Content"
 title: "Collaborating on content safely"
 status: "published"

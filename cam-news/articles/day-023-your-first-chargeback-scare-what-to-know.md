@@ -1,6 +1,7 @@
 ---
 day: 23
 date: "2026-12-26"
+updated: "2026-12-26"
 category: "Tips & Tricks"
 title: "Your first chargeback scare: what to know"
 status: "published"

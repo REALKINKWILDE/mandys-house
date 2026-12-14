@@ -1,6 +1,7 @@
 ---
 day: 364
 date: "2027-12-02"
+updated: "2027-12-02"
 category: "Review & Planning"
 title: "Starting the new year strong"
 status: "published"

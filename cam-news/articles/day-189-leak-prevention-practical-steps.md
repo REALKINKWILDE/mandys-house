@@ -1,6 +1,7 @@
 ---
 day: 189
 date: "2027-06-10"
+updated: "2027-06-10"
 category: "Safety"
 title: "Leak prevention: practical steps"
 status: "published"

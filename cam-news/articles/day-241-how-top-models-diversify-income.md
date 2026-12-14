@@ -1,6 +1,7 @@
 ---
 day: 241
 date: "2027-08-01"
+updated: "2027-08-01"
 category: "Industry"
 title: "How top models diversify income"
 status: "published"

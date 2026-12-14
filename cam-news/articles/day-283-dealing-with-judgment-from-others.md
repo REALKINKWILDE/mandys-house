@@ -1,6 +1,7 @@
 ---
 day: 283
 date: "2027-09-12"
+updated: "2027-09-12"
 category: "Wellbeing"
 title: "Dealing with judgment from others"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 118
 date: "2027-03-31"
+updated: "2027-03-31"
 category: "Content"
 title: "Planning a content month in one afternoon"
 status: "published"

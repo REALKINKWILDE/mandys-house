@@ -1,6 +1,7 @@
 ---
 day: 179
 date: "2027-05-31"
+updated: "2027-05-31"
 category: "Tech"
 title: "Troubleshooting pixelation"
 status: "published"

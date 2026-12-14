@@ -1,6 +1,7 @@
 ---
 day: 266
 date: "2027-08-26"
+updated: "2027-08-26"
 category: "StripScore"
 title: "The 14-day launch experiment"
 status: "published"

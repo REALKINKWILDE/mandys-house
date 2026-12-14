@@ -1,6 +1,7 @@
 ---
 day: 242
 date: "2027-08-02"
+updated: "2027-08-02"
 category: "Industry"
 title: "The myth of passive income"
 status: "published"

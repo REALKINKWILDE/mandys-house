@@ -1,6 +1,7 @@
 ---
 day: 108
 date: "2027-03-21"
+updated: "2027-03-21"
 category: "Content"
 title: "Why consistency beats virality"
 status: "published"

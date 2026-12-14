@@ -1,6 +1,7 @@
 ---
 day: 302
 date: "2027-10-01"
+updated: "2027-10-01"
 category: "Mindset & Health"
 title: "Financial independence basics"
 status: "published"

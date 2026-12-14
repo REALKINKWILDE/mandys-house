@@ -1,6 +1,7 @@
 ---
 day: 37
 date: "2027-01-09"
+updated: "2027-01-09"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 6"
 title: "SEO & Marketing Part 6: Social platform playbooks"

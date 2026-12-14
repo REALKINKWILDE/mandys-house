@@ -1,6 +1,7 @@
 ---
 day: 18
 date: "2026-12-21"
+updated: "2026-12-21"
 category: "Tips & Tricks"
 title: "Why audio matters more than your camera"
 status: "published"

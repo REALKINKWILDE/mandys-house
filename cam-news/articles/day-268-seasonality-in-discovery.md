@@ -1,6 +1,7 @@
 ---
 day: 268
 date: "2027-08-28"
+updated: "2027-08-28"
 category: "StripScore"
 status: "published"
 title: "Seasonality in discovery"

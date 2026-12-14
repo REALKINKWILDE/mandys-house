@@ -1,6 +1,7 @@
 ---
 day: 73
 date: "2027-02-14"
+updated: "2027-02-14"
 category: "Monetisation"
 title: "Group vs ticket shows: which to run"
 status: "published"

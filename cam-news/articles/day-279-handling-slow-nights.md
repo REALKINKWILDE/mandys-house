@@ -1,6 +1,7 @@
 ---
 day: 279
 date: "2027-09-08"
+updated: "2027-09-08"
 category: "Wellbeing"
 title: "Handling slow nights"
 status: "published"

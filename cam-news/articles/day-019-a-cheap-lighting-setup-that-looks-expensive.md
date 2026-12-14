@@ -1,6 +1,7 @@
 ---
 day: 19
 date: "2026-12-22"
+updated: "2026-12-22"
 category: "Tips & Tricks"
 title: "A cheap lighting setup that looks expensive"
 status: "published"

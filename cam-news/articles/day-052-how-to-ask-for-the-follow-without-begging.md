@@ -1,6 +1,7 @@
 ---
 day: 52
 date: "2027-01-24"
+updated: "2027-01-24"
 category: "SEO & Marketing"
 title: "How to ask for the follow without begging"
 status: "published"

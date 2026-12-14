@@ -1,6 +1,7 @@
 ---
 day: 3
 date: "2026-12-06"
+updated: "2026-12-06"
 category: "Tips & Tricks"
 title: "Why your first stream should be short (and what to do in it)"
 status: "published"

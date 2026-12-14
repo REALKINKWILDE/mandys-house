@@ -1,6 +1,7 @@
 ---
 day: 55
 date: "2027-01-27"
+updated: "2027-01-27"
 category: "SEO & Marketing"
 title: "X/Twitter threads that convert"
 status: "published"

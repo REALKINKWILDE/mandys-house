@@ -1,6 +1,7 @@
 ---
 day: 53
 date: "2027-01-25"
+updated: "2027-01-25"
 category: "SEO & Marketing"
 title: "Social proof: using milestones honestly"
 status: "published"

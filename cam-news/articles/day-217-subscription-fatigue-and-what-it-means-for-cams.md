@@ -1,6 +1,7 @@
 ---
 day: 217
 date: "2027-07-08"
+updated: "2027-07-08"
 category: "Industry"
 title: "Subscription fatigue and what it means for cams"
 status: "published"

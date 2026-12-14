@@ -1,6 +1,7 @@
 ---
 day: 240
 date: "2027-07-31"
+updated: "2027-07-31"
 category: "Industry"
 title: "Chargebacks and fraud trends"
 status: "published"

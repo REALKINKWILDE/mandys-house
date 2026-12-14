@@ -1,6 +1,7 @@
 ---
 day: 178
 date: "2027-05-30"
+updated: "2027-05-30"
 category: "Tech"
 title: "A 10-point pre-stream tech checklist"
 status: "published"

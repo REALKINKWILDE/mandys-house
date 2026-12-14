@@ -1,6 +1,7 @@
 ---
 day: 335
 date: "2027-11-03"
+updated: "2027-11-03"
 category: "Business & Scaling"
 title: "Business review: the year"
 status: "published"

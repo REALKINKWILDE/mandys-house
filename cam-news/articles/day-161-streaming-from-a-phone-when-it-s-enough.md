@@ -1,6 +1,7 @@
 ---
 day: 161
 date: "2027-05-13"
+updated: "2027-05-13"
 category: "Tech"
 title: "Streaming from a phone: when it's enough"
 status: "published"

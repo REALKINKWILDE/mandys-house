@@ -1,6 +1,7 @@
 ---
 day: 109
 date: "2027-03-22"
+updated: "2027-03-22"
 category: "Content"
 title: "The 3-post test for a new platform"
 status: "published"

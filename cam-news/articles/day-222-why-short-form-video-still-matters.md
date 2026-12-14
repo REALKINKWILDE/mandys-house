@@ -1,6 +1,7 @@
 ---
 day: 222
 date: "2027-07-13"
+updated: "2027-07-13"
 category: "Industry"
 title: "Why short-form video still matters"
 status: "published"

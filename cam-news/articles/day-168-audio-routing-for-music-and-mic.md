@@ -1,6 +1,7 @@
 ---
 day: 168
 date: "2027-05-20"
+updated: "2027-05-20"
 category: "Tech"
 title: "Audio routing for music and mic"
 status: "published"

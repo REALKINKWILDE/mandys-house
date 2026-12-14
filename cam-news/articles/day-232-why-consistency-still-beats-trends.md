@@ -1,6 +1,7 @@
 ---
 day: 232
 date: "2027-07-23"
+updated: "2027-07-23"
 category: "Industry"
 title: "Why consistency still beats trends"
 status: "published"

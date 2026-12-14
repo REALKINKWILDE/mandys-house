@@ -1,6 +1,7 @@
 ---
 day: 139
 date: "2027-04-21"
+updated: "2027-04-21"
 category: "Retention"
 title: "When a regular leaves: healthy detachment"
 status: "published"

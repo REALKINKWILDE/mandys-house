@@ -1,6 +1,7 @@
 ---
 day: 204
 date: "2027-06-25"
+updated: "2027-06-25"
 category: "Safety"
 status: "published"
 title: "Payment safety and payout details"

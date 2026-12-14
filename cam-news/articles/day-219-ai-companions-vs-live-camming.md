@@ -1,6 +1,7 @@
 ---
 day: 219
 date: "2027-07-10"
+updated: "2027-07-10"
 category: "Industry"
 title: "AI companions vs live camming"
 status: "published"

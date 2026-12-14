@@ -1,6 +1,7 @@
 ---
 day: 343
 date: "2027-11-11"
+updated: "2027-11-11"
 category: "Review & Planning"
 title: "Re-pricing for the new year"
 status: "published"

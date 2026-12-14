@@ -1,6 +1,7 @@
 ---
 day: 63
 date: "2027-02-04"
+updated: "2027-02-04"
 category: "Monetisation"
 series: "Pricing Psychology — Part 3"
 title: "Pricing Psychology Part 3: Goal design and reward framing"

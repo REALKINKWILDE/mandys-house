@@ -323,6 +323,7 @@ def migrate_posts(category_map):
 
         day = int(field("day"))
         date = field("date")
+        updated = field("updated") or date
         title = field("title")
         category = field("category")
         cat_slug = category_map[category]
@@ -333,12 +334,14 @@ def migrate_posts(category_map):
         body = re.sub(r"\n{3,}", "\n\n", body).strip() + "\n"
 
         new_date = dt.date.fromisoformat(date) - dt.timedelta(days=SHIFT)
+        new_updated = dt.date.fromisoformat(updated) - dt.timedelta(days=SHIFT)
         slug = re.sub(r"^day-\d+-", "", os.path.basename(path)[:-3])
 
         fm = [
             "---",
             "title: %s" % yaml_str(title),
             "date: %s" % new_date.isoformat(),
+            "updated: %s" % new_updated.isoformat(),
             "category: %s" % yaml_str(category),
             "category_slug: %s" % cat_slug,
             "day: %d" % day,
@@ -396,6 +399,14 @@ def migrate_roundups(post_urls):
         count = field("articles")
         end_date = period.split("→")[-1].strip()
         new_date = dt.date.fromisoformat(end_date) - dt.timedelta(days=SHIFT)
+        # Roundups derive their date from the period rather than a date: field,
+        # so updated falls back to the same value unless one is set explicitly.
+        updated = field("updated")
+        new_updated = (
+            dt.date.fromisoformat(updated) - dt.timedelta(days=SHIFT)
+            if updated
+            else new_date
+        )
 
         # strip H1 and the *period* line
         body = re.sub(r"^\s*#\s+.*\n+", "", body, count=1)
@@ -431,6 +442,7 @@ def migrate_roundups(post_urls):
             "---",
             "title: %s" % yaml_str("Month %d roundup: %s" % (month, theme)),
             "date: %s" % new_date.isoformat(),
+            "updated: %s" % new_updated.isoformat(),
             "category: Roundup",
             "category_slug: roundups",
             "month: %d" % month,

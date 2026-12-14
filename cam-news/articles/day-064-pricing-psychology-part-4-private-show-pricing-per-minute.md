@@ -1,6 +1,7 @@
 ---
 day: 64
 date: "2027-02-05"
+updated: "2027-02-05"
 category: "Monetisation"
 series: "Pricing Psychology — Part 4"
 title: "Pricing Psychology Part 4: Private show pricing per minute"

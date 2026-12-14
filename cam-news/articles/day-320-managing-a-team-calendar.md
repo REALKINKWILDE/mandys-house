@@ -1,6 +1,7 @@
 ---
 day: 320
 date: "2027-10-19"
+updated: "2027-10-19"
 category: "Business & Scaling"
 title: "Managing a team calendar"
 status: "published"

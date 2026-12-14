@@ -1,6 +1,7 @@
 ---
 day: 284
 date: "2027-09-13"
+updated: "2027-09-13"
 category: "Wellbeing"
 title: "Confidence on camera"
 status: "published"

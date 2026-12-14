@@ -1,6 +1,7 @@
 ---
 day: 111
 date: "2027-03-24"
+updated: "2027-03-24"
 category: "Content"
 title: "Fan-made clips (with consent)"
 status: "published"

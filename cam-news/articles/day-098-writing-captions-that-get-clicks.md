@@ -1,6 +1,7 @@
 ---
 day: 98
 date: "2027-03-11"
+updated: "2027-03-11"
 category: "Content"
 title: "Writing captions that get clicks"
 status: "published"

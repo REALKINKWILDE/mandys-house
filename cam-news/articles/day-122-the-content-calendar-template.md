@@ -1,6 +1,7 @@
 ---
 day: 122
 date: "2027-04-04"
+updated: "2027-04-04"
 category: "Content"
 title: "The content calendar template"
 status: "published"

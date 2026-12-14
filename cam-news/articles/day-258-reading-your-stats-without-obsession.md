@@ -1,6 +1,7 @@
 ---
 day: 258
 date: "2027-08-18"
+updated: "2027-08-18"
 category: "StripScore"
 title: "Reading your stats without obsession"
 status: "published"

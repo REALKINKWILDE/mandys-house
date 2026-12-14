@@ -1,6 +1,7 @@
 ---
 day: 129
 date: "2027-04-11"
+updated: "2027-04-11"
 category: "Retention"
 title: "The welcome-back message (within rules)"
 status: "published"

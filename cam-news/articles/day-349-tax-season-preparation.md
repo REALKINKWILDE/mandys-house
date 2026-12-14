@@ -1,6 +1,7 @@
 ---
 day: 349
 date: "2027-11-17"
+updated: "2027-11-17"
 category: "Review & Planning"
 title: "Tax season preparation"
 status: "published"

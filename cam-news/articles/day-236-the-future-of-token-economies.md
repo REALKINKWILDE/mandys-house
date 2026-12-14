@@ -1,6 +1,7 @@
 ---
 day: 236
 date: "2027-07-27"
+updated: "2027-07-27"
 category: "Industry"
 title: "The future of token economies"
 status: "published"

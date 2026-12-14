@@ -1,6 +1,7 @@
 ---
 day: 176
 date: "2027-05-28"
+updated: "2027-05-28"
 category: "Tech"
 title: "Screen sharing safely"
 status: "published"

@@ -1,6 +1,7 @@
 ---
 day: 119
 date: "2027-04-01"
+updated: "2027-04-01"
 category: "Content"
 title: "Measuring content ROI"
 status: "published"

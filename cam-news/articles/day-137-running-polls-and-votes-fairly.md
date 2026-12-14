@@ -1,6 +1,7 @@
 ---
 day: 137
 date: "2027-04-19"
+updated: "2027-04-19"
 category: "Retention"
 title: "Running polls and votes fairly"
 status: "published"

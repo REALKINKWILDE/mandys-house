@@ -1,6 +1,7 @@
 ---
 day: 214
 date: "2027-07-05"
+updated: "2027-07-05"
 category: "Safety"
 status: "published"
 title: "Safety review: your year"

@@ -1,6 +1,7 @@
 ---
 day: 322
 date: "2027-10-21"
+updated: "2027-10-21"
 category: "Business & Scaling"
 title: "Scaling without burnout"
 status: "published"

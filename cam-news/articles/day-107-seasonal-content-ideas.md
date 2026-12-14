@@ -1,6 +1,7 @@
 ---
 day: 107
 date: "2027-03-20"
+updated: "2027-03-20"
 category: "Content"
 title: "Seasonal content ideas"
 status: "published"

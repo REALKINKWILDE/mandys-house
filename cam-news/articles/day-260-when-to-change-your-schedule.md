@@ -1,6 +1,7 @@
 ---
 day: 260
 date: "2027-08-20"
+updated: "2027-08-20"
 category: "StripScore"
 title: "When to change your schedule"
 status: "published"
