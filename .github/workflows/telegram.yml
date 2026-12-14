@@ -1,0 +1,59 @@
+name: Post new articles to Telegram
+
+# The journal publishes one article a day, on its date. The site rebuilds at
+# 06:17 UTC, so the feed carries that article a few minutes later; this runs
+# shortly after. The evening run is a safety net for a late or failed morning
+# deploy — posting is idempotent, so a second run usually has nothing to do.
+
+on:
+  schedule:
+    - cron: "7 7 * * *"
+    - cron: "7 19 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Print the message instead of sending it
+        type: boolean
+        default: false
+      force_latest:
+        description: Send the newest article even if it has already been sent
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telegram
+  cancel-in-progress: false
+
+jobs:
+  post:
+    name: Post to the channel
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      # The list of already-posted articles lives in the Actions cache rather
+      # than in the repo. Committing it would trigger the Pages workflow on
+      # every post, and the file would then have to satisfy the formatter for
+      # CI to stay green. Keys include the run id because a cache entry is
+      # immutable once written; restore-keys picks the most recent match.
+      - name: Restore posted list
+        uses: actions/cache@v6
+        with:
+          path: telegram-seen.json
+          key: telegram-seen-${{ github.run_id }}
+          restore-keys: telegram-seen-
+
+      - name: Post new articles
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          FORCE_LATEST: ${{ inputs.force_latest }}
+        run: python3 mandys-house/_build/telegram.py
