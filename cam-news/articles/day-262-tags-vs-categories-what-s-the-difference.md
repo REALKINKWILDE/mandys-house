@@ -4,6 +4,7 @@ date: "2027-08-22"
 updated: "2027-08-22"
 category: "StripScore"
 title: "Tags vs categories: what's the difference"
+description: "Three different systems get called \"categories\" in casual conversation, and mixing them up produces bad decisions: tags, broadcaster category, and user leagues."
 status: "published"
 ---
 

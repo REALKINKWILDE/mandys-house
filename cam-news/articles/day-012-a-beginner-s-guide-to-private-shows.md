@@ -4,6 +4,7 @@ date: "2026-12-15"
 updated: "2026-12-15"
 category: "Tips & Tricks"
 title: "A beginner's guide to private shows"
+description: "Private shows are one of the highest-value offers on the platform, and one of the easiest to get wrong."
 status: "published"
 ---
 

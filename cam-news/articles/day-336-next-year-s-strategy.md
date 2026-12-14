@@ -4,6 +4,7 @@ date: "2027-11-04"
 updated: "2027-11-04"
 category: "Business & Scaling"
 title: "Next year's strategy"
+description: "Strategy is the set of choices that decide where you will and will not compete for attention and income. It is not a list of hopes."
 status: "published"
 ---
 

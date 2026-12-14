@@ -5,6 +5,7 @@ updated: "2027-09-02"
 category: "StripScore"
 status: "published"
 title: "Common rank mistakes"
+description: "Most accounts that cannot move the number are making one of eight mistakes. Each is common, each is fixable, and none needs the algorithm explained."
 ---
 
 # Common rank mistakes

@@ -4,6 +4,7 @@ date: "2027-03-15"
 updated: "2027-03-15"
 category: "Content"
 title: "Collaborating on content safely"
+description: "A joint shoot produces the best material either of you will make that month — and it creates the most ways for something to go wrong."
 status: "published"
 ---
 

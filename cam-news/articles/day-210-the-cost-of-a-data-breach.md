@@ -5,6 +5,7 @@ updated: "2027-07-01"
 category: "Safety"
 status: "published"
 title: "The cost of a data breach"
+description: "You will probably be in a data breach at some point. What decides the damage is not the breach but whether your passwords worked anywhere else."
 ---
 
 # The cost of a data breach

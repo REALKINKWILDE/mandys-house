@@ -4,6 +4,7 @@ date: "2027-05-04"
 updated: "2027-05-04"
 category: "Retention"
 title: "Community boundaries at scale"
+description: "Boundaries that work with ten people break at a hundred. Not because the rules are wrong, but because you cannot personally enforce them at that volume."
 status: "published"
 ---
 

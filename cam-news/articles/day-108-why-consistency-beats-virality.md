@@ -4,6 +4,7 @@ date: "2027-03-21"
 updated: "2027-03-21"
 category: "Content"
 title: "Why consistency beats virality"
+description: "A viral post feels like the goal. It is usually a distraction: a spike of attention with nowhere to land, then a return to normal. Build what lasts instead."
 status: "published"
 ---
 

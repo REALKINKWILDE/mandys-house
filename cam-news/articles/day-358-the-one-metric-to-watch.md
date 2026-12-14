@@ -4,6 +4,7 @@ date: "2027-11-26"
 updated: "2027-11-26"
 category: "Review & Planning"
 title: "The one metric to watch"
+description: "Most dashboards show too much, and when everything is measured nothing is watched. If you tracked one number for a year, which tells you the most?"
 status: "published"
 ---
 

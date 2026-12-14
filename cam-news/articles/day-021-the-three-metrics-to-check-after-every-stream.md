@@ -4,6 +4,7 @@ date: "2026-12-24"
 updated: "2026-12-24"
 category: "Tips & Tricks"
 title: "The three metrics to check after every stream"
+description: "Most people check one number after a stream: the total. That number is noisy, it mixes long and short sessions, and it tells you almost nothing about what to change."
 status: "published"
 ---
 

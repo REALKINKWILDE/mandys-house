@@ -4,6 +4,7 @@ date: "2027-11-29"
 updated: "2027-11-29"
 category: "Review & Planning"
 title: "A personal manifesto"
+description: "A manifesto is a short statement of what you are for, what you are against, and how you behave when it is inconvenient. Not a slogan or a business plan."
 status: "published"
 ---
 

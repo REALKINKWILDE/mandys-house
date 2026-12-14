@@ -4,6 +4,7 @@ date: "2027-08-03"
 updated: "2027-08-03"
 category: "Industry"
 title: "Industry events and awards: their value"
+description: "Events and awards sit between real opportunity and expensive theatre. Telling them apart means asking what actually changes after the night."
 status: "published"
 ---
 

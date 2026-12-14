@@ -4,6 +4,7 @@ theme: "StripScore & Discovery Deep Dive"
 period: "2027-08-06 → 2027-09-04"
 articles: 30
 title: "Month 9 Roundup: StripScore & Discovery"
+description: "Month nine works from the one article that defines StripScore: eight factors, a revenue share, and a ranking you can influence without tricks."
 status: "published"
 ---
 

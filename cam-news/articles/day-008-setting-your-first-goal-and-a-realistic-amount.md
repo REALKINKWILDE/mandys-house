@@ -4,6 +4,7 @@ date: "2026-12-11"
 updated: "2026-12-11"
 category: "Tips & Tricks"
 title: "Setting your first Goal (and a realistic amount)"
+description: "A Goal gives viewers something concrete to tip toward. How to pick a realistic amount, write it clearly, and use it in your room."
 status: "published"
 ---
 

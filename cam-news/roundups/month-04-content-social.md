@@ -4,6 +4,7 @@ theme: "Content & Social"
 period: "2027-03-05 → 2027-04-04"
 articles: 31
 title: "Month 4 Roundup: Content & Social"
+description: "Month four: consistency as a system rather than a personality trait. Pillars, batch shooting, the repurposing grid, and a calendar built on your worst week."
 status: "published"
 ---
 

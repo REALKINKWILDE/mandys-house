@@ -4,6 +4,7 @@ date: "2027-12-02"
 updated: "2027-12-02"
 category: "Review & Planning"
 title: "Starting the new year strong"
+description: "The first weeks of a year are usually ruined by ambition: ten goals, a new schedule, a rebrand, and a promise to work harder, all arriving at once."
 status: "published"
 ---
 

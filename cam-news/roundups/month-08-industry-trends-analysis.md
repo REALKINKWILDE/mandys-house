@@ -4,6 +4,7 @@ theme: "Industry Trends & Analysis"
 period: "2027-07-06 → 2027-08-05"
 articles: 31
 title: "Month 8 Roundup: Industry Trends & Analysis"
+description: "Trend writing usually means confident prediction. This month does the opposite: what is documented, what is not, and what to do with the difference."
 status: "published"
 ---
 

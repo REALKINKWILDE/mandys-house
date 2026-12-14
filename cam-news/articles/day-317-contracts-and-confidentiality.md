@@ -4,6 +4,7 @@ date: "2027-10-16"
 updated: "2027-10-16"
 category: "Business & Scaling"
 title: "Contracts and confidentiality"
+description: "The moment money, content, or personal information moves between you and another person, a contract is doing work whether or not one exists on paper."
 status: "published"
 ---
 

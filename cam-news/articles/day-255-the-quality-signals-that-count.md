@@ -4,6 +4,7 @@ date: "2027-08-15"
 updated: "2027-08-15"
 category: "StripScore"
 title: "The quality signals that count"
+description: "\"Quality\" is vague advice until you look at which quality factors the platform actually names."
 status: "published"
 ---
 

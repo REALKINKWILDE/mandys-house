@@ -3,7 +3,8 @@ day: 4
 date: "2026-12-07"
 updated: "2026-12-07"
 category: "Tips & Tricks"
-title: "The 5-minute pre-stream test that prevents disasters"
+title: "The 5-minute pre-stream test"
+description: "Almost every broken stream is preventable. Five minutes before you go live catches the faults that ruin a night: no audio, black video, buffering, missed alerts."
 status: "published"
 ---
 

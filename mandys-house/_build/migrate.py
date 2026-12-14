@@ -321,6 +321,13 @@ def migrate_posts(category_map):
             m = re.search(r"^%s:\s*\"?([^\"\n]*)\"?\s*$" % name, meta_raw, re.M)
             return m.group(1).strip() if m else ""
 
+        def quoted_field(name):
+            # Descriptions are written by yaml_str, so an inner " arrives
+            # escaped. Parse the whole quoted value rather than stopping at
+            # the first quote.
+            m = re.search(r'^%s:\s*"(.*)"\s*$' % name, meta_raw, re.M)
+            return m.group(1).replace('\\"', '"') if m else ""
+
         day = int(field("day"))
         date = field("date")
         updated = field("updated") or date
@@ -345,7 +352,7 @@ def migrate_posts(category_map):
             "category: %s" % yaml_str(category),
             "category_slug: %s" % cat_slug,
             "day: %d" % day,
-            "description: %s" % yaml_str(description_from(body)),
+            "description: %s" % yaml_str(quoted_field("description") or description_from(body)),
             "reading_time: %d" % max(1, round(words_in(body) / 220)),
             "layout: post",
             "---",
@@ -392,6 +399,10 @@ def migrate_roundups(post_urls):
         def field(name):
             m = re.search(r"^%s:\s*\"?([^\"\n]*)\"?\s*$" % name, meta, re.M)
             return m.group(1).strip() if m else ""
+
+        def quoted_field(name):
+            m = re.search(r'^%s:\s*"(.*)"\s*$' % name, meta, re.M)
+            return m.group(1).replace('\\"', '"') if m else ""
 
         month = int(field("month"))
         theme = field("theme").replace("&amp;", "&")
@@ -450,7 +461,7 @@ def migrate_roundups(post_urls):
             "article_count: %s" % (count or "0"),
         ] + hl_lines + [
             "subtitle: %s" % yaml_str("Month %d in review — %s articles distilled to the ones that matter" % (month, count)),
-            "description: %s" % yaml_str(description_from(body)),
+            "description: %s" % yaml_str(quoted_field("description") or description_from(body)),
             "reading_time: %d" % max(1, round(words_in(body) / 220)),
             "layout: roundup",
             "permalink: /roundups/%s/" % slugify(theme),

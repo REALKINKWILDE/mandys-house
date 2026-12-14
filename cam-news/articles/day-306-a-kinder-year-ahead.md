@@ -4,6 +4,7 @@ date: "2027-10-05"
 updated: "2027-10-05"
 category: "Mindset & Health"
 title: "A kinder year ahead"
+description: "This month has been about the person behind the stream: sleep, boundaries, comparison, burnout, money, confidence, voice, support, and planning."
 status: "published"
 ---
 

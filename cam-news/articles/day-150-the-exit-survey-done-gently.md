@@ -4,6 +4,7 @@ date: "2027-05-02"
 updated: "2027-05-02"
 category: "Retention"
 title: "The exit survey (done gently)"
+description: "Asking why someone left is useful and easy to get wrong. The difference is whether the question reads as an invitation or as an interrogation."
 status: "published"
 ---
 

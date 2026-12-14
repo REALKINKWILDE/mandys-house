@@ -4,6 +4,7 @@ date: "2027-11-24"
 updated: "2027-11-24"
 category: "Review & Planning"
 title: "Avoiding the January slump"
+description: "January is a strange month. The seasonal energy is gone, viewers return to routine, spending tightens, and everyone's plans are still theoretical."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-03-22"
 updated: "2027-03-22"
 category: "Content"
 title: "The 3-post test for a new platform"
+description: "A new social channel appears every few months. Most models either ignore it or lose a month building something that produces nothing. Try three posts first."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-09-23"
 updated: "2027-09-23"
 category: "Mindset & Health"
 title: "Avoiding revenge spending"
+description: "A strong month arrives, the payout lands, and within a week it is gone. Not on rent, not on tax, but on the feeling of finally having money."
 status: "published"
 ---
 

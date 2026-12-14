@@ -4,6 +4,7 @@ date: "2027-10-13"
 updated: "2027-10-13"
 category: "Business & Scaling"
 title: "Pricing your time"
+description: "Pricing is not a personality trait. It is a calculation, a boundary and a message. Most people copy a number or guess, then wonder why it feels wrong."
 status: "published"
 ---
 

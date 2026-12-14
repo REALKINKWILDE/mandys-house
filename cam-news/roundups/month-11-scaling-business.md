@@ -4,6 +4,7 @@ theme: "Scaling & Business"
 period: "2027-10-06 → 2027-11-04"
 articles: 30
 title: "Month 11 Roundup: Scaling & Business"
+description: "Month eleven, where the channel becomes a business: the first hire, procedures that survive absence, revenue mix, pricing your time, and studio choices."
 status: "published"
 ---
 

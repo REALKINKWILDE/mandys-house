@@ -4,6 +4,7 @@ date: "2027-09-20"
 updated: "2027-09-20"
 category: "Mindset & Health"
 title: "Saying no without guilt"
+description: "Saying no is the core skill of this work, and you say it to requests, to extra hours, to pushy viewers, and to the voice that says you owe someone."
 status: "published"
 ---
 

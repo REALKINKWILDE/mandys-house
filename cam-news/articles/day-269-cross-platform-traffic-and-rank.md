@@ -5,6 +5,7 @@ updated: "2027-08-29"
 category: "StripScore"
 status: "published"
 title: "Cross-platform traffic and rank"
+description: "External traffic does not move your ranking directly. It moves it the only way that matters: by producing income from people who would not otherwise have arrived."
 ---
 
 # Cross-platform traffic and rank

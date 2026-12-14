@@ -4,6 +4,7 @@ date: "2027-10-26"
 updated: "2027-10-26"
 category: "Business & Scaling"
 title: "Diversifying income within the rules"
+description: "Diversification is usually sold as safety: more streams, no single failure point. Here it only works if every stream stays inside the platform rules."
 status: "published"
 ---
 

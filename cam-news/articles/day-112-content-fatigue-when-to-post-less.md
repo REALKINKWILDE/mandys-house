@@ -4,6 +4,7 @@ date: "2027-03-25"
 updated: "2027-03-25"
 category: "Content"
 title: "Content fatigue: when to post less"
+description: "Content fatigue is not laziness. It happens when the schedule outgrows the reasons you started. The fix is usually to post less, not to try harder."
 status: "published"
 ---
 

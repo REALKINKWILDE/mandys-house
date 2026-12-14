@@ -4,6 +4,7 @@ date: "2027-03-23"
 updated: "2027-03-23"
 category: "Content"
 title: "Turning stream highlights into assets"
+description: "Your stream is already producing content. Most of it disappears the moment you stop broadcasting."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-03-20"
 updated: "2027-03-20"
 category: "Content"
 title: "Seasonal content ideas"
+description: "Seasonal content does two things at once: it gives you a reason to post that is not \"here is another photo\", and it gives the audience a reason to look."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-05-07"
 updated: "2027-05-07"
 category: "Tech"
 title: "OBS scenes every model should build"
+description: "Scenes are OBS's way of switching between arrangements of sources — camera, overlays, a break screen — without rebuilding anything mid-stream."
 status: "published"
 ---
 

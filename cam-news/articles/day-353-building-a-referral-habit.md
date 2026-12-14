@@ -4,6 +4,7 @@ date: "2027-11-21"
 updated: "2027-11-21"
 category: "Review & Planning"
 title: "Building a referral habit"
+description: "Referrals can be a useful secondary income and a way to help people who genuinely want to start. They can also become spam, misrepresentation, or a rules problem."
 status: "published"
 ---
 

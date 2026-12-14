@@ -4,6 +4,7 @@ date: "2027-01-26"
 updated: "2027-01-26"
 category: "SEO & Marketing"
 title: "Reddit: finding your niche communities"
+description: "Reddit is the best and worst marketing channel available to an adult creator. Best, because communities are genuinely targeted."
 status: "published"
 ---
 

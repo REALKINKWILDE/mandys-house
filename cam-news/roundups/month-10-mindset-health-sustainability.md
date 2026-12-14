@@ -4,6 +4,7 @@ theme: "Mindset, Health & Sustainability"
 period: "2027-09-05 → 2027-10-05"
 articles: 31
 title: "Month 10 Roundup: Mindset, Health & Sustainability"
+description: "Month ten is for the person behind the stream: sleep, burnout, boundaries with viewers and with yourself, the comparison trap, confidence and voice care."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-05-19"
 updated: "2027-05-19"
 category: "Tech"
 title: "Interactive toys: setup and safety"
+description: "Interactive toys are one of the few features that genuinely change what a stream is: the audience can affect the room in real time."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-03-09"
 updated: "2027-03-09"
 category: "Content"
 title: "The 80/20 rule for promo vs value"
+description: "The rule is simple to state and hard to practise: for every ten things you post, roughly eight should give something and two should ask for something."
 status: "published"
 ---
 

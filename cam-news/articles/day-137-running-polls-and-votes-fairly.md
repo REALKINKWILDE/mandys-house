@@ -4,6 +4,7 @@ date: "2027-04-19"
 updated: "2027-04-19"
 category: "Retention"
 title: "Running polls and votes fairly"
+description: "Polls are one of the cheapest ways to make a room feel like a group rather than an audience."
 status: "published"
 ---
 

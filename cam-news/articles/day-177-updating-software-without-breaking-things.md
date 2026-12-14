@@ -4,6 +4,7 @@ date: "2027-05-29"
 updated: "2027-05-29"
 category: "Tech"
 title: "Updating software without breaking things"
+description: "Updates fix things and occasionally break things. The trick is not to avoid them — an out-of-date browser is a security problem — but to choose when they land."
 status: "published"
 ---
 

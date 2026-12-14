@@ -4,6 +4,7 @@ date: "2027-04-29"
 updated: "2027-04-29"
 category: "Retention"
 title: "Seasonal events for retention"
+description: "Retention is mostly rhythm. Seasonal events are the exceptions to the rhythm — the moments that make a month memorable rather than merely consistent."
 status: "published"
 ---
 

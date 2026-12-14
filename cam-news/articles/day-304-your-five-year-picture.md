@@ -4,6 +4,7 @@ date: "2027-10-03"
 updated: "2027-10-03"
 category: "Mindset & Health"
 title: "Your five-year picture"
+description: "Five years is long enough for small decisions to compound and short enough to imagine. Most models never draw the picture, so the years drift."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-07-30"
 updated: "2027-07-30"
 category: "Industry"
 title: "VR and immersive cams"
+description: "VR is the one future-of-camming claim that comes with documentation instead of speculation. It exists, it has requirements, and it has costs."
 status: "published"
 ---
 

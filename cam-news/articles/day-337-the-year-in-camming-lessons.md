@@ -4,6 +4,7 @@ date: "2027-11-05"
 updated: "2027-11-05"
 category: "Review & Planning"
 title: "The year in camming: lessons"
+description: "A year of streaming produces a lot of experience and surprisingly little knowledge, unless you stop to extract it. Lessons are not the same as memories."
 status: "published"
 ---
 

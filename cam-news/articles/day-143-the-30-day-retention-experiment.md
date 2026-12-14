@@ -4,6 +4,7 @@ date: "2027-04-25"
 updated: "2027-04-25"
 category: "Retention"
 title: "The 30-day retention experiment"
+description: "You can read about retention forever. At some point you have to run one change for thirty days and see what happens. This is how to do that without fooling yourself."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-03-13"
 updated: "2027-03-13"
 category: "Content"
 title: "Behind-the-scenes content that builds trust"
+description: "People who have seen the messy side believe the polished side. Behind-the-scenes posts are cheap trust, because the material already exists."
 status: "published"
 ---
 

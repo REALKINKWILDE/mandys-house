@@ -4,6 +4,7 @@ date: "2027-04-04"
 updated: "2027-04-04"
 category: "Content"
 title: "The content calendar template"
+description: "Everything from this month on one page: the calendar you can copy, print or retype. The format matters less than the habit of filling it in."
 status: "published"
 ---
 

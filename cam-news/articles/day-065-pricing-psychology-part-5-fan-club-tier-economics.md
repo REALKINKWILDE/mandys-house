@@ -4,7 +4,8 @@ date: "2027-02-06"
 updated: "2027-02-06"
 category: "Monetisation"
 series: "Pricing Psychology — Part 5"
-title: "Pricing Psychology Part 5: Fan Club tier economics"
+title: "Pricing Psychology 5: Fan Club tiers"
+description: "A Fan Club earns without you being live, so its maths is different. How to price tiers, and what each tier should give the member."
 status: "published"
 ---
 

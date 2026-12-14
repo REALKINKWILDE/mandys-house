@@ -4,6 +4,7 @@ date: "2027-03-12"
 updated: "2027-03-12"
 category: "Content"
 title: "Your visual identity across platforms"
+description: "Visual identity is not a logo. For most models it is four decisions, applied consistently: the photo, the colours, the typeface, and the framing."
 status: "published"
 ---
 

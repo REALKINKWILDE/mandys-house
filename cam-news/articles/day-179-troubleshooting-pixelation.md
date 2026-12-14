@@ -4,6 +4,7 @@ date: "2027-05-31"
 updated: "2027-05-31"
 category: "Tech"
 title: "Troubleshooting pixelation"
+description: "Pixelation — blocky squares, smeared motion, a face that dissolves when you move — is a bandwidth symptom, almost always."
 status: "published"
 ---
 

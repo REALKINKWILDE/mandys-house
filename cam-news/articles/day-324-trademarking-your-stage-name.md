@@ -4,6 +4,7 @@ date: "2027-10-23"
 updated: "2027-10-23"
 category: "Business & Scaling"
 title: "Trademarking your stage name"
+description: "A stage name is an asset. It is how viewers find you, how collaborators refer to you, and how your work is credited. Protecting it is part branding, part law."
 status: "published"
 ---
 

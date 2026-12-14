@@ -4,6 +4,7 @@ date: "2027-05-11"
 updated: "2027-05-11"
 category: "Tech"
 title: "The wired-vs-wifi decision"
+description: "The least interesting article of the month and the one most likely to fix your stream. Wi-Fi causes most faults that people blame on their camera."
 status: "published"
 ---
 

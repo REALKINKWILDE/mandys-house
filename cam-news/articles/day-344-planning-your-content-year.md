@@ -4,6 +4,7 @@ date: "2027-11-12"
 updated: "2027-11-12"
 category: "Review & Planning"
 title: "Planning your content year"
+description: "A content year is not a list of 365 ideas. It is a small number of themes, a sustainable cadence, and a bank of material that covers the weeks when life intervenes."
 status: "published"
 ---
 

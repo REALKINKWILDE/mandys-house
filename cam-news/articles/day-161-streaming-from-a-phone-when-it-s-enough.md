@@ -4,6 +4,7 @@ date: "2027-05-13"
 updated: "2027-05-13"
 category: "Tech"
 title: "Streaming from a phone: when it's enough"
+description: "A phone is not a compromise. For some shows it is genuinely the better tool, and for a first month it is often the only sensible option."
 status: "published"
 ---
 

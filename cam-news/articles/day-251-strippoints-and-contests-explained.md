@@ -4,6 +4,7 @@ date: "2027-08-11"
 updated: "2027-08-11"
 category: "StripScore"
 title: "StripPoints and contests explained"
+description: "StripPoints are not StripScore. They sound similar, they appear side by side in conversation, and they do completely different jobs."
 status: "published"
 ---
 

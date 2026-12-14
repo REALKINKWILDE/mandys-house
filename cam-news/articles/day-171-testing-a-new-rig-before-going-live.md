@@ -4,6 +4,7 @@ date: "2027-05-23"
 updated: "2027-05-23"
 category: "Tech"
 title: "Testing a new rig before going live"
+description: "A new camera, a new microphone, a new machine, a re-cabled desk — every change is a chance to discover a problem in front of an audience."
 status: "published"
 ---
 

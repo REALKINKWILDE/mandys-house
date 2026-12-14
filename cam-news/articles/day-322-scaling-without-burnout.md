@@ -4,6 +4,7 @@ date: "2027-10-21"
 updated: "2027-10-21"
 category: "Business & Scaling"
 title: "Scaling without burnout"
+description: "Growth has a cost, and the cost is usually paid in hours first. That is why channels expand and then collapse: the business outgrows the person."
 status: "published"
 ---
 

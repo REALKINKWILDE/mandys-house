@@ -4,6 +4,7 @@ date: "2027-03-14"
 updated: "2027-03-14"
 category: "Content"
 title: "Handling leaks of your teasers"
+description: "Sooner or later someone reposts something of yours. It may be a teaser, a still, a clip. The first time is unpleasant; the tenth is routine."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-01-27"
 updated: "2027-01-27"
 category: "SEO & Marketing"
 title: "X/Twitter threads that convert"
+description: "A thread is the only format on X where you can say more than one thing. Used well, it builds trust and sends people to your profile."
 status: "published"
 ---
 

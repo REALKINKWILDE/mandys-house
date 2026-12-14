@@ -4,6 +4,7 @@ date: "2027-10-19"
 updated: "2027-10-19"
 category: "Business & Scaling"
 title: "Managing a team calendar"
+description: "Once more than one person contributes, the calendar becomes the operating system. It decides when you stream, when an editor delivers, and who covers chat."
 status: "published"
 ---
 

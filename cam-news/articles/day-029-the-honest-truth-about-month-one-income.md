@@ -4,6 +4,7 @@ date: "2027-01-01"
 updated: "2027-01-01"
 category: "Tips & Tricks"
 title: "The honest truth about month-one income"
+description: "Nobody tells new models the truth about month one, so the disappointment hurts more than it should. Here is the honest version, and what to track."
 status: "published"
 ---
 

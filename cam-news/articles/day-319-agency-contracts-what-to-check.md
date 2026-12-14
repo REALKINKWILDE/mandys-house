@@ -4,6 +4,7 @@ date: "2027-10-18"
 updated: "2027-10-18"
 category: "Business & Scaling"
 title: "Agency contracts: what to check"
+description: "An agency promises to handle the parts of the business you do not want to: promotion, bookings, admin, or negotiation. Sometimes that is genuinely useful."
 status: "published"
 ---
 

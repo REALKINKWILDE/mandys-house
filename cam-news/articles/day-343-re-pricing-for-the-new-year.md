@@ -4,6 +4,7 @@ date: "2027-11-11"
 updated: "2027-11-11"
 category: "Review & Planning"
 title: "Re-pricing for the new year"
+description: "The new year is a natural moment to reprice, because you have a year of data and a reason to change that viewers understand."
 status: "published"
 ---
 

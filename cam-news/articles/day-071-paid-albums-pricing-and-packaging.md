@@ -4,6 +4,7 @@ date: "2027-02-12"
 updated: "2027-02-12"
 category: "Monetisation"
 title: "Paid albums: pricing and packaging"
+description: "A paid album sells while you are asleep, so packaging matters more than price. How to group, price and describe an album people buy."
 status: "published"
 ---
 

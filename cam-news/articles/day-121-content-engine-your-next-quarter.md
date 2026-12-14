@@ -5,6 +5,7 @@ updated: "2027-04-03"
 category: "Content"
 series: "Content Engine — Part 5"
 title: "Content Engine: your next quarter"
+description: "A month of content work is enough to build the system. It is not enough to prove it. This is the review that turns four weeks of practice into a ninety-day plan."
 status: "published"
 ---
 

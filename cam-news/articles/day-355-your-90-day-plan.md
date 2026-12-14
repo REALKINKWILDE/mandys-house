@@ -4,6 +4,7 @@ date: "2027-11-23"
 updated: "2027-11-23"
 category: "Review & Planning"
 title: "Your 90-day plan"
+description: "Ninety days is long enough to change something and short enough to stay interested."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-11-16"
 updated: "2027-11-16"
 category: "Review & Planning"
 title: "Financial planning for the year"
+description: "General information, not financial advice. A structure for planning a year of variable income, so a quiet month is inconvenient rather than catastrophic."
 status: "published"
 ---
 

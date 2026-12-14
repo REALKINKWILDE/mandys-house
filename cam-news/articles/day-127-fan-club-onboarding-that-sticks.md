@@ -4,6 +4,7 @@ date: "2027-04-09"
 updated: "2027-04-09"
 category: "Retention"
 title: "Fan Club onboarding that sticks"
+description: "Subscriptions do not churn at renewal. They churn in the first week, when someone pays, gets nothing immediately, and quietly decides the badge was enough."
 status: "published"
 ---
 

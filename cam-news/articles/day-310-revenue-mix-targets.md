@@ -4,6 +4,7 @@ date: "2027-10-09"
 updated: "2027-10-09"
 category: "Business & Scaling"
 title: "Revenue mix targets"
+description: "A channel with one revenue source has one point of failure. Revenue mix is the deliberate balance between them, so a quiet week does not sink a month."
 status: "published"
 ---
 

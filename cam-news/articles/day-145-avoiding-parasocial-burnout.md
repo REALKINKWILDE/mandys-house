@@ -4,6 +4,7 @@ date: "2027-04-27"
 updated: "2027-04-27"
 category: "Retention"
 title: "Avoiding parasocial burnout"
+description: "A parasocial relationship is one where the feeling is real but one-sided. Your viewers know a version of you; you know fragments of hundreds of them."
 status: "published"
 ---
 

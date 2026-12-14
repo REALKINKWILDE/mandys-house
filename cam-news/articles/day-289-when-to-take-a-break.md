@@ -4,6 +4,7 @@ date: "2027-09-18"
 updated: "2027-09-18"
 category: "Wellbeing"
 title: "When to take a break"
+description: "Most models take a break eventually — usually later than they should, and often as a collapse rather than a decision."
 status: "published"
 ---
 

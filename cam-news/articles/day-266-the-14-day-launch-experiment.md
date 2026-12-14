@@ -4,6 +4,7 @@ date: "2027-08-26"
 updated: "2027-08-26"
 category: "StripScore"
 title: "The 14-day launch experiment"
+description: "The first fortnight on a new account is the only time you have a clear baseline. Most people spend it panicking instead of collecting numbers."
 status: "published"
 ---
 

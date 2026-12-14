@@ -4,6 +4,7 @@ date: "2027-06-12"
 updated: "2027-06-12"
 category: "Safety"
 title: "Consent and content: keeping records"
+description: "Consent on a platform is not a vibe. It is a documented state: who is verified, on which account, and who agreed to what."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-07-27"
 updated: "2027-07-27"
 category: "Industry"
 title: "The future of token economies"
+description: "Token systems are the plumbing of this industry, and plumbing is invisible until it changes."
 status: "published"
 ---
 

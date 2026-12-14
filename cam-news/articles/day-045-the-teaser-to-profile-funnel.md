@@ -4,6 +4,7 @@ date: "2027-01-17"
 updated: "2027-01-17"
 category: "SEO & Marketing"
 title: "The teaser-to-profile funnel"
+description: "A teaser has one job: earn a click to your profile. A profile has one job: earn a click into your room. Most people improve neither."
 status: "published"
 ---
 

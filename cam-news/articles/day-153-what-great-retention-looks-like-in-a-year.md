@@ -4,6 +4,7 @@ date: "2027-05-05"
 updated: "2027-05-05"
 category: "Retention"
 title: "What great retention looks like in a year"
+description: "Retention is invisible day to day. Knowing what a healthy year looks like helps, because otherwise small decisions read as nothing happening."
 status: "published"
 ---
 

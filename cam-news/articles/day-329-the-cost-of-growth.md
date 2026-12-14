@@ -4,6 +4,7 @@ date: "2027-10-28"
 updated: "2027-10-28"
 category: "Business & Scaling"
 title: "The cost of growth"
+description: "Growth is usually described in revenue terms: more hours, more output, more income."
 status: "published"
 ---
 

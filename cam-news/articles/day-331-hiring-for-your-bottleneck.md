@@ -4,6 +4,7 @@ date: "2027-10-30"
 updated: "2027-10-30"
 category: "Business & Scaling"
 title: "Hiring for your bottleneck"
+description: "Most bad hires happen for a simple reason: the role was designed around what the owner dislikes, not around what limits the business."
 status: "published"
 ---
 

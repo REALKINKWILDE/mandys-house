@@ -4,6 +4,7 @@ date: "2027-11-17"
 updated: "2027-11-17"
 category: "Review & Planning"
 title: "Tax season preparation"
+description: "Tax season is a process, not a panic. The difference between a stressful week and a manageable one is almost entirely preparation done months earlier."
 status: "published"
 ---
 

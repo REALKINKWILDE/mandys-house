@@ -4,6 +4,7 @@ date: "2027-11-08"
 updated: "2027-11-08"
 category: "Review & Planning"
 title: "Rebuilding your profile for the new year"
+description: "Profiles drift. A photo stays up two years after the haircut, the bio still describes a schedule you abandoned, and the menu lists an item you would rather not do."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ theme: "Monetisation & Pricing"
 period: "2027-02-02 → 2027-03-04"
 articles: 31
 title: "Month 3 Roundup: Monetisation & Pricing"
+description: "The money mechanics: anchoring, bundles, goal design, private pricing, and how to raise a price without losing the people who pay it."
 status: "published"
 ---
 

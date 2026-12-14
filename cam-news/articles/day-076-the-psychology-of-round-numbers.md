@@ -4,6 +4,7 @@ date: "2027-02-17"
 updated: "2027-02-17"
 category: "Monetisation"
 title: "The psychology of round numbers"
+description: "Round numbers are easy to read, easy to remember, and easy to say out loud. They are also, sometimes, the reason a price feels arbitrary."
 status: "published"
 ---
 

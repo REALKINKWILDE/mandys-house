@@ -4,6 +4,7 @@ date: "2027-10-07"
 updated: "2027-10-07"
 category: "Business & Scaling"
 title: "Writing SOPs for your channel"
+description: "A standard operating procedure is a short written answer to \"how do we do this here?\". It is not corporate theatre."
 status: "published"
 ---
 

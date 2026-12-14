@@ -4,6 +4,7 @@ date: "2027-01-22"
 updated: "2027-01-22"
 category: "SEO & Marketing"
 title: "The anatomy of a high-click profile photo"
+description: "Your avatar is the smallest, most-seen asset you own. It appears at thumbnail size in a grid of dozens of others, on a phone, often while someone is scrolling fast."
 status: "published"
 ---
 

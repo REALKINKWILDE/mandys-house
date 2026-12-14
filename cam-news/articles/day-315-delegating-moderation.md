@@ -4,6 +4,7 @@ date: "2027-10-14"
 updated: "2027-10-14"
 category: "Business & Scaling"
 title: "Delegating moderation"
+description: "Moderation is the job most often done badly while you are performing. You cannot hold a conversation, watch a room and police a chat at once."
 status: "published"
 ---
 

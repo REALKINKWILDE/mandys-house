@@ -4,6 +4,7 @@ date: "2027-07-28"
 updated: "2027-07-28"
 category: "Industry"
 title: "Data and personalisation in discovery"
+description: "Every platform personalises. Almost none explains how. That leaves a choice: guess at the algorithm, or work on the inputs that are documented."
 status: "published"
 ---
 

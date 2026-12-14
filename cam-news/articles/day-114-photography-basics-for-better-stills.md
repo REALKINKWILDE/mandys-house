@@ -4,6 +4,7 @@ date: "2027-03-27"
 updated: "2027-03-27"
 category: "Content"
 title: "Photography basics for better stills"
+description: "Better stills do not require a better camera. They require one light, one decision about where it goes, and the discipline not to over-edit."
 status: "published"
 ---
 

@@ -4,7 +4,8 @@ date: "2027-02-03"
 updated: "2027-02-03"
 category: "Monetisation"
 series: "Pricing Psychology — Part 2"
-title: "Pricing Psychology Part 2: Bundles and decoys"
+title: "Pricing Psychology 2: bundles and decoys"
+description: "Bundles and decoy prices are useful when they are honest. How to group two or three items at a price that works for you and the viewer."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-04-28"
 updated: "2027-04-28"
 category: "Retention"
 title: "The economics of loyalty"
+description: "Loyalty is usually discussed as a virtue. It is simpler to discuss it as a number: what is a returning viewer worth over a year, and what does it cost to keep them?"
 status: "published"
 ---
 

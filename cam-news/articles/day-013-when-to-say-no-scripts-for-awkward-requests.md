@@ -4,6 +4,7 @@ date: "2026-12-16"
 updated: "2026-12-16"
 category: "Tips & Tricks"
 title: "When to say no: scripts for awkward requests"
+description: "Every model gets requests they do not want. Calm streams come from having answers ready. Simple scripts for saying no without losing the room."
 status: "published"
 ---
 

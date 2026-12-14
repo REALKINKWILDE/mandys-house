@@ -4,6 +4,7 @@ date: "2027-02-16"
 updated: "2027-02-16"
 category: "Monetisation"
 title: "Referral income: worth it or not"
+description: "Stripchat has a referral programme that pays you for bringing fans and other models to the platform. The rates are real and the restrictions are strict."
 status: "published"
 ---
 

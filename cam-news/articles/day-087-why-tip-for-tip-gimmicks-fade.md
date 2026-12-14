@@ -4,6 +4,7 @@ date: "2027-02-28"
 updated: "2027-02-28"
 category: "Monetisation"
 title: "Why 'tip for tip' gimmicks fade"
+description: "Every few months a new gimmick sweeps the platform: a rule that converts each tip into a mechanical response. They work spectacularly for a fortnight and then stop."
 status: "published"
 ---
 

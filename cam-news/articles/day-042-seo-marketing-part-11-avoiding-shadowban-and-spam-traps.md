@@ -4,7 +4,8 @@ date: "2027-01-14"
 updated: "2027-01-14"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 11"
-title: "SEO & Marketing Part 11: Avoiding shadowban and spam traps"
+title: "SEO & Marketing 11: shadowbans"
+description: "\"Shadowban\" is a folk word. Platforms rarely publish a policy by that name, which is exactly why it spreads — an unexplained drop in reach invites a myth."
 status: "published"
 ---
 

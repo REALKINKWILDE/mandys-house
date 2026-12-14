@@ -4,7 +4,8 @@ date: "2027-01-06"
 updated: "2027-01-06"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 3"
-title: "SEO & Marketing Part 3: Writing a bio that ranks and converts"
+title: "SEO & Marketing 3: a bio that converts"
+description: "A profile has two jobs. It has to get found — the rankings half — and it has to make a stranger feel something in about four seconds."
 status: "published"
 ---
 

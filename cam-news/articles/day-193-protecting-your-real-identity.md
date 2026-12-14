@@ -4,6 +4,7 @@ date: "2027-06-14"
 updated: "2027-06-14"
 category: "Safety"
 title: "Protecting your real identity"
+description: "Most identity leaks are not dramatic. They happen because the same photo appeared in two places, or a username was reused, or a delivery address was in a photo."
 status: "published"
 ---
 

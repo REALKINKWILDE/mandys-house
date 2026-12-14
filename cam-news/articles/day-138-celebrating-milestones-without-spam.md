@@ -4,6 +4,7 @@ date: "2027-04-20"
 updated: "2027-04-20"
 category: "Retention"
 title: "Celebrating milestones without spam"
+description: "A milestone is worth marking. It is also the moment an account usually turns into a campaign, and an audience can tell the difference."
 status: "published"
 ---
 

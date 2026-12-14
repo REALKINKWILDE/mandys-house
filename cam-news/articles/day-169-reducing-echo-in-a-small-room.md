@@ -4,9 +4,9 @@ date: "2027-05-21"
 updated: "2027-05-21"
 category: "Tech"
 title: "Reducing echo in a small room"
+description: "Small hard rooms are echo machines. Bare walls, hard floors and a window each bounce sound back at your microphone a fraction of a second late."
 status: "published"
 ---
-
 # Reducing echo in a small room
 
 Small hard rooms are echo machines. Bare walls, hard floors, a bed, a wardrobe and a window: every
@@ -64,7 +64,7 @@ Clap once, sharply, in the position you stream from. Then listen:
 - **A short tail** — there is some room, not enough to worry about.
 - **A distinct flutter or bounce** — you have a problem worth fixing.
 
-Do it before and after each change. It is a crude test and it is remarkably reliable.
+Do it before and after each change. It is a crude test, but it is reliable.
 
 ## Settings that help, and settings that lie
 

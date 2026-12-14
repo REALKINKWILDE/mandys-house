@@ -4,6 +4,7 @@ date: "2027-10-12"
 updated: "2027-10-12"
 category: "Business & Scaling"
 title: "Reinvestment priorities"
+description: "Reinvestment is spending part of the business's income on the business. Done well, it compounds: a better microphone makes every future stream slightly better."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2026-12-23"
 updated: "2026-12-23"
 category: "Tips & Tricks"
 title: "How to end a stream so people come back"
+description: "Most people think hard about the opening and improvise the ending. But the last five minutes are where a good session becomes a returning viewer."
 status: "published"
 ---
 

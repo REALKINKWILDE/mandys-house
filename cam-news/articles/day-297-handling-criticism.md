@@ -4,6 +4,7 @@ date: "2027-09-26"
 updated: "2027-09-26"
 category: "Mindset & Health"
 title: "Handling criticism"
+description: "Criticism arrives in three very different forms, and treating them the same is why it hurts more than it should. How to sort which is which."
 status: "published"
 ---
 

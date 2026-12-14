@@ -4,6 +4,7 @@ date: "2027-01-19"
 updated: "2027-01-19"
 category: "SEO & Marketing"
 title: "Hashtags: what works on adult-friendly platforms"
+description: "Hashtags are one platform's mechanic that everyone treats as a universal law. On Stripchat they are not used at all — the equivalent is a keyword field."
 status: "published"
 ---
 

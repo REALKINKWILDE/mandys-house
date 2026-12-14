@@ -4,6 +4,7 @@ date: "2027-09-27"
 updated: "2027-09-27"
 category: "Mindset & Health"
 title: "The myth of the perfect model"
+description: "There is no perfect model. There is only the version of other people's work that survives editing and reaches your screen."
 status: "published"
 ---
 

@@ -5,6 +5,7 @@ updated: "2027-07-05"
 category: "Safety"
 status: "published"
 title: "Safety review: your year"
+description: "A year of safety work is invisible when it succeeds. Nothing happens, which is the point, and also why people stop. How to review it honestly."
 ---
 
 # Safety review: your year

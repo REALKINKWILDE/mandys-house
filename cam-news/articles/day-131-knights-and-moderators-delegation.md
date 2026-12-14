@@ -4,6 +4,7 @@ date: "2027-04-13"
 updated: "2027-04-13"
 category: "Retention"
 title: "Knights and moderators: delegation"
+description: "Once a room has more than about thirty people in it, you cannot read every message and perform at the same time."
 status: "published"
 ---
 

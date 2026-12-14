@@ -4,6 +4,7 @@ date: "2027-02-19"
 updated: "2027-02-19"
 category: "Monetisation"
 title: "When to run a sale (and when not to)"
+description: "A sale is a tool with a narrow useful range. Used at the right moment it fills a quiet hour; used as a default it quietly resets your price."
 status: "published"
 ---
 

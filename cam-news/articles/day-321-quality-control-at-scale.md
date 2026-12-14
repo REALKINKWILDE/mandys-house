@@ -4,6 +4,7 @@ date: "2027-10-20"
 updated: "2027-10-20"
 category: "Business & Scaling"
 title: "Quality control at scale"
+description: "Quality control is what stops growth from becoming sloppiness. When you are the only person doing the work, quality is a matter of care."
 status: "published"
 ---
 

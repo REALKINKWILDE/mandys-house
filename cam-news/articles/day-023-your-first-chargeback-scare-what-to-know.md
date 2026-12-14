@@ -4,6 +4,7 @@ date: "2026-12-26"
 updated: "2026-12-26"
 category: "Tips & Tricks"
 title: "Your first chargeback scare: what to know"
+description: "A chargeback — or the threat of one — rattles new models. Here's what to understand so you don't panic, and don't get talked into something worse."
 status: "published"
 ---
 

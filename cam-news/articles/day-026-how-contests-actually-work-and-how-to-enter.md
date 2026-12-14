@@ -4,6 +4,7 @@ date: "2026-12-29"
 updated: "2026-12-29"
 category: "Tips & Tricks"
 title: "How contests actually work (and how to enter)"
+description: "Contests can add income and exposure, but they're widely misunderstood — and the details change. Here's the shape of them, and how to use one without burning out."
 status: "published"
 ---
 

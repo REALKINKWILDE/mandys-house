@@ -4,6 +4,7 @@ date: "2027-09-19"
 updated: "2027-09-19"
 category: "Wellbeing"
 title: "Therapy and support networks"
+description: "This work is emotionally demanding in ways that are rarely acknowledged, and it is done in isolation. That combination is exactly what support networks are for."
 status: "published"
 ---
 

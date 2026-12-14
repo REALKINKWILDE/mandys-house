@@ -4,6 +4,7 @@ date: "2027-03-03"
 updated: "2027-03-03"
 category: "Monetisation"
 title: "Your revenue mix target for month three"
+description: "By month three you should know where your money actually comes from. Most models do not — they know the total and guess the rest."
 status: "published"
 ---
 

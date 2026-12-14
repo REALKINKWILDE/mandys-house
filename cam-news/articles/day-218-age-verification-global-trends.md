@@ -4,9 +4,9 @@ date: "2027-07-09"
 updated: "2027-07-09"
 category: "Industry"
 title: "Age verification: global trends"
+description: "Age verification is the clearest trend you can verify, because the platform documents what it does and, in at least one case, how it answered a law."
 status: "published"
 ---
-
 # Age verification: global trends
 
 Age verification is the clearest example of a "trend" you can actually verify, because the platform
@@ -19,14 +19,16 @@ From the Help Centre:
 
 - **Verification is mandatory** before broadcasting, with a passport, ID card or driving licence,
   **both sides photographed**, valid and not a screen or copy.
+
 - **A live selfie step**, and in some cases a photo holding the ID with a handwritten note showing the
   current date and the account username.
+
 - **Images over 500 × 500 pixels**, details clearly readable.
 - **Reviews usually within 24 hours**, with a stated reason if rejected.
 - **Verification is per account.** It does not carry over, and that applies to anyone appearing on
   camera, including on a screen in the background.
 
-That is already a robust regime by industry standards, and it is the baseline against which any new
+That is already a strict regime by industry standards, and it is the baseline against which any new
 requirement should be read.
 
 ## The documented example of legal change
@@ -43,6 +45,7 @@ The platform's response, as documented, includes:
 - **Accounts with more than one registered person** are not shown to UK viewers if the profile
   includes terms related to strangulation or suffocation — covering the Tip Menu, activities, goals,
   show topics and Custom Tags.
+
 - **Pictures and videos depicting those acts are hidden** from UK viewers.
 
 Read the current Guidelines for the exact wording and dates; the point here is the pattern.
@@ -67,11 +70,14 @@ influence is rarely visible to models.
 
 - **Keep your documents current.** An expired ID is the most common rejection reason after image
   quality.
+
 - **Do not assume a rule is global.** Check the current text rather than a forum summary.
 - **Do not assume your region is exempt.** If you are in a jurisdiction with new rules, expect the
   platform to respond, possibly by restricting visibility.
+
 - **Keep your profile wording clean of terms that could trip a regional filter.** That includes Tip
   Menu items, goals, topics and tags — the Guidelines name all four.
+
 - **Know that geo-blocking is a filter**, not a guarantee, and that it can cost you traffic.
 
 ## What you cannot verify
@@ -87,6 +93,7 @@ Three habits, none of which require predicting anything:
 1. **Read the Guidelines quarterly**, and note the "updated" date on any article you rely on.
 2. **Keep your content and wording within uncontroversial bounds**, so a change in a distant
    jurisdiction is unlikely to affect you.
+
 3. **Keep your records in order** — verification, consent, and collaborator documents — so that a
    review is a paperwork exercise rather than a crisis.
 

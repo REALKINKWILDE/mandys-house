@@ -5,6 +5,7 @@ updated: "2027-09-01"
 category: "StripScore"
 status: "published"
 title: "A 90-day rank improvement plan"
+description: "Three blocks of thirty days, each with one job. Everything here maps to a published factor or a documented mechanic — no folklore, no guessing at weights."
 ---
 
 # A 90-day rank improvement plan

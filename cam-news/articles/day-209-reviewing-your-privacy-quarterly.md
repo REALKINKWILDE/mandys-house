@@ -5,6 +5,7 @@ updated: "2027-06-30"
 category: "Safety"
 status: "published"
 title: "Reviewing your privacy quarterly"
+description: "Privacy work decays. Settings change, platforms move defaults, you post in a hurry, and a gap you closed in March is open again in June."
 ---
 
 # Reviewing your privacy quarterly

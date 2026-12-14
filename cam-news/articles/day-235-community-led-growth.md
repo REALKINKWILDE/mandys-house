@@ -4,6 +4,7 @@ date: "2027-07-26"
 updated: "2027-07-26"
 category: "Industry"
 title: "Community-led growth"
+description: "Growth is usually described as something you do to an audience. Community-led growth is something the audience does, if you have built a room worth belonging to."
 status: "published"
 ---
 

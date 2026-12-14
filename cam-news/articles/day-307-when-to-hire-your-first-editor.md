@@ -4,6 +4,7 @@ date: "2027-10-06"
 updated: "2027-10-06"
 category: "Business & Scaling"
 title: "When to hire your first editor"
+description: "Editing is usually the first task worth delegating. It is repetitive, it happens away from the live room, and it can be handed over with a clear brief."
 status: "published"
 ---
 

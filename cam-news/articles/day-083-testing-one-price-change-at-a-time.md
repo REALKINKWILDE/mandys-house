@@ -4,6 +4,7 @@ date: "2027-02-24"
 updated: "2027-02-24"
 category: "Monetisation"
 title: "Testing one price change at a time"
+description: "Most pricing advice fails for one reason: nobody tested it. You changed four things, income went up, and you learned nothing you can repeat."
 status: "published"
 ---
 

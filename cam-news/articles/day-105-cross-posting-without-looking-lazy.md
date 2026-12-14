@@ -4,6 +4,7 @@ date: "2027-03-18"
 updated: "2027-03-18"
 category: "Content"
 title: "Cross-posting without looking lazy"
+description: "Cross-posting is sensible, but it can look like an account that schedules and forgets. The difference is about four minutes of extra work per post."
 status: "published"
 ---
 

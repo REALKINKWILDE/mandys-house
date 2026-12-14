@@ -4,6 +4,7 @@ date: "2027-10-24"
 updated: "2027-10-24"
 category: "Business & Scaling"
 title: "Data and privacy at scale"
+description: "Alone, privacy is mostly about what you show on camera. As the operation grows it becomes a data problem: shared drives, raw footage, and moderators."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-11-02"
 updated: "2027-11-02"
 category: "Business & Scaling"
 title: "Risk management"
+description: "Risk management is the unglamorous work that keeps a good year from being undone by one bad event. It is not about eliminating risk, which is impossible."
 status: "published"
 ---
 

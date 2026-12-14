@@ -4,6 +4,7 @@ date: "2027-10-15"
 updated: "2027-10-15"
 category: "Business & Scaling"
 title: "Building a content team"
+description: "A content team is not a studio or a staff of ten. For most independent performers it is one or two people handling a defined slice of the work."
 status: "published"
 ---
 

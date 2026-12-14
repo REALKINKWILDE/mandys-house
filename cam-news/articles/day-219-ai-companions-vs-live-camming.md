@@ -4,6 +4,7 @@ date: "2027-07-10"
 updated: "2027-07-10"
 category: "Industry"
 title: "AI companions vs live camming"
+description: "Someone declares every few months that AI will replace live camming. The claim deserves examination, because part of it is true and the rest is informative."
 status: "published"
 ---
 

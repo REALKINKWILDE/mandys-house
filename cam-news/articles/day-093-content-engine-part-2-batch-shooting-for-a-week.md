@@ -5,6 +5,7 @@ updated: "2027-03-06"
 category: "Content"
 series: "Content Engine — Part 2"
 title: "Content Engine Part 2: batch shooting for a week"
+description: "Batch shooting turns content from a daily tax into one hour on Sunday. You shoot once, post for a week, and stop thinking about it."
 status: "published"
 ---
 

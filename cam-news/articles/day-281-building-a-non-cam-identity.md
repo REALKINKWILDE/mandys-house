@@ -4,6 +4,7 @@ date: "2027-09-10"
 updated: "2027-09-10"
 category: "Wellbeing"
 title: "Building a non-cam identity"
+description: "This is not a privacy article. When the work becomes the only thing you are, the work gets heavier and the rest of your life gets thinner."
 status: "published"
 ---
 

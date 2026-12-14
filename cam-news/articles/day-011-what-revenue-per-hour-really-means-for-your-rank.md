@@ -4,6 +4,7 @@ date: "2026-12-14"
 updated: "2026-12-14"
 category: "Tips & Tricks"
 title: "What revenue per hour really means for your rank"
+description: "Stripchat's own description of StripScore gives revenue the largest share — roughly 50–80% — and the way that revenue is measured is per hour live."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-01-25"
 updated: "2027-01-25"
 category: "SEO & Marketing"
 title: "Social proof: using milestones honestly"
+description: "Social proof helps a stranger decide you are worth their time. Followers, ratings and a busy chat all help, as long as you use them honestly."
 status: "published"
 ---
 

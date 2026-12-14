@@ -4,6 +4,7 @@ date: "2027-09-28"
 updated: "2027-09-28"
 category: "Mindset & Health"
 title: "Journaling for clarity"
+description: "Thinking in circles feels like thinking. Writing does not allow it. A journal turns vague worry into specific sentences, and sentences can be answered."
 status: "published"
 ---
 

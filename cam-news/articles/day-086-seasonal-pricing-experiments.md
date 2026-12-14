@@ -4,6 +4,7 @@ date: "2027-02-27"
 updated: "2027-02-27"
 category: "Monetisation"
 title: "Seasonal pricing experiments"
+description: "Seasons change demand, and demand changes what a price means. Use the calendar as a free test schedule instead of an excuse to discount."
 status: "published"
 ---
 

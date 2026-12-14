@@ -4,6 +4,7 @@ date: "2027-02-25"
 updated: "2027-02-25"
 category: "Monetisation"
 title: "The menu audit: cutting dead items"
+description: "A menu grows by accretion. You add an item for one person, forget it, add another."
 status: "published"
 ---
 

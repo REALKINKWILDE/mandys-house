@@ -4,6 +4,7 @@ date: "2027-05-25"
 updated: "2027-05-25"
 category: "Tech"
 title: "Cable management for a clean set"
+description: "Cables are the least interesting upgrade and the one that most reliably makes a stream look deliberate."
 status: "published"
 ---
 

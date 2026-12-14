@@ -4,6 +4,7 @@ date: "2027-03-26"
 updated: "2027-03-26"
 category: "Content"
 title: "Accessibility and captions for your clips"
+description: "Captions are not only a kindness to other people. Most video is watched with the sound off, so a captioned clip reaches more viewers than a silent one."
 status: "published"
 ---
 

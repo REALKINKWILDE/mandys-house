@@ -4,6 +4,7 @@ date: "2027-01-21"
 updated: "2027-01-21"
 category: "SEO & Marketing"
 title: "When to post vs when to go live"
+description: "Two different clocks are running: the clock that decides who sees a post, and the clock that decides who is awake and available."
 status: "published"
 ---
 

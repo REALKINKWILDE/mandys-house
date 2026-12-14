@@ -4,6 +4,7 @@ date: "2027-05-20"
 updated: "2027-05-20"
 category: "Tech"
 title: "Audio routing for music and mic"
+description: "Two sound sources in one stream — your voice and everything else — and they need different treatment. Get the routing right and the room sounds like a place."
 status: "published"
 ---
 

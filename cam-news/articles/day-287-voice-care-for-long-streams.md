@@ -4,6 +4,7 @@ date: "2027-09-16"
 updated: "2027-09-16"
 category: "Wellbeing"
 title: "Voice care for long streams"
+description: "Your voice carries most of this work: greeting, chat, jokes, the tone that makes a room feel alive. It is also the last thing anyone thinks about."
 status: "published"
 ---
 

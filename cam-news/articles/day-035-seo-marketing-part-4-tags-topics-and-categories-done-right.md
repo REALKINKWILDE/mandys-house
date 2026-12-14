@@ -4,7 +4,8 @@ date: "2027-01-07"
 updated: "2027-01-07"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 4"
-title: "SEO & Marketing Part 4: Tags, topics and categories done right"
+title: "SEO & Marketing 4: tags and categories"
+description: "Three fields do most of the work in getting the right viewer into your room: your category, your Topic, and your Custom Tags."
 status: "published"
 ---
 

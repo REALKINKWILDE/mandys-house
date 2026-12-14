@@ -4,7 +4,8 @@ date: "2027-01-13"
 updated: "2027-01-13"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 10"
-title: "SEO & Marketing Part 10: Collaborations as a discovery channel"
+title: "SEO & Marketing 10: collaborations"
+description: "A collab is the only channel where the audience is already warm. Someone else built that trust, and for one evening you share it."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-08-24"
 updated: "2027-08-24"
 category: "StripScore"
 title: "Building a follower habit"
+description: "Followers are the only audience the platform lets you notify for free, which makes them the cheapest retention tool you have. How to earn them."
 status: "published"
 ---
 

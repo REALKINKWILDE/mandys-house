@@ -4,6 +4,7 @@ date: "2027-02-22"
 updated: "2027-02-22"
 category: "Monetisation"
 title: "The hidden cost of free requests"
+description: "Every stream produces them: can you do the thing, just quickly, for free. Sometimes it is charming. Over a year it is a line item, and most models never add it up."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-02-20"
 updated: "2027-02-20"
 category: "Monetisation"
 title: "Building a whale-worthy VIP experience"
+description: "The word \"whale\" is industry shorthand for a big spender, and it is worth saying plainly: a whale is a person."
 status: "published"
 ---
 

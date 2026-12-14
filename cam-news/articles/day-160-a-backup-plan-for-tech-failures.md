@@ -4,6 +4,7 @@ date: "2027-05-12"
 updated: "2027-05-12"
 category: "Tech"
 title: "A backup plan for tech failures"
+description: "Something will fail: a cable, a camera, a router, a browser update. The only question is whether you find out at 7:59pm or already know the answer."
 status: "published"
 ---
 

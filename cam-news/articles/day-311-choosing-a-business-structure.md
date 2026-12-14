@@ -4,6 +4,7 @@ date: "2027-10-10"
 updated: "2027-10-10"
 category: "Business & Scaling"
 title: "Choosing a business structure"
+description: "As income grows, the legal shape of your work starts to matter. This article is general information, not legal or tax advice."
 status: "published"
 ---
 

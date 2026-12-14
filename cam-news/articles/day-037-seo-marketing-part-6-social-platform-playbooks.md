@@ -4,7 +4,8 @@ date: "2027-01-09"
 updated: "2027-01-09"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 6"
-title: "SEO & Marketing Part 6: Social platform playbooks"
+title: "SEO & Marketing 6: platform playbooks"
+description: "Every social platform rewards a different behaviour. Posting the same thing everywhere is why most models conclude social media does not work."
 status: "published"
 ---
 

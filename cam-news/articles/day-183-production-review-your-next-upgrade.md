@@ -4,6 +4,7 @@ date: "2027-06-04"
 updated: "2027-06-04"
 category: "Tech"
 title: "Production review: your next upgrade"
+description: "A month of technical work ends with a decision, not a shopping list. One upgrade, chosen because it fixes the thing that is actually limiting you."
 status: "published"
 ---
 

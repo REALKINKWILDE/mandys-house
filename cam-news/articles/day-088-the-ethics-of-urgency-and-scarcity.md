@@ -4,6 +4,7 @@ date: "2027-03-01"
 updated: "2027-03-01"
 category: "Monetisation"
 title: "The ethics of urgency and scarcity"
+description: "Urgency sells. That is why every shop on earth uses it, and why so much of it is fake."
 status: "published"
 ---
 

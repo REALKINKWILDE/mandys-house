@@ -4,6 +4,7 @@ date: "2027-03-28"
 updated: "2027-03-28"
 category: "Content"
 title: "Editing on a phone: quick wins"
+description: "You do not need a desktop editor to make good content. You need four operations, done in the right order, and an export setting that matches where the file is going."
 status: "published"
 ---
 

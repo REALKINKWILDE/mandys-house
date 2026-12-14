@@ -4,6 +4,7 @@ date: "2027-01-24"
 updated: "2027-01-24"
 category: "SEO & Marketing"
 title: "How to ask for the follow without begging"
+description: "Asking for a follow is not the problem. Asking badly is. The difference is whether the request gives the viewer a reason, or simply applies pressure."
 status: "published"
 ---
 

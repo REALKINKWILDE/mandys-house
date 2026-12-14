@@ -4,6 +4,7 @@ theme: "Tech & Production"
 period: "2027-05-06 → 2027-06-04"
 articles: 30
 title: "Month 6 Roundup: Tech & Production"
+description: "Month six: audio and a stable stream are cheap wins that compound. Mics, OBS scenes, bitrate, lighting for different skin tones, echo and backups."
 status: "published"
 ---
 

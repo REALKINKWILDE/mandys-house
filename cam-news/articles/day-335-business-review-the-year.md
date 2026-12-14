@@ -4,6 +4,7 @@ date: "2027-11-03"
 updated: "2027-11-03"
 category: "Business & Scaling"
 title: "Business review: the year"
+description: "A business review is how you turn twelve months of experience into decisions for the next twelve. It is not a scorecard and it is not a judgement."
 status: "published"
 ---
 

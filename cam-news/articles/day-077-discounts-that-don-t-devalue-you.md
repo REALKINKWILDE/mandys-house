@@ -4,6 +4,7 @@ date: "2027-02-18"
 updated: "2027-02-18"
 category: "Monetisation"
 title: "Discounts that don't devalue you"
+description: "A discount is a message about value. Used once, it says \"this is a good moment to buy\". Used constantly, it says \"the real price was never real\"."
 status: "published"
 ---
 

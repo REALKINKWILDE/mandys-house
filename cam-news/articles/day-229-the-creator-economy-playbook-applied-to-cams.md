@@ -4,6 +4,7 @@ date: "2027-07-20"
 updated: "2027-07-20"
 category: "Industry"
 title: "The creator-economy playbook applied to cams"
+description: "The general creator playbook mostly applies here, with two differences: the room is live, and the rules decide where your audience can follow you."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-06-20"
 updated: "2027-06-20"
 category: "Safety"
 title: "Taxes for cam models: the basics"
+description: "Tax is the least interesting part of this work and the one that compounds most expensively if ignored."
 status: "published"
 ---
 

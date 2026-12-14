@@ -5,6 +5,7 @@ updated: "2027-08-30"
 category: "StripScore"
 status: "published"
 title: "The ethics of chasing rank"
+description: "Ranking pressure produces shortcuts, and nearly all of them are forbidden. Where the line sits, and why crossing it is also poor strategy."
 ---
 
 # The ethics of chasing rank

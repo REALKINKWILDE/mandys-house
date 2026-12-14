@@ -4,6 +4,7 @@ date: "2027-03-11"
 updated: "2027-03-11"
 category: "Content"
 title: "Writing captions that get clicks"
+description: "A caption has one job on a discovery feed: earn the next action. Not the follow, not the purchase — the click on your profile. Everything else is a bonus."
 status: "published"
 ---
 

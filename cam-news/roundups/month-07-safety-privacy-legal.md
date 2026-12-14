@@ -4,6 +4,7 @@ theme: "Safety, Privacy & Legal"
 period: "2027-06-05 → 2027-07-05"
 articles: 31
 title: "Month 7 Roundup: Safety, Privacy & Legal"
+description: "Month seven: the controls that exist, the ones that only look like controls, the gap between platform rules and the law, and what to do when something breaks."
 status: "published"
 ---
 

@@ -5,6 +5,7 @@ updated: "2027-03-05"
 category: "Content"
 series: "Content Engine — Part 1"
 title: "Content Engine Part 1: pillars and idea banks"
+description: "Most content plans fail at the same point: the blank page. You sit down to post something, nothing comes, you post a photo with no caption, and the habit dies."
 status: "published"
 ---
 

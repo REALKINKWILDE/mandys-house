@@ -4,6 +4,7 @@ date: "2027-05-28"
 updated: "2027-05-28"
 category: "Tech"
 title: "Screen sharing safely"
+description: "Sharing your screen is a great format: games, music production, browsing, reacting to things."
 status: "published"
 ---
 

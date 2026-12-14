@@ -4,6 +4,7 @@ date: "2027-11-15"
 updated: "2027-11-15"
 category: "Review & Planning"
 title: "Health and boundaries for next year"
+description: "Every plan for next year depends on a body and a mind that can carry it. Not a platitude: it is the constraint that decides whether the plan happens."
 status: "published"
 ---
 

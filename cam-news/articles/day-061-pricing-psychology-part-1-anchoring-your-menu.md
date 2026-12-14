@@ -4,7 +4,8 @@ date: "2027-02-02"
 updated: "2027-02-02"
 category: "Monetisation"
 series: "Pricing Psychology — Part 1"
-title: "Pricing Psychology Part 1: Anchoring your menu"
+title: "Pricing Psychology 1: anchoring your menu"
+description: "Every price is read next to another price. Your Tip Menu is one document, read top to bottom in four seconds. Here is how to order it."
 status: "published"
 ---
 

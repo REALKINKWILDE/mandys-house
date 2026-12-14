@@ -4,6 +4,7 @@ date: "2026-12-12"
 updated: "2026-12-12"
 category: "Tips & Tricks"
 title: "How to pick a schedule you can actually keep"
+description: "The best schedule is not the one with the most hours. It is the one you still keep in three months. Consistency beats intensity, every time."
 status: "published"
 ---
 

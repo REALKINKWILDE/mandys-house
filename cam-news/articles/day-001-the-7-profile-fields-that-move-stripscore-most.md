@@ -4,6 +4,7 @@ date: "2026-12-04"
 updated: "2026-12-04"
 category: "Tips & Tricks"
 title: "The 7 profile fields that move StripScore most"
+description: "Stripchat's own description of StripScore gives revenue the largest share — roughly 50–80% on its page — with profile and broadcast quality making up the rest."
 status: "published"
 ---
 

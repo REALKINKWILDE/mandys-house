@@ -4,6 +4,7 @@ date: "2027-02-14"
 updated: "2027-02-14"
 category: "Monetisation"
 title: "Group vs ticket shows: which to run"
+description: "Two features, similar names, different economics. A Group show charges per minute per viewer; a Ticket show charges a fixed price for the whole thing."
 status: "published"
 ---
 

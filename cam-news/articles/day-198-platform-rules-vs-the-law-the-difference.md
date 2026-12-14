@@ -4,9 +4,9 @@ date: "2027-06-19"
 updated: "2027-06-19"
 category: "Safety"
 title: "Platform rules vs the law: the difference"
+description: "People use \"allowed\" to mean two different things, and the confusion causes real problems. Something can be legal and against the rules."
 status: "published"
 ---
-
 # Platform rules vs the law: the difference
 
 People use "allowed" to mean two different things, and the confusion causes real problems. Something
@@ -38,10 +38,10 @@ If you break these, the consequence is a platform one. Nobody is arrested for me
 
 ## Where the law is stricter
 
-This is the dangerous direction, and it is the reason the Community Guidelines have a section titled
-**Your Local Laws**, which states plainly that all users and models are responsible for understanding
-and following the local laws that apply to them, and that the platform's privacy and safety tools do
-not remove that responsibility.
+This is the dangerous direction. It is why the Community Guidelines have a section titled
+**Your Local Laws**. That section says plainly that every user and model must understand and
+follow the local laws that apply to them. It also says that the platform's privacy and safety
+tools do not remove that responsibility.
 
 Examples of the pattern:
 
@@ -63,6 +63,7 @@ When you are deciding whether to do something:
 1. **Is it legal where I am?** If not, stop. The rules are irrelevant.
 2. **Is it legal where the content will be seen?** This is where things get complicated, and where
    specialised advice is worth having.
+
 3. **Is it allowed on the platform?** If not, it will be removed.
 4. **Is it something I want to do?** The rules and the law are the floor, not the ceiling.
 
@@ -72,8 +73,10 @@ That last line matters. Something can be legal, permitted, and still not somethi
 
 - **The platform is not your lawyer.** Its guidelines explicitly say you remain responsible for your
   own compliance.
+
 - **Enforcement is inconsistent by nature.** Platforms review at scale; a thing that slipped through
   is not a thing that is allowed.
+
 - **Laws change faster than guidelines.** A permitted practice can become a legal problem while the
   help centre still describes it.
 
@@ -82,6 +85,7 @@ That last line matters. Something can be legal, permitted, and still not somethi
 - **Follow the stricter one.** Always.
 - **Ask locally**, once, if the conflict is significant — a lawyer in your jurisdiction knows your
   position; a help centre does not.
+
 - **Document your reasoning**, in case you need to explain a decision later.
 - **Tell the platform** if a rule seems to require something illegal where you are. Support can
   clarify, and they would rather know.

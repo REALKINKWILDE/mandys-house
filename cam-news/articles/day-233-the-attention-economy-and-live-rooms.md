@@ -4,6 +4,7 @@ date: "2027-07-24"
 updated: "2027-07-24"
 category: "Industry"
 title: "The attention economy and live rooms"
+description: "There is more content than there is attention, so attention goes where it is easiest to give. What that means for a live room and a tired viewer."
 status: "published"
 ---
 

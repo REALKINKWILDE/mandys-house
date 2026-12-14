@@ -4,6 +4,7 @@ date: "2027-03-31"
 updated: "2027-03-31"
 category: "Content"
 title: "Planning a content month in one afternoon"
+description: "Monthly planning is not a corporate ritual. Three hours in one afternoon removes roughly three hundred small decisions later in the month."
 status: "published"
 ---
 

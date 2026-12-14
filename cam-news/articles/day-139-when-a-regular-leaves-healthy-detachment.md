@@ -4,6 +4,7 @@ date: "2027-04-21"
 updated: "2027-04-21"
 category: "Retention"
 title: "When a regular leaves: healthy detachment"
+description: "A regular stops coming. There is no message, no explanation. For a week you notice the gap, and for a month you keep half-expecting them."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ theme: "Retention & Community"
 period: "2027-04-05 → 2027-05-05"
 articles: 31
 title: "Month 5 Roundup: Retention & Community"
+description: "Retention is arithmetic dressed as warmth: a returning viewer is worth several new ones, and the cost of keeping them is attention rather than money."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-02-26"
 updated: "2027-02-26"
 category: "Monetisation"
 title: "Subscription vs one-off: the trade-off"
+description: "Tips and private shows are one-off sales. A Fan Club is a subscription. They are different businesses, and treating one like the other costs money."
 status: "published"
 ---
 

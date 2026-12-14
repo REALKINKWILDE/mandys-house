@@ -4,6 +4,7 @@ date: "2027-04-17"
 updated: "2027-04-17"
 category: "Retention"
 title: "Service recovery when you miss a stream"
+description: "You will miss streams. Whether that costs you a week or one regular depends less on the absence than on what you do when you come back."
 status: "published"
 ---
 

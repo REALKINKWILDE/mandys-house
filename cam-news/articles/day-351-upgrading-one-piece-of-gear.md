@@ -4,6 +4,7 @@ date: "2027-11-19"
 updated: "2027-11-19"
 category: "Review & Planning"
 title: "Upgrading one piece of gear"
+description: "The best gear upgrade is the one that removes a specific problem. Most upgrades are bought to feel like progress, then sit in a drawer."
 status: "published"
 ---
 

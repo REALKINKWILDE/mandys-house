@@ -4,6 +4,7 @@ date: "2027-11-30"
 updated: "2027-11-30"
 category: "Review & Planning"
 title: "Letters to your future self"
+description: "A letter to your future self captures what you know now: the lessons, the fears, the things you are proud of. A small, strange, useful tool."
 status: "published"
 ---
 

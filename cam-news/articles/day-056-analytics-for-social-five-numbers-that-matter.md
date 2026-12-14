@@ -4,6 +4,7 @@ date: "2027-01-28"
 updated: "2027-01-28"
 category: "SEO & Marketing"
 title: "Analytics for social: five numbers that matter"
+description: "Most social numbers feel like progress but do not pay you. Five do. Track those, ignore the rest, and spend your time on what brings people in."
 status: "published"
 ---
 

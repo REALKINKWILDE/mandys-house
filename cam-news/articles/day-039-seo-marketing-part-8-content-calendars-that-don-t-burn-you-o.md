@@ -4,7 +4,8 @@ date: "2027-01-11"
 updated: "2027-01-11"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 8"
-title: "SEO & Marketing Part 8: Content calendars that don't burn you out"
+title: "SEO & Marketing 8: calendars that last"
+description: "A content calendar is not a flex. It makes decisions in advance, so a tired Tuesday does not force you to invent a strategy from scratch."
 status: "published"
 ---
 

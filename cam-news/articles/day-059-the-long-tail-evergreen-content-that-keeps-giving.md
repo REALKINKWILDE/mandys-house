@@ -3,7 +3,8 @@ day: 59
 date: "2027-01-31"
 updated: "2027-01-31"
 category: "SEO & Marketing"
-title: "The long tail: evergreen content that keeps giving"
+title: "The long tail: evergreen content"
+description: "Most content has a lifespan measured in hours. A live announcement is dead by tomorrow; a trend post is dead by the weekend."
 status: "published"
 ---
 

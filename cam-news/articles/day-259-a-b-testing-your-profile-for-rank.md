@@ -4,6 +4,7 @@ date: "2027-08-19"
 updated: "2027-08-19"
 category: "StripScore"
 title: "A/B testing your profile for rank"
+description: "You cannot test a ranking you cannot see, but you can test what feeds it. How to change one thing at a time, even with a small audience."
 status: "published"
 ---
 

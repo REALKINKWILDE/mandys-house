@@ -4,7 +4,8 @@ date: "2027-01-15"
 updated: "2027-01-15"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 12"
-title: "SEO & Marketing Part 12: The 90-day SEO action plan"
+title: "SEO & Marketing 12: a 90-day plan"
+description: "Twelve parts is a lot of advice. This is the version you can actually run: three blocks of thirty days, each with one job."
 status: "published"
 ---
 

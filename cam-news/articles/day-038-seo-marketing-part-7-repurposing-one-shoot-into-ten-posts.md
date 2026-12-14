@@ -4,7 +4,8 @@ date: "2027-01-10"
 updated: "2027-01-10"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 7"
-title: "SEO & Marketing Part 7: Repurposing one shoot into ten posts"
+title: "SEO & Marketing 7: one shoot, ten posts"
+description: "Content does not fail because you are not creative. It fails because you are shooting something new every time you want to post."
 status: "published"
 ---
 

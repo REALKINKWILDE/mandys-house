@@ -5,6 +5,7 @@ updated: "2027-06-22"
 category: "Safety"
 status: "published"
 title: "Contracts for collaborations"
+description: "A collab between two models does not need a lawyer. It needs a written agreement, because memory is unreliable and a friendship is worth more."
 ---
 
 # Contracts for collaborations

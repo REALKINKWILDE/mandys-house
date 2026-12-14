@@ -4,9 +4,9 @@ date: "2027-05-26"
 updated: "2027-05-26"
 category: "Tech"
 title: "Choosing a background that brands you"
+description: "Your background is one of the few design choices Stripchat rewards twice: visitors see it first, and the platform says adding one helps your StripScore."
 status: "published"
 ---
-
 # Choosing a background that brands you
 
 Your profile background is one of the few design decisions Stripchat rewards twice: it is the
@@ -28,6 +28,7 @@ And the technical requirements:
 - A background **video must be under 10 GB**.
 - Background images display at roughly **1892 × 364** on a full HD screen, about **390 × 204** on
   mobile.
+
 - The guidance is to **avoid portrait or vertical images**, because they crop badly.
 
 That aspect ratio is the whole design constraint. It is a letterbox, not a poster.
@@ -79,7 +80,7 @@ A moving background signals effort and creates atmosphere. It also:
 
 - **Costs attention** — movement in peripheral vision competes with your content.
 - **Costs bandwidth** to load.
-- **Needs to loop seamlessly**, or the jump is distracting.
+- **The loop must be smooth**, or the jump is distracting.
 - **Must stay under 10 GB**, which is generous but not infinite.
 
 If you use one, keep the movement slow and the loop short. A gentle flicker is atmosphere; a busy

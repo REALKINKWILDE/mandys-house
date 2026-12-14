@@ -4,6 +4,7 @@ date: "2027-03-04"
 updated: "2027-03-04"
 category: "Monetisation"
 title: "Monetisation review: what to change"
+description: "Month three is done. Before moving on, spend thirty minutes deciding what to keep, what to change, and what to stop."
 status: "published"
 ---
 

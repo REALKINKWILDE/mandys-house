@@ -4,6 +4,7 @@ date: "2027-06-13"
 updated: "2027-06-13"
 category: "Safety"
 title: "Age verification: why it's non-negotiable"
+description: "Every platform in this industry is legally required to know that the people on camera are adults."
 status: "published"
 ---
 

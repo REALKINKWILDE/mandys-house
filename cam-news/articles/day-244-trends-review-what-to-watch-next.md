@@ -4,6 +4,7 @@ date: "2027-08-04"
 updated: "2027-08-04"
 category: "Industry"
 title: "Trends review: what to watch next"
+description: "A month of trend articles should end with a method, not a list. How to decide what deserves your attention next quarter and what to ignore."
 status: "published"
 ---
 

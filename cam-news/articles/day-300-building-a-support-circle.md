@@ -4,6 +4,7 @@ date: "2027-09-29"
 updated: "2027-09-29"
 category: "Mindset & Health"
 title: "Building a support circle"
+description: "No one does this work well alone, but the support most models need is not one person."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-10-31"
 updated: "2027-10-31"
 category: "Business & Scaling"
 title: "Firing and ending partnerships"
+description: "Ending a working relationship is normal in business and the part most people avoid until it becomes a crisis. Handled early, it is administrative."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ theme: "SEO & Marketing"
 period: "2027-01-04 → 2027-02-01"
 articles: 29
 title: "Month 2 Roundup: SEO & Marketing"
+description: "Month two was about being found — where viewers come from, the words they search, and how to build a funnel that turns social attention into profile clicks."
 status: "published"
 ---
 

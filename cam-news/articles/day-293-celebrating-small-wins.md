@@ -4,6 +4,7 @@ date: "2027-09-22"
 updated: "2027-09-22"
 category: "Mindset & Health"
 title: "Celebrating small wins"
+description: "This work hands you a number after every stream, and numbers are bad at making you feel good. A good night fades in a day; a bad one can last a week."
 status: "published"
 ---
 

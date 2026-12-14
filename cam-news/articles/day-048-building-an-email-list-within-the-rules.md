@@ -4,6 +4,7 @@ date: "2027-01-20"
 updated: "2027-01-20"
 category: "SEO & Marketing"
 title: "Building an email list within the rules"
+description: "An email list is the only audience you own. Platforms change their rules and algorithms, but people who asked to hear from you keep working."
 status: "published"
 ---
 

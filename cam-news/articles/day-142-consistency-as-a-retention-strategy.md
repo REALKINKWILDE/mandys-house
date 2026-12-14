@@ -4,6 +4,7 @@ date: "2027-04-24"
 updated: "2027-04-24"
 category: "Retention"
 title: "Consistency as a retention strategy"
+description: "Consistency is usually sold as an algorithm strategy. It is better understood as a social one: people return to things they can predict."
 status: "published"
 ---
 

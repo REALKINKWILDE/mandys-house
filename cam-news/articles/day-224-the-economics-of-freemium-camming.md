@@ -4,6 +4,7 @@ date: "2027-07-15"
 updated: "2027-07-15"
 category: "Industry"
 title: "The economics of freemium camming"
+description: "Almost every cam room is freemium: the public show is free, and money comes from the layers around it. That is not a trend."
 status: "published"
 ---
 

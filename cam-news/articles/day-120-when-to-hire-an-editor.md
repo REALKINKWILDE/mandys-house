@@ -4,6 +4,7 @@ date: "2027-04-02"
 updated: "2027-04-02"
 category: "Content"
 title: "When to hire an editor"
+description: "Hiring an editor is not a status symbol. It is a trade: money for hours. It makes sense in a narrow set of situations and is a waste of money in most."
 status: "published"
 ---
 

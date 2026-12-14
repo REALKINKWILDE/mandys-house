@@ -4,6 +4,7 @@ date: "2026-12-28"
 updated: "2026-12-28"
 category: "Tips & Tricks"
 title: "Followers, friends and fans: the difference"
+description: "Stripchat has several kinds of audience relationship. New models treat them as one thing. They are not, and each one needs a different approach."
 status: "published"
 ---
 

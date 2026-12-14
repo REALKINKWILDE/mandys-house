@@ -4,6 +4,7 @@ date: "2027-05-01"
 updated: "2027-05-01"
 category: "Retention"
 title: "Measuring churn properly"
+description: "Noticing that someone stopped coming is an anecdote, not a measurement. Real churn is a rate, and a rate needs a denominator. How to work it out."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-04-05"
 updated: "2027-04-05"
 category: "Retention"
 title: "The retention maths every model should know"
+description: "Retention sounds like a polite word for being nice. It is arithmetic, and the arithmetic is unusually kind: keeping someone costs less than finding someone."
 status: "published"
 ---
 

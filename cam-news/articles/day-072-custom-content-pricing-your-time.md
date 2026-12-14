@@ -4,6 +4,7 @@ date: "2027-02-13"
 updated: "2027-02-13"
 category: "Monetisation"
 title: "Custom content: pricing your time"
+description: "A custom request is the most profitable thing on this list and the easiest way to lose an evening. The difference is scope."
 status: "published"
 ---
 

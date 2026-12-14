@@ -4,6 +4,7 @@ date: "2027-10-22"
 updated: "2027-10-22"
 category: "Business & Scaling"
 title: "International payouts and tax"
+description: "Working across borders is normal in this industry and confusing in almost every tax system. This article is general information, not tax or legal advice."
 status: "published"
 ---
 

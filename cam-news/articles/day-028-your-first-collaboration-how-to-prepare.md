@@ -4,6 +4,7 @@ date: "2026-12-31"
 updated: "2026-12-31"
 category: "Tips & Tricks"
 title: "Your first collaboration: how to prepare"
+description: "A collab can bring a new audience quickly, or go bad if you skip the preparation. Most of that work is consent, clear terms and a written plan."
 status: "published"
 ---
 

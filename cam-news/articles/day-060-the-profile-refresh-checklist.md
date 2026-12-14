@@ -4,6 +4,7 @@ date: "2027-02-01"
 updated: "2027-02-01"
 category: "SEO & Marketing"
 title: "The profile refresh checklist"
+description: "A single checklist you can reuse every quarter. Every field on your profile should either describe you accurately or be deleted."
 status: "published"
 ---
 

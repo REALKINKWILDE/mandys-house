@@ -4,6 +4,7 @@ date: "2027-10-01"
 updated: "2027-10-01"
 category: "Mindset & Health"
 title: "Financial independence basics"
+description: "General information, not financial advice. How money in this work is structured, so you can ask a qualified local adviser better questions."
 status: "published"
 ---
 

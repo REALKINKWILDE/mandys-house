@@ -4,6 +4,7 @@ date: "2027-01-29"
 updated: "2027-01-29"
 category: "SEO & Marketing"
 title: "Refresh your profile every quarter"
+description: "Profiles rot slowly. A photo from last spring, a schedule from when you had a different job, a panel describing a show you stopped running six months ago."
 status: "published"
 ---
 

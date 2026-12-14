@@ -4,7 +4,8 @@ date: "2027-02-04"
 updated: "2027-02-04"
 category: "Monetisation"
 series: "Pricing Psychology — Part 3"
-title: "Pricing Psychology Part 3: Goal design and reward framing"
+title: "Pricing Psychology 3: goal design"
+description: "A Goal is a promise with a price tag. That is powerful, and it comes with one duty many models underestimate. How to design one you can keep."
 status: "published"
 ---
 

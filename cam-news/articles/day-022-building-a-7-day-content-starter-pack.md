@@ -4,6 +4,7 @@ date: "2026-12-25"
 updated: "2026-12-25"
 category: "Tips & Tricks"
 title: "Building a 7-day content starter pack"
+description: "Posting every day is hard when you start from nothing each time. Build a starter pack in one session, then release it slowly over a week."
 status: "published"
 ---
 

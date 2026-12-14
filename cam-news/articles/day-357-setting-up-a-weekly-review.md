@@ -4,6 +4,7 @@ date: "2027-11-25"
 updated: "2027-11-25"
 category: "Review & Planning"
 title: "Setting up a weekly review"
+description: "A weekly review is twenty minutes that stops the week from becoming a blur. It is not a performance assessment."
 status: "published"
 ---
 

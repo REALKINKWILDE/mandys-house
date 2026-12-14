@@ -4,6 +4,7 @@ date: "2027-04-06"
 updated: "2027-04-06"
 category: "Retention"
 title: "Why returning viewers beat new ones"
+description: "Every account is told to chase reach. Reach is the number that looks like progress. But the people who pay your rent are the ones who were already there last week."
 status: "published"
 ---
 

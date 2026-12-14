@@ -4,6 +4,7 @@ date: "2027-02-09"
 updated: "2027-02-09"
 category: "Monetisation"
 title: "Why cheap privates hurt your rating"
+description: "Cheap private shows feel like a sensible growth strategy: lower the barrier, get more sessions, build reviews."
 status: "published"
 ---
 

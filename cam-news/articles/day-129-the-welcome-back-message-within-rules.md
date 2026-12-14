@@ -4,6 +4,7 @@ date: "2027-04-11"
 updated: "2027-04-11"
 category: "Retention"
 title: "The welcome-back message (within rules)"
+description: "Someone who has not visited in a month is not a lost cause. They are a person whose attention drifted, and a short, well-judged message can bring them back."
 status: "published"
 ---
 

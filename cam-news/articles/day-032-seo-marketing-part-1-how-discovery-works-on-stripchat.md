@@ -4,7 +4,8 @@ date: "2027-01-04"
 updated: "2027-01-04"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 1"
-title: "SEO & Marketing Part 1: How discovery works on Stripchat"
+title: "SEO & Marketing 1: how discovery works"
+description: "Know where viewers come from before you change anything. Two machines run at once: discovery inside Stripchat and attention from outside."
 status: "published"
 ---
 

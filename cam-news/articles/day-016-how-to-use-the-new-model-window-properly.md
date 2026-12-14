@@ -4,6 +4,7 @@ date: "2026-12-19"
 updated: "2026-12-19"
 category: "Tips & Tricks"
 title: "How to use the New Model window properly"
+description: "New profiles get a promotional period — a window where the platform gives you more attention than you'd otherwise earn."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-11-07"
 updated: "2027-11-07"
 category: "Review & Planning"
 title: "What the data says about your year"
+description: "Data is not a verdict. It is a set of questions with numbers attached. A year of earnings reports shows where income came from and what it cost."
 status: "published"
 ---
 

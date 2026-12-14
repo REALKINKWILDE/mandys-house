@@ -4,7 +4,8 @@ date: "2027-01-12"
 updated: "2027-01-12"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 9"
-title: "SEO & Marketing Part 9: Measuring what marketing actually works"
+title: "SEO & Marketing 9: measuring what works"
+description: "Marketing without measurement becomes a hobby you feel guilty about. Measurement without the right numbers becomes a spreadsheet that tells you nothing."
 status: "published"
 ---
 

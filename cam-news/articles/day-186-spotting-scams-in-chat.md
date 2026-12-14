@@ -4,6 +4,7 @@ date: "2027-06-07"
 updated: "2027-06-07"
 category: "Safety"
 title: "Spotting scams in chat"
+description: "Every adult platform has scammers, and they are not subtle once you know the shape. Most run one of five plays. Ten minutes of reading saves money."
 status: "published"
 ---
 

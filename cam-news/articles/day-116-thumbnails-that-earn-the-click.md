@@ -4,6 +4,7 @@ date: "2027-03-29"
 updated: "2027-03-29"
 category: "Content"
 title: "Thumbnails that earn the click"
+description: "A thumbnail is not a photo. It is a piece of visual advertising that has about a quarter of a second to be understood at the size of a postage stamp."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-10-17"
 updated: "2027-10-17"
 category: "Business & Scaling"
 title: "Studio vs solo: trade-offs"
+description: "Working solo and working with a studio are different businesses with different risks. Neither is inherently better."
 status: "published"
 ---
 

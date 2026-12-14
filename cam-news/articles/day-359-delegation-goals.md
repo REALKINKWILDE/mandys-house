@@ -4,6 +4,7 @@ date: "2027-11-27"
 updated: "2027-11-27"
 category: "Review & Planning"
 title: "Delegation goals"
+description: "Delegation is a skill, not a purchase. Most people either never do it, or do it once in a crisis and conclude it does not work."
 status: "published"
 ---
 

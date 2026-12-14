@@ -4,6 +4,7 @@ date: "2027-03-02"
 updated: "2027-03-02"
 category: "Monetisation"
 title: "Reading demand signals from chat"
+description: "Your chat is the only free market-research tool you will ever have, and most models treat it as background noise."
 status: "published"
 ---
 

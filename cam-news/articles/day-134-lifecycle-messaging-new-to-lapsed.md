@@ -4,6 +4,7 @@ date: "2027-04-16"
 updated: "2027-04-16"
 category: "Retention"
 title: "Lifecycle messaging: new to lapsed"
+description: "A viewer is not one audience. They are five audiences at different distances from you, and the message that suits one will actively repel another."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-11-06"
 updated: "2027-11-06"
 category: "Review & Planning"
 title: "Your best and worst streams"
+description: "Your best and worst streams are the most useful sessions of the year, and most people remember neither accurately. What to write down instead."
 status: "published"
 ---
 

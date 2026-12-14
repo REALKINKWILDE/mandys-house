@@ -4,6 +4,7 @@ date: "2027-03-16"
 updated: "2027-03-16"
 category: "Content"
 title: "The teaser length that works"
+description: "Teasers fail in two directions: too short to say anything, too long to be watched."
 status: "published"
 ---
 

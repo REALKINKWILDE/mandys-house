@@ -4,6 +4,7 @@ date: "2027-04-10"
 updated: "2027-04-10"
 category: "Retention"
 title: "Reducing churn: the top five causes"
+description: "Churn is quiet. Nobody writes to say they have stopped coming, so the diagnosis has to be inferred. The five usual causes make that much easier."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-02-10"
 updated: "2027-02-10"
 category: "Monetisation"
 title: "Upselling after a good moment"
+description: "The best time to sell the next thing is thirty seconds after someone enjoyed the last thing. The worst time is every thirty seconds."
 status: "published"
 ---
 

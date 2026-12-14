@@ -4,6 +4,7 @@ date: "2027-04-14"
 updated: "2027-04-14"
 category: "Retention"
 title: "Handling a regular who oversteps"
+description: "It is harder than handling a stranger, because there is a relationship to protect and money attached to it."
 status: "published"
 ---
 

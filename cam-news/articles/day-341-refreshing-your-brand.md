@@ -4,6 +4,7 @@ date: "2027-11-09"
 updated: "2027-11-09"
 category: "Review & Planning"
 title: "Refreshing your brand"
+description: "A brand is what people expect before they arrive: the tone of your bio, the look of your thumbnails, the way you greet a newcomer."
 status: "published"
 ---
 

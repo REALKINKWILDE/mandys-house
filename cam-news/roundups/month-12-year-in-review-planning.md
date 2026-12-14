@@ -4,6 +4,7 @@ theme: "Year in Review & Planning"
 period: "2027-11-05 → 2027-12-03"
 articles: 29
 title: "Month 12 Roundup: Year in Review & Planning"
+description: "Month twelve turns the year into lessons: the data read honestly, the profile rebuilt, prices audited, realistic KPIs set, and the next year planned."
 status: "published"
 ---
 

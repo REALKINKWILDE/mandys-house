@@ -4,6 +4,7 @@ date: "2027-03-10"
 updated: "2027-03-10"
 category: "Content"
 title: "Clips vs stills: what converts"
+description: "Clips and photos do different jobs in different places. Here is when each one brings people in, where to post it, and why most accounts need both."
 status: "published"
 ---
 

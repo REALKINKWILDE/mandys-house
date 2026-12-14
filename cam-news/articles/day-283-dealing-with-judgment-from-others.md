@@ -4,6 +4,7 @@ date: "2027-09-12"
 updated: "2027-09-12"
 category: "Wellbeing"
 title: "Dealing with judgment from others"
+description: "Almost everyone in this work encounters judgment: from a parent, a partner, a friend, a colleague who found out, or a stranger online."
 status: "published"
 ---
 

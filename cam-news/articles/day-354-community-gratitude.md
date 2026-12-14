@@ -4,6 +4,7 @@ date: "2027-11-22"
 updated: "2027-11-22"
 category: "Review & Planning"
 title: "Community gratitude"
+description: "Thanking the people who show up is good business and good manners. It is also an area where goodwill can curdle into favouritism, spam, or pressure."
 status: "published"
 ---
 

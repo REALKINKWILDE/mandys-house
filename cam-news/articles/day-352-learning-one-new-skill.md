@@ -4,6 +4,7 @@ date: "2027-11-20"
 updated: "2027-11-20"
 category: "Review & Planning"
 title: "Learning one new skill"
+description: "The temptation at the start of a year is to learn everything: lighting, editing, marketing, bookkeeping, a language. The result is usually nothing."
 status: "published"
 ---
 

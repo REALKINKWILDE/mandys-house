@@ -4,7 +4,8 @@ date: "2027-01-05"
 updated: "2027-01-05"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 2"
-title: "SEO & Marketing Part 2: Choosing keywords viewers actually search"
+title: "SEO & Marketing 2: keywords viewers search"
+description: "Keywords are not a trick you apply to a bio. They are a description of what you actually do, written in the words a stranger would use."
 status: "published"
 ---
 

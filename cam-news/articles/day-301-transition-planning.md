@@ -4,6 +4,7 @@ date: "2027-09-30"
 updated: "2027-09-30"
 category: "Mindset & Health"
 title: "Transition planning"
+description: "Planning an exit is not disloyalty. It is the same skill as planning a stream: know where you are going, what it costs, and what you will not trade."
 status: "published"
 ---
 

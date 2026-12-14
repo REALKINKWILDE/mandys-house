@@ -4,6 +4,7 @@ date: "2027-10-11"
 updated: "2027-10-11"
 category: "Business & Scaling"
 title: "Separate accounts and bookkeeping"
+description: "The single most useful administrative change most performers can make is to stop mixing personal and business money."
 status: "published"
 ---
 

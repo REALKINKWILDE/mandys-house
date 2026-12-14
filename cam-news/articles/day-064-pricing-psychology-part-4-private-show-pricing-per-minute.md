@@ -4,7 +4,8 @@ date: "2027-02-05"
 updated: "2027-02-05"
 category: "Monetisation"
 series: "Pricing Psychology — Part 4"
-title: "Pricing Psychology Part 4: Private show pricing per minute"
+title: "Pricing Psychology 4: private pricing"
+description: "Private show pricing is the least forgiving number on your account. It shapes your rating, your StripScore, and how long each session lasts."
 status: "published"
 ---
 

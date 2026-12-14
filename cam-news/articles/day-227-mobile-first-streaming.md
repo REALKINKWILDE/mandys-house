@@ -4,6 +4,7 @@ date: "2027-07-18"
 updated: "2027-07-18"
 category: "Industry"
 title: "Mobile-first streaming"
+description: "Mobile is no longer the backup rig. For many models it is the main one, and the platform has built for it, with caveats that matter more than the camera."
 status: "published"
 ---
 

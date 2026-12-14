@@ -4,6 +4,7 @@ date: "2027-11-10"
 updated: "2027-11-10"
 category: "Review & Planning"
 title: "Auditing your offer ladder"
+description: "An offer ladder is the sequence of ways a viewer can spend money with you, from free to most involved. Most channels have one, but few have looked at it as a whole."
 status: "published"
 ---
 

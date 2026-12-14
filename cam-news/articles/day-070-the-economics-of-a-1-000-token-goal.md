@@ -4,6 +4,7 @@ date: "2027-02-11"
 updated: "2027-02-11"
 category: "Monetisation"
 title: "The economics of a 1,000-token goal"
+description: "A 1,000-token goal sounds big and is modest. Knowing what it really is in cash changes how you design it, price it and judge the result."
 status: "published"
 ---
 

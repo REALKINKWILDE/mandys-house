@@ -4,6 +4,7 @@ date: "2027-11-13"
 updated: "2027-11-13"
 category: "Review & Planning"
 title: "Setting realistic KPIs"
+description: "A KPI is a number you agree to watch so you can tell whether a decision worked. Most people pick ones that cannot be measured or cannot be controlled."
 status: "published"
 ---
 

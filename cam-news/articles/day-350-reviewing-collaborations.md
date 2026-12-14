@@ -4,6 +4,7 @@ date: "2027-11-18"
 updated: "2027-11-18"
 category: "Review & Planning"
 title: "Reviewing collaborations"
+description: "Collaborations can bring new viewers, new energy, and better content. They can also bring boundary problems, privacy risk, and paperwork you did not do."
 status: "published"
 ---
 

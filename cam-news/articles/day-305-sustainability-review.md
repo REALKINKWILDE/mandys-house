@@ -4,6 +4,7 @@ date: "2027-10-04"
 updated: "2027-10-04"
 category: "Mindset & Health"
 title: "Sustainability review"
+description: "A sustainability review is a scheduled check-in on whether the job still fits the life you want. It is not a performance review and it is not a reason to quit."
 status: "published"
 ---
 

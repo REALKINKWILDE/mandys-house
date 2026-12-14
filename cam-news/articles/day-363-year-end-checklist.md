@@ -4,6 +4,7 @@ date: "2027-12-01"
 updated: "2027-12-01"
 category: "Review & Planning"
 title: "Year-end checklist"
+description: "The last month of the year is the right time to close loops you have been avoiding."
 status: "published"
 ---
 

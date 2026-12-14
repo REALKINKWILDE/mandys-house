@@ -4,6 +4,7 @@ date: "2027-11-01"
 updated: "2027-11-01"
 category: "Business & Scaling"
 title: "Annual planning"
+description: "Annual planning is not a prediction. It is a decision about where the next twelve months of attention go, which turns a year of reacting into a direction."
 status: "published"
 ---
 

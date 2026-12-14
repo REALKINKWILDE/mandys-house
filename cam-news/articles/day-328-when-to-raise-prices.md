@@ -4,6 +4,7 @@ date: "2027-10-27"
 updated: "2027-10-27"
 category: "Business & Scaling"
 title: "When to raise prices"
+description: "Raising prices is uncomfortable for most people, which is why many performers wait years too long. The decision should not be driven by a good month or a bad mood."
 status: "published"
 ---
 

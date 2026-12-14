@@ -4,6 +4,7 @@ date: "2027-09-21"
 updated: "2027-09-21"
 category: "Mindset & Health"
 title: "The loneliness of solo work"
+description: "You can finish a four-hour stream with hundreds watching and still sit in the quiet afterwards feeling alone. What helps, and what does not."
 status: "published"
 ---
 

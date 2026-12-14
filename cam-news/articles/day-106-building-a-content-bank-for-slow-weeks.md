@@ -4,6 +4,7 @@ date: "2027-03-19"
 updated: "2027-03-19"
 category: "Content"
 title: "Building a content bank for slow weeks"
+description: "A content bank is not a stockpile. It is a small reserve of finished, unsent things that mean a bad week does not become an empty feed."
 status: "published"
 ---
 

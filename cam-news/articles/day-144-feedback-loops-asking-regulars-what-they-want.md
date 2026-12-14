@@ -4,6 +4,7 @@ date: "2027-04-26"
 updated: "2027-04-26"
 category: "Retention"
 title: "Feedback loops: asking regulars what they want"
+description: "You can guess what your audience wants, or you can ask. Asking is cheap, it makes people feel involved, and it consistently produces one surprise per month."
 status: "published"
 ---
 

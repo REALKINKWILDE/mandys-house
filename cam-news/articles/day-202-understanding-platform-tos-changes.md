@@ -5,6 +5,7 @@ updated: "2027-06-23"
 category: "Safety"
 status: "published"
 title: "Understanding platform ToS changes"
+description: "Rules change. The way to handle that is not to read them once and hope; it is to know where they live, how they are updated, and which parts are likely to move."
 ---
 
 # Understanding platform ToS changes

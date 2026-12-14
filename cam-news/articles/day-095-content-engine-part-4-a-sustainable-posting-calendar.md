@@ -4,7 +4,8 @@ date: "2027-03-08"
 updated: "2027-03-08"
 category: "Content"
 series: "Content Engine — Part 4"
-title: "Content Engine Part 4: a sustainable posting calendar"
+title: "Content Engine 4: a calendar that lasts"
+description: "A calendar built for your best week will fail. Build one for the tired Tuesday version of you, and it will still work in three months."
 status: "published"
 ---
 

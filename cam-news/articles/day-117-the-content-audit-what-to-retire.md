@@ -4,6 +4,7 @@ date: "2027-03-30"
 updated: "2027-03-30"
 category: "Content"
 title: "The content audit: what to retire"
+description: "Old content is not neutral. It teaches new visitors what to expect, and it often teaches the wrong thing: an old price, an old look, a schedule you dropped."
 status: "published"
 ---
 

@@ -4,6 +4,7 @@ date: "2027-11-28"
 updated: "2027-11-28"
 category: "Review & Planning"
 title: "Risk checklist for the year"
+description: "This is a compact checklist, not a full risk register. Its purpose is to make sure that the obvious failures have an answer before the year starts."
 status: "published"
 ---
 

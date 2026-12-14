@@ -4,6 +4,7 @@ date: "2027-05-30"
 updated: "2027-05-30"
 category: "Tech"
 title: "A 10-point pre-stream tech checklist"
+description: "Everything in this month collapses into ten checks. Print it, pin it, or keep it on the phone. Ten checks, five minutes, and most bad nights do not happen."
 status: "published"
 ---
 

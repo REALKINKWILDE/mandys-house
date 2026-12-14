@@ -4,6 +4,7 @@ date: "2027-09-15"
 updated: "2027-09-15"
 category: "Wellbeing"
 title: "Physical health at a desk"
+description: "A three-hour stream is three hours in one position, leaning towards a camera. That is a physical workload, and it collects in the neck and back."
 status: "published"
 ---
 

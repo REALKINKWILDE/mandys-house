@@ -4,6 +4,7 @@ date: "2027-04-18"
 updated: "2027-04-18"
 category: "Retention"
 title: "The psychology of belonging"
+description: "People do not return to a stream because the stream was good. They return because the room became a place they are part of."
 status: "published"
 ---
 

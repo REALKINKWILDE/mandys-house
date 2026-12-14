@@ -4,6 +4,7 @@ date: "2027-05-03"
 updated: "2027-05-03"
 category: "Retention"
 title: "Retention review: your numbers"
+description: "A month of retention work ends in one page of numbers and one decision. Not a dashboard. Not a strategy document. One page, ten minutes, once a month."
 status: "published"
 ---
 

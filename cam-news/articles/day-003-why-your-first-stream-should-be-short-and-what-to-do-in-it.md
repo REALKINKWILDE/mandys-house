@@ -3,7 +3,8 @@ day: 3
 date: "2026-12-06"
 updated: "2026-12-06"
 category: "Tips & Tricks"
-title: "Why your first stream should be short (and what to do in it)"
+title: "Why your first stream should be short"
+description: "New models plan a long first stream to make the most of it. A short one works better, and not because of an algorithm trick. Here is why."
 status: "published"
 ---
 

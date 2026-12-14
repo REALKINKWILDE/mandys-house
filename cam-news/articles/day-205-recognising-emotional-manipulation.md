@@ -5,6 +5,7 @@ updated: "2027-06-26"
 category: "Safety"
 status: "published"
 title: "Recognising emotional manipulation"
+description: "Manipulation is not always obvious and does not always feel wrong at the time. It often arrives as generosity, then concern, then obligation."
 ---
 
 # Recognising emotional manipulation

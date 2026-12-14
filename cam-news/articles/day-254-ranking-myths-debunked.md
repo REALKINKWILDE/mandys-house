@@ -4,6 +4,7 @@ date: "2027-08-14"
 updated: "2027-08-14"
 category: "StripScore"
 title: "Ranking myths debunked"
+description: "StripScore collects folklore because it is partly opaque. Each myth here is checked against what the platform publishes, then replaced with something usable."
 status: "published"
 ---
 

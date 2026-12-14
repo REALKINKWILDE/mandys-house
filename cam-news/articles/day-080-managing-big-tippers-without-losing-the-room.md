@@ -4,6 +4,7 @@ date: "2027-02-21"
 updated: "2027-02-21"
 category: "Monetisation"
 title: "Managing big tippers without losing the room"
+description: "One big tipper can empty a room without meaning to. How to reward big spenders and still keep the rest of the chat talking and tipping."
 status: "published"
 ---
 

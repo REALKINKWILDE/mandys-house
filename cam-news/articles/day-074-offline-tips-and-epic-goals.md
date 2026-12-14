@@ -4,6 +4,7 @@ date: "2027-02-15"
 updated: "2027-02-15"
 category: "Monetisation"
 title: "Offline tips and Epic goals"
+description: "Two features earn while you are away: offline tips and an Epic goal on your profile. How they work, and how to set them up so they convert."
 status: "published"
 ---
 

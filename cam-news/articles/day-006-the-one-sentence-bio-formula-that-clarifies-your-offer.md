@@ -3,7 +3,8 @@ day: 6
 date: "2026-12-09"
 updated: "2026-12-09"
 category: "Tips & Tricks"
-title: "The one-sentence bio formula that clarifies your offer"
+title: "The one-sentence bio formula"
+description: "A bio's job is not to describe you. It is to help a viewer decide in five seconds: is this for me, and what do I do next?"
 status: "published"
 ---
 

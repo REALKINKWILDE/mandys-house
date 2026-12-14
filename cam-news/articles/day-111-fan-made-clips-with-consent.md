@@ -4,6 +4,7 @@ date: "2027-03-24"
 updated: "2027-03-24"
 category: "Content"
 title: "Fan-made clips (with consent)"
+description: "Fans record things. Some do it to keep, some to share, some because they are making a fan edit and genuinely think you will like it."
 status: "published"
 ---
 

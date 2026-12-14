@@ -4,6 +4,7 @@ date: "2026-12-30"
 updated: "2026-12-30"
 category: "Tips & Tricks"
 title: "Why multistreaming can hurt your quality"
+description: "Streaming to several platforms at once looks like free reach. In practice it often costs more than it earns. When it helps, and when it hurts."
 status: "published"
 ---
 

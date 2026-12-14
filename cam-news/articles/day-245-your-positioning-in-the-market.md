@@ -4,6 +4,7 @@ date: "2027-08-05"
 updated: "2027-08-05"
 category: "Industry"
 title: "Your positioning in the market"
+description: "Positioning is a marketing word for a simple question: what are you, next to what a viewer could choose instead? Get it wrong and everything gets harder."
 status: "published"
 ---
 
