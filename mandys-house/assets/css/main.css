@@ -1352,6 +1352,30 @@
   .drawer__foot {
     margin-top: auto;
     padding-top: var(--space-l);
+    border-top: var(--border-w) solid var(--line);
+  }
+
+  .drawer__foot-label {
+    margin: 0 0 var(--space-2xs);
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .drawer__social {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+    gap: var(--space-2xs);
+    margin: 0 0 var(--space-s);
+    padding: 0;
+    list-style: none;
+  }
+
+  .drawer__social .social__link {
+    width: 100%;
+    justify-content: flex-start;
   }
 
   .drawer__foot .btn {

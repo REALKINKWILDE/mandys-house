@@ -423,12 +423,40 @@
                 <li><a href="{{ '/guidebook/' | relative_url }}">The guidebook</a></li>
                 <li><a href="{{ '/about/' | relative_url }}">About</a></li>
                 <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
-                <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
               </ul>
             </div>
           </nav>
 
           <div class="drawer__foot">
+            <p class="drawer__foot-label" id="drawer-follow">Stay in touch</p>
+            <ul class="drawer__social" aria-labelledby="drawer-follow">
+              {%- if site.ui.show_socials -%}
+                {%- for s in site.data.social -%}
+                  <li>
+                    <a
+                      class="social__link"
+                      href="{{ s.url }}"
+                      rel="me noopener"
+                      target="_blank"
+                    >
+                      <svg class="social__icon" aria-hidden="true" focusable="false">
+                        <use href="#i-{{ s.icon }}"></use>
+                      </svg>
+                      <span class="social__name">{{ s.name }}</span>
+                      <span class="sr-only">(opens in a new tab)</span>
+                    </a>
+                  </li>
+                {%- endfor -%}
+              {%- endif -%}
+              <li>
+                <a class="social__link" href="{{ '/feed.xml' | relative_url }}">
+                  <svg class="social__icon" aria-hidden="true" focusable="false">
+                    <use href="#i-rss"></use>
+                  </svg>
+                  <span class="social__name">RSS feed</span>
+                </a>
+              </li>
+            </ul>
             <a class="btn btn--accent btn--block" href="{{ '/support/' | relative_url }}"
               >Support the site</a
             >
