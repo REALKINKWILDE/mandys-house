@@ -2,8 +2,8 @@
 title: "Bitrate vs resolution: getting it right"
 date: 2027-02-04
 updated: 2027-02-04
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 156
 description: "Everyone wants 1080p. Few check whether their connection can carry it. Resolution and bitrate are one decision, and the wrong pair breaks a stream."
 reading_time: 3

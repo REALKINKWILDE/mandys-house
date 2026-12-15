@@ -2,8 +2,8 @@
 title: "Why consistency still beats trends"
 date: 2027-04-21
 updated: 2027-04-21
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 232
 description: "Trends are visible and consistency is not, which is why people chase the first and neglect the second. The accounts that last rarely look busy."
 reading_time: 3

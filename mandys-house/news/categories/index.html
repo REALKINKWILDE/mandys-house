@@ -4,7 +4,12 @@ title: "Topics"
 description: "Browse the Mandy’s House journal by topic: pricing, retention, safety, StripScore, tech, mindset and more."
 permalink: /news/categories/
 ---
-{%- assign topics = site.data.categories %}
+{%- assign live_articles = site.posts | where_exp: 'p', "p.category != 'Roundup'" -%}
+{%- assign live_topics = 0 -%}
+{%- for c in site.data.categories -%}
+  {%- assign cp = site.posts | where: 'category_slug', c.slug -%}
+  {%- if cp.size > 0 -%}{%- assign live_topics = live_topics | plus: 1 -%}{%- endif -%}
+{%- endfor -%}
 
 <main id="main">
   <header class="opener opener--solo">
@@ -18,15 +23,17 @@ permalink: /news/categories/
           </ol>
         </nav>
         <p class="opener__kicker">Browse</p>
-        <h1 class="opener__title">Thirteen running threads</h1>
+        <h1 class="opener__title">Running threads</h1>
         <p class="opener__lede">
           The journal runs on a rotating set of themes. Each topic has its own archive and its own
-          RSS feed, so you can follow just the parts that matter to you.
+          RSS feed, and opens here as soon as its first article is published.
         </p>
         <p class="opener__meta">
-          <span>{{ topics.size }} topics</span>
+          <span>
+            {{- live_topics }} topic{% if live_topics != 1 %}s{% endif -%}
+          </span>
           <span aria-hidden="true">·</span>
-          <span>{{ site.posts.size }} articles</span>
+          <span>{{ live_articles.size }} articles</span>
           <span aria-hidden="true">·</span>
           <a href="{{ '/news/archive/' | relative_url }}">By date instead</a>
         </p>
@@ -36,8 +43,9 @@ permalink: /news/categories/
 
   <div class="wrap page__body">
     <ul class="topic-grid">
-      {%- for c in topics %}
-        {%- assign articles = site.posts | where: 'category_slug', c.slug %}
+      {%- for c in site.data.categories -%}
+        {%- assign articles = site.posts | where: 'category_slug', c.slug -%}
+        {%- if articles.size == 0 -%}{%- continue -%}{%- endif -%}
         <li>
           <article class="topic-card" data-cat="{{ c.slug }}">
             <a
@@ -46,17 +54,9 @@ permalink: /news/categories/
             >
               <h2 class="topic-card__name">{{ c.name }}</h2>
               <p class="topic-card__count">
-                {%- if articles.size > 0 -%}
-                  {{ articles.size }} live
-                {%- else -%}
-                  {{ c.count }} queued
-                {%- endif -%}
+                {{ articles.size }} article{% if articles.size != 1 %}s{% endif %}
               </p>
-              {%- if articles.size > 0 %}
-                <p class="topic-card__latest">Latest: {{ articles.first.title }}</p>
-              {%- else %}
-                <p class="topic-card__latest muted">Starts {{ c.starts | date: '%-d %B %Y' }}</p>
-              {%- endif %}
+              <p class="topic-card__latest">Latest: {{ articles.first.title }}</p>
               <span class="topic-card__cta">
                 Browse topic<span class="sr-only"> : {{ c.name }}</span>
                 <svg class="icon icon--xs" aria-hidden="true">
@@ -66,7 +66,7 @@ permalink: /news/categories/
             </a>
           </article>
         </li>
-      {%- endfor %}
+      {%- endfor -%}
     </ul>
   </div>
 </main>

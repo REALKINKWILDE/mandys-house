@@ -27,7 +27,7 @@ sitemap: false
     <loc>{{ '/roundups/' | absolute_url }}</loc>
   </url>
 {%- for c in site.data.categories %}
-  {%- assign cposts = site.posts | where: 'category', c.name %}
+  {%- assign cposts = site.posts | where: 'category_slug', c.slug %}
   {%- if cposts.size > 0 %}
   <url>
     <loc>{{ '/news/category/' | append: c.slug | append: '/' | absolute_url }}</loc>

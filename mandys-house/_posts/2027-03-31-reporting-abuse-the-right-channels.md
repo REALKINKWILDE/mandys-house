@@ -2,8 +2,8 @@
 title: "Reporting abuse: the right channels"
 date: 2027-03-31
 updated: 2027-03-31
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 211
 description: "Reporting to the wrong place is why nothing happens. Three systems handle abuse: the platform, its trust and safety team, and the police. Each does different work."
 reading_time: 3

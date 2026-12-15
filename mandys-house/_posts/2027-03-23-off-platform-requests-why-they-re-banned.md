@@ -2,8 +2,8 @@
 title: "Off-platform requests: why they're banned"
 date: 2027-03-23
 updated: 2027-03-23
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 203
 description: "The request you will hear most is: can we do it privately? The answer is no, not to be difficult, but because the arrangement it replaces is unsafe."
 reading_time: 4

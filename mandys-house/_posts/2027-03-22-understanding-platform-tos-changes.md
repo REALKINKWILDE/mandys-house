@@ -2,8 +2,8 @@
 title: "Understanding platform ToS changes"
 date: 2027-03-22
 updated: 2027-03-22
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 202
 description: "Rules change. The way to handle that is not to read them once and hope; it is to know where they live, how they are updated, and which parts are likely to move."
 reading_time: 3

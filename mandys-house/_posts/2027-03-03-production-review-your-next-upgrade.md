@@ -2,8 +2,8 @@
 title: "Production review: your next upgrade"
 date: 2027-03-03
 updated: 2027-03-03
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 183
 description: "A month of technical work ends with a decision, not a shopping list. One upgrade, chosen because it fixes the thing that is actually limiting you."
 reading_time: 3

@@ -2,7 +2,7 @@
 day: 277
 date: "2027-09-06"
 updated: "2027-09-06"
-category: "Wellbeing"
+category: "Mindset & Health"
 title: "Boundaries with yourself"
 description: "Boundaries are usually described as rules for other people. The harder version is the rules you set for yourself and then break at 11pm."
 status: "published"

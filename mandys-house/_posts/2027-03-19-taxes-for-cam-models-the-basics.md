@@ -2,8 +2,8 @@
 title: "Taxes for cam models: the basics"
 date: 2027-03-19
 updated: 2027-03-19
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 199
 description: "Tax is the least interesting part of this work and the one that compounds most expensively if ignored."
 reading_time: 4

@@ -14,22 +14,32 @@ layout: default
         </nav>
 
         <p class="opener__kicker">
-          Topic
-          <span aria-hidden="true">·</span>
-          {{ paginator.total_posts }} article{% if paginator.total_posts != 1 %}s{% endif %}
+          {%- if paginator.total_posts > 0 -%}
+            Topic
+            <span aria-hidden="true">·</span>
+            {{ paginator.total_posts }} article{% if paginator.total_posts != 1 %}s{% endif %}
+          {%- else -%}
+            Topic
+            <span aria-hidden="true">·</span>
+            Opens {{ page.starts | date: '%-d %B %Y' }}
+          {%- endif -%}
         </p>
         <h1 class="opener__title">{{ page.category }}</h1>
         {%- if page.subtitle %}
           <p class="opener__lede">{{ page.subtitle }}</p>
         {% endif %}
         <p class="opener__meta">
-          <a href="{{ '/news/category/' | append: page.category_slug | append: '/feed.xml' | relative_url }}">
-            <svg class="icon icon--xs" aria-hidden="true">
-              <use href="#i-rss"></use>
-            </svg>
-            RSS for this topic
-          </a>
-          <span aria-hidden="true">·</span>
+          {%- if paginator.total_posts > 0 %}
+            <a
+              href="{{ '/news/category/' | append: page.category_slug | append: '/feed.xml' | relative_url }}"
+            >
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-rss"></use>
+              </svg>
+              RSS for this topic
+            </a>
+            <span aria-hidden="true">·</span>
+          {%- endif %}
           <a href="{{ '/news/categories/' | relative_url }}">All topics</a>
           <span aria-hidden="true">·</span>
           <a href="{{ '/news/' | relative_url }}">Latest first</a>
@@ -38,16 +48,33 @@ layout: default
     </div>
   </header>
 
-  <section class="sheet-section" aria-label="Articles">
-    <h2 class="sr-only">Articles</h2>
-    <ul class="contact-sheet">
-      {%- for post in paginator.posts %}
-        <li>{% include card.html post=post %}</li>
-      {%- endfor %}
-    </ul>
-  </section>
+  {%- if paginator.total_posts > 0 %}
+    <section class="sheet-section" aria-label="Articles">
+      <h2 class="sr-only">Articles</h2>
+      <ul class="contact-sheet">
+        {%- for post in paginator.posts %}
+          <li>{% include card.html post=post %}</li>
+        {%- endfor %}
+      </ul>
+    </section>
 
-  <div class="wrap page__body">
-    {% include pagination.html %}
-  </div>
+    <div class="wrap page__body">
+      {% include pagination.html %}
+    </div>
+  {%- else %}
+    <div class="wrap page__body">
+      <div class="callout">
+        <p>
+          This topic opens on {{ page.starts | date: '%-d %B %Y' }}.
+          {%- if page.count %}
+            {{ page.count }} article{% if page.count != 1 %}s are{% else %} is{% endif %} queued for
+            it through the year; the first goes live on that date.
+          {%- endif %}
+        </p>
+      </div>
+      <p>
+        <a class="btn btn--ghost" href="{{ '/news/' | relative_url }}">Read the latest articles</a>
+      </p>
+    </div>
+  {%- endif %}
 </main>

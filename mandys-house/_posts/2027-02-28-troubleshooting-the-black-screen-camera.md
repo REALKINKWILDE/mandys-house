@@ -2,8 +2,8 @@
 title: "Troubleshooting the black-screen camera"
 date: 2027-02-28
 updated: 2027-02-28
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 180
 description: "You go live and the frame is black. The light is on, the camera is plugged in, and nothing appears."
 reading_time: 3

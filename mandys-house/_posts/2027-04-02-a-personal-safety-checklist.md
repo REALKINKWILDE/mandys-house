@@ -2,8 +2,8 @@
 title: "A personal safety checklist"
 date: 2027-04-02
 updated: 2027-04-02
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 213
 description: "Everything in this month compresses into one page. Not because the detail was unnecessary — because a list you actually use beats a guide you meant to re-read."
 reading_time: 3

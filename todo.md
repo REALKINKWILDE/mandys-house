@@ -16,7 +16,7 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
 - [x] **Reconcile indexing/launch state between config and docs.**
       `mandys-house/_config.yml:26` has `noindex_site: false` (indexable), while `README.md:90`, `mandys-house/README.md:109`, and `analytics.md:200,238` say indexing is off. `README.md:96` also claims "GitHub Pages still does the building", contradicting the Actions build/deploy in `pages.yml:87-149`.
       *Fix: confirm the intended state, update the three docs, and correct the deploy description.*
-- [ ] **Stop `categories.yml` regeneration from breaking category pages.**
+- [x] **Stop `categories.yml` regeneration from breaking category pages.**
       `migrate.py:499-503` writes only `name/slug/order/count`, dropping `starts`, which `mandys-house/news/categories/index.html:58` renders. Category names also disagree between article front matter, `tracker.json`, and `_build/make_pages.py:16-29`:
       - `Wellbeing` (15) + `Mindset & Health` (16) split one topic → 13 categories instead of 12.
       - `Tech` vs `Tech & Production`, `Safety` vs `Safety & Legal`, `Industry` vs `Industry Updates`, `StripScore` vs `StripScore & Discovery` produce slugs missing from `SUBTITLES`, so those pages get fallback copy.

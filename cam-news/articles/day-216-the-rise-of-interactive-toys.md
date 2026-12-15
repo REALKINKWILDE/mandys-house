@@ -2,7 +2,7 @@
 day: 216
 date: "2027-07-07"
 updated: "2027-07-07"
-category: "Industry"
+category: "Industry Updates"
 title: "The rise of interactive toys"
 description: "Interactive toys are the clearest example of a technology that changed the room rather than the marketing."
 status: "published"

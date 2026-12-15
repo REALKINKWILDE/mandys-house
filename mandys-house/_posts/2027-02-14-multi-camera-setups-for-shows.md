@@ -2,8 +2,8 @@
 title: "Multi-camera setups for shows"
 date: 2027-02-14
 updated: 2027-02-14
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 166
 description: "A second camera changes what a show can be, not just how it looks. It also doubles the things that can fail. Worth doing on purpose."
 reading_time: 3

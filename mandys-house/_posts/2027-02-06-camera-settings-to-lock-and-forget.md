@@ -2,8 +2,8 @@
 title: "Camera settings to lock and forget"
 date: 2027-02-06
 updated: 2027-02-06
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 158
 description: "Webcams are built for a still photo, not a three-hour video. Left alone they hunt, drift and re-expose mid-sentence. The settings worth fixing."
 reading_time: 3

@@ -2,8 +2,8 @@
 title: "Recognising emotional manipulation"
 date: 2027-03-25
 updated: 2027-03-25
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 205
 description: "Manipulation is not always obvious and does not always feel wrong at the time. It often arrives as generosity, then concern, then obligation."
 reading_time: 4

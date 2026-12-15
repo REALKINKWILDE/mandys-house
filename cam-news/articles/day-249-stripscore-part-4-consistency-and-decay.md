@@ -2,7 +2,7 @@
 day: 249
 date: "2027-08-09"
 updated: "2027-08-09"
-category: "StripScore"
+category: "StripScore & Discovery"
 series: "StripScore Deep Dive — Part 4"
 title: "StripScore Part 4: consistency and decay"
 description: "The most persistent myth about StripScore is that it decays when you take time off."

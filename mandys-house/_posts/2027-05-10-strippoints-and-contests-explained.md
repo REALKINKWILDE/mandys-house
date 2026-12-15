@@ -2,8 +2,8 @@
 title: "StripPoints and contests explained"
 date: 2027-05-10
 updated: 2027-05-10
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 251
 description: "StripPoints are not StripScore. They sound similar, they appear side by side in conversation, and they do completely different jobs."
 reading_time: 3

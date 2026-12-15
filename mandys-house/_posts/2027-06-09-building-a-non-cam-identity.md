@@ -2,8 +2,8 @@
 title: "Building a non-cam identity"
 date: 2027-06-09
 updated: 2027-06-09
-category: "Wellbeing"
-category_slug: wellbeing
+category: "Mindset & Health"
+category_slug: mindset-and-health
 day: 281
 description: "This is not a privacy article. When the work becomes the only thing you are, the work gets heavier and the rest of your life gets thinner."
 reading_time: 3

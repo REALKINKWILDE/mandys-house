@@ -2,8 +2,8 @@
 title: "How live camming is changing this year"
 date: 2027-04-04
 updated: 2027-04-04
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 215
 description: "Most trend writing is confident prediction. This month looks at what can be verified about the platform and the market, what cannot, and what it means for you."
 reading_time: 3

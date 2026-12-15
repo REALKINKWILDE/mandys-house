@@ -2,8 +2,8 @@
 title: "Payment processing trends for creators"
 date: 2027-04-09
 updated: 2027-04-09
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 220
 description: "Payments are the least glamorous part of the industry and the one that shapes it most. Processors decide what platforms allow, and platforms pass that on to you."
 reading_time: 4

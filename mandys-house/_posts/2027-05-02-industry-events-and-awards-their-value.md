@@ -2,8 +2,8 @@
 title: "Industry events and awards: their value"
 date: 2027-05-02
 updated: 2027-05-02
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 243
 description: "Events and awards sit between real opportunity and expensive theatre. Telling them apart means asking what actually changes after the night."
 reading_time: 3

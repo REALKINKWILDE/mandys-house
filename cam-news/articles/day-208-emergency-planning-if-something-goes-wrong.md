@@ -2,7 +2,7 @@
 day: 208
 date: "2027-06-29"
 updated: "2027-06-29"
-category: "Safety"
+category: "Safety & Legal"
 status: "published"
 title: "Emergency planning: if something goes wrong"
 description: "An emergency plan does not mean you expect disaster. It means you will not be making decisions at the worst possible moment. One page is enough."

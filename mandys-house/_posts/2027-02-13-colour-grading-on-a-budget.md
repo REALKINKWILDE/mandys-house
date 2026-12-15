@@ -2,8 +2,8 @@
 title: "Colour grading on a budget"
 date: 2027-02-13
 updated: 2027-02-13
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 165
 description: "Colour grading sounds like a paid professional step. Most of what makes a stream look polished is correction, not grading, and correction is free."
 reading_time: 3

@@ -2,8 +2,8 @@
 title: "Money mindset for irregular income"
 date: 2027-06-10
 updated: 2027-06-10
-category: "Wellbeing"
-category_slug: wellbeing
+category: "Mindset & Health"
+category_slug: mindset-and-health
 day: 282
 description: "Irregular income creates a specific kind of stress: not knowing whether next month will look like this one."
 reading_time: 3

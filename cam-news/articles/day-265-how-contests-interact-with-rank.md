@@ -2,7 +2,7 @@
 day: 265
 date: "2027-08-25"
 updated: "2027-08-25"
-category: "StripScore"
+category: "StripScore & Discovery"
 status: "published"
 title: "How contests interact with rank"
 description: "Contests and StripScore are often discussed as if one feeds the other. The relationship is indirect, and understanding it stops you optimising the wrong system."

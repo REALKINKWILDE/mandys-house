@@ -2,8 +2,8 @@
 title: "Privacy regulation and cam platforms"
 date: 2027-04-14
 updated: 2027-04-14
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 225
 description: "Privacy law is usually described as a limit on platforms. For a model it is also a limit on you, and sometimes a protection. What the rules give you."
 reading_time: 4

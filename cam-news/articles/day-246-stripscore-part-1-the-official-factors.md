@@ -2,7 +2,7 @@
 day: 246
 date: "2027-08-06"
 updated: "2027-08-06"
-category: "StripScore"
+category: "StripScore & Discovery"
 series: "StripScore Deep Dive — Part 1"
 title: "StripScore Part 1: the official factors"
 description: "StripScore is the most discussed and least understood number on the platform. Part one starts with exactly what Stripchat publishes, and nothing else."

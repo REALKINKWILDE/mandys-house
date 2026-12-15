@@ -2,8 +2,8 @@
 title: "The ethics of chasing rank"
 date: 2027-05-29
 updated: 2027-05-29
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 270
 description: "Ranking pressure produces shortcuts, and nearly all of them are forbidden. Where the line sits, and why crossing it is also poor strategy."
 reading_time: 3

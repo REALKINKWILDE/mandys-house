@@ -24,43 +24,38 @@
   starts: 2027-01-02
   order: 5
   count: 31
-- name: "Tech"
-  slug: tech
+- name: "Tech & Production"
+  slug: tech-and-production
   starts: 2027-02-02
   order: 6
-  count: 31
-- name: "Safety"
-  slug: safety
-  starts: 2027-03-05
-  order: 7
   count: 30
-- name: "Industry"
-  slug: industry
+- name: "Safety & Legal"
+  slug: safety-and-legal
+  starts: 2027-03-04
+  order: 7
+  count: 31
+- name: "Industry Updates"
+  slug: industry-updates
   starts: 2027-04-04
   order: 8
   count: 31
-- name: "StripScore"
-  slug: stripscore
+- name: "StripScore & Discovery"
+  slug: stripscore-and-discovery
   starts: 2027-05-05
   order: 9
   count: 30
-- name: "Wellbeing"
-  slug: wellbeing
-  starts: 2027-06-04
-  order: 10
-  count: 15
 - name: "Mindset & Health"
   slug: mindset-and-health
-  starts: 2027-06-19
-  order: 11
-  count: 16
+  starts: 2027-06-04
+  order: 10
+  count: 31
 - name: "Business & Scaling"
   slug: business-and-scaling
   starts: 2027-07-05
-  order: 12
+  order: 11
   count: 30
 - name: "Review & Planning"
   slug: review-and-planning
   starts: 2027-08-04
-  order: 13
+  order: 12
   count: 29

@@ -202,8 +202,11 @@ They use `layout: roundup`, a custom `permalink: /roundups/<theme>/`, and a
 ### Categories
 
 `_data/categories.yml` drives the topic lists, and one page + Atom feed per topic lives in
-`news/category/<slug>/`. Regenerate them with `python3 _build/make_pages.py` after adding a
-category.
+`news/category/<slug>/`. The canonical twelve names, slugs and subtitles live in
+`_build/categories.py`; article front matter and `cam-news/tracker.json` must use those
+names. `npm run content:check` fails if they disagree, if a category slug has no canonical
+entry, or if a category page has drifted or disappeared. Regenerate the pages with
+`npm run content:write` after changing a category.
 
 ---
 

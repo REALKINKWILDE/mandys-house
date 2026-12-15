@@ -2,7 +2,7 @@
 day: 187
 date: "2027-06-08"
 updated: "2027-06-08"
-category: "Safety"
+category: "Safety & Legal"
 title: "Chargebacks: what you're protected from"
 description: "A chargeback is when a cardholder disputes a payment and the money is pulled back. In most industries, that cost lands on the seller."
 status: "published"

@@ -2,7 +2,7 @@
 day: 257
 date: "2027-08-17"
 updated: "2027-08-17"
-category: "StripScore"
+category: "StripScore & Discovery"
 title: "Private ratings and rank"
 description: "Private show rating appears once in the StripScore factor list, and once again as the key to a discovery category."
 status: "published"

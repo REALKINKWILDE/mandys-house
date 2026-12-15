@@ -2,7 +2,7 @@
 day: 218
 date: "2027-07-09"
 updated: "2027-07-09"
-category: "Industry"
+category: "Industry Updates"
 title: "Age verification: global trends"
 description: "Age verification is the clearest trend you can verify, because the platform documents what it does and, in at least one case, how it answered a law."
 status: "published"

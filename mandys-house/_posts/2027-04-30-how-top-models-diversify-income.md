@@ -2,8 +2,8 @@
 title: "How top models diversify income"
 date: 2027-04-30
 updated: 2027-04-30
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 241
 description: "\"Diversify your income\" is advice that is easy to give and hard to do without turning one job into five."
 reading_time: 3

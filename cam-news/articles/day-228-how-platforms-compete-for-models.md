@@ -2,7 +2,7 @@
 day: 228
 date: "2027-07-19"
 updated: "2027-07-19"
-category: "Industry"
+category: "Industry Updates"
 title: "How platforms compete for models"
 description: "Platforms compete on payout structure, promotions, features, and the audience they already built. Only some of that is comparable before you sign up."
 status: "published"

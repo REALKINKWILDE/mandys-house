@@ -2,8 +2,8 @@
 title: "Age verification: why it's non-negotiable"
 date: 2027-03-12
 updated: 2027-03-12
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 192
 description: "Every platform in this industry is legally required to know that the people on camera are adults."
 reading_time: 4

@@ -2,8 +2,8 @@
 title: "Internet upgrades that actually help"
 date: 2027-02-18
 updated: 2027-02-18
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 170
 description: "Every ISP advertises download speed. Almost nothing about your stream depends on it. If you are going to spend money on connectivity, spend it on the right thing."
 reading_time: 3

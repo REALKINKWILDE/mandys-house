@@ -2,8 +2,8 @@
 title: "Dealing with judgment from others"
 date: 2027-06-11
 updated: 2027-06-11
-category: "Wellbeing"
-category_slug: wellbeing
+category: "Mindset & Health"
+category_slug: mindset-and-health
 day: 283
 description: "Almost everyone in this work encounters judgment: from a parent, a partner, a friend, a colleague who found out, or a stranger online."
 reading_time: 3

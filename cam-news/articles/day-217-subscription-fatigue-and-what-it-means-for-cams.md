@@ -2,7 +2,7 @@
 day: 217
 date: "2027-07-08"
 updated: "2027-07-08"
-category: "Industry"
+category: "Industry Updates"
 title: "Subscription fatigue and what it means for cams"
 description: "Subscription fatigue is real: people keep a limited number of monthly charges, and a new one has to replace an old one. What that means for your tiers."
 status: "published"

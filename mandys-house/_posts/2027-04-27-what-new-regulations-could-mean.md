@@ -2,8 +2,8 @@
 title: "What new regulations could mean"
 date: 2027-04-27
 updated: 2027-04-27
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 238
 description: "Predicting regulation is a losing game. Reading how platforms answer it is not, because the pattern is public and it repeats across countries."
 reading_time: 3

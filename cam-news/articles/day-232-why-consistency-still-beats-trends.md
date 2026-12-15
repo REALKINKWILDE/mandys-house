@@ -2,7 +2,7 @@
 day: 232
 date: "2027-07-23"
 updated: "2027-07-23"
-category: "Industry"
+category: "Industry Updates"
 title: "Why consistency still beats trends"
 description: "Trends are visible and consistency is not, which is why people chase the first and neglect the second. The accounts that last rarely look busy."
 status: "published"

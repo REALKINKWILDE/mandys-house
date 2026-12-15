@@ -2,8 +2,8 @@
 title: "The quality signals that count"
 date: 2027-05-14
 updated: 2027-05-14
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 255
 description: "\"Quality\" is vague advice until you look at which quality factors the platform actually names."
 reading_time: 3

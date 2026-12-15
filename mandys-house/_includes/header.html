@@ -123,7 +123,7 @@
                   <ul class="mega__list mega__list--cols">
                     {%- assign shown = 0 %}
                     {%- for c in site.data.categories %}
-                      {%- assign cp = site.posts | where: 'category', c.name %}
+                      {%- assign cp = site.posts | where: 'category_slug', c.slug %}
                       {%- if cp.size > 0 and shown < 8 %}
                         <li>
                           <a href="{{ '/news/category/' | append: c.slug | append: '/' | relative_url }}">

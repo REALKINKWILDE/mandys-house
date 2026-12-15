@@ -2,7 +2,7 @@
 day: 203
 date: "2027-06-24"
 updated: "2027-06-24"
-category: "Safety"
+category: "Safety & Legal"
 status: "published"
 title: "Off-platform requests: why they're banned"
 description: "The request you will hear most is: can we do it privately? The answer is no, not to be difficult, but because the arrangement it replaces is unsafe."

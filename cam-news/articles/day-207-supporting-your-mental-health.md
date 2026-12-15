@@ -2,7 +2,7 @@
 day: 207
 date: "2027-06-28"
 updated: "2027-06-28"
-category: "Safety"
+category: "Safety & Legal"
 status: "published"
 title: "Supporting your mental health"
 description: "This work has specific psychological pressures, and most advice about \"self-care\" does not address them."

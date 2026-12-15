@@ -2,7 +2,7 @@
 day: 172
 date: "2027-05-24"
 updated: "2027-05-24"
-category: "Tech"
+category: "Tech & Production"
 title: "Power backup for outages"
 description: "A power cut during a stream is rare and memorable. You vanish mid-sentence, the room keeps watching a frozen frame, and nobody knows whether you are coming back."
 status: "published"

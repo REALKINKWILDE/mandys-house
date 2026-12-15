@@ -2,7 +2,7 @@
 day: 285
 date: "2027-09-14"
 updated: "2027-09-14"
-category: "Wellbeing"
+category: "Mindset & Health"
 title: "The power of routine"
 description: "Routine is not about discipline. It is about removing decisions, and decisions are the expensive part of a working day that starts at 8pm and has no manager."
 status: "published"

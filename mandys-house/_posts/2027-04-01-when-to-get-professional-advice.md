@@ -2,8 +2,8 @@
 title: "When to get professional advice"
 date: 2027-04-01
 updated: 2027-04-01
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 212
 description: "Some questions no guide can answer, because the answer depends on where you live, what you earn, and how your work is set up. When to pay for advice."
 reading_time: 4

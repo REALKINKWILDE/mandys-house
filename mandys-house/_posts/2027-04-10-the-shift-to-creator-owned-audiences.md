@@ -2,8 +2,8 @@
 title: "The shift to creator-owned audiences"
 date: 2027-04-10
 updated: 2027-04-10
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 221
 description: "\"Own your audience\" is the most repeated advice in the creator economy, and the most misunderstood. You cannot own people."
 reading_time: 3

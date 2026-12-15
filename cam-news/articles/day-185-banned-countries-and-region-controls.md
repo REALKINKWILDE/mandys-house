@@ -2,7 +2,7 @@
 day: 185
 date: "2027-06-06"
 updated: "2027-06-06"
-category: "Safety"
+category: "Safety & Legal"
 title: "Banned countries and region controls"
 description: "Two different problems get called blocking. One is you choosing who cannot see you. The other is a country blocking the site. They need different answers."
 status: "published"

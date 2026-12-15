@@ -2,8 +2,8 @@
 title: "Your positioning in the market"
 date: 2027-05-04
 updated: 2027-05-04
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 245
 description: "Positioning is a marketing word for a simple question: what are you, next to what a viewer could choose instead? Get it wrong and everything gets harder."
 reading_time: 3

@@ -2,8 +2,8 @@
 title: "When to replace your webcam"
 date: 2027-03-01
 updated: 2027-03-01
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 181
 description: "Cameras fail slowly. Nothing breaks outright; the picture just gets worse and you adapt without noticing. The signs it is time, and the reasons to wait."
 reading_time: 3

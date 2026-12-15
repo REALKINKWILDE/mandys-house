@@ -2,7 +2,7 @@
 day: 263
 date: "2027-08-23"
 updated: "2027-08-23"
-category: "StripScore"
+category: "StripScore & Discovery"
 title: "The gallery as a discovery tool"
 description: "The gallery does two jobs at once, and most accounts only do one of them. It is a ranked factor and it is the thing that entertains people while you are offline."
 status: "published"

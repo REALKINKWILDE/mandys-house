@@ -2,8 +2,8 @@
 title: "The role of agencies and studios"
 date: 2027-04-20
 updated: 2027-04-20
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 231
 description: "Studios and agencies offer things an independent model cannot easily do alone: equipment, space, marketing, administration."
 reading_time: 4

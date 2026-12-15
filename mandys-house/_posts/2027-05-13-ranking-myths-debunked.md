@@ -2,8 +2,8 @@
 title: "Ranking myths debunked"
 date: 2027-05-13
 updated: 2027-05-13
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 254
 description: "StripScore collects folklore because it is partly opaque. Each myth here is checked against what the platform publishes, then replaced with something usable."
 reading_time: 4

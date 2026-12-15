@@ -2,7 +2,7 @@
 day: 288
 date: "2027-09-17"
 updated: "2027-09-17"
-category: "Wellbeing"
+category: "Mindset & Health"
 title: "Managing anxiety before going live"
 description: "The ten minutes before a stream are the hardest of the day for many models. The work is public, unpredictable, and there is no colleague to hide behind."
 status: "published"

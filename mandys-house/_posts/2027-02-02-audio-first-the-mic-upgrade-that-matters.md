@@ -2,8 +2,8 @@
 title: "Audio first: the mic upgrade that matters"
 date: 2027-02-02
 updated: 2027-02-02
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 154
 description: "If you can only improve one thing this month, improve the audio. Not the camera, not the lighting, not the backdrop."
 reading_time: 3

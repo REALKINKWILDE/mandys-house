@@ -2,8 +2,8 @@
 title: "Audio routing for music and mic"
 date: 2027-02-16
 updated: 2027-02-16
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 168
 description: "Two sound sources in one stream — your voice and everything else — and they need different treatment. Get the routing right and the room sounds like a place."
 reading_time: 3

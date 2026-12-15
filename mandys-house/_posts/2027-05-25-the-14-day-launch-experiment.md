@@ -2,8 +2,8 @@
 title: "The 14-day launch experiment"
 date: 2027-05-25
 updated: 2027-05-25
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 266
 description: "The first fortnight on a new account is the only time you have a clear baseline. Most people spend it panicking instead of collecting numbers."
 reading_time: 3

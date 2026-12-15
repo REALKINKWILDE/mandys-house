@@ -2,7 +2,7 @@
 day: 164
 date: "2027-05-16"
 updated: "2027-05-16"
-category: "Tech"
+category: "Tech & Production"
 title: "Green screen: pros and cons"
 description: "Chroma key looks like a shortcut to a better set. It is a shortcut to one very specific look, and it punishes weak lighting harder than anything else."
 status: "published"

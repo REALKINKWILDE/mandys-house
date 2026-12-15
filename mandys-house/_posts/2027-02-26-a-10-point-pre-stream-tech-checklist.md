@@ -2,8 +2,8 @@
 title: "A 10-point pre-stream tech checklist"
 date: 2027-02-26
 updated: 2027-02-26
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 178
 description: "Everything in this month collapses into ten checks. Print it, pin it, or keep it on the phone. Ten checks, five minutes, and most bad nights do not happen."
 reading_time: 3

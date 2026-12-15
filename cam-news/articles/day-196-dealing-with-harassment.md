@@ -2,7 +2,7 @@
 day: 196
 date: "2027-06-17"
 updated: "2027-06-17"
-category: "Safety"
+category: "Safety & Legal"
 title: "Dealing with harassment"
 description: "Harassment in this work is common, and it is not a sign that you are doing something wrong."
 status: "published"

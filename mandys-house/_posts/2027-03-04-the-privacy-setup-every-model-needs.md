@@ -2,8 +2,8 @@
 title: "The privacy setup every model needs"
 date: 2027-03-04
 updated: 2027-03-04
-category: "Tech"
-category_slug: tech
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 184
 description: "Privacy is a setup problem more than a discipline problem. Build the right defaults and most leaks never happen, because there is nothing to leak in the first place."
 reading_time: 4

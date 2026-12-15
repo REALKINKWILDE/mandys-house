@@ -2,8 +2,8 @@
 title: "Reading your stats without obsession"
 date: 2027-05-17
 updated: 2027-05-17
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 258
 description: "Stats are the most convenient form of avoidance in this work. They feel like diligence, they produce no decisions, and they can ruin an evening."
 reading_time: 3

@@ -2,8 +2,8 @@
 title: "StripScore Part 3: profile completeness points"
 date: 2027-05-07
 updated: 2027-05-07
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 248
 description: "Six of the eight factors Stripchat lists for StripScore are completeness items. They are the cheapest points available, and most accounts miss two."
 reading_time: 4

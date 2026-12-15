@@ -2,8 +2,8 @@
 title: "Platform rules vs the law: the difference"
 date: 2027-03-18
 updated: 2027-03-18
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 198
 description: "People use \"allowed\" to mean two different things, and the confusion causes real problems. Something can be legal and against the rules."
 reading_time: 3

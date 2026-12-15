@@ -2,7 +2,7 @@
 day: 188
 date: "2027-06-09"
 updated: "2027-06-09"
-category: "Safety"
+category: "Safety & Legal"
 title: "DMCA: using takedowns effectively"
 description: "Stripchat offers a takedown service for content reposted elsewhere. Used well, it removes a meaningful share of leaks."
 status: "published"

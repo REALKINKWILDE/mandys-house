@@ -2,8 +2,8 @@
 title: "A/B testing your profile for rank"
 date: 2027-05-18
 updated: 2027-05-18
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 259
 description: "You cannot test a ranking you cannot see, but you can test what feeds it. How to change one thing at a time, even with a small audience."
 reading_time: 3

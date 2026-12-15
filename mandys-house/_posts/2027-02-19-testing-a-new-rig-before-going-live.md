@@ -2,8 +2,8 @@
 title: "Testing a new rig before going live"
 date: 2027-02-19
 updated: 2027-02-19
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 171
 description: "A new camera, a new microphone, a new machine, a re-cabled desk — every change is a chance to discover a problem in front of an audience."
 reading_time: 3

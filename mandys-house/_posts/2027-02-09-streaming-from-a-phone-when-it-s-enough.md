@@ -2,8 +2,8 @@
 title: "Streaming from a phone: when it's enough"
 date: 2027-02-09
 updated: 2027-02-09
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 161
 description: "A phone is not a compromise. For some shows it is genuinely the better tool, and for a first month it is often the only sensible option."
 reading_time: 3

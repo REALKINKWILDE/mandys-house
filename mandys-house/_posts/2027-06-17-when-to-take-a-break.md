@@ -2,8 +2,8 @@
 title: "When to take a break"
 date: 2027-06-17
 updated: 2027-06-17
-category: "Wellbeing"
-category_slug: wellbeing
+category: "Mindset & Health"
+category_slug: mindset-and-health
 day: 289
 description: "Most models take a break eventually — usually later than they should, and often as a collapse rather than a decision."
 reading_time: 3

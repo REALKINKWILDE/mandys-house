@@ -13,7 +13,7 @@ permalink: /sitemap/
 {%- assign articles = live_posts | where_exp: 'p', "p.category != 'Roundup'" -%}
 {%- assign live_cats = 0 -%}
 {%- for c in site.data.categories -%}
-  {%- assign cp = live_posts | where: 'category', c.name -%}
+  {%- assign cp = live_posts | where: 'category_slug', c.slug -%}
   {%- if cp.size > 0 -%}{%- assign live_cats = live_cats | plus: 1 -%}{%- endif -%}
 {%- endfor -%}
 
@@ -82,7 +82,7 @@ permalink: /sitemap/
         </h2>
         <ul class="sitemap__list sitemap__topics">
           {%- for c in site.data.categories %}
-            {%- assign cp = live_posts | where: 'category', c.name %}
+            {%- assign cp = live_posts | where: 'category_slug', c.slug %}
             {%- if cp.size > 0 %}
               <li>
                 <a href="{{ '/news/category/' | append: c.slug | append: '/' | relative_url }}">
@@ -94,9 +94,8 @@ permalink: /sitemap/
           {%- endfor %}
         </ul>
         <p class="sitemap__note">
-          <a href="{{ '/news/categories/' | relative_url }}"
-            >All {{ site.data.categories.size }} topics</a
-          >, including the ones still filling up.
+          <a href="{{ '/news/categories/' | relative_url }}">Browse the journal by topic</a>
+          — topics open as their first article goes live.
         </p>
       </section>
 

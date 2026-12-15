@@ -2,8 +2,8 @@
 title: "Trends review: what to watch next"
 date: 2027-05-03
 updated: 2027-05-03
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 244
 description: "A month of trend articles should end with a method, not a list. How to decide what deserves your attention next quarter and what to ignore."
 reading_time: 3

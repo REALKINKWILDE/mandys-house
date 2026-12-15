@@ -2,7 +2,7 @@
 day: 204
 date: "2027-06-25"
 updated: "2027-06-25"
-category: "Safety"
+category: "Safety & Legal"
 status: "published"
 title: "Payment safety and payout details"
 description: "Your payout settings are the most valuable thing in your account, and they are protected by a password you might have had since month one. That is the risk to fix."

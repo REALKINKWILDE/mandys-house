@@ -2,7 +2,7 @@
 day: 222
 date: "2027-07-13"
 updated: "2027-07-13"
-category: "Industry"
+category: "Industry Updates"
 title: "Why short-form video still matters"
 description: "Short-form video is declared dead every year and stays the cheapest way for a stranger to meet you. The format changes; the job does not."
 status: "published"

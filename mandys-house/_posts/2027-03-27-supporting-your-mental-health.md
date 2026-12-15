@@ -2,8 +2,8 @@
 title: "Supporting your mental health"
 date: 2027-03-27
 updated: 2027-03-27
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 207
 description: "This work has specific psychological pressures, and most advice about \"self-care\" does not address them."
 reading_time: 4

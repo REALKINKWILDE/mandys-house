@@ -2,8 +2,8 @@
 title: "How contests interact with rank"
 date: 2027-05-24
 updated: 2027-05-24
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 265
 description: "Contests and StripScore are often discussed as if one feeds the other. The relationship is indirect, and understanding it stops you optimising the wrong system."
 reading_time: 3

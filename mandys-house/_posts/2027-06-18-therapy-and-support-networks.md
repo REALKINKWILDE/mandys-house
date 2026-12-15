@@ -2,8 +2,8 @@
 title: "Therapy and support networks"
 date: 2027-06-18
 updated: 2027-06-18
-category: "Wellbeing"
-category_slug: wellbeing
+category: "Mindset & Health"
+category_slug: mindset-and-health
 day: 290
 description: "This work is emotionally demanding in ways that are rarely acknowledged, and it is done in isolation. That combination is exactly what support networks are for."
 reading_time: 3

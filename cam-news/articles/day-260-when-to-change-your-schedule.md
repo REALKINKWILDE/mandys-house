@@ -2,7 +2,7 @@
 day: 260
 date: "2027-08-20"
 updated: "2027-08-20"
-category: "StripScore"
+category: "StripScore & Discovery"
 title: "When to change your schedule"
 description: "The schedule is the largest variable you control, and most changes are made for the wrong reasons: one bad night, one comment, one mood."
 status: "published"

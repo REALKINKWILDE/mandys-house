@@ -367,14 +367,18 @@ body_class: "home"
           <p class="chapter__kicker">Browse the journal</p>
           <h2 class="chapter__title" id="topics-title">Pick a topic</h2>
           <p class="chapter__lede">
-            Thirteen threads that run through the whole year. Each one is a running file — start
-            anywhere and keep going.
+            The topics with articles published so far. Each one is a running file — pick a thread
+            and start anywhere. New topics open as their first piece goes live.
           </p>
         </div>
       </header>
 
       <ul class="topic-wall">
-        {%- for c in site.data.categories %}
+        {%- assign shown_topics = 0 -%}
+        {%- for c in site.data.categories -%}
+          {%- assign cp = site.posts | where: 'category_slug', c.slug -%}
+          {%- if cp.size == 0 -%}{%- continue -%}{%- endif -%}
+          {%- assign shown_topics = shown_topics | plus: 1 -%}
           <li>
             <a
               class="topic-tile"
@@ -382,11 +386,11 @@ body_class: "home"
               data-cat="{{ c.slug }}"
             >
               <span class="topic-tile__n" aria-hidden="true">
-                {{- forloop.index | prepend: '0' | slice: -2, 2 -}}
+                {{- shown_topics | prepend: '0' | slice: -2, 2 -}}
               </span>
               <span class="topic-tile__name">{{ c.name }}</span>
               <span class="topic-tile__count">
-                {{- c.count }} article{% if c.count != 1 %}s{% endif -%}
+                {{- cp.size }} article{% if cp.size != 1 %}s{% endif -%}
                 <svg class="icon icon--xs" aria-hidden="true">
                   <use href="#i-arrow"></use>
                 </svg>

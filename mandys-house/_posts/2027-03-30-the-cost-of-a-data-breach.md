@@ -2,8 +2,8 @@
 title: "The cost of a data breach"
 date: 2027-03-30
 updated: 2027-03-30
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 210
 description: "You will probably be in a data breach at some point. What decides the damage is not the breach but whether your passwords worked anywhere else."
 reading_time: 3

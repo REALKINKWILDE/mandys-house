@@ -2,8 +2,8 @@
 title: "Why short-form video still matters"
 date: 2027-04-11
 updated: 2027-04-11
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 222
 description: "Short-form video is declared dead every year and stays the cheapest way for a stranger to meet you. The format changes; the job does not."
 reading_time: 3

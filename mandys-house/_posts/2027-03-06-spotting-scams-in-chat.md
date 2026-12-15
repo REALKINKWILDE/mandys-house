@@ -2,8 +2,8 @@
 title: "Spotting scams in chat"
 date: 2027-03-06
 updated: 2027-03-06
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 186
 description: "Every adult platform has scammers, and they are not subtle once you know the shape. Most run one of five plays. Ten minutes of reading saves money."
 reading_time: 4

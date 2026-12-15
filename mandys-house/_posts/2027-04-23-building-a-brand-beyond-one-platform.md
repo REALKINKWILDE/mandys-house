@@ -2,8 +2,8 @@
 title: "Building a brand beyond one platform"
 date: 2027-04-23
 updated: 2027-04-23
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 234
 description: "Build a brand, not an account, is good advice with a trap inside. Most people read it as move to another platform, which is a rules question."
 reading_time: 3

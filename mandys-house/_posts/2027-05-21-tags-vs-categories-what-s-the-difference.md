@@ -2,8 +2,8 @@
 title: "Tags vs categories: what's the difference"
 date: 2027-05-21
 updated: 2027-05-21
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 262
 description: "Three different systems get called \"categories\" in casual conversation, and mixing them up produces bad decisions: tags, broadcaster category, and user leagues."
 reading_time: 3

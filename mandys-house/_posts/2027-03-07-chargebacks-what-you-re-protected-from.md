@@ -2,8 +2,8 @@
 title: "Chargebacks: what you're protected from"
 date: 2027-03-07
 updated: 2027-03-07
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 187
 description: "A chargeback is when a cardholder disputes a payment and the money is pulled back. In most industries, that cost lands on the seller."
 reading_time: 3

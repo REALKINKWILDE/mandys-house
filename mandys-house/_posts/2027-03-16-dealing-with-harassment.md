@@ -2,8 +2,8 @@
 title: "Dealing with harassment"
 date: 2027-03-16
 updated: 2027-03-16
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 196
 description: "Harassment in this work is common, and it is not a sign that you are doing something wrong."
 reading_time: 4

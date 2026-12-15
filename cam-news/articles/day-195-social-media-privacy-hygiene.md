@@ -2,7 +2,7 @@
 day: 195
 date: "2027-06-16"
 updated: "2027-06-16"
-category: "Safety"
+category: "Safety & Legal"
 title: "Social media privacy hygiene"
 description: "Social accounts are where your work identity lives in public, and where most accidental disclosures happen. They are designed to encourage sharing."
 status: "published"

@@ -2,7 +2,7 @@
 day: 221
 date: "2027-07-12"
 updated: "2027-07-12"
-category: "Industry"
+category: "Industry Updates"
 title: "The shift to creator-owned audiences"
 description: "\"Own your audience\" is the most repeated advice in the creator economy, and the most misunderstood. You cannot own people."
 status: "published"

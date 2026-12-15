@@ -2,7 +2,7 @@
 day: 174
 date: "2027-05-26"
 updated: "2027-05-26"
-category: "Tech"
+category: "Tech & Production"
 title: "Choosing a background that brands you"
 description: "Your background is one of the few design choices Stripchat rewards twice: visitors see it first, and the platform says adding one helps your StripScore."
 status: "published"

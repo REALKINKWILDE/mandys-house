@@ -2,8 +2,8 @@
 title: "Crypto payouts: hype vs reality"
 date: 2027-04-12
 updated: 2027-04-12
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 223
 description: "Crypto payout advice skips three questions: does the platform offer it, what it does to your tax, and what happens when you must explain the income."
 reading_time: 3

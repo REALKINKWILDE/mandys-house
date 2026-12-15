@@ -2,8 +2,8 @@
 title: "The myth of passive income"
 date: 2027-05-01
 updated: 2027-05-01
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 242
 description: "\"Passive income\" is the most seductive phrase in creator marketing and the most misleading. There is income that arrives while you are not live."
 reading_time: 3

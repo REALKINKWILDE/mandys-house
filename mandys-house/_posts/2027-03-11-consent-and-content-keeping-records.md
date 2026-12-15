@@ -2,8 +2,8 @@
 title: "Consent and content: keeping records"
 date: 2027-03-11
 updated: 2027-03-11
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 191
 description: "Consent on a platform is not a vibe. It is a documented state: who is verified, on which account, and who agreed to what."
 reading_time: 3

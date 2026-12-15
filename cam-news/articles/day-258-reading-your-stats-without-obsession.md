@@ -2,7 +2,7 @@
 day: 258
 date: "2027-08-18"
 updated: "2027-08-18"
-category: "StripScore"
+category: "StripScore & Discovery"
 title: "Reading your stats without obsession"
 description: "Stats are the most convenient form of avoidance in this work. They feel like diligence, they produce no decisions, and they can ruin an evening."
 status: "published"

@@ -2,8 +2,8 @@
 title: "Bookkeeping from day one"
 date: 2027-03-20
 updated: 2027-03-20
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 200
 description: "Bookkeeping sounds like a January problem. Ten minutes a month removes it, and starting in month one is far easier than rebuilding a year later."
 reading_time: 3

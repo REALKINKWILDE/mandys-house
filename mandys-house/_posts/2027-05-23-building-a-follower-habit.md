@@ -2,8 +2,8 @@
 title: "Building a follower habit"
 date: 2027-05-23
 updated: 2027-05-23
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 264
 description: "Followers are the only audience the platform lets you notify for free, which makes them the cheapest retention tool you have. How to earn them."
 reading_time: 3

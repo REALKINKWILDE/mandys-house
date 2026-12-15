@@ -2,8 +2,8 @@
 title: "Seasonality in discovery"
 date: 2027-05-27
 updated: 2027-05-27
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 268
 description: "Discovery varies with the calendar — holidays, paydays, term times, weather. None of that is published, which means the only reliable seasonality data is your own."
 reading_time: 3

@@ -2,8 +2,8 @@
 title: "Handling slow nights"
 date: 2027-06-07
 updated: 2027-06-07
-category: "Wellbeing"
-category_slug: wellbeing
+category: "Mindset & Health"
+category_slug: mindset-and-health
 day: 279
 description: "Every room has them. The difference between a slow night that costs an evening and one that costs a week is what you do in the last twenty minutes."
 reading_time: 3

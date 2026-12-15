@@ -2,8 +2,8 @@
 title: "Camming and your sleep"
 date: 2027-06-04
 updated: 2027-06-04
-category: "Wellbeing"
-category_slug: wellbeing
+category: "Mindset & Health"
+category_slug: mindset-and-health
 day: 276
 description: "Night work and sleep are not natural allies. The job often happens when you would otherwise be winding down, and the wind-down is exactly what gets sacrificed."
 reading_time: 3

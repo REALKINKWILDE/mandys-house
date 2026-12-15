@@ -2,7 +2,7 @@
 day: 182
 date: "2027-06-03"
 updated: "2027-06-03"
-category: "Tech"
+category: "Tech & Production"
 title: "Budget vs premium gear: what matters"
 description: "The gear conversation is usually about cameras, and the camera is rarely the thing holding a stream back. This is the ordering that actually moves quality per pound."
 status: "published"

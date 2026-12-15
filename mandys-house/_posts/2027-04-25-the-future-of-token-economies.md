@@ -2,8 +2,8 @@
 title: "The future of token economies"
 date: 2027-04-25
 updated: 2027-04-25
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 236
 description: "Token systems are the plumbing of this industry, and plumbing is invisible until it changes."
 reading_time: 3

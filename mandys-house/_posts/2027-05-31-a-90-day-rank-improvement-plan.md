@@ -2,8 +2,8 @@
 title: "A 90-day rank improvement plan"
 date: 2027-05-31
 updated: 2027-05-31
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 272
 description: "Three blocks of thirty days, each with one job. Everything here maps to a published factor or a documented mechanic — no folklore, no guessing at weights."
 reading_time: 3

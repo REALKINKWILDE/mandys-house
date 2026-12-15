@@ -2,8 +2,8 @@
 title: "Metadata and your uploads"
 date: 2027-03-14
 updated: 2027-03-14
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 194
 description: "Every photo from a phone carries a small file of hidden information: when it was taken, on what device, and — if location services were on — roughly where."
 reading_time: 3

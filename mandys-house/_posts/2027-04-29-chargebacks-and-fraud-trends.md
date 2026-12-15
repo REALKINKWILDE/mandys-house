@@ -2,8 +2,8 @@
 title: "Chargebacks and fraud trends"
 date: 2027-04-29
 updated: 2027-04-29
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 240
 description: "Fraud in this industry is mostly boring: stolen cards, disputed payments, and people pretending to have paid."
 reading_time: 3

@@ -2,7 +2,7 @@
 day: 169
 date: "2027-05-21"
 updated: "2027-05-21"
-category: "Tech"
+category: "Tech & Production"
 title: "Reducing echo in a small room"
 description: "Small hard rooms are echo machines. Bare walls, hard floors and a window each bounce sound back at your microphone a fraction of a second late."
 status: "published"

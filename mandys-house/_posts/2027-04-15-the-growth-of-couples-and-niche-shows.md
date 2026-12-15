@@ -2,8 +2,8 @@
 title: "The growth of couples and niche shows"
 date: 2027-04-15
 updated: 2027-04-15
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 226
 description: "Two different things get called \"niche\": the category you are in, and the thing that makes you distinctive. The first is a setting. The second is your business."
 reading_time: 3

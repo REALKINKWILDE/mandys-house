@@ -2,8 +2,8 @@
 title: "Confidence on camera"
 date: 2027-06-12
 updated: 2027-06-12
-category: "Wellbeing"
-category_slug: wellbeing
+category: "Mindset & Health"
+category_slug: mindset-and-health
 day: 284
 description: "Confidence on camera is described as a feeling. It behaves like habits instead: what you do before the stream, in the first minute, and after a fault."
 reading_time: 3

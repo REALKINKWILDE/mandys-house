@@ -2,8 +2,8 @@
 title: "Mic, background and gallery: quick wins"
 date: 2027-05-15
 updated: 2027-05-15
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 256
 description: "Three of the eight published StripScore factors can be fixed in an afternoon, for nothing. This is the most efficient ninety minutes available to a new account."
 reading_time: 3

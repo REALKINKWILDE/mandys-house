@@ -2,8 +2,8 @@
 title: "Cable management for a clean set"
 date: 2027-02-21
 updated: 2027-02-21
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 173
 description: "Cables are the least interesting upgrade and the one that most reliably makes a stream look deliberate."
 reading_time: 3

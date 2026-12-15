@@ -2,7 +2,7 @@
 day: 214
 date: "2027-07-05"
 updated: "2027-07-05"
-category: "Safety"
+category: "Safety & Legal"
 status: "published"
 title: "Safety review: your year"
 description: "A year of safety work is invisible when it succeeds. Nothing happens, which is the point, and also why people stop. How to review it honestly."

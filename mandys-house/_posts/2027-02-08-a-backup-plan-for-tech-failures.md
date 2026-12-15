@@ -2,8 +2,8 @@
 title: "A backup plan for tech failures"
 date: 2027-02-08
 updated: 2027-02-08
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 160
 description: "Something will fail: a cable, a camera, a router, a browser update. The only question is whether you find out at 7:59pm or already know the answer."
 reading_time: 3

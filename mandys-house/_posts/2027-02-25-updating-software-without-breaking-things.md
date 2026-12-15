@@ -2,8 +2,8 @@
 title: "Updating software without breaking things"
 date: 2027-02-25
 updated: 2027-02-25
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 177
 description: "Updates fix things and occasionally break things. The trick is not to avoid them — an out-of-date browser is a security problem — but to choose when they land."
 reading_time: 3

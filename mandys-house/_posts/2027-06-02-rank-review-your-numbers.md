@@ -2,8 +2,8 @@
 title: "Rank review: your numbers"
 date: 2027-06-02
 updated: 2027-06-02
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 274
 description: "A month of ranking work ends with one page and one decision. The point is not to calculate a score you cannot see; it is to check the inputs you can."
 reading_time: 2

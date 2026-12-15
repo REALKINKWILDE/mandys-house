@@ -2,8 +2,8 @@
 title: "Beyond rank: sustainable growth"
 date: 2027-06-03
 updated: 2027-06-03
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 275
 description: "A month on StripScore ends with a slightly awkward conclusion: the number is a means, not a goal."
 reading_time: 3

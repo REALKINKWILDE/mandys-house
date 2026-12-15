@@ -2,8 +2,8 @@
 title: "Alerts and tip sounds: setting the tone"
 date: 2027-02-11
 updated: 2027-02-11
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 163
 description: "A tip sound is the soundtrack of your room's economy. Set well, it is a small reward that makes people want to hear it again."
 reading_time: 3

@@ -2,7 +2,7 @@
 day: 261
 date: "2027-08-21"
 updated: "2027-08-21"
-category: "StripScore"
+category: "StripScore & Discovery"
 title: "Discovery through show topics"
 description: "The Topic is the most underused field on the platform. It costs nothing, it takes ninety seconds, and almost nobody writes a good one."
 status: "published"

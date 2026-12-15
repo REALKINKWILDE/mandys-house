@@ -2,7 +2,7 @@
 day: 213
 date: "2027-07-04"
 updated: "2027-07-04"
-category: "Safety"
+category: "Safety & Legal"
 status: "published"
 title: "A personal safety checklist"
 description: "Everything in this month compresses into one page. Not because the detail was unnecessary — because a list you actually use beats a guide you meant to re-read."

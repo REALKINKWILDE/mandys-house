@@ -2,8 +2,8 @@
 title: "StripScore Part 1: the official factors"
 date: 2027-05-05
 updated: 2027-05-05
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 246
 description: "StripScore is the most discussed and least understood number on the platform. Part one starts with exactly what Stripchat publishes, and nothing else."
 reading_time: 3

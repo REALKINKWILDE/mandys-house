@@ -2,8 +2,8 @@
 title: "Voice care for long streams"
 date: 2027-06-15
 updated: 2027-06-15
-category: "Wellbeing"
-category_slug: wellbeing
+category: "Mindset & Health"
+category_slug: mindset-and-health
 day: 287
 description: "Your voice carries most of this work: greeting, chat, jokes, the tone that makes a room feel alive. It is also the last thing anyone thinks about."
 reading_time: 3

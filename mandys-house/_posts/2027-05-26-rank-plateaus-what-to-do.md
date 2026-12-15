@@ -2,8 +2,8 @@
 title: "Rank plateaus: what to do"
 date: 2027-05-26
 updated: 2027-05-26
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 267
 description: "Every account plateaus. The number stops moving for a month, then two, and it feels broken. Usually nothing is broken; something is saturated."
 reading_time: 3

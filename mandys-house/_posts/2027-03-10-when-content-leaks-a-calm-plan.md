@@ -2,8 +2,8 @@
 title: "When content leaks: a calm plan"
 date: 2027-03-10
 updated: 2027-03-10
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 190
 description: "The first time it happens it feels like being robbed in public. A written plan means the first hour is a procedure, not a panic."
 reading_time: 4

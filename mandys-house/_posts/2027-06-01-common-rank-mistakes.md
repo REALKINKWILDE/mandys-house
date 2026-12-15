@@ -2,8 +2,8 @@
 title: "Common rank mistakes"
 date: 2027-06-01
 updated: 2027-06-01
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 273
 description: "Most accounts that cannot move the number are making one of eight mistakes. Each is common, each is fixable, and none needs the algorithm explained."
 reading_time: 3

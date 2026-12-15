@@ -2,8 +2,8 @@
 title: "The New Model window, step by step"
 date: 2027-05-11
 updated: 2027-05-11
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 252
 description: "The new-model promotion is the only time-limited advantage the platform gives you, and most models waste it by treating the limits as targets."
 reading_time: 3

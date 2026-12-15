@@ -2,8 +2,8 @@
 title: "Screen sharing safely"
 date: 2027-02-24
 updated: 2027-02-24
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 176
 description: "Sharing your screen is a great format: games, music production, browsing, reacting to things."
 reading_time: 3

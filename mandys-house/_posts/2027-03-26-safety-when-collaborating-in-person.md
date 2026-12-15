@@ -2,8 +2,8 @@
 title: "Safety when collaborating in person"
 date: 2027-03-26
 updated: 2027-03-26
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 206
 description: "First, the rule: Stripchat's Community Guidelines prohibit arranging in-person meetings through the platform."
 reading_time: 3

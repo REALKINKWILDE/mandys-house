@@ -27,6 +27,8 @@ import shutil
 import sys
 import tempfile
 
+from categories import NAMES
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # mandys-house
 SRC = os.path.dirname(ROOT)  # mhc
 OUT = ROOT  # where generated files are staged before the tree is touched
@@ -575,6 +577,72 @@ def compare_outputs(staged, current):
     return changed, added, removed
 
 
+def validate_sources():
+    """Check article categories against tracker.json before writing anything."""
+    errors = []
+    tracker_path = os.path.join(SRC, "cam-news", "tracker.json")
+    try:
+        rows = json.load(open(tracker_path, encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        return ["cam-news/tracker.json could not be read: %s" % exc]
+
+    tracker = {}
+    for row in rows:
+        day = row.get("day")
+        if day in tracker:
+            errors.append("cam-news/tracker.json: duplicate day %r" % day)
+        tracker[day] = row
+
+    tracker_cats = {row.get("category") for row in rows}
+    for label, cats in (
+        ("missing", set(NAMES) - tracker_cats),
+        ("unknown", tracker_cats - set(NAMES)),
+    ):
+        if cats:
+            errors.append(
+                "cam-news/tracker.json has %s categories: %s"
+                % (label, ", ".join(sorted(str(c) for c in cats)))
+            )
+
+    article_days = set()
+    for path in sorted(glob.glob(os.path.join(SRC, "cam-news", "articles", "*.md"))):
+        rel = os.path.relpath(path, SRC)
+        raw = open(path, encoding="utf-8").read()
+        fmm = re.match(r"^---\n(.*?)\n---\n", raw, re.S)
+        if not fmm:
+            errors.append("%s: missing front matter" % rel)
+            continue
+        fm = fmm.group(1)
+        dm = re.search(r"^day:\s*(\d+)", fm, re.M)
+        cm = re.search(r'^category:\s*"?([^"\n]+)"?\s*$', fm, re.M)
+        if not dm or not cm:
+            errors.append("%s: missing day or category" % rel)
+            continue
+        day = int(dm.group(1))
+        cat = cm.group(1).strip()
+        article_days.add(day)
+        if cat not in NAMES:
+            errors.append(
+                "%s: unknown category %r (canonical names live in _build/categories.py)"
+                % (rel, cat)
+            )
+        if day not in tracker:
+            errors.append("%s: day %d is not in tracker.json" % (rel, day))
+        elif tracker[day].get("category") != cat:
+            errors.append(
+                "%s: category %r does not match tracker.json category %r for day %d"
+                % (rel, cat, tracker[day].get("category"), day)
+            )
+
+    missing_days = sorted(set(tracker) - article_days)
+    if missing_days:
+        errors.append(
+            "tracker.json days with no article file: %s"
+            % ", ".join(str(d) for d in missing_days[:10])
+        )
+    return errors
+
+
 def generate(out_root):
     """Write every generated file under out_root and return summary stats."""
     global OUT
@@ -593,7 +661,7 @@ def generate(out_root):
             seen.add(cat)
             categories.append(cat)
 
-    category_map = {c: slugify(c) for c in categories}
+    category_map = {c: NAMES[c] for c in categories}
     category_map["Roundup"] = "roundups"
 
     counts = {}
@@ -672,6 +740,16 @@ def main(argv=None):
     parser.add_argument("--force", action="store_true",
                         help="replace _guides/, _posts/ and generated _data files even when they differ")
     args = parser.parse_args(argv)
+
+    errors = validate_sources()
+    if errors:
+        print("source validation failed:")
+        for error in errors[:40]:
+            print("  - %s" % error)
+        if len(errors) > 40:
+            print("  ... and %d more" % (len(errors) - 40))
+        print("category names must match cam-news/tracker.json and _build/categories.py")
+        return 1
 
     # Build into a temporary directory first: a crash or a bad source edit must
     # never leave the tracked output half-written.

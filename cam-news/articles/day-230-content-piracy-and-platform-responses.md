@@ -2,7 +2,7 @@
 day: 230
 date: "2027-07-21"
 updated: "2027-07-21"
-category: "Industry"
+category: "Industry Updates"
 title: "Content piracy and platform responses"
 description: "Piracy is not the failure of one platform. It follows from content being copyable, so the honest question is what a platform does when it happens."
 status: "published"

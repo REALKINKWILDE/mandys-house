@@ -2,8 +2,8 @@
 title: "Lighting for different skin tones"
 date: 2027-02-05
 updated: 2027-02-05
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 157
 description: "Most lighting advice is written for one skin tone and applied to everyone. Cameras and cheap lights favour lighter skin. What to change, and what to test."
 reading_time: 3

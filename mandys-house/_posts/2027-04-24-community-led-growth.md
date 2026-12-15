@@ -2,8 +2,8 @@
 title: "Community-led growth"
 date: 2027-04-24
 updated: 2027-04-24
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 235
 description: "Growth is usually described as something you do to an audience. Community-led growth is something the audience does, if you have built a room worth belonging to."
 reading_time: 3

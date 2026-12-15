@@ -2,8 +2,8 @@
 title: "Rank and revenue: the link"
 date: 2027-05-30
 updated: 2027-05-30
-category: "StripScore"
-category_slug: stripscore
+category: "StripScore & Discovery"
+category_slug: stripscore-and-discovery
 day: 271
 description: "Revenue is the largest input to StripScore, and placement plausibly feeds revenue. That loop explains both steady growth and long plateaus."
 reading_time: 3

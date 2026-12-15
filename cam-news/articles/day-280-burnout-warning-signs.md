@@ -2,7 +2,7 @@
 day: 280
 date: "2027-09-09"
 updated: "2027-09-09"
-category: "Wellbeing"
+category: "Mindset & Health"
 title: "Burnout warning signs"
 description: "Burnout does not arrive suddenly. It builds over weeks in small accommodations you make without noticing, until the work becomes something you dread."
 status: "published"

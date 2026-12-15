@@ -2,8 +2,8 @@
 title: "Leak prevention: practical steps"
 date: 2027-03-09
 updated: 2027-03-09
-category: "Safety"
-category_slug: safety
+category: "Safety & Legal"
+category_slug: safety-and-legal
 day: 189
 description: "Nothing prevents leaks entirely, because anyone can record a screen. You can reduce what exists, how useful it is to a reposter, and how much it identifies you."
 reading_time: 3

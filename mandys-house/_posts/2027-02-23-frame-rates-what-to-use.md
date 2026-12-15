@@ -2,8 +2,8 @@
 title: "Frame rates: what to use"
 date: 2027-02-23
 updated: 2027-02-23
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 175
 description: "Frame rate is the setting people change when something looks wrong, and it is almost never the thing that was wrong. Here is what it does and when it matters."
 reading_time: 3

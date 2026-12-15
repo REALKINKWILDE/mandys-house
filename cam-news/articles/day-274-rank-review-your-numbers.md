@@ -2,7 +2,7 @@
 day: 274
 date: "2027-09-03"
 updated: "2027-09-03"
-category: "StripScore"
+category: "StripScore & Discovery"
 title: "Rank review: your numbers"
 description: "A month of ranking work ends with one page and one decision. The point is not to calculate a score you cannot see; it is to check the inputs you can."
 status: "published"

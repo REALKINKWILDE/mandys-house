@@ -2,7 +2,7 @@
 day: 250
 date: "2027-08-10"
 updated: "2027-08-10"
-category: "StripScore"
+category: "StripScore & Discovery"
 series: "StripScore Deep Dive — Part 5"
 title: "StripScore Part 5: the weekly scoreboard"
 description: "StripScore is a number you cannot fully see, which makes it a bad thing to track directly."

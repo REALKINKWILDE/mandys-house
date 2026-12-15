@@ -2,8 +2,8 @@
 title: "Data and personalisation in discovery"
 date: 2027-04-26
 updated: 2027-04-26
-category: "Industry"
-category_slug: industry
+category: "Industry Updates"
+category_slug: industry-updates
 day: 237
 description: "Every platform personalises. Almost none explains how. That leaves a choice: guess at the algorithm, or work on the inputs that are documented."
 reading_time: 3

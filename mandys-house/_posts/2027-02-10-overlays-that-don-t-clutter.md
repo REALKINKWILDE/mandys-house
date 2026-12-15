@@ -2,8 +2,8 @@
 title: "Overlays that don't clutter"
 date: 2027-02-10
 updated: 2027-02-10
-category: "Tech"
-category_slug: tech
+category: "Tech & Production"
+category_slug: tech-and-production
 day: 162
 description: "An overlay is anything drawn on top of your camera feed: a name, a schedule, a border, an alert box. Used well, it makes a stream feel intentional."
 reading_time: 3
