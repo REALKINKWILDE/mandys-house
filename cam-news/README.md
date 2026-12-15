@@ -52,10 +52,21 @@ for the index, or jump straight to a theme:
 
 ## Maintaining the system
 
-1. New articles go in `articles/` with correct front matter and `status: "published"`.
-2. Run `python3 sync_status.py` to refresh `tracker.json` and `EDITORIAL-CALENDAR.md`.
+1. New articles go in `articles/` with correct front matter. Keep `status: "planned"`
+   while drafting and change it to `status: "published"` when the article is finished.
+   Update `updated` when the text changes.
+2. Run `python3 sync_status.py` to refresh `tracker.json` and `EDITORIAL-CALENDAR.md`
+   from the article front matter.
 3. Re-run `python3 generate_roundups.py` to rebuild the monthly roundups from the
    tracker — it regenerates all 12 files and the index, so edits flow through.
+4. Regenerate the site copy from `mandys-house/` (`npm run content`, then
+   `npm run content:write`) and commit the source and generated files together.
+
+`status` is editorial bookkeeping only — what actually decides when an article goes live
+is its `date`, shifted back by 93 days by `mandys-house/_build/migrate.py`. A due date
+publishes on the next deploy; a future date is held until the daily 06:17 UTC rebuild.
+Keep draft dates in the future so placeholder files never deploy. The full workflow is in
+the repository root `README.md`.
 
 ## Important: accuracy for "industry updates"
 
