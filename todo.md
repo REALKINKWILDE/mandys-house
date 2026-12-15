@@ -26,15 +26,12 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
 
 ## P1 — CI, automation and security
 
-- [ ] **Make CI run all its own gates.**
-      `pages.yml:42-60` runs only `format:check`, `lint:js`, `lint:css`, `lint:md`; `npm run lint` also includes `lint:prose`, and `npm run pwa` is never run.
-      *Fix: run `npm run lint` (or add `lint:prose`) and `npm run pwa` in CI.*
-- [ ] **Scope workflow permissions per job.**
-      `pages.yml:15-18` grants `pages: write` and `id-token: write` workflow-wide, including lint and PR `npm ci` jobs.
-      *Fix: default `contents: read`; grant `pages/id-token` only to build/upload/deploy.*
-- [ ] **Pin GitHub Actions to commit SHAs.**
-      `pages.yml:32,36,69,75,81,95,133,149` and `telegram.yml:37,47` use floating major tags (including third-party `ruby/setup-ruby@v1`); the Telegram job has bot secrets.
-      *Fix: pin full SHAs and let the existing Dependabot `github-actions` group update them.*
+- [x] **Make CI run all its own gates.**
+      Done: `pages.yml` runs `npm run lint` (JS, CSS, Markdown and prose) and `npm run pwa` after the build/minify step. `_build/pwa_check.js` now finds Chrome/Chromium on macOS or Linux (or via `CHROME_PATH`), waits for the service worker pre-cache, and fails if offline pages are not served.
+- [x] **Scope workflow permissions per job.**
+      Done: `pages.yml` defaults to `contents: read`; `pages: write` and `id-token: write` are granted only to the `build` and `deploy` jobs.
+- [x] **Pin GitHub Actions to commit SHAs.**
+      Done: every `uses:` in `pages.yml` and `telegram.yml` is pinned to a full commit SHA with a version comment; the existing Dependabot `github-actions` group can keep them updated.
 - [ ] **Isolate PR builds from the deploy queue.**
       `pages.yml:21-23` shares concurrency group `pages` with `cancel-in-progress: false`; `pages.yml:75-78` runs `actions/configure-pages` with `enablement: true` on PRs, which can fail for forks.
       *Fix: `group: pages-${{ github.ref }}` and gate Configure Pages to non-PR runs.*

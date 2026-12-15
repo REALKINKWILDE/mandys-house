@@ -18,8 +18,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 # One deploy at a time; never cancel an in-flight deploy.
 concurrency:
@@ -31,13 +29,15 @@ jobs:
     name: Format and lint
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "24"
           cache: npm
@@ -51,17 +51,9 @@ jobs:
         working-directory: mandys-house
         run: npm run format:check
 
-      - name: JavaScript
+      - name: Lint JavaScript, CSS, Markdown and prose
         working-directory: mandys-house
-        run: npm run lint:js
-
-      - name: CSS
-        working-directory: mandys-house
-        run: npm run lint:css
-
-      - name: Markdown
-        working-directory: mandys-house
-        run: npm run lint:md
+        run: npm run lint
 
       - name: Content drift
         working-directory: mandys-house
@@ -72,21 +64,25 @@ jobs:
     needs: quality
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
 
       - name: Configure Pages
         id: pages
-        uses: actions/configure-pages@v6
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
         with:
           # Harmless once Pages is enabled: it just reads the site settings.
           enablement: true
 
       - name: Set up Ruby
-        uses: ruby/setup-ruby@v1
+        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1
         with:
           ruby-version: "3.3"
           bundler-cache: true
@@ -100,7 +96,7 @@ jobs:
           # Becomes the service-worker cache name and registration version.
           SW_VERSION: ${{ github.sha }}
 
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "24"
           cache: npm
@@ -113,6 +109,10 @@ jobs:
       - name: Minify CSS, JavaScript and HTML
         working-directory: mandys-house
         run: npm run assets
+
+      - name: PWA offline check
+        working-directory: mandys-house
+        run: npm run pwa
 
       - name: Audit links, ids, Liquid and sitemaps
         working-directory: mandys-house
@@ -138,7 +138,7 @@ jobs:
 
       - name: Upload artifact
         if: github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
           path: ./mandys-house/_site
 
@@ -148,10 +148,14 @@ jobs:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5

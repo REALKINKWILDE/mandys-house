@@ -12,7 +12,22 @@ const SITE = path.join(ROOT, "_site");
 const PORT = 8144;
 const DEBUG = 9334;
 const ORIGIN = `http://localhost:${PORT}`;
-const CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
+const CHROME =
+  process.env.CHROME_PATH ||
+  [
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/usr/bin/google-chrome",
+    "/usr/bin/google-chrome-stable",
+    "/usr/bin/chromium",
+    "/usr/bin/chromium-browser",
+  ].find((candidate) => fs.existsSync(candidate));
+
+if (!CHROME) {
+  console.error("FAILED: Chrome or Chromium not found. Set CHROME_PATH.");
+  process.exit(1);
+}
+
+let cleanup = () => {};
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -72,7 +87,7 @@ const evaluate = async (send, expression) => {
     { stdio: "ignore" }
   );
 
-  const cleanup = () => {
+  cleanup = () => {
     try { server.kill("SIGTERM"); } catch (e) {}
     try { chrome.kill("SIGTERM"); } catch (e) {}
     try { fs.rmSync(profile, { recursive: true, force: true }); } catch (e) {}
@@ -106,19 +121,29 @@ const evaluate = async (send, expression) => {
        return JSON.stringify(out);
      })()`
   );
-  console.log("REGISTER  :", registered);
+  const reg = JSON.parse(registered);
+  if (!reg.active || !reg.caches.length) {
+    throw new Error("Service worker did not activate or open its cache");
+  }
+  console.log(
+    "REGISTER  :", JSON.stringify({ url: reg.url, scope: reg.scope, active: reg.active, controlled: reg.controlled, caches: reg.caches })
+  );
 
   // Warm one guide into the runtime cache, then let the background pass finish
   // so the whole site is cached from a single visit.
   await send("Page.navigate", { url: ORIGIN + "/guides/starter/how-stripchat-works/" });
   await sleep(2000);
+  let warmed = false;
   for (let i = 0; i < 40; i++) {
-    const warmed = await evaluate(
+    warmed = await evaluate(
       send,
       `(async()=>{const ks=await caches.keys();if(!ks.length)return false;const c=await caches.open(ks[0]);const keys=await c.keys();return keys.some(k=>k.url.endsWith("__precached__"))})()`
     );
     if (warmed) break;
     await sleep(500);
+  }
+  if (!warmed) {
+    throw new Error("Service worker did not finish pre-caching the site");
   }
 
   // Hard offline: the origin is gone, not merely throttled.
@@ -128,22 +153,32 @@ const evaluate = async (send, expression) => {
   // Never visited before this run: this is the proof that one visit warms the site.
   await send("Page.navigate", { url: ORIGIN + "/guides/advanced/retention-engineering/" });
   await sleep(2200);
-  console.log(
-    "OFFLINE WARM:",
-    await evaluate(send, `document.title + " | " + ((document.querySelector("h1") || {}).textContent || "")`)
+  const warm = await evaluate(
+    send,
+    `document.title + " | " + ((document.querySelector("h1") || {}).textContent || "")`
   );
+  console.log("OFFLINE WARM:", warm);
+  if (!warm || !warm.includes("Retention Engineering")) {
+    throw new Error("Offline warm page was not served by the service worker: " + warm);
+  }
 
   await send("Page.navigate", { url: ORIGIN + "/guides/starter/how-stripchat-works/" });
   await sleep(2200);
-  console.log(
-    "OFFLINE HIT :",
-    await evaluate(send, `document.title + " | " + ((document.querySelector("h1") || {}).textContent || "")`)
+  const hit = await evaluate(
+    send,
+    `document.title + " | " + ((document.querySelector("h1") || {}).textContent || "")`
   );
+  console.log("OFFLINE HIT :", hit);
+  if (!hit || !hit.includes("How Stripchat Works")) {
+    throw new Error("Offline cached page was not served by the service worker: " + hit);
+  }
 
+  console.log("PWA check passed");
   ws.close();
   cleanup();
   process.exit(0);
 })().catch((err) => {
+  cleanup();
   console.error("FAILED:", err && err.message);
   process.exit(1);
 });
