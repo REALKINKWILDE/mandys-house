@@ -4,12 +4,12 @@ Collect Stripchat-specific reference material for building profile/bio themes.
 Saves Markdown into stripchat-bio-themes/reference/.
 Only stripchat.com blog content. Reuses scrape_academy helpers.
 """
-import os, re, time, json
+import os, re, sys, json
 import scrape_academy as s
+from scrape_common import FetchError, RobotsDisallowed
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                    "stripchat-bio-themes", "reference")
-os.makedirs(OUT, exist_ok=True)
 
 EXTRA = [
     "https://stripchat.com/blog/how-to-create-a-great-stripchat-profile-video/",
@@ -35,6 +35,10 @@ def card_links(html):
 
 
 def main():
+    os.makedirs(OUT, exist_ok=True)
+    failures = 0
+    blocked = 0
+
     # gather tag/models
     all_cards = []
     seen = set()
@@ -43,7 +47,19 @@ def main():
                else f"https://stripchat.com/blog/tag/models/page/{p}/")
         try:
             html, code = s.fetch(url)
-        except Exception:
+        except RobotsDisallowed as e:
+            print(f"blocked {url}: {e}")
+            blocked += 1
+            break
+        except FetchError as e:
+            if e.status == 404:
+                break
+            print(f"FAILED {url}: {e}")
+            failures += 1
+            break
+        except Exception as e:
+            print(f"FAILED {url}: {e}")
+            failures += 1
             break
         cards = card_links(html)
         if not cards:
@@ -54,7 +70,6 @@ def main():
             if full not in seen:
                 seen.add(full)
                 all_cards.append((full, title))
-        time.sleep(0.4)
 
     # manifest of every model post
     with open(os.path.join(OUT, "article-list.md"), "w", encoding="utf-8") as f:
@@ -73,8 +88,13 @@ def main():
         try:
             html, _ = s.fetch(url)
             art = s.extract_article(html, url)
+        except RobotsDisallowed as e:
+            print(f"SKIP {url}: {e}")
+            blocked += 1
+            continue
         except Exception as e:
             print(f"FAIL {url}: {e}")
+            failures += 1
             continue
         slug = s.slug_from_url(url)
         path = os.path.join(OUT, slug + ".md")
@@ -93,12 +113,15 @@ def main():
             f.write(content)
         index.append({"title": art["title"], "url": url, "file": slug + ".md"})
         print(f"[{i}/{len(targets)}] {slug}")
-        time.sleep(0.4)
 
     with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=2)
-    print(f"Done. {len(index)} reference articles in {OUT}")
+    suffix = ""
+    if failures or blocked:
+        suffix = f" ({failures} failed, {blocked} blocked by robots.txt)"
+    print(f"Done. {len(index)} reference articles in {OUT}{suffix}")
+    return 1 if failures else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

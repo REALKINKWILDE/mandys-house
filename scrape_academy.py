@@ -4,44 +4,30 @@ Crawl https://stripchat.com/blog/tag/stripchat-academy/ and save every
 article in that tag as a clean Markdown file.
 
 Standard library only (urllib + html.parser) so it runs out of the box.
-Politeness: a short delay between requests; blog content is allowed by robots.txt.
+Polite requests: honest bot User-Agent, robots.txt checked before every fetch,
+shared per-host throttle, Retry-After/backoff on transient errors.
 """
 
 import json
 import os
 import re
-import time
-import urllib.request
+import sys
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlparse
+
+from scrape_common import FetchError, PoliteFetcher, RobotsDisallowed
 
 BASE = "https://stripchat.com"
 TAG_URL = BASE + "/blog/tag/stripchat-academy/"
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "stripchat-academy")
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-      "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36")
+FETCHER = PoliteFetcher(delay=0.5)
 
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
         "meta", "param", "source", "track", "wbr", "iframe"}
 
 
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA,
-                                               "Accept": "text/html,*/*"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return resp.read().decode("utf-8", "replace"), resp.status
-
-
-def status_of(url):
-    try:
-        req = urllib.request.Request(url, method="GET",
-                                     headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            return resp.status
-    except urllib.error.HTTPError as e:
-        return e.code
-    except Exception:
-        return None
+    return FETCHER.fetch_text(url, accept="text/html,*/*")
 
 
 class Node:
@@ -253,22 +239,31 @@ def slug_from_url(url):
 
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
+    failures = 0
+    blocked = 0
 
     # 1) Collect article links across all tag pages.
     links = []
     page = 1
     while True:
         page_url = TAG_URL if page == 1 else f"{TAG_URL}page/{page}/"
-        code = status_of(page_url)
-        if code != 200:
-            print(f"  tag page {page}: HTTP {code} -> stop")
+        try:
+            html, _ = fetch(page_url)
+        except RobotsDisallowed as e:
+            print(f"  tag page {page}: {e}")
+            blocked += 1
             break
-        html, _ = fetch(page_url)
+        except FetchError as e:
+            if e.status == 404:
+                print(f"  tag page {page}: HTTP 404 -> stop")
+                break
+            print(f"  tag page {page}: {e}")
+            failures += 1
+            break
         found = collect_links(parse(html))
         print(f"  tag page {page}: {len(found)} article links")
         links.extend(found)
         page += 1
-        time.sleep(0.5)
 
     # de-duplicate, preserve order
     seen = set()
@@ -287,8 +282,13 @@ def main():
         try:
             html, _ = fetch(url)
             art = extract_article(html, url)
+        except RobotsDisallowed as e:
+            print(f"[{i}/{len(links)}] SKIPPED {url}: {e}")
+            blocked += 1
+            continue
         except Exception as e:
             print(f"[{i}/{len(links)}] FAILED {url}: {e}")
+            failures += 1
             continue
 
         slug = slug_from_url(art["url"])
@@ -315,7 +315,6 @@ def main():
         index.append({"title": art["title"], "date": art["date"],
                       "author": art["author"], "url": art["url"], "file": fname})
         print(f"[{i}/{len(links)}] saved {fname}  ({len(art['body'])} chars)")
-        time.sleep(0.4)
 
     # 3) Index files.
     with open(os.path.join(OUT_DIR, "index.json"), "w", encoding="utf-8") as f:
@@ -334,8 +333,12 @@ def main():
     with open(os.path.join(OUT_DIR, "README.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 
-    print(f"\nDone. {len(index)} articles written to {OUT_DIR}")
+    suffix = ""
+    if failures or blocked:
+        suffix = f" ({failures} failed, {blocked} blocked by robots.txt)"
+    print(f"\nDone. {len(index)} articles written to {OUT_DIR}{suffix}")
+    return 1 if failures else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

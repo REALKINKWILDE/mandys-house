@@ -9,25 +9,26 @@ Sources:
     academy links out to (written by her academy column).
 
 NOTE: littleredbunny.com currently serves an EXPIRED TLS certificate, so
-those requests are made without certificate verification. ynot.com is fetched
-normally. Nothing sensitive is sent either way.
+those requests are made without certificate verification (robots.txt included).
+ynot.com is fetched normally. Nothing sensitive is sent either way.
 
 Output: ./littlered-academy/*.md (+ ynot-guides/ subfolder), README.md, index.json
-Standard library only.
+Polite requests: honest bot User-Agent, robots.txt checked before every fetch,
+shared per-host throttle, Retry-After/backoff on transient errors. Standard library only.
 """
 
 import json
 import os
 import re
-import ssl
-import time
-import urllib.request
+import sys
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlparse
 
+from scrape_common import FetchError, PoliteFetcher, RobotsDisallowed
+
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "littlered-academy")
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/120 Safari/537.36")
+LRB_FETCHER = PoliteFetcher(delay=0.5, verify=False)
+YNOT_FETCHER = PoliteFetcher(delay=0.5, verify=True)
 
 # (friendly filename, url) -- on-site academy pages
 LRB_PAGES = [
@@ -50,20 +51,10 @@ DROP_CLASS_PARTS = ("sharedaddy", "jp-relatedposts", "yarpp", "shared-counts",
                     "addtoany", "post-navigation", "entry-footer")
 
 
-def make_ctx(verify=True):
-    if verify:
-        return None
-    ctx = ssl.create_default_context()
-    ctx.check_hostname = False
-    ctx.verify_mode = ssl.CERT_NONE
-    return ctx
-
-
 def fetch(url, verify=True):
-    ctx = make_ctx(verify)
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
-    with urllib.request.urlopen(req, timeout=60, context=ctx) as r:
-        return r.read().decode("utf-8", "replace")
+    fetcher = YNOT_FETCHER if verify else LRB_FETCHER
+    text, _ = fetcher.fetch_text(url, accept="text/html,*/*")
+    return text
 
 
 class Node:
@@ -288,21 +279,27 @@ def save(folder, filename, art, source_note):
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     index = []
+    failures = 0
+    blocked = 0
 
     # 1) On-site academy pages (unverified TLS: expired cert)
     for fname, url in LRB_PAGES:
         try:
             html = fetch(url, verify=False)
             art = extract(html, url)
+        except RobotsDisallowed as e:
+            print(f"SKIPPED {url}: {e}")
+            blocked += 1
+            continue
         except Exception as e:
             print(f"FAILED {url}: {e}")
+            failures += 1
             continue
         path = save(OUT_DIR, fname + ".md", art, "littleredbunny.com")
         words = len(art["body"].split())
         print(f"saved {fname}.md ({words} words)")
         index.append({"title": art["title"], "url": url, "file": fname + ".md",
                       "words": words, "source": "littleredbunny.com"})
-        time.sleep(0.5)
 
     # 2) External YNOT how-to guides
     ydir = os.path.join(OUT_DIR, "ynot-guides")
@@ -310,8 +307,13 @@ def main():
         try:
             html = fetch(url, verify=True)
             art = extract(html, url)
+        except RobotsDisallowed as e:
+            print(f"SKIPPED {url}: {e}")
+            blocked += 1
+            continue
         except Exception as e:
             print(f"FAILED {url}: {e}")
+            failures += 1
             continue
         fn = slug(url) + ".md"
         save(ydir, fn, art, "ynot.com")
@@ -319,7 +321,6 @@ def main():
         print(f"saved ynot-guides/{fn} ({words} words)")
         index.append({"title": art["title"], "url": url,
                       "file": "ynot-guides/" + fn, "words": words, "source": "ynot.com"})
-        time.sleep(0.5)
 
     with open(os.path.join(OUT_DIR, "index.json"), "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=2)
@@ -337,8 +338,12 @@ def main():
     with open(os.path.join(OUT_DIR, "README.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 
-    print(f"\nDone. {len(index)} documents written to {OUT_DIR}")
+    suffix = ""
+    if failures or blocked:
+        suffix = f" ({failures} failed, {blocked} blocked by robots.txt)"
+    print(f"\nDone. {len(index)} documents written to {OUT_DIR}{suffix}")
+    return 1 if failures else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

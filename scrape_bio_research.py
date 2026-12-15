@@ -4,16 +4,16 @@ Research collector for: writing a webcam bio, SEO/discovery, conversion,
 and retention. Pulls relevant posts from creator-marketing sites via their
 sitemaps, plus the source article. Saves clean Markdown + index.
 
-Uses curl (reliable across these hosts) and reuses the HTML tree/render
+Uses curl with --fail and retries (reliable across these hosts), checks
+robots.txt first, shares a per-host throttle, and reuses the HTML tree/render
 helpers from scrape_ynot.
 """
-import os, re, json, subprocess, urllib.parse, time
+import os, re, json, sys, urllib.parse
 import scrape_ynot as y
+from scrape_common import FetchError, PoliteFetcher, RobotsDisallowed
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "webcam-bio-seo", "reference")
-os.makedirs(OUT, exist_ok=True)
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/120 Safari/537.36")
+FETCHER = PoliteFetcher(delay=0.4)
 
 SITEMAPS = {
     "otrmodels": "https://otrmodels.co.uk/blog-sitemap.xml",
@@ -39,9 +39,8 @@ KW = re.compile(
 
 
 def curl(url):
-    r = subprocess.run(["curl", "-sSL", "--http1.1", "-A", UA, url],
-                       capture_output=True, text=True, timeout=60)
-    return r.stdout
+    text, _ = FETCHER.fetch_curl(url)
+    return text
 
 
 def sitemap_urls(url):
@@ -108,9 +107,21 @@ def save(path, art, domain):
 
 
 def main():
+    os.makedirs(OUT, exist_ok=True)
+    failures = 0
+    blocked = 0
     picks = []  # (domain, url)
     for dom, sm in SITEMAPS.items():
-        urls = [u for u in sitemap_urls(sm) if article_ok(u) and KW.search(u)]
+        try:
+            urls = [u for u in sitemap_urls(sm) if article_ok(u) and KW.search(u)]
+        except RobotsDisallowed as e:
+            print(f"blocked sitemap {sm}: {e}")
+            blocked += 1
+            continue
+        except FetchError as e:
+            print(f"FAILED sitemap {sm}: {e}")
+            failures += 1
+            continue
         urls = [u for u in dict.fromkeys(urls)][:CAPS[dom]]
         print(f"{dom}: {len(urls)} selected")
         picks += [(dom, u) for u in urls]
@@ -143,8 +154,13 @@ def main():
         try:
             html = curl(url)
             art = extract(html, url)
+        except RobotsDisallowed as e:
+            print("SKIP", url, e)
+            blocked += 1
+            continue
         except Exception as e:
             print("FAIL", url, e)
+            failures += 1
             continue
         if len(art["body"].split()) < 120:
             print("skip(shallow)", url, len(art["body"].split()), "words")
@@ -154,7 +170,6 @@ def main():
                       "file": f"{dom}/{slug}.md", "domain": dom,
                       "words": len(art["body"].split())})
         print(f"  saved {dom}/{slug}.md ({len(art['body'].split())}w)")
-        time.sleep(0.4)
 
     with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=2)
@@ -166,8 +181,12 @@ def main():
         lines.append(f"| {t} | {it['domain']} | {it.get('words','')} | [{it['file']}]({it['file']}) |")
     with open(os.path.join(OUT, "sources.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    print(f"\nDone: {len(index)} docs -> {OUT}")
+    suffix = ""
+    if failures or blocked:
+        suffix = f" ({failures} failed, {blocked} blocked by robots.txt)"
+    print(f"\nDone: {len(index)} docs -> {OUT}{suffix}")
+    return 1 if failures else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

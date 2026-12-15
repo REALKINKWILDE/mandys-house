@@ -5,15 +5,17 @@ Collect StripScore improvement sources:
   * Third-party guides (CamsRank, EWO, Cam101, WeCamgirls, FLASH, GitHub)
   * Copy the relevant Stripchat blog posts already in ./stripchat-academy
 Saves cleaned Markdown into stripscore-guide/reference/.
+Requests check robots.txt, use an honest bot User-Agent and a shared per-host
+throttle; curl fetches use --fail with retries.
 """
-import os, re, json, shutil, subprocess, urllib.parse
+import os, re, json, shutil, sys, urllib.parse
 import scrape_ynot as y
 import scrape_bio_research as br
+from scrape_common import FetchError, PoliteFetcher, RobotsDisallowed
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, "stripscore-guide", "reference")
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/120 Safari/537.36")
+FETCHER = PoliteFetcher(delay=0.4)
 
 ZENDESK_IDS = {
     "5789747683857": "what-is-stripscore-and-how-to-boost-it",
@@ -54,9 +56,8 @@ BLOG_COPY = [  # from ./stripchat-academy (already scraped)
 
 
 def curl(url):
-    r = subprocess.run(["curl", "-sSL", "--http1.1", "-A", UA, url],
-                       capture_output=True, text=True, timeout=60)
-    return r.stdout
+    text, _ = FETCHER.fetch_curl(url)
+    return text
 
 
 def write_doc(folder, slug, title, url, source, md):
@@ -79,14 +80,19 @@ def zendesk(aid):
 
 
 def main():
+    os.makedirs(OUT, exist_ok=True)
     index = []
+    failures = 0
+    blocked = 0
 
     # official support
     for aid, slug in ZENDESK_IDS.items():
         try:
             title, url, md = zendesk(aid)
+        except RobotsDisallowed as e:
+            print("SKIP zendesk", aid, e); blocked += 1; continue
         except Exception as e:
-            print("FAIL zendesk", aid, e); continue
+            print("FAIL zendesk", aid, e); failures += 1; continue
         p, w = write_doc(os.path.join(OUT, "stripchat-support"), slug, title, url,
                          "support.stripchat.com", md)
         print(f"support/{slug}.md ({w}w)")
@@ -99,8 +105,10 @@ def main():
         try:
             html = curl(url)
             art = br.extract(html, url)
+        except RobotsDisallowed as e:
+            print("SKIP", url, e); blocked += 1; continue
         except Exception as e:
-            print("FAIL", url, e); continue
+            print("FAIL", url, e); failures += 1; continue
         if len(art["body"].split()) < 120:
             print("skip(shallow)", url, len(art["body"].split())); continue
         p, w = write_doc(os.path.join(OUT, "third-party"), f"{dom}__{slug}",
@@ -110,9 +118,14 @@ def main():
 
     # raw markdown
     for name, url in RAW_MD.items():
-        md = curl(url)
+        try:
+            md = curl(url)
+        except RobotsDisallowed as e:
+            print("SKIP raw", url, e); blocked += 1; continue
+        except FetchError as e:
+            print("FAIL raw", url, e); failures += 1; continue
         if not md.strip():
-            print("FAIL raw", url); continue
+            print("FAIL raw (empty)", url); failures += 1; continue
         # strip any existing title heading duplication is fine
         folder = os.path.join(OUT, "third-party")
         os.makedirs(folder, exist_ok=True)
@@ -131,7 +144,7 @@ def main():
     for fn in BLOG_COPY:
         s = os.path.join(src_dir, fn)
         if not os.path.exists(s):
-            print("missing blog copy:", fn); continue
+            print("missing blog copy:", fn); failures += 1; continue
         shutil.copy(s, os.path.join(dst, fn))
         body = open(s, encoding="utf-8").read().split("---", 2)[-1]
         index.append({"title": fn[:-3], "file": f"stripchat-blog/{fn}", "source": "stripchat.com/blog", "words": len(body.split())})
@@ -149,12 +162,19 @@ def main():
         lines.append("| Title | Words | File |")
         lines.append("|---|---|---|")
         for it in sorted(by[src], key=lambda x: x["file"]):
-            lines.append(f"| {it['title'].replace('|','\\|')[:90]} | {it.get('words','')} | [{it['file']}]({it['file']}) |")
+            title = it["title"].replace("|", "\\|")[:90]
+            lines.append(
+                f"| {title} | {it.get('words','')} | [{it['file']}]({it['file']}) |"
+            )
     with open(os.path.join(OUT, "sources.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 
-    print(f"\nDone: {len(index)} docs -> {OUT}")
+    suffix = ""
+    if failures or blocked:
+        suffix = f" ({failures} failed, {blocked} blocked by robots.txt)"
+    print(f"\nDone: {len(index)} docs -> {OUT}{suffix}")
+    return 1 if failures else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

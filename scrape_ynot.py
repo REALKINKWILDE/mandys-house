@@ -6,8 +6,10 @@ Scope (relevant to "getting started on webcam / how-to"):
   * All posts in the cam/webcam/advice tag archives
   * The "YNOT University" educational vertical (all pages)
 
-Respects robots.txt (does NOT use /wp-json/). Uses the public archives + sitemap-era
-HTML. Resumable: existing files are skipped. Standard library only.
+Respects robots.txt before every request, uses an honest bot User-Agent and a
+shared per-host throttle (plus Retry-After/backoff). Does NOT use /wp-json/.
+Uses the public archives + sitemap-era HTML. Resumable: existing files are skipped.
+Standard library only.
 
 Usage:
   python3 scrape_ynot.py            # full run
@@ -19,16 +21,14 @@ import json
 import os
 import re
 import sys
-import time
-import urllib.request
-import urllib.error
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlparse
 
+from scrape_common import FetchError, PoliteFetcher, RobotsDisallowed
+
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ynot")
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/120 Safari/537.36")
 DELAY = 0.25
+FETCHER = PoliteFetcher(delay=DELAY)
 
 SEEDS = [
     "https://www.ynot.com/adult-industry-features/ynot-university/",
@@ -48,25 +48,15 @@ DROP_CLASS_PARTS = ("sharedaddy", "jp-relatedposts", "yarpp", "shared-counts",
                     "jeg_related", "jeg_post_nav", "jeg_ad", "jeg_meta")
 
 
-def fetch(url, retries=2):
-    last = None
-    for _ in range(retries + 1):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA,
-                                                       "Accept": "text/html,*/*"})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                return r.read().decode("utf-8", "replace")
-        except urllib.error.HTTPError as e:
-            if e.code == 404:
-                return None
-            last = e
-            time.sleep(1.0)
-        except Exception as e:
-            last = e
-            time.sleep(1.0)
-    if last:
-        raise last
-    return None
+def fetch(url):
+    """Return page text, or None for a missing (404) page."""
+    try:
+        html, _ = FETCHER.fetch_text(url)
+        return html
+    except FetchError as e:
+        if e.status == 404:
+            return None
+        raise
 
 
 class Node:
@@ -270,12 +260,21 @@ def card_links(html):
     return out
 
 
-def collect_seed(seed, cap_pages=200):
+def collect_seed(seed, stats, cap_pages=200):
     urls = []
     page = 1
     while page <= cap_pages:
         purl = seed if page == 1 else f"{seed}page/{page}/"
-        html = fetch(purl)
+        try:
+            html = fetch(purl)
+        except RobotsDisallowed as e:
+            print(f"blocked {purl}: {e}")
+            stats["blocked"] += 1
+            break
+        except FetchError as e:
+            print(f"FAILED {purl}: {e}")
+            stats["failures"] += 1
+            break
         if not html:
             break
         found = card_links(html)
@@ -283,7 +282,6 @@ def collect_seed(seed, cap_pages=200):
             break
         urls.extend(found)
         page += 1
-        time.sleep(DELAY)
     return urls
 
 
@@ -315,22 +313,31 @@ def main():
     args = sys.argv[1:]
     if "--test" in args:
         url = "https://www.ynot.com/deeper-than-the-tip-choosing-best-platform/"
-        art = extract(fetch(url), url)
+        try:
+            html = fetch(url)
+            if not html:
+                print("FAILED: page returned HTTP 404")
+                return 1
+            art = extract(html, url)
+        except (RobotsDisallowed, FetchError) as e:
+            print(f"FAILED: {e}")
+            return 1
         print("title:", art["title"])
         print("date:", art["date"], "| author:", art["author"])
         print("words:", len(art["body"].split()))
-        return
+        return 0
 
     max_n = None
     if "--max" in args:
         max_n = int(args[args.index("--max") + 1])
 
     os.makedirs(OUT_DIR, exist_ok=True)
+    stats = {"failures": 0, "blocked": 0}
 
     # 1) gather all article URLs
     all_urls = []
     for seed in SEEDS:
-        got = collect_seed(seed)
+        got = collect_seed(seed, stats)
         uniq = []
         for u in got:
             if u not in uniq:
@@ -362,8 +369,13 @@ def main():
             if not html:
                 continue
             art = extract(html, url)
+        except RobotsDisallowed as e:
+            print(f"[{i}] SKIPPED {url}: {e}")
+            stats["blocked"] += 1
+            continue
         except Exception as e:
             print(f"[{i}] FAILED {url}: {e}")
+            stats["failures"] += 1
             continue
         if len(art["body"].split()) < 30:
             # skip near-empty extractions (galleries, notices)
@@ -372,7 +384,6 @@ def main():
         done += 1
         if done % 25 == 0:
             print(f"  fetched {done} ... (last: {fn})")
-        time.sleep(DELAY)
 
     # 3) build index from files on disk
     for fn in sorted(os.listdir(OUT_DIR)):
@@ -397,8 +408,12 @@ def main():
         lines.append(f"| {n} | {t} | {it['words']} | [{it['file']}]({it['file']}) |")
     lines.append("")
     safe_write(os.path.join(OUT_DIR, "README.md"), "\n".join(lines))
-    print(f"\nDone. {len(index)} documents in {OUT_DIR}")
+    suffix = ""
+    if stats["failures"] or stats["blocked"]:
+        suffix = f" ({stats['failures']} failed, {stats['blocked']} blocked by robots.txt)"
+    print(f"\nDone. {len(index)} documents in {OUT_DIR}{suffix}")
+    return 1 if stats["failures"] else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

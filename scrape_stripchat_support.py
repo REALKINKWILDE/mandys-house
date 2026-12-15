@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Archive public Stripchat model-support articles as Markdown.
 
-Uses Zendesk's public Help Center API; standard library only.
-Run from any directory: python3 scrape_stripchat_support.py
+Uses Zendesk's public Help Center API; standard library only. Requests use an
+honest bot User-Agent, check robots.txt, share a per-host throttle and honour
+Retry-After/backoff. Run from any directory: python3 scrape_stripchat_support.py
 Output: stripchat-academy/support-center/*.md, README.md, index.json
 """
 
@@ -10,18 +11,18 @@ import html
 import json
 import os
 import re
-import time
-import urllib.error
+import sys
 import urllib.parse
-import urllib.request
 from datetime import datetime, timezone
 from html.parser import HTMLParser
+
+from scrape_common import FetchError, PoliteFetcher, RobotsDisallowed
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(ROOT, "stripchat-academy", "support-center")
 API = "https://support.stripchat.com/api/v2/help_center/en-us"
 DELAY = 0.15
-UA = "Mozilla/5.0 (compatible; StripchatAcademyArchive/1.0)"
+FETCHER = PoliteFetcher(delay=DELAY)
 
 
 class Markdown(HTMLParser):
@@ -105,9 +106,11 @@ class Markdown(HTMLParser):
 
 
 def fetch_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=45) as response:
-        return json.loads(response.read().decode("utf-8"))
+    text, _ = FETCHER.fetch_text(url, accept="application/json", timeout=45)
+    try:
+        return json.loads(text)
+    except ValueError as err:
+        raise FetchError(url, None, f"invalid JSON from {url}: {err}") from None
 
 
 def paged(url, key):
@@ -115,8 +118,6 @@ def paged(url, key):
         data = fetch_json(url)
         yield from data.get(key, [])
         url = data.get("next_page")
-        if url:
-            time.sleep(DELAY)
 
 
 def slug(url):
@@ -150,42 +151,70 @@ def convert(article, retrieved):
 
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
+    failures = 0
+    blocked = 0
     retrieved = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     category_url = API + "/categories.json"
-    categories = list(paged(category_url, "categories"))
+    try:
+        categories = list(paged(category_url, "categories"))
+    except RobotsDisallowed as e:
+        print(f"blocked: {e}")
+        return 0
+    except FetchError as e:
+        print(f"FAILED: {e}")
+        return 1
     model_categories = [c for c in categories if c.get("name", "").strip().lower() == "models"]
     if not model_categories:
-        raise RuntimeError("Could not locate the official Models Help Center category")
+        print("FAILED: could not locate the official Models Help Center category")
+        return 1
 
     sections = []
     for category in model_categories:
-        sections.extend(paged(API + f"/categories/{category['id']}/sections.json", "sections"))
+        try:
+            sections.extend(paged(API + f"/categories/{category['id']}/sections.json", "sections"))
+        except RobotsDisallowed as e:
+            print(f"blocked category {category.get('id')}: {e}")
+            blocked += 1
+        except FetchError as e:
+            print(f"FAILED category {category.get('id')}: {e}")
+            failures += 1
+
     seen = set()
     articles = []
     for section in sections:
-        for article in paged(API + f"/sections/{section['id']}/articles.json", "articles"):
-            if article.get("draft"):
-                continue
-            aid = article.get("id")
-            if aid and aid not in seen:
-                seen.add(aid)
-                articles.append(article)
-        time.sleep(DELAY)
+        try:
+            for article in paged(API + f"/sections/{section['id']}/articles.json", "articles"):
+                if article.get("draft"):
+                    continue
+                aid = article.get("id")
+                if aid and aid not in seen:
+                    seen.add(aid)
+                    articles.append(article)
+        except RobotsDisallowed as e:
+            print(f"blocked section {section.get('id')}: {e}")
+            blocked += 1
+        except FetchError as e:
+            print(f"FAILED section {section.get('id')}: {e}")
+            failures += 1
 
     index = []
     for number, article in enumerate(articles, 1):
         content, title, url, body = convert(article, retrieved)
         filename = f"{slug(url) or article['id']}.md"
         path = os.path.join(OUT_DIR, filename)
-        with open(path, "w", encoding="utf-8") as stream:
-            stream.write(content)
+        try:
+            with open(path, "w", encoding="utf-8") as stream:
+                stream.write(content)
+        except OSError as e:
+            print(f"FAILED writing {filename}: {e}")
+            failures += 1
+            continue
         index.append({"title": title, "url": url, "file": filename,
                       "article_id": article.get("id"),
                       "section_id": article.get("section_id"),
                       "updated_at": article.get("updated_at"),
                       "retrieved_at": retrieved, "words": len(body.split())})
         print(f"[{number}/{len(articles)}] saved {filename}")
-        time.sleep(DELAY)
 
     with open(os.path.join(OUT_DIR, "index.json"), "w", encoding="utf-8") as stream:
         json.dump(index, stream, ensure_ascii=False, indent=2)
@@ -203,8 +232,12 @@ def main():
     lines.append("")
     with open(os.path.join(OUT_DIR, "README.md"), "w", encoding="utf-8") as stream:
         stream.write("\n".join(lines))
-    print(f"\nDone. {len(index)} articles written to {OUT_DIR}")
+    suffix = ""
+    if failures or blocked:
+        suffix = f" ({failures} failed, {blocked} blocked by robots.txt)"
+    print(f"\nDone. {len(index)} articles written to {OUT_DIR}{suffix}")
+    return 1 if failures else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
