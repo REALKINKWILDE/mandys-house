@@ -82,7 +82,7 @@
   }
 
   :where(ul, ol) {
-    padding-inline-start: 1.15em;
+    padding-inline-start: 1.15rem;
   }
 
   [hidden] {
@@ -628,10 +628,10 @@
 
   .sr-only {
     position: absolute;
-    width: 1px;
-    height: 1px;
+    width: 0.0625rem;
+    height: 0.0625rem;
     padding: 0;
-    margin: -1px;
+    margin: -0.0625rem;
     overflow: hidden;
     clip-path: inset(50%);
     white-space: nowrap;
@@ -664,8 +664,8 @@
   }
 
   .icon {
-    width: 1.25em;
-    height: 1.25em;
+    width: 1.25rem;
+    height: 1.25rem;
     flex: none;
     fill: none;
     stroke: currentColor;
@@ -675,8 +675,8 @@
   }
 
   .icon--xs {
-    width: 0.95em;
-    height: 0.95em;
+    width: 0.95rem;
+    height: 0.95rem;
     stroke-width: 1.9;
   }
 }
@@ -1278,7 +1278,7 @@
     display: flex;
     align-items: center;
     gap: var(--space-s);
-    min-height: 60px;
+    min-height: 3.75rem;
   }
 
   .mn-group__label {
@@ -1302,8 +1302,8 @@
     flex: none;
     display: grid;
     place-items: center;
-    width: 44px;
-    height: 44px;
+    width: 2.75rem;
+    height: 2.75rem;
     padding: 0;
     margin-inline-end: -0.6rem;
     color: var(--ink-3);
@@ -1338,7 +1338,7 @@
     align-items: baseline;
     justify-content: space-between;
     gap: var(--space-s);
-    min-height: 44px;
+    min-height: 2.75rem;
     padding-block: 0.55rem;
     font-size: 1.05rem;
     text-decoration: none;
@@ -1557,7 +1557,7 @@
   }
 
   .sw-update .btn {
-    min-height: 44px;
+    min-height: 2.75rem;
   }
 
   /* the bar inverts the page, so the buttons invert with it: a light primary
@@ -2033,7 +2033,7 @@
   .paths {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
-    gap: 1px;
+    gap: 0.0625rem;
     background: var(--ink);
     border-block: 1px solid var(--ink);
   }
@@ -2354,7 +2354,7 @@
 
   .prose ul,
   .prose ol {
-    padding-inline-start: 1.3em;
+    padding-inline-start: 1.3rem;
   }
 
   .prose li + li {
@@ -2374,7 +2374,7 @@
 
   .prose code {
     font-family: var(--font-mono);
-    font-size: 0.9em;
+    font-size: var(--step--2);
     padding: 0.12em 0.35em;
     border-radius: 0;
     background: var(--surface-2);
@@ -2445,13 +2445,13 @@
   /* task lists (kramdown GFM) */
   .prose .task-list-item {
     list-style: none;
-    margin-left: -1.1em;
+    margin-left: -1.1rem;
   }
 
   .prose .task-list-item input[type="checkbox"] {
-    width: 1em;
-    height: 1em;
-    margin-right: 0.5em;
+    width: 1rem;
+    height: 1rem;
+    margin-right: 0.5rem;
     accent-color: var(--accent);
     vertical-align: -0.08em;
   }
@@ -2459,7 +2459,7 @@
   .prose--guide > p:first-of-type::first-letter {
     float: left;
     font-family: var(--font-display);
-    font-size: 3.2em;
+    font-size: 3.5rem;
     line-height: 0.82;
     padding: 0.08em 0.1em 0 0;
     color: var(--accent);
@@ -2548,7 +2548,7 @@
   .photo-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1px;
+    gap: 0.0625rem;
     margin-block: var(--space-l) var(--space-xl);
     background: var(--line-strong);
     list-style: none;
@@ -2856,8 +2856,8 @@
   .level-switch {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 2px;
-    padding: 3px;
+    gap: 0.125rem;
+    padding: 0.1875rem;
     border-radius: 0;
     background: var(--surface-2);
     border: var(--border-w) solid var(--line);
@@ -2914,7 +2914,7 @@
     list-style: none;
     padding: 0;
     display: grid;
-    gap: 1px;
+    gap: 0.0625rem;
   }
 
   .docs__list a {
@@ -3112,7 +3112,7 @@
     list-style: none;
     padding: 0;
     display: grid;
-    gap: 1px;
+    gap: 0.0625rem;
   }
 
   .archive__list li {
@@ -3236,7 +3236,7 @@
     list-style: none;
     padding: 0;
     display: grid;
-    gap: 1px;
+    gap: 0.0625rem;
   }
 
   .search__list li {
@@ -4592,7 +4592,7 @@
   .prose--article > p:first-of-type::first-letter {
     float: left;
     font-family: var(--font-display);
-    font-size: 3.2em;
+    font-size: 3.5rem;
     line-height: 0.82;
     padding: 0.08em 0.1em 0 0;
     color: var(--accent);
@@ -4619,7 +4619,7 @@
     display: block;
     margin-block-end: -0.16em;
     margin-inline-start: -0.06em;
-    font-size: 3.4em;
+    font-size: 3.75rem;
     line-height: 0.62;
     color: var(--accent);
   }
@@ -5050,7 +5050,7 @@
    ══════════════════════════════════════════════════════════════════════════ */
   .slider__pause {
     justify-self: start;
-    min-height: 44px;
+    min-height: 2.75rem;
     padding: 0.4rem 0.9rem;
     border: var(--border-w) solid var(--ink-3);
     border-radius: 0;
@@ -5064,7 +5064,7 @@
   .slider__dots label {
     position: relative;
     height: auto;
-    min-height: 44px;
+    min-height: 2.75rem;
     background: transparent;
   }
 
@@ -5132,7 +5132,7 @@
   .topic-card__link,
   .card__link,
   summary {
-    min-height: 44px;
+    min-height: 2.75rem;
   }
 
   .icon-btn,
@@ -5140,11 +5140,11 @@
   .pager__pages .is-current,
   .site-footer__col a,
   .drawer__list a {
-    min-width: 44px;
+    min-width: 2.75rem;
   }
 
   .feature__list li {
-    min-height: 44px;
+    min-height: 2.75rem;
     align-items: center;
   }
 
@@ -5175,8 +5175,8 @@
   .archive__list a {
     display: inline-flex;
     align-items: center;
-    min-width: 44px;
-    min-height: 44px;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
   }
 
   .path__title a,
@@ -5184,13 +5184,13 @@
   .guide-row__title a {
     display: inline-flex;
     align-items: center;
-    min-height: 44px;
+    min-height: 2.75rem;
   }
 
   .docs__list a,
   .toc__list a,
   .related__list a {
-    min-height: 44px;
+    min-height: 2.75rem;
   }
 
   /* dense indexes still need 44px targets (2.5.5): the box grows, the
@@ -5203,8 +5203,8 @@
   .path__cta {
     display: inline-flex;
     align-items: center;
-    min-width: 44px;
-    min-height: 44px;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
   }
 
   /* focused elements must clear the sticky header (2.4.12) ------------- */
@@ -5945,7 +5945,7 @@
   }
 
   .hero__facts strong {
-    font-size: 1.6em;
+    font-size: 1.6rem;
   }
 
   /* the slider becomes a paper ticket taped to the poster */
@@ -6238,7 +6238,7 @@
   .bento {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 1px;
+    gap: 0.0625rem;
     background: var(--ink);
     border-block: 1px solid var(--ink);
   }
@@ -6771,7 +6771,7 @@
   .topic-wall {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 1fr));
-    gap: 2px;
+    gap: 0.125rem;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -6898,7 +6898,7 @@
   .article__dateline a {
     display: inline-flex;
     align-items: center;
-    gap: 0.35em;
+    gap: 0.35rem;
   }
 
   .prose--article {
@@ -6916,7 +6916,7 @@
     margin-inline-end: 0.09em;
     padding-block-start: 0.04em;
     font-family: var(--font-display);
-    font-size: 3.4em;
+    font-size: 3.75rem;
     line-height: 0.76;
     color: var(--accent);
   }
@@ -7455,7 +7455,7 @@
     margin-inline-end: 0.09em;
     padding-block-start: 0.04em;
     font-family: var(--font-display);
-    font-size: 3.2em;
+    font-size: 3.5rem;
     line-height: 0.76;
     color: var(--accent);
   }
@@ -7585,7 +7585,7 @@
 
   .hero__facts strong {
     font-family: var(--font-display);
-    font-size: 1.45em;
+    font-size: 1.45rem;
     color: var(--ink);
   }
 
@@ -7603,7 +7603,7 @@
     overflow: hidden;
     border: 3px solid var(--on-block);
     border-radius: 0;
-    box-shadow: 0.6rem 0.6rem 0 var(--on-block);
+    box-shadow: 10px 10px 0 var(--on-block);
     rotate: 1.2deg;
   }
 
@@ -7626,7 +7626,7 @@
     background: var(--surface);
     border: 3px solid var(--on-block);
     border-radius: 0;
-    box-shadow: 0.35rem 0.35rem 0 var(--on-block);
+    box-shadow: 6px 6px 0 var(--on-block);
     rotate: -4deg;
   }
 
@@ -7764,7 +7764,7 @@
     display: inline-flex;
     gap: 0.45rem;
     align-items: center;
-    min-height: 44px;
+    min-height: 2.75rem;
     padding: 0.4rem 0.8rem;
     color: var(--ink);
     border: 1px solid var(--line-strong);
@@ -7781,8 +7781,8 @@
   }
 
   .social__icon {
-    width: 1.3em;
-    height: 1.3em;
+    width: 1.3rem;
+    height: 1.3rem;
     fill: none;
     stroke: currentColor;
     stroke-width: 1.8;
@@ -8157,7 +8157,7 @@
     object-fit: cover;
     border: 3px solid var(--on-block);
     border-radius: 0;
-    box-shadow: 0.45rem 0.45rem 0 var(--on-block);
+    box-shadow: 7px 7px 0 var(--on-block);
     rotate: 1.4deg;
   }
 
@@ -8552,7 +8552,7 @@
   }
 
   .pager__step {
-    min-height: 44px;
+    min-height: 2.75rem;
     padding: 0.55rem 1.1rem;
     color: var(--ink);
     background: var(--surface);
@@ -8585,8 +8585,8 @@
   .pager__pages span {
     display: grid;
     place-items: center;
-    min-width: 44px;
-    min-height: 44px;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
     border-radius: 0;
     font-family: var(--font-mono);
     font-size: var(--step--1);
@@ -8656,7 +8656,7 @@
     object-fit: cover;
     border: 3px solid var(--on-block);
     border-radius: 0;
-    box-shadow: 0.7rem 0.7rem 0 var(--on-block);
+    box-shadow: 11px 11px 0 var(--on-block);
     rotate: 2deg;
   }
 
@@ -8666,7 +8666,7 @@
     inset-inline-start: 3%;
     width: min(38%, 12rem);
     border-radius: 0;
-    box-shadow: 0.35rem 0.35rem 0 var(--on-block);
+    box-shadow: 6px 6px 0 var(--on-block);
     rotate: -6deg;
   }
 
@@ -8688,7 +8688,7 @@
   .cover__num::after {
     content: " guides";
     font-family: var(--font-mono);
-    font-size: 0.3em;
+    font-size: var(--step--2);
     font-weight: 700;
     letter-spacing: 0.16em;
     text-transform: uppercase;
@@ -9175,11 +9175,11 @@
     background: color-mix(in oklab, var(--ink) 8%, transparent);
     border: 1px solid var(--line-strong);
     border-radius: 0;
-    padding: 3px;
+    padding: 0.1875rem;
   }
 
   .level-switch__item {
-    min-height: 40px;
+    min-height: 2.5rem;
     padding-inline: 0.85rem;
     border-radius: 0;
     font-weight: 600;
@@ -9979,7 +9979,7 @@
 
   .profile__block ul {
     margin: 0;
-    padding-inline-start: 1.3em;
+    padding-inline-start: 1.3rem;
   }
 
   .profile__block li {
@@ -9989,7 +9989,7 @@
   }
 
   .profile__block li + li {
-    margin-block-start: 0.5em;
+    margin-block-start: 0.5rem;
   }
 
   .profile__gallery-note {
@@ -10570,12 +10570,12 @@
 
   .prose .figure__art text {
     font-family: var(--font-body);
-    font-size: 21px;
+    font-size: 1.3125rem;
     fill: var(--ink-2);
   }
 
   .prose .figure__art .figure__label {
-    font-size: 19px;
+    font-size: 1.1875rem;
     font-weight: 700;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -10735,7 +10735,7 @@ body {
 }
 
 .nav__link {
-  min-height: 44px;
+  min-height: 2.75rem;
 }
 
 @media (min-width: 62.0625rem) {
@@ -10849,7 +10849,7 @@ body {
 .masthead a {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
+  min-height: 2.75rem;
 }
 
 /* ── hero: light pastel spread / dark neon studio ─────────────────────── */
@@ -10969,7 +10969,7 @@ body {
 /* ── controls: pill buttons, chips, search ────────────────────────────── */
 
 .btn {
-  min-height: 44px;
+  min-height: 2.75rem;
   border-radius: var(--radius-control);
 }
 
@@ -10987,7 +10987,7 @@ body {
 }
 
 .btn--ghost {
-  min-height: 44px;
+  min-height: 2.75rem;
   color: var(--ink);
   background: var(--surface);
   border: 1px solid var(--line-strong);
@@ -11001,7 +11001,7 @@ body {
 }
 
 .chip {
-  min-height: 44px;
+  min-height: 2.75rem;
   color: var(--ink-2);
   background: var(--surface);
   border: 1px solid var(--line);
@@ -11009,7 +11009,7 @@ body {
 }
 
 .level-switch__item {
-  min-height: 44px;
+  min-height: 2.75rem;
 }
 
 .search__field input::placeholder,
@@ -11562,7 +11562,7 @@ body:has(:focus-visible) .to-top:focus-visible {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  min-height: 44px;
+  min-height: 2.75rem;
 }
 
 @media (max-width: 40rem) {
@@ -12058,7 +12058,7 @@ a:hover {
 }
 
 .btn--sm {
-  min-height: 44px;
+  min-height: 2.75rem;
   padding: 0.4rem 0.85rem;
   font-size: var(--step--2);
 }
@@ -12069,7 +12069,7 @@ a:hover {
 }
 
 .chip {
-  min-height: 44px;
+  min-height: 2.75rem;
   padding: 0.35rem 0.8rem;
   border-radius: var(--radius-control);
   font-size: var(--step--2);
@@ -12102,7 +12102,7 @@ a:hover {
 
 /* Header and masthead */
 .nav__link {
-  min-height: 44px;
+  min-height: 2.75rem;
   font-family: var(--font-body);
   font-size: var(--step--2);
   font-weight: 600;
@@ -12129,7 +12129,7 @@ a:hover {
 .masthead a {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
+  min-height: 2.75rem;
 }
 
 /* Hero */
@@ -12263,7 +12263,7 @@ a:hover {
 }
 
 .chapter__aside {
-  min-height: 44px;
+  min-height: 2.75rem;
   font-size: var(--step--2);
 }
 
@@ -12474,7 +12474,7 @@ a:hover {
 }
 
 .callout a {
-  margin-inline-start: 0.1em;
+  margin-inline-start: 0.1rem;
 }
 
 /* Guides and articles */
@@ -12715,7 +12715,7 @@ a:hover {
 .site-footer__col a {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
+  min-height: 2.75rem;
   padding-block: 0.15rem;
 }
 
@@ -14221,7 +14221,7 @@ h2.chapter__title,
   justify-content: space-between;
   gap: var(--space-s);
   width: 100%;
-  min-height: 44px;
+  min-height: 2.75rem;
   margin-block-start: var(--space-m);
   padding-block-start: var(--space-s);
   border-block-start: 1px solid var(--line-strong);
@@ -14508,7 +14508,7 @@ h1.chapter__title,
 
 .article__title {
   max-width: 18ch;
-  margin-block: 0.35em 0.45em;
+  margin-block: 1.25rem 1.5rem;
 }
 
 .opener__inner {
@@ -14612,5 +14612,56 @@ h1.chapter__title,
 @media (max-width: 40rem) {
   .article__art-img {
     height: 16rem;
+  }
+}
+
+/* ── CSS units pass: component paddings use em so they scale with type ── */
+
+.btn {
+  padding: 0.5em 0.95em;
+}
+
+.btn--sm {
+  padding: 0.35em 0.75em;
+  font-size: var(--step--2);
+}
+
+.btn--lg {
+  padding: 0.65em 1.1em;
+  font-size: var(--step--2);
+}
+
+.chip {
+  padding: 0.32em 0.75em;
+  font-size: var(--step--2);
+}
+
+.pin,
+.badge:not(.badge--18),
+.card__cat {
+  padding: 0.2em 0.58em;
+  font-size: var(--step--2);
+}
+
+.badge--18 {
+  padding: 0.12em 0.4em;
+  font-size: var(--step--2);
+}
+
+.article__stamp {
+  padding: 0.3em 0.7em;
+}
+
+.notice__badge {
+  padding: 0.16em 0.6em;
+}
+
+.level-switch__item {
+  padding-inline: 0.45em;
+}
+
+@media (max-width: 40rem) {
+  .level-switch__item {
+    padding-inline: 0.5em;
   }
 }
