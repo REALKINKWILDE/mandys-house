@@ -5,7 +5,7 @@ updated: 2027-07-07
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 309
-description: "Most business plans are written to be approved and never read. You do not need one of those."
+description: "Most business plans are written to be approved and never read. You do not need one of those. Here is a one-page plan you can actually use every month."
 reading_time: 3
 layout: post
 ---

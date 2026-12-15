@@ -4,7 +4,7 @@ date: "2027-04-08"
 updated: "2027-04-08"
 category: "Retention"
 title: "Recognising regulars without playing favourites"
-description: "Recognition is the cheapest thing you can give a viewer and the easiest thing to get wrong."
+description: "Recognition is the cheapest thing you can give a viewer and the easiest thing to get wrong. Here is how to reward regulars without playing favourites."
 status: "published"
 ---
 

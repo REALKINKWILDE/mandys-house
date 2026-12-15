@@ -5,7 +5,7 @@ updated: 2026-09-13
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 12
-description: "Private shows are one of the highest-value offers on the platform, and one of the easiest to get wrong."
+description: "Private shows are one of the highest-value offers on Stripchat, and one of the easiest to get wrong. Set boundaries, prices and expectations before you start."
 reading_time: 2
 layout: post
 ---

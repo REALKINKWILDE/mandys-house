@@ -4,7 +4,7 @@ date: "2027-10-25"
 updated: "2027-10-25"
 category: "Business & Scaling"
 title: "Building an owned audience"
-description: "An owned audience is one you can reach without relying on a single platform's discovery."
+description: "An owned audience is one you can reach without relying on a single platform's discovery. Here is how to build one without breaking platform rules."
 status: "published"
 ---
 

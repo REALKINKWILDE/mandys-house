@@ -4,7 +4,7 @@ date: "2027-03-17"
 updated: "2027-03-17"
 category: "Content"
 title: "Scheduling tools for creators"
-description: "Scheduling is the difference between posting when you remember and posting when it works."
+description: "Scheduling is the difference between posting when you remember and posting when it works. These tools and routines keep your content cadence steady."
 status: "published"
 ---
 

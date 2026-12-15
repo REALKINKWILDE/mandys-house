@@ -4,7 +4,7 @@ date: "2027-09-25"
 updated: "2027-09-25"
 category: "Mindset & Health"
 title: "Reviewing your values"
-description: "Values sound abstract until you are mid-stream with a viewer pushing a request and no time to think."
+description: "Values sound abstract until you are mid-stream with a viewer pushing a request and no time to think. Here is how to review your values before that moment."
 status: "published"
 ---
 

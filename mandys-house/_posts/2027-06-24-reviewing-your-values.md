@@ -5,7 +5,7 @@ updated: 2027-06-24
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 296
-description: "Values sound abstract until you are mid-stream with a viewer pushing a request and no time to think."
+description: "Values sound abstract until you are mid-stream with a viewer pushing a request and no time to think. Here is how to review your values before that moment."
 reading_time: 3
 layout: post
 ---

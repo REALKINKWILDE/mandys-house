@@ -5,7 +5,7 @@ updated: "2027-08-07"
 category: "StripScore & Discovery"
 series: "StripScore Deep Dive — Part 2"
 title: "StripScore Part 2: revenue per hour in practice"
-description: "Revenue is the largest component of StripScore — roughly 50–80% according to the platform's own description."
+description: "Revenue is the largest component of StripScore, roughly 50 to 80% according to the platform's own description. Here is how to improve revenue per hour."
 status: "published"
 ---
 

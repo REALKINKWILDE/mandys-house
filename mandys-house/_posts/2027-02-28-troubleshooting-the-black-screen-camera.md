@@ -5,7 +5,7 @@ updated: 2027-02-28
 category: "Tech & Production"
 category_slug: tech-and-production
 day: 180
-description: "You go live and the frame is black. The light is on, the camera is plugged in, and nothing appears."
+description: "You go live and the frame is black. The light is on, the camera is plugged in, and nothing appears. Work through these checks in order and fix it fast."
 reading_time: 3
 layout: post
 ---

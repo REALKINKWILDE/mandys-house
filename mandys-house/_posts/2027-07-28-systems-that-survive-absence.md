@@ -5,7 +5,7 @@ updated: 2027-07-28
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 330
-description: "The test of a system is not how well it works when you are there. It is how well it works when you are not."
+description: "The test of a system is not how well it works when you are there. It is how well it works when you are not. Here is how to build systems that survive absences."
 reading_time: 3
 layout: post
 ---

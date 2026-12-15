@@ -5,7 +5,7 @@ updated: "2027-01-08"
 category: "SEO & Marketing"
 series: "SEO & Marketing — Part 5"
 title: "SEO & Marketing 5: a link-in-bio that clicks"
-description: "Social bios give you one clickable field. A link-in-bio page is where you decide what that click is worth."
+description: "Social bios give you one clickable field. A link-in-bio page is where you decide what that click is worth, and which routes deserve a place."
 status: "published"
 ---
 

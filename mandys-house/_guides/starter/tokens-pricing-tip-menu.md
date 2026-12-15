@@ -3,7 +3,7 @@ title: "Tokens, Pricing & Your Tip Menu"
 level: starter
 order: 6
 subtitle: "Where the money is actually made."
-description: "Pricing is the part new models rush. It's also the part that decides whether a busy room earns anything."
+description: "Pricing is the part new models rush, and the part that decides whether a busy room earns anything. Here is how tokens, prices and tip menus work."
 reading_time: 4
 related:
   - advanced-pricing

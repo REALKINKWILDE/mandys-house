@@ -4,7 +4,7 @@ date: "2026-12-08"
 updated: "2026-12-08"
 category: "Tips & Tricks"
 title: "How to greet lurkers without scaring them off"
-description: "Most people in your room at any moment are watching silently. They are not being rude; they are deciding."
+description: "Most people in your room are watching silently. They are not being rude; they are deciding whether to stay. Here is how to greet lurkers without pressure."
 status: "published"
 ---
 

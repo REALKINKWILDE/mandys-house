@@ -4,7 +4,7 @@ date: "2027-04-15"
 updated: "2027-04-15"
 category: "Retention"
 title: "The VIP experience blueprint"
-description: "\"VIP\" usually means \"discount for people who spend more\". That is not an experience; it is a price list."
+description: "VIP usually means a discount for people who spend more. That is not an experience; it is a price list. Here is how to design a VIP tier that feels real."
 status: "published"
 ---
 

@@ -5,7 +5,7 @@ updated: 2026-12-20
 category: "Content"
 category_slug: content
 day: 110
-description: "Your stream is already producing content. Most of it disappears the moment you stop broadcasting."
+description: "Your stream is already producing content. Most of it disappears the moment you stop broadcasting. Here is how to turn highlights into reusable assets."
 reading_time: 3
 layout: post
 ---

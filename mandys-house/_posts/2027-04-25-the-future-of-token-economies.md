@@ -5,7 +5,7 @@ updated: 2027-04-25
 category: "Industry Updates"
 category_slug: industry-updates
 day: 236
-description: "Token systems are the plumbing of this industry, and plumbing is invisible until it changes."
+description: "Token systems are the plumbing of this industry, and plumbing is invisible until it changes. Here is where token economies are heading and what it means for models."
 reading_time: 3
 layout: post
 ---

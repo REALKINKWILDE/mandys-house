@@ -4,7 +4,7 @@ date: "2027-10-02"
 updated: "2027-10-02"
 category: "Mindset & Health"
 title: "Skills that transfer"
-description: "One of the quiet injustices of this work is that the skills it builds are real and rarely named."
+description: "One of the quiet injustices of this work is that the skills it builds are real and rarely named. Here is how to recognise and translate them for your next move."
 status: "published"
 ---
 

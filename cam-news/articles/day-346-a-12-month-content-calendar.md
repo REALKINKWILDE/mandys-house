@@ -4,7 +4,7 @@ date: "2027-11-14"
 updated: "2027-11-14"
 category: "Review & Planning"
 title: "A 12-month content calendar"
-description: "A calendar is not a cage. It is a decision made once so you do not have to decide every week."
+description: "A calendar is not a cage. It is a decision made once so you do not have to decide every week. Here is how to build a 12-month content calendar."
 status: "published"
 ---
 

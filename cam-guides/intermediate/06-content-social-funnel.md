@@ -5,6 +5,7 @@ related:
   - analytics-experimentation
   - persona-brand-positioning
 date: 2026-12-10
+description: "Stripchat supplies traffic, but the models who build a following usually bring some of their own. Here is how to build a social funnel within the rules."
 ---
 # I6. Content Marketing & the Social Funnel
 

@@ -5,7 +5,7 @@ updated: 2027-09-01
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 365
-description: "A first week is easier with a plan that fits on one page. This is a template, not a rule."
+description: "A first week is easier with a plan that fits on one page. This is a template, not a rule. Use it to start the new year with clear priorities."
 reading_time: 3
 layout: post
 ---

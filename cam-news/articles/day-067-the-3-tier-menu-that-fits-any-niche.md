@@ -4,7 +4,7 @@ date: "2027-02-08"
 updated: "2027-02-08"
 category: "Monetisation"
 title: "The 3-tier menu that fits any niche"
-description: "Menus fail in two directions: three items that answer nothing, or fifty items nobody reads."
+description: "Menus fail in two directions: three items that answer nothing, or fifty items nobody reads. Here is a simple three-tier menu that fits any niche."
 status: "published"
 ---
 

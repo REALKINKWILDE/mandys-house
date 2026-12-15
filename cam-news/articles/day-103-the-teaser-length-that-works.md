@@ -4,7 +4,7 @@ date: "2027-03-16"
 updated: "2027-03-16"
 category: "Content"
 title: "The teaser length that works"
-description: "Teasers fail in two directions: too short to say anything, too long to be watched."
+description: "Teasers fail in two directions: too short to say anything, too long to be watched. Here is how to find the length that actually converts viewers."
 status: "published"
 ---
 

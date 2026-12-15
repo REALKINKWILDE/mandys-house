@@ -5,7 +5,7 @@ updated: 2027-03-19
 category: "Safety & Legal"
 category_slug: safety-and-legal
 day: 199
-description: "Tax is the least interesting part of this work and the one that compounds most expensively if ignored."
+description: "Tax is the least interesting part of this work and the one that compounds most expensively if ignored. Here are the basics every cam model should know."
 reading_time: 4
 layout: post
 ---

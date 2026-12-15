@@ -5,7 +5,7 @@ updated: 2027-01-04
 category: "Retention"
 category_slug: retention
 day: 125
-description: "A schedule tells people when you are on. A ritual gives them a reason to care about a particular night."
+description: "A schedule tells people when you are on. A ritual gives them a reason to care about a particular night. Here is how to build appointments viewers keep."
 reading_time: 3
 layout: post
 ---

@@ -5,7 +5,7 @@ updated: 2026-12-29
 category: "Content"
 category_slug: content
 day: 119
-description: "Return on investment for content is usually either ignored or measured into meaninglessness."
+description: "Return on investment for content is usually either ignored or measured into meaninglessness. Here is a simple way to track time, spend and actual results."
 reading_time: 3
 layout: post
 ---

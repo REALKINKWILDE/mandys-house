@@ -5,7 +5,7 @@ updated: 2027-07-24
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 326
-description: "An owned audience is one you can reach without relying on a single platform's discovery."
+description: "An owned audience is one you can reach without relying on a single platform's discovery. Here is how to build one without breaking platform rules."
 reading_time: 3
 layout: post
 ---

@@ -4,7 +4,7 @@ date: "2027-10-29"
 updated: "2027-10-29"
 category: "Business & Scaling"
 title: "Systems that survive absence"
-description: "The test of a system is not how well it works when you are there. It is how well it works when you are not."
+description: "The test of a system is not how well it works when you are there. It is how well it works when you are not. Here is how to build systems that survive absences."
 status: "published"
 ---
 

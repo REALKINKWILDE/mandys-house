@@ -3,7 +3,7 @@ title: "Content Marketing & the Social Funnel"
 level: intermediate
 order: 6
 subtitle: "Build a traffic system that feeds the room — within the rules."
-description: "Stripchat supplies traffic, but the models who build a following usually bring some of their own."
+description: "Stripchat supplies traffic, but the models who build a following usually bring some of their own. Here is how to build a social funnel within the rules."
 reading_time: 3
 related:
   - getting-discovered

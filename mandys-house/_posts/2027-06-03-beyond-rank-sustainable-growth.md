@@ -5,7 +5,7 @@ updated: 2027-06-03
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 275
-description: "A month on StripScore ends with a slightly awkward conclusion: the number is a means, not a goal."
+description: "A month on StripScore ends with a slightly awkward conclusion: the number is a means, not a goal. Here is how to aim for growth that lasts."
 reading_time: 3
 layout: post
 ---

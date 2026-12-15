@@ -5,7 +5,7 @@ updated: 2026-11-07
 category: "Monetisation"
 category_slug: monetisation
 day: 67
-description: "Menus fail in two directions: three items that answer nothing, or fifty items nobody reads."
+description: "Menus fail in two directions: three items that answer nothing, or fifty items nobody reads. Here is a simple three-tier menu that fits any niche."
 reading_time: 4
 layout: post
 ---

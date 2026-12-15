@@ -4,7 +4,7 @@ date: "2027-01-23"
 updated: "2027-01-23"
 category: "SEO & Marketing"
 title: "Cross-promotion etiquette with other models"
-description: "Cross-promotion is the cheapest marketing there is: two people mention each other and both audiences grow."
+description: "Cross-promotion is the cheapest marketing there is: two models mention each other and both audiences grow. Here is how to do it without annoying anyone."
 status: "published"
 ---
 

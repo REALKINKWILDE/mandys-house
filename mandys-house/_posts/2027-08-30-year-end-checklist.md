@@ -5,7 +5,7 @@ updated: 2027-08-30
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 363
-description: "The last month of the year is the right time to close loops you have been avoiding."
+description: "The last month of the year is the right time to close loops you have been avoiding. Here is a year-end checklist for your accounts, content and plans."
 reading_time: 2
 layout: post
 ---

@@ -5,7 +5,7 @@ updated: 2027-08-22
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 355
-description: "Ninety days is long enough to change something and short enough to stay interested."
+description: "Ninety days is long enough to change something and short enough to stay interested. Here is a simple 90-day plan for the next quarter of your business."
 reading_time: 2
 layout: post
 ---

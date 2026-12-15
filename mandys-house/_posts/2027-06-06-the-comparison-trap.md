@@ -5,7 +5,7 @@ updated: 2027-06-06
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 278
-description: "Comparison is the most reliable way to feel bad about a job you are actually doing well."
+description: "Comparison is the most reliable way to feel bad about a job you are actually doing well. Here is how to stop comparing your room with everyone else's."
 reading_time: 3
 layout: post
 ---

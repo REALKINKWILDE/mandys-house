@@ -5,7 +5,7 @@ updated: "2027-06-28"
 category: "Safety & Legal"
 status: "published"
 title: "Supporting your mental health"
-description: "This work has specific psychological pressures, and most advice about \"self-care\" does not address them."
+description: "This work has specific psychological pressures, and most advice about self-care does not address them. Here are practical ways to protect your mental health."
 ---
 
 # Supporting your mental health

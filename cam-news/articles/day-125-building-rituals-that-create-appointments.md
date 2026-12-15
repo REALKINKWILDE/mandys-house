@@ -4,7 +4,7 @@ date: "2027-04-07"
 updated: "2027-04-07"
 category: "Retention"
 title: "Building rituals that create appointments"
-description: "A schedule tells people when you are on. A ritual gives them a reason to care about a particular night."
+description: "A schedule tells people when you are on. A ritual gives them a reason to care about a particular night. Here is how to build appointments viewers keep."
 status: "published"
 ---
 

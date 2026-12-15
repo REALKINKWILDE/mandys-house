@@ -4,7 +4,7 @@ date: "2027-07-07"
 updated: "2027-07-07"
 category: "Industry Updates"
 title: "The rise of interactive toys"
-description: "Interactive toys are the clearest example of a technology that changed the room rather than the marketing."
+description: "Interactive toys are the clearest example of a technology that changed the room rather than the marketing. Here is what they are and how they fit your setup."
 status: "published"
 ---
 

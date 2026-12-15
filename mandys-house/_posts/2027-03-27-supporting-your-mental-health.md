@@ -5,7 +5,7 @@ updated: 2027-03-27
 category: "Safety & Legal"
 category_slug: safety-and-legal
 day: 207
-description: "This work has specific psychological pressures, and most advice about \"self-care\" does not address them."
+description: "This work has specific psychological pressures, and most advice about self-care does not address them. Here are practical ways to protect your mental health."
 reading_time: 4
 layout: post
 ---

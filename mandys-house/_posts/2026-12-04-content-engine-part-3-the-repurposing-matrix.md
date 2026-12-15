@@ -5,7 +5,7 @@ updated: 2026-12-04
 category: "Content"
 category_slug: content
 day: 94
-description: "A matrix sounds bureaucratic for something as simple as \"use the same photo twice\"."
+description: "A matrix sounds bureaucratic for something as simple as using the same photo twice. Here is a practical repurposing system for one shoot, many posts."
 reading_time: 3
 layout: post
 ---

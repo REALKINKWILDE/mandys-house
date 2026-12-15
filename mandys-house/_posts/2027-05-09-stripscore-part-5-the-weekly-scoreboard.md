@@ -5,7 +5,7 @@ updated: 2027-05-09
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 250
-description: "StripScore is a number you cannot fully see, which makes it a bad thing to track directly."
+description: "StripScore is a number you cannot fully see, which makes it a bad thing to track directly. Here is a weekly scoreboard that uses the signals you can control."
 reading_time: 3
 layout: post
 ---

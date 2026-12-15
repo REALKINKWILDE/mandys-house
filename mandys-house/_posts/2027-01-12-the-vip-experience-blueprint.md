@@ -5,7 +5,7 @@ updated: 2027-01-12
 category: "Retention"
 category_slug: retention
 day: 133
-description: "\"VIP\" usually means \"discount for people who spend more\". That is not an experience; it is a price list."
+description: "VIP usually means a discount for people who spend more. That is not an experience; it is a price list. Here is how to design a VIP tier that feels real."
 reading_time: 4
 layout: post
 ---

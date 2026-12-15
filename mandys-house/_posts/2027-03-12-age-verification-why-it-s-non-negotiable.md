@@ -5,7 +5,7 @@ updated: 2027-03-12
 category: "Safety & Legal"
 category_slug: safety-and-legal
 day: 192
-description: "Every platform in this industry is legally required to know that the people on camera are adults."
+description: "Every platform in this industry is legally required to know that the people on camera are adults. Here is why age verification is non-negotiable and how it works."
 reading_time: 4
 layout: post
 ---

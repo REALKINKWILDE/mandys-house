@@ -5,7 +5,7 @@ updated: 2027-02-24
 category: "Tech & Production"
 category_slug: tech-and-production
 day: 176
-description: "Sharing your screen is a great format: games, music production, browsing, reacting to things."
+description: "Sharing your screen is a great format: games, music production, browsing, reacting to things. Here is how to do it safely without leaking private details."
 reading_time: 3
 layout: post
 ---

@@ -4,7 +4,7 @@ date: "2027-06-17"
 updated: "2027-06-17"
 category: "Safety & Legal"
 title: "Dealing with harassment"
-description: "Harassment in this work is common, and it is not a sign that you are doing something wrong."
+description: "Harassment in this work is common, and it is not a sign that you are doing something wrong. Here is how to handle it, protect your peace and keep records."
 status: "published"
 ---
 

@@ -4,7 +4,7 @@ date: "2027-06-20"
 updated: "2027-06-20"
 category: "Safety & Legal"
 title: "Taxes for cam models: the basics"
-description: "Tax is the least interesting part of this work and the one that compounds most expensively if ignored."
+description: "Tax is the least interesting part of this work and the one that compounds most expensively if ignored. Here are the basics every cam model should know."
 status: "published"
 ---
 

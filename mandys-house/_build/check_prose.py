@@ -6,14 +6,16 @@ Implements the measurable half of the `stripchat` skill's writing rules:
   • plain English —— sentence length, reading ease and reading grade, against
     the targets in references/plain-english.md
   • deslop ——— the banned phrase list from references/deslop.md
+  • meta descriptions ——— front-matter descriptions must be 110–165 characters
 
-Fails (exit 1) on a banned phrase, a run-on sentence over 50 words, or a file
-whose mean sentence length exceeds 25 words. Everything else is reported so it
-can be fixed over time without blocking the build.
+Fails (exit 1) on a banned phrase, a run-on sentence over 50 words, a file
+whose mean sentence length exceeds 25 words, or a meta description outside the
+length target. Everything else is reported so it can be fixed over time.
 
 Run with `npm run lint:prose`, or `--all` for the per-file table.
 """
 import glob
+import json
 import os
 import re
 import sys
@@ -30,6 +32,9 @@ SOURCES = [
     "support/*.md",
     "resources/**/*.md",
 ]
+
+DESCRIPTION_MIN = 110
+DESCRIPTION_MAX = 165
 
 # Ban list — kept in step with references/deslop.md. Matched case-insensitively
 # on word boundaries so "journey" does not fire inside a URL.
@@ -102,6 +107,8 @@ LATIN = [
 CONTRACTION = re.compile(r"\b\w+(?:'|’)t\b|\b(?:you|we|they|it|that|there|he|she|who)'re\b|\b\w+'ll\b|\b\w+'ve\b|\b\w+'d\b")
 
 FRONT_MATTER = re.compile(r"^---\n.*?\n---\n", re.S)
+FRONT_MATTER_BLOCK = re.compile(r"^---\n(.*?)\n---\n", re.S)
+DESCRIPTION_LINE = re.compile(r"^description:\s*(.*?)\s*$", re.M)
 FENCE = re.compile(r"```.*?```", re.S)
 HTML_TAG = re.compile(r"<[^>]+>")
 MD_LINK = re.compile(r"\[([^\]]*)\]\([^)]*\)")
@@ -109,6 +116,26 @@ MD_EMPH = re.compile(r"[*_`#>|]+")
 TABLE_ROW = re.compile(r"^\s*\|.*\|\s*$", re.M)
 LIST_MARKER = re.compile(r"^\s*(?:[-*+]|\d+\.)\s+", re.M)
 URL = re.compile(r"https?://\S+")
+
+
+def description_of(path):
+    """Front-matter description as rendered text, or None if absent."""
+    text = open(path, encoding="utf-8").read()
+    block = FRONT_MATTER_BLOCK.match(text)
+    if not block:
+        return None
+    match = DESCRIPTION_LINE.search(block.group(1))
+    if not match:
+        return None
+    raw = match.group(1).strip()
+    if len(raw) >= 2 and raw[0] == raw[-1] == '"':
+        try:
+            return json.loads(raw)
+        except ValueError:
+            return raw[1:-1].replace('\\"', '"')
+    if len(raw) >= 2 and raw[0] == raw[-1] == "'":
+        return raw[1:-1].replace("''", "'")
+    return raw
 
 
 def prose_of(path):
@@ -181,10 +208,17 @@ def main():
         return 1
 
     banned_hits, run_ons, long_files, latin_hits, contraction_hits = [], [], [], [], []
+    description_hits = []
+    description_total = 0
     stats = []
 
     for path in files:
         rel = os.path.relpath(path, ROOT)
+        desc = description_of(path)
+        if desc is not None:
+            description_total += 1
+            if not (DESCRIPTION_MIN <= len(desc) <= DESCRIPTION_MAX):
+                description_hits.append((rel, len(desc), desc))
         body = prose_of(path)
         low = body.lower()
 
@@ -222,6 +256,7 @@ def main():
     print(f"files mean > 25    {len(long_files)}")
     print(f"contractions       {len(contraction_hits)}")
     print(f"latin shorthand    {len(latin_hits)}")
+    print(f"meta descriptions  {len(description_hits)}  (outside {DESCRIPTION_MIN}–{DESCRIPTION_MAX} chars; {description_total} checked)")
 
     if stats:
         mean_wps = sum(r[1] for r in stats) / len(stats)
@@ -231,7 +266,7 @@ def main():
         print(f"mean reading ease   {mean_ease:.0f}  (target 60+)")
         print(f"mean reading grade  {mean_grade:.1f}  (target 8 or lower)")
 
-    for label, rows in (("BANNED", banned_hits), ("RUN-ON", run_ons), ("LONG", long_files)):
+    for label, rows in (("BANNED", banned_hits), ("RUN-ON", run_ons), ("LONG", long_files), ("DESC", description_hits)):
         for row in rows[:10]:
             print(f"  {label}: {row}")
 
@@ -240,7 +275,7 @@ def main():
         for rel, wps, ease, grade, n, longest in stats[:20]:
             print(f"  {wps:5.1f} wps  ease {ease:5.1f}  grade {grade:4.1f}  max {longest:3d}  {rel}")
 
-    blocking = len(banned_hits) + len(run_ons) + len(long_files)
+    blocking = len(banned_hits) + len(run_ons) + len(long_files) + len(description_hits)
     if blocking:
         print(f"\n{blocking} blocking problem(s)")
         return 1

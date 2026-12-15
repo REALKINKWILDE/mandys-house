@@ -4,7 +4,7 @@ date: "2027-09-24"
 updated: "2027-09-24"
 category: "Mindset & Health"
 title: "Setting yearly goals"
-description: "Monthly goals keep the lights on. Yearly goals decide what kind of year you are having."
+description: "Monthly goals keep the lights on. Yearly goals decide what kind of year you are having. Here is a simple way to set yearly goals you will actually use."
 status: "published"
 ---
 

@@ -4,7 +4,7 @@ date: "2027-10-08"
 updated: "2027-10-08"
 category: "Business & Scaling"
 title: "The one-page business plan"
-description: "Most business plans are written to be approved and never read. You do not need one of those."
+description: "Most business plans are written to be approved and never read. You do not need one of those. Here is a one-page plan you can actually use every month."
 status: "published"
 ---
 

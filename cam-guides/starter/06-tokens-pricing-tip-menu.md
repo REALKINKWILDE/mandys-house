@@ -4,6 +4,7 @@ related:
   - offer-architecture
   - fanclub-recurring-revenue
 date: 2026-12-10
+description: "Pricing is the part new models rush, and the part that decides whether a busy room earns anything. Here is how tokens, prices and tip menus work."
 ---
 # 6. Tokens, Pricing & Your Tip Menu
 

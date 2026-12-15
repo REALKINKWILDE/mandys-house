@@ -20,7 +20,7 @@ highlights:
   - title: "Month one: what to change next"
     slug: "month-one-what-to-change-next"
 subtitle: "Month 1 in review — 31 articles distilled to the ones that matter"
-description: "The opening month is about getting set up and going live without wasting your first weeks."
+description: "The opening month is about getting set up and going live without wasting your first weeks. These are the guides, habits and decisions that matter most early on."
 reading_time: 3
 layout: roundup
 permalink: /roundups/foundations-and-quick-wins/

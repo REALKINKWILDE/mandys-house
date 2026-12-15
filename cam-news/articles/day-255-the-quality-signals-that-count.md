@@ -4,7 +4,7 @@ date: "2027-08-15"
 updated: "2027-08-15"
 category: "StripScore & Discovery"
 title: "The quality signals that count"
-description: "\"Quality\" is vague advice until you look at which quality factors the platform actually names."
+description: "Quality is vague advice until you look at which quality factors the platform actually names. Here are the signals that count and how to improve them."
 status: "published"
 ---
 

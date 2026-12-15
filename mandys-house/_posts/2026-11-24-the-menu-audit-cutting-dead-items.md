@@ -5,7 +5,7 @@ updated: 2026-11-24
 category: "Monetisation"
 category_slug: monetisation
 day: 84
-description: "A menu grows by accretion. You add an item for one person, forget it, add another."
+description: "A menu grows by accretion: you add an item for one person, forget it, then add another. Here is how to audit your tip menu and cut dead items."
 reading_time: 4
 layout: post
 ---

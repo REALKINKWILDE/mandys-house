@@ -5,7 +5,7 @@ updated: 2026-10-22
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 51
-description: "Cross-promotion is the cheapest marketing there is: two people mention each other and both audiences grow."
+description: "Cross-promotion is the cheapest marketing there is: two models mention each other and both audiences grow. Here is how to do it without annoying anyone."
 reading_time: 3
 layout: post
 ---

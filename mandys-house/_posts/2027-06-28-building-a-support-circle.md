@@ -5,7 +5,7 @@ updated: 2027-06-28
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 300
-description: "No one does this work well alone, but the support most models need is not one person."
+description: "No one does this work well alone, but the support most models need is not one person. Here is how to build a support circle that actually helps."
 reading_time: 3
 layout: post
 ---

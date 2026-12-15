@@ -4,7 +4,7 @@ date: "2027-06-18"
 updated: "2027-06-18"
 category: "Safety & Legal"
 title: "Boundary scripts for hard moments"
-description: "The script you improvise under pressure will be worse than the one you wrote in advance."
+description: "The script you improvise under pressure will be worse than the one you wrote in advance. These boundary scripts cover the hard moments you will meet."
 status: "published"
 ---
 

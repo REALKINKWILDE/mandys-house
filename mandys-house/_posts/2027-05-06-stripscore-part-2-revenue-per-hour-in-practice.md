@@ -5,7 +5,7 @@ updated: 2027-05-06
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 247
-description: "Revenue is the largest component of StripScore — roughly 50–80% according to the platform's own description."
+description: "Revenue is the largest component of StripScore, roughly 50 to 80% according to the platform's own description. Here is how to improve revenue per hour."
 reading_time: 3
 layout: post
 ---

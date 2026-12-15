@@ -4,7 +4,7 @@ date: "2027-01-30"
 updated: "2027-01-30"
 category: "SEO & Marketing"
 title: "Seasonal marketing: holidays and events"
-description: "Audiences behave differently at different times of year. That is not a growth hack; it is a calendar."
+description: "Audiences behave differently at different times of year. That is not a growth hack; it is a calendar. Plan seasonal offers and content around real dates."
 status: "published"
 ---
 

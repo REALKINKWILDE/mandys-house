@@ -3,7 +3,7 @@ title: "Money, Payouts, Taxes & Burnout"
 level: starter
 order: 12
 subtitle: "Keep the business healthy, not just the stream."
-description: "You can run a good room and still get caught out by payout timing, a tax deadline, or exhaustion."
+description: "You can run a good room and still get caught out by payout timing, a tax deadline or exhaustion. Here is how to keep the business and yourself healthy."
 reading_time: 3
 related:
   - financial-management

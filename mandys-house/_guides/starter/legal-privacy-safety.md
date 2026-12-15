@@ -3,7 +3,7 @@ title: "Legal, Privacy & Safety Foundations"
 level: starter
 order: 3
 subtitle: "The unglamorous guide that protects everything else."
-description: "Camming exposes you to two kinds of risk: legal and financial, and personal exposure."
+description: "Camming exposes you to two kinds of risk: legal and financial, and personal exposure. Here is how to prepare before you go live."
 reading_time: 3
 related:
   - accounts-devices-trail

@@ -53,9 +53,8 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
 - [ ] **Make article `status` meaningful.**
       All 365 articles and tracker rows say `published`, yet after the 93-day migration shift only 105 are live and 260 are future-dated (tracked `_posts` run 2026-09-02 → 2027-09-01).
       *Fix: derive status from the shifted date or add `scheduled`/`planned` and keep tracker consistent.*
-- [ ] **Enforce meta description lengths.**
-      57/365 descriptions fall outside 110–165 chars (mostly too short, e.g. `day-002` at 98).
-      *Fix: add a description-length check to `check_prose.py`/audit.*
+- [x] **Enforce meta description lengths.**
+      Done: rewrote all 57 out-of-range daily article descriptions (plus the short roundup, 7 guide descriptions and support page) to 110–165 chars in the master sources, regenerated `_posts/` and `_guides/`, and added a blocking description-length check to `check_prose.py` (422 descriptions checked, 0 out of range).
 - [ ] **Validate guide source metadata.**
       Guide sources have no front matter; titles/levels/order are inferred from H1s and directories.
       *Fix: validate every guide has an H1, level and order; reject orphans.*

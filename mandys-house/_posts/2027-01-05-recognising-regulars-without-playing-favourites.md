@@ -5,7 +5,7 @@ updated: 2027-01-05
 category: "Retention"
 category_slug: retention
 day: 126
-description: "Recognition is the cheapest thing you can give a viewer and the easiest thing to get wrong."
+description: "Recognition is the cheapest thing you can give a viewer and the easiest thing to get wrong. Here is how to reward regulars without playing favourites."
 reading_time: 3
 layout: post
 ---

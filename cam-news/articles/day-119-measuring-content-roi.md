@@ -4,7 +4,7 @@ date: "2027-04-01"
 updated: "2027-04-01"
 category: "Content"
 title: "Measuring content ROI"
-description: "Return on investment for content is usually either ignored or measured into meaninglessness."
+description: "Return on investment for content is usually either ignored or measured into meaninglessness. Here is a simple way to track time, spend and actual results."
 status: "published"
 ---
 

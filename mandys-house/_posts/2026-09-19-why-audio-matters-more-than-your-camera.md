@@ -5,7 +5,7 @@ updated: 2026-09-19
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 18
-description: "A sharp image with echo and a muffled mic loses viewers faster than a slightly soft image with clean sound."
+description: "A sharp image with echo and a muffled mic loses viewers faster than a slightly soft image with clean sound. Here is how to fix audio first."
 reading_time: 2
 layout: post
 ---

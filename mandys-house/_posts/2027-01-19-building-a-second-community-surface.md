@@ -5,7 +5,7 @@ updated: 2027-01-19
 category: "Retention"
 category_slug: retention
 day: 140
-description: "A second surface — a Discord server, a Telegram channel, a group chat — can deepen a community substantially."
+description: "A second surface, whether a Discord server, a Telegram channel or a group chat, can deepen a community substantially. Here is how to run one safely."
 reading_time: 3
 layout: post
 ---

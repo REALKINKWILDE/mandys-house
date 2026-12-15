@@ -5,7 +5,7 @@ updated: 2026-11-06
 category: "Monetisation"
 category_slug: monetisation
 day: 66
-description: "Every model eventually underprices themselves, usually in the first month, usually accidentally."
+description: "Every model eventually underprices themselves, usually in the first month, usually by accident. Here is how to raise prices without losing your regulars."
 reading_time: 4
 layout: post
 ---

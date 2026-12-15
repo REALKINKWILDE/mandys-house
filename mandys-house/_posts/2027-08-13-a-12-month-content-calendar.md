@@ -5,7 +5,7 @@ updated: 2027-08-13
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 346
-description: "A calendar is not a cage. It is a decision made once so you do not have to decide every week."
+description: "A calendar is not a cage. It is a decision made once so you do not have to decide every week. Here is how to build a 12-month content calendar."
 reading_time: 3
 layout: post
 ---

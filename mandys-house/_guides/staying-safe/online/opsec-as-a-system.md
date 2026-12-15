@@ -5,7 +5,7 @@ pathway: online
 stage: advanced
 order: 3
 subtitle: "Turning good habits into something that survives a bad day."
-description: "The first two guides in this pathway are responses: set the locks, then handle the incident."
+description: "The first two guides in this pathway are responses: set the locks, then handle the incident. This one turns those habits into a system for a bad day."
 reading_time: 6
 layout: guide-safety
 related:

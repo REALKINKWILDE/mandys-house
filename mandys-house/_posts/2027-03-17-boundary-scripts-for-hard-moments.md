@@ -5,7 +5,7 @@ updated: 2027-03-17
 category: "Safety & Legal"
 category_slug: safety-and-legal
 day: 197
-description: "The script you improvise under pressure will be worse than the one you wrote in advance."
+description: "The script you improvise under pressure will be worse than the one you wrote in advance. These boundary scripts cover the hard moments you will meet."
 reading_time: 4
 layout: post
 ---

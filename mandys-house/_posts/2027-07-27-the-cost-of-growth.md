@@ -5,7 +5,7 @@ updated: 2027-07-27
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 329
-description: "Growth is usually described in revenue terms: more hours, more output, more income."
+description: "Growth is usually described in revenue terms: more hours, more output, more income. Here is what growth really costs and how to protect your time and health."
 reading_time: 3
 layout: post
 ---

@@ -5,7 +5,7 @@ updated: 2026-10-07
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 36
-description: "Social bios give you one clickable field. A link-in-bio page is where you decide what that click is worth."
+description: "Social bios give you one clickable field. A link-in-bio page is where you decide what that click is worth, and which routes deserve a place."
 reading_time: 4
 layout: post
 ---

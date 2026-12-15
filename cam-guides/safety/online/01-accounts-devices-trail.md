@@ -4,6 +4,7 @@ related:
   - signup-verification-security
   - opsec-as-a-system
 date: 2026-12-10
+description: "Most safety advice for cam models starts with stalkers, leaks and doxxing. Most actual harm starts smaller: a reused password or a photo with GPS data."
 ---
 # 1. Your accounts, devices and the trail you leave
 

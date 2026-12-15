@@ -5,7 +5,7 @@ updated: 2027-01-11
 category: "Retention"
 category_slug: retention
 day: 132
-description: "It is harder than handling a stranger, because there is a relationship to protect and money attached to it."
+description: "It is harder than handling a stranger, because there is a relationship to protect and money attached to it. Here is how to hold a boundary with a regular."
 reading_time: 4
 layout: post
 ---

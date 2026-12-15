@@ -4,7 +4,7 @@ date: "2027-04-23"
 updated: "2027-04-23"
 category: "Retention"
 title: "The quiet lurker: converting without pressure"
-description: "Most of your audience will never type. That is not a failure of your stream; it is how audiences work."
+description: "Most of your audience will never type. That is not a failure of your stream; it is how audiences work. Here is how to convert quiet lurkers gently."
 status: "published"
 ---
 

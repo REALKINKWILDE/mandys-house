@@ -4,6 +4,7 @@ related:
   - legal-tax-compliance
   - longevity-sustainability
 date: 2026-12-10
+description: "You can run a good room and still get caught out by payout timing, a tax deadline or exhaustion. Here is how to keep the business and yourself healthy."
 ---
 # 12. Money, Payouts, Taxes & Burnout
 

@@ -4,7 +4,7 @@ date: "2027-04-12"
 updated: "2027-04-12"
 category: "Retention"
 title: "Community norms that protect you"
-description: "A room's atmosphere is set in the first ten minutes and then maintained by small, unglamorous decisions."
+description: "A room's atmosphere is set in the first ten minutes and maintained by small, unglamorous decisions. Here are the community norms that keep you safe."
 status: "published"
 ---
 

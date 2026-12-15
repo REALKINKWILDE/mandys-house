@@ -4,7 +4,7 @@ date: "2027-02-07"
 updated: "2027-02-07"
 category: "Monetisation"
 title: "Raising prices without losing regulars"
-description: "Every model eventually underprices themselves, usually in the first month, usually accidentally."
+description: "Every model eventually underprices themselves, usually in the first month, usually by accident. Here is how to raise prices without losing your regulars."
 status: "published"
 ---
 

@@ -5,7 +5,7 @@ updated: "2027-03-07"
 category: "Content"
 series: "Content Engine — Part 3"
 title: "Content Engine Part 3: the repurposing matrix"
-description: "A matrix sounds bureaucratic for something as simple as \"use the same photo twice\"."
+description: "A matrix sounds bureaucratic for something as simple as using the same photo twice. Here is a practical repurposing system for one shoot, many posts."
 status: "published"
 ---
 

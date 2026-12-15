@@ -5,7 +5,7 @@ pathway: online
 stage: starter
 order: 1
 subtitle: "The unglamorous work that stops most bad weeks before they start."
-description: "Most safety advice for cam models starts with the dramatic stuff — stalkers, leaks, doxxing."
+description: "Most safety advice for cam models starts with stalkers, leaks and doxxing. Most actual harm starts smaller: a reused password or a photo with GPS data."
 reading_time: 6
 layout: guide-safety
 related:

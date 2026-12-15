@@ -4,7 +4,7 @@ date: "2027-12-03"
 updated: "2027-12-03"
 category: "Review & Planning"
 title: "Your first week of the new year"
-description: "A first week is easier with a plan that fits on one page. This is a template, not a rule."
+description: "A first week is easier with a plan that fits on one page. This is a template, not a rule. Use it to start the new year with clear priorities."
 status: "published"
 ---
 

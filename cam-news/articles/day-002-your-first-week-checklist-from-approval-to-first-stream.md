@@ -4,7 +4,7 @@ date: "2026-12-05"
 updated: "2026-12-05"
 category: "Tips & Tricks"
 title: "Your first-week checklist"
-description: "The gap between \"approved\" and \"first good stream\" is where a lot of new models lose momentum."
+description: "The gap between approved and your first good stream is where new models lose momentum. Here is the order that works, from account security to going live."
 status: "published"
 ---
 

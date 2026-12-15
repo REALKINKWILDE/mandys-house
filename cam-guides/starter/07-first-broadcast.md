@@ -4,6 +4,7 @@ related:
   - converting-viewers
   - retention-community
 date: 2026-12-10
+description: "Your first broadcast will feel awkward, and the people watching will notice far less than you think. Here is a simple plan for getting through it."
 ---
 # 7. Your First Broadcast, Step by Step
 

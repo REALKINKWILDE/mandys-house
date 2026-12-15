@@ -4,7 +4,7 @@ date: "2027-04-22"
 updated: "2027-04-22"
 category: "Retention"
 title: "Building a second community surface"
-description: "A second surface — a Discord server, a Telegram channel, a group chat — can deepen a community substantially."
+description: "A second surface, whether a Discord server, a Telegram channel or a group chat, can deepen a community substantially. Here is how to run one safely."
 status: "published"
 ---
 

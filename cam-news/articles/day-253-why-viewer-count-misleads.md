@@ -4,7 +4,7 @@ date: "2027-08-13"
 updated: "2027-08-13"
 category: "StripScore & Discovery"
 title: "Why viewer count misleads"
-description: "Viewer count is the most-watched number in any room and one of the least informative."
+description: "Viewer count is the most-watched number in any room and one of the least informative. Here is why it misleads and which numbers deserve your attention."
 status: "published"
 ---
 

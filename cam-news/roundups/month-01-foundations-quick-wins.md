@@ -4,7 +4,7 @@ theme: "Foundations & Quick Wins"
 period: "2026-12-04 → 2027-01-03"
 articles: 31
 title: "Month 1 Roundup: Foundations & Quick Wins"
-description: "The opening month is about getting set up and going live without wasting your first weeks."
+description: "The opening month is about getting set up and going live without wasting your first weeks. These are the guides, habits and decisions that matter most early on."
 status: "published"
 ---
 

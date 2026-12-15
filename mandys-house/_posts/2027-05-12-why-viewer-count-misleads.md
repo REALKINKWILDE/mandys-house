@@ -5,7 +5,7 @@ updated: 2027-05-12
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 253
-description: "Viewer count is the most-watched number in any room and one of the least informative."
+description: "Viewer count is the most-watched number in any room and one of the least informative. Here is why it misleads and which numbers deserve your attention."
 reading_time: 3
 layout: post
 ---

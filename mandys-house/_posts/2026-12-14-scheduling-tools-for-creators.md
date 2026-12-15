@@ -5,7 +5,7 @@ updated: 2026-12-14
 category: "Content"
 category_slug: content
 day: 104
-description: "Scheduling is the difference between posting when you remember and posting when it works."
+description: "Scheduling is the difference between posting when you remember and posting when it works. These tools and routines keep your content cadence steady."
 reading_time: 3
 layout: post
 ---

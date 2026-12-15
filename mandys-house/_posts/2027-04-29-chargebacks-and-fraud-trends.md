@@ -5,7 +5,7 @@ updated: 2027-04-29
 category: "Industry Updates"
 category_slug: industry-updates
 day: 240
-description: "Fraud in this industry is mostly boring: stolen cards, disputed payments, and people pretending to have paid."
+description: "Fraud in this industry is mostly boring: stolen cards, disputed payments, and people pretending to have paid. Here is how chargebacks work and what to do."
 reading_time: 3
 layout: post
 ---

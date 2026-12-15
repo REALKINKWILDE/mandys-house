@@ -5,7 +5,7 @@ updated: 2027-07-01
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 303
-description: "One of the quiet injustices of this work is that the skills it builds are real and rarely named."
+description: "One of the quiet injustices of this work is that the skills it builds are real and rarely named. Here is how to recognise and translate them for your next move."
 reading_time: 3
 layout: post
 ---

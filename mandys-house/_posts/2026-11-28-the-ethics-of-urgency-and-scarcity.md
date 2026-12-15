@@ -5,7 +5,7 @@ updated: 2026-11-28
 category: "Monetisation"
 category_slug: monetisation
 day: 88
-description: "Urgency sells. That is why every shop on earth uses it, and why so much of it is fake."
+description: "Urgency sells. That is why every shop on earth uses it, and why so much of it is fake. Here is how to use scarcity honestly without manipulating viewers."
 reading_time: 4
 layout: post
 ---

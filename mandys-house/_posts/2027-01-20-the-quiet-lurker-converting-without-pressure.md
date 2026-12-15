@@ -5,7 +5,7 @@ updated: 2027-01-20
 category: "Retention"
 category_slug: retention
 day: 141
-description: "Most of your audience will never type. That is not a failure of your stream; it is how audiences work."
+description: "Most of your audience will never type. That is not a failure of your stream; it is how audiences work. Here is how to convert quiet lurkers gently."
 reading_time: 3
 layout: post
 ---

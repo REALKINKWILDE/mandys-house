@@ -5,7 +5,7 @@ updated: 2027-06-10
 category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 282
-description: "Irregular income creates a specific kind of stress: not knowing whether next month will look like this one."
+description: "Irregular income creates a specific kind of stress: not knowing whether next month will look like this one. Here is how to manage money with a variable income."
 reading_time: 3
 layout: post
 ---

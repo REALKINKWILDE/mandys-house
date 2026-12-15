@@ -5,7 +5,7 @@ updated: 2026-12-13
 category: "Content"
 category_slug: content
 day: 103
-description: "Teasers fail in two directions: too short to say anything, too long to be watched."
+description: "Teasers fail in two directions: too short to say anything, too long to be watched. Here is how to find the length that actually converts viewers."
 reading_time: 3
 layout: post
 ---

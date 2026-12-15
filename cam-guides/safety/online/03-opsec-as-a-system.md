@@ -4,6 +4,7 @@ related:
   - legal-privacy-safety
   - chat-moderation
 date: 2026-12-10
+description: "The first two guides in this pathway are responses: set the locks, then handle the incident. This one turns those habits into a system for a bad day."
 ---
 # 3. OpSec as a system
 

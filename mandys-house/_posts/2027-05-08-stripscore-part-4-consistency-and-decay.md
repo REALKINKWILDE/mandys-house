@@ -5,7 +5,7 @@ updated: 2027-05-08
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 249
-description: "The most persistent myth about StripScore is that it decays when you take time off."
+description: "The most persistent myth about StripScore is that it decays when you take time off. Here is what actually happens to your score and how consistency works."
 reading_time: 3
 layout: post
 ---

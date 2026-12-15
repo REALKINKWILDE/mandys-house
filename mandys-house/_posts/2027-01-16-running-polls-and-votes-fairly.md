@@ -5,7 +5,7 @@ updated: 2027-01-16
 category: "Retention"
 category_slug: retention
 day: 137
-description: "Polls are one of the cheapest ways to make a room feel like a group rather than an audience."
+description: "Polls are one of the cheapest ways to make a room feel like a group rather than an audience. Here is how to run votes fairly and keep them fun."
 reading_time: 3
 layout: post
 ---

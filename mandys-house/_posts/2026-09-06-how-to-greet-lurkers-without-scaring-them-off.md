@@ -5,7 +5,7 @@ updated: 2026-09-06
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 5
-description: "Most people in your room at any moment are watching silently. They are not being rude; they are deciding."
+description: "Most people in your room are watching silently. They are not being rude; they are deciding whether to stay. Here is how to greet lurkers without pressure."
 reading_time: 2
 layout: post
 ---

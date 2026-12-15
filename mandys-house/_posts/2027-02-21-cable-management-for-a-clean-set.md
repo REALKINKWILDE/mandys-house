@@ -5,7 +5,7 @@ updated: 2027-02-21
 category: "Tech & Production"
 category_slug: tech-and-production
 day: 173
-description: "Cables are the least interesting upgrade and the one that most reliably makes a stream look deliberate."
+description: "Cables are the least interesting upgrade and the one that most reliably makes a stream look deliberate. Here is a simple cable-management routine."
 reading_time: 3
 layout: post
 ---

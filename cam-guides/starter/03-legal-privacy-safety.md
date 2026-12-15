@@ -4,6 +4,7 @@ related:
   - doxxing-harassment-and-leaks
   - opsec-as-a-system
 date: 2026-12-10
+description: "Camming exposes you to two kinds of risk: legal and financial, and personal exposure. Here is how to prepare before you go live."
 ---
 # 3. Legal, Privacy & Safety Foundations
 

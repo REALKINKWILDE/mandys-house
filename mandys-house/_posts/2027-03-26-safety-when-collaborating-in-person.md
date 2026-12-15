@@ -5,7 +5,7 @@ updated: 2027-03-26
 category: "Safety & Legal"
 category_slug: safety-and-legal
 day: 206
-description: "First, the rule: Stripchat's Community Guidelines prohibit arranging in-person meetings through the platform."
+description: "First, the rule: Stripchat's Community Guidelines prohibit arranging in-person meetings through the platform. Here is how to collaborate safely offline."
 reading_time: 3
 layout: post
 ---

@@ -4,7 +4,7 @@ date: "2027-09-07"
 updated: "2027-09-07"
 category: "Mindset & Health"
 title: "The comparison trap"
-description: "Comparison is the most reliable way to feel bad about a job you are actually doing well."
+description: "Comparison is the most reliable way to feel bad about a job you are actually doing well. Here is how to stop comparing your room with everyone else's."
 status: "published"
 ---
 
