@@ -43,8 +43,8 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
 
 - [x] **Fix documentation drift.**
       Done: `mandys-house/README.md` now points at `.github/workflows/pages.yml`, reports 493 markdown files, lists the CI Ruby 3.3 / Node 24 versions, and gives the correct 37-guide counts. `guides-upgrade.md` counts and word metrics match the current 13/10/8/6 guide set and are internally consistent. `forms.md` shows the live `contact.yml` (`placeholder: false`, `info@mandys.house`) and domain-correct redirect. `.github/CONTRIBUTING.md` documents the six labels required by the issue forms and triage workflow (all exist in repo settings).
-- [ ] **Extend `.gitignore`.**
-      Add `.env`, `.venv/`, `/node_modules/`, `telegram-seen.json`, `audit.txt`, root `_build/`.
+- [x] **Extend `.gitignore`.**
+      Done: added `.env`, `.venv/`, `/node_modules/`, `telegram-seen.json`, `audit.txt` and root-anchored `/_build/` (so `mandys-house/_build/` stays tracked).
 - [ ] **Fix scrape scripts.**
       Chrome-UA spoofing with no `robots.txt` check (`scrape_academy.py:7,21-22`, lrb/ynot); fixed sleeps with no `Retry-After`; `curl -sSL` without `--fail`/retries (`scrape_bio_research.py:41-44`, `scrape_stripscore.py:56-60`); broad `except Exception` exits 0 on failure; import-time side effects (`scrape_stripscore.py:10-11`).
       *Fix: honest bot UA + robots parsing, shared backoff throttle, `curl -fsSL --retry 3`, count failures and exit non-zero, move side effects into `main()`.*
