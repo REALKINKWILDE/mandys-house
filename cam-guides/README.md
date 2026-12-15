@@ -13,18 +13,27 @@ Stripchat only. No reliance on custom profile themes.
 are generated from them by `mandys-house/_build/migrate.py`; edits made there are
 overwritten on the next regeneration, and CI fails if they drift.
 
-Guide sources take optional YAML front matter. Everything else — body and the leading
-H1/subtitle — is used as written:
+Guide sources take required YAML front matter. Every source guide needs:
 
 ```yaml
 ---
-title: "Short display title"          # default: the H1, minus its number
-description: "Meta description"       # default: first real paragraph
-related:                              # optional related-guide slugs
+title: "Short display title"          # optional; defaults to the H1, minus its number
+description: "Meta description"       # required; 110–165 characters
+related:                              # required; non-empty list of existing guide slugs
   - other-guide-slug
-date: 2026-12-10                      # optional last-edited date
+date: 2026-12-10                      # required; YYYY-MM-DD last-edited date
 ---
+# Leading H1
 ```
+
+- The body must start with exactly one H1, after the front matter.
+- Level and order come from the path: `cam-guides/<level>/NN-slug.md` for starter,
+  intermediate and advanced, or `cam-guides/safety/<pathway>/NN-slug.md` for online and
+  in-person. Order numbers must be unique and contiguous from 1 within each level/pathway;
+  safety orders map to stages 1–3.
+- Unknown front-matter keys, missing fields, duplicate slugs/orders, unresolved `related`
+  slugs and files outside these directories are rejected before anything is generated.
+  `npm run content:check` runs this validation in CI.
 
 After editing a source file, run `npm run content` in `mandys-house/` to see the drift,
 then `npm run content:write` to update the generated files.

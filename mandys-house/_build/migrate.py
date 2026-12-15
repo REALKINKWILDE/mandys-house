@@ -577,8 +577,174 @@ def compare_outputs(staged, current):
     return changed, added, removed
 
 
+GUIDE_META_KEYS = {"title", "description", "related", "date"}
+GUIDE_DESC_MIN = 110
+GUIDE_DESC_MAX = 165
+GUIDE_FILENAME = re.compile(r"^(\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$")
+GUIDE_SKIP_FILES = {"README.md", "CONTENT-PLAN.md"}
+
+
+def validate_guides():
+    """Validate guide source placement, inferred level/order and front matter."""
+    errors = []
+    related_guides = []
+    groups = {}
+    seen_slugs = {}
+
+    for dirpath, dirnames, filenames in os.walk(os.path.join(SRC, "cam-guides")):
+        dirnames.sort()
+        for filename in sorted(filenames):
+            if not filename.endswith(".md") or filename in GUIDE_SKIP_FILES:
+                continue
+            path = os.path.join(dirpath, filename)
+            rel = os.path.relpath(path, SRC).replace(os.sep, "/")
+            parts = rel.split("/")
+            if len(parts) == 3 and parts[1] in LEVELS:
+                kind, group = "level", parts[1]
+            elif len(parts) == 4 and parts[1] == "safety" and parts[2] in SAFETY_PATHS:
+                kind, group = "safety", parts[2]
+            else:
+                errors.append(
+                    "%s: orphan guide source (expected cam-guides/<level>/NN-slug.md "
+                    "or cam-guides/safety/<pathway>/NN-slug.md)" % rel
+                )
+                continue
+
+            match = GUIDE_FILENAME.match(filename)
+            if not match:
+                errors.append(
+                    "%s: filename must be NN-slug.md (two-digit order + lowercase slug)"
+                    % rel
+                )
+                continue
+            order = int(match.group(1))
+            slug = match.group(2)
+            if slug in seen_slugs:
+                errors.append(
+                    "%s: duplicate guide slug %r (also %s)"
+                    % (rel, slug, seen_slugs[slug])
+                )
+            else:
+                seen_slugs[slug] = rel
+            if kind == "safety" and order not in SAFETY_STAGES:
+                errors.append(
+                    "%s: safety guide order %d has no stage mapping (expected 1-3)"
+                    % (rel, order)
+                )
+            group_dir = "cam-guides/"
+            group_dir += parts[1] if kind == "level" else "safety/" + parts[2]
+            groups.setdefault(group_dir, []).append((order, rel))
+
+            raw = open(path, encoding="utf-8").read()
+            fmm = re.match(r"^---\n(.*?)\n---\n?(.*)$", raw, re.S)
+            if not fmm:
+                errors.append("%s: missing YAML front matter" % rel)
+                meta, body = {}, raw
+            else:
+                fm_text, body = fmm.group(1), fmm.group(2)
+                meta, _ = parse_source(path)
+                keys = set(re.findall(r"^([A-Za-z_-]+):", fm_text, re.M))
+                unknown = sorted(keys - GUIDE_META_KEYS)
+                if unknown:
+                    errors.append(
+                        "%s: unknown front-matter key(s): %s"
+                        % (rel, ", ".join(unknown))
+                    )
+
+            # Exactly one H1, leading the body after the front matter.
+            h1s = []
+            first_line = None
+            in_fence = False
+            for line in body.splitlines():
+                if line.strip().startswith("```"):
+                    in_fence = not in_fence
+                if first_line is None and line.strip():
+                    first_line = line.strip()
+                if not in_fence and line.startswith("# "):
+                    h1s.append(line.strip())
+            if not h1s:
+                errors.append("%s: missing H1 heading" % rel)
+            elif len(h1s) > 1:
+                errors.append("%s: multiple H1 headings" % rel)
+            if first_line is None or not first_line.startswith("# "):
+                errors.append("%s: H1 must be the first content line" % rel)
+
+            if "title" in meta and (
+                not isinstance(meta["title"], str) or not meta["title"].strip()
+            ):
+                errors.append("%s: title must be a non-empty string" % rel)
+
+            description = meta.get("description")
+            if not isinstance(description, str) or not description.strip():
+                errors.append("%s: missing description" % rel)
+            elif not (GUIDE_DESC_MIN <= len(description) <= GUIDE_DESC_MAX):
+                errors.append(
+                    "%s: description is %d chars (must be %d-%d)"
+                    % (rel, len(description), GUIDE_DESC_MIN, GUIDE_DESC_MAX)
+                )
+
+            date = meta.get("date")
+            if not isinstance(date, str) or not re.match(r"^\d{4}-\d{2}-\d{2}$", date):
+                errors.append("%s: missing or invalid date (use YYYY-MM-DD)" % rel)
+            else:
+                try:
+                    dt.date.fromisoformat(date)
+                except ValueError:
+                    errors.append("%s: invalid date %r" % (rel, date))
+
+            related = meta.get("related")
+            if not isinstance(related, list) or not related:
+                errors.append(
+                    "%s: related must be a non-empty list of guide slugs" % rel
+                )
+            else:
+                seen_related = set()
+                for target in related:
+                    if not isinstance(target, str) or not target.strip():
+                        errors.append(
+                            "%s: related contains an empty or invalid slug" % rel
+                        )
+                        continue
+                    if target in seen_related:
+                        errors.append("%s: duplicate related slug %r" % (rel, target))
+                    seen_related.add(target)
+                    if target == slug:
+                        errors.append("%s: related cannot reference itself" % rel)
+                related_guides.append((rel, slug, related))
+
+    for group_dir, entries in sorted(groups.items()):
+        orders = [order for order, _ in entries]
+        for order in sorted({o for o in orders if orders.count(o) > 1}):
+            paths = [rel for o, rel in entries if o == order]
+            errors.append(
+                "%s: duplicate order %d (%s)"
+                % (group_dir, order, ", ".join(paths))
+            )
+        missing = [n for n in range(1, max(orders) + 1) if n not in orders]
+        if missing:
+            errors.append(
+                "%s: guide order gap; missing %s"
+                % (group_dir, ", ".join(str(n) for n in missing))
+            )
+
+    for rel, slug, related in related_guides:
+        for target in related:
+            if (
+                isinstance(target, str)
+                and target
+                and target != slug
+                and target not in seen_slugs
+            ):
+                errors.append(
+                    "%s: related guide slug %r does not match any guide source"
+                    % (rel, target)
+                )
+
+    return errors
+
+
 def validate_sources():
-    """Check article categories against tracker.json before writing anything."""
+    """Check guide metadata and article categories before writing anything."""
     errors = []
     tracker_path = os.path.join(SRC, "cam-news", "tracker.json")
     try:
@@ -640,6 +806,7 @@ def validate_sources():
             "tracker.json days with no article file: %s"
             % ", ".join(str(d) for d in missing_days[:10])
         )
+    errors.extend(validate_guides())
     return errors
 
 
@@ -737,7 +904,7 @@ def main(argv=None):
             print("  - %s" % error)
         if len(errors) > 40:
             print("  ... and %d more" % (len(errors) - 40))
-        print("category names must match cam-news/tracker.json and _build/categories.py")
+        print("fix the source files above before regenerating")
         return 1
 
     # Build into a temporary directory first: a crash or a bad source edit must
