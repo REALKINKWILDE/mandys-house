@@ -53,18 +53,36 @@ It is short and written in plain English. Safety comes before everything else.
 - **Source platform facts.** Payout amounts, rules, fees, features, and screen
   paths must cite the official Stripchat page and the date you checked it.
 - **No tracking.** The site loads no third-party fonts, scripts, ads, or
-  analytics. Any change that adds a third-party request will fail the build.
+  analytics. Any change that adds a third-party request will fail the build. The page CSP
+  in `mandys-house/_includes/head.html` enforces the same boundary in visitors' browsers;
+  changing allowed origins is a security decision, not a routine edit.
 
 ## Pull requests
+
+`main` is protected: direct pushes are rejected and a pull request is required. Both
+required checks — **Format and lint** and **Build and audit** — must pass on an up-to-date
+branch before merging; admin bypass is disabled and force pushes and deletions are blocked.
+Create a branch, push it, open a PR, and merge once CI is green:
+
+```sh
+git switch -c fix/my-change
+git add .
+git commit -m "Describe the change"
+git push -u origin HEAD
+gh pr create --fill
+```
 
 Run the full check from `mandys-house/` before you push:
 
 ```sh
 npm run check
+npm run content:check
 ```
 
-This runs formatting, JavaScript, CSS, Markdown, and prose linting, then builds
-the site and audits links, ids, Liquid output, and sitemaps. The deploy
-workflow runs the same gate, and it must pass before anything goes live.
+`npm run check` runs formatting, JavaScript, CSS, Markdown, and prose linting, then builds
+the site and audits links, ids, Liquid output, and sitemaps. CI also runs
+`npm audit --audit-level=high` and the content drift check. Only merges to `main` deploy;
+Dependabot alerts and security updates, secret scanning, and push protection are enabled on
+the repository.
 
 The pull request template repeats the checklist. Fill it in.

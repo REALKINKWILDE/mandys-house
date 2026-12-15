@@ -79,7 +79,8 @@ heading-in-front-matter rules are off because the guides are long-form prose; st
 rules (blank lines around headings, lists, tables and fences) are on. `_build/migrate.py`
 normalises that spacing, so regenerated content stays clean.
 
-CI runs formatting, linting (including prose) and the content drift check on every push via the `quality` job in `.github/workflows/pages.yml`.
+CI runs formatting, linting (including prose), `npm audit --audit-level=high`, the content
+drift check and the build/audit gates on every pull request and push via `.github/workflows/pages.yml`.
 `.editorconfig` keeps editors consistent (2-space, LF, final newline).
 
 ---
@@ -91,11 +92,15 @@ This repository is set up for **`REALKINKWILDE/mandys-house`** and serves
 (<https://realkinkwilde.github.io/mandys-house/>) redirects to the custom domain.
 
 1. Create the repository (public — Pages on a private repo needs a paid plan), then push
-   this folder to `main`.
-2. `.github/workflows/pages.yml` **at the repository root** runs three gates: format/lint/content drift →
+   this folder to `main` for the initial import. Ongoing changes go through a branch and a
+   pull request.
+2. `.github/workflows/pages.yml` **at the repository root** runs three gates: format/lint/audit/content drift →
    build + PWA/link/sitemap audit → deploy. Only `main` deploys; pull requests run the checks
-   without publishing. Daily 06:17 UTC runs (retried at 12:17 UTC) publish the next
-   scheduled article.
+   without publishing. `main` is branch-protected: a pull request is required (zero approvals),
+   **Format and lint** and **Build and audit** are strict required checks, admin bypass is
+   disabled, and force pushes and deletions are blocked. Direct pushes to `main` are rejected.
+   The `github-pages` environment only allows `main`. Daily 06:17 UTC runs (retried at 12:17
+   UTC) publish the next scheduled article.
 3. Pages itself is enabled once with `build_type: workflow`, and the workflow keeps reading
    its settings from then on.
 
@@ -131,6 +136,26 @@ log reports the current state on every run.
 | Repo description / topics | GitHub repo settings | Optional, but helps discoverability. |
 
 Nothing else needs editing for a first deploy.
+
+### Security
+
+- **Headers via meta:** every normal page carries `<meta name="referrer" content="no-referrer">`
+  and a Content-Security-Policy meta tag from `_includes/head.html`. The CSP restricts
+  scripts, styles, fonts, images and connections to the site, allows the Web3Forms form
+  endpoint, and blocks objects and frames. GitHub Pages cannot set custom HTTP headers, so
+  `frame-ancestors`, HSTS, COOP and similar header-only controls are not available.
+- **Forms:** the only external submission is the contact form's POST to Web3Forms. Its
+  `access_key` is public by design; the redirect target is fixed to `/thanks/`. Inputs have
+  length limits and the form carries a honeypot.
+- **Supply chain:** GitHub secret scanning and push protection are enabled (zero open
+  alerts); Dependabot alerts and security updates are enabled; CI runs
+  `npm audit --audit-level=high`, and Ruby gems are pinned in `Gemfile.lock`.
+- **Workflows:** Actions are pinned to commit SHAs with job-scoped permissions. The Telegram
+  workflow uses `persist-credentials: false`, scopes the GitHub token to its state-branch
+  steps with `gh auth git-credential`, and redacts bot tokens from logged errors. Triage
+  passes untrusted issue text through env variables only.
+- **Research tooling:** `scrape_common.py` enforces HTTPS-only URLs/redirects with normal
+  certificate verification; `scrape_lrb.py` fails closed on an expired certificate.
 
 ---
 
