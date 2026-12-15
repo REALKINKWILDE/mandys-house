@@ -11,7 +11,7 @@ pricing, understands StripScore.
 | 1 | Persona, Niche & Brand Positioning | A clear, defensible identity |
 | 2 | Offer Architecture & the Upsell Ladder | How money flows across offers |
 | 3 | Advanced Pricing & Revenue Optimisation | Price discovery and testing |
-| 4 | Stream Production Deep Dive | Broadcast craft and reliability |
+| 4 | Stream Production: Sound, Light and Camera | Broadcast craft and reliability |
 | 5 | Chat Mastery & Room Moderation | A room that converts and stays safe |
 | 6 | Content Marketing & the Social Funnel | Top‑of‑funnel traffic that converts |
 | 7 | Analytics & Experimentation | Decisions based on data, not vibes |

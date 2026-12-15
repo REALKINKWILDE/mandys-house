@@ -1,113 +1,123 @@
 ---
-description: "Turn being nice to regulars into a system: clear VIP tiers, cohorts you can measure, and a community that keeps people coming back."
+description: "Build retention into a system: measure cohorts, define VIP treatment, give the community a home, and find out why members leave."
 related:
   - retention-community
   - converting-viewers
   - fanclub-recurring-revenue
-date: 2026-12-10
+date: 2026-12-15
 ---
 # A3. Retention Engineering & Community Systems
 
-*Level 3 · Make loyalty a system, not an accident.*
+*Level 3 · Make loyalty a system you can run, not an accident.*
 
-Acquisition costs you time; retention compounds. This guide turns "be nice to regulars"
-into something repeatable: cohorts you can see, VIP treatment that's defined, community
-that has a home, and churn you can actually diagnose.
+Example: add 10 members a month and lose 5 a month, and the club grows by 5 a month. After
+a year it holds 60 members. Lose 2 a month instead, and the same 10 new members give a
+club of 96 after a year.
 
-## Retention is arithmetic
+That is arithmetic, not a forecast. Retention work changes the same intake into a larger
+club, which is why it pays once you already have viewers.
 
-Take a simple illustration: add ten members a month, lose five, and growth crawls. Halve
-the losses and the same acquisition produces a visibly different curve.
+Track 2 numbers: **returning-viewer rate** and **member churn**. Returning-viewer rate =
+viewers who returned ÷ viewers who visited. Churn rate = members who did not renew ÷
+members due to renew.
 
-That's not a projection — it's the shape of any compounding base. It's why retention work
-outperforms acquisition work once you already have traffic.
+## Cohorts show whether a change worked
 
-Track two numbers: **returning-viewer rate** and **member churn**.
+Group viewers by the week they first engaged. Then watch whether they return.
 
-## Cohorts
+- Cohort A: the people who joined in the week you launched. Count how many are active at
+  week 4.
+- After a change, compare the next cohort with Cohort A. A higher week-4 number means the
+  change helped retention.
+- Count the same way for every cohort, so the numbers compare.
 
-Group viewers by when they first engaged, then watch whether they come back.
+Example: 12 members joined in week 1. 9 were active in weeks 2 to 4. 6 were active in
+weeks 5 to 8.
 
-- Cohort A (the week you launched) returning at week four = X%.
-- Compare the next cohort after a change — did retention actually improve?
+A table with "first week" down the side and "weeks 1 to 8" across the top is enough.
 
-You don't need software. A table with "first week" down the side and "returned in weeks
-1–8" across the top will tell you more than any dashboard you'll abandon.
+## A VIP programme with written rules
 
-## A defined VIP programme
+Write the entry rule before you choose the people. An entry rule can be a token total in
+one month, or 3 months of Fan Club membership.
 
-Pick your top regulars and treat them differently — within the platform rules, and without
-making everyone else feel like furniture.
+- **Recognition:** names, callbacks, a shout-out that mentions something specific.
+- **Access:** early shows, polls, a say in the next show.
+- **Exclusivity:** members-only moments, badges, priority replies at set times.
+- **Appreciation:** specific thanks, and an occasional small surprise.
 
-- **Recognition:** names, callbacks, a shout-out that isn't generic.
-- **Access:** early shows, polls, a say in what you do next.
-- **Exclusivity:** members-only moments, badges, priority replies.
-- **Appreciation:** specific thanks, and the occasional small surprise.
+Keep VIP treatment within the platform rules, and do not post a public ranking of other
+viewers. Whether big spenders are a small or large share of your income is worth
+measuring. Either way, this is the group where a mistake costs most.
 
-Whether heavy spenders are a small or large share of your revenue is something to measure
-for yourself. Either way, they're the group where a mistake costs the most.
+## Give the community a home
 
-## Community systems
+- **Fan Club** as the base (I8), with perks you deliver every month.
+- **Feed and social accounts** for schedule changes and updates.
+- **Recurring segments** at set times, so watching becomes an appointment.
+- **Shared names and traditions:** nicknames, running jokes, a yearly event.
 
-- **Fan Club** as the home base (I8), with perks you deliver consistently.
-- **Feed and socials** for updates and belonging.
-- **Rituals** — recurring segments that turn watching into an appointment.
-- **Shared language** — inside jokes, nicknames, traditions that regulars recognise.
+Read the current Community Guidelines before you post links to accounts outside Stripchat.
+The Guidelines cover promotion and advertising away from the platform, and they change.
+Community makes leaving feel like losing something rather than closing a tab.
 
-Community is what makes leaving feel like losing something, rather than just switching
-tabs.
+## Messages through a membership
 
-## Lifecycle messaging
+- **Onboarding:** welcome the member, list what the tier includes, deliver the first perk
+  quickly.
+- **Mid-membership:** keep delivering, refresh one perk, ask members what they want next.
+- **Renewal:** remind the member once what the next month includes. Once, not five times.
+- **Win-back:** a warm message to a lapsed member or a regular who stopped visiting.
 
-- **Onboarding:** welcome, expectations, first perk delivered quickly.
-- **Mid-life:** keep delivering, refresh perks, ask members what they want.
-- **Renewal:** remind people what they get before it lapses — once, not five times.
-- **Win-back:** warm re-engagement for lapsed members and regulars.
+## When something goes wrong
 
-## Service recovery
-
-Things go wrong: a missed stream, a perk that arrives late, a technical disaster.
+Things go wrong: you miss a stream, a perk arrives late, the connection fails mid-show.
 
 - **Acknowledge quickly and honestly.** Silence is what people remember.
-- **Make it right**, where reasonable.
-- **Over-communicate** rather than disappearing.
+- **Make it right where you can,** with an extra clip or a moved date.
+- **Say when the next one happens,** rather than going quiet.
+- Recovery handled well can leave a member more loyal than a member who never had a
+  problem.
 
-Recovery handled well can leave someone more loyal than if nothing had gone wrong.
+## Find out why members leave
 
-## Churn control
+- Ask the ones who tell you. Watch the ones who do not.
+- Fix inconsistent delivery first. A missed post or a moved schedule explains many exits.
+- Refresh a perk that has gone stale.
+- Message a member who has gone quiet, before the renewal date.
+- Never guilt-trip. Make returning attractive.
 
-- Find out **why** people leave — ask the ones who tell you, and watch the ones who don't.
-- Fix **inconsistent delivery** first; it's the most common cause.
-- Refresh perks that have gone stale.
-- Re-engage before someone fully lapses.
-- Never guilt-trip. Make returning attractive instead.
-
-## Metrics
+## Measure 5 numbers
 
 - Returning-viewer rate.
-- Member churn / lapse rate.
+- Member churn or lapse rate.
 - VIP retention.
-- Win-back rate.
-- Perk engagement (do members actually use what they pay for?).
+- Win-back rate: lapsed members who returned ÷ lapsed members you contacted.
+- Perk use: do members open what they pay for?
+
+Example: 50 members are due to renew in a month, and 6 do not renew. Churn is 6 ÷ 50 =
+12%.
 
 ## Common mistakes
 
 - Chasing new viewers while regulars drift away unnoticed.
 - Inconsistent perks producing silent churn.
-- Treating VIPs as interchangeable with any other spender.
-- No community surface, so there's nothing to belong to.
+- Treating a VIP like any other spender.
+- No community surface, so there is nothing to belong to.
 - Going quiet after missing a commitment.
+- Guessing at churn causes without asking anyone.
 
 ## Checklist
 
-- [ ] Cohort tracking started.
-- [ ] VIP criteria and treatment defined.
-- [ ] Community surface active (Fan Club, Feed, socials).
-- [ ] Lifecycle messages drafted.
+- [ ] Cohort table started.
+- [ ] VIP entry rule and treatment defined.
+- [ ] Community surface active: Fan Club, Feed, social accounts.
+- [ ] Messages drafted for onboarding, renewal and win-back.
 - [ ] A service-recovery approach written down.
-- [ ] Churn causes reviewed monthly.
+- [ ] Churn causes reviewed each month.
 
 ## Sources
 
 - Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 3 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).

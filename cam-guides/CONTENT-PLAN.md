@@ -29,7 +29,7 @@ levels depend on each other.
 1. Persona, Niche & Brand Positioning
 2. Offer Architecture & the Upsell Ladder
 3. Advanced Pricing & Revenue Optimisation
-4. Stream Production Deep Dive
+4. Stream Production: Sound, Light and Camera
 5. Chat Mastery & Room Moderation
 6. Content Marketing & the Social Funnel
 7. Analytics & Experimentation

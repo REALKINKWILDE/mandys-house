@@ -2,107 +2,110 @@
 title: "Business Model & Long-Term Strategy"
 level: advanced
 order: 1
-subtitle: "Decide what business you're in, then steer it with numbers."
-description: "Run your channel as a business: choose an audience, choose a revenue mix on purpose, and track a small set of numbers you can actually act on."
-reading_time: 3
+subtitle: "Decide what business you are in, then steer it with numbers."
+description: "Run your channel as a business: choose an audience, choose a revenue mix on purpose, and track a small set of numbers you can act on."
+reading_time: 4
 related:
   - financial-management
   - offer-architecture
   - longevity-sustainability
-date: 2026-12-10
+date: 2026-12-15
 ---
-At this level you're not optimising one stream. You're running a channel with a strategy:
-a defined audience, a revenue mix you chose rather than fell into, and a small number of
-numbers that tell you whether it's working.
+A channel that earns from 5 sources by accident is harder to run than one that earns from
+2 on purpose. At this level you are running a channel rather than a single stream.
 
-This guide is about writing that down.
+Write the plan on one page: who you serve, how money arrives, what the work costs, and
+what is holding you back.
 
 ## The one-page model
 
-Cover these six things, on one page:
+Six lines cover the model:
 
-- **Value proposition** — what you offer, and to whom (your positioning from I1).
-- **Audience** — the regular you're building for. "Everyone" is not an audience.
-- **Revenue mix** — how money actually arrives, in proportions.
-- **Cost structure** — fixed (internet, tools, software) and variable (props, marketing,
-  help).
+- **Value proposition:** what you offer and to whom (I1).
+- **Audience:** the regular viewer you build for. "Everyone" is not an audience.
+- **Revenue mix:** how money arrives, with proportions.
+- **Cost structure:** fixed costs such as internet, tools and software; variable costs
+  such as props, marketing and help.
+- **Moat:** why a viewer chooses you and stays. Persona, community, format and consistency
+  build one.
+- **Constraint:** the single thing limiting growth now.
 
-- **Moat** — why someone chooses you and stays: persona, community, format, consistency.
-- **Constraint** — the one thing currently limiting growth.
+Example: "I stream 3 evenings a week for viewers who want conversation and slower shows.
+60% of income comes from private shows. My limit is that a viewer who arrives while I am
+offline finds nothing to do."
 
-If you can't name the constraint, you don't have a strategy yet — you have a schedule.
+If you cannot name the constraint, you have a schedule rather than a strategy.
 
-## Revenue mix
+## Choose the revenue mix
 
-Stripchat's "ways to earn" page lists the available routes. The point isn't to use all of
-them; it's to choose a mix and know why.
+Stripchat's ways to earn page lists every route. You do not need all of them. Pick 2 or 3
+and write down why each one is in the mix.
 
-| Stream | Role | Reality check |
+| Route | Role | What it asks of you |
 |---|---|---|
-| Tips and menu | Active, daily | Volume and habit |
-| Private, group, ticket | Active, high value | Ratings and pacing |
-| Fan Club | Recurring | Needs consistent perks |
-| Albums and content | Semi-passive | Earns while you're offline |
-| Referral | Occasional | Low effort, low control |
+| Tips and Tip Menu | Daily | Volume and habit. Accepted Tip Menu requests must be performed |
+| Private, group and ticket shows | High value per session | Pacing, ratings, time |
+| Fan Club | Recurring | Perks you deliver every month |
+| Albums and recorded content | Semi-passive | Production time. Earns while you are offline |
+| Referral | Occasional | Low effort, little control over the result |
 | Contests | Opportunistic | A bonus, not a plan |
 
-Set **target proportions** — for example 40% tips, 30% private, 30% recurring — and review
-them quarterly. Treat the proportions as a design decision, not a forecast.
+Set target proportions, for example 40% tips, 30% private shows and 30% recurring income.
+Review the proportions each quarter. Treat them as a design decision, not a forecast.
 
-## The twelve-month arc
+Example: a quarterly target of 30% recurring income against 400,000 tokens means recurring
+income must reach 400,000 × 0.30 = 120,000 tokens.
 
-Four phases, roughly a quarter each:
+## Plan the year in 4 phases
 
-1. **Stabilise.** A schedule you can keep, a complete profile, an offer ladder that
-   converts, a predictable baseline. The goal is reliability, not growth.
+Run the year as 4 quarters, roughly. You can shorten or repeat a phase. Know which phase
+you are in, because the right decision differs in each.
 
-2. **Grow.** Content engine, discovery, audience. The goal is reach.
-3. **Scale.** Raise prices where the data supports it, add formats, add leverage —
-   content that keeps selling, or help.
+- **Stabilise:** a schedule you can keep, a complete profile, an offer ladder that
+  converts, a predictable baseline. Aim for reliability, not growth.
+- **Grow:** content, discovery, audience reach.
+- **Scale:** raise a price where your numbers support the rise. Add formats. Add leverage,
+  such as content that keeps selling or a person who helps (A5, A6).
+- **Optimise:** margins, retention, systems. Plan next year with real numbers.
 
-4. **Optimise.** Margins, retention, systems. Plan the next year with real numbers.
+## Steer by 6 numbers
 
-You can compress or repeat these phases. What matters is knowing which one you're in,
-because the right decision differs in each.
+- **Revenue per hour.** This is the operating number. Stripchat's description of StripScore
+  says revenue accounts for roughly 50 to 80% of the score. That is the platform's own
+  description, not a promise of placement.
+- **Recurring revenue:** members × tier price in tokens.
+- **Churn:** members who did not renew ÷ members due to renew.
+- **Average transaction value:** tokens ÷ number of paying viewers.
+- **Returning-viewer rate:** viewers who returned ÷ viewers who visited.
+- **Effective hourly profit:** net profit ÷ all hours worked (I10).
 
-## KPIs to steer by
+Review inputs each week: hours, revenue per hour, conversions. Review the trajectory each
+month: profit, retention, churn.
 
-- **Revenue per hour** — the operating metric. Stripchat's published description of
-  StripScore gives revenue the largest share, which is why it tracks the platform's own
-  emphasis.
+## Fix the bottleneck, not your favourite task
 
-- **Recurring revenue** (members × price) — the stability metric.
-- **Churn** — the compounding metric.
-- **Average transaction value** — the yield metric.
-- **Returning-viewer rate** — the loyalty metric.
+Ask each month: which single limit is holding growth back?
 
-Review inputs weekly, trajectory monthly.
+- **Few viewers** → discovery and content (I6).
+- **Viewers but few spenders** → offers, Tip Menu and pricing (I2, I3).
+- **Spenders who do not return** → retention (A3).
+- **Good numbers, no energy left** → help and leverage (A5, A6, A8).
 
-## Decide by bottleneck
+The task you enjoy most is usually the part that already works.
 
-Ask, every month: *what single constraint is limiting growth?*
+## Risks you can plan for
 
-- Not enough traffic → discovery and content (I6).
-- Traffic but low conversion → offers, menu, pricing (I2–I3).
-- Conversion but heavy churn → retention (A3).
-- Everything works but you're exhausted → leverage and help (A5–A6, A8).
+- **Platform dependency.** Stripchat sets the rules, the features and the ranking. Keep
+  your brand, your skills and your viewer relationships portable, and follow the rules.
+- **Reputation.** Your persona is the asset. How you treat collaborators and viewers stays
+  with you.
+- **Cash.** Several months of essential costs in reserve (I10).
+- **Compliance.** Structure, tax and records. Read the legal and tax guide (A7) before you
+  need it.
 
-Fix the constraint. Not the thing you enjoy most, which is usually the thing that's
-already fine.
+You cannot remove these risks. You can meet them with a plan rather than a surprise.
 
-## Risk you can actually manage
-
-- **Platform dependency.** You don't control the rules, the features, or the ranking.
-  Keep your brand, skills, and audience relationships portable, and follow the rules
-  strictly.
-
-- **Reputation.** Your persona is the asset. Treat collaborators and viewers accordingly.
-- **Cash.** Several months of expenses in reserve (I10).
-- **Compliance.** Structure, tax, records — read A7 before you need it.
-
-You can't remove these risks. You can avoid being surprised by them.
-
-## The template
+## Write your plan
 
 > Mission: \_\_\_\_. Audience: \_\_\_\_. Revenue mix targets: \_\_\_\_. Twelve-month goal:
 > \_\_\_\_. This quarter's priority: \_\_\_\_. Weekly KPIs: \_\_\_\_. Biggest risk:
@@ -111,17 +114,17 @@ You can't remove these risks. You can avoid being surprised by them.
 ## Common mistakes
 
 - No written plan, so every week starts from zero.
-- Adding revenue streams before the core one works.
+- Adding revenue sources before the first one works.
 - Tracking revenue without profit.
-- Depending on a single stream for everything.
-- Scaling hours instead of leverage.
+- Depending on one route for all of your income.
+- Adding hours instead of leverage.
 
 ## Checklist
 
 - [ ] One-page model written.
 - [ ] Revenue mix targets set.
 - [ ] Four quarterly phases sketched.
-- [ ] Weekly and monthly review scheduled.
+- [ ] Weekly and monthly reviews scheduled.
 - [ ] Current bottleneck named.
 - [ ] Risk and buffer plan in place.
 

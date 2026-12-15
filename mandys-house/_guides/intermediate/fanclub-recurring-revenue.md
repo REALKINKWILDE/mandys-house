@@ -2,136 +2,150 @@
 title: "Fan Club & Recurring Revenue"
 level: intermediate
 order: 8
-subtitle: "Trade one-off tips for income that doesn't restart from zero."
-description: "Tips spike and crash. A Fan Club — Stripchat's subscription feature — gives you a baseline: a core of members who pay whether or not they catch you live."
-reading_time: 4
+subtitle: "Build subscription income that does not restart from zero."
+description: "Design Fan Club tiers you can deliver every month, welcome new members in the first week, and track churn so recurring income holds."
+reading_time: 5
 related:
   - tokens-pricing-tip-menu
   - retention-community
   - lifecycle-conversion
-date: 2026-12-10
+date: 2026-12-15
 ---
-Tips spike and crash. A **Fan Club** — Stripchat's subscription feature — gives you a
-baseline: a core of members who pay whether or not they catch you live. This guide designs
-one you can actually run, and keeps it from leaking.
+A viewer who joins your Fan Club in January pays again in February, even if you take a week
+off. A tip ends with the stream.
 
-## Why recurring revenue is different
+This guide covers the 3 tiers, what to promise in each one, and how to keep members
+renewing.
 
-- **Predictability.** You can plan around a baseline instead of hoping for a good night.
-- **Compounding.** Members accumulate; churn is the only leak.
-- **Relationship.** Membership turns a viewer into someone with a reason to return.
-- **Stability.** Steadier revenue per hour is the kind of thing Stripchat's published
-  scoring description rewards, though nobody outside the platform can tell you by how
-  much.
+## How the Fan Club works
 
-## Designing the tiers
+The Fan Club has 3 tiers: **Soldier**, **Lord** and **Prince**. You choose the perks in each
+tier, and you set the price (Stripchat Help Centre, checked 8 December 2026).
 
-Stripchat's Fan Club has three tiers: **Soldier**, **Lord**, and **Prince**. You choose the
-perks for each one, and you set the price. Prices come from a list of suggested values, or
-you can enter your own. Check the current Help Centre for what your account offers before
-you plan around a number.
+You can pick a price from the suggested values or enter your own. You can change a price
+at any time.
 
-Fans pay monthly, or upfront for three, six, or twelve months. You receive tokens based on
-the price you set for that tier.
+A member pays monthly, or upfront for 3, 6 or 12 months. For each payment, you receive
+tokens based on the tier price you set.
 
-The platform gives every member a badge for their tier, plus private messaging. It also
-lets you switch on discounts for your Tip Menu and Private Shows, and access to exclusive
-Fan Club photos and videos. Those are optional, and the rest of the value is whatever you
-deliver.
+Stripchat gives every member a badge in your room and private messaging with you. You can
+switch on discounts for your Tip Menu and Private Shows. You can share exclusive Fan Club
+photos and videos.
 
-Structure the tiers so the **middle** is the obvious best value:
+Those extras are optional. Check your Fan Club settings for the current options before you
+plan prices.
 
-| Tier | Purpose | Example perks |
+## Build tiers you can deliver
+
+Make the middle tier the best value. A member choosing between the middle tier and the
+cheapest tier should see a clear reason to pay more.
+
+| Tier | Role | Example perks |
 |---|---|---|
-| Soldier | Low barrier | Occasional posts, members' chat |
-| Lord | Best value | Everything above, plus exclusive photos and clips |
-| Prince | Superfan | Everything above, plus 1:1 perks, customs, early access |
+| Soldier | Low entry price | Occasional posts, members' chat |
+| Lord | Best value | Everything in Soldier, plus exclusive photos and short clips |
+| Prince | Top support | Everything in Lord, plus early access and a monthly custom |
 
-What that can look like priced, per month:
+These are example prices, per month:
 
-| Tier | Per month | You receive |
+| Tier | Tokens per month | Value at USD 0.05 per token |
 | --- | ---: | ---: |
-| Soldier | 200 tk | $10 |
-| Lord | 500 tk | $25 |
-| Prince | 900 tk | $45 |
+| Soldier | 200 | USD 10 |
+| Lord | 500 | USD 25 |
+| Prince | 900 | USD 45 |
 
-Keep the top tier under the price of one private show. A member who has to choose between
-renewing and booking you will usually book you, and you lose the recurring income.
+Stripchat states that 1 token is worth USD 0.05 for a model. The value column multiplies
+the token price by USD 0.05. It is a platform calculation, not an income forecast.
 
-The governing rule: **only promise perks you can deliver every single month.** A modest
-club that renews beats an ambitious one that disappoints in week three.
+We recommend keeping the top tier below the price of one private show. A member who must
+choose between renewing and booking a private show may book the private show, and the
+monthly payment stops.
 
-## Perks that work
+List only perks you can deliver every month, with time off included. A small club that
+renews is worth more than a large club that disappoints in week 3.
 
-- **Attention:** priority replies, shout-outs, members-only moments.
-- **Content:** exclusive photos or clips, behind-the-scenes.
-- **Early access:** see shows or drops before anyone else.
-- **Influence:** polls, votes on outfits or show themes.
-- **Belonging:** a badge or identity that marks them out.
-- **Value:** a standing discount on privates or albums.
+## Perks that do not add hours
 
-Perks that depend on you being endlessly available are not perks. They're a future
-resentment.
+- **Attention at set times:** replies in one or two windows a week, a shout-out on stream,
+  a members-only segment.
+- **Content:** exclusive photos or clips, behind-the-scenes posts, one monthly album.
+- **Early access:** a show or a clip before other viewers see it.
+- **A say:** polls on outfits, show themes or the next goal.
+- **Identity:** the tier badge, a nickname, a place in the members' chat.
+- **A standing discount:** on private shows or albums.
 
-## Onboarding
+A perk that needs you available at any hour is not a perk. It is a promise you will break.
 
-The first week decides whether they renew.
+## Welcome a new member in week 1
+
+We recommend treating the first 2 weeks as the test of a new membership. Run the same 4
+steps for every new member.
 
 {:.steps}
 
-1. **Welcome members by name**, ideally on stream.
-2. **Tell them exactly what they get**, and when.
-3. **Deliver the first perk quickly**, so membership feels real rather than theoretical.
-4. **Set expectations**: how often content drops, and how to reach you within platform
-   rules.
+1. **Welcome the member by name**, on stream if you are live.
+2. **List what the tier includes** and when each item arrives.
+3. **Deliver the first perk within 2 days**, so the membership has something behind it.
+4. **State the schedule**, such as how often you post and when you read Fan Club
+   messages.
 
-## Reducing churn
+Save the wording, so every new member gets the same clear answer.
 
-- **Deliver consistently.** Inconsistency is the single biggest cause of cancellation.
-- **Communicate.** Announce drops and changes before people wonder.
-- **Recognise lapses** warmly when they return — no guilt, no lecture.
-- **Refresh perks** periodically so the tier doesn't feel stale.
-- **Make renewal a decision**, not an accident of forgetting to cancel.
+## Keep members past the first renewal
 
-## Promoting it
+Count your members on the first day of each month. Compare the number with the month
+before, so a slow decline shows up early.
 
-- **In the room**, at natural moments — after a good private, after a milestone — not on a
-  loop.
+- **Deliver on schedule.** A missed post gives a member a reason to cancel.
+- **Announce changes first.** Say when a content drop moves or a perk changes.
+- **Welcome lapsed members back** with no guilt and no lecture.
+- **Refresh 1 perk per quarter**, so long-term members see something new.
+- **Remind members once before a subscription ends.** Say what the next month includes.
 
-- **In your bio and Topic.**
-- **On socials and your link-in-bio.**
-- **As an upsell** with a concrete reason: "if you liked that, members get the full set."
+## Mention it at the right moment
 
-## Pricing for retention
+Tell viewers about the Fan Club when they show interest. The moment after a private show,
+after a goal fills, or when a viewer asks how to see more works well.
 
-- A slightly lower price with high retention usually beats a high price with heavy churn.
-- Use the middle tier as the obvious value.
-- Change one price at a time, and give it a couple of months before judging. The platform
-  lets you edit a price whenever you like — the limit is your members' patience, not the
-  settings page.
+- In your bio and Topic, in one sentence.
+- On your social accounts and your link-in-bio.
+- As an offer with a reason: "if you liked that clip, members get the full set".
 
-## Metrics
+## Price for renewal
+
+We recommend testing a lower price before you push a price up.
+
+Change one price at a time. Wait 2 full renewal cycles before you judge the result, because
+your members need time to notice a change.
+
+## Measure 4 numbers
 
 - **New members per week.**
-- **Churn or lapse rate.**
-- **Approximate recurring revenue** (members × price).
-- **Whether members actually use their perks** — engagement predicts renewal.
+- **Lapsed members per month.** Churn rate = members who did not renew ÷ members due to
+  renew.
+- **Approximate recurring income:** members × tier price in tokens.
+- **Perk use:** do members open the posts and use the discounts?
+
+Example: 40 members on the 500-token tier gives 40 × 500 = 20,000 tokens a month. At
+Stripchat's stated value of USD 0.05 per token, that is 20,000 × USD 0.05 = USD 1,000 of
+token value. Use your own numbers and treat the result as a plan.
 
 ## Common mistakes
 
-- Perks you can't sustain, leading to a wave of cancellations.
-- No onboarding, so members feel like a transaction.
-- Never mentioning the club after launch.
-- Pricing above the value you deliver.
-- Never refreshing anything.
+- Promising perks you cannot deliver every month.
+- No welcome message, so a new member hears nothing for a week.
+- Launching the Fan Club, then never mentioning it again.
+- A price above the value the tier delivers.
+- Never changing a perk, so long-term members see nothing new.
+- Chasing new members while the ones about to renew go unnoticed.
 
 ## Checklist
 
-- [ ] Tiers designed; the middle is the best value.
-- [ ] Every perk is deliverable monthly.
-- [ ] Onboarding flow written.
-- [ ] Promotion plan for room, bio, and socials.
-- [ ] Churn tracked monthly.
+- [ ] Tiers designed; the middle tier is the best value.
+- [ ] Every perk is deliverable every month, including time off.
+- [ ] Welcome message written and saved.
+- [ ] Promotion plan for room, bio and social accounts.
+- [ ] Churn counted each month.
 - [ ] One perk refresh scheduled.
 
 ## Sources

@@ -1,101 +1,118 @@
 ---
+description: "Define your unit economics, track cohorts, and run one-variable tests with a written log so you can repeat a gain instead of hoping for one."
 related:
   - analytics-experimentation
   - studio-agency-operations
   - brand-content-scale
   - business-model-strategy
-date: 2026-12-10
+date: 2026-12-15
 ---
 # A4. Data & Experimentation at Scale
 
-*Level 3 · Run disciplined experiments so growth is repeatable, not lucky.*
+*Level 3 · Run disciplined tests so growth repeats instead of relying on luck.*
 
-At a certain size, intuition stops being enough. You need a measurement system and enough
-discipline to tell a real win from a good week. Both are cheap to build.
+One strong night is not evidence. A change that repeats across 3 similar nights is.
 
-## Know your unit economics cold
+At scale, intuition stops being enough. You need a measurement system and the discipline to
+separate a real gain from a good week. Both cost less than a new camera.
 
-- **Revenue per hour** — the operating metric, and the figure Stripchat's own scoring
-  description centres on.
+## Know your unit economics
 
-- **Average transaction value** — yield per buyer.
-- **Conversion rates** by stage (I7, A2).
+Revenue per hour = tokens × USD 0.05 ÷ hours live. Stripchat states that 1 token is worth
+USD 0.05 for a model. The result is a gross platform figure, not take-home income.
+
+Example: 6,000 tokens over a 4-hour stream gives 6,000 × USD 0.05 = USD 300, or USD 75 an
+hour.
+
+Track these beside it:
+
+- **Average transaction value:** tokens ÷ paying viewers.
+- **Conversion rates by stage** (I7, A2).
 - **Retention and churn** (A3).
-- **Effective hourly profit** — net profit ÷ all hours, including prep and admin.
+- **Effective hourly profit:** net profit ÷ all hours, including preparation and admin
+  (I10).
 
-If a proposed change can't plausibly move one of these, it's a hobby, not an experiment.
+If a proposed change cannot plausibly move one of these numbers, it is not an experiment.
 
 ## Cohorts, not snapshots
 
-A snapshot tells you what happened last night. A cohort tells you whether the people who
-arrived in March are still here in June.
+A snapshot tells you what happened on Tuesday. A cohort tells you whether the viewers who
+arrived in March are still present in June.
 
-- Group by first-engagement week.
-- Track returning rate over the following weeks.
-- A flattening curve is a loyal core; a steep drop is a retention problem.
+- Group viewers by first-engagement week.
+- Track the returning rate over the following weeks.
+- A flat curve is a loyal core. A steep drop points at a retention problem.
 
-Compare cohorts before and after a change to see its effect on retention, not just on one
-good stream.
+Compare the cohort before a change with the cohort after it. One good stream says little
+about retention.
 
-## Experiment design
+## Run one test at a time
+
+Write the test before you change anything. A test designed after the result is a story
+about the result.
 
 {:.steps}
-1. **Write a hypothesis** that is specific and falsifiable: "raising the wheel to 40 tokens keeps usage roughly flat and lifts revenue per hour."
-2. **Change one variable.** Only that.
-3. **Hold the conditions comparable** — same days, similar hours, similar promotion.
-4. **Run it long enough** for a pattern, not just one session.
-5. **Choose the metric** before you start, not after you see the result.
-6. **Decide** whether to keep, revert, or iterate.
 
-**Small samples lie.** A single big night looks like a breakthrough. So does a single dead
-one look like failure.
+1. **Write a falsifiable hypothesis.** Example: "raising the wheel price to 40 tokens keeps
+   wheel use steady and lifts revenue per hour".
+2. **Choose the metric** before you start, such as revenue per hour or wheel use per hour.
+3. **Change one variable.** Leave every other setting as it is.
+4. **Hold the conditions comparable:** same days of the week, similar hours, similar
+   promotion.
+5. **Repeat the test** across several similar streams, not one.
+6. **Decide** to keep the change, revert it or repeat the test.
 
-## Keep a log
+Small samples lie. One big night looks like a breakthrough, and one dead night looks like
+failure. Both happen without any change at all.
+
+## Keep an experiment log
 
 | Date | Hypothesis | Change | Metric | Result | Keep? |
 |---|---|---|---|---|---|
 
-The log stops you re-testing the same idea every three months, and it's the closest thing
-to institutional memory a solo business gets.
+The log stops you testing the same idea again every 3 months. For a solo business, it is
+the closest thing to a memory.
 
-## Dashboards that survive
+## One dashboard you will still update
 
 - One spreadsheet, one row per stream.
 - A monthly summary tab: revenue, fees, profit, retention, churn.
 - Optionally, one chart of revenue per hour over time.
 
-You don't need BI software. You need something you'll still update in week forty.
+You do not need business-intelligence software. You need a file you will still open in
+week 40.
 
-## Attribution is the hard part
+## Other things change at the same time
 
-In real life, several things change at once: season, holidays, platform updates, a new
+In practice, several things change at once: season, holidays, platform updates, a
 collaborator, your own energy.
 
-When results move, ask **"what else changed?"** before crediting the last tweak. Often the
-honest answer is "I don't know yet", and the right response is to run it again.
+When the numbers move, ask what else changed before you credit your last change.
+Sometimes the honest answer is that the cause is not known yet. Run the test again.
 
-## Review cadence
+## Review rhythm
 
-- **Weekly:** inputs — hours, revenue per hour, conversions — plus one change.
-- **Monthly:** trajectory — profit, retention, churn — plus one strategic adjustment.
-- **Quarterly:** check the business model (A1) and run the larger experiments.
+- **Weekly:** inputs (hours, revenue per hour, conversions) plus one change.
+- **Monthly:** trajectory (profit, retention, churn) plus one strategic adjustment.
+- **Quarterly:** review the business model (A1) and run the larger tests.
 
 ## Common mistakes
 
 - Testing several variables at once.
 - Declaring a winner on a tiny sample.
-- Tracking vanity metrics instead of revenue and retention.
-- No log, so the same lesson is relearned annually.
-- Ignoring seasonality and other confounders.
+- Tracking follower counts instead of revenue and retention.
+- No log, so the same lesson is learned again every year.
+- Ignoring season, holidays and other causes outside your control.
+- A dashboard with 20 columns that you stop updating in month 2.
 
 ## Checklist
 
 - [ ] Unit economics defined.
 - [ ] Cohort tracking in place.
-- [ ] Experiment template ready.
+- [ ] Hypothesis template ready.
 - [ ] Experiment log started.
 - [ ] One dashboard, maintained.
-- [ ] Weekly, monthly, and quarterly reviews scheduled.
+- [ ] Weekly, monthly and quarterly reviews scheduled.
 
 ## Sources
 

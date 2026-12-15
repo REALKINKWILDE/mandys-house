@@ -2,141 +2,112 @@
 title: "Advanced Pricing & Revenue Optimisation"
 level: intermediate
 order: 3
-subtitle: "Price for profit, then let the data adjust it."
-description: "Stripchat's StripScore article puts revenue in the 50–80% band of its own scoring description, so pricing is the most consequential decision you make repeatedly."
+subtitle: "Set prices from the numbers, then let testing adjust them."
+description: "Convert tokens to cash, edit your Tip Menu into price bands, price private shows and Fan Club tiers, and test one pricing change at a time."
 reading_time: 4
 related:
   - tokens-pricing-tip-menu
   - offer-architecture
   - financial-management
   - analytics-experimentation
-date: 2026-12-10
+date: 2026-12-15
 ---
-Stripchat's StripScore article puts revenue in the 50–80% band of its own scoring
-description, so pricing is the most consequential decision you make repeatedly. This guide
-moves past "pick a number" into price discovery, structure, and testing.
+Stripchat's StripScore article says revenue roughly accounts for 50 to 80% of the score. Pricing is the decision you repeat most often, so it deserves more than one guess. This guide covers price discovery, menu structure, Goal economics and testing 1 change at a time.
 
 ## Start from unit economics
 
-**One token is $0.05 to you.** Convert everything before you judge it:
+Convert tokens to dollars before you judge a price. Stripchat states that 1 token is USD 0.05 for the model.
 
-- A 20-token item is about $1.00.
-- A 100-token upgrade is about $5.00.
-- A 1,000-token goal is about $50.00.
+- 20 tokens is USD 1.00.
+- 100 tokens is USD 5.00.
+- 1,000 tokens is USD 50.00.
 
-That's gross, before tax. It's still the right number to reason with — pricing by the
-token figure rather than the cash figure is how people accidentally undercharge for an
-hour of work.
+Those figures are gross, before tax. They are still the right numbers for a decision. Pricing by the token figure instead of the cash figure is how people undercharge for an hour of work.
 
-## Price discovery
+## Find your price by testing
 
-You can't calculate an optimal price in advance. You find it:
+No formula gives the right price in advance. You find it by moving and watching.
 
-1. **Start modest, not cheap.** Underpricing is the most common first-month error, and
-   it's harder to fix than starting slightly high.
+- Start modest, not cheap. Underpricing is the most common first-month error, and it is harder to fix than starting slightly high.
+- Raise a price by 10 to 20% at a time. Watch both the number of purchases and revenue per hour.
+- Stop when the number of purchases falls faster than the price rises. At that point the price costs you more than it earns.
+- Test again as the audience grows. A price that worked at 200 followers can be wrong at 2,000.
 
-2. **Raise gradually** — 10–20% at a time is a reasonable step — and watch both
-   transaction volume and revenue per hour.
+## Structure the menu in bands
 
-3. **Stop when volume falls faster than price rises.** That's the point where the price
-   is doing more harm than good.
+- Tier the menu: 2 or 3 impulse items, several mid items, 1 or 2 anchors.
+- Add one genuinely premium option. The anchor makes the middle look reasonable without misleading anyone.
+- Make the middle tier the obvious value.
+- Bundle: 3 of one item, or a private show plus an album.
+- Use Goals to give spending a purpose, not only a price.
 
-4. **Revisit as your audience grows.** Demand changes; a price that was right at 200
-   followers may be wrong at 2,000.
-
-## Structure beats single prices
-
-- **Tier the menu:** two or three impulse items, several mid items, one or two anchors.
-- **Anchor with a genuinely premium option.** It makes the middle look reasonable without
-  anyone being misled.
-
-- **Make the middle the obvious value.** If the top tier is barely better than the middle,
-  the middle is what sells.
-
-- **Bundle** to raise average transaction value: three of something, or a private plus an
-  album.
-
-- **Use Goals** to give spending a purpose instead of a price.
-
-### What those tiers look like in tokens
+### The bands in tokens
 
 | Band | Examples | Tokens |
-| --- | --- | ---: |
-| Impulse | hello, wink, pick the music | 5–25 |
-| Mid | a request, a dance, toy control | 30–100 |
-| Anchor | extended request, a custom set | 120–300 |
-| Premium | a long private, a bundle | 400–1,000 |
+|---|---:|---:|
+| Impulse | hello, wink, pick the music | 5 to 25 |
+| Mid | a request, a dance, toy control | 30 to 100 |
+| Anchor | an extended request, a custom set | 120 to 300 |
+| Premium | a long private show, a bundle | 400 to 1,000 |
 
-The numbers matter less than the gaps. Each band should be roughly double the one below,
-so the step up feels like a decision rather than a mistake. If your menu has nothing between
-100 and 1,000 tokens, that is where you are losing money.
+These figures are examples. The gaps matter more than the numbers. Each band should be about double the one below it, so a step up reads as a decision. If nothing sits between 100 and 1,000 tokens, that gap is where you lose money.
 
-Three complete menus priced this way are in
-[tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}).
+[Tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) contains 3 complete menus priced this way.
 
-## Goals and their economics
+## Set Goals that convert
 
-- Set a goal whose **reward justifies the amount** — a show, a reveal, a milestone.
-- **Epic Goals** keep accumulating and can be funded while you're offline.
-- Too high and it feels unreachable; too low and it's not worth the effort of tipping.
-- **Rotate them.** A goal that's been sitting at 90% for three weeks stops converting.
+- Choose a reward that justifies the amount: a show, a reveal, a milestone.
+- Stripchat's Goal article says the promised show must start when the goal amount is reached. Promise only a reward you can deliver at any hour the Goal could close.
+- Epic Goals stay visible on your profile, including while you are offline, and only tokens sent from the Epic Goal section count toward them.
+- A target too high feels unreachable. A target too low gives viewers no reason to tip.
+- Rotate a Goal that has sat at 90% for 3 weeks. Viewers stop tipping into a Goal that never closes.
 
-## Private, group, and ticket pricing
+## Price private, group and ticket shows
 
-- **Private:** a per-minute rate clearly above menu items. State what's included before
-  the timer starts.
+- Private show: a per-minute rate clearly above menu items. State what is included before the timer starts.
+- Group show: per minute, for several viewers. Your attention is the limit, so price for the pacing you can keep.
+- Ticket show: one entry price for a planned show with a stated format.
 
-- **Group:** per-minute for several viewers — your energy is the constraint, so price for
-  the pacing you can sustain.
+A short private show delivered well protects your rating better than a cheap, rushed one. Stripchat lists private show rating as a StripScore factor, and viewers can see the rating.
 
-- **Ticket:** a fixed entry price for a planned show with a clear format.
+## Set Fan Club tiers
 
-A short, good private at a fair price protects your rating better than a cheap, rushed
-one. Ratings are a listed StripScore factor and a visible trust signal.
+- Stripchat's Fan Club article describes 3 tiers: Soldier, Lord and Prince. Design the middle tier as the best value.
+- Choose the benefit of each tier yourself: Stripchat says the benefits are up to you. Useful benefits include attention in the room, a monthly set, early access, or a discount on your Tip Menu or private shows.
+- Stripchat lists a member badge in chat and private messaging with you as part of Fan Club membership. Check the current article before you promise anything else.
+- Subscriptions can run monthly, or run for 3, 6 or 12 months upfront.
+- Price for renewal. A lower price that renews beats a higher price that churns.
 
-## Fan Club tier pricing
+## Measure the right numbers
 
-- Three tiers — Soldier, Lord, and Prince — with the **middle** designed as the best value.
-- Define **concrete perks** per tier — attention, content, early access — that you can
-  deliver every month. The platform already adds a badge and private messaging.
+Track these weekly.
 
-- Price for **retention**: a slightly lower price that renews beats a high price that
-  churns.
+- Revenue per hour: the headline figure, and the one Stripchat's score description centres on.
+- Average payment: total USD divided by the number of payments.
+- Conversion: viewer to first tipper, tipper to private show, viewer to Fan Club member.
+- Which Tip Menu items bring in most of the revenue. Usually a small subset.
 
-## Measure the right things
+## Change 1 variable at a time
 
-Track weekly:
-
-- **Revenue per hour** — the headline, and the figure Stripchat's own description centres
-  on.
-
-- **Average transaction value.**
-- **Conversion:** viewer → first tipper, tipper → private, viewer → member.
-- **Which menu items carry the revenue** — usually a small subset.
-
-## Test one variable at a time
-
-Change a single price, bundle, or goal, run it for comparable sessions, then compare. If
-you change five things and revenue moves, you've learned nothing except that something
-happened.
+Change 1 price, bundle or Goal. Run it across streams with similar length, day and promotion. Then compare revenue per hour. If you changed 5 things and the number moved, you learned that something happened, not what caused it.
 
 ## Common mistakes
 
-- Pricing by token number instead of cash.
-- Never raising prices after the first month.
-- Thirty menu options causing decision fatigue.
+- Pricing by the token number instead of the cash value.
+- Never raising a price after the first month.
+- 30 menu options that cause decision fatigue.
 - Goals with rewards nobody wants.
-- Cheap privates that damage the rating you'll rely on later.
-- Changing everything at once and blaming the wrong thing.
+- Cheap private shows that lower the rating you will rely on later.
+- Changing everything at once, then blaming the wrong thing.
 
 ## Checklist
 
-- [ ] Prices converted to real money before deciding.
-- [ ] Menu tiered, with a genuine anchor.
+- [ ] Prices converted to cash before deciding.
+- [ ] Menu tiered, with one real anchor.
 - [ ] Middle tier designed as the best value.
 - [ ] One bundle live.
-- [ ] Goals tied to real rewards, and rotated.
-- [ ] Private rate set and described.
+- [ ] Goals tied to rewards I can deliver, and rotated.
+- [ ] Private show rate set and described.
 - [ ] One pricing test running.
 
 ## Sources

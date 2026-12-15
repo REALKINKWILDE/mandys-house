@@ -1,113 +1,133 @@
 ---
-description: "A new viewer and a two-year member need different things. How to write offers and messages for each stage, so both stay instead of leaving."
+description: "Write offers and messages for each viewer stage, from first visit to lapsed member, and move each viewer one step at a time."
 related:
   - converting-viewers
   - retention-community
   - fanclub-recurring-revenue
-date: 2026-12-10
+date: 2026-12-15
 ---
 # A2. Lifecycle Conversion & Sales Psychology
 
-*Level 3 · Meet each viewer where they are, and move them one step.*
+*Level 3 · Meet each viewer where they are, then move them one step.*
 
-A first-time lurker and a two-year member need completely different things from you. Send
-them the same message and both leave: one because it's too much, the other because it's
-not enough.
+A first-time lurker and a two-year member need different things from you. Send both the
+same message and both leave: one because it is too much, the other because it is too
+little.
 
-Lifecycle thinking is just mapping those stages and giving each one a clear next step.
+Map the stages, then give each stage one clear next step.
 
-## The lifecycle
+## The 7 stages
 
-| Stage | Who they are | What you want |
+| Stage | Who they are | The next step you want |
 |---|---|---|
-| Visitor | Just landed | Stay a minute, see who you are |
-| Follower | Followed, comes back | First real interaction |
-| First-time tipper | Spent once | A second, easy yes |
-| Repeat spender | Tips regularly | A private or a bundle |
-| Private buyer | Buys private or group | Membership |
-| Member / VIP | Recurring, high value | Retention and recognition |
-| Lapsed | Stopped coming | A warm reason to return |
+| Visitor | Just arrived | Stay a minute, learn who you are |
+| Follower | Follows you, comes back | First real interaction |
+| First-time tipper | Paid once | A second, easy yes |
+| Repeat spender | Tips regularly | A private show or a bundle |
+| Private buyer | Buys private or group shows | A Fan Club membership |
+| Member or VIP | Recurring, high value | Renewal and recognition |
+| Lapsed | Stopped visiting | A reason to return |
 
-The rule: **move people one stage, not five.** Jumping a first-time visitor straight to a
-Fan Club pitch reads as a shakedown.
+## Move viewers one stage, not five
 
-## Offers per stage
+A target five stages ahead reads as pressure. A first-time visitor who receives a Fan Club
+offer has been asked for a commitment before any relationship exists.
 
-- **Visitor** — free value. Conversation, energy, a reason to stay. Nothing for sale yet.
-- **Follower** — one low-friction next step: a small menu item, a goal mention.
-- **First-time tipper** — acknowledge specifically, deliver immediately, make the next yes
-  easy.
+Example: a visitor who has watched for 10 minutes needs a question about the show. A Fan
+Club offer at that point gives a stranger a reason to leave.
 
-- **Repeat spender** — introduce the private or a bundle, at a natural moment.
-- **Private buyer** — invite to the Fan Club with concrete perks, not a vague promise.
-- **Member / VIP** — recognition, early access, a say in what you do.
-- **Lapsed** — a genuine welcome back, with no guilt attached.
+## Offers for each stage
 
-## Messaging per stage
+- **Visitor:** free value. Conversation, a question, energy. Nothing for sale yet.
+- **Follower:** one small next step, such as a low-priced Tip Menu item or a mention of
+  the current goal.
+- **First-time tipper:** thank them by name, deliver the request at once, then offer
+  something small.
+- **Repeat spender:** mention a private show or a bundle at a natural pause.
+- **Private buyer:** invite them to the Fan Club with named perks, not a general promise.
+- **Member or VIP:** recognition, early access, a say in the next show.
+- **Lapsed:** a genuine welcome back, with no guilt attached.
 
-- **Newcomers** need orienting: what's happening, how to participate, what things cost.
-- **Engaged** viewers want rapport: remembered details, callbacks, being seen.
-- **Spenders** want directness. They've already bought in; don't make them guess.
-- **VIPs** want to feel like insiders — not like a payment method with a name attached.
+Stripchat's Tip Menu help says that you are expected to perform an accepted Tip Menu
+request after the payment (checked 3 December 2026). List only the activities you will do
+at that price. If a request cannot be performed, check the current support process.
 
-## Signals that are honest
+## Messages for each stage
 
-Some things genuinely help people decide. They stop being ethical the moment they're
-fabricated or aimed at someone's budget.
+- **Newcomers** need orientation: what is happening, how to join in, what a token buys.
+- **Engaged viewers** want rapport: remembered details, callbacks, a question that shows
+  you noticed them.
+- **Spenders** want directness. They have decided to spend. Give the price and the next
+  step.
+- **VIPs** want to feel like insiders, not like a payment method with a name.
 
-- **Momentum:** a goal close to completion is a real reason to join in.
-- **Social proof:** visible regulars and finished goals say "this room is alive".
-- **Reciprocity:** give real value first, without an invoice attached.
-- **Scarcity:** a genuinely limited show or a real deadline. Never a fake countdown.
-- **Familiarity:** small, consistent yeses build trust over weeks, not seconds.
+## Honest reasons to act
 
-The line is straightforward: **you may make the next step easy; you may not make someone
-feel bad for declining.** No guilt, no sulking, no "I guess nobody likes me tonight".
+Some signals help a viewer decide. A signal stops being honest when it is invented, or
+when it aims at money the viewer needs for something else.
 
-## Segmentation without software
+- **Momentum:** a goal close to its target is a real reason to join.
+- **Social proof:** active regulars and completed goals show that the room is alive.
+- **Reciprocity:** give something real first, before you ask for anything.
+- **Scarcity:** a limited show or a real deadline. Never a fake countdown.
+- **Familiarity:** small, consistent yeses build trust over weeks.
 
-You don't need a CRM. A notebook or a note on your phone is enough:
+You may make the next step easy. You may not make someone feel bad for saying no. No
+guilt, no sulking, and no "I guess nobody likes me tonight".
 
-- **New** — greet, orient, no pitch.
-- **Regular** — callbacks, recognition.
-- **Big spender** — direct offers, VIP track.
-- **Quiet lurker** — gentle invitation, no pressure.
-- **Lapsed regular** — warm welcome, no lecture.
+## Sort viewers without software
 
-## Reactivation
+A note on your phone is enough. Five groups cover most rooms:
 
-- Mention upcoming shows on your Feed and socials.
-- Give people a reason to return: a season, a milestone, a format they liked.
-- Welcome lapsed regulars warmly. Guilt trips work once and cost you the relationship.
+- **New:** greet, orient, no pitch.
+- **Regular:** callbacks and recognition.
+- **Big spender:** direct offers and the VIP track.
+- **Quiet lurker:** a gentle invitation, no pressure.
+- **Lapsed regular:** a warm welcome, no lecture.
 
-## Stage metrics
+Update the note after each stream while the names are fresh.
 
-- Visitor → follower.
-- Follower → first tip.
-- First tip → repeat.
-- Repeat → private.
-- Private → membership.
-- Member retention, and lapsed win-back.
+## Bring lapsed viewers back
 
-Find the **biggest drop-off** and work on that stage. Improving a stage that already
-converts well is the comfortable choice, not the useful one.
+- Post upcoming shows on your Feed and social accounts.
+- Give a reason to return: a series, a milestone, or a format they liked.
+- Welcome lapsed regulars without a lecture. Guilt works once and costs you the
+  relationship.
+
+## Find the weakest stage
+
+Track these 6 steps:
+
+- Visitors who become followers.
+- Followers who tip for the first time.
+- First-time tippers who tip again.
+- Repeat tippers who book a private show.
+- Private buyers who join the Fan Club.
+- Members who renew, and lapsed viewers who return.
+
+Example: in one month, 100 new followers produce 8 first tips and 5 repeat tips. The step
+from follower to first tip loses 92 of 100 people. Work there before the other steps.
+
+The stage that already converts well is the comfortable place to work. The largest drop-off
+is the useful place.
 
 ## Common mistakes
 
-- Treating everyone identically.
+- Treating every viewer in the same way.
 - Pitching high-value offers to cold traffic.
-- Taking VIPs for granted because they always come back.
-- Pressure that works once and costs you the regular.
-- No path back for lapsed viewers.
+- Taking VIPs for granted because they always return.
+- Pressure that wins one sale and loses the regular.
+- A goal or deadline that was not real, noticed by the audience.
+- No route back for lapsed viewers.
 
 ## Checklist
 
 - [ ] Lifecycle stages defined.
 - [ ] An offer mapped to each stage.
-- [ ] Messaging drafted per stage.
-- [ ] A segmentation method chosen (it can be a notebook).
-- [ ] Reactivation path in place.
-- [ ] Stage conversion rates tracked.
+- [ ] Messages drafted for each stage.
+- [ ] A sorting method chosen. A notebook is enough.
+- [ ] A return route for lapsed viewers.
+- [ ] Stage conversion rates counted monthly.
 
 ## Sources
 

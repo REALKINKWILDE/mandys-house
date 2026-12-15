@@ -1,128 +1,104 @@
 ---
-description: "Sound, light, camera and background: the production basics that decide whether people stay. What matters, what to buy, and what to skip."
+description: "Set up sound, light, camera and encoder so a Stripchat stream stays stable: what to fix first, what to buy, and what to skip."
 related:
   - equipment-tech-setup
   - first-broadcast
   - analytics-experimentation
-date: 2026-12-10
+date: 2026-12-15
 ---
-# I4. Stream Production Deep Dive
+# I4. Stream Production: Sound, Light and Camera
 
-*Level 2 · Look and sound professional, and never fail on you.*
+*Level 2 · Build a picture and a sound that hold up, and a stream that does not fail.*
 
-Stripchat's StripScore article lists stream quality, having a microphone on, and a
-background among its factors — but the everyday reason production matters is simpler:
-people stay for a good picture and leave for bad sound.
+A viewer forgives a plain room more easily than bad sound. Stripchat's StripScore article lists stream quality, a microphone that is turned on, and an uploaded background among its factors. This guide sets up each part in the order a viewer notices a problem.
 
-This guide goes past "buy a mic" into configuring a reliable broadcast.
-
-## The quality stack, in order of impact
+## Fix quality in this order
 
 {:.steps}
-1. **Fix audio first** — clean, close, no echo. The fastest way to empty a room.
-2. **Light yourself consistently** — flattering and even.
-3. **Stabilise the connection** — no buffering, no dropped frames.
-4. **Set resolution and framing** — sharp enough, composed deliberately.
-5. **Keep overlays subtle** — never the main event.
+1. **Fix the audio** so speech is close, clear and free of echo.
+2. **Light your face** evenly from the front.
+3. **Stabilise the connection** so the video does not buffer.
+4. **Set resolution and framing** for the room you host.
+5. **Add overlays last**, and keep them small.
 
-Spend in that order. Upgrading the camera while the audio is bad is the classic error.
+Spend money in this order too. Replacing a camera while the sound is poor is the common wasted purchase.
 
-## Audio that doesn't lose viewers
+## Audio
 
-- Use a **USB mic or a wired headset**, not the laptop's built-in mic.
-- Set **gain** so normal speech peaks safely below clipping; test by recording thirty
-  seconds and listening back on headphones.
-
-- Position the mic **close and slightly off-axis** to reduce plosives.
-- Use **headphones** to kill echo and stop the room's audio feeding back in.
-- If your software offers noise suppression or a gate, use it gently — over-gating clips
-  the first syllable of every sentence.
-
-- Keep the **mic on and unmuted** for the whole broadcast; silence reads as an empty room.
+- Use a USB microphone or a wired headset instead of the laptop's built-in microphone.
+- Set the gain so loud speech stays below clipping. Record 30 seconds and listen back on headphones.
+- Place the microphone close to your mouth and slightly to one side. This reduces bursts of air on hard sounds.
+- Wear headphones. Speakers feed room audio back into the microphone and cause echo.
+- Use noise suppression or a gate lightly. A heavy gate cuts the first syllable of each sentence.
+- Keep the microphone on for the whole broadcast. Stripchat lists a turned-on microphone as a StripScore factor, and silence reads as an empty room.
 
 ## Lighting
 
-- **Key light in front**, slightly above eye level.
-- Add **fill** — even a cheap lamp — to soften the shadows.
-- A **back light** separates you from the background if you have the space.
-- **Match colour temperature** across lights. Warm and cool together look cheap.
-- Avoid a window behind you; you become a silhouette.
-- Check the result on the camera preview, not with your eyes.
+- Put the key light in front of you and slightly above eye level.
+- Add fill light from a second lamp to soften the shadow side.
+- Add a back light if you have space, to separate you from the background.
+- Use the same colour temperature on all lights. Warm and cool light together look uneven.
+- Do not sit with a window behind you. The camera exposes for the window, and you become a silhouette.
+- Check the camera preview, not your eyes. The camera sees a different level of light.
 
 {% include figures/studio-light.html caption="Side view of a basic setup. The key light sits between you and the camera, slightly above eye level; a window behind you turns you into a silhouette." %}
 
 ## Camera
 
-- **Eye level**, every time. A stack of books is a valid camera stand.
-- Frame to your brand: close-up chat and full-body shows need different setups.
-- **Lock focus and exposure** where you can, so the image doesn't hunt when you move.
-- Clean the lens. It's the cheapest upgrade available.
-- Beyond a recent webcam or phone, resolution stops being your bottleneck — stability
-  becomes it.
+- Put the camera at eye level. A stack of books works as a stand.
+- Frame for your brand. Close-up chat and a full-body show need different positions.
+- Lock focus and exposure where the app allows it, so the image does not hunt when you move.
+- Clean the lens before each stream.
+- Past a recent webcam or phone, resolution stops being the limit. Stability is the limit.
 
-## Encoder configuration
+## Set up an encoder
 
-Stripchat supports broadcasting from the browser, and its documentation describes an
-encoder such as OBS as a route to higher quality. It's optional; use it when you want
-scenes and better control.
+Stripchat supports broadcasting from a browser. Its model guide also describes an encoder such as OBS as a route to higher quality. The encoder is optional. Use one when you want scenes or more control.
 
-- **Match canvas and output resolution** to what you broadcast. Mismatches produce
-  stretched or soft video.
+- Match the canvas resolution and the output resolution to what you broadcast. A mismatch makes the video soft or stretched.
+- Set a bitrate your upload can hold. A stable low bitrate beats a high bitrate that drops frames.
+- Check CPU and GPU load with the encoder running before you go live.
+- Build a few scenes: starting soon, main show, private show, back in a moment.
+- Add sources in this order: camera, microphone, alerts, one small overlay.
 
-- **Set a bitrate your upload can sustain.** A stable lower bitrate beats a high one that
-  drops.
+## Keep the stream reliable
 
-- **Test CPU and GPU load** with the encoder running before you go live, not during.
-- Build a few scenes: **starting soon**, **main show**, **private**, **back in a moment**.
-- Add sources cleanly: camera, mic, alerts, one subtle overlay.
+- Use a wired connection where you can.
+- Close heavy applications: other browsers, downloads, cloud sync, backups.
+- Leave headroom. A machine at 95% load before you start will fail at the worst moment.
+- Have a fallback: a phone, a second device, a second connection. Know how to switch.
+- Run a 60-second test before each stream: video, audio, alerts, and the prices on your Tip Menu.
 
-## Reliability
+## Match quality to your connection
 
-- **Wired connection** wherever possible.
-- Close heavy applications — other browsers, downloads, cloud sync, backups.
-- Keep **headroom**: if the machine is at 95% before you start, it will fail at the worst
-  moment.
-
-- Have a **fallback** — mobile streaming, a second device — and know how to switch to it.
-- Run a **sixty-second test** before every stream: video, audio, alerts, and a check that
-  the menu prices are right.
-
-## Match quality to bandwidth
-
-If viewers report buffering, **lower the bitrate or resolution**. A pretty stream that
-stutters costs you more than a modest one that doesn't. Stability is both a quality signal
-and a retention one.
-
-Stripchat's technical documentation covers setup and connection guidance; figures there
-can change, and minimum requirements are not the same as recommendations. Read the current
-page for your setup rather than trusting a number from a forum post.
+If viewers report buffering, lower the bitrate or the resolution. A plain stream that runs smoothly holds viewers longer than a sharp stream that stops. Stripchat's technical guide covers connection and setup advice, and the figures inside it can change. Read the current page for your setup. A minimum requirement is not the same as a recommendation.
 
 ## Quick fixes
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
-| Buffering | Connection or bitrate | Wire it, lower bitrate, close apps |
-| Echo | Speakers feeding the mic | Headphones; remove duplicate audio sources |
+| Buffering | Connection or bitrate | Use a cable, lower the bitrate, close other apps |
+| Echo | Speakers feeding the microphone | Wear headphones; remove duplicate audio sources |
 | Washed out | Overexposure | Lower exposure, add fill light |
-| Blurry | Focus hunting or dirty lens | Lock focus, clean lens, add light |
-| No alerts | Wrong source or permissions | Re-add the browser source, check permissions |
+| Blurry | Focus hunting or a dirty lens | Lock focus, clean the lens, add light |
+| No alerts | Wrong source or permissions | Add the browser source again, check permissions |
 
 ## Common mistakes
 
-- Upgrading the camera before fixing audio.
+- Replacing the camera before fixing the audio.
 - Encoding far above what the connection supports.
-- Cluttered overlays that cover the thing people came to see.
+- Overlays that cover the part viewers came to see.
 - Mixing warm and cool lights.
 - Going live without a test.
 
 ## Checklist
 
-- [ ] Audio clean, gain set, mic on.
-- [ ] Key and fill lighting consistent in temperature.
-- [ ] Camera locked, eye level, framed on purpose.
+- [ ] Audio clean, gain set, microphone on.
+- [ ] Key and fill lights matched in temperature.
+- [ ] Camera locked, at eye level, framed on purpose.
 - [ ] Encoder scenes built; bitrate sustainable.
-- [ ] Wired connection; fallback ready.
-- [ ] Sixty-second test before going live.
+- [ ] Wired connection and a fallback ready.
+- [ ] 60-second test before going live.
 
 ## Sources
 

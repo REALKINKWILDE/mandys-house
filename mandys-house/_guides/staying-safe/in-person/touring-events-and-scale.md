@@ -4,7 +4,7 @@ track: safety
 pathway: in-person
 stage: advanced
 order: 3
-subtitle: "When the risk multiplies because you're the one travelling."
+subtitle: "When the risk multiplies because you are the one travelling."
 description: "Touring and events bring several meetings in an unfamiliar city. How to plan travel, check-ins, money and a way home that you control."
 reading_time: 6
 layout: guide-safety
@@ -13,14 +13,11 @@ related:
   - money-payouts-burnout
   - legal-tax-compliance
   - doxxing-harassment-and-leaks
-date: 2026-12-10
+date: 2026-12-15
 ---
-A single meeting you can prepare for. A week of them, in an unfamiliar city, with a suitcase,
-a shooting schedule and a hotel room booked by someone else, is a different problem. Touring
-and events compress dozens of decisions into a few days, and most of them get made while
-you're tired.
+You can prepare for one meeting. A week of meetings in an unfamiliar city is a different problem. Add a suitcase, a shooting schedule and a hotel room booked by someone else, and dozens of decisions land in a few days. Most of those decisions get made while you are tired.
 
-This guide is about the systems that hold up when you're not at your best.
+This guide is about the systems that hold up when you are not at your best.
 
 {:.steps}
 
@@ -34,148 +31,93 @@ This guide is about the systems that hold up when you're not at your best.
 
 ## Before you book anything
 
-The first question isn't where to stay. It's whether the trip makes sense at all.
+The first question is not where to stay. The first question is whether the trip makes sense at all.
 
-- **Model the money honestly.** Platform income varies and isn't a forecast. Add accommodation,
-  travel, food, venue costs, any assistant or security, and the commission or split on any
-  booked work. Subtract from your lowest realistic week, not your best one.
-
-- **Count the hidden costs**: time off before and after, recovery, the content you won't make
-  while travelling.
-
-- **Ask what the trip is for.** A meetup, a shoot, an event, a client. If it's "exposure", price
-  it accordingly.
-
-- **Decide the minimum.** What would make this a good trip rather than a lesson? Write it down
-  before you go, because the number will drift once you're spending.
+- **Model the money on your lowest realistic week**, not your best one. Platform income varies and is not a forecast. Add accommodation, travel, food, venue costs, any assistant or security, and the commission or split on booked work.
+- **Count the hidden costs:** time off before and after, recovery, and the content you will not make while travelling.
+- **Ask what the trip is for.** A meetup, a shoot, an event or a client. If the answer is exposure, price the trip accordingly.
+- **Write down your minimum.** What would make this a good trip rather than a lesson? Write the number before you go, because the number drifts once you start spending.
 
 ## Accommodation: your room is your base
 
-- **Book your own room.** Not someone's sofa, not a shared apartment with a stranger from a
-  message thread, not a place you can't leave.
-
-- **A room with a door that locks from inside**, ideally with a chain or deadbolt. A ground-floor
-  room with a window onto a street is a different risk to a fifth-floor one.
-
-- **Pay with a card in your name** where you can. It creates a record and avoids "I'll book it,
-  just come to room 402".
-
-- **Tell the hotel what you need** if you're working from the room: do-not-disturb, no
-  housekeeping at set times, no staff entering without arrangement.
-
-- **Don't post the hotel name**, the view, or the room number. Location posts go up after you
-  leave, always.
+- **Book your own room.** Not someone's sofa, not a shared apartment with a stranger from a message thread, and not a place you cannot leave.
+- **Check that the room has a door that locks from inside**, ideally with a chain or deadbolt. A ground-floor room with a window onto a street is a different risk from a fifth-floor room.
+- **Pay with a card in your name** where you can. A card payment creates a record and avoids "I will book it, just come to room 402".
+- **Tell the hotel what you need** if you work from the room. Ask for do not disturb, no housekeeping at set times, and no staff entering without arrangement.
+- **Do not post the hotel name, the view or the room number.** Post your location after you leave, always.
 
 ## Arrival and movement
 
-- **Arrive in daylight** if you can. If not, know exactly how you're getting to the room before
-  you land.
-
-- **Book your own transfer** or use a licensed service. Someone you've never met picking you up
-  is a decision, not a convenience.
-
-- **Share your itinerary** with one person at home: flights, address, a contact number for the
-  venue.
-
-- **Keep your documents on you**, not in a checked bag, and keep a photo of your passport and
-  insurance in an encrypted place.
+- **Arrive in daylight** where you can. If you arrive at night, know exactly how you will reach the room before you land.
+- **Book your own transfer** or use a licensed service. A stranger collecting you from arrivals is a decision, not a convenience.
+- **Share your itinerary** with one person at home: flights, address and a contact number for the venue.
+- **Keep your documents on you**, not in a checked bag. Keep a photo of your passport and insurance in an encrypted location.
 
 ## Events and meetups
 
-An event is a room full of people whose names you half-know. That's exactly the environment
-where judgement gets worse.
+An event is a room full of people whose names you half know. Events are where judgement gets worse.
 
-- **Vet the organiser**, not just the invite. Who runs it, who attended last time, is there a
-  public record of it? A DM-only invite with no footprint is not an event, it's a plan.
-
-- **Arrive with someone** if you can, or arrange to meet one person at a known spot.
-- **Know the exits**, the staff, and where you'll go if you need to leave.
-- **Keep your drink with you.** Same rules as a first meet, with more noise and more people.
-- **Watch your bag and your phone.** Charging a phone behind a bar and walking away is a
-  classic way to lose it.
-
-- **Set a leaving time** in advance, and a check-in with someone outside the event.
-- **Photography**: ask what's being photographed and where it will appear before you're in a
-  group shot. An event photo can be the thing that connects your stage identity to your face.
+- **Vet the organiser**, not only the invite. Who runs the event, who attended last time, and is there a public record? A direct-message invite with no public record is a plan, not an event.
+- **Arrive with someone** if you can, or arrange to meet one person at a known point.
+- **Know the exits**, the staff and where you will go if you need to leave.
+- **Keep your drink with you.** The first-meeting rules apply with more noise and more people.
+- **Watch your bag and your phone.** Charging a phone behind a bar and walking away is a common way to lose it.
+- **Set a leaving time** in advance and a check-in with someone outside the event.
+- **Ask about photography** before you enter a group shot: what is photographed and where the photos will appear. An event photo can connect your stage identity to your face.
 
 ## Working with security, assistants and drivers
 
-At a certain scale, help makes sense. It also adds people who know your movements.
+At a certain scale, help makes sense. Help also adds people who know your movements.
 
-- **Hire for the job, not for vibes.** A licensed driver, a venue's own security, a professional
-  assistant with references.
-
-- **Scope it in writing**: hours, duties, what they're not expected to do, payment.
-- **They don't need your personal details** — your legal name, your address, your family. Give
-  them what the job requires.
-
-- **Confidentiality clauses** are worth having and are not a guarantee. Assume anything a
-  stranger knows could be repeated, and share accordingly.
-
-- **Pay on time, and end cleanly.** A resent assistant is a risk you created.
+- **Hire for the job.** A licensed driver, the venue's own security, or a professional assistant with references.
+- **Agree the scope in writing:** hours, duties, what the person is not expected to do, and payment.
+- **Your helpers do not need your personal details:** legal name, address or family. Give them what the job needs.
+- **Confidentiality clauses help and do not guarantee silence.** Assume that anything a stranger knows can be repeated. Share accordingly.
+- **Pay on time and end the arrangement cleanly.** A resentful assistant is a risk you created.
 
 ## Money on the road
 
-- **Carry two cards**, kept in different places, and a small amount of cash.
-- **Separate the work account** from your daily spending, even on tour. It makes the records
-  survivable in tax season.
+- **Carry two cards** in different places and a small amount of cash.
+- **Keep the work account separate** from daily spending, even on tour. Separate accounts keep your records manageable at tax time.
+- **Keep receipts** for accommodation, travel, equipment and anything you will claim.
+- **Do not carry large amounts of cash** through unfamiliar streets at night. Use a bank when you can.
+- **Watch for the friendly person who offers to hold your money** or pays for everything so you owe them.
 
-- **Keep receipts** — accommodation, travel, equipment, anything you'll claim.
-- **Don't carry large amounts of cash** through unfamiliar streets at night. Bank when you can.
-- **Watch for the friendly person who wants to "hold" your money** or pay for everything so you
-  owe them.
+## Health, insurance and medication
 
-## Health, insurance and the unglamorous bits
-
-- **Travel insurance** that actually covers what you're doing, read properly. Many policies
-  exclude paid work or pre-existing conditions.
-
-- **Medication** in original packaging, with a copy of the prescription, in your hand luggage.
-- **Sexual health**: know where the local clinics are before you need one, and keep your testing
-  schedule if you have one.
-
-- **Emergency numbers** for the country you're in, saved offline. Not the same as your home
-  country's.
-
-- **A basic first aid kit** and any medication you might need at 2am.
+- **Read your travel insurance** for cover of what you will do. Many policies exclude paid work or pre-existing conditions.
+- **Carry medication in original packaging**, with a copy of the prescription, in your hand luggage.
+- **Find the local sexual health clinics** before you need one, and keep your testing schedule if you have one.
+- **Save emergency numbers** for the country you are in offline. The numbers differ from your home country.
+- **Pack a basic first aid kit** and any medication you might need at 02:00.
 
 ## The emergency plan
 
-This is the part people write after the first scare. Write it before.
+Most people write this plan after the first scare. Write it before.
 
-- **One person at home knows the plan**: itinerary, addresses, a photo of anyone you're meeting,
-  check-in times, and what "no answer" means.
-
-- **A check-in cadence** — morning and evening, or after each booking. Missed check-ins escalate.
-- **A duress signal** that isn't a phone call, if you want one.
-- **A bail-out fund**: enough to book a flight or a different room without asking anyone.
-- **The local police number and your embassy or consulate**, saved offline.
+- **One person at home knows the plan:** itinerary, addresses, a photo of anyone you plan to meet, check-in times, and what "no answer" means.
+- **Set a check-in routine:** morning and evening, or after each booking. A missed check-in escalates.
+- **Agree a duress signal** that is not a phone call, if you want one.
+- **Keep an exit fund:** enough to book a flight or a different room without asking anyone.
+- **Save the local police number and your embassy or consulate** offline.
 
 ## When the law is somewhere else
 
-You're in a jurisdiction you may not know, possibly doing work that's legal at home and less
-clear where you are.
+You may be in a jurisdiction you do not know, doing work that is legal at home and unclear where you stand.
 
-- **Check the local rules** before you travel, not after. Age of consent, filming, public
-  decency, licensing, tax — they all vary, and platform rules don't override local law.
-
-- **Platform rules still apply** to what you stream, wherever you're standing.
-- **Keep records** of what you earned where. Cross-border income is a tax question for an
-  adviser in your home country, not a forum thread.
-
+- **Check the local rules** before you travel, not after. Age of consent, filming, public decency, licensing and tax all vary. Platform rules do not replace local law.
+- **Platform rules still apply** to what you broadcast, wherever you are.
+- **Keep records** of what you earned where. Cross-border income is a tax question for an adviser in your home country, not a forum thread.
 - **This is general information.** For anything with real consequences, get local advice.
 
 ## Ending a tour early
 
-It should always be an option, and it should be cheap enough to take.
+Ending early should always be an option, and it should be cheap enough to take.
 
 - **Book refundable where you can**, or at least know the cancellation terms.
-- **Keep one day's slack** at the end rather than a same-day flight.
-- **Decide the conditions for pulling the plug** before you go: three bad days, a safety
-  incident, a health problem, a gut feeling you can't shake.
-
-- **Leaving early is not failure.** The trip exists to support your work, not the other way
-  around.
+- **Keep one day of slack** at the end rather than a same-day flight.
+- **Decide the conditions for ending the trip before you go:** three bad days, a safety incident, a health problem, or a concern you cannot shake.
+- **Leaving early is not a failure.** The trip exists to support your work. Your work does not exist to justify the trip.
 
 ## Checklist
 
@@ -189,7 +131,7 @@ It should always be an option, and it should be cheap enough to take.
 - [ ] Two cards, receipts kept, work account separate.
 - [ ] Insurance read; medication and prescriptions sorted.
 - [ ] Local emergency numbers saved offline.
-- [ ] Check-in cadence and bail-out fund in place.
+- [ ] Check-in routine and exit fund in place.
 - [ ] Conditions for ending the trip early decided.
 
 ## Sources

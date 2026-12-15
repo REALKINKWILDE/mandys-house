@@ -13,7 +13,7 @@ Start with [CONTENT-PLAN.md](CONTENT-PLAN.md). New here? Begin at
 1. [Persona, Niche & Brand Positioning](01-persona-brand-positioning.md)
 2. [Offer Architecture & the Upsell Ladder](02-offer-architecture.md)
 3. [Advanced Pricing & Revenue Optimisation](03-advanced-pricing.md)
-4. [Stream Production Deep Dive](04-stream-production.md)
+4. [Stream Production: Sound, Light and Camera](04-stream-production.md)
 5. [Chat Mastery & Room Moderation](05-chat-moderation.md)
 6. [Content Marketing & the Social Funnel](06-content-social-funnel.md)
 7. [Analytics & Experimentation](07-analytics-experimentation.md)

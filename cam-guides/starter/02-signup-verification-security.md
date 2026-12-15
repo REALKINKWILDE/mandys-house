@@ -1,113 +1,81 @@
 ---
-description: "Get approved, pass age verification, and set up an account that does not link back to your real name. Includes two-factor and password basics."
+description: "Create your model account, pass age verification, and protect it with two-factor authentication, a unique password, and private settings."
 related:
   - legal-privacy-safety
   - equipment-tech-setup
   - accounts-devices-trail
   - opsec-as-a-system
-date: 2026-12-10
+date: 2026-12-15
 ---
 # 2. Sign-Up, Age Verification & Account Security
 
 *Phase: START · Do this once, carefully.*
 
-Approval is usually quick. What takes longer to fix is a sloppy setup: a username tied to
-your real name, an email that links your accounts, or 2FA skipped "for now" and
-forgotten. This guide covers the sign-up, the verification step, and the security work
-worth doing before you ever go live.
+A username built from your real name and a personal email address can link your model account to your legal identity. Both are difficult to change later. Fix the account details and the security settings before you broadcast.
 
 ## Before you start
 
-- **You must be 18 or over.** No exceptions, and no workaround is worth the risk.
+- **You must be 18 or older.** Stripchat does not allow exceptions, and no workaround is worth the risk.
 - Stripchat welcomes women, men, couples, and trans performers.
-- Have a **stage name** ready — one you're happy to be known by, and not your real name.
-- Have a **dedicated email** you don't use publicly anywhere else.
-- Have **identity documents** to hand that are valid, in date, and in your own name.
+- Choose a **stage name** that you are happy to be known by. Do not use your real name.
+- Create a **separate email address** for the account. Do not use that address anywhere public.
+- Have **identity documents** ready. The documents must be valid, in date, and in your own name.
 
-## Creating the account
+## Create the account
 
-Three steps, in this order.
+Complete the steps below in this order.
 
 {:.steps}
 
-1. **Create the free account**, then choose the model sign-up path rather than the viewer
-   one. Model membership doesn't cost you anything.
-2. **Choose the username as if it were a brand**, because it is one: pronounceable, easy to
-   spell aloud, and not your real name, nickname, or usual handle. Check it leaves room for
-   the social handles you might want later.
-3. **Use the dedicated email**, not the address tied to your personal socials, your
-   banking, or your family.
+1. **Create the free model account** through the model sign-up page, not the viewer sign-up page. Model membership does not cost you money.
+2. **Choose the username as a brand name.** Pick a name that is easy to spell and easy to say aloud. Keep the name away from your real name, nickname, and usual handles. Check that the name still works for social handles you may want later.
+3. **Enter the separate email address**, not the address linked to your personal social accounts, bank, or family.
 
-Then move on to verification below before you do anything else.
+Stripchat sends a single-use password to that email address. Log in, then change the password immediately. Use a password manager to generate and store a unique password.
 
 ## Age verification and approval
 
-Verification involves uploading identity documents. A few things make it go smoothly:
+Verification requires identity documents. Review the following details before you upload.
 
-- **Match your details exactly.** The name on the document should match what you entered
-  and, later, your payout details.
+- **Match the name exactly.** The name on the document must match the name you entered. Use the same name for your payout details.
+- **Upload clear images.** Blurry, cropped, expired, or glare-covered documents usually cause a rejection and a delay.
+- **Wait for approval before you broadcast.** Stripchat describes the review process in its Help Center. A verified account avoids an interruption during your first stream.
 
-- **Upload clear images.** Blurry, cropped, expired, or glare-covered documents are the
-  usual cause of rejection and delay.
+Check Stripchat's current help article for review timing. Any turnaround time you read elsewhere, including in older guides, may be out of date. If your review does not progress, use Stripchat's support and appeal channels.
 
-- **Wait for approval before broadcasting.** Streaming early wastes the visibility a new
-  profile gets, and you may not be able to go live until verification clears anyway.
+## Security before day one
 
-Stripchat's Help Centre describes the review process and current timing; treat any
-specific turnaround you read elsewhere — including older guides — as a guess. If your
-review stalls, use the platform's own support and appeal channels rather than guessing.
+The account controls your income, so protect it carefully.
 
-## Security to set up before day one
+- **Enable two-factor authentication.** Stripchat publishes a help article on how to enable it. The menu location changes, so follow the current article and not a screenshot from a blog.
+- **Use a password manager and a unique password.** A reused password gives an attacker access to this account and to every other account with the same password.
+- **Secure the email address.** You need the email address to recover the account. Anyone who controls the inbox controls the account.
+- **Protect your payout details.** Change payout details only through Stripchat's own flow. Confirm any unexpected change with support. Never discuss payment details in chat.
 
-Treat the account like a bank account, because it is one.
+## Privacy settings before your first stream
 
-- **Turn on two-factor authentication.** Stripchat documents how to enable it; the exact
-  menu moves, so follow the current Help Centre article rather than a screenshot from a
-  blog.
-
-- **Use a password manager** and a unique password. Reused passwords are the most common
-  route into creator accounts.
-
-- **Secure the email address.** It's the recovery route for everything else — if someone
-  owns the inbox, they own the account.
-
-- **Treat payout details as sensitive.** Change them only through the platform's own
-  flow, confirm anything unexpected with support, and never discuss payment details in
-  chat.
-
-## Privacy settings worth twenty minutes
-
-- **Country and region blocking.** You can hide your account from places you have ties
-  to. Understand the limit: this is a visibility control, not anonymity. VPNs exist, and
-  nothing stops a determined person from recording what they can see.
-
-- **Chat and moderation settings.** Decide who can comment and how much you want to
-  moderate before your first stream, not during it.
-
-- **Profile visibility.** Review what's public, including your gallery and any social
-  links, with a stranger's eyes.
-
-- **Notifications.** Followers can be notified when you go online; that only works if
-  your schedule is real.
+- **Country and region blocking.** You can hide your account from countries and regions you choose. Treat the block as a visibility control, not as anonymity. A VPN can bypass the block, and a viewer can still record what is visible.
+- **Chat and moderation settings.** Decide who can comment and how much you will moderate before your first stream, not during it.
+- **Profile visibility.** Review your gallery and social links as a stranger would. Remove any detail that identifies where you live.
+- **Notifications.** Followers can be told when you go live. The reminder only helps when your schedule is accurate.
 
 ## Common sign-up mistakes
 
-- Using a real name or personal email in the username or contact field.
-- Uploading an expired or mismatched document and losing days to review.
-- Skipping 2FA because the first stream felt urgent.
+- Using a real name or a personal email address in the username or contact field.
+- Uploading an expired or mismatched document, then waiting through another review.
+- Skipping two-factor authentication because the first stream felt urgent.
 - Broadcasting before approval is complete.
-- Sharing payout or personal details in chat months later, because nothing was locked
-  down at the start.
+- Sharing payout or personal details in chat months later.
 
 ## Checklist
 
-- [ ] Stage name chosen — not my real name.
-- [ ] Dedicated email created and secured.
-- [ ] ID uploaded; details match exactly.
+- [ ] Stage name chosen, not my real name.
+- [ ] Separate email created and secured.
+- [ ] Identity documents uploaded; details match exactly.
 - [ ] Account approved before broadcasting.
-- [ ] 2FA enabled and recovery codes stored.
+- [ ] Two-factor authentication enabled and recovery codes stored.
 - [ ] Password manager in use.
-- [ ] Country/region blocking reviewed.
+- [ ] Country and region blocking reviewed.
 - [ ] Chat and visibility settings checked.
 
 ## Sources

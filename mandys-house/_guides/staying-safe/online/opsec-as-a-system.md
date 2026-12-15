@@ -5,32 +5,29 @@ pathway: online
 stage: advanced
 order: 3
 subtitle: "Turning good habits into something that survives a bad day."
-description: "The first two guides in this pathway are responses: set the locks, then handle the incident. This one turns those habits into a system for a bad day."
+description: "Turn good habits into a system: four compartments, data minimisation, least privilege, a failure test and a one-page incident runbook."
 reading_time: 6
 layout: guide-safety
 related:
   - accounts-devices-trail
   - legal-privacy-safety
   - chat-moderation
-date: 2026-12-10
+date: 2026-12-15
 ---
-The first two guides in this pathway are responses: set the locks, then handle the incident. This
-one is about the machine underneath — the arrangement of identities, devices, money and people
-that decides how much damage a mistake can do.
+The first two guides in this pathway handle specific problems: set the locks, then manage the incident. This guide is about the structure underneath. The arrangement of identities, devices, money and people decides how much damage one mistake can cause.
 
-OpSec here doesn't mean spycraft. It means four questions you can answer quickly:
+Operational security (OpSec) here does not mean espionage. OpSec means four questions you can answer quickly:
 
-1. **What do I keep?** (data minimisation)
-2. **Who can reach it?** (access)
-3. **What happens if one thing fails?** (blast radius)
-4. **What do I do in the first hour?** (runbook)
+- **What do I keep?** (data minimisation)
+- **Who can reach it?** (access)
+- **What happens if one thing fails?** (damage)
+- **What do I do in the first hour?** (runbook)
 
-If you can answer all four without thinking, the system works.
+If you can answer all four without pausing, the system works.
 
 ## The four compartments
 
-Separating "model you" from "legal you" is the whole game. Do it in four places, because a
-single compartment leaks into the others.
+Separating the stage identity from the legal identity is most of the work. Do it in four places, because a failure in one affects the others.
 
 | Compartment | What lives there | What must never cross |
 | --- | --- | --- |
@@ -39,146 +36,95 @@ single compartment leaks into the others.
 | Network | Home connection, VPN, phone plan | Location posted in real time |
 | Money | Payout account, business records | Personal current account, shared cards |
 
-You don't need all four to be perfect. You need each one to be *deliberate*. A model who uses
-her personal laptop but a dedicated browser profile, a stage email and a separate payout
-account is far better protected than one with an expensive second phone and a single inbox.
+You do not need all four to be perfect. You need each one to be deliberate. A model with a personal laptop, a dedicated browser profile, a stage email and a separate payout account is better protected. An expensive second phone with one inbox protects less.
 
 ### Identity
 
-- Stage name chosen so it doesn't collide with your real name or an old username you've used
-  elsewhere. Check it in a search engine before you commit.
-
-- Stage email, stage handle, stage bio — the same facts everywhere, so a stranger can't stitch
-  two personas together.
-
-- **Never** mix in a personal photo, a real first name in a caption, or a landmark that dates
-  and places you.
+- Choose a stage name that does not collide with your real name or an old username. Search for it before you commit.
+- Use the same facts in the stage email, stage handle and stage bio, so a stranger cannot link two personas.
+- **Never** add a personal photo, a real first name in a caption, or a landmark that gives your location and date.
 
 ### Device
 
-- A work device or work profile with its own logins.
-- Disk encryption on. Screen lock on. Backups encrypted.
-- Separate photo library for work content — so a phone handed to a friend doesn't show the
-  wrong camera roll.
-
-- No "remember me" on shared hardware.
+- Use a work device or work profile with its own logins.
+- Turn on disk encryption, a screen lock and encrypted backups.
+- Keep a separate photo library for work content, so a phone handed to a friend does not show the wrong camera roll.
+- Do not use "remember me" on shared hardware.
 
 ### Network
 
-- Home connection is fine; the risk isn't the connection, it's what you say about it. Post
-  location only after you've left.
-
-- A VPN changes your apparent location, but it isn't anonymity. It can't help if you name your
-  city in chat, and a determined person has other signals.
-
-- Phone plans, delivery apps and ride receipts all carry an address. Treat them as part of the
-  identity compartment.
+- A home connection is fine. The risk is not the connection but what you say about it. Post your location only after you leave.
+- A virtual private network (VPN) changes your apparent location. A VPN is not anonymity. A VPN cannot help if you name your city in chat, and a determined person has other signals.
+- Phone plans, delivery apps and ride receipts all carry an address. Treat them as part of the identity compartment.
 
 ### Money
 
-- A separate account for platform income, even a basic one, makes tax and disputes much
-  simpler.
-
-- Keep payout records; Stripchat publishes a payout report download. The
-  [earnings guide]({{ site.baseurl }}/guides/starter/money-payouts-burnout/) covers the
-  practical side.
-
+- Use a separate account for platform income, even a basic one. A separate account makes tax and disputes much simpler.
+- Keep payout records. Stripchat publishes a payout report download. The [earnings guide]({{ site.baseurl }}/guides/starter/money-payouts-burnout/) covers the practical side.
 - Never let a third party hold the only login to the account that receives your money.
 
 ## Data minimisation: the less you keep, the less can leak
 
-Every extra copy of a thing is another place it can escape from.
+Every extra copy of a file is another place it can escape from.
 
-- **Don't keep raw footage longer than you need.** Decide a retention window — 30 days, 90
-  days — and delete to it on a schedule.
-
-- **Don't store ID documents in a phone gallery.** If you must keep a copy, keep it encrypted
-  and separate.
-
-- **Prune old accounts.** The forum you joined at 19 with your real name is part of your
-  surface area.
-
-- **Check what your platform profile reveals.** Galleries, old posts, follower lists.
-- **Delete, then verify.** "Deleted" from one place often means "still on a backup".
+- **Do not keep raw footage longer than you need.** Set a retention window, such as 30 days or 90 days, and delete on a schedule.
+- **Do not store identity documents in a phone gallery.** If you must keep a copy, keep it encrypted and separate.
+- **Close old accounts.** A forum account you created at 19 with your real name is part of your exposure.
+- **Check what your platform profile reveals:** galleries, old posts, follower lists.
+- **Delete, then verify.** A file deleted in one place can still exist in a backup.
 
 ## Least privilege for the people around you
 
-Editors, moderators, assistants, studio staff, a partner who "just helps with messages". Each
-of them is an access decision, and most models never consciously make it.
+An editor, moderator, assistant, studio staff member or partner who helps with messages is an access decision. Most models never make that decision consciously.
 
-- **Never share your password.** Not with a studio, not with a VA, not with a partner. Where
-  the platform offers role-based or delegated access, use that instead; where it doesn't, keep
-  the account yours and let people work through you.
-
-- **Give the narrowest access that does the job.** A moderator needs chat tools, not your
-  payout settings.
-
-- **Revoke when it ends.** A friendly split still needs the logins changed.
-- **Confidentiality agreements are useful, not magic.** They create consequences after a
-  breach; they don't prevent one. Don't hand over anything you'd be devastated to see
-  published just because someone signed something.
+- **Never share your password.** Not with a studio, a virtual assistant or a partner. Where the platform offers role-based or delegated access, use that instead. Where it does not, keep the account yours and let people work through you.
+- **Give the narrowest access that does the job.** A moderator needs chat tools, not your payout settings.
+- **Remove access when the work ends.** A friendly split still needs new logins.
+- **A confidentiality agreement creates consequences after a breach. An agreement does not prevent a breach.** Do not share anything you would be devastated to see published because someone signed a document.
 
 ### Studios and agencies
 
-A studio can be a good arrangement — and it changes who controls what. Stripchat's
-documentation is specific about this: an account created *by* a studio belongs to the studio,
-and Customer Support cannot detach it; the studio has to. Accounts that were independent before
-being linked can be detached through support, and there is a separate route if the studio has
-been permanently blocked.
+A studio can be a good arrangement. A studio also changes who controls the account. Stripchat's documentation is specific: an account created by a studio belongs to the studio, and Customer Support cannot detach it. The studio has to detach it. You can detach an account that was independent before it was linked through support. There is a separate route if the studio has been permanently blocked.
 
 Before you sign anything:
 
-- **Keep your own email** on the account if the platform allows it, and your own records of
-  documents.
+- **Keep your own email** on the account if the platform allows it, and your own copies of documents.
+- **Know who the Account Holder is.** Stripchat's documentation says the Account Holder is the lead model present in every broadcast. On independent accounts, the Account Holder is the person who receives payments. A group account has only one Account Holder, and the account cannot simply swap the holder later.
+- **Ask what happens on exit**, in writing, before you need the answer.
+- **Get independent advice** if the contract is long or the money is large. This is general information, not legal advice.
 
-- **Know who the Account Holder is.** Stripchat's documentation says the Account Holder is the
-  lead model present in every broadcast and, on independent accounts, the person who receives
-  payments. On a group account there can only be one, and it can't simply be swapped later.
+## Test one failure at a time
 
-- **Ask what happens on exit** — in writing, before you need it.
-- **Take independent advice** if the contract is long or the money is large. This is general
-  information, not legal advice.
+For each compartment, ask: if this one thing were exposed tomorrow, what would happen?
 
-## The blast radius test
-
-For each compartment, ask: *if this one thing were exposed tomorrow, what would happen?*
-
-- If losing your stage email would expose your real inbox, the compartments aren't separate.
-- If one leaked photo would reveal your address, the room is doing too much work.
+- If losing your stage email would expose your real inbox, the compartments are not separate.
+- If one leaked photo would reveal your address, the room reveals too much.
 - If one person leaving could take your income, the money side is too concentrated.
 - If one password reset could lock you out permanently, the recovery path is broken.
 
-You're not trying to remove risk. You're trying to make each failure survivable.
+You cannot remove risk. You can make each failure survivable.
 
 ## The incident runbook
 
-Write this before you need it. One page, somewhere offline.
+Write this page before you need it. Keep one page, somewhere offline.
 
-- **Who to tell first** (one name, one number).
-- **What to change, in order**: email password, platform password, payout details check,
-  sessions revoked.
+- **Who to tell first:** one name and one number.
+- **What to change, in order:** email password, platform password, check payout details, sign out sessions.
+- **Where evidence goes:** a folder, and a note of what normal looks like in payout settings.
+- **Which reports to file:** platform report, DMCA request, host abuse form, search removal.
+- **Who handles what** if someone helps you, and who has authority to post publicly.
+- **A stop rule:** no permanent decision in the first 48 hours.
 
-- **Where the evidence goes**: a folder, and a note of what "normal" looks like in payout
-  settings.
+Run one practice session. Sit down and say the scenario aloud: "A recording from last Tuesday is on a video site and someone messaged my sister." Walk each step. You will find the gaps in 10 minutes, and finding a gap then is cheaper than finding it at 03:00.
 
-- **Which reports to file**: platform report, DMCA request, host abuse form, search removal.
-- **Who handles what** if someone helps you — and who has authority to post anything publicly.
-- **A stop rule**: nothing permanent decided in the first 48 hours.
+## What a system cannot fix
 
-Run a tabletop once. Literally sit down and say: "A recording of last Tuesday is on a tube
-site and someone messaged my sister." Walk the steps. You'll find the gaps in ten minutes, and
-finding them then is much cheaper than finding them at 3am.
+- The system cannot stop a determined person with real resources.
+- A system cannot undo a screenshot.
+- No system makes a platform's moderation faster.
+- No system makes you feel safe on a day when you do not.
 
-## What a system can't fix
-
-- It can't stop a determined person with real resources.
-- It can't undo a screenshot.
-- It can't make a platform's moderation faster than it is.
-- It can't make you feel safe on a day when you don't.
-
-What it can do is make the common case — a curious stranger, an angry viewer, a careless
-mistake — a contained inconvenience instead of a catastrophe. That's the realistic bar, and
-it's worth the afternoon it takes to set up.
+The system can make the common case a contained inconvenience. A curious stranger, an angry viewer or a careless mistake should not become a catastrophe. The realistic target is a contained inconvenience, and the afternoon spent preparing is worth it.
 
 ## Checklist
 
@@ -190,9 +136,9 @@ it's worth the afternoon it takes to set up.
 - [ ] Retention window decided, and a deletion habit.
 - [ ] Nobody else holds my account password.
 - [ ] If in a studio: know who the Account Holder is and what exit looks like.
-- [ ] Blast-radius test run on each compartment.
+- [ ] Failure test run on each compartment.
 - [ ] One-page runbook written and stored offline.
-- [ ] Tabletop done once, gaps noted.
+- [ ] One practice session done, gaps noted.
 
 ## Sources
 

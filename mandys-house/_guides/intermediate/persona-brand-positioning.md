@@ -3,116 +3,90 @@ title: "Persona, Niche & Brand Positioning"
 level: intermediate
 order: 1
 subtitle: "Build an identity people can remember, search for, and choose."
-description: "Most rooms are forgettable because they answer no question. Positioning is how a viewer answers three things in five seconds: What is this? Is it for me?"
+description: "Choose a niche, write a persona and a positioning statement, and keep your bio, Tip Menu and schedule saying the same thing to viewers."
 reading_time: 3
 related:
   - build-your-profile
   - brand-content-scale
   - getting-discovered
-date: 2026-12-10
+date: 2026-12-15
 ---
-Most rooms are forgettable because they answer no question. Positioning is how a viewer
-answers three things in five seconds: *What is this? Is it for me? Why this person rather
-than the next room?*
+A viewer decides in about 5 seconds whether to stay. The viewer is asking 3 questions: what is this room, is it for me, and why this person rather than the next room? Positioning is your answer. You do not need a gimmick. You need an answer you can repeat for months.
 
-You don't need a gimmick. You need a clear answer.
+## Why positioning is worth an afternoon
 
-## Why it earns its keep
+- Searchable words. A clear niche gives you the words for your Topic, tags and bio.
+- Recognition. A specific angle is easier to remember and easier to describe to someone else.
+- Fit. A precise promise brings viewers who already want that thing, so fewer arrive and leave at once.
+- Durability. An identity you can hold for months beats one you can only perform on a good day.
 
-- **Discoverability.** A clear niche gives you the words for your Topic, tags, and bio
-  that match what people actually search.
+Stripchat's StripScore article lists a detailed Topic and a complete profile among the factors it describes. Read those factors as Stripchat's description of its own score, not as a promise of placement. None of these points is a guarantee. They are the reasons we recommend spending an afternoon on positioning before your first stream.
 
-- **Memory.** A specific angle is easier to remember and to recommend to someone else.
-- **Conversion.** A precise promise attracts people who already want that thing, so fewer
-  arrive and immediately leave.
+## Choose a niche
 
-- **Sustainability.** A role you can hold for months beats one you can only perform on a
-  good day.
+Pick something that sits where 3 things overlap.
 
-None of these is a guarantee — they're the reasons positioning is worth an afternoon
-before you stream.
+- You can talk about it and perform it for hours without resenting it.
+- People already look for it. Check the categories, topics and listings for evidence.
+- You can keep doing it inside your own limits.
 
-## Choosing a niche
+4 routes work.
 
-Aim for the overlap of three things:
-
-1. **Interest** — something you can talk about and perform for hours without resenting it.
-2. **Demand** — evidence that people look for it. Watch listings, topics, and categories
-   rather than guessing.
-
-3. **Sustainability** — you can keep doing it without crossing your own limits.
-
-Four routes that work:
-
-- **Personality-led:** your energy is the product — warm, deadpan, chaotic, dominant.
+- **Personality-led:** your energy is the product: warm, deadpan, chaotic, dominant.
 - **Interest-led:** gaming, cosplay, fitness, music, language practice, ASMR.
 - **Format-led:** games, dares, interactive toys, couples, role-play.
-- **Aesthetic-led:** a strong visual world — goth, cottagecore, cyberpunk, luxe.
+- **Aesthetic-led:** a strong visual world: goth, cottagecore, cyberpunk, luxe.
 
-You don't need an obscure niche. A **clear combination** usually beats an invented one:
-"goth gamer who teases", "girl-next-door fitness coach", "cosy late-night chat in
-Spanish".
+You do not need an obscure niche. A clear combination usually beats an invented one. Examples: "goth gamer who teases", "fitness coach next door", "late-night chat in Spanish".
 
-## Defining the persona
+## Define the persona in writing
 
-Write this down. It becomes the filter for every decision afterwards.
+Write these 5 lines down. Each one becomes a filter for later decisions.
 
-- **Stage name and handle** — unique, spellable aloud, consistent everywhere.
-- **Voice** — three adjectives for how you talk. If everything fits, you've picked none.
-- **Visual identity** — two or three colours, a lighting style, a wardrobe lane.
-- **Values** — what the room is *for*: respect, humour, discretion, body positivity.
-- **Boundaries** — what you never do. This is part of the brand, not a limitation on it.
+- Stage name and handle: unique, easy to spell aloud, the same on every platform.
+- Voice: 3 adjectives for how you talk. If everything fits, you have chosen none.
+- Look: 2 or 3 colours, one lighting style, one wardrobe range.
+- Values: what the room is for, such as respect, humour, discretion or body positivity.
+- Limits: what you never do. A limit is part of the brand, not a weakness in it.
 
-## The positioning statement
+## Write the positioning statement
 
-Fill this in honestly:
+Complete this sentence honestly.
 
-> I'm **\_\_\_\_**, a **\_\_\_\_** performer for viewers who want **\_\_\_\_**. My shows
-> feel **\_\_\_\_**, and I'm live **\_\_\_\_**. The one thing I'm known for is **\_\_\_\_**.
+> I am **____**, a **____** performer for viewers who want **____**. My shows feel **____**, and I am live **____**. The one thing I am known for is **____**.
 
-If you can't complete it, you don't have positioning yet — you have a profile.
+If you cannot finish it, you have a profile but not yet a position.
 
-## Make it consistent
+## Keep it consistent
 
-- Same **name, colours, and tone** on Stripchat and everywhere else.
-- Bio and Topic use the **same words** a viewer would search.
-- Your **menu and shows match the promise**. A mismatch between the bio and the room is
-  the fastest way to lose trust, and trust is what converts. The
-  [tip menu templates]({{ '/resources/tip-menu-templates/#the-same-ladder-in-three-voices' | relative_url }})
-  show the same ladder written in three different voices, which is what this looks like in
-  practice.
+- Use the same name, colours and tone on Stripchat and on your other accounts.
+- Use the words a viewer would search in your bio and your Topic.
+- Match the Tip Menu and the shows to the promise. A bio that describes a different room from the one you open costs trust, and trust is what converts. The [tip menu templates]({{ '/resources/tip-menu-templates/#the-same-ladder-in-three-voices' | relative_url }}) show one ladder written in 3 voices.
+- Match the schedule to the identity. A late-night brand that streams at 10:00 reads as a different model.
 
-- Your **schedule reinforces the identity** — a "late-night" brand that streams at 10am
-  is a contradiction.
+## Test it for a month, then leave it alone
 
-## Test it, then leave it alone
-
-- Run the persona for **three to four weeks** before judging it.
-- Ask yourself whether regulars describe you the way you intended. If they don't, the
-  positioning isn't landing — adjust the words, not necessarily the person.
-
-- Don't rebrand weekly. Consistency is the entire mechanism; evolving deliberately is
-  different from thrashing.
+- Run the persona for 3 to 4 weeks before you judge it.
+- Listen to how regulars describe you. If their words differ from yours, change the words first, not the person.
+- Do not rebrand every week. Consistency is the mechanism. A deliberate change after a month is different from changing weekly.
 
 ## Common mistakes
 
 - Chasing every trend until the brand means nothing.
-- Copying a top model wholesale — you can't sustain someone else's persona, and viewers
-  can tell.
-
+- Copying a top model. A persona built on someone else is hard to hold, and viewers notice.
 - Choosing a niche you dislike because it looks profitable.
-- A different handle on every platform.
-- A persona that conflicts with your real limits, which always loses eventually.
+- Using a different handle on every platform.
+- Writing a persona that conflicts with your real limits.
 
 ## Checklist
 
-- [ ] Niche chosen at the intersection of interest, demand, and sustainability.
-- [ ] Stage name and consistent handle.
-- [ ] Three voice adjectives that actually narrow things down.
-- [ ] Visual identity: colours, lighting, wardrobe lane.
-- [ ] Boundaries written down.
+- [ ] Niche chosen where interest, demand, and sustainability overlap.
+- [ ] Stage name and one handle for every platform.
+- [ ] 3 voice adjectives that narrow things down.
+- [ ] Look defined: colours, lighting, wardrobe range.
+- [ ] Limits written down.
 - [ ] Positioning statement completed.
-- [ ] Bio, Topic, and menu all say the same thing.
+- [ ] Bio, Topic, and Tip Menu say the same thing.
 
 ## Sources
 

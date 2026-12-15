@@ -1,141 +1,108 @@
 ---
+description: "Learn what a token is worth, how to build a Tip Menu that viewers can buy from, and how to price private shows, group shows, and the Fan Club."
 related:
   - advanced-pricing
   - offer-architecture
   - fanclub-recurring-revenue
-date: 2026-12-10
-description: "Pricing is the part new models rush, and the part that decides whether a busy room earns anything. Here is how tokens, prices and tip menus work."
+date: 2026-12-15
 ---
 # 6. Tokens, Pricing & Your Tip Menu
 
 *Phase: FOLLOW · Where the money is actually made.*
 
-Pricing is the part new models rush. It's also the part that decides whether a busy room
-earns anything. This guide covers what a token is worth, how to build a Tip Menu people
-can actually buy from, and the one platform rule about menus that catches people out.
+Stripchat states that **1 token is worth USD 0.05 to the model**. That value sets every price on your Tip Menu. This guide covers the token value, the Tip Menu rule that catches new models, and how to price the main offers.
 
-## The only number that matters
+## Convert tokens to money before you set a price
 
-Stripchat states that **one token is worth $0.05 to the model**. Everything else follows:
+Every token price has a USD value. Use the value to check the price before you publish it.
 
-- A 10-token item is about $0.50 to you.
-- A 100-token item is about $5.00.
-- A 500-token night is about $25.00 before tax.
+- A 10-token item returns USD 0.50 to you.
+- A 100-token item returns USD 5.00.
+- A 500-token night returns USD 25.00 before tax.
 
-That's a gross platform calculation, not take-home pay and not a forecast. But it's the
-conversion you need in your head when you look at a menu full of round numbers.
+The calculation is tokens × USD 0.05. The result is a gross platform value, not take-home pay and not a forecast. Keep the conversion in mind when you look at a menu of round token numbers.
 
-## Why the menu matters
+## Why the Tip Menu matters
 
-Stripchat's StripScore article lists a **well-described Tip Menu** among its factors. The
-practical reason is simpler: a menu removes friction. A viewer who has to ask what
-something costs usually doesn't.
+Stripchat's StripScore article lists a **well-described Tip Menu** among its factors. A Tip Menu also removes friction. A viewer sees the activity and the price. The viewer pays without asking. You set the price in advance, so no viewer has to negotiate with you.
 
-It also does something subtler — it lets people spend without feeling like they're
-negotiating with a person. The price is already decided, by you, in advance.
+## The Tip Menu rule new models miss
 
-## The rule about menus nobody mentions
+Stripchat's Tip Menu article says that the model is obliged to perform an activity after a viewer pays for the activity through the Tip Menu. Two consequences follow.
 
-Stripchat's Tip Menu documentation says that once a menu activity is paid for, the model
-is expected to perform it.
+- **List only activities you are willing and able to perform.** A paid request can arrive on a difficult day, from any viewer. Do not list an activity for the price you would accept only in a good mood.
+- **Use Stripchat's support and refund process if you cannot fulfill a request.** Do not improvise a substitute and do not accept payment outside the platform.
 
-That has two consequences:
+A short menu you can always deliver works better than a long menu you resent.
 
-- **Only list what you are willing and able to do**, on a bad day, with a headache, for a
-  stranger. Not what you'd do for the right tip.
+## Design the menu in tiers
 
-- **If something can't be fulfilled**, use the platform's current support and refund
-  process rather than improvising or taking payment elsewhere.
+A menu with an easy entry point and a clear top price is easier to buy from.
 
-A shorter menu you can always deliver beats a long one you resent.
+- **2 or 3 impulse items.** Low price, quick to deliver, easy to accept.
+- **A few mid-tier items.** These do most of the selling.
+- **1 or 2 anchor items.** A higher price makes the mid-tier items look reasonable.
 
-## Designing the menu
-
-Build it in tiers, so there's an obvious entry point and an obvious ceiling:
-
-- **Two or three impulse items.** Cheap, instant, easy to say yes to.
-- **A few mid-tier items.** These do most of the work.
-- **One or two anchor items.** Higher price, which makes the middle look reasonable.
-
-Then:
-
-- **Describe what happens, not just the price.** "Spin the wheel and I do what it lands
-  on (30 tk)" converts; "Wheel — 30 tk" doesn't.
-
-- **Name things plainly.** Ambiguous items get asked about, not bought.
-- **Don't list thirty options.** Decision fatigue costs you sales.
-- **Bundle deliberately** — three of something at a small saving, or a goal that unlocks
-  a set.
-
-- **Use a Goal** to give spending a target, and note that an Epic Goal can keep
-  accumulating while you're offline.
+- **Describe what happens.** "Spin the wheel and I do what it lands on (30 tokens)" tells a viewer what they buy. "Wheel: 30 tokens" does not.
+- **Name each activity plainly.** An ambiguous item gets a question, not a payment.
+- **Keep the list short.** A menu of 30 options makes the choice harder.
+- **Bundle on purpose.** Offer 3 of an activity for a small saving, or use a Goal for a set of photos.
+- **Use a Goal** to give spending a target. An Epic Goal can keep collecting while you are offline.
 
 {% include figures/menu-ladder.html caption="Example: the shape of a menu. The middle tier does most of the selling, and the anchor above it makes the middle look reasonable." %}
 
-## An example menu (adapt the items and prices)
+## Example menu (adapt the items and prices)
 
 | Item | Tokens | You receive | Role |
 | --- | ---: | ---: | --- |
-| Shout-out and a hello | 10 | $0.50 | Impulse |
-| Pick the music | 20 | $1.00 | Impulse |
-| Small request | 30 | $1.50 | Mid |
-| Spin the wheel or a dare | 50 | $2.50 | Mid |
-| Toy control, if you use one | 75 | $3.75 | Mid |
-| Extended request | 100 | $5.00 | Anchor |
+| Shout-out and a hello | 10 | USD 0.50 | Impulse |
+| Pick the music | 20 | USD 1.00 | Impulse |
+| Small request | 30 | USD 1.50 | Mid |
+| Spin the wheel or a dare | 50 | USD 2.50 | Mid |
+| Toy control, if you use one | 75 | USD 3.75 | Mid |
+| Extended request | 100 | USD 5.00 | Anchor |
 | Private show | your rate | your rate | Separate offer |
 
-The shape matters more than the items: three cheap things, three that do the work, one that
-makes the rest look reasonable. Convert each row to cash before you publish it, so you know
-what a “small” request actually pays.
+Treat the table as a shape, not a script. The shape is 2 or 3 cheap items, 3 mid-tier items that do most of the work, and 1 anchor above them. Convert each row to currency before you publish the menu, so you know what a "small" request pays.
 
-Three complete menus — non-nude, teasing, and kink — priced line by line and ready to cut
-down, are in [tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}).
-
-Treat this as a shape, not a script. Your prices should reflect your comfort, your time,
-and what your audience actually buys.
+Three complete menus (non-nude, teasing, and kink) are in [Tip Menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}). Adapt the items and prices to your comfort, your time, and what viewers buy.
 
 ## Private, group, and ticket shows
 
-- **Private** — one-to-one at your per-minute rate. Depending on settings, others may be
-  able to watch without chatting.
+- **Private show.** One-to-one paid time at your per-minute rate. Depending on your settings, other viewers may watch without chatting.
+- **Group show.** Several paying viewers at once, billed per minute.
+- **Ticket show.** A fixed entry price instead of a per-minute rate.
 
-- **Group** — several paying viewers at once, billed per minute.
-- **Ticket** — a fixed entry price instead of a per-minute rate.
-
-Pick **one** to start. Price it as a clear step up from tips rather than a slightly bigger
-tip.
+Start with one of these. Set the price as a clear step above your menu prices, not as a slightly larger tip.
 
 ## Fan Club
 
-A subscription with tiers you define. It's the closest thing to predictable income on the
-platform, and a small base of members stabilises a variable month. Decide what membership
-actually gets someone — attention, early access, polls, content — before you set a price.
+Stripchat's ways-to-earn article lists the Fan Club as an earning route. A Fan Club is a subscription with tiers you define. A small group of members gives you income that does not depend on every new session. Decide what a member receives before you set the price: your attention, early access, polls, or exclusive content.
 
-## Pricing habits that help
+## Pricing habits
 
-- **Look at real money, not token numbers**, when you set anything.
-- **Test one change at a time** and give it enough sessions to mean something.
-- **Raise prices gradually** as demand grows; underpricing is the more common error.
-- **Keep honest scarcity honest.** "Tonight only" only works if it's true.
+- **Look at the money, not the token number**, when you set a price.
+- **Change one price at a time** and give the change several sessions before you judge it.
+- **Raise prices in small steps** as demand grows. Underpricing is a common mistake.
+- **Keep any scarcity claim true.** A "tonight only" offer works only when the offer is real.
 
 ## Common mistakes
 
-- Pricing by the token number instead of the dollar value.
-- A menu of options with no descriptions.
-- Listing things you'd rather not do, because the price looked good.
-- Never revisiting prices after the first month.
-- Treating private shows and the Fan Club as optional extras rather than the higher-value
-  rungs.
+- Setting prices by the token number instead of the USD value.
+- Listing activities with no description.
+- Adding an activity you dislike because the price looks good.
+- Never checking prices again after month one.
+- Treating private shows and the Fan Club as optional extras rather than higher-value offers.
 
 ## Checklist
 
-- [ ] Menu built in tiers, every item described.
-- [ ] Prices converted to real money before deciding.
+- [ ] Tip Menu built in tiers, with every item described.
+- [ ] Prices converted to USD before deciding.
 - [ ] Only activities I will actually perform are listed.
 - [ ] One anchor item.
 - [ ] A Goal set (Epic Goal optional).
 - [ ] One private-style offer priced.
-- [ ] Fan Club tiers and perks defined.
+- [ ] Fan Club tiers and benefits defined.
 
 ## Sources
 

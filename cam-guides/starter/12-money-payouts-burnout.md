@@ -1,116 +1,93 @@
 ---
+description: "How to turn token earnings into a cash figure you can plan with, choose a payout method from your Payment Settings, keep records and spot burnout."
 related:
   - financial-management
   - legal-tax-compliance
   - longevity-sustainability
-date: 2026-12-10
-description: "You can run a good room and still get caught out by payout timing, a tax deadline or exhaustion. Here is how to keep the business and yourself healthy."
+date: 2026-12-15
 ---
 # 12. Money, Payouts, Taxes & Burnout
 
 *Phase: END · Keep the business healthy, not just the stream.*
 
-You can run a good room and still get caught out by payout timing, a tax deadline, or
-exhaustion. This guide covers what you're actually earning, how to get paid without
-guessing, and how to still be doing this in a year.
+A good week on camera does not pay a tax bill or replace sleep. This guide shows how to convert tokens into a cash figure you can plan with. It also covers payout methods, records, tax and burnout.
 
 ## What you actually earn
 
-Stripchat states that **one token is worth $0.05 to the model**. That's the constant.
+Stripchat's Help Centre states that 1 token is USD 0.05 for the model. Convert a token count into cash before you judge the figure:
 
-What varies is what the viewer paid for it. Token prices change with package size, and
-Stripchat's payout article describes the model's share as averaging above 55% of user
-spending — with the percentage shifting as package sizes change, while your per-token
-value stays at $0.05.
+- 20 tokens is USD 1.00.
+- 100 tokens is USD 5.00.
+- 1,000 tokens is USD 50.00.
 
-Practical translation: **tokens × $0.05 is a gross figure**, before tax, before any
-conversion or fees, and not a forecast of what a month will bring.
+Those numbers are gross, before tax, currency conversion and fees. Stripchat's payout article describes the model's share as averaging above 55% of what users spend. The article also explains that the share changes with the size of the token package. The token value for the model stays at USD 0.05. Your token count is the figure you control.
 
-## Getting paid
+## Get paid without guessing
 
-Payout mechanics are the most volatile thing on this platform, and the most commonly
-mispublished in guides.
+Payout day, method, minimum, fees and delivery time vary by provider and by country. Treat any guide that quotes one fixed set of numbers as out of date, including an older version of this page.
 
-- **Payout day, methods, minimums, fees, and delivery times vary by provider and by
-  country.** Stripchat publishes a current payment-methods article and a separate
-  payout-timing article.
+- Open Payment Settings in your account and read the options listed for your country.
+- Read Stripchat's current payment methods article and its payout timing article before you plan a date.
+- Choose a method from your own list, and write down the minimum and the fee beside it.
+- Expect a wait. Stripchat's payout timing article gives delivery estimates by provider, and some methods take business days.
 
-- **Your Payment Settings are the authority** for what's available to you, what the
-  minimum is, and what it costs.
+Do not plan a rent payment around the morning a payout may arrive. Budget from money already in your account.
 
-- **Delivery isn't instant across the board.** Some methods are same-day; others take
-  business days. Plan for the slower case.
+## Keep records from day 1
 
-So: choose your method from what your own Payment Settings actually offer, read the
-current article before you rely on a date, and don't budget around money arriving on a
-specific morning.
+A spreadsheet with 1 row per stream answers most money questions later. Use columns for the date, hours live, tokens earned, the USD value and a short note.
 
-If a guide — including an older version of this one — quotes a fixed weekday, a fixed
-minimum, or a list of "the" methods, treat it as out of date.
+- Revenue per hour is the USD value divided by the hours live.
+- Keep receipts for anything you buy for the work: lighting, a microphone, props, a share of your internet.
+- Save the statement each time a payout arrives.
 
-## Keep records from day one
-
-- A simple spreadsheet: date, hours live, tokens earned, converted amount.
-- **Revenue per hour**, calculated weekly — it's the dominant published StripScore input
-  and the only metric that tells you whether a change worked.
-
-- Receipts for anything you buy for the work: lighting, mic, props, a share of internet.
-
-Ten minutes a week now saves a painful weekend later.
+Check the totals once a week. Ten minutes on a Sunday saves an afternoon with your tax forms.
 
 ## Tax
 
-Stripchat's tax article states that models are responsible for declaring their earnings
-and filing their own returns. That's the platform's position; your obligations depend on
-where you live.
+Stripchat's Help Centre states that models declare their earnings and file their own tax returns. What you owe depends on where you live, so treat the income as taxable until a qualified local adviser tells you otherwise.
 
-- Assume the income is taxable until a local professional tells you otherwise.
-- Keep business and personal money separate where practical.
-- Ask an accountant who has handled creator or self-employment income before.
-- This site can't tell you your local rules, and neither can a forum thread.
+- Keep work money separate from personal money where you can.
+- Ask an accountant who has handled self-employment or creator income before.
+- Check the official tax website for your country. A forum reply is not a source.
+
+This site cannot tell you your local rules.
 
 ## Disputes and deductions
 
-Payment disputes happen on every platform. Stripchat publishes how it handles them —
-read that article rather than a summary, since the details matter.
+Read Stripchat's own articles on payments and disputes before you rely on a forum summary. Keep your records accurate enough to answer a question about one payment.
 
-- Keep your records accurate enough to respond if something is queried.
-- Don't accept "deals" that route payment outside tokens; accepting non-token payment for
-  platform activity is prohibited, and it's also how people get burned.
-
-- Report suspicious behaviour through the platform's own channels.
+- Accept tokens only. The Help Centre states that payment other than tokens for platform activity is strictly prohibited. The article also says models who request other payments can be banned.
+- Decline an offer to pay by bank transfer, a payment app or a gift card. Report the request through the platform.
+- Report suspicious messages through the platform's own reporting route.
 
 ## Burnout
 
-Burnout ends more cam careers than bad pricing does.
+Watch for these signs before your earnings fall: dreading the stream, snapping at chat and sleeping badly. Streaming to pay a bill, rather than because you want to be there, is another sign.
 
-- **Take your days off.** Stripchat states there's no ranking penalty for time away.
-- **Set hours you can repeat**, and protect sleep more than you protect the schedule.
-- **Keep boundaries with viewers**; you don't owe unlimited free time.
-- **Watch the early signs**: dread before streaming, irritability, withdrawing, streaming
-  to avoid something rather than because you want to.
+- Set hours you can repeat, and protect sleep ahead of the schedule.
+- Take the days off you planned. Stripchat's StripScore article states that days off carry no penalty.
+- Keep boundaries with viewers. You do not owe anyone free time after the stream ends.
+- Stop earlier than you think you need to. A week off costs less than a month of pushing.
 
-- **Stop earlier than you think you need to.** A week off costs less than a month of
-  forcing it.
+If you feel hopeless or unsafe, contact a local doctor or crisis service. This site cannot provide crisis support.
 
-## Scaling without wrecking it
+## Grow without overworking
 
-- Add one revenue stream at a time — Fan Club, albums, group shows — and learn it before
-  adding the next.
-
-- Raise prices as demand grows rather than adding hours.
-- Reinvest in the thing that's actually limiting you: usually audio, then light.
-- Don't multistream if it costs you attention or quality.
+- Add 1 income stream at a time, such as the Fan Club, albums or group shows. Learn it before you add the next.
+- Raise a price when demand grows instead of adding hours.
+- Improve the weakest part of your setup first. That is usually sound.
+- Skip multistreaming if it splits your attention or lowers the quality.
 
 ## Checklist
 
-- [ ] Payout method chosen from my actual Payment Settings.
-- [ ] Current payment article read; minimum and timing confirmed.
+- [ ] Payout method chosen from the options in my Payment Settings.
+- [ ] Current payment and payout timing articles read; minimum and delivery time noted.
 - [ ] Earnings spreadsheet started.
-- [ ] Revenue per hour calculated weekly.
+- [ ] Revenue per hour calculated each week.
 - [ ] Local tax guidance or an adviser identified.
-- [ ] Days off scheduled and defended.
-- [ ] Warning signs of burnout known.
+- [ ] Days off scheduled and protected.
+- [ ] Warning signs of burnout written down and visible.
 
 ## Sources
 

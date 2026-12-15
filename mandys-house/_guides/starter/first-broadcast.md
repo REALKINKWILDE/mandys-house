@@ -3,32 +3,28 @@ title: "Your First Broadcast, Step by Step"
 level: starter
 order: 7
 subtitle: "The first stream is for learning, not earning."
-description: "Your first broadcast will feel awkward, and the people watching will notice far less than you think. Here is a simple plan for getting through it."
+description: "A plan for your first broadcast: the five-minute check, going live, talking to a quiet room, holding a boundary, and ending the stream well."
 reading_time: 3
 related:
   - equipment-tech-setup
   - converting-viewers
   - retention-community
-date: 2026-12-10
+date: 2026-12-15
 ---
-Your first broadcast will feel awkward, and the people watching will not notice nearly as
-much as you think. The goal is to get through it, learn the controls, and build a routine
-worth repeating.
-
-Treat the first few streams as practice with an audience, not a performance review.
+You may feel awkward during your first broadcast. Viewers usually notice less than you expect. The aim is to finish the stream, learn the controls, and find a routine you can repeat. Treat the first few streams as practice with an audience, not as a performance review.
 
 ## The night before
 
-- Finish the profile: bio, menu, Goal and Topic, gallery, background, schedule ([profile guide]({{ '/guides/starter/build-your-profile/' | relative_url }})).
-- Do a **private test** of camera, microphone, light, and connection ([equipment guide]({{ '/guides/starter/equipment-tech-setup/' | relative_url }})).
+- Finish the profile: bio, Tip Menu, Goal and Topic, gallery, background, and schedule ([profile guide]({{ '/guides/starter/build-your-profile/' | relative_url }})).
+- Test camera, microphone, light, and connection in a private session ([equipment guide]({{ '/guides/starter/equipment-tech-setup/' | relative_url }})).
 - Decide your **limits for this stream** and write them down.
-- Write your **room rules** — they save you improvising later.
-- Put water and something to eat within reach. You'll talk more than you expect.
+- Write **room rules** for your room. The rules save you from improvising later.
+- Put water and food within reach. You will talk more than you expect.
 
 ## The five-minute check
 
 - [ ] Camera at eye level, framing correct.
-- [ ] Mic tested and unmuted.
+- [ ] Microphone tested and unmuted.
 - [ ] Light in front of you.
 - [ ] Wired connection; other apps closed.
 - [ ] Goal and Topic set for this session.
@@ -38,77 +34,69 @@ Treat the first few streams as practice with an audience, not a performance revi
 
 {% include figures/frame.html caption="Example: eye-level framing. Keep a strip of headroom above the head, put the eyes in the upper part of the frame, and let the shoulders fill the bottom." %}
 
-## Going live
+## Start the broadcast
 
 {:.steps}
 
-1. **Start the broadcast** and check the preview actually looks and sounds right.
-2. **Confirm your chat and moderation settings.**
-3. **Say hello to an empty room.** People arrive quietly, and a room that looks dead stays dead.
-4. **Introduce yourself briefly** — who you are, what you're doing tonight, and the Goal.
-5. **Mention the Tip Menu once**, casually. Then get on with the show.
+1. **Start the broadcast.**
+2. **Check the preview** for image and sound.
+3. **Check your chat and moderation settings.**
+4. **Say hello to an empty room.** Viewers arrive quietly, and a room that looks inactive stays empty.
+5. **Introduce yourself briefly.** Say who you are, what you are doing tonight, and the Goal.
+6. **Mention the Tip Menu once**, in a casual way.
 
-## Talking when nobody's there
+## Talk while the room is quiet
 
-This is the skill that separates a quiet room from a dead one.
+- **Describe what you are doing.** Say what you are doing, what you are thinking, and what comes later.
+- **Act as if the room is full.** A viewer is often watching without typing.
+- **Ask easy questions.** If nobody answers, answer the questions yourself.
+- **Greet a viewer by name** when they speak. Viewers notice when you use their name.
 
-- **Narrate.** What you're doing, what you're thinking, what's coming later.
-- **Treat the room as full.** Someone is almost always watching without typing.
-- **Ask easy questions** and answer them yourself if nobody does.
-- **Greet by name** the moment someone speaks — it's the single highest-return habit in
-  the first month.
+## When a viewer tips
 
-## When someone tips
+- **Thank the viewer by name** and mention the activity or the amount.
+- **Deliver what the Tip Menu says**, promptly.
+- **Treat every viewer as a person.** Thank a bigger tipper without making a smaller tipper feel ignored.
 
-- **Acknowledge it specifically**, using their name.
-- **Deliver what the menu says**, promptly and without sighing about it.
-- **Thank them like a person**, not a transaction.
-- Recognise bigger spenders without making smaller ones feel like props.
+## When a viewer asks for something you will not do
 
-## When someone asks for something you won't do
+- **"Not tonight" is a complete answer.** You do not owe a reason or an apology.
+- **Offer an alternative** if you have one: "Not that, but here is what I do."
+- **Mute or ban a viewer who keeps asking** after a clear no. A tip does not give a viewer permission to ask again.
+- **Decline a request that breaks the rules** and report the request where the platform provides a report option.
 
-- **"Not tonight" is a complete sentence.** You don't owe a reason, and you don't owe an
-  apology.
+A clear no is easier to manage than a boundary you negotiate every time.
 
-- **Offer the alternative** if you have one: "not that — but here's what I do".
-- **Mute or ban** anyone who pushes after a clear no. A tip is not a permission slip.
-- If a request is against the rules, decline and, where relevant, report it.
+## End the stream
 
-Declining costs you less than you think. Rooms that respect a boundary tend to last longer
-than rooms that negotiate every one.
-
-## Ending well
-
-- Give a **two-minute warning** so nobody feels cut off.
-- Thank people by name where you can.
-- Say when you're next live.
-- Stop the broadcast cleanly rather than vanishing mid-sentence.
+- **Give a two-minute warning** so no viewer feels interrupted.
+- **Thank viewers by name** where you can.
+- **Say when you will next be live.**
+- **Stop the broadcast cleanly.** Do not disappear mid-sentence.
 
 ## After the stream
 
-Ten minutes, no more:
+Ten minutes is enough.
 
-- Note three things: what worked, what dragged, what you'd change.
-- Check the numbers — viewers, tips, follows, and how long people stayed.
-- Fix one profile detail that clearly wasn't pulling its weight.
-- Decide the next stream's date **before** you close the laptop.
+- Write 3 notes: what worked, what dragged, and what you will change.
+- Check the numbers: viewers, tips, follows, and how long viewers stayed.
+- Fix one profile detail that did not work.
+- Choose the date of the next stream **before** you close the laptop.
 
-## Managing expectations
+## Manage expectations
 
-Stripchat describes successful models as building on skill, effort, and consistency. Your
-first stream may earn almost nothing, and that's calibration rather than failure.
+Stripchat describes successful models as building on skill, effort, and consistency. Your first stream may earn almost nothing. Treat that result as information, not as failure.
 
-The models who do well are rarely the ones with the best first night. They're the ones who
-come back, adjust one thing, and repeat.
+Models who do well often return, adjust one thing, and repeat. A strong first night predicts little about month three.
 
 ## Checklist
 
-- [ ] Tech tested before going live.
+- [ ] Technology tested before going live.
 - [ ] Pre-stream check completed.
 - [ ] Room greeted; Goal set.
-- [ ] Menu followed; limits held.
-- [ ] Ended with a next-stream call-out.
-- [ ] Stats reviewed; one improvement noted.
+- [ ] Tip Menu followed; limits held.
+- [ ] Ended with a date for the next stream.
+- [ ] Statistics reviewed; one improvement noted.
 
 ## Sources
 

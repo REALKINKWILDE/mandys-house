@@ -2,125 +2,105 @@
 title: "Offer Architecture & the Upsell Ladder"
 level: intermediate
 order: 2
-subtitle: "Design how money flows, instead of hoping for tips."
-description: "Build an offer ladder: tips, private shows, albums and Fan Club tiers that fit together, each at a higher price with a clear reason to exist."
+subtitle: "Design how money moves through your room, instead of hoping for tips."
+description: "Map an offer ladder from free chat to private shows, albums and Fan Club tiers, with a clear price and a reason to buy at every rung."
 reading_time: 4
 related:
   - tokens-pricing-tip-menu
   - advanced-pricing
   - converting-viewers
   - fanclub-recurring-revenue
-date: 2026-12-10
+date: 2026-12-15
 ---
-Beginners have one price point and hope. A working account has an **architecture**: a
-deliberate sequence of offers at rising price points, each with a clear reason to exist.
-
-Stripchat's StripScore article names a described Tip Menu and revenue among its factors,
-so the structure of your offers matters twice — once for conversion, once for how the
-platform reads the room.
+A new account often has one price point and a hope. A working account has a ladder: offers at rising prices, each with a stated reason to exist. Stripchat's StripScore article lists a well-described Tip Menu among the factors in its own score. The shape of your offers matters to conversion, and to the profile Stripchat describes.
 
 ## The ladder
 
-Every viewer is somewhere on this ladder, moving up or leaving:
+A viewer sits at one rung and either moves up or leaves.
 
-| Rung | Offer | Price band | What it does |
+| Rung | Offer | Price band | Job |
 |---|---|---|---|
 | 0 | Free chat, public show, follow | free | Attention and trust |
 | 1 | Small interactive tips | low | First purchase, habit |
-| 2 | Menu items, games, dares | low–mid | Repeat spending |
-| 3 | Private, group, ticket show | mid–high | Bigger transactions |
-| 4 | Custom content, paid albums | mid–high | Offline income |
-| 5 | Fan Club | recurring | Predictable income |
+| 2 | Tip Menu items, games, dares | low to mid | Repeat spending |
+| 3 | Private, group or ticket show | mid to high | Larger single payments |
+| 4 | Custom content, paid albums | mid to high | Income while you are offline |
+| 5 | Fan Club | monthly | Predictable income |
 
-Nobody climbs all of it, and you shouldn't expect them to. The job is to make each step
-**obvious, affordable, and worth taking** for the people already inclined.
+No viewer buys every rung. Your job is to make each rung obvious, affordable and worth taking for the viewers already interested.
 
-Priced in tokens, the same ladder looks like this: a tip at 10–25 tokens, a menu request at
-30–100, a private at several hundred, an album or custom set at 300–500, and a Fan Club tier
-that costs less than one private per month. The gaps matter more than the numbers — each rung
-should be a clear step, not a rounding error.
+In tokens, the ladder can look like this. These numbers are examples. A tip sits at 10 to 25 tokens, a menu item at 30 to 100, and a private show at several hundred. An album or custom set sits at 300 to 500, and a Fan Club tier at less than 1 private show per month. The gaps matter more than the exact figures. Each rung should be a clear step, not a rounding error.
 
-Three complete menu examples, priced rung by rung, are in
-[tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}).
+[Tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) contains 3 complete menus priced rung by rung.
 
-## Designing each rung
+## Design each rung
 
-**Rungs 1–2 — tips and menu.** Impulse-friendly. Cheap enough to say yes, described
-clearly enough to know what happens. These create the *habit* of spending on you, which
-is worth more than any single tip.
+**Rungs 1 and 2: tips and menu items.** Keep these easy to buy. A price low enough to say yes, with a description clear enough that the viewer knows what happens next. These sales create the habit of spending on you.
 
-**Rung 3 — private, group, ticket.** The step up. Price it clearly above menu items, say
-exactly what's included before the timer starts, and deliver. Private show ratings are
-one of the factors Stripchat lists for StripScore — and, more practically, they're what
-future buyers look at.
+**Rung 3: private, group and ticket shows.** Set the price clearly above menu items. State what is included before the timer starts. Stripchat lists private show rating as a factor in StripScore, and future buyers can see the rating.
 
-**Rung 4 — content.** Albums and customs that earn while you're offline. Keep some public
-content so people can see what they'd be buying.
+**Rung 4: content.** Paid albums and custom sets keep earning while you are offline. Keep some public content so a viewer can see the style before buying.
 
-**Rung 5 — Fan Club.** Recurring revenue with tiers you define. The point isn't to sign
-everyone up; it's to run a small base that renews because it gets real value.
+**Rung 5: Fan Club.** Recurring income from tiers you set. The aim is a small base that renews because the perks are real, not the largest possible member count.
 
-## The rule about offers
+## The rule about Tip Menu offers
 
-Stripchat's Tip Menu documentation says that once a menu activity is paid for, the model
-is expected to perform it. Two consequences:
+Stripchat's Tip Menu article says the model is obliged to perform an activity once a viewer has paid for it. That rule has 2 consequences.
 
-- **Only offer what you're willing and able to deliver**, including on a bad day.
-- **If something can't be delivered**, use the platform's current support and refund
-  route rather than improvising — and never take payment outside tokens, which the Help
-  Centre explicitly prohibits for platform activity.
+- Offer only what you are willing and able to do, including on a bad day.
+- If you cannot deliver an activity, use the platform's current support and refund process. Do not improvise a private arrangement. Accepting payment other than tokens for platform activity is prohibited.
 
-An architecture you can always honour is worth more than a longer menu you dread.
+A short menu you can always honour is worth more than a long menu you dread.
 
-## Upselling without pushing
+## Recommend the next step
 
-Upselling, done properly, is **recommending the next step to someone already engaged**.
+An upsell is a recommendation for the next step, made to a viewer who is already engaged.
 
-- **Read intent.** Someone tipping the same small item three times is telling you they
-  want more of it. Offer the bundle or the private.
+- Read intent. A viewer who tips the same item 3 times wants more of it. Offer the bundle or the private show.
+- Sequence the ask: greet, connect, give something free, then suggest 1 next step.
+- Ask once. Several offers at the same moment stall a decision.
+- Time the ask after a good moment, not in a silence.
+- Accept a no. The next yes is easier when the last no was respected.
 
-- **Sequence it.** Greet → connect → deliver the free value → suggest one next step.
-- **One ask at a time.** Three competing asks produce paralysis.
-- **Time it.** After a good moment, not in a silence.
-- **Accept a no.** The next yes is easier if the last no was respected.
+## Bundles
 
-## Bundles and packages
+- "3 of that for a small saving" raises the average payment.
+- "Private show plus an album" turns 2 small decisions into 1 larger one.
+- A Fan Club tier can bundle content you already hold instead of inventing a new perk.
 
-- "Three of that for a small saving" raises average transaction value.
-- "Private plus album" bundles increase the size of a single decision.
-- Fan Club tiers can bundle content access rather than inventing new perks.
+## Remove friction
 
-## Reduce friction
+- Show exact prices that match your Tip Menu.
+- Check that the menu reads clearly on a phone.
+- Write 1 line for a viewer who has never bought a token before.
+- Do not write "DM me for prices". Every unanswered question is a sale you nearly made.
 
-- Exact prices, visible, correct.
-- A menu that makes sense on a phone.
-- Clear instructions for someone who has never bought anything on the platform.
-- No "DM me for prices" — every unanswered question is a sale you nearly had.
-
-## A starter architecture (adapt it)
+## A starter ladder to adapt
 
 1. **Free:** conversation and the public show.
-2. **Tips:** a greeting, music choice, a small request.
-3. **Menu:** wheel or dare, toy control, an extended request.
-4. **Private:** per-minute, described before it starts.
-5. **Album:** one paid set, promoted in the room.
-6. **Fan Club:** three tiers with perks you can actually maintain.
+2. **Tips:** a greeting by name, a song choice, a small request.
+3. **Tip Menu:** wheel, dare, toy control, an extended request.
+4. **Private show:** per minute, described before it starts.
+5. **Album:** one paid set, mentioned in the room.
+6. **Fan Club:** 3 tiers with perks you can keep up every month.
+
+These are options to adapt, not a sequence to finish in one week.
 
 ## Common mistakes
 
-- One offer, so interested viewers have nowhere to go.
-- Six rungs at launch, none maintained.
-- Upselling before any connection exists.
-- Undescribed offers that create doubt instead of desire.
-- Ignoring the recurring rung entirely.
+- One offer only, so interested viewers have nowhere to go.
+- Launching 6 rungs and maintaining none.
+- Recommending an upsell before any conversation.
+- Offers with no description, which create doubt.
+- Leaving out the recurring rung.
 
 ## Checklist
 
-- [ ] Ladder mapped from free to recurring.
+- [ ] Ladder mapped from free chat to recurring income.
 - [ ] Each rung has a price and a description.
 - [ ] Every offer is one I will actually perform.
 - [ ] One bundle defined.
-- [ ] Private offer described with expectations.
+- [ ] Private show described, with expectations stated.
 - [ ] Fan Club tiers defined.
 - [ ] In-room upsell flow practised.
 

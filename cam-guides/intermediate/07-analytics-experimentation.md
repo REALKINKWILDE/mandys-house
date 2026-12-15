@@ -1,114 +1,95 @@
 ---
-description: "A small analytics setup you will actually keep: one spreadsheet, a few numbers, twenty minutes a week, and simple tests that show what works."
+description: "Track a few numbers that show what works: one spreadsheet row per stream, revenue per hour, conversion, retention and one-variable tests."
 related:
   - getting-discovered
   - data-experimentation-scale
   - financial-management
-date: 2026-12-10
+date: 2026-12-15
 ---
 # I7. Analytics & Experimentation
 
-*Level 2 · Replace guesswork with a measurement habit you'll actually keep.*
+*Level 2 · Replace guesswork with a measurement habit you will keep.*
 
-Most models never learn what works, because they never write anything down. This guide
-sets up a deliberately small analytics system — one spreadsheet, a few metrics, twenty
-minutes a week — and shows how to run experiments that produce answers instead of hunches.
+You can run 20 streams and still not know which change worked. A small spreadsheet fixes that. This guide sets up 1 table, a few numbers and a weekly review that takes about 20 minutes.
 
-## The metric hierarchy
+## Choose the numbers in this order
 
-Start with the outcome and work backwards to the things you control:
+Work back from the outcome to the things you control.
 
-1. **Revenue per hour** — the headline. Stripchat's published description of StripScore
-   gives revenue the largest share, which is why it's the number to watch.
+1. Revenue per hour. Stripchat's description of StripScore says revenue roughly accounts for 50 to 80% of the score, which makes this the headline number.
+2. Average payment: USD earned divided by the number of payments.
+3. Conversion: viewer to first tipper, tipper to private show, viewer to Fan Club member.
+4. Retention: returning viewers, and members who renew.
+5. Inputs: hours live, viewers in the room, watch time, follows.
 
-2. **Average transaction value** — how much each spender spends.
-3. **Conversion rates:**
-   - viewer → first tipper
-   - tipper → private
-   - viewer → Fan Club member
-4. **Retention:** returning viewers, member churn.
-5. **Inputs:** hours live, concurrent viewers, watch time, follows.
+If you track nothing else, track 1, 3 and 4.
 
-If you track nothing else, track 1, 3, and 4.
+## Build one spreadsheet
 
-## The spreadsheet
+Use 1 row per stream. These columns cover the numbers above.
 
-One row per stream. Columns:
-
-| Date | Hours | Tokens | USD | Rev/hr | Avg viewers | Follows | Privates | New members | Notes |
+| Date | Hours | Tokens | USD | Revenue/hr | Avg viewers | Follows | Privates | New members | Notes |
 |---|---|---|---|---|---|---|---|---|---|
 
-Two derived columns do the work: `USD ÷ hours`, and conversion rates from the platform's
-own figures. The notes column matters more than it looks — it's where "the wheel sold
-well" and "audio was terrible" get remembered.
+Two columns do most of the work: USD divided by hours, and the conversion rates you read from your dashboard. The notes column matters more than it looks. "Wheel sold well" and "audio was bad" are the details you will otherwise forget.
 
-## Normalise before comparing
+## Compare only like with like
 
-Always express results **per hour** or **per viewer**. A one-hour stream and a five-hour
-stream are not comparable on totals, and a busy Monday tells you nothing about a quiet
-Thursday without the denominator.
+Express results per hour or per viewer. A 1-hour stream and a 5-hour stream cannot be compared on totals. A busy Monday tells you nothing about a quiet Thursday without the denominator.
 
-Rates, not totals.
+## Find the largest drop-off
 
-## Funnel analysis
+Find the step where most viewers stop, then fix that step.
 
-Find the biggest drop-off, and fix that — not the part that looks best in a graph.
+- Many viewers, few tips: the Tip Menu needs clearer items, or the room needs more conversation (guides I2 and I5).
+- Tips, few private shows: check the private show price and description (guide I3).
+- Private shows, no Fan Club members: check the perks and how you promote them (guide I8).
+- Good first visits, few returns: work on retention (starter guide 11).
 
-- **Viewers, few tips** → offer clarity or room energy (I2, I5).
-- **Tips, few privates** → private pricing or description (I3).
-- **Privates, no memberships** → perks or promotion (I8).
-- **Good first visits, poor returns** → retention (guide 11 in the starter series).
+## Run a test
 
-## Running an experiment
+1. Write a hypothesis. Example: "Raising the wheel from 30 to 40 tokens will hold its use and lift revenue per hour."
+2. Change 1 thing.
+3. Run the test on similar streams: same days, similar length, similar promotion.
+4. Measure revenue per hour and the conversion you expected to move.
+5. Decide: keep, revert or change again.
 
-1. **Hypothesis.** "Raising the wheel from 30 to 40 tokens will keep its usage roughly
-   flat and lift revenue per hour."
+Two limits apply to every test. A small sample can be wrong. Camming also depends on season and audience. Do not call a winner after 1 good night. Run the test until you see a pattern, then move on.
 
-2. **One variable.** Change only that.
-3. **Comparable runs.** Same days, similar hours, similar promotion.
-4. **Measure.** Revenue per hour and the specific conversion you expected to move.
-5. **Decide.** Keep, revert, or iterate.
+## Retention
 
-Two honest caveats: **small samples lie**, and camming is seasonal and audience-dependent.
-Don't declare a winner after one good night. Run it long enough to see a pattern, then
-move on.
+- Returning-viewer rate: does the same group come back?
+- Cohorts: do viewers who arrived during a promotion return a week later?
+- Churn: how many members cancel each month?
 
-## Retention, briefly
+These numbers show whether growth is real or only turnover.
 
-- **Returning-viewer rate** — is the same cast coming back?
-- **Cohorts** — do viewers who first arrived during a promotion return a week later?
-- **Churn** — how many members lapse each month?
-
-These are the numbers that decide whether growth is real or just turnover.
-
-## The twenty-minute weekly review
+## The 20-minute weekly review
 
 {:.steps}
+1. **Update the spreadsheet** with the week's streams.
+2. **Calculate revenue per hour** and the main conversions.
+3. **Write 1 win and 1 problem** in the notes.
+4. **Choose 1 change** for next week.
 
-1. **Update the spreadsheet.**
-2. **Compute revenue per hour** and the key conversions.
-3. **Write down one win and one problem.**
-4. **Choose one change** for next week.
-
-That ritual alone puts you ahead of most of the platform — not because the numbers are
-magic, but because most people never look.
+Most models never look at their numbers. The review puts you ahead of them, not because a spreadsheet is magic, but because most people never check.
 
 ## Common mistakes
 
 - Tracking likes and follower counts instead of revenue and conversion.
-- Comparing raw totals across different session lengths.
-- Changing five things, then attributing the result to a favourite.
-- Declaring an experiment won on a tiny sample.
-- Building a dashboard so elaborate you stop updating it.
+- Comparing raw totals across sessions of different lengths.
+- Changing 5 things, then crediting the result to a favourite.
+- Declaring a test won on a tiny sample.
+- Building a dashboard so detailed that you stop updating it.
 
 ## Checklist
 
-- [ ] Spreadsheet created, one row per stream.
-- [ ] Revenue per hour calculated weekly.
-- [ ] Three conversion rates tracked.
-- [ ] Funnel drop-off identified.
-- [ ] One experiment running, with a written hypothesis.
-- [ ] Twenty-minute weekly review scheduled.
+- [ ] Spreadsheet created, 1 row per stream.
+- [ ] Revenue per hour calculated each week.
+- [ ] 3 conversion rates tracked.
+- [ ] Largest drop-off identified.
+- [ ] 1 test running, with a written hypothesis.
+- [ ] 20-minute weekly review scheduled.
 
 ## Sources
 
