@@ -111,8 +111,19 @@ status: "planned" # planned while drafting, published when finished
    npm run content:write  # accepts the regenerated _posts/, _guides/ and category pages
    ```
 
-5. **Commit and push.** Commit the source change together with the regenerated files under
-   `mandys-house/`. CI runs `npm run content:check` and fails if the two sides have drifted.
+5. **Commit and open a pull request.** Commit the source change together with the regenerated
+   files under `mandys-house/`. `main` is protected, so changes land through a pull request:
+
+   ```bash
+   git switch -c content/my-change
+   git add .
+   git commit -m "Describe the change"
+   git push -u origin HEAD
+   gh pr create --fill
+   ```
+
+   CI runs `npm run content:check` and the required **Format and lint** and **Build and
+   audit** checks. Merge once they pass; the regenerated files must be in the same PR.
 
 #### When does an article actually go live?
 
@@ -121,7 +132,7 @@ The site date is derived from the source date: `migrate.py` subtracts `SHIFT` (c
 as `2026-09-02`. Jekyll builds with `future: false`, so:
 
 - **Date already passed (after the shift):** the generated post is included in the next
-  build, so it goes live on the next push to `main` or manual workflow run.
+  build, so it goes live on the next merge to `main` or manual workflow run.
 - **Date in the future:** the post is prepared but hidden. The daily scheduled workflow
   rebuilds the site at 06:17 UTC, with a 12:17 UTC retry in case the first build fails or
   is delayed; on the day the post's generated date arrives it is built and deployed
@@ -146,7 +157,7 @@ Guides have no publish schedule and no status field. Edit the Markdown in
 `cam-guides/<level>/NN-slug.md` (or `cam-guides/safety/<pathway>/NN-slug.md`). Optional
 front matter can set `title`, `description`, `related` and `date`; everything else is
 taken from the heading and body. Then run `npm run content` and `npm run content:write` in
-`mandys-house/`, and commit the source and regenerated files together.
+`mandys-house/`, and commit the source and regenerated files together in a pull request.
 
 ## Running the site locally
 
@@ -166,14 +177,21 @@ npm run check
 
 ## Deploying
 
-Every push to `main` runs `.github/workflows/pages.yml`, which has three gates:
+Every pull request and every merge to `main` runs `.github/workflows/pages.yml`, which has
+three gates:
 
-1. **Format and lint** — prettier, eslint, stylelint, markdownlint (Node 24).
-2. **Build and audit** — Jekyll production build with the Pages base path, then the
-   link/duplicate-id/Liquid/sitemap audit against the built output. Its report is attached to
-   the run summary.
-3. **Deploy** — only if both pass, and only on `main`. Pull requests run gates 1–2 without
-   deploying.
+1. **Format and lint** — `npm audit --audit-level=high`, prettier, eslint, stylelint,
+   markdownlint, the prose lint, and the content drift check (Node 24).
+2. **Build and audit** — Jekyll production build with the Pages base path, PWA offline check,
+   then the link/duplicate-id/Liquid/sitemap audit against the built output. Its report is
+   attached to the run summary.
+3. **Deploy** — only on `main`, after both pass. Pull requests run gates 1–2 without deploying.
+
+`main` is branch-protected: **Format and lint** and **Build and audit** are required, strict
+(up-to-date) checks; a pull request is required (zero approvals, so solo work still flows);
+admin bypass is disabled; force pushes and deletions are blocked. Direct pushes to `main` are
+rejected — open a PR and merge after the checks pass. The `github-pages` environment only
+allows `main`, and Dependabot alerts and security updates are enabled.
 
 Scheduled runs at 06:17 UTC (primary) and 12:17 UTC (retry) rebuild so the next queued
 article goes live on its date, with the retry landing before the Telegram announcement.
@@ -209,6 +227,30 @@ cards all derive from that one value.
 Email for the project lives on Migadu at `mandys.house`: `info@` is the public contact,
 `admin@` is technical and abuse reports, and `stephen@` is the founder's address. None of it
 is hosted here, and nothing in this repository receives mail.
+
+## Security
+
+- **Page headers:** `mandys-house/_includes/head.html` sends `<meta name="referrer"
+  content="no-referrer">` and a Content-Security-Policy meta tag on every normal page. The
+  CSP allows only same-origin scripts, styles, fonts, images and connections, plus the
+  Web3Forms form endpoint; objects and frames are blocked. GitHub Pages does not allow custom
+  HTTP response headers, so `frame-ancestors`, HSTS, COOP and similar header-only controls
+  remain hosting limitations.
+- **No third-party assets:** `check_links.py` fails the build on any off-origin stylesheet,
+  script, font, image or resource hint. The only external request is a contact-form POST to
+  Web3Forms after submission. Its `access_key` in `mandys-house/_data/contact.yml` is public
+  by design (it identifies the destination inbox, not a secret).
+- **Secrets and dependencies:** no keys or credentials are tracked. GitHub secret scanning
+  and push protection are enabled (zero open alerts); Dependabot alerts and security updates
+  are enabled; CI runs `npm audit --audit-level=high`, and Ruby gems are pinned in
+  `Gemfile.lock`.
+- **Workflows:** Actions are pinned to commit SHAs and permissions are scoped per job. The
+  Telegram workflow uses `persist-credentials: false`, exposes the GitHub token only to the
+  state-branch restore/persist steps via `gh auth git-credential`, and redacts bot tokens
+  from errors. `triage.yml` passes untrusted issue text through environment variables only.
+- **Research scrapers:** `scrape_common.py` refuses non-HTTPS URLs and redirects and keeps
+  normal certificate verification on. `scrape_lrb.py` fails closed if the remote certificate
+  is expired rather than disabling TLS checks.
 
 See `mandys-house/README.md` for the full site documentation: content structure, the
 design system, the accessibility baseline and the pre-launch checklist.

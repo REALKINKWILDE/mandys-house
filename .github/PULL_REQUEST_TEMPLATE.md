@@ -11,8 +11,9 @@
 
 ## Checklist
 
-- [ ] `npm run check` passes in `mandys-house/` (format, lint, prose, build, links)
+- [ ] `npm run check` and `npm run content:check` pass in `mandys-house/` (format, lint, prose, build, links, drift)
 - [ ] No third-party fonts, scripts, trackers, or analytics were added
+- [ ] Any CSP or allowed-origin change is deliberate and documented
 - [ ] Pages still pass the accessibility checks, with no new contrast or focus problems
 - [ ] New or changed content is plain English, with sentences of 25 words or fewer
 - [ ] Any changed platform fact has an official source and a last-checked date
