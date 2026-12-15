@@ -8917,8 +8917,7 @@
     display: grid;
     grid-template-columns: 1.9rem minmax(0, 1fr);
     gap: 0.3rem;
-    align-items: baseline;
-    padding-block: 0.35rem;
+    align-items: center;
     border-block-end: 1px solid var(--line);
   }
 
@@ -8931,8 +8930,9 @@
   }
 
   .toc__list a {
-    display: inline-block;
-    min-height: 1.6rem;
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
     color: var(--ink-2);
     text-decoration: none;
     font-size: var(--step--1);
