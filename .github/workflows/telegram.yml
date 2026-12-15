@@ -1,14 +1,17 @@
 name: Post new articles to Telegram
 
-# The journal publishes one article a day, on its date. The site rebuilds at
-# 06:17 UTC, so the feed carries that article a few minutes later; this runs
-# shortly after. The evening run is a safety net for a late or failed morning
-# deploy — posting is idempotent, so a second run usually has nothing to do.
+# The journal publishes one article a day, on its date. The site rebuild is
+# scheduled for 06:17 UTC, but GitHub often queues scheduled runs by an hour or
+# more (recent Pages builds finished between 07:50 and 08:45 UTC). The morning
+# announcement runs at 10:07 UTC to leave headroom for that delay. The evening
+# run is a safety net: it retries anything the morning run failed to send and
+# picks up articles that went live later. Posting is idempotent, so a second
+# run with nothing new does nothing.
 
 on:
   schedule:
-    - cron: "7 7 * * *"
-    - cron: "7 19 * * *"
+    - cron: "7 10 * * *" # morning announce, with headroom after the 06:17 rebuild
+    - cron: "7 19 * * *" # evening retry / catch anything newer
   workflow_dispatch:
     inputs:
       dry_run:
