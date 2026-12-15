@@ -1,0 +1,8 @@
+{%- if include.date -%}
+  <p class="guide-updated">
+    <span class="guide-updated__label">Last updated</span>
+    <time datetime="{{ include.date | date_to_xmlschema }}">
+      {{- include.date | date: '%-d %B %Y' -}}
+    </time>
+  </p>
+{%- endif -%}

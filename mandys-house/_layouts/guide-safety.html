@@ -117,6 +117,9 @@ layout: default
         {% include related-guides.html items=page.related skip=prevg.url skip2=nextg.url %}
       {%- endif %}
 
+      {%- assign updated = page.updated | default: page.date -%}
+      {% include guide-updated.html date=updated %}
+
       <nav class="guide-pager" aria-label="Guide pagination">
         {%- if prevg != false %}
           <a

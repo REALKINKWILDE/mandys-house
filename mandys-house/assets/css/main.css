@@ -10637,6 +10637,33 @@
     white-space: nowrap;
   }
 
+  /* ── last updated stamp ───────────────────────────────────────────────────
+     Sits after the related guides and before the pager so readers can judge
+     how current a guide is without hunting in the hero. */
+  .guide-updated {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.6rem;
+    align-items: baseline;
+    margin-block: var(--space-m) 0;
+    padding-block-start: var(--space-s);
+    border-block-start: 1px solid var(--line);
+    font-size: var(--step--2);
+    line-height: 1.4;
+    color: var(--ink-3);
+  }
+
+  .guide-updated__label {
+    font-family: var(--font-mono);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .guide-updated time {
+    color: var(--ink-2);
+    font-weight: 600;
+  }
+
   /* ── site notice ──────────────────────────────────────────────────────────
      Last element in the document, so a crawler meets it after the content
      rather than before it. Fixed positioning would not change that order and
