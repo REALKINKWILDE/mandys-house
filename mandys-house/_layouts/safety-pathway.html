@@ -49,7 +49,7 @@ layout: default
   </header>
 
   <div class="wrap page__body">
-    <ol class="ix ix--safety" role="list">
+    <ol class="ix ix--safety ix--{{ page.pathway }}" role="list">
       {%- for g in items %}
         {%- assign stage = site.data.safety.stages | where: 'key', g.stage | first %}
         <li class="ix__row">

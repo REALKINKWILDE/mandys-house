@@ -253,7 +253,8 @@
     --lime: #ffb8da;
     --butter: #ffd9e9;
     --lilac: #dcc6ff;
-    --cobalt: #cbb8ff;
+    --cobalt: #cfe4ff;
+    --coral: #ffd4c9;
     --cherry: #ff2e88;
     --on-block: #170810;
     --on-block-soft: #2c111d;
@@ -298,7 +299,8 @@
       --lime: light-dark(#ffb8da, #ff8fc0);
       --butter: light-dark(#ffd9e9, #ffc2de);
       --lilac: light-dark(#dcc6ff, #c9a6ff);
-      --cobalt: light-dark(#cbb8ff, #b79cff);
+      --cobalt: light-dark(#cfe4ff, #9bc2ff);
+      --coral: light-dark(#ffd4c9, #ffb09c);
       --panel: light-dark(#fff8fc, #100b12);
       --panel-ink: light-dark(#1b0e17, #f8eff6);
       --band: light-dark(#f8e6f1, #221521);
@@ -10716,13 +10718,15 @@ body {
   background-size: 100% 58rem;
 }
 
-/* ── header, pill nav, ticker masthead ────────────────────────────────── */
+/* ── header, editorial index nav, ticker masthead ─────────────────────── */
 
 .site-header {
   background: var(--bg);
   animation: none;
   border-block-end: 1px solid color-mix(in oklab, var(--accent-bg) 26%, var(--line));
-  box-shadow: 0 1px 0 color-mix(in oklab, var(--accent-bg) 10%, transparent);
+  box-shadow:
+    inset 0 3px 0 var(--accent-bg),
+    0 1px 0 color-mix(in oklab, var(--accent-bg) 8%, transparent);
 }
 
 .brand__mark,
@@ -10734,27 +10738,77 @@ body {
   min-height: 44px;
 }
 
-@media (min-width: 64rem) {
+@media (min-width: 62.0625rem) {
+  .site-header__inner {
+    gap: var(--space-s);
+  }
+
+  .nav {
+    align-self: center;
+  }
+
   .nav__list {
-    gap: 0.2rem;
-    padding: 0.3rem;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: var(--surface);
-    box-shadow: var(--shadow-sm);
+    align-items: center;
+    gap: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  .nav__item + .nav__item::before {
+    content: "";
+    display: block;
+    width: 1px;
+    height: 1.05rem;
+    margin-inline: 0.35rem 0.45rem;
+    background: var(--line-strong);
+    opacity: 0.6;
   }
 
   .nav__link {
-    border-radius: 999px;
+    position: relative;
+    padding: 0 0.6rem;
+    border-radius: 0;
+    color: var(--ink-2);
+    background: transparent;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
   }
 
+  .nav__link:hover,
+  .nav__link:focus-visible,
   .nav__link[aria-current="page"] {
     color: var(--ink);
-    background: var(--accent-soft);
+    background: transparent;
   }
 
+  .nav__link::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0.6rem;
+    inset-block-end: 0.4rem;
+    display: block;
+    height: 2px;
+    border-radius: 999px;
+    background: var(--accent-bg);
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.18s ease;
+  }
+
+  .nav__link:hover::after,
+  .nav__link:focus-visible::after,
   .nav__link[aria-current="page"]::after {
-    display: none;
+    transform: scaleX(1);
+  }
+
+  .nav__caret {
+    opacity: 0.55;
   }
 }
 
@@ -11231,6 +11285,95 @@ body {
   --hero-line: color-mix(in oklab, var(--on-block) 32%, transparent);
 
   color: var(--hero-ink);
+}
+
+.guide-hero[data-level="safety-online"] {
+  --tone: var(--cobalt);
+}
+
+.guide-hero[data-level="safety-in-person"] {
+  --tone: var(--coral);
+}
+
+.docs__layout[data-level="safety-online"] {
+  --level-tone: var(--cobalt);
+}
+
+.docs__layout[data-level="safety-in-person"] {
+  --level-tone: var(--coral);
+}
+
+.path--online,
+.path--in-person {
+  --cat: var(--cobalt);
+
+  color: var(--on-block);
+  border-block-start: 3px solid var(--on-block);
+}
+
+.path--online {
+  background: var(--cobalt);
+}
+
+.path--in-person {
+  --cat: var(--coral);
+
+  background: var(--coral);
+}
+
+.path--online
+  :is(.path__body, .path__list, .path__title a, .path__cta, .path__kicker, .path__count),
+.path--in-person
+  :is(.path__body, .path__list, .path__title a, .path__cta, .path__kicker, .path__count) {
+  color: var(--on-block);
+}
+
+.path--online .path__list a,
+.path--in-person .path__list a {
+  color: var(--on-block-soft);
+}
+
+.path--online .path__list a:hover,
+.path--in-person .path__list a:hover,
+.path--online .path__cta:hover,
+.path--in-person .path__cta:hover {
+  color: var(--on-block);
+}
+
+.opener--tinted[data-cat="safety-online"] {
+  --wash: var(--cobalt);
+
+  background:
+    radial-gradient(
+      circle at 88% 12%,
+      color-mix(in oklab, var(--cobalt) 26%, transparent),
+      transparent 32rem
+    ),
+    linear-gradient(160deg, color-mix(in oklab, var(--cobalt) 22%, var(--surface)), var(--bg));
+}
+
+.opener--tinted[data-cat="safety-in-person"] {
+  --wash: var(--coral);
+
+  background:
+    radial-gradient(
+      circle at 88% 12%,
+      color-mix(in oklab, var(--coral) 26%, transparent),
+      transparent 32rem
+    ),
+    linear-gradient(160deg, color-mix(in oklab, var(--coral) 22%, var(--surface)), var(--bg));
+}
+
+.ix--online .ix__link:hover,
+.ix--online .ix__link:focus-visible {
+  color: var(--on-cobalt);
+  background: var(--cobalt);
+}
+
+.ix--in-person .ix__link:hover,
+.ix--in-person .ix__link:focus-visible {
+  color: var(--on-block);
+  background: var(--coral);
 }
 
 .guide-hero[data-level="safety-online"],
