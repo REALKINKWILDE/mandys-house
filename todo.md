@@ -34,9 +34,8 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
       Done: every `uses:` in `pages.yml` and `telegram.yml` is pinned to a full commit SHA with a version comment; the existing Dependabot `github-actions` group can keep them updated.
 - [x] **Isolate PR builds from the deploy queue.**
       Done: `pages.yml` uses `group: pages-${{ github.ref }}` (each PR gets its own queue) and `actions/configure-pages` is gated to `github.event_name != 'pull_request'`.
-- [ ] **Harden Telegram posting.**
-      `telegram.py:121-145` retries only 429 and the outer handler catches only `SystemExit` (`:197`), so a `URLError` traceback can expose the bot token URL. `telegram.yml:46-51` keys the cache on `github.run_id`; after cache eviction the script re-seeds silently and skips articles published during the gap.
-      *Fix: catch `URLError`/5xx with backoff, redact URLs in errors, use a stable restore/save cache key or persist state elsewhere.*
+- [x] **Harden Telegram posting.**
+      Done: `telegram.py` retries `URLError`, timeouts, 5xx and 429 with bounded backoff, redacts bot tokens/URLs from all errors, and catches unexpected exceptions without printing tracebacks. Posted state now lives permanently on the `telegram-state` branch (outside `main`, so it never triggers Pages); the first run migrates the existing `telegram-seen-*` cache via `actions/cache/restore`, and state is saved even after a partial failure so retries never double-post.
 - [ ] **Remove or regenerate dead generated data; fix dead prose glob.**
       `_data/manifest.json` uses old title logic and is read by no template. `_build/check_prose.py` lists `news/categories/*.md`, which doesn't exist.
       *Fix: delete/regenerate manifest with a drift check; drop or correct the glob.*

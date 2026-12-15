@@ -36,19 +36,35 @@ jobs:
     name: Post to the channel
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    permissions:
+      contents: write
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with:
-          persist-credentials: false
 
-      # The list of already-posted articles lives in the Actions cache rather
-      # than in the repo. Committing it would trigger the Pages workflow on
-      # every post, and the file would then have to satisfy the formatter for
-      # CI to stay green. Keys include the run id because a cache entry is
-      # immutable once written; restore-keys picks the most recent match.
-      - name: Restore posted list
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+      # The posted list lives on a dedicated telegram-state branch, not in the
+      # Actions cache: cache entries are immutable and are evicted after a few
+      # days, which used to make the script silently re-seed and skip articles.
+      # The branch is outside main, so it never triggers the Pages workflow.
+      - name: Restore posted list from state branch
+        id: state
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git fetch --depth=1 origin telegram-state:refs/remotes/origin/telegram-state 2>/dev/null \
+            && git show refs/remotes/origin/telegram-state:telegram-seen.json > telegram-seen.json; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+            echo "Restored posted list from telegram-state branch."
+          else
+            rm -f telegram-seen.json
+            echo "found=false" >> "$GITHUB_OUTPUT"
+            echo "No telegram-state branch yet; checking legacy cache."
+          fi
+
+      # One-time migration path for the existing telegram-seen-* Actions cache.
+      - name: Restore legacy posted list cache
+        if: steps.state.outputs.found != 'true'
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: telegram-seen.json
           key: telegram-seen-${{ github.run_id }}
@@ -61,3 +77,32 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run }}
           FORCE_LATEST: ${{ inputs.force_latest }}
         run: python3 mandys-house/_build/telegram.py
+
+      - name: Persist posted list to state branch
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ ! -f telegram-seen.json ]; then
+            echo "No posted list to persist."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          blob=$(git hash-object -w telegram-seen.json)
+          tree=$(printf '100644 blob %s\ttelegram-seen.json\n' "$blob" | git mktree)
+
+          if git rev-parse --verify --quiet refs/remotes/origin/telegram-state >/dev/null; then
+            parent=$(git rev-parse refs/remotes/origin/telegram-state)
+            if [ "$(git rev-parse "$parent^{tree}")" = "$tree" ]; then
+              echo "Posted list unchanged; nothing to persist."
+              exit 0
+            fi
+            commit=$(git commit-tree "$tree" -p "$parent" -m "Update Telegram posted list")
+          else
+            commit=$(git commit-tree "$tree" -m "Initial Telegram posted list")
+          fi
+
+          git push origin "$commit:refs/heads/telegram-state"

@@ -11,13 +11,15 @@ Environment
   TELEGRAM_BOT_TOKEN  BotFather token (repository secret)
   TELEGRAM_CHAT_ID    channel id, usually -100… (repository secret)
   FEED_URL            default https://mandys.house/feed.xml
-  STATE_FILE          default telegram-seen.json, cached between runs
+  STATE_FILE          default telegram-seen.json, restored from the
+                      telegram-state branch and saved back after each run
   DRY_RUN             "true": print the message, send nothing
   FORCE_LATEST        "true": post the newest article even if already sent
 """
 import html
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -37,6 +39,25 @@ FORCE_LATEST = os.environ.get("FORCE_LATEST", "").lower() in ("1", "true", "yes"
 # Telegram rejects messages over 4096 characters. The feed summary is the
 # article's meta description, so this never bites — but a longer feed would.
 MAX_TEXT = 3800
+MAX_ATTEMPTS = 3
+MAX_BACKOFF = 30
+
+
+def redact(value):
+    """Strip bot tokens and Telegram bot URLs from anything we might print."""
+    text = str(value)
+    if TOKEN:
+        text = text.replace(TOKEN, "[redacted]")
+    text = re.sub(
+        r"(https?://api\.telegram\.org/bot)[^/\s\"']+",
+        r"\1[redacted]",
+        text,
+    )
+    return text
+
+
+def retry_delay(attempt):
+    return min(2 ** (attempt + 1), MAX_BACKOFF)
 
 
 def fetch(url):
@@ -118,7 +139,7 @@ def send(text, link):
         }
 
     body = json.dumps(payload).encode("utf-8")
-    for attempt in range(3):
+    for attempt in range(MAX_ATTEMPTS):
         req = urllib.request.Request(
             "https://api.telegram.org/bot%s/sendMessage" % TOKEN,
             data=body,
@@ -129,23 +150,55 @@ def send(text, link):
                 reply = json.load(response)
             break
         except urllib.error.HTTPError as err:
-            detail = err.read().decode("utf-8", "replace")
-            if err.code == 429 and attempt < 2:
+            raw_detail = err.read().decode("utf-8", "replace")
+            detail = redact(raw_detail)
+            if err.code == 429 and attempt < MAX_ATTEMPTS - 1:
                 wait = 5
                 try:
-                    wait = int(json.loads(detail)["parameters"]["retry_after"])
+                    wait = int(json.loads(raw_detail)["parameters"]["retry_after"])
                 except (ValueError, KeyError, TypeError):
                     pass
                 wait = max(1, min(wait, 60))
                 print("rate limited, waiting %ss" % wait)
                 time.sleep(wait)
                 continue
-            raise SystemExit("Telegram refused the message (%s): %s" % (err.code, detail))
+            if 500 <= err.code < 600 and attempt < MAX_ATTEMPTS - 1:
+                wait = retry_delay(attempt)
+                print("Telegram server error %s, retrying in %ss" % (err.code, wait))
+                time.sleep(wait)
+                continue
+            raise SystemExit(
+                redact("Telegram refused the message (%s): %s" % (err.code, detail))
+            )
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as err:
+            reason = redact(getattr(err, "reason", err))
+            if attempt < MAX_ATTEMPTS - 1:
+                wait = retry_delay(attempt)
+                print("Telegram request failed (%s), retrying in %ss" % (reason, wait))
+                time.sleep(wait)
+                continue
+            raise SystemExit(
+                redact(
+                    "Telegram request failed after %d attempts: %s"
+                    % (MAX_ATTEMPTS, reason)
+                )
+            )
+        except ValueError as err:
+            reason = redact(err)
+            if attempt < MAX_ATTEMPTS - 1:
+                wait = retry_delay(attempt)
+                print("Telegram response unreadable (%s), retrying in %ss" % (reason, wait))
+                time.sleep(wait)
+                continue
+            raise SystemExit(
+                redact("Telegram returned an unreadable response: %s" % reason)
+            )
     else:
-        raise SystemExit("gave up after three attempts")
+        raise SystemExit("gave up after %d attempts" % MAX_ATTEMPTS)
 
-    if not reply.get("ok"):
-        raise SystemExit("Telegram said: %s" % reply.get("description"))
+    if not isinstance(reply, dict) or not reply.get("ok"):
+        description = reply.get("description") if isinstance(reply, dict) else reply
+        raise SystemExit(redact("Telegram said: %s" % description))
     return reply
 
 
@@ -197,7 +250,7 @@ def main():
         except SystemExit as err:
             # Stop at the first failure so the rest stay queued for the next
             # run, and so the run goes red and someone looks.
-            print("failed: %s — %s" % (entry["title"], err))
+            print(redact("failed: %s — %s" % (entry["title"], err)))
             failed = True
             break
         seen.add(entry["id"])
@@ -211,4 +264,10 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except SystemExit:
+        raise
+    except Exception as err:  # never dump a traceback that could include the bot URL
+        print("failed: %s" % redact(err), file=sys.stderr)
+        sys.exit(1)
