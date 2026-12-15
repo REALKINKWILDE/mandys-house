@@ -31,6 +31,24 @@ let cleanup = () => {};
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+async function waitFor(url, options = {}, timeoutMs = 20000) {
+  const deadline = Date.now() + timeoutMs;
+  let lastError;
+  while (Date.now() < deadline) {
+    try {
+      const response = await fetch(url, options);
+      if (response.ok) return response;
+      lastError = new Error(`HTTP ${response.status}`);
+    } catch (err) {
+      lastError = err;
+    }
+    await sleep(250);
+  }
+  throw new Error(
+    `Timed out waiting for ${url}: ${lastError && lastError.message}`
+  );
+}
+
 function connect(wsUrl) {
   return new Promise((resolve, reject) => {
     const ws = new WebSocket(wsUrl);
@@ -93,12 +111,14 @@ const evaluate = async (send, expression) => {
     try { fs.rmSync(profile, { recursive: true, force: true }); } catch (e) {}
   };
 
-  await sleep(3000);
+  await waitFor(`${ORIGIN}/`);
+  await waitFor(`http://127.0.0.1:${DEBUG}/json/version`);
 
   const target = await (
-    await fetch(`http://127.0.0.1:${DEBUG}/json/new?${encodeURIComponent(ORIGIN + "/")}`, {
-      method: "PUT",
-    })
+    await waitFor(
+      `http://127.0.0.1:${DEBUG}/json/new?${encodeURIComponent(ORIGIN + "/")}`,
+      { method: "PUT" }
+    )
   ).json();
   const { send, ws } = await connect(target.webSocketDebuggerUrl);
   await send("Page.enable");
