@@ -133,7 +133,7 @@ ui:
   show_age_notice: true
 
   # Social links under the footer brand. The contact page keeps its own list
-  # from the same data file, so this hides the footer only. Telegram is the
+  # from the same data file, so this hides the footer only. Telegram and Reddit are the
   # public channel; the group stays invitation-only from inside it.
   show_socials: true
 

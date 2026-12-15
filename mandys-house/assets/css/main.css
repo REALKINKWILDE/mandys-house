@@ -1365,12 +1365,16 @@
   }
 
   .drawer__social {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: var(--space-2xs);
     margin: 0 0 var(--space-s);
     padding: 0;
     list-style: none;
+  }
+
+  .drawer__social li {
+    flex: 1 1 8rem;
   }
 
   .drawer__social .social__link {

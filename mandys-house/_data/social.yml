@@ -1,5 +1,5 @@
-# Social links shown on the contact page, and in the footer when
-# `ui.show_socials` is on.
+# Social links shown on the contact page, in the footer when
+# `ui.show_socials` is on, and in the mobile menu.
 #
 # The channel is the public one, not the group. A group shows every member to
 # every other member, which is the worst default for this audience; invite
@@ -10,3 +10,7 @@
   icon: telegram
   url: "https://t.me/mandyshousechannel"
   note: "Channel & questions"
+- name: Reddit
+  icon: reddit
+  url: "https://www.reddit.com/r/mandyshouse/"
+  note: "Subreddit r/mandyshouse"
