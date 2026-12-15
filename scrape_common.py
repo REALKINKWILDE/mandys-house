@@ -7,7 +7,6 @@ respects Crawl-delay, spaces requests per host, honours Retry-After on 429/503
 the same settings for both the urllib and curl fetch paths.
 """
 import email.utils
-import ssl
 import subprocess
 import time
 import urllib.error
@@ -55,15 +54,6 @@ class RobotsDisallowed(ScrapeError):
         )
 
 
-def _ssl_context(verify):
-    if verify:
-        return None
-    ctx = ssl.create_default_context()
-    ctx.check_hostname = False
-    ctx.verify_mode = ssl.CERT_NONE
-    return ctx
-
-
 def parse_retry_after(value):
     """Seconds to wait from a Retry-After header (delta-seconds or HTTP-date)."""
     if not value:
@@ -102,9 +92,8 @@ class RobotsPolicy:
 class RobotsCache:
     """Fetch and cache robots.txt per origin; fail closed when unavailable."""
 
-    def __init__(self, user_agent=USER_AGENT, verify=True):
+    def __init__(self, user_agent=USER_AGENT):
         self.user_agent = user_agent
-        self.verify = verify
         self._cache = {}
 
     @staticmethod
@@ -131,9 +120,11 @@ class RobotsCache:
             headers={"User-Agent": self.user_agent, "Accept": "text/plain,*/*"},
         )
         try:
-            with urllib.request.urlopen(
-                req, timeout=ROBOTS_TIMEOUT, context=_ssl_context(self.verify)
-            ) as response:
+            with urllib.request.urlopen(req, timeout=ROBOTS_TIMEOUT) as response:
+                if urlparse(response.geturl()).scheme.lower() != "https":
+                    return RobotsPolicy(
+                        deny_all=True, reason="robots.txt redirected away from HTTPS"
+                    )
                 body = response.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as err:
             if err.code in (404, 410):
@@ -183,7 +174,6 @@ class PoliteFetcher:
         user_agent=USER_AGENT,
         max_retries=DEFAULT_MAX_RETRIES,
         timeout=DEFAULT_TIMEOUT,
-        verify=True,
         sleep=time.sleep,
         throttle=None,
         robots=None,
@@ -191,12 +181,13 @@ class PoliteFetcher:
         self.user_agent = user_agent
         self.max_retries = max(0, int(max_retries))
         self.timeout = timeout
-        self.verify = verify
         self.sleep = sleep
-        self.robots = robots or RobotsCache(user_agent, verify=verify)
+        self.robots = robots or RobotsCache(user_agent)
         self.throttle = throttle or Throttle(delay, sleep=sleep)
 
     def _prepare(self, url):
+        if urlparse(url).scheme.lower() != "https":
+            raise FetchError(url, None, "refusing non-HTTPS URL: %s" % url)
         policy = self.robots.policy_for(url)
         if not policy.allows(url):
             raise RobotsDisallowed(url, policy.reason or "blocked by robots.txt")
@@ -219,9 +210,13 @@ class PoliteFetcher:
                 headers={"User-Agent": self.user_agent, "Accept": accept},
             )
             try:
-                with urllib.request.urlopen(
-                    req, timeout=timeout, context=_ssl_context(self.verify)
-                ) as response:
+                with urllib.request.urlopen(req, timeout=timeout) as response:
+                    if urlparse(response.geturl()).scheme.lower() != "https":
+                        raise FetchError(
+                            url,
+                            None,
+                            "redirected away from HTTPS: %s" % response.geturl(),
+                        )
                     body = response.read().decode("utf-8", "replace")
                     return body, response.status
             except urllib.error.HTTPError as err:
@@ -250,6 +245,10 @@ class PoliteFetcher:
         cmd = [
             "curl",
             "-fsSL",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
             "--http1.1",
             "--retry",
             "3",

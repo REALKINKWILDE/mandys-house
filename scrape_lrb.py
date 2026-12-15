@@ -8,9 +8,11 @@ Sources:
   * The four "Deeper Than the Tip" how-to articles on ynot.com that the
     academy links out to (written by her academy column).
 
-NOTE: littleredbunny.com currently serves an EXPIRED TLS certificate, so
-those requests are made without certificate verification (robots.txt included).
-ynot.com is fetched normally. Nothing sensitive is sent either way.
+NOTE: littleredbunny.com's certificate goes through expired periods, and this
+script deliberately refuses to bypass TLS verification. If its certificate is
+expired the fetch fails closed and reports the failure instead of accepting an
+unverified connection. ynot.com is fetched the same way. Nothing sensitive is
+sent either way.
 
 Output: ./littlered-academy/*.md (+ ynot-guides/ subfolder), README.md, index.json
 Polite requests: honest bot User-Agent, robots.txt checked before every fetch,
@@ -27,8 +29,7 @@ from urllib.parse import urljoin, urlparse
 from scrape_common import FetchError, PoliteFetcher, RobotsDisallowed
 
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "littlered-academy")
-LRB_FETCHER = PoliteFetcher(delay=0.5, verify=False)
-YNOT_FETCHER = PoliteFetcher(delay=0.5, verify=True)
+FETCHER = PoliteFetcher(delay=0.5)
 
 # (friendly filename, url) -- on-site academy pages
 LRB_PAGES = [
@@ -51,9 +52,8 @@ DROP_CLASS_PARTS = ("sharedaddy", "jp-relatedposts", "yarpp", "shared-counts",
                     "addtoany", "post-navigation", "entry-footer")
 
 
-def fetch(url, verify=True):
-    fetcher = YNOT_FETCHER if verify else LRB_FETCHER
-    text, _ = fetcher.fetch_text(url, accept="text/html,*/*")
+def fetch(url):
+    text, _ = FETCHER.fetch_text(url, accept="text/html,*/*")
     return text
 
 
@@ -282,10 +282,10 @@ def main():
     failures = 0
     blocked = 0
 
-    # 1) On-site academy pages (unverified TLS: expired cert)
+    # 1) On-site academy pages (TLS verified; fails closed if cert expired)
     for fname, url in LRB_PAGES:
         try:
-            html = fetch(url, verify=False)
+            html = fetch(url)
             art = extract(html, url)
         except RobotsDisallowed as e:
             print(f"SKIPPED {url}: {e}")
@@ -305,7 +305,7 @@ def main():
     ydir = os.path.join(OUT_DIR, "ynot-guides")
     for url in YNOT_PAGES:
         try:
-            html = fetch(url, verify=True)
+            html = fetch(url)
             art = extract(html, url)
         except RobotsDisallowed as e:
             print(f"SKIPPED {url}: {e}")

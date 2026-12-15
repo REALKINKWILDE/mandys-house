@@ -41,6 +41,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
 
       # The posted list lives on a dedicated telegram-state branch, not in the
       # Actions cache: cache entries are immutable and are evicted after a few
@@ -49,9 +51,11 @@ jobs:
       - name: Restore posted list from state branch
         id: state
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          if git fetch --depth=1 origin telegram-state:refs/remotes/origin/telegram-state 2>/dev/null \
+          if git -c credential.helper='!gh auth git-credential' fetch --depth=1 origin telegram-state:refs/remotes/origin/telegram-state 2>/dev/null \
             && git show refs/remotes/origin/telegram-state:telegram-seen.json > telegram-seen.json; then
             echo "found=true" >> "$GITHUB_OUTPUT"
             echo "Restored posted list from telegram-state branch."
@@ -81,6 +85,8 @@ jobs:
       - name: Persist posted list to state branch
         if: always()
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           if [ ! -f telegram-seen.json ]; then
@@ -105,4 +111,4 @@ jobs:
             commit=$(git commit-tree "$tree" -m "Initial Telegram posted list")
           fi
 
-          git push origin "$commit:refs/heads/telegram-state"
+          git -c credential.helper='!gh auth git-credential' push origin "$commit:refs/heads/telegram-state"

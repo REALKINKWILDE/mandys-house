@@ -48,6 +48,10 @@ jobs:
         working-directory: mandys-house
         run: npm ci
 
+      - name: Audit npm dependencies
+        working-directory: mandys-house
+        run: npm audit --audit-level=high
+
       - name: Formatting
         working-directory: mandys-house
         run: npm run format:check
@@ -68,7 +72,6 @@ jobs:
     permissions:
       contents: read
       pages: write
-      id-token: write
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7

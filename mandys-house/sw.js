@@ -139,7 +139,7 @@ self.addEventListener("fetch", (event) => {
       (async () => {
         try {
           const response = await fetch(request, { cache: "reload" });
-          if (response && response.ok) {
+          if (response && response.ok && response.type === "basic") {
             const copy = response.clone();
             event.waitUntil(
               caches

@@ -61,7 +61,9 @@ needs to be kept.
 
 The site links to external resources, and the support page will link to payment providers
 once tip links are live. Once you follow a link, that provider's privacy policy applies,
-not mine. I don't embed third-party widgets or load external fonts or scripts on any page.
+not mine. Outbound links send no referrer, so the destination does not learn which page
+you came from. I don't embed third-party widgets or load external fonts or scripts on any
+page.
 
 ## Children
 
