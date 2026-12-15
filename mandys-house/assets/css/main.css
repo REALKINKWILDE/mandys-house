@@ -14172,3 +14172,112 @@ h2.chapter__title,
     overflow-y: auto;
   }
 }
+
+/* ── Article sidebar card ("New here?" / roundup series) ──────────────── */
+
+.aside-card {
+  overflow: visible;
+  padding: var(--space-m);
+  border: 1px solid var(--line-strong);
+  border-block-start: 4px solid var(--accent);
+  border-radius: var(--radius-card);
+  background: light-dark(#fff2f8, #2b0c22);
+  box-shadow: none;
+}
+
+.aside-card:hover {
+  border-color: var(--line-strong);
+  border-block-start-color: var(--accent);
+  background: light-dark(#ffe8f3, #35102a);
+  transform: none;
+}
+
+.aside-card:focus-within {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.aside-card__title {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.aside-card p:not(.aside-card__title) {
+  margin: 0;
+  font-size: var(--step--1);
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.aside-card__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-s);
+  width: 100%;
+  min-height: 44px;
+  margin-block-start: var(--space-m);
+  padding-block-start: var(--space-s);
+  border-block-start: 1px solid var(--line-strong);
+  font-size: var(--step--2);
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: left;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+  color: var(--ink);
+}
+
+.aside-card__link svg {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--accent);
+}
+
+.aside-card__link:hover,
+.aside-card__link:focus-visible {
+  color: var(--accent-hover);
+  text-decoration-thickness: 2.5px;
+}
+
+.aside-card__link:hover svg,
+.aside-card__link:focus-visible svg {
+  color: var(--accent-hover);
+}
+
+.aside-card__list {
+  display: grid;
+  gap: 0.15rem;
+  margin-block-start: var(--space-s);
+}
+
+.aside-card__list a {
+  display: flex;
+  align-items: center;
+  padding-block: 0.35rem;
+  font-size: var(--step--2);
+  line-height: 1.35;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+  color: var(--ink);
+}
+
+.aside-card__list a:hover,
+.aside-card__list a:focus-visible {
+  color: var(--accent-hover);
+  text-decoration-thickness: 2.5px;
+}
+
+.aside-card__list .is-current a {
+  color: var(--accent);
+  font-weight: 700;
+}
