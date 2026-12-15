@@ -8751,23 +8751,6 @@
     color: var(--ink);
   }
 
-  /* the final topic fills the row instead of leaving a hole */
-  .topic-wall > li:last-child {
-    grid-column: 1 / -1;
-  }
-
-  .topic-wall > li:last-child .topic-tile {
-    flex-direction: row;
-    align-items: baseline;
-    justify-content: flex-start;
-    gap: var(--space-m);
-    min-height: 5rem;
-  }
-
-  .topic-wall > li:last-child .topic-tile__count {
-    margin-inline-start: auto;
-  }
-
   /* ══════════════════════════════════════════════════════════════════════════
    THE HOUSE EDITORIAL KIT — photographic cards
    ══════════════════════════════════════════════════════════════════════════ */
