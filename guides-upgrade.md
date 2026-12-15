@@ -20,7 +20,7 @@ Two components fix that without rewriting the guides:
 1. **A step sequence** — an `<ol>` with the number in the margin. Ten minutes per guide,
    no new bytes.
 2. **A figure** — an inline SVG diagram between two hairlines, with a numbered caption.
-   Just over 1 KB of markup, no extra request, recolours with the theme, prints.
+   1.3–2.2 KB of markup, no extra request, recolours with the theme, prints.
 
 Both are now in `assets/css/main.css` and used across 21 of the 37 guides.
 
@@ -31,22 +31,22 @@ Both are now in `assets/css/main.css` and used across 21 of the 37 guides.
 | Measure | Value |
 | --- | --- |
 | Guides | 37 (13 starter, 10 intermediate, 8 advanced, 6 safety) |
-| Total words | 31,897 |
-| Mean length | 862 words (range 541–1,490) |
+| Total words | 31,846 |
+| Mean length | 861 words (range 553–1,490) |
 | H2 sections per guide | 7–13 |
 | Guides with a `.steps` sequence | 20 |
 | Guides with any numbered list | 25 |
 | Guides with no numbered sequence | 12 |
 | Guides with a table | 15 |
-| Guides ending in a checklist | 36 (the launch plan closes with a rules section) |
+| Guides ending in a checklist | 36 (the launch plan closes with an "After month one" section) |
 | **Images in any guide** | **0** |
 
 Two more figures worth knowing:
 
 - The six safety guides run 1,397–1,490 words, roughly one and a half to two and a half
   times a starter guide, and carry the most consequential content on the site.
-- `analytics-experimentation` and `studio-agency-operations` already run to ten numbered
-  items each. The appetite for sequence exists; it just is not standardised.
+- `analytics-experimentation` and `studio-agency-operations` already run to ten or more
+  numbered items each. The appetite for sequence exists; it just is not standardised.
 
 The site-wide prose stats (`npm run lint:prose`) are healthy: mean sentence 9.4 words,
 reading ease 67, grade 6.2. The problem is not the words. It is that a reader with flour
@@ -62,7 +62,7 @@ on their hands cannot see where they are in a procedure.
 
 Most are partial: one numbered list in an otherwise bulleted guide.
 
-### Where it is missing and clearly needed
+### Where it was missing, and is now added
 
 | Guide | Why |
 | --- | --- |
@@ -74,6 +74,8 @@ Most are partial: one numbered list in an otherwise bulleted guide.
 | `collaborating-in-person` | Same shape, longer |
 | `touring-events-and-scale` | Before booking, on the day, after |
 | `legal-tax-compliance` | Registration order changes what you can do next |
+
+Each of these eight now carries a sequence.
 
 ### Where it would be wrong
 
@@ -113,7 +115,8 @@ subject knowledge, so simplifying the drawing is itself an accessibility fix.
 - Do not add `HowTo` structured data. It buys nothing and will not render.
 - A step sequence is for humans. Its value is in the markup (`<ol>` announces "2 of 5")
   and in the reader's eye, not in a search feature.
-- The site currently carries no JSON-LD at all. That is a separate question from this one.
+- The site already carries `WebSite`, `WebPage` and `BlogPosting` JSON-LD; it carries no
+  `HowTo` or `FAQPage` markup, and step sequences should not add either.
 
 **One thing the research does not support:** stock photography as instruction. A photo of
 a stranger at a desk teaches nothing about *your* desk. On this site, photographs are
@@ -135,7 +138,7 @@ they are a verification list, and converting them to steps would destroy that.
 
 ### Markup
 
-Plain Markdown with one attribute line after the list. Kramdown emits the class:
+Plain Markdown with one attribute line before the list. Kramdown emits the class:
 
 ```markdown
 {:.steps}
@@ -157,8 +160,9 @@ Plain Markdown with one attribute line after the list. Kramdown emits the class:
 ### Accessibility
 
 An `<ol>` announces the position ("2 of 5") to a screen reader, which a row of bullets does
-not. The numeral is decorative — it comes from a CSS counter, not from the text — so it is
-never read out twice, and it does not end up in a copied selection.
+not. The numeral is decorative — it comes from a CSS counter with empty alternative text,
+not from the text — so it is never read out twice, and it does not end up in a copied
+selection.
 
 ---
 
@@ -195,10 +199,11 @@ automatically (`Figure 1`, `Figure 2`, per page), and a maximum width of 28rem.
 
 ### The sizing rule that matters
 
-Draw on a **420 × 240 canvas with 21px labels**. At the 28rem cap the labels render at
-roughly 22px on desktop and 17px in a 390px phone column. Scale the canvas up without
-scaling the type and the labels drop below body size on a phone, which is the one thing
-this site does not do.
+Draw on a **420 × 240 canvas with 21px body labels** (the accent labels are 19px). At the
+28rem cap the labels render at roughly 20–22px on desktop and 16–18px in a 390px phone
+column. Below 375px the stylesheet bumps both to 24 canvas units so they stay above the
+16px floor. Scale the canvas up without scaling the type and the labels drop below body
+size on a phone, which is the one thing this site does not do.
 
 One idea per drawing. If you need two, use two figures: a reader on a phone sees the
 second one straight after the first anyway.
@@ -246,7 +251,8 @@ is visible text and does the teaching:
 
 Six of these already had a numbered list — the change was ordering it, tightening the
 wording and adding the class. The rest gained a sequence that the sections already implied:
-the sign-up flow, the studio set-up, the first broadcast, the meeting, the tour.
+the sign-up flow, the studio set-up, the first broadcast, the meeting, the tour. Every step
+now starts with a bold verb phrase, including seven sequences tightened in the final pass.
 
 ### Figures (3 drawn, 4 placements)
 
@@ -306,17 +312,21 @@ npm run shots -- guides/starter/equipment-tech-setup/ --width=1440
 
 Then confirm by eye:
 
-- [ ] Steps read as one sentence per number, with the bold phrase carrying the action.
-- [ ] No step needs a second read to work out the order.
-- [ ] Figure labels are legible at 390px, light and dark.
-- [ ] The caption makes sense without the drawing.
-- [ ] The drawing makes the section clearer, not merely prettier.
-- [ ] Screen reader announces the sequence position, and the figure by name.
-- [ ] Print preview keeps numbers and does not split a figure across pages.
+- [x] Steps read as one sentence per number, with the bold phrase carrying the action.
+- [x] No step needs a second read to work out the order.
+- [x] Figure labels are legible at 390px, light and dark.
+- [x] The caption makes sense without the drawing.
+- [x] The drawing makes the section clearer, not merely prettier.
+- [x] Screen reader announces the sequence position, and the figure by name.
+- [x] Print preview keeps numbers and does not split a figure across pages.
 
-Page weight: the light figure adds 1,185 bytes of markup, or about 0.6 KB gzipped, and
-nothing to the precache manifest, because the SVG lives inside the page rather than beside
-it. That is the main reason not to move diagrams to separate files.
+Verified 15 December 2026 for the 21 updated guides; re-run these checks before shipping a
+new guide change.
+
+Page weight: `menu-ladder` is the lightest figure at 1,356 bytes of markup (654 bytes
+gzipped); `studio-light` is the largest at 2,219 bytes (1,041 bytes gzipped). The SVGs live
+inside the page rather than beside it, so they add nothing separate to the precache
+manifest. That is the main reason not to move diagrams to separate files.
 
 ---
 

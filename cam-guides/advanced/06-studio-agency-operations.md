@@ -58,12 +58,11 @@ depends on your contract and your jurisdiction. Ask someone qualified.
 ## Hiring, in order
 
 {:.steps}
-
-1. **Editor** — clips, thumbnails, repurposing. Biggest leverage first.
-2. **Assistant** — scheduling, admin, first-pass replies.
-3. **Moderator** — chat and community safety.
-4. **Marketing or growth** — campaigns, collaborations.
-5. **Producer or manager** — coordination once there's something to coordinate.
+1. **Hire an editor** for clips, thumbnails and repurposing. Biggest leverage first.
+2. **Add an assistant** for scheduling, admin and first-pass replies.
+3. **Bring in a moderator** for chat and community safety.
+4. **Add marketing or growth** for campaigns and collaborations.
+5. **Hire a producer or manager** for coordination once there's something to coordinate.
 
 Hire for a named bottleneck, not for "extra hands". If you can't say what the hire will
 fix, don't make it yet.

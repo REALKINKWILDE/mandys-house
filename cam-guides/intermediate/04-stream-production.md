@@ -19,12 +19,11 @@ This guide goes past "buy a mic" into configuring a reliable broadcast.
 ## The quality stack, in order of impact
 
 {:.steps}
-
-1. **Audio** — clean, close, no echo. The fastest way to empty a room.
-2. **Lighting** — flattering and consistent.
-3. **Stability** — no buffering, no dropped frames.
-4. **Resolution and framing** — sharp enough, composed deliberately.
-5. **Overlays** — subtle. Never the main event.
+1. **Fix audio first** — clean, close, no echo. The fastest way to empty a room.
+2. **Light yourself consistently** — flattering and even.
+3. **Stabilise the connection** — no buffering, no dropped frames.
+4. **Set resolution and framing** — sharp enough, composed deliberately.
+5. **Keep overlays subtle** — never the main event.
 
 Spend in that order. Upgrading the camera while the audio is bad is the classic error.
 

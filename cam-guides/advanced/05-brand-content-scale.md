@@ -30,12 +30,11 @@ One page is enough, and it's what keeps the brand intact when you're tired or de
 A pipeline, not a mood:
 
 {:.steps}
-
-1. **Ideas** — a running bank, sorted by your pillars (I6).
-2. **Batch creation** — one session, many assets.
-3. **Edit and repurpose** — clips, stills, quotes, stories.
-4. **Schedule** — queued across platforms so you're not posting live.
-5. **Review** — which assets drove clicks and spenders.
+1. **Collect ideas** in a running bank, sorted by your pillars (I6).
+2. **Batch the creation** in one session, so one shoot yields many assets.
+3. **Edit and repurpose** the output into clips, stills, quotes and stories.
+4. **Schedule the queue** across platforms so you're not posting live.
+5. **Review the results** to see which assets drove clicks and spenders.
 
 Batch creation is the whole trick. One good shoot should feed a week.
 

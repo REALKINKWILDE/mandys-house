@@ -10522,7 +10522,10 @@
      (no <p>), and grid placement would split the bold lead-in from its
      sentence into separate items. */
   .prose .steps > li::before {
+    /* Empty alternative text keeps the decorative numeral out of the
+       accessibility tree; the <ol> already announces the item position. */
     content: counter(step);
+    content: counter(step) / "";
     position: absolute;
     inset-block-start: calc(var(--step-pad) + 0.1em);
     inset-inline-start: 0;
@@ -10586,6 +10589,13 @@
     letter-spacing: 0.1em;
     text-transform: uppercase;
     fill: var(--accent);
+  }
+
+  @media (max-width: 23.4375rem) {
+    .prose .figure__art text,
+    .prose .figure__art .figure__label {
+      font-size: 1.5rem;
+    }
   }
 
   .prose .figure figcaption {
@@ -11699,6 +11709,11 @@ body:has(:focus-visible) .to-top:focus-visible {
   .prose h2,
   .prose h3 {
     break-after: avoid;
+  }
+
+  .prose .steps > li,
+  .prose .figure {
+    break-inside: avoid;
   }
 }
 

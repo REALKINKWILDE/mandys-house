@@ -67,13 +67,12 @@ Put profit back into whatever raises revenue per hour or removes a bottleneck, i
 order:
 
 {:.steps}
-
-1. **Audio** — the best return per pound, by a distance.
-2. **Lighting** — cheap, immediate visual gain.
-3. **Connection** — stability beats resolution.
-4. **Camera** — only after the first three.
-5. **Software and tools** — an encoder, editing, scheduling.
-6. **Marketing** — only once the funnel actually converts.
+1. **Buy audio first** — the best return per pound, by a distance.
+2. **Add lighting next** — cheap, immediate visual gain.
+3. **Fix your connection** — stability beats resolution.
+4. **Upgrade the camera** — only after the first three.
+5. **Buy software and tools** — an encoder, editing, scheduling.
+6. **Fund marketing** — only once the funnel actually converts.
 
 Don't buy gear to feel productive. Buy the thing that's currently costing you money.
 

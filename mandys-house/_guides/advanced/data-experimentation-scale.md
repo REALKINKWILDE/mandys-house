@@ -43,14 +43,12 @@ good stream.
 
 {:.steps}
 
-1. **Hypothesis** — specific and falsifiable: "raising the wheel to 40 tokens keeps usage
-   roughly flat and lifts revenue per hour."
-
-2. **One variable.** Only that.
-3. **Comparable conditions** — same days, similar hours, similar promotion.
-4. **Duration** — long enough for a pattern, not one session.
-5. **Metric** — decided before you start, not after you see the result.
-6. **Decision** — keep, revert, or iterate.
+1. **Write a hypothesis** that is specific and falsifiable: "raising the wheel to 40 tokens keeps usage roughly flat and lifts revenue per hour."
+2. **Change one variable.** Only that.
+3. **Hold the conditions comparable** — same days, similar hours, similar promotion.
+4. **Run it long enough** for a pattern, not just one session.
+5. **Choose the metric** before you start, not after you see the result.
+6. **Decide** whether to keep, revert, or iterate.
 
 **Small samples lie.** A single big night looks like a breakthrough. So does a single dead
 one look like failure.

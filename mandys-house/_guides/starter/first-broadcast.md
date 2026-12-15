@@ -42,13 +42,11 @@ Treat the first few streams as practice with an audience, not a performance revi
 
 {:.steps}
 
-1. Start the broadcast and check the preview actually looks and sounds right.
-2. Confirm your chat and moderation settings.
-3. **Say hello to an empty room.** People arrive quietly, and a room that looks dead
-   stays dead.
-
-4. Introduce yourself briefly: who you are, what you're doing tonight, and the Goal.
-5. Mention the Tip Menu **once**, casually. Then get on with the show.
+1. **Start the broadcast** and check the preview actually looks and sounds right.
+2. **Confirm your chat and moderation settings.**
+3. **Say hello to an empty room.** People arrive quietly, and a room that looks dead stays dead.
+4. **Introduce yourself briefly** — who you are, what you're doing tonight, and the Goal.
+5. **Mention the Tip Menu once**, casually. Then get on with the show.
 
 ## Talking when nobody's there
 

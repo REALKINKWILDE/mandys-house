@@ -100,13 +100,9 @@ compliant:
 ## A simple discovery routine
 
 {:.steps}
-
-1. **Before launch:** finished profile, honest tags, clear Topic, populated gallery, three
-   teaser posts, link-in-bio live.
-
-2. **Every week:** stream on schedule, post three to five teasers, reply to people.
-3. **Every month:** look at which topics and teasers brought followers, and do more of
-   that.
+1. **Finish your pre-launch setup** — complete profile, honest tags, clear Topic, populated gallery, three teaser posts, link-in-bio live.
+2. **Stream and post every week** — keep your schedule, publish three to five teasers, reply to people.
+3. **Review your results every month** — see which topics and teasers brought followers, and do more of that.
 
 ## Checklist
 
