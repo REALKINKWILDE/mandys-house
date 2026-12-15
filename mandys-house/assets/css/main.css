@@ -14693,3 +14693,208 @@ h1.chapter__title,
 .nav__item--mega.is-open:not(.mega-dismissed) .nav__caret {
   transform: rotate(180deg);
 }
+
+/* ══════════════════════════════════════════════════════════════════════════
+   EDITORIAL COMPONENT PASS — sharp geometry, rules, italic display accents
+   ══════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --radius-card: 0;
+}
+
+/* Italic accent words in display headings */
+.chapter__title em,
+.opener__title em,
+.article__title em,
+.spread__title em,
+.fold__title em,
+.feature__title em,
+.cover__title em,
+.book-index__title em,
+.section__title em,
+.quote-wall__text em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+/* Kicker labels get a short editorial rule */
+.chapter__kicker,
+.opener__kicker,
+.support-cta__kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.chapter__kicker::before,
+.opener__kicker::before,
+.support-cta__kicker::before {
+  content: "";
+  flex: none;
+  width: 2.5rem;
+  height: 2px;
+  background: var(--accent);
+}
+
+.support-cta__kicker::before {
+  background: currentcolor;
+}
+
+/* Flat editorial cards: thin rules, no floating shadows */
+.card,
+.bento__card,
+.topic-card,
+.month-card,
+.tip-card,
+.aside-card,
+.feature,
+.resource-grid > li,
+.sheet-section .contact-sheet > li,
+.support-cta {
+  border-color: var(--line-strong);
+  box-shadow: none;
+}
+
+.card:hover,
+.bento__card:hover,
+.topic-card:hover,
+.month-card:hover,
+.tip-card:hover {
+  transform: none;
+}
+
+.bento__card {
+  border-block-start: 3px solid var(--line-strong);
+}
+
+.bento__card--lead {
+  border-block-start: 4px solid var(--accent);
+}
+
+.bento__kicker {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Roundup feature: flat bordered spread with accent rule */
+.feature {
+  border: 1px solid var(--line-strong);
+  border-block-start: 4px solid var(--accent);
+  border-radius: 0;
+  box-shadow: none;
+  background: light-dark(#fff5fa, #24101d);
+}
+
+.feature__list li {
+  border-block-start: 1px solid var(--line);
+}
+
+/* Topic tiles: sharp index cards with a colour rule */
+.topic-wall > li {
+  border: 1px solid var(--line-strong);
+  border-block-start: 3px solid var(--accent);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.topic-wall > li:nth-child(4n + 2) {
+  border-block-start-color: var(--lilac);
+}
+
+.topic-wall > li:nth-child(4n + 3) {
+  border-block-start-color: var(--butter);
+}
+
+.topic-wall > li:nth-child(4n + 4) {
+  border-block-start-color: var(--lime);
+}
+
+.topic-tile__n,
+.topic-tile__count {
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.topic-tile__n {
+  color: var(--accent);
+}
+
+.topic-tile__name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+/* Category cards keep their colour tick but lose the soft float */
+.topic-card {
+  border-block-start: 3px solid var(--cat-ink, var(--accent));
+}
+
+.resource-grid > li {
+  border-color: var(--line-strong);
+  border-block-start: 3px solid var(--accent);
+  border-radius: 0;
+}
+
+.support-cta {
+  border-block-start: 4px solid var(--accent);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Journal cards and contact sheet imagery */
+.bento__link,
+.card__link {
+  transition: background-color 0.16s ease;
+}
+
+.bento__card:hover .bento__link,
+.card:hover .card__link {
+  background: light-dark(#fff8fc, #22101c);
+}
+
+.card__media img,
+.bento__media img {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover .card__media img,
+.bento__card:hover .bento__media img {
+  transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card__media img,
+  .bento__media img {
+    transition: none;
+  }
+
+  .card:hover .card__media img,
+  .bento__card:hover .bento__media img {
+    transform: none;
+  }
+}
+
+/* Ledger arrow nudges like an editorial index row */
+.ledger__arrow {
+  transition: transform 0.18s ease;
+}
+
+.ledger__link:hover .ledger__arrow,
+.ledger__link:focus-visible .ledger__arrow {
+  transform: translateX(4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ledger__arrow {
+    transition: none;
+  }
+
+  .ledger__link:hover .ledger__arrow,
+  .ledger__link:focus-visible .ledger__arrow {
+    transform: none;
+  }
+}
