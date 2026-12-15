@@ -163,7 +163,20 @@
     });
   });
 
-  /* ── 2a. Mega menu toggle state for assistive tech ─────── */
+  /* ── 2a. Mega menu: intent delay on hover, instant on keyboard focus ──
+     CSS :hover used to open the panel the instant a page loaded with the
+     pointer resting over the nav. Hover now opens after a short intent
+     delay once the pointer has actually moved; keyboard focus-visible
+     still opens it immediately. */
+  var megaPointerHasMoved = false;
+  doc.addEventListener(
+    "pointermove",
+    function (event) {
+      if (event.pointerType !== "touch") megaPointerHasMoved = true;
+    },
+    { passive: true }
+  );
+
   doc.querySelectorAll(".nav__item--mega").forEach(function (item, index) {
     var trigger = item.querySelector(".nav__link");
     var mega = item.querySelector(".mega");
@@ -171,25 +184,59 @@
     if (!mega.id) mega.id = "mega-" + (index + 1);
     trigger.setAttribute("aria-controls", mega.id);
     trigger.setAttribute("aria-expanded", "false");
+
+    var openTimer = 0;
     var closeTimer = 0;
     var setExpanded = function (open) {
       trigger.setAttribute("aria-expanded", open ? "true" : "false");
     };
-    item.addEventListener("pointerenter", function () {
+    var openMenu = function () {
+      window.clearTimeout(openTimer);
       window.clearTimeout(closeTimer);
+      openTimer = 0;
+      item.classList.add("is-open");
       setExpanded(true);
+    };
+    var closeMenu = function () {
+      window.clearTimeout(openTimer);
+      window.clearTimeout(closeTimer);
+      openTimer = 0;
+      item.classList.remove("is-open");
+      setExpanded(false);
+    };
+    var scheduleOpen = function () {
+      if (openTimer || item.classList.contains("is-open")) return;
+      if (item.classList.contains("mega-dismissed")) return;
+      openTimer = window.setTimeout(function () {
+        openTimer = 0;
+        openMenu();
+      }, 180);
+    };
+
+    item.addEventListener("pointerenter", function (event) {
+      if (event.pointerType === "touch") return;
+      window.clearTimeout(closeTimer);
+      if (megaPointerHasMoved) scheduleOpen();
+    });
+    item.addEventListener("pointermove", function (event) {
+      if (event.pointerType === "touch") return;
+      megaPointerHasMoved = true;
+      scheduleOpen();
     });
     item.addEventListener("pointerleave", function () {
+      window.clearTimeout(openTimer);
+      openTimer = 0;
       window.clearTimeout(closeTimer);
-      closeTimer = window.setTimeout(function () {
-        setExpanded(false);
-      }, 160);
+      closeTimer = window.setTimeout(closeMenu, 160);
     });
-    item.addEventListener("focusin", function () {
-      setExpanded(!item.classList.contains("mega-dismissed"));
+    item.addEventListener("focusin", function (event) {
+      if (item.classList.contains("mega-dismissed")) return;
+      if (event.target.matches && event.target.matches(":focus-visible")) {
+        openMenu();
+      }
     });
     item.addEventListener("focusout", function (event) {
-      if (!item.contains(event.relatedTarget)) setExpanded(false);
+      if (!item.contains(event.relatedTarget)) closeMenu();
     });
   });
 
@@ -199,11 +246,12 @@
      focused link; hover users get it back on the next mouseleave. */
   doc.addEventListener("keydown", function (event) {
     if (event.key !== "Escape") return;
-    var open = doc.querySelector(".nav__item--mega:hover, .nav__item--mega:focus-within");
+    var open = doc.querySelector(".nav__item--mega.is-open");
     if (!open) return;
     var active = doc.activeElement;
     var hadFocus = !!(active && open.contains(active));
     open.classList.add("mega-dismissed");
+    open.classList.remove("is-open");
     if (hadFocus) {
       var trigger = open.querySelector(".nav__link");
       if (trigger) {

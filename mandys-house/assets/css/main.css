@@ -14665,3 +14665,31 @@ h1.chapter__title,
     padding-inline: 0.5em;
   }
 }
+
+/* ── Mega menu: JS-controlled intent delay; no instant CSS :hover open ── */
+
+.nav__item--mega:hover > .mega,
+.nav__item--mega:focus-within > .mega {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-0.4rem);
+  content-visibility: hidden;
+  pointer-events: none;
+}
+
+.nav__item--mega.is-open:not(.mega-dismissed) > .mega {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  content-visibility: visible;
+  pointer-events: auto;
+}
+
+.nav__item--mega:hover .nav__caret,
+.nav__item--mega:focus-within .nav__caret {
+  transform: none;
+}
+
+.nav__item--mega.is-open:not(.mega-dismissed) .nav__caret {
+  transform: rotate(180deg);
+}
