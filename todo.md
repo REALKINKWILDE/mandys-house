@@ -21,9 +21,8 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
       - `Wellbeing` (15) + `Mindset & Health` (16) split one topic → 13 categories instead of 12.
       - `Tech` vs `Tech & Production`, `Safety` vs `Safety & Legal`, `Industry` vs `Industry Updates`, `StripScore` vs `StripScore & Discovery` produce slugs missing from `SUBTITLES`, so those pages get fallback copy.
       *Fix: normalise category names at source/tracker, emit `starts` in the generator, validate categories in CI.*
-- [ ] **Remove tracked third-party/unused files.**
-      `cam-guides/tipdump.md` and `cam-guides/TIPMENU.md` are tracked despite the "original work only" policy (`README.md:23-29`, `.gitignore`), unused by `migrate.py`. `creative-noir-studio.webp` (152 KB) is tracked and referenced nowhere.
-      *Fix: `git rm` all three; add the two tip files to `.gitignore`.*
+- [x] **Remove tracked third-party/unused files.**
+      `cam-guides/tipdump.md` and `cam-guides/TIPMENU.md` were tracked despite the "original work only" policy (`README.md:23-29`, `.gitignore`), unused by `migrate.py`. Done: moved both to `examples/tip-menus/` with a README marking them as non-published third-party reference examples, and `git rm`ed the unreferenced `creative-noir-studio.webp`.
 
 ## P1 — CI, automation and security
 
