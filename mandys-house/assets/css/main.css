@@ -7787,10 +7787,15 @@
   .social {
     display: flex;
     flex-wrap: wrap;
+    align-items: stretch;
     gap: 0.5rem;
     margin-block: var(--space-m) var(--space-s);
     padding: 0;
     list-style: none;
+  }
+
+  .social li {
+    display: flex;
   }
 
   .social__link {
@@ -15030,4 +15035,10 @@ h1.chapter__title,
   .ledger__link:focus-visible .ledger__arrow {
     transform: none;
   }
+}
+
+/* Social chips keep their own spacing inside prose lists */
+.social li,
+.social li + li {
+  margin: 0;
 }
