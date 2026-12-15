@@ -1,11 +1,8 @@
 {%- assign parts = include.content | split: '<h2' -%}
 {%- if parts.size > 2 -%}
   {%- assign toc_id = include.id | default: 'toc' -%}
-  <nav
-    class="toc{% if include.class %} {{ include.class }}{% endif %}"
-    aria-labelledby="{{ toc_id }}-title"
-  >
-    <p class="toc__title" id="{{ toc_id }}-title">On this page</p>
+  {%- assign toc_class = include.class | default: '' -%}
+  {%- capture toc_items -%}
     <ol class="toc__list">
       {%- for chunk in parts offset: 1 %}
         {%- assign head = chunk | split: '</h2>' | first %}
@@ -18,5 +15,29 @@
         {%- endif %}
       {%- endfor %}
     </ol>
-  </nav>
+  {%- endcapture -%}
+  {%- if toc_class contains 'toc--band' -%}
+    <details class="toc {{ toc_class }}" data-toc-band open>
+      <summary class="toc__title" id="{{ toc_id }}-title">On this page</summary>
+      <nav aria-labelledby="{{ toc_id }}-title">
+        {{ toc_items }}
+      </nav>
+    </details>
+    <script>
+      (function () {
+        var band = document.currentScript.previousElementSibling;
+        if (band && window.matchMedia('(max-width: 47.99rem)').matches) {
+          band.removeAttribute('open');
+        }
+      })();
+    </script>
+  {%- else -%}
+    <nav
+      class="toc{% if toc_class != '' %} {{ toc_class }}{% endif %}"
+      aria-labelledby="{{ toc_id }}-title"
+    >
+      <p class="toc__title" id="{{ toc_id }}-title">On this page</p>
+      {{ toc_items }}
+    </nav>
+  {%- endif -%}
 {%- endif -%}
