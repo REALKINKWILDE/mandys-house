@@ -14281,3 +14281,116 @@ h2.chapter__title,
   color: var(--accent);
   font-weight: 700;
 }
+
+/* ══════════════════════════════════════════════════════════════════════════
+   HERO HIERARCHY PASS — bold display scale for every page hero
+   Home hero 68 → page hero 56 → section heads 44 → card titles 24 → body 19
+   ══════════════════════════════════════════════════════════════════════════ */
+
+.hero__title {
+  max-width: 12.5ch;
+  font-size: clamp(2.5rem, 1.5rem + 3.4vw, 4.25rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.028em;
+}
+
+h1.chapter__title,
+.opener__title,
+.guide-hero__title,
+.cover__title,
+.article__title {
+  max-width: 18ch;
+  font-size: clamp(2.25rem, 1.5rem + 2.4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.article__title {
+  margin-block: var(--space-s) var(--space-m);
+  max-width: 16ch;
+}
+
+.opener__lede {
+  max-width: 44ch;
+  font-size: var(--step-1);
+  line-height: 1.55;
+}
+
+.guide-hero__sub {
+  max-width: 44ch;
+  font-size: var(--step-1);
+  line-height: 1.5;
+}
+
+h2.chapter__title,
+.section__title,
+.ed-head__title,
+.book-index__title,
+.path__title,
+.lead-story__title,
+.archive__year-title,
+.spread__title {
+  font-size: clamp(2rem, 1.55rem + 1.7vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.fold__title {
+  font-size: clamp(1.75rem, 1.4rem + 1.1vw, 2.375rem);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.feature__title {
+  font-size: clamp(1.5rem, 1.25rem + 0.8vw, 1.875rem);
+  font-weight: 700;
+  line-height: 1.18;
+}
+
+.about-band .about-band__statement {
+  font-size: clamp(1.875rem, 1.45rem + 1.4vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.prose h2 {
+  font-size: clamp(1.5rem, 1.3rem + 0.8vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.prose h3 {
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+/* Keep the article/update hero meta clear on the larger title */
+.article__dateline {
+  margin-block-start: var(--space-m);
+}
+
+.opener__meta {
+  margin-block-start: var(--space-m);
+}
+
+@media (max-width: 40rem) {
+  .hero__title {
+    max-width: 14ch;
+  }
+
+  h1.chapter__title,
+  .opener__title,
+  .guide-hero__title,
+  .cover__title,
+  .article__title {
+    max-width: none;
+  }
+
+  .opener__lede,
+  .guide-hero__sub {
+    max-width: 46ch;
+  }
+}
