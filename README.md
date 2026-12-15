@@ -15,7 +15,6 @@ the website is the `mandys-house/` folder and deploys to GitHub Pages from here.
 | `cam-guides/`               | Source guides (starter / intermediate / advanced / safety) as plain Markdown. Original writing. |
 | `cam-news/`                 | Source daily articles and monthly roundups. Original writing.                                   |
 | `scrape_*.py`               | Re-scrape helpers for the research corpora.                                                     |
-| `pages.md`                  | Design brief for the site.                                                                      |
 | `examples/tip-menus/`       | Third-party reference examples only; not original writing and not published.                    |
 | `.agents/skills/stripchat/` | The editorial skill that governs tone and sourcing rules for the writing.                       |
 
