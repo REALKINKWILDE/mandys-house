@@ -23,6 +23,64 @@ Create practical, respectful educational content for adult performers using Stri
 4. Treat official promotional or performance claims as claims by Stripchat, not independent evidence or guarantees. Never turn correlation or a platform's ranking description into a guaranteed outcome.
 5. Re-run `python3 scrape_stripchat_support.py` to refresh the local support-center snapshot. The scrape records the source URL and retrieval timestamp; review changes before relying on them.
 
+## Before drafting: reader, job and page shape
+
+Write a six-line brief before a new guide or a substantial rewrite:
+
+- **Reader.** Starter, intermediate, advanced or safety track; device and situation; what
+  they already know.
+- **Job.** What the reader can do or decide after reading. One job per page; split pages
+  with two unrelated jobs.
+- **Shape.** How-to, concept, checklist, troubleshooting or reference. Only a how-to gets
+  `.steps`; concepts stay prose; checklists verify; troubleshooting goes symptom → checks
+  → fix. See `references/editorial-workflow.md`.
+- **Prerequisites and outcome.** What the reader needs first and what success looks like.
+- **Proof.** The concrete example, worked calculation or checked source the draft will
+  show. If none exists yet, the draft is still an outline.
+- **Metadata.** Title, level, order, subtitle, description (110–165 characters), reading
+  time, related guides. Match the page type's fields; do not bolt generic tutorial boxes
+  ("What you'll learn", "Difficulty") onto a template that has no place for them.
+
+## Evidence-first drafting
+
+- **Lead each section with substance.** A concrete situation, instruction, checked fact or
+  worked number comes before the explanation; cut definition openers and wind-ups.
+- **Show the working.** Use a transparent formula such as `tokens × $0.05` and name it as
+  Stripchat's stated token value, not take-home income or a forecast. Label illustrative
+  numbers as examples.
+- **Classify claims.** Separate a platform rule, an official feature description, our
+  recommendation and general legal/tax information. Use `must` for rules, `we recommend`
+  for advice and `you can` for options.
+- **Run executive scrutiny.** Ask of each claim: who measured it, over what period, under
+  what conditions, what would make it false, and can the reader check it? Replace vague
+  claims with the source, range or condition, or delete them. Never invent people, quotes,
+  earnings, screenshots or precision.
+- **Date volatility.** Payouts, rules, feature names, technical requirements and
+  promotions need a source and a last-checked date. If a source is missing or conflicts,
+  say so and qualify the claim.
+
+## Editorial review and maintenance
+
+Do not review for word choice only. Use the five passes in `references/editorial-workflow.md`:
+mechanical, task and structure, evidence and scrutiny, voice and accessibility, then
+publish and maintain.
+
+- **Mechanical:** metadata and 110–165-character description, exact terminology, dates and
+  money formats, working source links, no placeholder links or stale UI paths.
+- **Task and structure:** prerequisites before steps, correct order, verb-first steps,
+  captioned figures explained in the text, logical headings, real next-step links. Follow
+  your own instructions at 390px and 1440px.
+- **Evidence:** source + checked date for every volatile claim; formulas explicit; vague
+  claims challenged; no guaranteed outcomes or outdated dashboard details.
+- **Voice and accessibility:** read aloud and run the delete test; plain English,
+  consistent terms, descriptive link text, purposeful alt text, no colour-only signals,
+  sensible keyboard/no-JS/theme behaviour.
+- **Publish:** `npm run lint:prose` and `npm run check` pass; regenerate from master
+  `cam-guides/` / `cam-news/`; update the checked date only after a real check.
+- **Maintenance:** keep a review rhythm by volatility, correct at source, update related
+  links and redirects when pages change, and turn reader feedback into briefs or backlog
+  items. Periodically check for orphans, duplicates, stale dates and missing metadata.
+
 ## Platform facts: summarize cautiously
 
 - Stripchat's official Help Center states the model token value as **$0.05 per token**. Use the official token-value article and verify it before publication.
@@ -150,4 +208,6 @@ rules, markup and caption examples: `references/guide-structure.md`.
 - Plain English rules, translation hazards, and word substitution table: `references/plain-english.md`.
 - AI-slop ban list, structural tells, and before/after rewrites: `references/deslop.md`.
 - Step sequences, figure rules, caption voice and the pre-publish check: `references/guide-structure.md`.
+- Editorial brief, page shapes, information architecture, five-pass review and maintenance:
+  `references/editorial-workflow.md`.
 - Refresh the local archive with `python3 scrape_stripchat_support.py` from the project root. Preserve source URLs and retrieval metadata; inspect the diff after refreshing.

@@ -57,8 +57,8 @@ Rules:
 - **Keep every claim true without the link.** The step must make sense on its own.
 - **No numbers in the text.** The list generates them. Writing "1." inside a step gives the
   reader two numbering systems.
-- **A blank line between `{:.steps}` and the list.** Kramdown needs the blank line, and the
-  Markdown linter requires it.
+- **Place `{:.steps}` before the list.** A blank line after the attribute line is optional;
+  match the surrounding guide file and run `npm run check` after editing.
 
 ### Accessibility
 
