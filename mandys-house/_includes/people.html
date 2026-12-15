@@ -23,6 +23,9 @@
             <span class="people__kicker">{{ p.kicker | default: p.role }}</span>
             <span class="people__name">{{ p.name }}</span>
             <span class="people__role">{{ p.role }}</span>
+            {%- if p.summary %}
+              <span class="people__summary">{{ p.summary }}</span>
+            {%- endif %}
             {%- if p.dummy %}
               <span class="people__badge">Placeholder</span>
             {%- endif %}
