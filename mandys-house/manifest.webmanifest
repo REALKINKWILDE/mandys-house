@@ -13,8 +13,8 @@
     "minimal-ui"
   ],
   "orientation": "any",
-  "background_color": "#faf6f0",
-  "theme_color": "#a82144",
+  "background_color": "#0b070c",
+  "theme_color": "#ff2e88",
   "categories": [
     "education",
     "lifestyle",

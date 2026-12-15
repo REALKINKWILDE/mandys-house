@@ -74,8 +74,9 @@ const flags = Object.fromEntries(
 const slugs = process.argv.slice(2).filter((a) => !a.startsWith('--'))
 const width = Number(flags.width || 1440)
 const height = Number(flags.height || 900)
+const outDir = flags.dir ? path.join(OUT, flags.dir) : OUT
 
-fs.mkdirSync(OUT, { recursive: true })
+fs.mkdirSync(outDir, { recursive: true })
 await new Promise((r) => server.listen(0, r))
 const base = `http://127.0.0.1:${server.address().port}`
 
@@ -134,6 +135,11 @@ await send('Emulation.setTouchEmulationEnabled', {
   enabled: width < 600,
   ...(width < 600 ? { maxTouchPoints: 5 } : {}),
 })
+if (flags.theme) {
+  await send('Emulation.setEmulatedMedia', {
+    features: [{ name: 'prefers-color-scheme', value: flags.theme }],
+  })
+}
 
 for (const slug of slugs) {
   await send('Page.navigate', { url: `${base}/${slug}` })
@@ -150,7 +156,7 @@ for (const slug of slugs) {
     await send('Runtime.evaluate', { expression: `scrollTo({top:${y},behavior:'instant'})` })
     await sleep(520)
     const shot = await send('Page.captureScreenshot', { format: 'png', fromSurface: true })
-    fs.writeFileSync(path.join(OUT, `${name}-${i}.png`), Buffer.from(shot.data, 'base64'))
+    fs.writeFileSync(path.join(outDir, `${name}-${i}.png`), Buffer.from(shot.data, 'base64'))
     console.log(`${name}-${i}.png`)
   }
 }

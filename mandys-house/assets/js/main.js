@@ -16,7 +16,15 @@
   function paintToggle(btn) {
     var next = currentScheme() === "dark" ? "light" : "dark";
     btn.setAttribute("aria-label", "Switch to " + next + " theme");
-    btn.setAttribute("aria-pressed", currentScheme() === "dark" ? "true" : "false");
+    btn.removeAttribute("aria-pressed");
+  }
+
+  function paintThemeColor() {
+    var color = currentScheme() === "dark" ? "#0b070c" : "#fdf6fb";
+    doc.querySelectorAll('meta[name="theme-color"]').forEach(function (meta) {
+      meta.removeAttribute("media");
+      meta.setAttribute("content", color);
+    });
   }
 
   /* Art direction follows the theme. Every <picture data-picture> carries
@@ -50,19 +58,26 @@
         localStorage.setItem("mh-theme", next);
       } catch (e) {}
       paintToggle(btn);
+      paintThemeColor();
       paintPictures();
     });
   });
 
+  paintThemeColor();
+
   // Follow the OS if the visitor has never chosen.
   try {
     window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () {
+      if (root.hasAttribute("data-theme")) return;
       doc.querySelectorAll("[data-theme-toggle]").forEach(paintToggle);
+      paintThemeColor();
       paintPictures();
     });
   } catch (e) {}
 
-  paintPictures();
+  if (root.hasAttribute("data-theme")) {
+    paintPictures();
+  }
 
   /* ── 2. Mobile drawer: full-screen panel + accordions ────
      The panel, the expanders and the close control are all native
@@ -148,6 +163,31 @@
     });
   });
 
+  /* ── 2a. Mega menu toggle state for assistive tech ─────── */
+  doc.querySelectorAll(".nav__item--mega").forEach(function (item, index) {
+    var trigger = item.querySelector(".nav__link");
+    var mega = item.querySelector(".mega");
+    if (!trigger || !mega) return;
+    if (!mega.id) mega.id = "mega-" + (index + 1);
+    trigger.setAttribute("aria-controls", mega.id);
+    trigger.setAttribute("aria-expanded", "false");
+    var setExpanded = function (open) {
+      trigger.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+    item.addEventListener("pointerenter", function () {
+      setExpanded(true);
+    });
+    item.addEventListener("pointerleave", function () {
+      setExpanded(false);
+    });
+    item.addEventListener("focusin", function () {
+      setExpanded(!item.classList.contains("mega-dismissed"));
+    });
+    item.addEventListener("focusout", function (event) {
+      if (!item.contains(event.relatedTarget)) setExpanded(false);
+    });
+  });
+
   /* ── 2b. Dismiss mega menus with Escape ───────────────────
      Hover/focus content must be dismissible without moving the
      pointer (WCAG 1.4.13). Escape hides the panel and blurs the
@@ -156,8 +196,16 @@
     if (event.key !== "Escape") return;
     var open = doc.querySelector(".nav__item--mega:hover, .nav__item--mega:focus-within");
     if (!open) return;
+    var active = doc.activeElement;
+    var hadFocus = !!(active && open.contains(active));
     open.classList.add("mega-dismissed");
-    if (doc.activeElement && doc.activeElement.blur) doc.activeElement.blur();
+    if (hadFocus) {
+      var trigger = open.querySelector(".nav__link");
+      if (trigger) {
+        trigger.setAttribute("aria-expanded", "false");
+        trigger.focus();
+      }
+    }
     var clear = function () {
       open.classList.remove("mega-dismissed");
       open.removeEventListener("mouseleave", clear);
@@ -189,37 +237,75 @@
     });
   });
 
-  /* ── 3. Reading progress ───────────────────────────────── */
+  /* ── 3. Scroll-linked chrome: progress + back-to-top ─────
+     One passive listener schedules one rAF for both controls. Article
+     geometry is cached on resize instead of read on every scroll frame. */
   var bar = doc.querySelector("[data-progress]");
   var article = doc.querySelector(".article__body .prose, .docs__main .prose");
-  if (bar && article) {
-    var tick = function () {
-      var rect = article.getBoundingClientRect();
-      var total = rect.height - window.innerHeight * 0.6;
-      var done = Math.min(Math.max(-rect.top + window.innerHeight * 0.2, 0), Math.max(total, 1));
+  var toTop = doc.querySelector(".to-top");
+  var articleTop = 0;
+  var articleHeight = 0;
+  var scrollFrame = false;
+
+  var measureArticle = function () {
+    if (!article) return;
+    var rect = article.getBoundingClientRect();
+    articleTop = rect.top + window.scrollY;
+    articleHeight = rect.height;
+  };
+
+  var paintScroll = function () {
+    if (bar && article) {
+      var total = articleHeight - window.innerHeight * 0.6;
+      var done = Math.min(
+        Math.max(window.scrollY - articleTop + window.innerHeight * 0.2, 0),
+        Math.max(total, 1)
+      );
       /* scaleX rather than width: a width change relayouts the document on
          every scroll frame, a transform is composited on the GPU. */
       bar.style.transform = "scaleX(" + (total > 0 ? done / total : 0).toFixed(4) + ")";
-    };
-    tick();
-    window.addEventListener("scroll", tick, { passive: true });
-    window.addEventListener("resize", tick);
+    }
+    if (toTop) {
+      toTop.classList.toggle("is-visible", window.scrollY > window.innerHeight);
+    }
+  };
+
+  var queueScroll = function () {
+    if (scrollFrame) return;
+    scrollFrame = true;
+    window.requestAnimationFrame(function () {
+      scrollFrame = false;
+      paintScroll();
+    });
+  };
+
+  if (bar && article) measureArticle();
+  if ((bar && article) || toTop) {
+    paintScroll();
+    window.addEventListener("scroll", queueScroll, { passive: true });
+    window.addEventListener("resize", function () {
+      measureArticle();
+      queueScroll();
+    });
+    if (article && "ResizeObserver" in window) {
+      new ResizeObserver(function () {
+        measureArticle();
+        queueScroll();
+      }).observe(article);
+    }
   }
 
   /* ── 4. Back-to-top ────────────────────────────────────── */
-  var toTop = doc.querySelector(".to-top");
   if (toTop) {
-    var show = function () {
-      toTop.classList.toggle("is-visible", window.scrollY > window.innerHeight);
-    };
-    show();
-    window.addEventListener("scroll", show, { passive: true });
     toTop.addEventListener("click", function (event) {
       event.preventDefault();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-      /* Focusing the skip link would reveal it on screen. Blurring returns
-         focus to the document, so the next Tab still starts at the top. */
-      toTop.blur();
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+      var main = doc.querySelector("#main");
+      if (main) {
+        if (!main.hasAttribute("tabindex")) main.setAttribute("tabindex", "-1");
+        main.focus({ preventScroll: true });
+      }
     });
   }
 
@@ -256,9 +342,13 @@
           if (!entry.isIntersecting) return;
           tocLinks.forEach(function (l) {
             l.classList.remove("is-active");
+            l.removeAttribute("aria-current");
           });
           var active = map[entry.target.id];
-          if (active) active.classList.add("is-active");
+          if (active) {
+            active.classList.add("is-active");
+            active.setAttribute("aria-current", "location");
+          }
         });
       },
       { rootMargin: "-20% 0px -70% 0px" }
@@ -279,6 +369,10 @@
     var filters = doc.querySelector("[data-search-filters]");
     var more = doc.querySelector("[data-search-more]");
     var items = list ? Array.prototype.slice.call(list.children) : [];
+    items.forEach(function (li) {
+      li._hay = (li.dataset.search || "").toLowerCase();
+    });
+    var lastRevealed = null;
     var filter = "all";
     var timer;
     var PAGE = 24;
@@ -295,20 +389,23 @@
 
     var run = function (reset) {
       if (reset) limit = PAGE;
-      var term = input.value.trim().toLowerCase();
+      var raw = input.value.trim();
+      var term = raw.toLowerCase();
       var total = 0;
       var displayed = 0;
+      lastRevealed = null;
       items.forEach(function (li) {
         var typeOk = filter === "all" || li.dataset.type === filter;
-        var hay = (li.dataset.search || "").toLowerCase();
-        var match = !term || hay.indexOf(term) !== -1;
+        var match = !term || (li._hay || "").indexOf(term) !== -1;
         var visible = typeOk && match;
+        var wasHidden = li.hidden;
         if (visible) {
           total++;
           if (total > limit) {
             li.hidden = true;
           } else {
             li.hidden = false;
+            if (wasHidden && !lastRevealed) lastRevealed = li;
             displayed++;
           }
         } else {
@@ -322,12 +419,22 @@
         more.hidden = remaining <= 0;
         more.textContent = "Show " + Math.min(PAGE, remaining) + " more results";
       }
+      try {
+        var url = new URL(window.location.href);
+        if (raw) url.searchParams.set("q", raw);
+        else url.searchParams.delete("q");
+        window.history.replaceState(null, "", url);
+      } catch (e) {}
     };
 
     if (more) {
       more.addEventListener("click", function () {
         limit += PAGE;
         run(false);
+        if (more.hidden && lastRevealed) {
+          var link = lastRevealed.querySelector("a");
+          if (link) link.focus({ preventScroll: false });
+        }
       });
     }
 
@@ -353,6 +460,7 @@
 
     form.addEventListener("submit", function (event) {
       event.preventDefault();
+      clearTimeout(timer);
       run(true);
     });
 
@@ -362,63 +470,6 @@
       input.value = q;
     }
     if (q || items.length) run(false);
-  }
-
-  /* ── 7. Hero slideshow: autoplay + pause ───────────────── */
-  var slider = doc.querySelector("[data-slider]");
-  if (slider && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    var radios = slider.querySelectorAll("input[type=radio]");
-    var pauseBtn = slider.querySelector("[data-slider-pause]");
-    var index = 0;
-    var paused = false;
-    var timer2 = null;
-
-    var advance = function () {
-      index = (index + 1) % radios.length;
-      radios[index].checked = true;
-    };
-    var play = function () {
-      if (paused) return;
-      if (!timer2) timer2 = setInterval(advance, 7000);
-    };
-    var stop = function () {
-      clearInterval(timer2);
-      timer2 = null;
-    };
-    var paintPause = function () {
-      if (!pauseBtn) return;
-      pauseBtn.hidden = false;
-      pauseBtn.textContent = paused ? "Play slideshow" : "Pause slideshow";
-      pauseBtn.setAttribute("aria-pressed", paused ? "true" : "false");
-    };
-    var setPaused = function (value) {
-      paused = value;
-      if (paused) stop();
-      else play();
-      paintPause();
-    };
-
-    radios.forEach(function (r, i) {
-      r.addEventListener("change", function () {
-        index = i;
-      });
-    });
-
-    if (pauseBtn) {
-      pauseBtn.addEventListener("click", function () {
-        setPaused(!paused);
-      });
-      paintPause();
-    }
-
-    slider.addEventListener("mouseenter", stop);
-    slider.addEventListener("mouseleave", play);
-    slider.addEventListener("focusin", stop);
-    slider.addEventListener("focusout", play);
-    doc.addEventListener("visibilitychange", function () {
-      doc.hidden ? stop() : play();
-    });
-    play();
   }
 
   /* ── 8. Copy-to-clipboard buttons ──────────────────────── */
@@ -604,6 +655,7 @@
     function show(index) {
       if (!current.length) return;
       index = clamp(index, 0, current.length - 1);
+      var focused = doc.activeElement;
       var trigger = current[index];
       var thumb = trigger.querySelector("img");
       var item = trigger.closest("li");
@@ -633,6 +685,17 @@
       lightbox.dataset.index = String(index);
       if (lbPrev) lbPrev.disabled = index === 0;
       if (lbNext) lbNext.disabled = index === current.length - 1;
+      if (lbCaption) {
+        lbCaption.textContent =
+          "Image " + (index + 1) + " of " + current.length + (text ? ": " + text : "");
+      }
+      if (
+        (focused === lbPrev && lbPrev && lbPrev.disabled) ||
+        (focused === lbNext && lbNext && lbNext.disabled)
+      ) {
+        var fallback = lightbox.querySelector("[data-lightbox-close]");
+        if (fallback) fallback.focus();
+      }
       resetZoom(false);
     }
 

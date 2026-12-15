@@ -70,14 +70,24 @@ body_class: "home"
   </section>
 
   <div class="hero__facts-bar">
-    <div class="wrap hero__facts">
-      <p>
-        <strong>{{ site.guides.size }}</strong> in-depth guides
-      </p>
-      <p><strong>1</strong> article a day</p>
-      <p><strong>0</strong> trackers or ads</p>
-      <p><strong>Stripchat</strong> only</p>
-    </div>
+    <dl class="wrap hero__facts">
+      <div>
+        <dt>In-depth guides</dt>
+        <dd>{{ site.guides.size }}</dd>
+      </div>
+      <div>
+        <dt>Article a day</dt>
+        <dd>1</dd>
+      </div>
+      <div>
+        <dt>Trackers or ads</dt>
+        <dd>0</dd>
+      </div>
+      <div>
+        <dt>Platform</dt>
+        <dd>Stripchat<span class="sr-only"> only</span></dd>
+      </div>
+    </dl>
   </div>
 
   <section class="hero__strip" aria-label="A look inside the guidebook" tabindex="0">
@@ -371,6 +381,12 @@ body_class: "home"
             and start anywhere. New topics open as their first piece goes live.
           </p>
         </div>
+        <a class="chapter__aside link-arrow" href="{{ '/news/categories/' | relative_url }}">
+          All topics
+          <svg class="icon icon--xs" aria-hidden="true">
+            <use href="#i-arrow"></use>
+          </svg>
+        </a>
       </header>
 
       <ul class="topic-wall">

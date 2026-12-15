@@ -140,8 +140,13 @@ self.addEventListener("fetch", (event) => {
         try {
           const response = await fetch(request, { cache: "reload" });
           if (response && response.ok) {
-            const cache = await caches.open(VERSION);
-            cache.put(request, response.clone());
+            const copy = response.clone();
+            event.waitUntil(
+              caches
+                .open(VERSION)
+                .then((cache) => cache.put(request, copy))
+                .catch(() => {})
+            );
           }
           return response;
         } catch (error) {
@@ -169,7 +174,8 @@ self.addEventListener("fetch", (event) => {
       const network = fetch(request, { cache: "no-cache" })
         .then((response) => {
           if (response && response.ok && response.type === "basic") {
-            cache.put(request, response.clone());
+            const copy = response.clone();
+            cache.put(request, copy).catch(() => {});
           }
           return response;
         })
