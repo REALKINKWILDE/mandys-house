@@ -32,9 +32,8 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
       Done: `pages.yml` defaults to `contents: read`; `pages: write` and `id-token: write` are granted only to the `build` and `deploy` jobs.
 - [x] **Pin GitHub Actions to commit SHAs.**
       Done: every `uses:` in `pages.yml` and `telegram.yml` is pinned to a full commit SHA with a version comment; the existing Dependabot `github-actions` group can keep them updated.
-- [ ] **Isolate PR builds from the deploy queue.**
-      `pages.yml:21-23` shares concurrency group `pages` with `cancel-in-progress: false`; `pages.yml:75-78` runs `actions/configure-pages` with `enablement: true` on PRs, which can fail for forks.
-      *Fix: `group: pages-${{ github.ref }}` and gate Configure Pages to non-PR runs.*
+- [x] **Isolate PR builds from the deploy queue.**
+      Done: `pages.yml` uses `group: pages-${{ github.ref }}` (each PR gets its own queue) and `actions/configure-pages` is gated to `github.event_name != 'pull_request'`.
 - [ ] **Harden Telegram posting.**
       `telegram.py:121-145` retries only 429 and the outer handler catches only `SystemExit` (`:197`), so a `URLError` traceback can expose the bot token URL. `telegram.yml:46-51` keys the cache on `github.run_id`; after cache eviction the script re-seeds silently and skips articles published during the gap.
       *Fix: catch `URLError`/5xx with backoff, redact URLs in errors, use a stable restore/save cache key or persist state elsewhere.*

@@ -19,9 +19,10 @@ on:
 permissions:
   contents: read
 
-# One deploy at a time; never cancel an in-flight deploy.
+# One deploy at a time; never cancel an in-flight deploy. PR builds get their
+# own group so a PR cannot sit in or block the deploy queue.
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -76,6 +77,7 @@ jobs:
 
       - name: Configure Pages
         id: pages
+        if: github.event_name != 'pull_request'
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
         with:
           # Harmless once Pages is enabled: it just reads the site settings.
