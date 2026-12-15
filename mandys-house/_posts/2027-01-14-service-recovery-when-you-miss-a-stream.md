@@ -39,10 +39,8 @@ That is the whole thing. Three sentences.
 
 - **The Feed**, because it reaches users who have you in their Favorites. This is the closest
   thing to a broadcast channel you have without spending a mass message.
-
 - **Your profile panel**, if the schedule has changed, so anyone checking sees the current
   version rather than last month's.
-
 - **The next stream**, briefly, at the start. One sentence, then move on.
 
 If you have Fan Club subscribers and a mass message available, this is a legitimate use of it —
@@ -53,10 +51,8 @@ but a missed stream does not require a mass message. The Feed usually does the j
 - **Do not over-explain.** A paragraph of justification invites judgement.
 - **Do not promise a marathon to make up for it.** You will not enjoy it and it sets a
   precedent.
-
 - **Do not disappear for a week and come back as if nothing happened.** The people who noticed
   are your most valuable viewers.
-
 - **Do not apologise repeatedly.** Once is acknowledgement; three times is a mood.
 - **Do not blame viewers.** "Nobody was tipping anyway" is the sentence that ends accounts.
 

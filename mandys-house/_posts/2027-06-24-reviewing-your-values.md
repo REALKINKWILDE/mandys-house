@@ -23,7 +23,6 @@ not in" is a filter. The test is simple: can you name a request this value would
 
 1. **List ten things that matter to you.** Safety, honesty, independence, kindness, privacy, respect,
    creativity, family, health, control. Use your own words.
-
 2. **Cut to five.** The cutting is the useful part.
 3. **Cut to three.** These are your working values for the year.
 4. **Translate each into a rule.** A value with no rule is decoration.

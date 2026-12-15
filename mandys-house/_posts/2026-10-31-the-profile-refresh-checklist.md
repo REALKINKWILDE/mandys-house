@@ -27,7 +27,6 @@ stable so next quarter's comparison means something.
 - [ ] Cover image uploaded, compliant, and not a placeholder.
 - [ ] Background photo or video present — Stripchat states a background positively affects
       StripScore.
-
 - [ ] Display name spelled consistently everywhere.
 
 ## 2. Words

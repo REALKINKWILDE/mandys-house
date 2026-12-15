@@ -30,7 +30,6 @@ Confidence is largely established before you have said anything interesting.
 - **Start with something.** Not "hi" and silence. A sentence: what tonight is, what you are doing.
 - **Talk to the room as if it were full.** The energy you project in a quiet room is what makes it not
   quiet.
-
 - **Do not apologise for the numbers.** Ever.
 - **Look at the camera**, not only at the chat.
 

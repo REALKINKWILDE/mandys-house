@@ -1,3 +1,11 @@
+---
+title: "Build a Profile That Gets You Found"
+related:
+  - getting-discovered
+  - persona-brand-positioning
+  - first-broadcast
+date: 2026-12-10
+---
 # 5. Build a Profile That Gets You Found (No Themes Needed)
 
 *Phase: FOLLOW · Your profile is the shopfront. The built-in fields are enough.*
@@ -14,20 +22,23 @@ This guide builds a profile that ranks, and more importantly converts.
 
 1. **It's part of the non-revenue slice of StripScore**, which is where a new model can
    make ground quickly.
+
 2. **It's where a curious viewer decides.** Profile views that don't become room visits
    are the quiet leak in most new accounts.
 
 ## The fields, in priority order
 
-Fill all of these before you stream:
+Fill all of these before you stream, in this order — later fields lean on earlier ones.
 
-- **Bio** — what the show is, in the words a viewer would use.
-- **Tip Menu** — described activities with prices (guide 6).
-- **Goal and Topic** — set per broadcast.
-- **Background photo or video** — on-brand and uncluttered.
-- **Gallery** — public photos and at least one video.
-- **Schedule** — when you're actually live.
-- **Social links** — no personal information.
+{:.steps}
+
+1. **Write the bio** — what the show is, in the words a viewer would use.
+2. **Build the Tip Menu** — described activities with prices ([pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
+3. **Set the Goal and Topic** — per broadcast, not once for all time.
+4. **Add a background** — a photo or video, on-brand and uncluttered.
+5. **Fill the gallery** — public photos and at least one video.
+6. **Publish the schedule** — the hours you actually keep.
+7. **Add social links** — with no personal information in them.
 
 ## Writing the bio
 
@@ -45,8 +56,10 @@ Then cut it by a third.
 
 - **Specific beats generic.** "Gamer who chats through the boring bits" beats "welcome
   to my room".
+
 - **Use the words viewers search.** If your show is cosplay, gaming, or late-night chat,
   say so plainly.
+
 - **Don't keyword-stuff.** It reads as spam and attracts people who leave.
 - **One primary CTA.** Competing links split attention.
 - **Keep it current.** A bio saying "back soon" is a bio that converts nothing.
@@ -58,6 +71,7 @@ dark.
 
 - Stripchat's StripScore article describes a public gallery — around five photos and a
   video — among the factors; check the current wording in the Help Centre.
+
 - Keep images **recent and consistent** with the room people will actually see.
 - **Think about permanence.** Gallery images are easy to screenshot. Don't include
   anything that identifies where you live, and don't upload originals with location
@@ -69,13 +83,14 @@ Both are listed factors and both are conversion tools.
 
 - **Goal** — a visible target people can tip toward. Reachable in one session beats
   aspirational.
+
 - **Topic** — what the show is about, in the words someone would search: niche, language,
   show type.
 
 ## Schedule
 
 Post your real schedule and keep it honest. Followers can be told when you go live, and
-predictability is the single biggest driver of return visits (guide 11). A schedule you
+predictability is the single biggest driver of return visits ([retention guide]({{ '/guides/starter/retention-community/' | relative_url }})). A schedule you
 abandon is worse than no schedule at all.
 
 ## Social links
@@ -85,6 +100,7 @@ Links to your socials are allowed. What isn't:
 - Personal information — real name, phone, email, address.
 - Other adult streaming sites or alternative payment services. Promoting those breaks
   Stripchat's rules.
+
 - Anything that contradicts what your profile promises.
 
 ## The new-model promotion

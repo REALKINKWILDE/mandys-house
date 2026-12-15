@@ -1,3 +1,11 @@
+---
+description: "How the platform works: what tokens are, how private shows and payouts work, and what the job really asks of your time and energy."
+related:
+  - legal-privacy-safety
+  - understanding-stripscore
+  - tokens-pricing-tip-menu
+date: 2026-12-10
+---
 # 1. How Stripchat Works (and What It Really Takes)
 
 *Phase: START · Understand the machine before you sign up to it.*
@@ -14,8 +22,10 @@ accounts when they're broken.
 
 - **Viewers** buy tokens and spend them on tips, private shows, and content. Some are
   long-term regulars; most are passing traffic.
+
 - **Models** broadcast from a browser or an encoder like OBS, set their own prices, and
   decide their own schedule and limits.
+
 - **The platform** supplies traffic, payment processing, and the tools you use to sell.
 
 You aren't "going on cam" so much as opening a very small channel. The platform brings
@@ -46,10 +56,12 @@ on day one — pick two and get good at them.
 - **Private shows** — one-to-one paid time at your per-minute rate, with optional spying.
 - **Group and ticket shows** — several paying viewers, either per minute or at a fixed
   entry price.
+
 - **Fan Club** — a subscription with tiers you define, for recurring income.
 - **Albums and content** — paid photo or video collections you price yourself.
 - **Goals and Epic Goal** — visible targets that give spending a purpose, including while
   you're offline.
+
 - **Offline tips, contests, the referral programme, interactive toys, and the Feed.**
 
 **Start with:** tips, a described Tip Menu, one private option, and a Goal. Everything
@@ -74,11 +86,14 @@ changes.
 - **No off-platform arrangements.** Taking viewers to Skype, chat apps, or private
   payment methods is prohibited. Stripchat's Help Centre also states that accepting
   payments other than tokens for platform activity is not allowed.
+
 - **No promoting other adult streaming sites** or alternative payment services in your
   profile or room.
+
 - **18+, verified, and consenting.** Every person on camera, every time.
 - **Social links are fine; personal information is not.** No real name, phone number,
   address, or email.
+
 - **Don't degrade your own broadcast.** Multistreaming spreads your attention and can
   cost you quality.
 

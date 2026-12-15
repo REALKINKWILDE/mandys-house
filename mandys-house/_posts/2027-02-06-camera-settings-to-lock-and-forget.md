@@ -47,7 +47,6 @@ Two practical consequences:
 
 - **If you stream from a browser without OBS**, pick the highest option your connection holds.
   Do not fight it.
-
 - **If you use OBS**, set the camera's capture resolution to match your base canvas, so you are
   not scaling twice.
 
@@ -57,7 +56,6 @@ It depends on the camera, and that is the annoying part:
 
 - **OBS**: right-click the Video Capture Device → **Properties** → **Configure Video**. Many
   webcams expose exposure, gain, white balance and focus here.
-
 - **Vendor utility**: some cameras only expose manual controls through the manufacturer's app.
 - **Operating system**: both Windows and macOS have camera settings panels, with limited control.
 - **No manual control at all**: then control the *lighting* instead. A consistent light source
@@ -87,7 +85,6 @@ Stable input, stable output. It is a workaround, and it works.
 
 - **Do not use digital zoom.** Crop in software instead; digital zoom is upscaling with extra
   steps.
-
 - **Do not use a beauty mode.** It resamples your face and makes skin texture disappear.
 - **Do not chase 4K from a webcam.** You are sending a compressed stream, not a still.
 - **Do not change settings mid-stream** to fix one moment. Write it down and change it after.

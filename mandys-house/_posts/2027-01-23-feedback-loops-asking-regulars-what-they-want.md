@@ -96,7 +96,6 @@ speaking up in your room has an effect.
 - **When it is about another viewer.** "Can you ban X" is a moderation decision, not a poll.
 - **When it would break the rules.** Requests to move things off-platform, or to change the
   nature of the show in ways the guidelines prohibit.
-
 - **When it is one person, repeatedly.** Consistent pressure is not consensus.
 
 ## The monthly habit

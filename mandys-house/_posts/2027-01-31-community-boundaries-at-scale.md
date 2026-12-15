@@ -85,7 +85,6 @@ The protections are structural, not moral:
 
 - **Being known by name.** Let it become a privilege of the regulars rather than a duty for
   everyone.
-
 - **Personal replies to every message.** Not possible, and not required.
 - **Remembering every detail.** Five names and one detail each is enough.
 

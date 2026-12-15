@@ -19,10 +19,8 @@ From the Help Centre article on StripScore:
 
 - **StripScore is an indicator that helps you rank higher.** A higher score can improve your chances of
   appearing in better positions, and better placement may make your room more visible.
-
 - It is **based on many factors**, including how much you earn and how complete your profile and
   broadcast settings are.
-
 - **Revenue roughly accounts for 50–80%** of the score. The other factors account for **20–50%**.
 - You can improve it over time, and it will rise if you follow the guidelines and perform consistently.
 

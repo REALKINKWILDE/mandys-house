@@ -20,11 +20,9 @@ Stripchat's Community Guidelines are unusually clear:
 - Models may not broadcast without passing KYC on the account they are broadcasting from.
 - **Only individuals who are registered and verified on that specific account may appear** in that
   account's broadcasts and content.
-
 - **Verification on another account does not carry over.**
 - No one may upload pictures or videos of a person without that person's consent and without them
   being registered and verified on the account where the content appears.
-
 - **Screens count as appearing** — a video call, footage playing on a display, a photo on a screen.
 
 That is the whole compliance basis for any collaboration. Everything else is detail.
@@ -39,7 +37,6 @@ Specifics worth knowing:
 - There can be only one per account.
 - It is set automatically to the earliest registered model, or the first approved person on a new
   account, **and cannot be changed**.
-
 - It **cannot be removed** from a Group or Couple account.
 - If someone else is to receive payments, the route is a studio account, not a swap.
 
@@ -63,7 +60,6 @@ For any collaboration or shoot involving another person:
 
 - **A written agreement** — messages are fine — covering what is filmed, where it is published,
   what is excluded, and how takedown works.
-
 - **Confirmation of verification** on the account where the content appears, with a date.
 - **The consent statement** for anything unusual.
 - **The date and the publication locations.**
@@ -92,10 +88,8 @@ Six fields. It takes thirty seconds and answers almost every question that could
 - **A video call on screen.** Screens count.
 - **Old content with a former collaborator.** Consent was for publication then; if they ask you to
   remove it now, the decent response is to remove it.
-
 - **A joint account where one person leaves.** The Account Holder cannot be removed; the exit needs
   a plan, not an assumption.
-
 - **Content made before verification.** Even if everyone consented, it does not satisfy the rule.
 
 ## What this is not

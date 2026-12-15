@@ -39,14 +39,11 @@ Remove any of the four and the community becomes an audience.
 
 - **Knights** — up to 25, Ultimate members only, able to mute in public chat for 24 hours. Appointed
   with consent, chosen for calm. They keep the room stable while you perform.
-
 - **Blocked Words & Phrases** — up to 300 entries, hidden from everyone. The cheapest scale available.
 - **Who can chat** — restrict to token-buyers or verified-email registrants. A blunt instrument; use it
   only when the room needs it.
-
 - **Feed** — reaches users who have you in their Favorites, and carries your own posts alongside the
   automatic activity log.
-
 - **Fan Club** — the structured layer, where the people who are most "in" can be recognised.
 
 ## What community-led growth looks like in numbers
@@ -65,7 +62,6 @@ The first one is the real milestone. It means the community has its own momentum
 - **Inconsistent norms.** A rule that applies to some people is not a norm.
 - **Neglect during busy periods.** The community is the first thing dropped when work is heavy, and the
   last thing that recovers.
-
 - **Turning the community into a funnel.** The moment every interaction becomes a pitch, people stop
   being members and become leads.
 

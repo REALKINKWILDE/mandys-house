@@ -17,15 +17,19 @@ Rules
 - rewrite cross-links and \"Sources:\" refs to live /guides/ URLs
 - derive description + reading time
 """
+import argparse
 import datetime as dt
 import glob
 import json
 import os
 import re
 import shutil
+import sys
+import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # mandys-house
 SRC = os.path.dirname(ROOT)  # mhc
+OUT = ROOT  # where generated files are staged before the tree is touched
 
 SHIFT = 93  # days. day 1: 2026-12-04 -> 2026-09-02 (93 posts live, 272 scheduled)
 
@@ -78,10 +82,16 @@ def words_in(s):
 def normalise_spacing(body):
     """Insert the blank lines that Markdown structure rules expect around
     headings, lists, tables and fenced blocks. Line-based so it can track
-    fence state and never touch code inside a fence."""
+    fence state and never touch code inside a fence.
+
+    Blank lines are only inserted before the first item of a list, never
+    between items: a wrapped list item (indented continuation) keeps the
+    list open, so it does not trigger a new list.
+    """
     lines = body.split("\n")
     out = []
     in_fence = False
+    in_list = False
     prev_table = False
     just_closed = False
     just_heading = False
@@ -104,6 +114,7 @@ def normalise_spacing(body):
                 out.append(raw)
                 in_fence = False
                 just_closed = True
+            in_list = False
             prev_table = False
             continue
 
@@ -112,6 +123,13 @@ def normalise_spacing(body):
             continue
 
         is_table = s.startswith("|")
+        is_list_item = bool(re.match(r"^([-*+] |\d+\. )", s))
+        is_indented = raw.startswith((" ", "\t"))
+
+        if in_list and (not is_indented and not is_list_item):
+            in_list = False
+        if not s:
+            in_list = False
 
         if (just_closed or just_heading or (prev_table and not is_table)) and s and not blank():
             out.append("")
@@ -119,15 +137,20 @@ def normalise_spacing(body):
         just_heading = False
 
         if re.match(r"^#{2,6} ", s):
+            in_list = False
             if not blank():
                 out.append("")
             just_heading = True
-        elif is_table and not prev_table and not blank():
-            out.append("")
-        elif re.match(r"^([-*+] |\d+\. )", s):
-            p = out[-1].strip() if out else ""
-            if p and not re.match(r"^([-*+] |\d+\. |\|)", p) and not p.startswith(">"):
+        elif is_table:
+            in_list = False
+            if not prev_table and not blank():
                 out.append("")
+        elif is_list_item:
+            if not in_list and not blank():
+                p = out[-1].strip() if out else ""
+                if p and not re.match(r"^([-*+] |\d+\. |\|)", p) and not p.startswith(">"):
+                    out.append("")
+            in_list = True
 
         out.append(raw)
         prev_table = is_table
@@ -141,6 +164,44 @@ def yaml_str(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
+def unquote_yaml(s):
+    s = s.strip()
+    if len(s) >= 2 and s[0] == '"' and s[-1] == '"':
+        return s[1:-1].replace('\\"', '"').replace("\\\\", "\\")
+    return s
+
+
+def parse_source(path):
+    """Read a cam-guides source file, returning (front_matter, body).
+
+    Front matter is optional: sources without it keep the old behaviour where
+    title and subtitle come from the leading H1 and italic line. Supported
+    keys are title, description, related (list) and date. Parsing is kept
+    deliberately small so the build needs no third-party YAML package.
+    """
+    raw = open(path, encoding="utf-8").read()
+    meta = {}
+    m = re.match(r"^---\n(.*?)\n---\n?(.*)$", raw, re.S)
+    if not m:
+        return meta, raw
+    meta_raw, raw = m.group(1), m.group(2)
+    key = None
+    for line in meta_raw.split("\n"):
+        item = re.match(r"^\s+-\s+(.*)$", line)
+        if item and key and isinstance(meta.get(key), list):
+            meta[key].append(unquote_yaml(item.group(1)))
+            continue
+        kv = re.match(r"^([A-Za-z_-]+):\s*(.*)$", line)
+        if not kv:
+            continue
+        key, value = kv.group(1), kv.group(2).strip()
+        if value == "":
+            meta[key] = []
+        else:
+            meta[key] = unquote_yaml(value)
+    return meta, raw
+
+
 # ---------------------------------------------------------------- guides
 guide_titles = {}  # (level, slug) -> title
 
@@ -151,17 +212,31 @@ def collect_guide_titles():
             base = os.path.basename(path)
             if base in ("README.md", "CONTENT-PLAN.md"):
                 continue
-            first = open(path, encoding="utf-8").readline().strip()
-            title = re.sub(r"^#\s*", "", first)
+            meta, raw = parse_source(path)
+            first = raw.split("\n", 1)[0].strip()
+            title = meta.get("title") or re.sub(r"^#\s*", "", first)
             title = re.sub(r"^[A-Z]?\d+\.\s*", "", title)
             slug = re.sub(r"^\d+-", "", base[:-3])
             guide_titles[(level, slug)] = one_line(title)
 
 
+def meta_tail(meta):
+    """Optional hand-authored front-matter fields, emitted after reading_time."""
+    lines = []
+    related = meta.get("related")
+    if isinstance(related, list) and related:
+        lines.append("related:")
+        for slug in related:
+            lines.append("  - %s" % slug)
+    if meta.get("date"):
+        lines.append("date: %s" % meta["date"])
+    return lines
+
+
 def migrate_guides():
     written = []
     for level in LEVELS:
-        out_dir = os.path.join(ROOT, "_guides", level)
+        out_dir = os.path.join(OUT, "_guides", level)
         os.makedirs(out_dir, exist_ok=True)
         for path in sorted(glob.glob(os.path.join(SRC, "cam-guides", level, "*.md"))):
             base = os.path.basename(path)
@@ -169,7 +244,7 @@ def migrate_guides():
                 continue
             num = int(base[:2])
             slug = re.sub(r"^\d+-", "", base[:-3])
-            raw = open(path, encoding="utf-8").read()
+            meta, raw = parse_source(path)
 
             lines = raw.split("\n")
             title = ""
@@ -179,6 +254,7 @@ def migrate_guides():
                 lines.pop(0)
             if lines and lines[0].startswith("#"):
                 title = re.sub(r"^[A-Z]?\d+\.\s*", "", lines.pop(0).lstrip("# ").strip())
+            title = meta.get("title") or title
             while lines and not lines[0].strip():
                 lines.pop(0)
             subtitle = ""
@@ -233,8 +309,9 @@ def migrate_guides():
                 "level: %s" % level,
                 "order: %d" % num,
                 "subtitle: %s" % yaml_str(subtitle),
-                "description: %s" % yaml_str(description_from(body) or subtitle),
+                "description: %s" % yaml_str(meta.get("description") or description_from(body) or subtitle),
                 "reading_time: %d" % max(1, round(words_in(body) / 220)),
+            ] + meta_tail(meta) + [
                 "---",
                 "",
             ]
@@ -259,13 +336,13 @@ def migrate_safety():
     written = []
     for pathway in SAFETY_PATHS:
         src_dir = os.path.join(SRC, "cam-guides", "safety", pathway)
-        out_dir = os.path.join(ROOT, "_guides", "staying-safe", pathway)
+        out_dir = os.path.join(OUT, "_guides", "staying-safe", pathway)
         os.makedirs(out_dir, exist_ok=True)
         for path in sorted(glob.glob(os.path.join(src_dir, "*.md"))):
             base = os.path.basename(path)
             num = int(base[:2])
             slug = re.sub(r"^\d+-", "", base[:-3])
-            raw = open(path, encoding="utf-8").read()
+            meta, raw = parse_source(path)
 
             lines = raw.split("\n")
             title = ""
@@ -273,6 +350,7 @@ def migrate_safety():
                 lines.pop(0)
             if lines and lines[0].startswith("#"):
                 title = re.sub(r"^[A-Z]?\d+\.\s*", "", lines.pop(0).lstrip("# ").strip())
+            title = meta.get("title") or title
             while lines and not lines[0].strip():
                 lines.pop(0)
             subtitle = ""
@@ -293,9 +371,10 @@ def migrate_safety():
                 "stage: %s" % SAFETY_STAGES.get(num, "starter"),
                 "order: %d" % num,
                 "subtitle: %s" % yaml_str(subtitle),
-                "description: %s" % yaml_str(description_from(body) or subtitle),
+                "description: %s" % yaml_str(meta.get("description") or description_from(body) or subtitle),
                 "reading_time: %d" % max(1, round(words_in(body) / 220)),
                 "layout: guide-safety",
+            ] + meta_tail(meta) + [
                 "---",
                 "",
             ]
@@ -308,7 +387,7 @@ def migrate_safety():
 
 # ---------------------------------------------------------------- posts
 def migrate_posts(category_map):
-    out_dir = os.path.join(ROOT, "_posts")
+    out_dir = os.path.join(OUT, "_posts")
     os.makedirs(out_dir, exist_ok=True)
     written = []
 
@@ -389,7 +468,7 @@ def fixed_sources(m):
 
 # ---------------------------------------------------------------- roundups
 def migrate_roundups(post_urls):
-    out_dir = os.path.join(ROOT, "_posts")
+    out_dir = os.path.join(OUT, "_posts")
     written = []
     for path in sorted(glob.glob(os.path.join(SRC, "cam-news", "roundups", "month-*.md"))):
         raw = open(path, encoding="utf-8").read()
@@ -468,15 +547,41 @@ def migrate_roundups(post_urls):
 
 
 # ---------------------------------------------------------------- main
-def main():
-    for d in ("_guides", "_posts"):
-        p = os.path.join(ROOT, d)
-        if os.path.isdir(p):
-            shutil.rmtree(p)
-        os.makedirs(p)
-    # NOTE: _data holds hand-authored files (levels, support, contact).
-    # Only the generated categories.yml is replaced.
-    os.makedirs(os.path.join(ROOT, "_data"), exist_ok=True)
+TRACKED_DIRS = ("_guides", "_posts")
+TRACKED_FILES = (os.path.join("_data", "categories.yml"), os.path.join("_data", "manifest.json"))
+
+
+def snapshot(root):
+    """Map every generated file under root to its bytes."""
+    files = {}
+    for d in TRACKED_DIRS:
+        base = os.path.join(root, d)
+        for path in glob.glob(os.path.join(base, "**", "*"), recursive=True):
+            if os.path.isfile(path):
+                with open(path, "rb") as fh:
+                    files[os.path.relpath(path, root)] = fh.read()
+    for rel in TRACKED_FILES:
+        path = os.path.join(root, rel)
+        if os.path.isfile(path):
+            with open(path, "rb") as fh:
+                files[rel] = fh.read()
+    return files
+
+
+def compare_outputs(staged, current):
+    changed = sorted(k for k in set(staged) & set(current) if staged[k] != current[k])
+    added = sorted(set(staged) - set(current))
+    removed = sorted(set(current) - set(staged))
+    return changed, added, removed
+
+
+def generate(out_root):
+    """Write every generated file under out_root and return summary stats."""
+    global OUT
+    OUT = out_root
+    os.makedirs(os.path.join(out_root, "_guides"), exist_ok=True)
+    os.makedirs(os.path.join(out_root, "_posts"), exist_ok=True)
+    os.makedirs(os.path.join(out_root, "_data"), exist_ok=True)
 
     collect_guide_titles()
 
@@ -496,16 +601,22 @@ def main():
         cat = re.search(r'^category: "?([^"\n]+)"?', open(path, encoding="utf-8").read(), re.M).group(1)
         counts[cat] = counts.get(cat, 0) + 1
 
-    with open(os.path.join(ROOT, "_data", "categories.yml"), "w", encoding="utf-8") as fh:
-        fh.write("# Auto-generated by _build/migrate.py\n")
-        for i, c in enumerate(categories, 1):
-            fh.write("- name: %s\n  slug: %s\n  order: %d\n  count: %d\n" %
-                     (yaml_str(c), category_map[c], i, counts[c]))
-
     guides = migrate_guides()
     safety = migrate_safety()
     posts = migrate_posts(category_map)
     roundups = migrate_roundups({p["slug"]: p["url"] for p in posts})
+
+    # earliest shifted post per category, read by the category index page
+    starts = {}
+    for p in posts:
+        if p["category"] not in starts or p["date"] < starts[p["category"]]:
+            starts[p["category"]] = p["date"]
+
+    with open(os.path.join(out_root, "_data", "categories.yml"), "w", encoding="utf-8") as fh:
+        fh.write("# Auto-generated by _build/migrate.py\n")
+        for i, c in enumerate(categories, 1):
+            fh.write("- name: %s\n  slug: %s\n  starts: %s\n  order: %d\n  count: %d\n" %
+                     (yaml_str(c), category_map[c], starts.get(c, ""), i, counts[c]))
 
     # manifest for sanity checks / nav helpers
     manifest = dict(
@@ -515,17 +626,89 @@ def main():
         roundups=roundups,
         categories=[dict(name=c, slug=category_map[c], count=counts[c]) for c in categories],
     )
-    with open(os.path.join(ROOT, "_data", "manifest.json"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(out_root, "_data", "manifest.json"), "w", encoding="utf-8") as fh:
         json.dump(manifest, fh, indent=1)
 
+    return dict(guides=guides, safety=safety, posts=posts, roundups=roundups)
+
+
+def install(staged_root):
+    """Replace tracked generated output with the staged copy."""
+    for d in TRACKED_DIRS:
+        dst = os.path.join(ROOT, d)
+        src = os.path.join(staged_root, d)
+        backup = dst + ".old"
+        if os.path.isdir(backup):
+            shutil.rmtree(backup)
+        if os.path.isdir(dst):
+            os.rename(dst, backup)
+        shutil.copytree(src, dst)
+        if os.path.isdir(backup):
+            shutil.rmtree(backup)
+    for rel in TRACKED_FILES:
+        dst = os.path.join(ROOT, rel)
+        src = os.path.join(staged_root, rel)
+        tmp = dst + ".tmp"
+        shutil.copyfile(src, tmp)
+        os.replace(tmp, dst)
+
+
+def report(stats):
+    posts = stats["posts"]
+    roundups = stats["roundups"]
     today = dt.date.today().isoformat()
     live = [p for p in posts if p["date"] <= today]
-    print("guides : %d" % len(guides))
-    print("safety : %d" % len(safety))
+    print("guides : %d" % len(stats["guides"]))
+    print("safety : %d" % len(stats["safety"]))
     print("posts  : %d (live %d, scheduled %d)" % (len(posts), len(live), len(posts) - len(live)))
     print("roundups: %d (live %d)" % (len(roundups), len([r for r in roundups if r["date"] <= today])))
     print("first/last post: %s .. %s" % (posts[0]["date"], posts[-1]["date"]))
 
 
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Regenerate Jekyll content from cam-guides/ and cam-news/.")
+    parser.add_argument("--check", action="store_true",
+                        help="report drift against the committed output and exit non-zero; never writes")
+    parser.add_argument("--force", action="store_true",
+                        help="replace _guides/, _posts/ and generated _data files even when they differ")
+    args = parser.parse_args(argv)
+
+    # Build into a temporary directory first: a crash or a bad source edit must
+    # never leave the tracked output half-written.
+    with tempfile.TemporaryDirectory(prefix=".content-tmp-", dir=ROOT) as tmp:
+        stats = generate(tmp)
+        staged = snapshot(tmp)
+        current = snapshot(ROOT)
+        changed, added, removed = compare_outputs(staged, current)
+        diff_count = len(changed) + len(added) + len(removed)
+
+        if not diff_count:
+            report(stats)
+            print("generated files are up to date")
+            return 0
+
+        print("content drift: %d changed, %d added, %d removed" %
+              (len(changed), len(added), len(removed)))
+        for label, items in (("changed", changed), ("added", added), ("removed", removed)):
+            for rel in items[:20]:
+                print("  %s %s" % (label, rel))
+            if len(items) > 20:
+                print("  ... and %d more %s" % (len(items) - 20, label))
+
+        if args.check:
+            print("generated files are out of date; run `npm run content:write`")
+            return 1
+        if not args.force:
+            print("refusing to overwrite generated files without --force")
+            print("if the source change is intended, run `npm run content:write`")
+            return 1
+
+        install(tmp)
+        report(stats)
+        print("wrote %d changed, %d added, %d removed files" %
+              (len(changed), len(added), len(removed)))
+        return 0
+
+
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

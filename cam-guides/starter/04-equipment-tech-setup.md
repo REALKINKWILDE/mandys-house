@@ -1,3 +1,11 @@
+---
+description: "You do not need a studio. A camera, a microphone and light that make you clear are enough. What to buy first, and how to test it before you go live."
+related:
+  - first-broadcast
+  - stream-production
+  - 30-day-launch-plan
+date: 2026-12-10
+---
 # 4. Equipment & Tech Setup
 
 *Phase: FOLLOW · Get the basics right once, then stop thinking about them.*
@@ -8,6 +16,24 @@ article lists broadcast quality and having a microphone on among its factors.
 
 This guide covers the minimum that works, the settings worth checking, and the failures
 that waste a stream.
+
+## Set up in this order
+
+Gear matters less than order. Do these in sequence, because each one is easier once the
+step before it is settled.
+
+{:.steps}
+
+1. **Position the camera** at eye level, framed the way you want to be seen ([camera](#camera)).
+2. **Add the microphone** and record thirty seconds to hear what a viewer hears
+   ([audio](#audio)).
+3. **Light your face** from the front, then check it on camera, not with your eyes
+   ([light](#light)).
+4. **Sort the background** — upload one, or clear the room behind you
+   ([background](#background)).
+5. **Free the machine**: wired connection, speed test done, other apps closed
+   ([connection and machine](#connection-and-machine)).
+6. **Run the five-minute check** in the first-broadcast guide before you go live.
 
 ## The minimum that actually works
 
@@ -25,8 +51,10 @@ thing a gear list told you to buy.
 - **Start with what you have.** A recent phone or webcam is genuinely fine.
 - **Position at eye level.** Looking down at a laptop on a desk is the most common
   avoidable flaw; a stack of books fixes it.
+
 - **Frame deliberately.** Head and shoulders, or whatever your show is, with the messy
   half of the room out of shot.
+
 - **Resolution:** 720p and 1080p are both common, comfortable targets. Stripchat's
   technical documentation covers setup; check the current page rather than treating any
   number you read elsewhere as a requirement.
@@ -47,14 +75,18 @@ Bad audio loses viewers faster than a soft image, and the fix is usually cheap.
 - Avoid a single harsh overhead bulb; it casts shadows under the eyes.
 - Check the result on camera, not with your eyes — screens lie less than you'd think.
 
+{% include figures/studio-light.html caption="Side view of a basic setup. The light sits between you and the camera; move it behind you and you become a silhouette." %}
+
 ## Connection and machine
 
 - **Wired beats WiFi** for stability. If you must use WiFi, sit close to the router and
   remove competing devices.
+
 - **Run a speed test** before you commit to a schedule, and again if the stream stutters.
 - Stripchat's technical guide covers connection and hardware guidance. Figures published
   there can change and can differ between minimum requirements and recommendations — read
   the current version for your setup.
+
 - **Close what you're not using**: other browsers, downloads, backups, cloud sync.
 - A modest machine is fine; a machine doing five other things at once is not.
 
@@ -67,8 +99,10 @@ If you use one:
 
 - **Match the canvas and output resolution** to what you're broadcasting at. Mismatches
   produce stretched or soft video.
+
 - **Set a bitrate your upload can sustain.** Stability looks better than a high number
   that keeps dropping.
+
 - **Build one clean scene** before you add anything clever.
 
 ## Background

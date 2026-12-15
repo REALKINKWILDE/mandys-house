@@ -1,3 +1,11 @@
+---
+related:
+  - getting-discovered
+  - brand-content-scale
+  - analytics-experimentation
+  - persona-brand-positioning
+date: 2026-12-10
+---
 # I6. Content Marketing & the Social Funnel
 
 *Level 2 · Build a traffic system that feeds the room — within the rules.*
@@ -9,7 +17,7 @@ out.
 
 ## The funnel
 
-```
+```text
 Awareness (social content) → Interest (profile, teaser) → Click to Stripchat → Convert
 ```
 
@@ -40,23 +48,30 @@ before you build a habit around one.
 
 - **X / Twitter** — text-friendly, widely used by adult creators, good for personality and
   quick clips. Pin your link-in-bio.
+
 - **Reddit** — niche communities with their own rules. Many ban self-promotion outright.
   Read the sidebar before posting; a ban is permanent and quiet.
+
 - **Instagram / TikTok** — large reach, strict adult-content limits. Keep it non-explicit
   and treat it as a funnel, not a shopfront.
+
 - **YouTube** — teasers, process, personality. Same content limits apply.
 - **Email or a newsletter** — the one channel nobody can take away from you.
 
 ## The repurposing engine
 
-One shoot should produce a week of posts:
+One shoot should produce a week of posts.
 
-- One long clip → several short ones.
-- One photo set → stills for social, your gallery, and an album.
-- One idea → a text post, a clip, and a story.
+{:.steps}
 
-Batch the creation so you're not inventing content daily. Batching is also what makes a
-sustainable cadence possible.
+1. **Plan the shoot around its outputs** — one long clip, one photo set, a few talking
+   points.
+2. **Cut the long clip into short ones**, each with its own hook.
+3. **Pull stills from the set** for social, your gallery, and an album.
+4. **Turn one idea into three things** — a text post, a clip, and a story.
+5. **Schedule the week in one sitting**, so you are not inventing content daily.
+
+Batching is also what makes a sustainable cadence possible.
 
 ## Teasers that convert
 

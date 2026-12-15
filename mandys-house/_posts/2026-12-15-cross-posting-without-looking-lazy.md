@@ -18,7 +18,6 @@ People can spot a lazy cross-post instantly:
 
 - Text that references a feature the platform does not have ("swipe up" on a platform with no
   swipes).
-
 - A crop that cuts a head off because it was composed for a different shape.
 - A caption that is clearly copied, including the same tag block.
 - Five platforms, same minute, same image, same words.

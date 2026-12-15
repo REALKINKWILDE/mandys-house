@@ -30,7 +30,6 @@ Practically:
 - **"It's just a photo"** is not an exemption.
 - **Screens count.** A video call, a photo on a screen, footage playing in the background —
   all fall under the same rule.
-
 - **If in doubt, don't shoot it.** A missed photo is cheaper than a removed account.
 
 ## Agree five things in writing
@@ -41,7 +40,6 @@ A message thread is enough. It does not need to be a contract.
 2. **Where it will be published.** Which accounts, which albums, which platforms.
 3. **What will not be published.** The outtakes, the ones where someone blinked, the ones
    that felt like too much.
-
 4. **Who may repost, and for how long.** Including whether third parties can share it.
 5. **How to take it down.** A named route and a named timescale, ideally seven days.
 
@@ -74,13 +72,10 @@ friendships end.
 
 - **Uploaded content is pre-moderated** before it appears; Feed content is reviewed faster.
   Build that delay into your posting plan.
-
 - **Private show recording** is a separate consent question. If recording is enabled on an
   account, the other person in a private show can also save a copy to their gallery.
-
 - **Exclusive private shows** behave differently again — the user can save a recording even
   if the model does not get one. Know which show type you are running.
-
 - **Video call recording** requires the consent of all participants.
 
 None of these is a reason not to collaborate. All of them are reasons to ask first.
@@ -91,7 +86,6 @@ None of these is a reason not to collaborate. All of them are reasons to ask fir
 - **"We don't need to write it down."** You do.
 - **Pressure to shoot something you had not agreed.** The answer is no, and the shoot can
   end.
-
 - **Requests to publish before you have seen the edit.** Always see the edit.
 - **Anyone who wants your login "to help".** Never.
 

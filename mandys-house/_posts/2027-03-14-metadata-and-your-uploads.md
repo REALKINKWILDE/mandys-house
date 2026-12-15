@@ -75,7 +75,6 @@ fields. The behaviour changes, and it varies by file type.
 
 - **File names.** "IMG_20260605_143022.jpg" contains a date. "Work CV final.pdf" contains an
   identity.
-
 - **Document properties.** Some editors embed your name or device in the file.
 - **Titles and descriptions** you write yourself, which can contain more than you meant.
 - **Screenshots of screens**, which may include notification previews in the corner.
@@ -96,7 +95,6 @@ The same rule applies: strip before publishing, and check one file.
 - **Remember that copies may already exist** with the metadata intact.
 - **Act on the assumption that the data is out.** If it was your address, that is a safety matter,
   not a tidy-up.
-
 - **Check future uploads**, because the habit is the actual fix.
 
 ## The simple rule

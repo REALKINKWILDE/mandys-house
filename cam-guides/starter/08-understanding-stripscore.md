@@ -1,3 +1,10 @@
+---
+related:
+  - how-stripchat-works
+  - analytics-experimentation
+  - tokens-pricing-tip-menu
+date: 2026-12-10
+---
 # 8. Understanding StripScore & Ranking
 
 *Phase: THEN · Work with what the platform actually says, and ignore the rest.*
@@ -63,6 +70,7 @@ rules you can game.
 
 - **StripPoints and contests** are separate leaderboards. Contests run in blocks with
   prizes and rank on activity within that window. They're an opportunity, not a strategy.
+
 - **The new-model promotion** is a separate, temporary window: up to 30 days and up to 80
   streaming hours, ending when either limit is reached. Use it with a finished profile,
   and don't stream yourself into the ground chasing the hours.

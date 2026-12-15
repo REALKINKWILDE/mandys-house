@@ -1,3 +1,10 @@
+---
+related:
+  - accounts-devices-trail
+  - doxxing-harassment-and-leaks
+  - opsec-as-a-system
+date: 2026-12-10
+---
 # 3. Legal, Privacy & Safety Foundations
 
 *Phase: START · The unglamorous guide that protects everything else.*
@@ -12,10 +19,13 @@ This is general information, not legal advice for your country.
 
 - **Everyone on camera must be 18 or over, verified, and consenting** — every session,
   not once.
+
 - **Consent is ongoing.** You can decline any request, at any time, for any reason. A tip
   is not a contract to do something you've ruled out.
+
 - **If you stream with someone else**, they need their own verification and their own
   agreement about what happens to the footage afterwards.
+
 - **Recordings and sales need consent too.** Agree in advance how content will be used,
   who can distribute it, and how it can be withdrawn.
 
@@ -32,9 +42,11 @@ to stumble onto.
 - **Stage name and dedicated email**, never your real name.
 - **Look at your room as a stranger.** Postcode on a letter, a distinctive tattoo, a
   street visible through the window, a pet tag, a delivery box with a name on it.
+
 - **Check your uploads for metadata.** Phone photos can carry location and device data.
 - **Keep your socials clean of personal detail** — no real name, no workplace, no family
   photos, no location tags.
+
 - **Consider country blocking** for places where being recognised would matter.
 
 ## What privacy controls can't do
@@ -56,10 +68,12 @@ It happens at every level, and the panic is usually worse than the process.
 - **Use the platform's takedown route first.** Stripchat publishes a process for content
   used on other sites; find the current path in your dashboard or the Help Centre rather
   than a guide written a year ago.
+
 - **Don't pay extortionists.** Payment invites more demands and funds the behaviour.
 - **Keep evidence**: where it was posted, when, and screenshots.
 - **Report to the host.** Many sites have their own reporting flow in addition to the
   platform's.
+
 - **Tell someone you trust.** Doing this alone is the part that makes it worse.
 
 ## Money, tax, and records
@@ -79,6 +93,7 @@ Camming income is income. In most jurisdictions it's taxable and declarable.
 - **Block, mute, and ban freely.** You don't owe anyone your time.
 - Decide your limits in advance and price accordingly, so a tip never becomes an
   argument.
+
 - If a session turns sour, **end it**. No amount of money makes a bad interaction worth
   keeping.
 

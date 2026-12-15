@@ -35,7 +35,6 @@ Phones handle exposure well if you tell them what matters:
 - **Tap on your face** so the camera exposes for skin, not the window.
 - **If your face is dark, slide the exposure up slightly** — but not so far the background
   blows out.
-
 - **Turn off the flash.** Always, unless you are deliberately going for a hard-flash look.
 
 ## Backgrounds
@@ -76,7 +75,6 @@ Two practical consequences: **shoot horizontal for the background**, and **do no
 - **Crop first.** Most photos improve with a tighter crop.
 - **Lift the shadows slightly**, lower the highlights slightly. That is most of what "good
   editing" looks like.
-
 - **Do not smooth skin into plastic.** Texture reads as a person.
 - **One look across a set.** Twelve different filters reads as twelve different accounts.
 - **Stop before it looks edited.**

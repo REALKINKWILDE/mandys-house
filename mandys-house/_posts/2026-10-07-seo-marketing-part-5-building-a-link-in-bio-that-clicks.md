@@ -24,16 +24,12 @@ So the rule is: **one primary link, everything else secondary and visually quiet
 
 1. **Who you are** — one line and a photo that matches your Stripchat avatar. Recognition
    is the whole point; a different name and a different photo breaks the thread.
-
 2. **The primary button** — "Watch me live on Stripchat", linking to your profile. Full
    width, high contrast, above the fold on a 390px screen.
-
 3. **A status line** — "Usually live Tue/Thu/Sat, 8pm UK". Time expectations prevent the
    "I clicked and you weren't there" bounce.
-
 4. **Two or three secondary links**, at most: your Fan Club or gallery, one social account
    you actually post to, and contact or business enquiries if you accept any.
-
 5. **Nothing else.** No affiliate wall, no crypto, no third-party shopping links.
 
 ## Where this page lives, and the compliance line
@@ -48,11 +44,9 @@ most models assume:
 
 - **Allowed:** sharing your own social media accounts, messaging platforms, and your
   link-in-bio page.
-
 - **Not allowed:** advertising other live-streaming platforms, payment services or content
   subscription sites; offering or arranging shows outside the platform; sharing malicious
   links; or an account whose primary purpose is to lead users elsewhere.
-
 - **Repetition is the trigger.** Posting the same contact details again and again in a short
   window is treated as spam.
 
@@ -60,10 +54,8 @@ Practical consequences:
 
 - Do not use your room, Topic, tags, or profile panels to advertise third-party products
   or services.
-
 - Do not sell access to anything off-platform, and do not accept payment outside tokens
   for platform activity — that is listed as a violation.
-
 - Your link-in-bio should funnel attention *toward* your Stripchat profile, not away from
   it.
 
@@ -74,10 +66,8 @@ Check the current guidelines before adding any sponsored link.
 - **Mobile first.** Assume 390px wide, one thumb, bad signal.
 - **Load fast.** No heavy hero video, no web fonts blocking the headline, no cookie wall
   for a page with three links.
-
 - **Works without JavaScript.** Buttons are anchor tags. If your link page needs scripts
   to render, some visitors see a blank screen.
-
 - **Contrast.** Buttons need real contrast; grey-on-grey looks tasteful and gets ignored.
 - **Big tap targets.** 44×44px minimum, with space between them.
 - **Alt text on the photo.** It costs nothing and helps anyone using a screen reader.

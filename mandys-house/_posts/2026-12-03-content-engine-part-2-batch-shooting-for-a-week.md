@@ -64,7 +64,6 @@ If a clip is going on Stripchat, the specs are worth knowing before you shoot:
 - **Video formats:** MP4, MOV or MPEG, H.264, up to 5 GB.
 - **Teaser length:** Stripchat's technical requirements say a video teaser should be **15 to
   60 seconds**.
-
 - **Photos:** JPG or PNG, under 10 MB; album photos from 100×100 up to 3840×3840.
 
 Shooting 4K for a fifteen-second teaser is wasted effort. Shoot clean, export to spec.
@@ -85,7 +84,6 @@ will not repeat next week.
 - **Copy everything off the device immediately.** Cards fail; phones get dropped.
 - **Sort into one folder per month.** Future you will be looking for "that red set" in
   November.
-
 - **Strip metadata** before anything goes public. Most phones embed location.
 - **Upload to Stripchat early.** All uploaded content is pre-moderated and hidden until it
   passes, and Feed content is prioritised. If you plan to publish on Saturday, upload on
@@ -95,7 +93,6 @@ will not repeat next week.
 
 - **Do not shoot a month at once.** A week is a batch; a month is a project, and projects
   get abandoned. Also, hair, weight, season and mood change.
-
 - **Do not shoot only when inspired.** Inspiration is not a schedule.
 - **Do not upload without checklists.** Every platform rejects something different.
 - **Do not put anything on camera you would not want screenshotted.** Once uploaded, assume

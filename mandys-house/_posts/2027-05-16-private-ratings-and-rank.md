@@ -57,7 +57,6 @@ thinly-rated sessions, and the average sticks.
 - **Do not ask repeatedly.** It converts a rating into a favour.
 - **Do not offer anything in exchange.** That is not a rating; it is a transaction, and it misrepresents
   the score.
-
 - **Do not rank people by whether they rated.**
 - **Do the thing you said you would do**, on time, well. That is the actual mechanism.
 

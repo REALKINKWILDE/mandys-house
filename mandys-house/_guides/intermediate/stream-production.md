@@ -4,7 +4,7 @@ level: intermediate
 order: 4
 subtitle: "Look and sound professional, and never fail on you."
 description: "Sound, light, camera and background: the production basics that decide whether people stay. What matters, what to buy, and what to skip."
-reading_time: 3
+reading_time: 4
 related:
   - equipment-tech-setup
   - first-broadcast

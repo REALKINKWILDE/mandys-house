@@ -50,7 +50,6 @@ If any answer is no, it is not a KPI yet.
 - **Viewer peak** — flatters a month that was mostly quiet.
 - **Rank or score** — Stripchat describes StripScore as depending on multiple factors, not as a lever you
   can set.
-
 - **Hours worked** — a cost, not an achievement.
 
 ## Set a floor and a ceiling

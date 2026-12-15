@@ -53,7 +53,6 @@ A non-cam identity costs something, and the instinct is to spend it on the work 
 
 - **Budget it like a business expense**, because it is one — it is the maintenance cost of the person the
   business depends on.
-
 - **Keep it small.** A monthly class fee, not a lifestyle.
 
 ## The identity problem
@@ -63,7 +62,6 @@ too. If that is familiar:
 
 - **Do one thing badly on purpose.** A hobby you are not good at is a useful antidote to a job measured
   constantly.
-
 - **Spend time with people who do not know what you do.** It is restful in a way that is hard to explain.
 - **Keep one opinion that is not about the industry.**
 

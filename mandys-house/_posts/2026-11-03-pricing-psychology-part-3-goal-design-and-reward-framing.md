@@ -53,7 +53,6 @@ Two rules of thumb worth testing:
 
 - **Tier your goals** rather than setting one large number. Small first step, then the bigger
   reward. Up to five goals exists precisely for this.
-
 - **Cap the time.** "When this hits, we do X, then back to chat" beats an open-ended
   escalation you have to sustain.
 
@@ -76,10 +75,8 @@ at zero for forty minutes tells every new arrival that the room does not believe
 
 - **Say what happens, not what it will feel like.** "I'll read the first chapter" beats
   "something you'll never forget".
-
 - **Do not promise escalation you cannot perform.** Anything sexual still has to sit inside
   your own limits and the platform's rules.
-
 - **Do not reuse the same reward every night with a different number.** Viewers notice.
 - **Do not punish the room when a goal fails.** Silence after an unmet goal is the most
   expensive reaction available — it tells people their tips did not matter.
@@ -94,7 +91,6 @@ What to do:
 1. **Say something warm.** "Not tonight — we'll try again Saturday." Then move on.
 2. **Write down the bar's progress.** Stripchat's Epic goal page shows a progress bar and
    contributions; use the same discipline for ordinary goals.
-
 3. **Change one variable next time** — the reward, the number, or the slot. Not all three.
 
 ## Epic goals: the offline asset
@@ -104,7 +100,6 @@ is the closest thing to a passive goal. Two cautions:
 
 - **Keep it current.** A goal you achieved two months ago, still sitting there, reads as
   abandoned.
-
 - **Keep it real.** It is attached to your profile permanently, so it should be something
   you are genuinely working towards — equipment, a trip, a project.
 

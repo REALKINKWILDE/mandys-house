@@ -78,7 +78,6 @@ A thread without a destination is a diary entry. Connect it:
 - **Put your link-in-bio in your bio**, not in the thread's first post.
 - **Reply to your own thread** a day later with a follow-up detail. It resurfaces the
   thread without reposting it.
-
 - **Clip the best post** into an image quote and post it separately a week later.
 
 ## What the numbers mean

@@ -41,7 +41,6 @@ burned-in when reach matters more than polish.
 - **Fifteen to twenty characters per second** is comfortable. Faster is unreadable.
 - **High contrast.** White text with a dark outline or a solid backing bar. Not white on a
   pale background.
-
 - **Avoid the bottom 15% of the frame.** Platform UI covers it.
 - **Do not caption music.** "[music]" once is enough; lyrics usually are not the point.
 - **Fix the auto-captions.** Speech-to-text will produce something; it will also produce
@@ -53,7 +52,6 @@ Burned-in captions are easy for scripted content and harder for conversation. Th
 
 1. **Caption the hook only.** Text on screen for the first two seconds, then let the audio
    carry it.
-
 2. **Caption everything**, accepting imperfections, if the content is short.
 3. **Add a transcript** in the post body or the profile panel, which serves the same purpose
    for long content.
@@ -80,7 +78,6 @@ This is the part people skip:
 - **Thin fonts vanish** on small screens.
 - **Red on green, yellow on white, grey on grey** are all unreadable for a meaningful share of
   viewers.
-
 - **Small text is not "subtle".** It is absent.
 
 ## Flashing and motion

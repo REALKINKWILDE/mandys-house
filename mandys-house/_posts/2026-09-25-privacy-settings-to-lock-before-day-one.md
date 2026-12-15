@@ -23,7 +23,6 @@ wrong is much harder than setting it up now.
 
 - Block countries or regions you have ties to. The exact path moves between app versions, so
   follow the current Help Centre article rather than a screenshot.
-
 - Understand the limit: this is a visibility control. VPNs exist, and nothing stops someone
   determined from recording what they can see.
 

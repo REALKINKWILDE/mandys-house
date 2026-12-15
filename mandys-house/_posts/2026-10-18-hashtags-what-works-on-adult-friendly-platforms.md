@@ -21,10 +21,8 @@ Stripchat uses **Custom Tags**, and they are a different animal:
 - Added before you go live, up to **seven** per stream.
 - Up to **25 characters**, letters, numbers and spaces only — **no `#`, no emoji, no
   punctuation**.
-
 - Chosen by you or from suggestions, and they must not duplicate existing categories or
   contain prohibited words.
-
 - Not translated — they appear exactly as typed.
 - Optional, but Stripchat says accurate tags help the right viewers find you.
 
@@ -67,13 +65,10 @@ That is four. Most posts need two or three of them.
 
 - **They cannot fix content nobody wants.** A better clip with no tags beats a dull clip
   with thirty.
-
 - **They cannot beat a policy.** If a platform restricts adult content, tags will not
   route around that.
-
 - **They cannot replace your bio.** People click through from a tag to a profile; the
   profile does the converting.
-
 - **They cannot be measured well.** Most platforms do not give you clean per-tag data. If
   you cannot measure it, do not over-invest in it.
 

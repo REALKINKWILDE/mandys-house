@@ -32,7 +32,6 @@ Operationally, "good internet connection" means:
 
 - **Wired where possible.** The Help Centre's camera and room guide recommends a cable, because Wi-Fi may
   not be stable enough.
-
 - **Enough upload headroom** for your chosen resolution. Stripchat links regional speed tests.
 - **No dropped frames.** If OBS is dropping frames, the connection is the constraint.
 

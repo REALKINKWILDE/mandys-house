@@ -42,7 +42,6 @@ Pair it with one capacity metric — days off, sleep, or energy — so the numbe
 - **Hours worked** — a cost, not a result.
 - **Rank or score** — Stripchat describes StripScore as depending on multiple factors, not as a lever you
   set.
-
 - **Gross income** — hides the cost in hours and fees.
 
 Any of these can be a secondary indicator. None should be the one.

@@ -50,11 +50,9 @@ A subscription is a liability. Before setting a price, answer honestly:
 
 - **How many messages will this tier generate?** Private messaging is a benefit you are
   choosing to offer; it is also unpaid labour if it is unlimited.
-
 - **How much exclusive content does it require?** An album a month is a monthly shoot.
 - **Does the discount eat the margin?** A Fan Club discount on Private shows stacks against
   your per-minute rate. It is fine if you planned for it.
-
 - **What happens in a busy month?** If you cannot deliver the perks in your worst month, the
   tier is over-specified.
 
@@ -87,11 +85,9 @@ quietly.
 - **Name the perks in the tier description**, not in a pinned post people will not read.
 - **Keep one perk per tier that is unmistakable** — a badge, an album, a discount. If a
   member cannot say what they get, they will not renew.
-
 - **Review prices quarterly**, not weekly. Churn takes time to show.
 - **Tell existing members before a price change** and honour the current price until their
   period ends.
-
 - **Do not promise "all my content forever"** unless you mean it — it is an open-ended
   obligation.
 

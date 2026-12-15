@@ -18,7 +18,6 @@ charges you the difference in confidence.
 - **Highlights.** Feeds, galleries, and clips show the best minutes, not the four quiet hours before them.
 - **Survivorship bias.** The rooms that look effortless are the ones that survived long enough to be
   visible. The ones that did not are not in your feed.
-
 - **Production.** Lighting, angles, and editing hide far more than they reveal.
 - **Selective memory.** You remember other people's good nights and your own bad ones.
 - **Platform incentives.** Ranking and promotion reward visible activity, which is not the same as

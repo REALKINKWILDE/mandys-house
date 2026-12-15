@@ -64,7 +64,6 @@ most often gets missed because the video looks fine.
 
 - **Start the broadcast properly**, from the platform, not just OBS — the Help Centre is clear that
   starting OBS does not start your broadcast.
-
 - **Say something, wait, and listen** for the echo you might not hear in headphones.
 - **Check the chat is visible and updating.**
 - **End the stream in the Broadcast Centre.** Closing the browser does not stop it.

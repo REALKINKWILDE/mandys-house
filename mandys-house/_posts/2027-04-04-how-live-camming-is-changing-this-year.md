@@ -42,10 +42,8 @@ Be sceptical of anyone who gives you these as fact:
 - **"The industry is growing by X%."** Almost always a vendor's figure, measured loosely.
 - **"Traffic peaks at these times."** No platform publishes a timetable, and your audience is not the
   average.
-
 - **"The algorithm now rewards Y."** Ranking details are not public. Anyone claiming otherwise is
   guessing or selling.
-
 - **"Everyone is moving to Z."** Anecdote from a handful of visible accounts.
 
 None of that makes the claims false. It makes them unusable for decisions.

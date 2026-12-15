@@ -1,3 +1,10 @@
+---
+related:
+  - advanced-pricing
+  - offer-architecture
+  - fanclub-recurring-revenue
+date: 2026-12-10
+---
 # 6. Tokens, Pricing & Your Tip Menu
 
 *Phase: FOLLOW · Where the money is actually made.*
@@ -35,6 +42,7 @@ That has two consequences:
 
 - **Only list what you are willing and able to do**, on a bad day, with a headache, for a
   stranger. Not what you'd do for the right tip.
+
 - **If something can't be fulfilled**, use the platform's current support and refund
   process rather than improvising or taking payment elsewhere.
 
@@ -52,24 +60,35 @@ Then:
 
 - **Describe what happens, not just the price.** "Spin the wheel and I do what it lands
   on (30 tk)" converts; "Wheel — 30 tk" doesn't.
+
 - **Name things plainly.** Ambiguous items get asked about, not bought.
 - **Don't list thirty options.** Decision fatigue costs you sales.
 - **Bundle deliberately** — three of something at a small saving, or a goal that unlocks
   a set.
+
 - **Use a Goal** to give spending a target, and note that an Epic Goal can keep
   accumulating while you're offline.
 
+{% include figures/menu-ladder.html caption="Example: the shape of a menu. The middle tier does most of the selling, and the anchor above it makes the middle look reasonable." %}
+
 ## An example menu (adapt the items and prices)
 
-| Item | Price | Role |
-|---|---|---|
-| Shout-out and a hello | 10 tk | Impulse |
-| Pick the music | 20 tk | Impulse |
-| Small request | 30 tk | Mid |
-| Spin the wheel or a dare | 50 tk | Mid |
-| Toy control, if you use one | 75 tk | Mid |
-| Extended request | 100 tk | Anchor |
-| Private show | your rate | Separate offer |
+| Item | Tokens | You receive | Role |
+| --- | ---: | ---: | --- |
+| Shout-out and a hello | 10 | $0.50 | Impulse |
+| Pick the music | 20 | $1.00 | Impulse |
+| Small request | 30 | $1.50 | Mid |
+| Spin the wheel or a dare | 50 | $2.50 | Mid |
+| Toy control, if you use one | 75 | $3.75 | Mid |
+| Extended request | 100 | $5.00 | Anchor |
+| Private show | your rate | your rate | Separate offer |
+
+The shape matters more than the items: three cheap things, three that do the work, one that
+makes the rest look reasonable. Convert each row to cash before you publish it, so you know
+what a “small” request actually pays.
+
+Three complete menus — non-nude, teasing, and kink — priced line by line and ready to cut
+down, are in [tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}).
 
 Treat this as a shape, not a script. Your prices should reflect your comfort, your time,
 and what your audience actually buys.
@@ -78,6 +97,7 @@ and what your audience actually buys.
 
 - **Private** — one-to-one at your per-minute rate. Depending on settings, others may be
   able to watch without chatting.
+
 - **Group** — several paying viewers at once, billed per minute.
 - **Ticket** — a fixed entry price instead of a per-minute rate.
 

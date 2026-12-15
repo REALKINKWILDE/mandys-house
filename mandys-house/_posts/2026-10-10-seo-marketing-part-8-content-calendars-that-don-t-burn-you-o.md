@@ -87,7 +87,6 @@ It will. Diagnose rather than abandon:
 - **Too many posts planned?** Cut to one per stream day.
 - **Nothing getting engagement?** You are posting when nobody is awake, or posting
   promotion only.
-
 - **Dread opening the app?** Drop a layer. The lowest viable calendar is two streams and
   two posts a week.
 

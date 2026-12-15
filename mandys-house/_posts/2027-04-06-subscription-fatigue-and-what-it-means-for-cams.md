@@ -19,7 +19,6 @@ something. That has direct consequences for a Fan Club.
 - **Cancelling is easier than starting.** It is one click and no conversation.
 - **The question at renewal is not "do I like this?"** It is "do I still want this more than the
   other things I already have?"
-
 - **Forgotten subscriptions get cancelled aggressively** when someone reviews their statement.
 
 None of that is a criticism of subscription businesses. It is the environment they operate in.
@@ -87,7 +86,6 @@ twelve months. If in doubt, offer 90 days.
 
 - **Removing subscriptions entirely.** A predictable base is still the most valuable income shape
   available.
-
 - **Discounting to retain.** It buys a month, not a habit.
 - **Adding tiers to look substantial.** More choice is more fatigue.
 

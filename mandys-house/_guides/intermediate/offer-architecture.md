@@ -4,7 +4,7 @@ level: intermediate
 order: 2
 subtitle: "Design how money flows, instead of hoping for tips."
 description: "Build an offer ladder: tips, private shows, albums and Fan Club tiers that fit together, each at a higher price with a clear reason to exist."
-reading_time: 3
+reading_time: 4
 related:
   - tokens-pricing-tip-menu
   - advanced-pricing

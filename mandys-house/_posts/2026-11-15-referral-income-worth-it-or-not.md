@@ -75,7 +75,6 @@ So the realistic sources are:
 
 - **A social following that has not converted yet** — people who watch clips but never
   joined.
-
 - **Friends and peers** who are curious but not signed up.
 - **Content that reaches outside the bubble**, like a YouTube video or a blog post.
 

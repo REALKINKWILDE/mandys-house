@@ -21,7 +21,6 @@ to optimise the wrong thing.
 - It's **what you earn per hour you're live**, not per viewer.
 - It's **not total earnings**. A six-hour grind at low hourly yield isn't better than a
   focused two-hour session at high yield.
-
 - It's **not viewer count**. A small room of engaged spenders can out-earn a large room of
   people who never tip.
 
@@ -31,7 +30,6 @@ to optimise the wrong thing.
 - **Pricing and offer design** matter more than raw traffic.
 - **Retention** matters: a returning spender raises hourly yield without a single new
   viewer.
-
 - **Ending a dead session early** is rational — it's arithmetic, not a trick. Hours that
   earn nothing pull the average down.
 

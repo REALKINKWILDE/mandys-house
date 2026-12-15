@@ -61,7 +61,6 @@ on whatever profile exists when it starts.
 
 1. **StripScore fundamentals:** complete profile, described menu, Goal and Topic, gallery,
    quality.
-
 2. **Revenue per hour:** pricing, offers, retention.
 3. **Contests:** enter when you're already live and prepared.
 

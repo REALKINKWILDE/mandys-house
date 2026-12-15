@@ -57,7 +57,6 @@ comparable and the experiment will be noise.
 - **Change nothing else.** No price changes, no new format, no rebrand.
 - **Keep your hours stable.** If you streamed 40 hours in the baseline and 20 in the test, you
   measured hours.
-
 - **Note disruptions** — illness, holidays, a viral post — so you can discount them later.
 
 ## Read the result carefully

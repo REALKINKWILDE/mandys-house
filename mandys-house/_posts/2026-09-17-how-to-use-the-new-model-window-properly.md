@@ -23,7 +23,6 @@ Note what that is and isn't:
 - It's a **promotion**, not a guaranteed boost, and not a promise of placement.
 - The hours figure is a **ceiling, not a target**. Trying to "use them all up" is how people
   arrive at week three exhausted and resentful.
-
 - When it ends, your ongoing StripScore and your consistency take over.
 
 ## Prepare before you go live
@@ -45,7 +44,6 @@ Extra viewers are only useful if they turn into something:
 - **Greet** everyone who speaks.
 - **Ask for the follow** — it's the cheapest commitment available and the one that brings
   people back.
-
 - **Menu** should be visible and easy to understand.
 - **Goal** gives spending a direction.
 - **End** each stream with your next time, so the new people have a reason to return.

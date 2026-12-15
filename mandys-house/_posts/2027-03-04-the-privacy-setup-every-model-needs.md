@@ -28,7 +28,6 @@ Design for that question and everything below is easier.
 - **A separate email address** used only for this work.
 - **No crossover handles.** If your personal Instagram is in your phone's autofill, it will appear
   eventually.
-
 - **A separate user account on the computer**, if you stream from a shared machine (Part 25).
 
 The split is only as strong as its weakest link, and the weakest link is usually a habit rather than
@@ -38,21 +37,17 @@ a setting.
 
 - **Nothing identifying in frame** — post, parcels, documents, a view that locates your building,
   distinctive furniture you have posted elsewhere.
-
 - **A plain wall is a privacy tool**, not just an aesthetic choice.
 - **A background image** hides the room entirely; remember the platform's background guidelines
   (actual performer, no minors, no prohibited content, no watermarks).
-
 - **Screens in frame count.** The Community Guidelines state that screens count as appearing.
 
 ## Layer 3: the words
 
 - **Blocked Words & Phrases** allows up to 300 entries and hides messages from you and everyone
   else, without telling the sender. Put your real name, address, city and phone number in it.
-
 - **Do not answer personal questions**, even casually. "Near Manchester" is an address in a
   country of 60 million.
-
 - **Do not confirm guesses.** If someone names your town, changing the subject is an answer.
 
 ## Layer 4: the metadata
@@ -68,11 +63,9 @@ anything public. The platform's rules on personal information apply to images as
 
 - **Two-factor authentication** on the platform account, on the email that controls it, and on any
   social accounts tied to the identity.
-
 - **A unique password**, in a manager. Not reused, ever.
 - **No shared logins.** Stripchat's guidelines say each registered user accesses only their own
   account, and the Account Holder cannot be changed.
-
 - **Watch for "helpful" DMs** offering growth services or account help. That is how accounts get
   taken.
 

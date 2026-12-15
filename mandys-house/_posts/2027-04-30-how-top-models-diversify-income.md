@@ -89,7 +89,6 @@ library nobody browses.
 - **Off-platform sales**, which remove every protection and breach the rules.
 - **Merchandise**, if it means selling physical items through the platform — the Guidelines are explicit
   that selling physical items is not permitted.
-
 - **Anything requiring a second persona.**
 
 ## The test

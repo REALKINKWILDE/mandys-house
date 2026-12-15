@@ -47,12 +47,10 @@ not scored — that is the point.
 
 - **Reposting someone's content without permission**, even with credit. Credit is not a
   licence.
-
 - **Tagging people in unrelated posts** to farm their audience.
 - **Following and unfollowing** to trigger notifications.
 - **Promising exposure you cannot deliver.** "I'll shout you out to my 50k" when the reach
   is 200 people is a lie.
-
 - **Using someone else's name in your tags or Topic** to intercept their search traffic.
 - **Asking for a boost, receiving it, and never reciprocating.**
 

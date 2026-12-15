@@ -19,10 +19,8 @@ Three honest reasons:
 
 1. **The viewer does not have to choose.** Choosing between three options is effort. One
    option at a good price is a decision they can make in a second.
-
 2. **The total feels smaller than the sum.** 150 tokens for three things reads better than
    three separate 60s, even though it is the same or more.
-
 3. **You batch your own work.** One request, one block of time, less interruption.
 
 None of that requires deceiving anybody. That is the whole test.
@@ -53,7 +51,6 @@ It works, in the short term. It also:
 - **Wastes menu space** on something you never intend to fulfil.
 - **Teaches viewers to distrust your prices.** Once someone spots a fake option, every
   price on the menu becomes suspect.
-
 - **Sits awkwardly against the platform's expectation** that a tipped menu item is
   performed. You do not want a line on your menu you are hoping nobody picks.
 
@@ -80,7 +77,6 @@ Before adding any bundled option:
 
 1. **Would I be happy if someone bought this?** If the honest answer is "I hope not", it
    is a decoy. Remove it.
-
 2. **Can I deliver it in the time it implies?** If not, the price is a lie about duration.
 3. **Is the saving visible without arithmetic?** If a viewer needs to calculate, they will
    not.

@@ -54,7 +54,6 @@ It is not that comparison is unpleasant. It is what it does to decisions:
 
 - **It encourages escalation** — more hours, more extreme content, more of whatever the other person
   appears to be doing.
-
 - **It discourages the boring work** that actually compounds — pricing, retention, consistency.
 - **It corrupts measurement** — you start optimising for visible numbers rather than the ones that pay.
 

@@ -24,7 +24,6 @@ clarity, not logistics.
 
 - Confirm **everyone appearing is 18+ and verified** under the platform's participant
   requirements. Not a promise — a check.
-
 - Discuss **limits** in advance, explicitly.
 - Agree what happens to any **recording**, and who can post it.
 - Check they follow the rules: no off-platform arrangements, no promotion of other adult
@@ -58,7 +57,6 @@ Even informally, in writing:
 - Keep everything on-platform.
 - Protect personal information — a collaborator you've known for a week doesn't need your
   real name.
-
 - Trust your gut. If a partner pressures your limits, end it, and don't work with them
   again.
 

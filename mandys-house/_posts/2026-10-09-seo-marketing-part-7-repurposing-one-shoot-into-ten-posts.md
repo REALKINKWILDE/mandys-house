@@ -26,7 +26,6 @@ In a 45-minute session, capture:
 - **Two short vertical clips** (5–15 seconds) of movement, not just static.
 - **One talking-head clip** — 60 seconds on a single topic. This is the most reusable
   thing you will ever record.
-
 - **Two or three detail shots** — hands, jewellery, the setup, a prop.
 - **One "behind the scenes"** — the mess, the lighting rig, the third coffee.
 
@@ -59,7 +58,6 @@ You do not need a suite of tools.
 - **Captions on video.** Most people watch muted. Add text in the first frame.
 - **One filter, used consistently.** Consistency reads as a brand; twelve filters read as
   chaos.
-
 - **Cut hard on movement.** Trim the first and last second of every clip — that is where
   hesitation lives.
 
@@ -80,7 +78,6 @@ Repetition is not laziness. It is how a description becomes recognisable.
 - Keep originals in a folder per month, so you can find a photo from six months ago.
 - If anyone else appears in a shot, get explicit agreement before posting, and remember
   participants on camera must be registered as required by the platform's rules.
-
 - Strip any location or device metadata before posting publicly. Most phones embed it.
 - Back up. A dead drive has ended more content strategies than a bad idea.
 

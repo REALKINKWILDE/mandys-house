@@ -18,13 +18,10 @@ From the Help Centre:
 
 - **The mobile version is a Progressive Web App** for iOS and Android. You install it from the
   official site via the banner that appears above the header.
-
 - **There is no standalone app.** Stripchat states it does not offer one through the App Store, Google
   Play, or as an APK, and warns that apps claiming to be it may be fraudulent and unsafe.
-
 - **Mobile browsers need WebRTC support**, and not all devices are supported because of the
   broadcasting technology used.
-
 - **Plasma Streaming** is a separate mobile streaming app that works like external streaming software:
   adjustable quality from 480p to 1080p, up to 60fps, background streaming, and a built-in browser.
 

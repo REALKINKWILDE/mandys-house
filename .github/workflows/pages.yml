@@ -59,6 +59,10 @@ jobs:
         working-directory: mandys-house
         run: npm run lint:md
 
+      - name: Content drift
+        working-directory: mandys-house
+        run: npm run content:check
+
   build:
     name: Build and audit
     needs: quality

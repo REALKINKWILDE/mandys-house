@@ -52,7 +52,6 @@ hours are actually buying more income.
 - **Whether** you were happy. A profitable quarter can be a miserable one.
 - **What the algorithm did.** Stripchat describes StripScore as depending on multiple factors, including
   revenue and stream quality, not as a formula you can reverse-engineer.
-
 - **What would have happened otherwise.** No counterfactual exists.
 
 Treat gaps as gaps, not as permission to invent an explanation.

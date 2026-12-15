@@ -1,3 +1,10 @@
+---
+related:
+  - money-payouts-burnout
+  - chat-moderation
+  - business-model-strategy
+date: 2026-12-10
+---
 # A8. Longevity, Burnout & Career Sustainability
 
 *Level 3 · The final advantage is still being here in five years.*
@@ -26,6 +33,7 @@ system is adjustable. You, at 3am, are not.
 - Set **hours you can hold for a year**, not hours that impress in a good week.
 - **Take days off.** Stripchat states there's no ranking penalty for time away, so the only
   cost is your own momentum — and rest returns that.
+
 - Schedule breaks the way you schedule shows, before someone else needs you.
 - Alternate high-energy and low-energy formats so not every stream is a performance.
 - **Don't scale hours as the default fix for income.** Scale leverage instead (A5–A6):
@@ -45,6 +53,7 @@ Marathon shifts are not a strategy. They're a withdrawal against next month.
 - Have **people you can talk to** who aren't viewers, collaborators, or competitors.
 - Consider a therapist. Many performers find it useful, and none of them regret having
   someone in their corner.
+
 - Watch for isolation: the work is socially intense and often lonely at the same time.
 - Build routines that don't involve a screen.
 
@@ -55,6 +64,7 @@ substitute for professional support.
 
 - The skills here — performance, marketing, production, community, sales — are
   **transferable** to other work.
+
 - Income diversification within the platform's rules reduces dependency (A1).
 - Keep learning: editing, writing, business, a second craft.
 - Maintain a **portfolio of your own work** that isn't hostage to one platform.

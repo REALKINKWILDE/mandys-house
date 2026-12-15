@@ -1,3 +1,11 @@
+---
+related:
+  - analytics-experimentation
+  - studio-agency-operations
+  - brand-content-scale
+  - business-model-strategy
+date: 2026-12-10
+---
 # A4. Data & Experimentation at Scale
 
 *Level 3 · Run disciplined experiments so growth is repeatable, not lucky.*
@@ -9,6 +17,7 @@ discipline to tell a real win from a good week. Both are cheap to build.
 
 - **Revenue per hour** — the operating metric, and the figure Stripchat's own scoring
   description centres on.
+
 - **Average transaction value** — yield per buyer.
 - **Conversion rates** by stage (I7, A2).
 - **Retention and churn** (A3).
@@ -30,8 +39,11 @@ good stream.
 
 ## Experiment design
 
+{:.steps}
+
 1. **Hypothesis** — specific and falsifiable: "raising the wheel to 40 tokens keeps usage
    roughly flat and lifts revenue per hour."
+
 2. **One variable.** Only that.
 3. **Comparable conditions** — same days, similar hours, similar promotion.
 4. **Duration** — long enough for a pattern, not one session.

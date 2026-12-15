@@ -21,10 +21,8 @@ protocol for that, and it assumes nothing about the other person except that you
 
 - **Verify identity independently.** Not a profile, not a video call. Something that survives a
   search.
-
 - **Check they are verified on the account** where content will appear — this is a platform rule, and
   it is also a proxy for "a real person who has been through a process".
-
 - **Talk on a call**, ideally video, before meeting.
 - **Agree the content in writing**, including what is excluded, exactly as Part 18 describes.
 - **Agree the money**, if any, and how it is handled. Remember that platform activity is paid in
@@ -53,7 +51,6 @@ apology.
 - **Your own transport**, still.
 - **No unregistered people on camera.** Even for a second, even in the background. The rules on
   verification apply wherever the content is going.
-
 - **Consent, recorded.** Everyone confirmed on the account, in writing, before filming.
 - **The right to stop.** At any point, for any reason, without negotiating. Say it before you start
   so it is established rather than argued.
@@ -64,7 +61,6 @@ apology.
 - **No bank transfers** between you for platform activity.
 - **Platform activity is paid in tokens**, which means the arrangement runs through the account
   structure — and on independent accounts, payments go to the Account Holder.
-
 - **If it is a non-platform shoot** — a mainstream project, a paid modelling job — that is a
   different arrangement with different rules, and it should have a written agreement and, ideally,
   advice.

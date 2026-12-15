@@ -22,7 +22,6 @@ It looks like this:
 2. They request something. It runs long. Also fine, once.
 3. They request something else immediately. The stream is now their private show with an
    audience.
-
 4. Chat thins. Someone new arrives, sees two people talking, and leaves.
 5. Next week, the room is emptier, and the tipper is the only one spending.
 
@@ -62,7 +61,6 @@ and block. Moderation is the room's immune system — use it before you need it.
 - **Do not ignore the big tipper to protect the room.** That is rude, and they will notice.
 - **Do not let them set the schedule.** "Stay another two hours" is a request, not an
   instruction.
-
 - **Do not let them moderate.** Influence over the room, including who gets muted, is yours.
 - **Do not discuss other viewers with them.** Favouritism gossip is corrosive.
 - **Do not let them buy access to your off-platform life.** Boundaries are not part of the
@@ -78,7 +76,6 @@ Ways to keep it healthy:
 - **Show it during busy streams only**, when the list has depth.
 - **Thank the middle frequently.** "Three of you have tipped every week this month" lands
   better than another thank-you to the top.
-
 - **Do not read the list aloud in rank order**, which turns a thank-you into a scoreboard.
 
 ## When a request is too long
@@ -87,7 +84,6 @@ You are allowed to decline, shorten, or defer. Scripts:
 
 - **Shorten:** "That's a twenty-minute thing and we've got ten — want the short version now,
   or save it for Saturday?"
-
 - **Defer:** "I'll do that at the end of the stream so everyone can see it."
 - **Decline:** "That's not something I do. Happy to refund you for it."
 
@@ -102,10 +98,8 @@ Big tippers can become pressure. Keep these lines intact:
 - **Limits do not have a price.** Not higher tips, not longer subscriptions.
 - **No off-platform payment** for platform activity — the Help Centre is explicit that this
   is prohibited.
-
 - **No private contact outside the platform** unless you have decided independently that you
   want it, and then with the same boundaries.
-
 - **Mute, block, report.** The tools exist and using them is not overreacting.
 
 ## The room is the asset

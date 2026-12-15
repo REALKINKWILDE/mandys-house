@@ -88,7 +88,6 @@ A template removes the blank page, which is the actual obstacle.
 - **It cannot fix an empty room.** It converts browsers into entries; it does not create browsers.
 - **It cannot outrank revenue.** No named StripScore factor covers it directly, though a "detailed Goal
   and Topic" is one of the listed items.
-
 - **It cannot be scheduled.** It is set at the point you go live, which is why a template matters.
 
 ## The honest summary

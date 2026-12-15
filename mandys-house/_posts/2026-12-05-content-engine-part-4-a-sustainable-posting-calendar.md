@@ -94,7 +94,6 @@ It will. Diagnose rather than abandon:
 - **Posting but nothing lands?** You may be posting promotion only. Check the 80/20 (Part 5).
 - **Dreading the batch session?** It is too long. Cut it to 30 minutes and accept fewer
   assets.
-
 - **Streams feel like a chore?** Cut one. Stripchat states there is no penalty for taking days
   off; the honest cost is familiarity, not ranking.
 

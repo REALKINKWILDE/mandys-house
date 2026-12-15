@@ -57,10 +57,8 @@ Practical approach:
 
 - **Use the leaderboard when the room is busy**, so the list has depth and reads as
   celebration rather than a single name at the top.
-
 - **Consider turning it off when the room is quiet.** A two-name leaderboard is a spotlight
   on absence.
-
 - **Set the King threshold deliberately.** You choose the minimum token amount (options
   include 0, 10, 50, 100, 500, or a custom amount), and you can only change it while offline.
   A threshold so low that the crown flips constantly means it means nothing; so high that
@@ -84,10 +82,8 @@ queue has a fast lane that everyone can buy.
 
 - **Let a regular moderate.** Moderation is delegated through the platform's own tools, not
   through friendship.
-
 - **Discuss other viewers with them.** "You're my favourite" is a compliment; "you're better
   than the others" is a problem.
-
 - **Let them set your schedule.** "Stay another two hours" is a request.
 - **Grant blanket access.** No off-platform contact as a reward, and no payment outside tokens.
 

@@ -48,7 +48,6 @@ A short decision process:
 1. **List the places you genuinely need to hide from.** Not "everywhere"; that is not possible.
 2. **Estimate the traffic cost.** Your audience may be concentrated somewhere you were about to
    block.
-
 3. **Block the smallest set that solves the problem.**
 4. **Review quarterly.** Circumstances change; so should the list.
 
@@ -65,7 +64,6 @@ Two cautions before you rely on that:
 
 - **A country-level block may reflect local law or regulation.** Complying with the law where you
   live is your responsibility, not the platform's.
-
 - **Get local advice** if you are unsure whether broadcasting is permitted in your jurisdiction.
 
 This article is general information, not legal advice. The point is that the platform publishes a

@@ -42,10 +42,8 @@ Be honest about the reasons, because the fix depends on which one applies:
 - **It feels rude to say no.** It is not; a menu is a menu.
 - **The room is quiet and something is better than nothing.** Understandable, and often
   wrong.
-
 - **The person is a regular.** Then it is a gift, and gifts should be occasional, not
   default.
-
 - **It is a boundary problem, not a pricing problem.** The most common cause.
 - **It was an accident.** You answered before you thought. Also common.
 
@@ -55,10 +53,8 @@ The Community Guidelines draw the line more clearly than most models realise:
 
 - **Requests outside the menu are yours to accept or refuse.** You are never obliged to take
   on something you do not want to perform.
-
 - **Once you agree and the user pays, it becomes a commitment.** That is the moment a free
   request turns into a paid obligation.
-
 - **If you cannot perform a tipped item**, the guidelines say you have two options: agree an
   alternative with the user, or refund. If the user does not accept the alternative, refund.
 

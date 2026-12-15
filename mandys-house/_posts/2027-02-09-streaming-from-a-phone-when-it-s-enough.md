@@ -19,14 +19,11 @@ Stripchat's mobile situation is more specific than most people realise:
 
 - **The mobile version is a Progressive Web App (PWA)** for iOS and Android. Open Stripchat in
   your mobile browser, tap the install banner, and follow the instructions.
-
 - **There is no standalone app.** Stripchat states it does not offer one through the App Store,
   Google Play, or as an APK, and warns that apps claiming to be it may be fraudulent and unsafe.
   The only installation route is the official website.
-
 - **Mobile browsers need WebRTC support.** The Help Centre notes not all devices are supported
   because of the broadcasting technology used.
-
 - **Plasma Streaming** is described as a mobile streaming app that works like external streaming
   software: adjustable quality from 480p to 1080p, up to 60fps, background streaming, and a
   built-in browser.
@@ -35,7 +32,6 @@ Stripchat's mobile situation is more specific than most people realise:
 
 - **First month.** You have a camera and a microphone already. The barrier to starting is close
   to zero.
-
 - **Location shows.** Balcony, garden, a hotel, a walk. A phone is the only practical option.
 - **Variety.** A different room, a different light, a different view. Novelty is content.
 - **Backup.** When the computer dies, the phone is the plan B from Part 7.
@@ -62,11 +58,9 @@ From the platform's own guidance:
 - **Close background apps**, on both iOS and Android.
 - **Restart the stream after one to two hours**, and check battery, connection and device
   temperature.
-
 - **Clear cache and cookies** regularly.
 - **Keep the broadcast page in the foreground** — browsers may freeze or close backgrounded
   pages.
-
 - **Monitor signal and battery during the stream.**
 
 ## The outside-streaming rule

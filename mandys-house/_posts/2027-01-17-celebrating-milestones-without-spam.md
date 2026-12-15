@@ -59,11 +59,9 @@ yours.
 - **A countdown to it.** "Only 12 followers until…" is a campaign.
 - **A reward gated behind the number.** "At 5,000 I'll do X" creates an obligation and a
   pressure campaign at once.
-
 - **Repeated reminders.** One post is a celebration; three is a telethon.
 - **A milestone that resets.** If the same number gets celebrated monthly, it is not a
   milestone.
-
 - **Manufactured urgency.** "Last chance to help me hit this" is not a thing.
 
 ## The personal milestone done well

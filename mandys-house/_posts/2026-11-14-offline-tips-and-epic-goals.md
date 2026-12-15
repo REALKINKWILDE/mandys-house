@@ -42,15 +42,12 @@ Stripchat's Epic goal article is specific, and the specificity matters:
 - It is a feature for **higher goals** — "dream big" within the broadcasting rules.
 - When enabled, it is **always available and visible in your profile**, so users can send
   tokens at any time, even when you are offline.
-
 - **Only tokens sent directly from the Epic goal section count toward it.** Tokens arriving
   by any other route do not move the bar.
-
 - You receive those tokens **immediately**.
 - Every contribution is announced in the chat, and so is reaching the goal.
 - You enable it from **My Profile → My Information → Epic Goal**, set a description and an
   amount **starting at 2,000 tokens**, then publish.
-
 - A progress bar shows how far along you are and how many viewers contributed, and previously
   achieved goals stay displayed.
 
@@ -90,7 +87,6 @@ good social proof — a wall of completed goals says people support you.
 - **Set it so high it is unreachable.** A 100,000-token goal reads as fantasy.
 - **Promise content in exchange.** If the reward is content, it is closer to a sale than a
   goal, and the platform's rules on paid activity apply.
-
 - **Mention it every stream.** Once a week is plenty.
 
 ## The offline-tip etiquette question
@@ -99,10 +95,8 @@ Should you thank someone for an offline tip? Yes, but carefully.
 
 - **Do not send unsolicited private messages** to someone who tipped while you were offline.
   Thank them in the next stream, by name, if they are there.
-
 - **Do not assume a tip buys your time.** It buys thanks and, if it was a menu item, the
   activity.
-
 - **Do not chase.** A viewer who tips offline may not want a conversation at all.
 
 ## The realistic value

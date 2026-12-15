@@ -28,7 +28,6 @@ That is the whole system. Anything more is anxiety wearing a spreadsheet.
 - **Emotional contamination.** You will interpret a number according to your mood.
 - **Action bias.** You will change something after one bad night, which means you will never learn
   anything.
-
 - **Sleep cost.** The 1am refresh is the worst habit in this list.
 
 ## The bad-week protocol

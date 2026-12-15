@@ -19,7 +19,6 @@ Start with evidence, not ambition.
 
 - **Income** — the floor, the average, and the best month. Use your earnings statistics and payout
   reports, not memory.
-
 - **Hours** — planned versus actual.
 - **Health** — sleep, voice, energy, days off taken.
 - **Content** — what was published, what worked, what was retired.

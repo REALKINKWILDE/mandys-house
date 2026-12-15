@@ -17,13 +17,10 @@ because of what you can actually learn and sustain.
 
 - **You learn the controls under low pressure.** Chat, tips, alerts, show controls: there's
   a lot happening at once. A long stream amplifies every fumble.
-
 - **You end while it's still okay.** A 45-minute stream that goes fine leaves you willing
   to come back. A four-hour grind that goes badly makes you dread stream two.
-
 - **Attention is a resource.** A fresh, engaged hour beats a tired third one — for you and
   for the people watching.
-
 - **You get comparable data.** Short sessions are easier to review against each other,
   because the denominator barely moves.
 
@@ -33,7 +30,6 @@ because of what you can actually learn and sustain.
 - **5–20:** conversation. Open questions, names, get comfortable.
 - **20–40:** run one or two menu interactions. Practise delivering exactly what the item
   says.
-
 - **40–55:** keep chatting; mention when you're next on.
 - **55–60:** thank people, say goodbye, stop cleanly.
 

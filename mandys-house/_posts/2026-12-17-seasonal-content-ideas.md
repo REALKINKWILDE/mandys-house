@@ -38,7 +38,6 @@ calendar is still full:
 - **Personal anniversaries** — a year since your first stream, a milestone.
 - **Local events** — a festival, a sports season, a town tradition (without identifying your
   location).
-
 - **Format seasons** — "cosy season", "outside season", "rewatch season".
 
 None of these require a costume, and all of them give a post a reason to exist.
@@ -48,7 +47,6 @@ None of these require a costume, and all of them give a post a reason to exist.
 1. **The visual.** One prop, one colour, one change of backdrop. You do not need a set.
 2. **The caption.** Why this season matters to you — one specific memory beats a generic
    greeting.
-
 3. **The continuity.** What is normal again afterwards, so the account does not lurch.
 
 ## Cultural care
@@ -81,7 +79,6 @@ This is the cheapest content in the calendar: one shoot, several years of use.
 - **Use a trend you do not understand.** Audiences can tell, and it can read as mockery.
 - **Abandon your pillars.** Seasonal content sits inside your existing pillars, not instead
   of them.
-
 - **Forget the platform's own calendar.** Stripchat runs contests and promotional periods;
   check current information rather than assuming dates.
 

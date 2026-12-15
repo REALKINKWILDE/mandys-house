@@ -20,7 +20,6 @@ There is a cheaper way to decide.
 1. **Pick the channel.** One, not five.
 2. **Read its current adult-content policy first.** If your content is not permitted, the test
    is over. That is a legitimate result.
-
 3. **Post three times in two weeks**, in a format native to that platform.
 4. **Put your link in the bio**, with a source parameter so the clicks are attributable.
 5. **Check the number.** Not views. Profile clicks.
@@ -42,10 +41,8 @@ because after three posts you will rationalise anything.
 
 - **One post is a coin flip.** A single post can land or vanish for reasons unrelated to the
   channel.
-
 - **Three posts is enough to see whether the format suits you.** If making content for it
   makes you miserable, that is a result too.
-
 - **Three posts is cheap.** Two hours, total, including setup.
 
 Ten posts is a month of your life. Three is an experiment.
@@ -57,7 +54,6 @@ Test the ones where your audience plausibly already is:
 - **Where your niche communities live.** Look, do not guess.
 - **Where the format suits your strengths.** If you are good on camera, video-first channels.
   If you write well, text-first.
-
 - **Where the rules permit you.** This eliminates several channels immediately.
 
 Do not test a channel because a large account said it works. Their audience is not yours, and

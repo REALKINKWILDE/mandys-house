@@ -28,10 +28,8 @@ So you are not filling in a form. You are designing a page.
 - **Avatars must be non-nude.** Stripchat's guidelines say all intimate body parts should
   be covered, and the image must represent the actual performer. No minors, no prohibited
   content, no watermarked copyrighted images.
-
 - **Cover images follow similar rules** — non-explicit, actual performer, no watermarks.
   You cannot start a broadcast without a cover image.
-
 - **Keep it show- and profile-related.** Stripchat's Topic guidance is explicit about
   this, and the same spirit applies to profile text.
 
@@ -82,10 +80,8 @@ Your bio is only half of the conversion. The other half is what happens after th
 
 - **Feed and Fan Club tab.** Stripchat shows a combined tab on your profile. If it is
   empty, the profile looks abandoned.
-
 - **Gallery.** Public albums are a StripScore factor and also what people browse while
   you are offline or in a private show.
-
 - **Topic and Goal.** Once they are in the room, a clear Topic tells them what they walked
   into.
 

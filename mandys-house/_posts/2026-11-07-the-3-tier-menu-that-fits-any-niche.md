@@ -65,7 +65,6 @@ Run every item through that table and ask two questions:
 
 1. **Does this price match the time it takes?** A 40-token item that takes fifteen minutes
    is paying you $2 for a quarter of an hour.
-
 2. **Would I do this for that amount if nobody was watching?** If the answer is an
    immediate no, the price is wrong or the item should not be there.
 
@@ -77,7 +76,6 @@ These are gross figures before tax. They are still the right sanity check.
 2. **Sort by duration.** Under a minute, a few minutes, long.
 3. **Assign bands** from the duration. Fast things become impulse, medium becomes core,
    long becomes premium.
-
 4. **Price each band from your own floor.** Impulse is priced to be easy, not to be free.
 5. **Write each description as a promise** — what happens, how long, anything included.
 6. **Save it as a preset.** You have five; use them for different show types rather than
@@ -110,7 +108,6 @@ something concrete to perform against.
 
 - **Items you dread.** They will sit there until someone buys one, and then you will
   resent the room.
-
 - **Duplicates.** Three variations of the same request is one item and two decoys.
 - **Vague items.** "Surprise me" cannot be priced or performed.
 - **Anything you have not tested.** Add one new item at a time.

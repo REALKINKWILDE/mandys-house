@@ -24,17 +24,14 @@ That requires separation in five places: identity, contact, accounts, images, an
 
 - **A stage name** that is not a variation of your real one, a childhood nickname, or your initials
   plus a birth year.
-
 - **A face-visible look** you have not posted on personal accounts. This is harder than it sounds,
   and it is the most common leak vector.
-
 - **No shared details** — your town, your job, your course, your dog's name.
 
 ## Contact
 
 - **A dedicated email address** used only for this work, separate from anything linked to your legal
   name.
-
 - **No personal phone number**, ever. Use platform messaging, not SMS.
 - **No shared calendars or cloud accounts.**
 - **A password manager**, so the separate identity does not mean reused passwords.
@@ -43,10 +40,8 @@ That requires separation in five places: identity, contact, accounts, images, an
 
 - **New social accounts**, created from the work email, with no imported contacts and no phone
   contact sync.
-
 - **Do not connect accounts** to the same third-party services as your personal ones. "Sign in with
   Google" links identities silently.
-
 - **Two-factor authentication** on all of them, on separate recovery options.
 - **Different profile photos** from anything personal.
 
@@ -54,7 +49,6 @@ That requires separation in five places: identity, contact, accounts, images, an
 
 - **Strip metadata** before uploading anything public. Location, device and timestamps travel with
   files.
-
 - **Check reflections** — mirrors, windows, screens, glasses.
 - **Check backgrounds** for post, parcels, documents, distinctive furniture, view.
 - **Never reuse a photo** between the work identity and the personal one. Reverse image search
@@ -66,7 +60,6 @@ This is the part that decides whether all of the above holds:
 
 - **Do not post from the same device while logged into personal accounts.** Cross-posting is the
   easiest mistake to make.
-
 - **Do not talk about your work identity on personal accounts**, even obliquely.
 - **Do not check your own profile from a personal device** logged into anything connected.
 - **Do not accept friend requests from people you know personally** without thinking about it first.
@@ -91,7 +84,6 @@ Once a quarter:
 1. **Search your stage name.** Note every result.
 2. **Search your real name plus one detail** (your town, your job). Note whether your work identity
    appears in the results.
-
 3. **Reverse image search** one work photo and one personal photo. If they connect, change the
    photos.
 

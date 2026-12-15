@@ -28,7 +28,6 @@ The platform's documented response:
 - **Accounts with more than one registered person are not shown to UK viewers** if the profile includes
   terms related to strangulation or suffocation — covering the Tip Menu, activities, goals, show topics
   and Custom Tags.
-
 - **Pictures and videos depicting those acts are hidden** from UK viewers.
 - **Enforcement notes** clarify that BDSM equipment on its own is not a violation, and describe where
   enforcement begins.
@@ -53,13 +52,10 @@ following local law.
 
 - **Your wording is part of your compliance.** A tag or a menu item can trigger a regional filter. Keep
   descriptions accurate and uncontroversial.
-
 - **Regional restrictions are not personal.** If something is hidden from a country, it is usually a
   platform-wide rule, not a judgement about you.
-
 - **Geo-blocking works both ways.** You can hide from a region; a region can be hidden from you. Both
   cost traffic.
-
 - **Expect variation, not consistency.** Two countries can treat the same content differently, and you
   may be visible in one and not the other.
 
@@ -67,7 +63,6 @@ following local law.
 
 - **Do not try to work around a regional restriction.** That is the one thing in this article that can
   turn a platform issue into a legal one.
-
 - **Do not assume a rule does not apply because you are elsewhere.** Content travels.
 - **Do not rely on a summary**, including this one. Read the current Guidelines text.
 - **Do not panic at every headline.** Most regulatory news does not change your next stream.
@@ -79,7 +74,6 @@ Three habits:
 1. **Re-read the Guidelines quarterly**, and note the "updated" date on any article you rely on.
 2. **Keep your content in the uncontroversial centre**, so a change in a distant jurisdiction is
    unlikely to reach you.
-
 3. **Keep records in order** — verification, consent, collaborations — so a review is paperwork rather
    than a crisis.
 

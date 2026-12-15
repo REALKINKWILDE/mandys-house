@@ -4,7 +4,7 @@ level: starter
 order: 4
 subtitle: "Get the basics right once, then stop thinking about them."
 description: "You do not need a studio. A camera, a microphone and light that make you clear are enough. What to buy first, and how to test it before you go live."
-reading_time: 3
+reading_time: 4
 related:
   - first-broadcast
   - stream-production

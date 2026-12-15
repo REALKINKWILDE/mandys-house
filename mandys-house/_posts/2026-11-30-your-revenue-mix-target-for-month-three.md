@@ -103,11 +103,9 @@ offline products.
 
 - **Do not chase every stream at once.** Adding Fan Club, albums, group shows and a referral
   campaign in one month produces four half-built things.
-
 - **Do not compare your mix with anyone else's.** Different niches, hours and audiences.
 - **Do not count contests as income.** They are a lottery with a skill component; a good
   month is a bonus, not a plan.
-
 - **Do not treat referral income as a stream** unless you already have an outside audience.
 
 ## Reviewing monthly

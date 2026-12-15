@@ -48,11 +48,9 @@ None of those is a direct lever. All of them are second-order.
 - **3-Hour Contest:** every three hours, based on **unique paying users and tokens earned**. Offline tips
   and monetised content do not count. Separate rankings for Girls and Couples, Guys, and Trans. Top 5,000
   by token income receive StripPoints; the top five also receive cash.
-
 - **Boost Time:** double StripPoints, per category, with published schedules.
 - **Monthly:** based on accumulated StripPoints, four categories, Girls split into regions, ties broken by
   time broadcasting.
-
 - **Opt-out:** Settings and Privacy → Country & Age Settings → "Join the Current Month Top Contest".
 
 ## The strategic reading

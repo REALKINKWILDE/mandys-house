@@ -49,7 +49,6 @@ what you can do is keep consistent moderation.
 
 - **Money only in tokens.** Not a preference — a rule, and the only arrangement with any dispute
   mechanism behind it.
-
 - **No promises on pending payments.** If it is not in the balance, it is not income.
 - **A paper trail.** Tokens History and payout reports are how you reconcile.
 - **Quick refunds when you cannot deliver.** Twenty minutes is the window; know where the button is.

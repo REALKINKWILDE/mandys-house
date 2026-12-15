@@ -55,7 +55,6 @@ Things that will ruin your test if you ignore them:
 
 - **Hours live.** If you tested a price in a week where you streamed twice as long, you
   measured hours, not price.
-
 - **Promotion.** Do not run a social campaign during a pricing test.
 - **Seasonality.** Do not test a price rise in the week after New Year's.
 - **New equipment.** A lighting change is a second variable.

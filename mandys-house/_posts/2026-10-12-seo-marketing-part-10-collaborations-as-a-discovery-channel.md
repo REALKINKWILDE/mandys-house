@@ -27,14 +27,11 @@ Practical rules of thumb:
 - Do not put an unregistered friend on camera, even for a minute. Screens count as appearing
   too: an unregistered person on a video call, or personal footage playing behind you, falls
   under the same rule.
-
 - Do not share login credentials. The guidelines also say each registered user may access
   only their own account.
-
 - Before a shared stream, establish exactly which account is broadcasting, who is registered
   and verified on it, and who receives the tokens. Payouts can only be made to the **Account
   Holder**, who cannot be changed and must be present during all streams.
-
 - Get agreement in writing about what will be recorded and what will be published.
 
 ## Four kinds of collaboration
@@ -60,11 +57,9 @@ A good approach has four parts:
 
 1. **Specific.** Name the idea, not the category. "A two-hour vinyl show with requests"
    beats "collab?"
-
 2. **What they get.** Be explicit about the split of exposure and any income.
 3. **Low commitment first.** Suggest a twenty-minute guest spot before proposing a shared
    show.
-
 4. **Easy out.** "If it's not for you, no problem at all."
 
 Then wait. A no is information, not an insult.

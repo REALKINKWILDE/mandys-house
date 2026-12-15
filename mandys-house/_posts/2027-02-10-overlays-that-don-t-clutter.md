@@ -38,7 +38,6 @@ That is four. Most streams need two.
 
 - **Avoid the bottom edge.** Platform UI lives there: the chat input, controls, and the parts
   people actually use.
-
 - **Avoid the top edge.** Notifications and headers sit there on many layouts.
 - **Keep it inside a safe margin** on all four sides.
 - **Do not cover your face.** Ever.

@@ -87,7 +87,6 @@ Fix it by making contribution visible and small:
 - **Name the increments.** "Ten people at 100 tokens and we're there."
 - **Acknowledge each contribution out loud.** Recognition is the reward for the small
   tipper.
-
 - **Show progress.** A visible bar that moves is the single best motivator in the room.
 - **Let the last person finish it.** The "I completed the goal" moment is a genuine thrill
   and costs you nothing.
@@ -99,14 +98,11 @@ Fix it by making contribution visible and small:
   cover personal expenses — rent, utility bills, food — as a violation. Epic goals are
   specifically exempt; ordinary goals are not. Frame a goal around a thing you want to make
   or buy for the show, not around your rent.
-
 - **Not something you can leave unfulfilled.** The same guidelines list not performing a
   completed goal, and changing a goal just before it completes, as violations.
-
 - **Not a ranking strategy.** Goals are one factor among many; revenue is the largest part
   of StripScore according to the platform's description, but a single goal does not move it
   much.
-
 - **Not a substitute for the menu.** Goals work best when the menu and the goal point at the
   same thing.
 

@@ -22,7 +22,6 @@ a lamp, a screen — you are a silhouette. Face the light. Everything else is re
 - **Key light** — your main light, in front and slightly high. A ring light or a soft lamp.
 - **Fill light** — a dimmer light on the other side to soften shadows. Another lamp, or a white wall
   bouncing light back.
-
 - **Back light (optional)** — a small light behind you to separate you from the background.
 
 You can do all of this with two cheap lamps and a window.

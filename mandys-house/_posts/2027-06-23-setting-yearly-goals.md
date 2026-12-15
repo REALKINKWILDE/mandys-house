@@ -38,11 +38,9 @@ Three to five is plenty. More than that and none of them get attention.
 
 1. **Review the year behind you.** Use your earnings statistics, not memory. Note the best month, the
    worst, and the average.
-
 2. **Choose three goals.** At least one should not be financial.
 3. **Define what done looks like.** "Better at lighting" is not a goal; "a repeatable three-point setup
    I can rebuild in ten minutes" is.
-
 4. **Set quarterly checkpoints.** Review, do not re-plan, every three months.
 5. **Write the goals somewhere you will see them.** A yearly goal in a folder is a wish.
 

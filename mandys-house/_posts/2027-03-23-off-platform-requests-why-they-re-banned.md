@@ -49,10 +49,8 @@ That distinction — your own presence versus other businesses — is the whole 
 
 - **Dispute resolution.** Inside the platform there is a record and a process. Outside there is
   nothing.
-
 - **Fraud protection.** Chargebacks and fraudulent payments are absorbed by the platform for tokens.
   Off-platform, you absorb them.
-
 - **Verification.** A payment outside the system has no connection to a verified account.
 - **Safety.** Off-platform arrangements are how models end up meeting strangers with no record of
   the arrangement.
@@ -86,7 +84,6 @@ and it is often the opening of a scam.
 - **It is a rule breach**, with enforcement attached.
 - **It can look like something worse.** An account that moves payments off-platform looks, to
   moderation, like an account being run for another purpose.
-
 - **It escalates.** The first exception becomes the expectation, and the second becomes a demand.
 
 ## The privacy angle

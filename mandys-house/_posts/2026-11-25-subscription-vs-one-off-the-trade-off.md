@@ -110,7 +110,6 @@ Two things reduce it:
 1. **Audience first.** No subscribers without regulars.
 2. **One-off products.** Menu, privates, an album. This is where you learn what people pay
    for.
-
 3. **Subscription**, once you know what the recurring version of that is.
 4. **Tiers**, only when the single tier is full.
 

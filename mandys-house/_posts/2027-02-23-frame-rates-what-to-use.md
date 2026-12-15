@@ -76,10 +76,8 @@ above broken.
 
 - **OBS:** Settings → Video → Common FPS Values. Set 30, and leave the base and output resolution
   matching.
-
 - **Camera properties:** set the camera itself to 30 as well, so it is not delivering 60 and being
   halved.
-
 - **Mobile:** the browser broadcast is 30; Plasma offers up to 60 if your device and connection can
   carry it.
 

@@ -66,7 +66,6 @@ region, then run it again at 8pm on a Saturday, which is when everything is wors
 - **Stop other devices**, or at least pause the downloads.
 - **Avoid streaming on mobile data** unless the signal is genuinely strong; Stripchat's mobile
   guide notes weather and location changes affect it.
-
 - **Restart the stream periodically** on long sessions, as the mobile guide suggests.
 
 ## What a cable costs

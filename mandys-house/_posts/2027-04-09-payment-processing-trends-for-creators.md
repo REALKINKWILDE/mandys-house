@@ -20,13 +20,10 @@ From the payout-percentage and payment articles:
 - **Models are always paid $0.05 per token**, regardless of package.
 - **The average paid out is above 55% of user spending**, moving toward 60% once free tokens from
   giveaways, contests and promotions are counted.
-
 - **Stripchat covers transaction costs** for accepting payments and for paying models, which is why
   including those costs pushes the figure above 70%.
-
 - **It handles almost all chargebacks and refunds** without taking tokens back, which lifts the
   effective figure above 75%.
-
 - **Payout methods, minimums, fees and delivery times vary** by provider and country.
 
 That is an unusually transparent description, and it explains something models often misread: the

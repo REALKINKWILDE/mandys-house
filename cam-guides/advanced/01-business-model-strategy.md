@@ -1,3 +1,11 @@
+---
+description: "Run your channel as a business: choose an audience, choose a revenue mix on purpose, and track a small set of numbers you can actually act on."
+related:
+  - financial-management
+  - offer-architecture
+  - longevity-sustainability
+date: 2026-12-10
+---
 # A1. Business Model & Long-Term Strategy
 
 *Level 3 · Decide what business you're in, then steer it with numbers.*
@@ -17,6 +25,7 @@ Cover these six things, on one page:
 - **Revenue mix** — how money actually arrives, in proportions.
 - **Cost structure** — fixed (internet, tools, software) and variable (props, marketing,
   help).
+
 - **Moat** — why someone chooses you and stays: persona, community, format, consistency.
 - **Constraint** — the one thing currently limiting growth.
 
@@ -45,9 +54,11 @@ Four phases, roughly a quarter each:
 
 1. **Stabilise.** A schedule you can keep, a complete profile, an offer ladder that
    converts, a predictable baseline. The goal is reliability, not growth.
+
 2. **Grow.** Content engine, discovery, audience. The goal is reach.
 3. **Scale.** Raise prices where the data supports it, add formats, add leverage —
    content that keeps selling, or help.
+
 4. **Optimise.** Margins, retention, systems. Plan the next year with real numbers.
 
 You can compress or repeat these phases. What matters is knowing which one you're in,
@@ -58,6 +69,7 @@ because the right decision differs in each.
 - **Revenue per hour** — the operating metric. Stripchat's published description of
   StripScore gives revenue the largest share, which is why it tracks the platform's own
   emphasis.
+
 - **Recurring revenue** (members × price) — the stability metric.
 - **Churn** — the compounding metric.
 - **Average transaction value** — the yield metric.
@@ -82,6 +94,7 @@ already fine.
 - **Platform dependency.** You don't control the rules, the features, or the ranking.
   Keep your brand, skills, and audience relationships portable, and follow the rules
   strictly.
+
 - **Reputation.** Your persona is the asset. Treat collaborators and viewers accordingly.
 - **Cash.** Several months of expenses in reserve (I10).
 - **Compliance.** Structure, tax, records — read A7 before you need it.

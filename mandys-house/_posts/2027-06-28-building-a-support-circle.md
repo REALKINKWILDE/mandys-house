@@ -40,7 +40,6 @@ and moderation problems. Keep the routes handy before you need them.
 
 - **Share the role, not the details.** A friend can support you without knowing your income or your
   content.
-
 - **Use a creator name.** Keep the personal identity separate where practical.
 - **Test trust slowly.** Small disclosures first, and watch what happens to them.
 - **Be clear about what you want.** "I need to vent" and "I need advice" are different requests.

@@ -36,10 +36,8 @@ Six items. That is the whole bank.
 - **Anything referencing a date.** "Happy Friday" is not evergreen.
 - **Anything referencing a live stream that already happened**, unless reframed as a
   highlight.
-
 - **Anything you are unsure about.** The bank is for confidence on a bad day, not for
   decisions.
-
 - **Anything with a person in it who has not consented** — this is where people accidentally
   stockpile a compliance problem.
 
@@ -59,7 +57,6 @@ A bank that is allowed to grow becomes a folder of guilt.
 - **Two copies**, one of them off the device. Phone-only is not a backup.
 - **Sizes that will upload.** Check the destination's limits when you make the item, not when
   you need it: Stripchat accepts JPG/PNG under 10 MB, videos as MP4/MOV/MPEG up to 5 GB.
-
 - **Metadata stripped** before it goes in the bank, so you never have to remember later.
 
 ## The bank and Stripchat's queue
@@ -78,7 +75,6 @@ The point of the bank is continuity, not quality substitution. Two rules:
 
 - **Spend, do not dump.** One bank item can carry a week; posting six in two hours looks like
   a clear-out.
-
 - **Say something true.** A bank post still needs a caption written that day. "From the
   archive" is honest and fine.
 

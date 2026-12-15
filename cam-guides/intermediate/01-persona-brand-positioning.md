@@ -1,3 +1,10 @@
+---
+related:
+  - build-your-profile
+  - brand-content-scale
+  - getting-discovered
+date: 2026-12-10
+---
 # I1. Persona, Niche & Brand Positioning
 
 *Level 2 · Build an identity people can remember, search for, and choose.*
@@ -12,9 +19,11 @@ You don't need a gimmick. You need a clear answer.
 
 - **Discoverability.** A clear niche gives you the words for your Topic, tags, and bio
   that match what people actually search.
+
 - **Memory.** A specific angle is easier to remember and to recommend to someone else.
 - **Conversion.** A precise promise attracts people who already want that thing, so fewer
   arrive and immediately leave.
+
 - **Sustainability.** A role you can hold for months beats one you can only perform on a
   good day.
 
@@ -28,6 +37,7 @@ Aim for the overlap of three things:
 1. **Interest** — something you can talk about and perform for hours without resenting it.
 2. **Demand** — evidence that people look for it. Watch listings, topics, and categories
    rather than guessing.
+
 3. **Sustainability** — you can keep doing it without crossing your own limits.
 
 Four routes that work:
@@ -65,7 +75,11 @@ If you can't complete it, you don't have positioning yet — you have a profile.
 - Same **name, colours, and tone** on Stripchat and everywhere else.
 - Bio and Topic use the **same words** a viewer would search.
 - Your **menu and shows match the promise**. A mismatch between the bio and the room is
-  the fastest way to lose trust, and trust is what converts.
+  the fastest way to lose trust, and trust is what converts. The
+  [tip menu templates]({{ '/resources/tip-menu-templates/#the-same-ladder-in-three-voices' | relative_url }})
+  show the same ladder written in three different voices, which is what this looks like in
+  practice.
+
 - Your **schedule reinforces the identity** — a "late-night" brand that streams at 10am
   is a contradiction.
 
@@ -74,6 +88,7 @@ If you can't complete it, you don't have positioning yet — you have a profile.
 - Run the persona for **three to four weeks** before judging it.
 - Ask yourself whether regulars describe you the way you intended. If they don't, the
   positioning isn't landing — adjust the words, not necessarily the person.
+
 - Don't rebrand weekly. Consistency is the entire mechanism; evolving deliberately is
   different from thrashing.
 
@@ -82,6 +97,7 @@ If you can't complete it, you don't have positioning yet — you have a profile.
 - Chasing every trend until the brand means nothing.
 - Copying a top model wholesale — you can't sustain someone else's persona, and viewers
   can tell.
+
 - Choosing a niche you dislike because it looks profitable.
 - A different handle on every platform.
 - A persona that conflicts with your real limits, which always loses eventually.

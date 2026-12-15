@@ -80,7 +80,6 @@ The good parts are portable:
 - **One clear rule for the night.** A **goal** does this properly, with the platform's
   structure behind it — you announce a performance and a token amount, and the promised show
   starts when it is reached.
-
 - **Visible progress.** The goal bar, or a simple counter you say out loud.
 - **Shared attention.** A named segment, once a week.
 - **A prompt for small tips.** An impulse band on the menu.
@@ -106,7 +105,6 @@ They are not forbidden, and they can be fun. Do it deliberately:
 - **Cap the total.** A maximum number of reactions, so the escalation cannot run away.
 - **Protect the boundary rule.** Anything that would cross a limit is off the table,
   regardless of the tip.
-
 - **Keep the menu running.** The gimmick is an addition, not a replacement.
 - **End it on time**, and say what is normal again.
 

@@ -45,7 +45,6 @@ Stripchat gives you several surfaces, and they work together:
 
 - **A custom panel** on your profile, which is designed for schedules and announcements. This
   is the permanent home.
-
 - **Your Topic** each stream, which is set when you go live and should name the ritual.
 - **The Feed**, where your posts reach users who have you in their Favorites.
 - **Followers' notifications.** Stripchat states your profile appears on a follower's index
@@ -70,11 +69,9 @@ The ritual only works if it happens. Which means:
 
 - **Do not move it casually.** A moved ritual is a cancelled appointment for anyone who
   planned around it.
-
 - **Announce changes a week ahead**, on the profile panel.
 - **Run a short version when you are tired.** Fifteen minutes of the ritual beats cancelling
   it entirely.
-
 - **Do not run two rituals on one night.** They compete.
 
 ## What kills a ritual
@@ -82,7 +79,6 @@ The ritual only works if it happens. Which means:
 - **Renaming it every month.** Then it is not a ritual, it is a phase.
 - **Making it enormous.** A three-hour production cannot be sustained; a forty-minute format
   can.
-
 - **Making it dependent on guests.** Guests cancel.
 - **Promising escalation.** The ritual should be the same size every week, not bigger.
 

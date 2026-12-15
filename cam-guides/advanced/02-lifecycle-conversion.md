@@ -1,3 +1,11 @@
+---
+description: "A new viewer and a two-year member need different things. How to write offers and messages for each stage, so both stay instead of leaving."
+related:
+  - converting-viewers
+  - retention-community
+  - fanclub-recurring-revenue
+date: 2026-12-10
+---
 # A2. Lifecycle Conversion & Sales Psychology
 
 *Level 3 · Meet each viewer where they are, and move them one step.*
@@ -29,6 +37,7 @@ Fan Club pitch reads as a shakedown.
 - **Follower** — one low-friction next step: a small menu item, a goal mention.
 - **First-time tipper** — acknowledge specifically, deliver immediately, make the next yes
   easy.
+
 - **Repeat spender** — introduce the private or a bundle, at a natural moment.
 - **Private buyer** — invite to the Fan Club with concrete perks, not a vague promise.
 - **Member / VIP** — recognition, early access, a say in what you do.

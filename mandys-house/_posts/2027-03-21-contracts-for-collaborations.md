@@ -45,7 +45,6 @@ The formality is not distrust. It is what lets you both relax.
 - If money flows between you, write the split down.
 - Remember: on independent accounts, **payments go to the Account Holder**, who cannot be changed.
   If you are the non-holder, your arrangement has to account for that.
-
 - If it is a joint account, understand that the Account Holder is set automatically and cannot be
   removed from a Group or Couple account.
 
@@ -82,10 +81,8 @@ That is a contract. If they reply "cool", you have one.
 
 - **If a studio is involved** — the account structure, payments and control are different, and
   studio agreements frequently contain terms models regret.
-
 - **If significant money is at stake** — an exclusive content deal, a brand arrangement, a
   distribution agreement.
-
 - **If you are being asked to sign something you do not understand.** That is the clearest signal.
 - **If someone refuses to put it in writing.** That is a different signal, and the answer is no.
 

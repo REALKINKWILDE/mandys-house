@@ -20,7 +20,6 @@ the most common experiences in solo cam work, and it is rarely discussed honestl
 - **There are no workmates.** No one to debrief with in the corridor, no shared joke about the shift.
 - **The work is hidden.** Privacy protects you, but it also removes the ordinary social support that comes
   from people knowing what you do all day.
-
 - **Time zones isolate.** You may be working when friends are asleep and sleeping when they are free.
 - **The job is emotionally demanding**, and demand without reciprocity is draining.
 
@@ -31,7 +30,6 @@ It helps to name which one you are feeling, because they need different fixes.
 - **Social loneliness** — too little contact. Fixed by scheduled time with people.
 - **Emotional loneliness** — contact without closeness. Fixed by one or two relationships where you are
   known, not watched.
-
 - **Existential loneliness** — the sense that the work itself is isolating. Fixed partly by peer contact
   with people who understand the specific texture of it.
 
@@ -40,12 +38,10 @@ It helps to name which one you are feeling, because they need different fixes.
 - **Schedule contact outside work.** Put it in the calendar like a shift. A weekly call counts.
 - **Find peers.** Other models understand the job without explanation. Moderated communities are better
   than open forums.
-
 - **Leave the house.** Streaming from a room all week is a recipe for flattening.
 - **Protect one or two real relationships.** Not many. One or two where you are not performing.
 - **Separate the creator identity from the personal one.** It is easier to be close to people when you
   are not always in character.
-
 - **Consider professional support** if the loneliness is persistent or tipping into low mood. That is
   general guidance, not a diagnosis.
 
@@ -54,10 +50,8 @@ It helps to name which one you are feeling, because they need different fixes.
 - **Streaming more.** More audience is not more company, and it can deepen the pattern.
 - **Treating a viewer as your friend.** It blurs a boundary that protects both of you, and it rarely
   survives the transaction ending.
-
 - **Comparing your social life to other models' feeds.** You are seeing their highlights, not their
   Tuesday afternoon.
-
 - **Doomscrolling at 3am.** It mimics company and delivers none.
 
 ## Build a debrief habit

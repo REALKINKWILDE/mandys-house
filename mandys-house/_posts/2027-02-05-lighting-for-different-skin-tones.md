@@ -68,7 +68,6 @@ That is enough for most rooms. Add complexity only when you can name what it fix
 
 - **Ring lights at close range.** They flatten the face and produce a distinctive halo reflection
   in the eyes. Fine for some looks; not a default.
-
 - **Coloured LED panels as key light.** Fun as an accent, terrible for skin accuracy.
 - **Overhead-only lighting.** Produces shadows under the eyes and nose on every face.
 - **Beauty filters that "even out" skin.** They usually lighten, which is the opposite of

@@ -77,13 +77,10 @@ Practical rules:
 
 - **Set it for a period you understand**, not a guess. If the options are coarse, choose
   longer and set it when you have hours to fill.
-
 - **Do not set it at the start of a busy evening.** You will be discounting sessions that
   would have sold at full price.
-
 - **Announce it before it starts**, so it reads as an offer rather than a secret you are
   hiding in the hope of volume.
-
 - **Watch what it does to the following week.** If bookings collapse after the discount ends,
   you trained the room to wait.
 
@@ -94,7 +91,6 @@ If you discount, protect the anchor:
 - **Keep the full price visible**, so the discount has something to be a discount against.
 - **Keep one thing undiscounted** — usually your premium item or the Fan Club — so your
   ceiling does not move.
-
 - **Never discount everything at once.** A menu-wide sale is a repricing with a timer.
 
 ## Discounting gallery content instead

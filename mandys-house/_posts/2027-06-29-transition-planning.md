@@ -34,14 +34,11 @@ You are not starting from zero. This work builds real assets:
 
 1. **Write the reason.** "I want to leave" is a mood. "I want to reduce to two days a week by next
    spring" is a plan.
-
 2. **Set a runway number.** Work out monthly costs and multiply by the months you want. This is general
    arithmetic, not financial advice.
-
 3. **Audit your skills.** Which of them would you be glad to use elsewhere?
 4. **Build the bridge before you burn anything.** Start the course, the portfolio, or the application
    while the income is still coming in.
-
 5. **Decide what happens to the accounts.** Keep, pause, or delete — each has different consequences.
 6. **Check the records.** Payout reports, tax filings, and contracts should be current before you go.
 
@@ -50,7 +47,6 @@ You are not starting from zero. This work builds real assets:
 - **Do not delete in anger.** A bad week is not a plan.
 - **Pause where the platform allows it.** Offline mode and account options exist; check the current help
   articles for what each does.
-
 - **Keep records** even if you stop. You may need them later.
 - **Do not burn professional relationships** you might want back.
 

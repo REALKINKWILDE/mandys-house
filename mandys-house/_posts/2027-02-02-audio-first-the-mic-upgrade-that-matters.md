@@ -32,7 +32,6 @@ Stripchat's OBS setup article is specific about audio:
 - The troubleshooting article adds **sample rate 48,000 Hz**, with CBR preferred.
 - OBS captures desktop audio and your microphone by default; check the **Audio Mixer** for
   activity.
-
 - If there is no movement, or the wrong device is captured, go to **Settings → Audio** and
   select the correct devices.
 
@@ -60,11 +59,9 @@ not requirements.
 
 - **Gain**: raise until your normal speaking voice sits comfortably, then stop. If you have to
   shout to peak, the gain is wrong.
-
 - **No clipping.** Peaks should not touch the top. Clipping cannot be fixed later.
 - **No compression tricks.** OBS has filters; use noise suppression and a gentle limiter if you
   know what you are doing, and nothing else.
-
 - **Monitor with headphones.** You cannot judge audio through laptop speakers, because they
   colour everything.
 
@@ -84,7 +81,6 @@ Ten seconds of recording catches more problems than any checklist.
 
 - **A condenser microphone in an untreated room.** It will hear the room better than it hears
   you.
-
 - **A shock mount before you have a stand.** Fix the basic chain first.
 - **An audio interface** before you have a reason for one.
 - **A brand because someone on a forum insisted.** Your room is the variable.

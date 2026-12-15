@@ -87,7 +87,6 @@ Three or more, lasting weeks, is not a bad month. It is a signal.
 - **If it affects sleep, eating, or your ability to work.**
 - **If you have thoughts of harming yourself.** That is a reason to contact a professional or a crisis
   line today, not a reason to push through.
-
 - **If you are relying on substances** to get through streams.
 
 Stripchat's help pages are about the platform. They are not mental health support, and no article —

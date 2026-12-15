@@ -18,7 +18,6 @@ You do not need to be a writer, and nobody has to read it.
 - **It slows the loop.** A thought can repeat forever; a sentence has to end.
 - **It exposes contradictions.** "I want to work less" and "I said yes to six extra hours" sit
   uncomfortably next to each other on a page.
-
 - **It creates a record.** Memory rewrites bad weeks and flatters good ones.
 - **It separates feeling from fact.** Both matter, but they need different responses.
 

@@ -50,14 +50,11 @@ Check:
 - **Same name, same face, same vibe.** A mismatch reads as a bait-and-switch.
 - **An avatar that meets the image guidelines** — non-nude, actual performer, no
   watermarks.
-
 - **A first panel that answers "what is this".** Not a wall of emoji.
 - **Something to browse.** Stripchat describes public galleries as what entertains visitors
   while you are offline or in a private show. A profile with no photos is a closed shop.
-
 - **A sign of life.** A recent Feed post. Stripchat surfaces your activity and posts on the
   profile in a combined Fan Club and Feed tab; an empty one looks abandoned.
-
 - **A visible schedule.** When will the promise be kept?
 
 ## Stage 3: the room earns the conversation
@@ -66,10 +63,8 @@ They click into the room. Now:
 
 - **The Topic tells them what is happening.** Not a menu, not a countdown, just what this
   is.
-
 - **You acknowledge them.** A greeting within the first thirty seconds is the highest-yield
   action in the entire funnel.
-
 - **There is something to do.** Chat, a game, a question, a goal. Silence in a room is
   expensive.
 
@@ -79,10 +74,8 @@ Not a pitch. A reason:
 
 - Something specific is being offered, and it is in the Tip Menu so the price is not a
   negotiation.
-
 - The menu item is one you will genuinely perform — Stripchat's Tip Menu guidance says a
   paid activity is expected to be performed.
-
 - The viewer can see other people getting a response. Public proof beats private promises.
 
 ## Where the funnel usually leaks

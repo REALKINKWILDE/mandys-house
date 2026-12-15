@@ -19,7 +19,6 @@ Three properties:
 
 1. **It answers a question somebody will search for later.** Not "what is happening
    tonight" but "how do I do this thing".
-
 2. **It does not depend on a date, a look, or a trend.**
 3. **It points at something permanent** — your profile, your gallery, a guide.
 
@@ -90,7 +89,6 @@ still be true in five years.
 - **It dates.** Anything about a specific feature, price or interface will rot. Check it.
 - **It is too generic.** "Tips for cam models" competes with everything. "How my two-camera
   setup works" competes with nothing.
-
 - **It is hidden.** An unlisted page is not an asset.
 - **It is never linked to.** Every evergreen piece should be linked from your profile or a
   pinned post, or it will not be found.

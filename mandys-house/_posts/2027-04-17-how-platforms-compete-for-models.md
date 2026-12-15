@@ -49,7 +49,6 @@ Stripchat's rules are unusually explicit here:
 
 - **Models cannot have an active independent account and a studio account at the same time**, or two
   accounts under different studios.
-
 - **If you already have an active model account when creating a new one**, the previous account is
   rejected automatically once the new account is verified.
 
@@ -81,7 +80,6 @@ Before committing anywhere:
 2. **Read the payout explanation** and find the actual token value.
 3. **Browse the platform as a viewer.** Look at the rooms in your category, at your hours. That is
    your competition and your audience in one view.
-
 4. **Ask about verification** and what it requires.
 5. **Ask about promotion terms** and when they expire.
 

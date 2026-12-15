@@ -25,15 +25,12 @@ From the Help Centre:
 
 - It runs **every three hours**, and is based on **how many unique paying users you get and the tokens
   you earn** during that period.
-
 - **Offline tips and tokens from monetised content do not count.**
 - It runs separately in three categories — **Girls and Couples**, **Guys**, and **Trans** — each with its
   own ranking and top-5 cash prizes.
-
 - The **top 5,000** models by token income receive **StripPoints** every three hours.
 - During **Boost Time**, you earn **double StripPoints**. Boost Time schedules are published per
   category.
-
 - The top five also receive cash prizes, credited to your account and shown on your earnings page under
   "Won in contest".
 
@@ -43,7 +40,6 @@ From the Help Centre:
 - Four categories: **Girls, Couples, Guys, Trans**.
 - The Girls' contest is **split into regions** — Asia & Pacific, Africa, Europe, North America, South
   America — because of the number of female models.
-
 - Models are ranked and displayed in tiers depending on category.
 - **Ties are broken by time spent broadcasting.**
 - Prizes are paid on your chosen payout method's schedule and appear under "Won in contest".
@@ -76,10 +72,8 @@ useful motivator.
 
 - **Not a measure of your worth.** The top 5,000 by token income in a three-hour window is a specific,
   narrow competition.
-
 - **Not a ranking strategy.** Placing in a contest does not change your StripScore directly; income does,
   and contest income is income.
-
 - **Not worth restructuring your life for.** Chasing Boost Time at 4am to double points is a bad trade
   for most people.
 

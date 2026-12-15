@@ -54,7 +54,6 @@ Sometimes the problem is not one person but the temperature:
 
 - **Who can chat** — restrict to users who have bought tokens, or to registered users with verified
   emails, which the Help Centre recommends.
-
 - **Hide Grey users' messages** — quieter, at the cost of chat activity.
 - **Clear chat** — when the room has become unusable.
 - **End the stream.** Genuinely available, and you owe nobody an explanation.
@@ -67,7 +66,6 @@ If the harassment involves threats, doxxing, or contact in real life, treat it a
 - **Tell someone** who can help practically.
 - **Consider local advice** — harassment, stalking and privacy laws vary by country, and in many
   places the police are the correct route for threats.
-
 - **Secure your accounts** — passwords, two-factor, connected apps.
 - **Reduce public information** while it is happening.
 

@@ -34,19 +34,14 @@ revenue problem.
 
 - **[Writing SOPs for your channel]({{ site.baseurl }}/news/writing-sops-for-your-channel/)** — the six
   procedures that keep quality and continuity alive when you are not there.
-
 - **[The one-page business plan]({{ site.baseurl }}/news/the-one-page-business-plan/)** — eight boxes that
   force the choices a long plan lets you avoid.
-
 - **[Pricing your time]({{ site.baseurl }}/news/pricing-your-time/)** — start from break-even, price the
   activity, and write the floor before a quiet night writes it for you.
-
 - **[Studio vs solo: trade-offs]({{ site.baseurl }}/news/studio-vs-solo-trade-offs/)** — who holds the
   account, where the money goes, and what you keep if you leave.
-
 - **[Building an owned audience]({{ site.baseurl }}/news/building-an-owned-audience/)** — what you can own,
   and the platform rules that decide how you may build it.
-
 - **[Scaling without burnout]({{ site.baseurl }}/news/scaling-without-burnout/)** — grow by leverage, not
   hours, and treat promotions and scores as context rather than targets.
 

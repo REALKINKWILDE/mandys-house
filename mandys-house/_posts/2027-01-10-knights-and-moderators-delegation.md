@@ -20,7 +20,6 @@ moderate your room and keep it safe. The current article is precise:
 
 - **Only Ultimate members can become Knights.** Ultimate members are identifiable by a
   distinctive orange badge with a star; they can belong to any league.
-
 - **You can have up to 25 Knights.**
 - **Knights can mute any user in your public chat for 24 hours.**
 - **They can also unmute before the 24 hours expire.**
@@ -78,7 +77,6 @@ moderation:
 
 - **What counts as a mute**: slurs, harassment, personal questions, spam, pushing a stated
   boundary.
-
 - **What does not**: rudeness, disagreement, being annoying, asking for things twice.
 - **When to tell you**: always, in the moment if possible, afterwards if not.
 - **What never to do**: argue with the person, explain your reasons for them, mute someone you
@@ -105,13 +103,10 @@ fine for a moderator, and unnerving if you did not expect it. Know it exists.
 
 - **Blocked Words & Phrases** — up to 300 entries, hidden from everyone, sender not notified.
   This scales better than any human moderator.
-
 - **Who can chat** — restrict to users who have bought tokens, or to registered users with
   verified emails (the Help Centre's recommendation).
-
 - **Hide Grey users' messages** — quieter room, less noise, and Stripchat notes it may reduce
   chat activity.
-
 - **Clear chat** — for when the room has become unusable.
 
 ## Removing a Knight

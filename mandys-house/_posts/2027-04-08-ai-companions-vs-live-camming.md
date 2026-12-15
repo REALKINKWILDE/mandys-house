@@ -28,14 +28,11 @@ who wants a reply at 3am and does not want to think about who is replying.
 
 - **Be a person.** Verification exists precisely because this matters; only verified humans may appear
   on the platform.
-
 - **Improvise physically.** A custom request fulfilled live is not a generated sentence.
 - **Be unpredictable in a good way.** The joke that lands because it is unplanned is not a feature you
   can prompt reliably.
-
 - **Carry consequence.** A relationship where both parties know the stakes is a different thing from a
   simulation of one.
-
 - **Create community.** The room where regulars greet each other is not something a model generates.
 
 The last two are the ones that matter commercially. Live camming sells **presence and belonging**, and
@@ -68,11 +65,9 @@ is fine. The first is how an account starts sounding like everybody else's.
 
 - **Do not let it write in your voice without editing.** Regulars notice a tonal change faster than
   anyone.
-
 - **Do not use it to generate replies to fans in bulk.** It reads as automated because it is.
 - **Do not use generated imagery and imply it is you.** That is a misrepresentation, and the platform's
   rules on representing the actual performer apply.
-
 - **Do not assume AI content is permitted on the platform.** Check the current rules; they change.
 
 ## The reframe

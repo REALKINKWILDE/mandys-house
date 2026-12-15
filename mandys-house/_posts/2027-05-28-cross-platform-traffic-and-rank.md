@@ -34,7 +34,6 @@ From the Community Guidelines:
 - **Not allowed:** advertising other live-streaming platforms, payment services or content subscription
   sites; offering or arranging shows outside the platform; sharing malicious links; or running an account
   whose primary purpose is to lead users elsewhere.
-
 - **Repetition matters:** posting the same contact details again and again in a short window is treated as
   spam.
 
@@ -73,7 +72,6 @@ a lesson unless you look at why.
 - **Do not advertise another cam platform.** Prohibited, and commercially self-defeating.
 - **Do not move transactions off-platform.** Non-token payment for platform activity is prohibited, and it
   removes every protection.
-
 - **Do not spam links.** Repetition is what turns permitted sharing into a violation.
 - **Do not buy followers.** It corrupts the only measurement you have.
 - **Do not expect rank movement from reach alone.**

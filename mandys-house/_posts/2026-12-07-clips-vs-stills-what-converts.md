@@ -33,7 +33,6 @@ If the asset is going on Stripchat:
 - **Video:** MP4, MOV or MPEG, H.264, up to 5 GB.
 - **Teaser length:** Stripchat's technical requirements describe a video teaser as **15 to 60
   seconds**.
-
 - **Photos:** JPG or PNG, under 10 MB; album images from 100×100 up to 3840×3840.
 - **Avatar:** 200×200 to 800×800, square-cropped into a circle.
 - **Cover:** 400×400 to 2000×2000.
@@ -94,7 +93,6 @@ Do not compare views. Compare **profile clicks per asset**:
 
 - A still with 300 views and 20 profile clicks is outperforming a clip with 30,000 views and
   25.
-
 - If clips get reach but no clicks, your profile is the problem, not the clip.
 - If stills get clicks but no reach, your distribution is the problem, not the still.
 

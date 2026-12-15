@@ -53,7 +53,6 @@ Realistically, two sources:
 
 - **Off-platform.** A signup form on your link-in-bio page, offered in your social bios.
   "Get an email when I go live" is a clear, honest incentive.
-
 - **On-platform, only if the rules allow it.** Check the current Community Guidelines before you
   ask for contact details in a room or private message. If in doubt, keep collection on
   social platforms where you control the funnel.
@@ -67,7 +66,6 @@ Short, useful, and infrequent beats long, clever and constant.
 - **Live schedule for the week.** Two lines.
 - **One clip or photo** you have not posted elsewhere. Exclusivity is the reward for
   subscribing.
-
 - **A new album or Fan Club perk.**
 - **A short note** when you are taking a break, so people do not assume you have gone.
 
@@ -78,7 +76,6 @@ unsubscribed.
 
 - Anything explicit as the main body — email providers filter aggressively and your
   deliverability dies.
-
 - Other people's content, or affiliate links to third-party products.
 - Price lists that read like a menu. Describe what exists and let them click.
 - Guilt. "You haven't opened in a while" is a technique that works once and costs trust
@@ -88,14 +85,11 @@ unsubscribed.
 
 - **Use a real email service** with unsubscribe handling and a double opt-in form. Do not
   send from your personal inbox.
-
 - **Keep a record of consent** — timestamp and source. It is your evidence if anyone
   complains.
-
 - **Segment by nothing at first.** One list, one message. Segmentation is a later problem.
 - **Watch deliverability.** If you use explicit imagery in email, expect spam filters to
   eat it. Link to the content instead.
-
 - **Have a deletion process.** If someone asks to be removed, remove them, and keep the
   suppression record.
 

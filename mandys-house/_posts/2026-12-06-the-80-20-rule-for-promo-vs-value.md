@@ -68,7 +68,6 @@ The ratio applies inside the platform too, with different surfaces:
 - **Feed** is a mix: Stripchat posts your activity automatically (new albums, contest wins),
   and you can add your own. Your own posts should mostly be things the automatic feed cannot
   say — a plan, a question, a story.
-
 - **Custom panels** are almost pure value: a schedule, an FAQ, a short piece of writing.
 - **Topic** is a live description, not a pitch. It should describe, not sell.
 - **Mass messages** are the highest-risk surface. One per day, to Fan Club subscribers and
@@ -83,7 +82,6 @@ If you are above 50% promo:
 
 - **Convert one promo into a value post** by adding the reason. "New album" becomes "New
   album — here's the story behind the third photo."
-
 - **Replace one promo with a tip** from your idea bank.
 - **Move promotion to stories or ephemeral formats**, where it is expected.
 

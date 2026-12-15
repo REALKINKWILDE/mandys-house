@@ -1,3 +1,10 @@
+---
+related:
+  - financial-management
+  - legal-tax-compliance
+  - longevity-sustainability
+date: 2026-12-10
+---
 # 12. Money, Payouts, Taxes & Burnout
 
 *Phase: END · Keep the business healthy, not just the stream.*
@@ -26,8 +33,10 @@ mispublished in guides.
 - **Payout day, methods, minimums, fees, and delivery times vary by provider and by
   country.** Stripchat publishes a current payment-methods article and a separate
   payout-timing article.
+
 - **Your Payment Settings are the authority** for what's available to you, what the
   minimum is, and what it costs.
+
 - **Delivery isn't instant across the board.** Some methods are same-day; others take
   business days. Plan for the slower case.
 
@@ -43,6 +52,7 @@ minimum, or a list of "the" methods, treat it as out of date.
 - A simple spreadsheet: date, hours live, tokens earned, converted amount.
 - **Revenue per hour**, calculated weekly — it's the dominant published StripScore input
   and the only metric that tells you whether a change worked.
+
 - Receipts for anything you buy for the work: lighting, mic, props, a share of internet.
 
 Ten minutes a week now saves a painful weekend later.
@@ -66,6 +76,7 @@ read that article rather than a summary, since the details matter.
 - Keep your records accurate enough to respond if something is queried.
 - Don't accept "deals" that route payment outside tokens; accepting non-token payment for
   platform activity is prohibited, and it's also how people get burned.
+
 - Report suspicious behaviour through the platform's own channels.
 
 ## Burnout
@@ -77,6 +88,7 @@ Burnout ends more cam careers than bad pricing does.
 - **Keep boundaries with viewers**; you don't owe unlimited free time.
 - **Watch the early signs**: dread before streaming, irritability, withdrawing, streaming
   to avoid something rather than because you want to.
+
 - **Stop earlier than you think you need to.** A week off costs less than a month of
   forcing it.
 
@@ -84,6 +96,7 @@ Burnout ends more cam careers than bad pricing does.
 
 - Add one revenue stream at a time — Fan Club, albums, group shows — and learn it before
   adding the next.
+
 - Raise prices as demand grows rather than adding hours.
 - Reinvest in the thing that's actually limiting you: usually audio, then light.
 - Don't multistream if it costs you attention or quality.

@@ -23,7 +23,6 @@ Two habits keep you safer regardless of platform:
 
 - **Keep the public feed safe-for-work.** Suggestive, not explicit. It keeps your account
   alive and widens who can share you.
-
 - **Assume anything you post can be screenshotted, re-uploaded and indexed forever.** Post
   only what you would be comfortable seeing in a search result.
 

@@ -4,7 +4,7 @@ level: intermediate
 order: 8
 subtitle: "Trade one-off tips for income that doesn't restart from zero."
 description: "Tips spike and crash. A Fan Club — Stripchat's subscription feature — gives you a baseline: a core of members who pay whether or not they catch you live."
-reading_time: 3
+reading_time: 4
 related:
   - tokens-pricing-tip-menu
   - retention-community

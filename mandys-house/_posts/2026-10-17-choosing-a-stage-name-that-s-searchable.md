@@ -38,13 +38,11 @@ trying to keep separate.
 
 - **Distinctive over descriptive.** "Mandy" is a nice name and a terrible search term.
   "Mandy Vale" is findable. Two words give you a phrase nobody else uses.
-
 - **Real spelling.** "Kynsleigh" is memorable to you and untypeable to everyone else.
 - **Fewer than four syllables.** It needs to fit in a chat message that gets moderated.
 - **No numbers unless they mean something.** "Luna88" reads as the eighth Luna.
 - **No special characters.** Hashtags, tags and searches break on them. Stripchat's custom
   tags, for example, only allow letters, numbers and spaces.
-
 - **Pronounceable in more than one language.** If you want international viewers, avoid
   consonant clusters that only work in one accent.
 
@@ -66,7 +64,6 @@ common name.
 - **Trademarks and brands.** Using a company name invites a problem you do not need.
 - **Words that promise content you do not make.** If your name says "feet" and you do not
   do feet, every conversation starts with a correction.
-
 - **Slurs, and anything that reads as a slur in another language.** Check before committing.
 - **Your real name spelled backwards.** It is the first thing anyone tries.
 - **Long strings of emoji or symbols.** They break search and look like a bot.

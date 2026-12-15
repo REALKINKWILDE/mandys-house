@@ -27,7 +27,6 @@ Four answers in fourteen days is an excellent return.
 
 - **Eight documented factors** in place: profile complete, menu described, background uploaded, album with
   five images, Topic template, Goal set, mic confirmed, resolution matched to connection.
-
 - **A schedule** of three or four slots you can definitely keep.
 - **A scoreboard** with the seven columns.
 - **One ritual** chosen, even if it is small.
@@ -71,7 +70,6 @@ working too hard — fix the hours before the tactics.
 
 - **Do not stream eight hours a day.** It lowers your hourly figure and exhausts the person the account
   depends on.
-
 - **Do not rebuild the profile three times.** Two versions, compared, beats five unmeasured ones.
 - **Do not add a second platform.** One thing at a time.
 - **Do not buy equipment to feel productive.** The launch is about habits.

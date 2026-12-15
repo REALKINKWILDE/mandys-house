@@ -16,11 +16,9 @@ nobody talks about: the rules you set with yourself, and then break at 11pm beca
 
 - **There is no one to witness the breach.** A broken promise to a viewer is visible; a broken promise to
   yourself is not.
-
 - **The justification is always available.** "Just this once" costs nothing in the moment.
 - **The incentive is immediate.** Staying twenty minutes longer might earn something. Going to bed earns
   nothing visible.
-
 - **You are the boss, the worker and the auditor**, which makes enforcement structurally weak.
 
 That is why self-boundaries need to be **written and mechanical** rather than felt and flexible.

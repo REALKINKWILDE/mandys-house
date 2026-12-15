@@ -32,7 +32,6 @@ decision.
 - **A second cable** for your camera, and a second for your connection if you have one.
 - **A phone with the Stripchat PWA installed**, which the Help Centre describes as the mobile
   version available for iOS and Android — installed from the official site, not an app store.
-
 - **A cheap USB microphone**, or the phone's built-in mic as a fallback.
 - **A power bank or laptop battery** that can carry an hour.
 - **Your stream key and RTMP URL written down**, in case you need to set up OBS again from
@@ -47,7 +46,6 @@ Do this **before** you need it:
 1. **Install the PWA** from the official Stripchat site. Note the warning: Stripchat does not
    offer a standalone app through the App Store, Google Play or as an APK, and apps claiming to
    be it may be fraudulent.
-
 2. **Log in and test a broadcast** for two minutes.
 3. **Check your phone can reach your account** if your computer dies.
 4. **Know the difference** between the mobile browser and a dedicated streaming app — the Help
@@ -75,7 +73,6 @@ Write it down, because under pressure you will forget:
 
 1. **End the stream properly** in the Broadcast Centre. Closing the browser does not stop the
    broadcast — the Help Centre is explicit about this.
-
 2. **Fix one thing.**
 3. **Check the Audio Mixer** has movement when you speak.
 4. **Re-check the camera source** is the right device.

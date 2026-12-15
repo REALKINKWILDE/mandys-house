@@ -22,7 +22,6 @@ as the Help Centre describes them:
 - Your total recording limit is **40 minutes per day**.
 - The 24-hour countdown starts when you begin your **first recording of the day and save it** —
   not at midnight, not by timezone.
-
 - After you stop, you have **5.5 hours** to decide whether to save it.
 - When you save, you can trim, rename, and choose a cover.
 - Neither you nor your viewers can download recordings to a device.
@@ -84,10 +83,8 @@ feed to fill a gap.
 
 - **Everyone in the recording must be registered and verified on the account**, as with any
   content.
-
 - **A private show recording can be saved by the user too**, regardless of whether you keep
   your copy — know that before you agree to one.
-
 - **Video call recording requires consent from all participants.**
 
 ## The weekly habit

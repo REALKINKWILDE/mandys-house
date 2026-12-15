@@ -56,11 +56,9 @@ where they do.
 
 - **Adjacent items with the same roundness.** Three items at 100 tokens look like one item
   priced three times. Vary them.
-
 - **Very small round numbers.** "10 tokens" can read as "not worth doing" — which may be
   exactly what you want for an impulse item, and exactly wrong for anything that takes
   effort.
-
 - **Round numbers everywhere.** A menu of 50/100/150/200/250 reads as guesswork. One or two
   non-round numbers can signal that you actually thought about duration.
 
@@ -83,7 +81,6 @@ More than roundness, these matter:
 1. **Whether the description is clear.** An unclear item is never bought, at any price.
 2. **Whether the price matches the duration.** A round number for a four-minute item is
    fine; a round number for a forty-minute item is suspicious.
-
 3. **Whether there is an obvious entry point.** One cheap, easy thing unlocks the menu.
 4. **Whether the room is warm.** Price psychology is tiny compared with whether people like
    you.

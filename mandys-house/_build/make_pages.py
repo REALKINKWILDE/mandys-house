@@ -5,8 +5,10 @@ Reads  : _data/categories.yml (written by migrate.py)
 Writes : news/category/<slug>/index.html
          news/category/<slug>/feed.xml
 """
+import argparse
 import os
 import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -58,7 +60,12 @@ def yaml(s):
     return '"' + s.replace('"', '\\"') + '"'
 
 
-def main():
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Generate category pages and feeds from _data/categories.yml.")
+    parser.add_argument("--check", action="store_true",
+                        help="report drift against the committed files and exit non-zero; never writes")
+    args = parser.parse_args(argv)
+
     cats = []
     path = os.path.join(ROOT, "_data", "categories.yml")
     for block in open(path, encoding="utf-8").read().split("- name: ")[1:]:
@@ -66,18 +73,40 @@ def main():
         slug = re.search(r"slug:\s*(\S+)", block).group(1)
         cats.append((name, slug))
 
+    drift = []
     for name, slug in cats:
         sub = SUBTITLES.get(slug, "Every article filed under %s." % name)
         out = os.path.join(ROOT, "news", "category", slug)
-        os.makedirs(out, exist_ok=True)
-        with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as fh:
-            fh.write(PAGE.format(name_yaml=yaml(name), slug=slug,
-                                 subtitle_yaml=yaml(sub), desc_yaml=yaml(sub)))
-        with open(os.path.join(out, "feed.xml"), "w", encoding="utf-8") as fh:
-            fh.write(FEED.format(name_yaml=yaml(name), slug=slug, subtitle_yaml=yaml(sub)))
+        files = {
+            os.path.join(out, "index.html"): PAGE.format(
+                name_yaml=yaml(name), slug=slug, subtitle_yaml=yaml(sub), desc_yaml=yaml(sub)),
+            os.path.join(out, "feed.xml"): FEED.format(
+                name_yaml=yaml(name), slug=slug, subtitle_yaml=yaml(sub)),
+        }
+        for dest, text in files.items():
+            existing = open(dest, encoding="utf-8").read() if os.path.isfile(dest) else None
+            if existing != text:
+                drift.append(os.path.relpath(dest, ROOT))
+                if not args.check:
+                    os.makedirs(os.path.dirname(dest), exist_ok=True)
+                    with open(dest, "w", encoding="utf-8") as fh:
+                        fh.write(text)
+
+    if args.check:
+        if drift:
+            print("category page drift: %d files" % len(drift))
+            for rel in drift[:20]:
+                print("  changed %s" % rel)
+            if len(drift) > 20:
+                print("  ... and %d more" % (len(drift) - 20))
+            print("category pages are out of date; run `npm run content:write`")
+            return 1
+        print("category pages are up to date (%d pages + feeds)" % len(cats))
+        return 0
 
     print("wrote %d category pages + feeds" % len(cats))
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

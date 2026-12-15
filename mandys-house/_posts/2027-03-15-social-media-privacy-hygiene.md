@@ -48,7 +48,6 @@ Old tools retain access long after you stop using them.
 - **Your workplace, uniform, or badge.**
 - **Other people** without their consent — and note that people in your photos have their own
   privacy.
-
 - **Real-time location.** "At the gym now" plus a known gym is an address.
 
 The test: would a stranger with a search engine be able to narrow you down to a hundred buildings?

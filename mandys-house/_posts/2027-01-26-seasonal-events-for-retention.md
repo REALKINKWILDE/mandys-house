@@ -55,10 +55,8 @@ comparisons every later stream loses.
 - **A themed ritual.** The usual format, with one obvious change.
 - **A goal with a specific reward.** The platform's Goal structure handles the mechanics, and a
   reached goal's promised show must start.
-
 - **A small giveaway to the room** — a free album from the archive, not a discount on something
   they would have bought.
-
 - **A retrospective.** "A year of the biscuit rankings" is content, and it is free.
 
 ## The contest question
@@ -70,11 +68,9 @@ Practical approach:
 
 - **Select the correct broadcaster category before going live**, so your points count where they
   should.
-
 - **Do not chase Boost Time at the cost of sleep.** Double points at 4am is a bad trade.
 - **Note the opt-out** if you would rather not appear in the Current Month Top — it is in
   Settings and Privacy, under Country & Age Settings.
-
 - **Treat any prize as a bonus**, not as part of the plan.
 
 ## What not to do

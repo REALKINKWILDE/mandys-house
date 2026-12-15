@@ -1,3 +1,11 @@
+---
+description: "How to work with another model without awkwardness or rule breaks: finding the right partner, agreeing terms, and promoting each other fairly."
+related:
+  - brand-content-scale
+  - collaborating-in-person
+  - legal-tax-compliance
+date: 2026-12-10
+---
 # I9. Collaborations & Cross-Promotion
 
 *Level 2 · Borrow an audience safely — and give value back.*
@@ -19,6 +27,7 @@ The difference is almost entirely in the preparation.
 
 - **Overlapping audience, different persona.** You want their viewers to like you, not to
   see you as a substitute for them.
+
 - **Similar values and limits.** Mismatches become obvious on camera, and then off it.
 - **Established and rule-compliant.** Someone who cuts corners will eventually cut one
   with your account attached.
@@ -29,8 +38,10 @@ This is the part people skip, and it's the part that matters.
 
 - **Confirm everyone appearing is 18+ and verified** under the platform's participant
   requirements. This is not a formality you can take someone's word for.
+
 - **Discuss limits explicitly** — what each of you will and won't do, in advance, in
   writing.
+
 - **Agree what happens to any recording**, who can post it, where, and for how long.
 - **Check they follow the platform rules** — no off-platform arrangements, no promotion of
   other adult streaming sites.
@@ -44,6 +55,7 @@ A short message thread that everyone can point back to prevents most disputes:
 - **Promotion:** who posts what, where, and when.
 - **Revenue:** if there's a split, define exactly how it's calculated and paid through the
   platform.
+
 - **Content rights:** which clips each of you can use, on which platforms, for how long.
 - **Exit:** how either of you stops if it isn't working, without drama.
 
@@ -61,8 +73,10 @@ month of planning.
 
 - Agree a **stop signal** before you start — a word or gesture that ends the scene
   immediately, no discussion, no negotiation.
+
 - **Check in during the show.** A glance and a nod is enough; enthusiasm that's assumed is
   not consent.
+
 - **Nobody is obligated** because the audience is watching or because a tip came in.
 - If your partner pushes past an agreed limit, **end it**. That's the whole point of
   having limits.
@@ -71,8 +85,10 @@ month of planning.
 
 - **Keep it on-platform.** No off-platform arrangements, and no non-token payments for
   platform activity.
+
 - **Protect personal information** — don't share real details with a collaborator you've
   known for a week.
+
 - **Get consent for distribution**, not just for the performance.
 - Follow Stripchat's rules on participant verification and permitted content.
 
@@ -80,6 +96,7 @@ month of planning.
 
 - Did the collaboration bring **new followers and spenders**, not just a spike in
   viewers?
+
 - Which format converted best?
 - Would you work with this person again — and did they honour the agreement?
 

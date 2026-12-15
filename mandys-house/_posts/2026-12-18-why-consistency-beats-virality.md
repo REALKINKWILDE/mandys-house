@@ -28,7 +28,6 @@ the people who arrived were not looking for a person to follow.
 - **Recognition.** Repeated exposure is how a stranger becomes a habit.
 - **Compounding.** Each post makes the next one slightly more likely to be seen, because the
   audience base is larger.
-
 - **Reliability.** People know when to expect you, which is the cheapest retention there is.
 - **Data.** Ten ordinary posts tell you more than one freak one.
 
@@ -67,7 +66,6 @@ That is enough reason to be consistent without inventing a rule.
 
 - **Set a floor, not a target.** Three posts a week you always hit beats seven you sometimes
   hit.
-
 - **Batch.** One session a week produces the week (Month 4, Part 2).
 - **Keep a bank.** Two weeks of reserve removes the panic week (Part 15).
 - **Protect the batch slot** as if it were a shift, because it is.
@@ -77,10 +75,8 @@ That is enough reason to be consistent without inventing a rule.
 
 - **When it costs your health.** A schedule you keep by burning out is not sustainable, and
   Stripchat states there is no penalty for taking days off.
-
 - **When the content is bad.** Consistent rubbish is still rubbish; fix the asset before
   scaling the cadence.
-
 - **When the platform is wrong for you.** Consistency on a channel that produces nothing is
   stubbornness.
 

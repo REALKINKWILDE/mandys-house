@@ -28,7 +28,6 @@ Details that matter:
 - You can cancel before it starts; users only start paying once the show begins.
 - During the show, your profile picture changes every few minutes to show what is happening,
   which is what draws people into an ongoing show.
-
 - You can stop it at any time.
 
 **Ticket show** — the same structure, but a **fixed price for the entire show**, set between
@@ -52,7 +51,6 @@ The group show is a **meter**. The ticket is a **door charge**.
 - **The show has a natural rhythm.** Games, chat, music — things that reward staying.
 - **You want a low barrier.** Per-minute means someone can try five minutes and leave
   without feeling cheated.
-
 - **You are testing demand.** If nobody joins, you can cancel before it starts and nobody
   pays.
 
@@ -64,7 +62,6 @@ is a private show at a group price.
 - **The show is a discrete event.** A performance, a countdown, a themed hour.
 - **The value is front-loaded.** If the interesting part is in the first twenty minutes, a
   per-minute meter is unfair to late joiners and unreliable for you.
-
 - **You want commitment.** People who pay upfront turn up.
 - **You want to pre-sell.** Advance booking tells you whether the show is viable before you
   set up.
@@ -77,7 +74,6 @@ At $0.05 per token:
 
 - **Group at 12 tk/minute/viewer** = $0.60 per viewer per minute. Five viewers for twenty
   minutes is 1,200 tokens, or $60 gross.
-
 - **Ticket at 200 tk** = $10 per attendee, regardless of duration. Ten attendees is 2,000
   tokens, or $100 gross, for however long you run it.
 
@@ -102,22 +98,17 @@ Regardless of format:
 
 - **Write the description properly.** "Group show" is not a description. Name the theme,
   the length and what happens.
-
 - **Never use a misleading title.** Stripchat's Community Guidelines list misleading titles
   for ticket or group shows as a violation — the title has to describe the show you actually
   run.
-
 - **Be careful with goals inside a ticket show.** The same guidelines say completing a room
   goal inside a ticket show counts as misleading unless the goal text itself says "in ticket
   show". A ticket emoji is not enough, and announcing it verbally is not enough either.
-
 - **Give notice.** 5 minutes is enough for people already in the room; 15 is better for
   people you have told.
-
 - **Say the price plainly.** A viewer should never have to work out what they will pay.
 - **Have a stop point.** Both formats let you end the show; decide in advance what "the end"
   looks like.
-
 - **Do not overrun.** A ticket show that runs six hours because people are enjoying it is a
   pricing error, not a win.
 

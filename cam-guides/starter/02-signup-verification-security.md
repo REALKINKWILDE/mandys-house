@@ -1,3 +1,12 @@
+---
+description: "Get approved, pass age verification, and set up an account that does not link back to your real name. Includes two-factor and password basics."
+related:
+  - legal-privacy-safety
+  - equipment-tech-setup
+  - accounts-devices-trail
+  - opsec-as-a-system
+date: 2026-12-10
+---
 # 2. Sign-Up, Age Verification & Account Security
 
 *Phase: START · Do this once, carefully.*
@@ -17,17 +26,19 @@ worth doing before you ever go live.
 
 ## Creating the account
 
-The flow is roughly: create a free account, then choose the model sign-up path rather
-than the viewer one. Model membership doesn't cost you anything.
+Three steps, in this order.
 
-Choose your username as if it were a brand, because it is one:
+{:.steps}
 
-- Pronounceable and easy to spell aloud.
-- Not your real name, nickname, or usual handle.
-- Compatible with the social handles you might want later.
+1. **Create the free account**, then choose the model sign-up path rather than the viewer
+   one. Model membership doesn't cost you anything.
+2. **Choose the username as if it were a brand**, because it is one: pronounceable, easy to
+   spell aloud, and not your real name, nickname, or usual handle. Check it leaves room for
+   the social handles you might want later.
+3. **Use the dedicated email**, not the address tied to your personal socials, your
+   banking, or your family.
 
-Use the dedicated email here — not the address tied to your personal socials, your
-banking, or your family.
+Then move on to verification below before you do anything else.
 
 ## Age verification and approval
 
@@ -35,8 +46,10 @@ Verification involves uploading identity documents. A few things make it go smoo
 
 - **Match your details exactly.** The name on the document should match what you entered
   and, later, your payout details.
+
 - **Upload clear images.** Blurry, cropped, expired, or glare-covered documents are the
   usual cause of rejection and delay.
+
 - **Wait for approval before broadcasting.** Streaming early wastes the visibility a new
   profile gets, and you may not be able to go live until verification clears anyway.
 
@@ -51,10 +64,13 @@ Treat the account like a bank account, because it is one.
 - **Turn on two-factor authentication.** Stripchat documents how to enable it; the exact
   menu moves, so follow the current Help Centre article rather than a screenshot from a
   blog.
+
 - **Use a password manager** and a unique password. Reused passwords are the most common
   route into creator accounts.
+
 - **Secure the email address.** It's the recovery route for everything else — if someone
   owns the inbox, they own the account.
+
 - **Treat payout details as sensitive.** Change them only through the platform's own
   flow, confirm anything unexpected with support, and never discuss payment details in
   chat.
@@ -64,10 +80,13 @@ Treat the account like a bank account, because it is one.
 - **Country and region blocking.** You can hide your account from places you have ties
   to. Understand the limit: this is a visibility control, not anonymity. VPNs exist, and
   nothing stops a determined person from recording what they can see.
+
 - **Chat and moderation settings.** Decide who can comment and how much you want to
   moderate before your first stream, not during it.
+
 - **Profile visibility.** Review what's public, including your gallery and any social
   links, with a stranger's eyes.
+
 - **Notifications.** Followers can be notified when you go online; that only works if
   your schedule is real.
 

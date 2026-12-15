@@ -17,10 +17,8 @@ pretending the schedule is easy.
 
 - **Timing.** Evenings and late nights are when audiences are largest, which is when you are most
   productive.
-
 - **Arousal.** Performing is stimulating: talking, reading chat, managing a room. It is not a quiet
   activity you can step out of and fall asleep after.
-
 - **Screens.** Bright light at close range, at the hour when your body expects darkness.
 - **Irregularity.** Different nights, different lengths, seasonal changes.
 

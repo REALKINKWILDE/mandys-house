@@ -55,7 +55,9 @@ bundle exec jekyll serve --baseurl /repo-name
 | `npm run format:check` | Fail if anything is unformatted (CI) |
 | `npm run lint` | ESLint + Stylelint + markdownlint |
 | `npm run check` | Format check → lint → build → link/HTML checks |
-| `npm run content` | Regenerate `_posts/`, `_guides/`, category pages |
+| `npm run content` | Regenerate in a temp dir; list drift and refuse to overwrite if it differs |
+| `npm run content:write` | Accept the regeneration and replace `_posts/`, `_guides/`, category pages |
+| `npm run content:check` | Read-only drift check used by CI |
 | `npm run icons` / `npm run splash` | Rebuild favicons / iOS launch images |
 | `npm run pwa` | End-to-end offline test in headless Chrome |
 
@@ -514,13 +516,17 @@ in `sitemap-pages.xml`, so crawlers reach it too.
 The `_build/` folder holds the scripts that produced the content from the research corpus:
 
 ```bash
-python3 _build/migrate.py     # rebuild _guides/ and _posts/ from ../cam-guides and ../cam-news
-python3 _build/make_pages.py  # rebuild news/category/<slug>/ pages + feeds
+python3 _build/migrate.py --check     # report drift against the tree without writing
+python3 _build/migrate.py --force     # rebuild _guides/ and _posts/ from the sources
+python3 _build/make_pages.py          # rebuild news/category/<slug>/ pages + feeds
 ```
 
 `migrate.py` shifts every date, rewrites cross-links to site URLs, strips duplicate H1s
-and writes front matter. It only replaces `_guides/`, `_posts/` and `_data/categories.yml`
-— hand-written data files (`levels.yml`, `support.yml`, `contact.yml`) are left alone.
+and writes front matter. It stages the output in a temporary directory and refuses to
+replace `_guides/`, `_posts/`, `_data/categories.yml` or `_data/manifest.json` when they
+differ unless `--force` is passed, so hand edits in generated files are never silently
+destroyed. Hand-written data files (`levels.yml`, `support.yml`, `contact.yml`) are left
+alone. `make_pages.py --check` does the same comparison for the category pages.
 
 ---
 

@@ -19,17 +19,14 @@ Stripchat's Help Centre describes the verification flow:
 
 - **Complete the process** by providing your documents, a photo, and a selfie in real time. The
   system guides you through it.
-
 - **Accepted documents:** passports, ID cards, driving licences.
 - **Both sides** of the document are photographed.
 - The document must be **valid, not a screen or a copy**, with your information and photo clearly
   visible and up to date.
-
 - **A selfie** where you place your face in the on-screen frame.
 - If asked for further proof: a **colour close-up of your ID (both sides)**, and a **colour photo of
   you holding your ID near your face, with a piece of paper showing the current date and your
   account username written by hand**.
-
 - **Size and quality:** over 500 × 500 pixels, with your details clearly readable.
 
 Reviews are usually within **24 hours**, and you are notified of approval or the reason for
@@ -57,11 +54,9 @@ situation.
 
 - **It is a legal requirement**, not a platform preference. The platform is required to verify, and
   it is audited on it.
-
 - **Unverified participants put everyone at risk** — you, the other person, and the platform.
 - **The rules are per account.** Verification on one account does not carry over to another, which
   is why a collaboration needs the other person verified *on the account you are using*.
-
 - **Screens count.** An unverified person on a video call in your frame is the same problem as a
   person standing beside you.
 
@@ -85,18 +80,15 @@ Doing it once, properly, is faster than three rejections.
 - **Re-upload**, and make sure your personal information matches the document exactly.
 - **If the Request Approval button will not activate**, delete it and re-enter your name in the
   field, which re-enables it.
-
 - **Allow 24 hours** after resubmission before worrying.
 
 ## What not to do
 
 - **Do not borrow or alter a document.** It is fraud, and it is the one thing in this month's list
   that can escalate beyond the platform entirely.
-
 - **Do not use someone else's account.**
 - **Do not reply to anyone who offers to "verify you" by message or link.** Verification happens
   inside your account, not in chat.
-
 - **Do not put an unverified friend on camera "just for a second".**
 
 ## The privacy side

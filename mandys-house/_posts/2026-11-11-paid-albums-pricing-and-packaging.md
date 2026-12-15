@@ -21,7 +21,6 @@ Stripchat's gallery article sets the parameters:
 - **Video galleries** priced from **1 to 9,999 tokens**.
 - **Audience options**: free for all, registered users, your friends list, or anyone who
   pays the price you set.
-
 - **Fan Club albums** are also possible, accessible only to subscribers.
 - Gallery sales earnings are credited the same way as other tokens.
 
@@ -72,7 +71,6 @@ more photos. The complaint rate — and the refunds — will tell you.
 - **Keep video and stills separate.** A mixed album is harder to price.
 - **Check the upload requirements** before you build a 60-image set that fails on
   dimensions or file size.
-
 - **Publish dates.** "Set from March" tells a buyer what they are getting.
 
 ## What belongs in the free album
@@ -98,7 +96,6 @@ Paid albums decay:
 - **Dead albums should be delisted**, not left at a price nobody pays.
 - **Seasonal sets** can be republished annually at the same price, which is free money if
   the set was good.
-
 - **Fan Club albums need a cadence** — a new set monthly, or the subscription stops making
   sense.
 
@@ -110,7 +107,6 @@ Everything you sell must be:
 - **As described** — count, theme, and content honest.
 - **Within the rules** — platform content rules apply to paid material exactly as they do to
   public.
-
 - **With the right participants** — anyone appearing must meet the platform's requirements.
 
 ## The realistic expectation

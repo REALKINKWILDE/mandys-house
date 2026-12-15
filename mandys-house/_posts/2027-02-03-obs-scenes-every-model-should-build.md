@@ -19,10 +19,8 @@ From Stripchat's OBS guide:
 
 - Log in, start your broadcast, then click **"Switch to External Broadcast Software"** below the
   broadcast window. Review the recommended settings in the dialog — you will need those values.
-
 - In OBS: **Settings → Stream**, Service **Stripchat**, Server = the RTMP URL from your broadcast
   page, Stream Key = your broadcast token. **Keep that token private.**
-
 - **Starting OBS does not start your broadcast.** You must also start it on Stripchat.
 - **Closing your browser will not stop the broadcast.** End the stream in the Broadcast Centre.
 

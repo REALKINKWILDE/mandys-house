@@ -78,7 +78,6 @@ This deserves its own paragraph because it is the hardest.
 - **Threats used to control you are a form of coercion**, even when the distress behind them is real.
 - **You can respond with care and still hold the boundary**: "I hope you're okay, and I'm not going
   to keep talking about this."
-
 - **Direct them to local crisis services**, once.
 - **If you believe there is immediate risk to life, contact emergency services in their country if
   you can.** That is the responsible action, and it is not the same as complying.

@@ -49,7 +49,6 @@ Used well:
 
 - **Set the King threshold so the crown moves occasionally**, not nightly. Then it means
   something.
-
 - **Make Top Tippers visible when the room is busy**, so the list has depth.
 - **Congratulate the King out loud once.** Not every twelve hours.
 
@@ -80,18 +79,15 @@ For them:
 - **Ask their opinion** on a format change.
 - **Offer a Knight role if they want it** — remembering that only Ultimate members can be
   Knights, the maximum is 25, and you must ask consent first.
-
 - **Thank them publicly, once.** Not every stream.
 
 ## What VIP does not mean
 
 - **It does not mean off-platform contact.** No phone numbers, no private chat elsewhere, no
   meetings. Stripchat's guidelines prohibit arranging in-person meetings through the platform.
-
 - **It does not mean off-platform payment.** Accepting payment other than tokens for platform
   activity is listed as dishonest behaviour, and the violation is complete the moment details
   are shared.
-
 - **It does not mean unlimited access to you.**
 - **It does not mean they set the schedule.**
 

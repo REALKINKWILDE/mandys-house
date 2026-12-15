@@ -79,11 +79,9 @@ shapes.
 - Uploaded content is **pre-moderated** and hidden until it passes. Upload early.
 - **Feed** posts reach users who have you in their Favorites, and Feed content is reviewed
   faster than other uploads.
-
 - **Albums** can be free, registered-only, friends-only or paid.
 - **Mass messages** reach only Fan Club subscribers and Friends, and there is a limit of one
   per day.
-
 - **Video specs** are MP4/MOV/MPEG, H.264, up to 5 GB; teasers should be 15–60 seconds.
 
 **Off platform:** each network has its own aspect ratios, length limits and content policies.
@@ -96,7 +94,6 @@ year's.
 - **Watermarking with a competitor's name.** It looks absurd and may breach rules.
 - **Reusing a caption with a stale date.** "Live tonight!" three days later is worse than no
   post.
-
 - **Repurposing anything you are not comfortable seeing again.** Repetition multiplies
   exposure, not just reach.
 

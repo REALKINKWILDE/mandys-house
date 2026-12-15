@@ -28,14 +28,12 @@ What you can rely on:
 - Stripchat publishes how it handles payments and disputes. Read that, not a summary.
 - Tokens can be adjusted in cases involving fraud or a genuinely unsatisfactory show after
   investigation.
-
 - Collusion with fraudulent users is treated as fraud, not as a victimless shortcut.
 
 ## What this means for you
 
 - **Never accept off-platform payment** for platform activity. It's prohibited, it voids
   any protection you might have had, and it's the exact pattern fraud relies on.
-
 - **Deliver what your menu says.** Clear descriptions are your evidence.
 - **Report suspicious approaches** — someone offering to "help" with payments, or asking
   you to refund privately.

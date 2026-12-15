@@ -19,7 +19,6 @@ You do not need a rulebook. You need three or four sentences, in a place people 
 
 - **In your Topic**, in shorthand: "No spoilers for the current series", "Be kind or be
   quiet".
-
 - **In a profile panel**: the longer version.
 - **In the room**, at the start of a stream: "Same rules as always — be decent, no personal
   questions."
@@ -61,7 +60,6 @@ Write it down and mean it:
 - **No personal questions** about where you live, your family, your day job.
 - **No requests to meet.** Stripchat's guidelines prohibit arranging in-person meetings
   through the platform.
-
 - **No sharing of other viewers' details**, including in-jokes at someone's expense.
 
 A room where these are enforced feels safe. A room where they are negotiated feels like work.

@@ -33,17 +33,14 @@ currently allows, and decide deliberately.
 - **Teasers, not full sets**, in public albums.
 - **The best material behind paid access**, not because paid content cannot leak but because fewer
   people hold a copy.
-
 - **Shorter public clips** — a thirty-second teaser is less useful to a reposter than a ten-minute
   recording.
-
 - **No full-length free videos** unless you have a reason.
 
 ## Make it traceable
 
 - **Watermark with your own handle.** It will not stop theft; it makes the content identifiable and
   slightly less useful to someone building a library of uncredited material.
-
 - **Do not watermark with another platform's name.** It is confusing and can trip content rules.
 - **Keep the watermark small and consistent.** One overlay position, every file.
 

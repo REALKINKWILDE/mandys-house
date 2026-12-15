@@ -35,13 +35,10 @@ Across platforms, the same handful of patterns cause trouble:
 - **Engagement bait farms.** Following and unfollowing, or automated interaction.
 - **Prohibited words and content.** Each platform defines its own list. Read the current
   one rather than assuming.
-
 - **Watermarked or stolen content.** Stripchat's image guidelines require that profile and
   cover images represent the actual performer and contain no copyrighted watermarks.
-
 - **Third-party promotion.** On Stripchat, promoting other companies or brands is strictly
   prohibited.
-
 - **Off-platform payment for platform activity.** Stripchat's payment guidance says
   accepting anything other than tokens for platform activity is prohibited.
 
@@ -65,7 +62,6 @@ Each platform's spam policy is different, and they change. The durable habits ar
 - **Reply like a person.** Short, specific, on-topic.
 - **Respect community rules.** A subreddit that bans sellers is not being unfair; it is
   being a subreddit.
-
 - **Do not buy followers or engagement.** It corrupts your data and is usually against the
   terms.
 

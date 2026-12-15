@@ -1,3 +1,11 @@
+---
+related:
+  - tokens-pricing-tip-menu
+  - offer-architecture
+  - financial-management
+  - analytics-experimentation
+date: 2026-12-10
+---
 # I3. Advanced Pricing & Revenue Optimisation
 
 *Level 2 · Price for profit, then let the data adjust it.*
@@ -24,10 +32,13 @@ You can't calculate an optimal price in advance. You find it:
 
 1. **Start modest, not cheap.** Underpricing is the most common first-month error, and
    it's harder to fix than starting slightly high.
+
 2. **Raise gradually** — 10–20% at a time is a reasonable step — and watch both
    transaction volume and revenue per hour.
+
 3. **Stop when volume falls faster than price rises.** That's the point where the price
    is doing more harm than good.
+
 4. **Revisit as your audience grows.** Demand changes; a price that was right at 200
    followers may be wrong at 2,000.
 
@@ -36,11 +47,30 @@ You can't calculate an optimal price in advance. You find it:
 - **Tier the menu:** two or three impulse items, several mid items, one or two anchors.
 - **Anchor with a genuinely premium option.** It makes the middle look reasonable without
   anyone being misled.
+
 - **Make the middle the obvious value.** If the top tier is barely better than the middle,
   the middle is what sells.
+
 - **Bundle** to raise average transaction value: three of something, or a private plus an
   album.
+
 - **Use Goals** to give spending a purpose instead of a price.
+
+### What those tiers look like in tokens
+
+| Band | Examples | Tokens |
+| --- | --- | ---: |
+| Impulse | hello, wink, pick the music | 5–25 |
+| Mid | a request, a dance, toy control | 30–100 |
+| Anchor | extended request, a custom set | 120–300 |
+| Premium | a long private, a bundle | 400–1,000 |
+
+The numbers matter less than the gaps. Each band should be roughly double the one below,
+so the step up feels like a decision rather than a mistake. If your menu has nothing between
+100 and 1,000 tokens, that is where you are losing money.
+
+Three complete menus priced this way are in
+[tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}).
 
 ## Goals and their economics
 
@@ -53,8 +83,10 @@ You can't calculate an optimal price in advance. You find it:
 
 - **Private:** a per-minute rate clearly above menu items. State what's included before
   the timer starts.
+
 - **Group:** per-minute for several viewers — your energy is the constraint, so price for
   the pacing you can sustain.
+
 - **Ticket:** a fixed entry price for a planned show with a clear format.
 
 A short, good private at a fair price protects your rating better than a cheap, rushed
@@ -62,9 +94,10 @@ one. Ratings are a listed StripScore factor and a visible trust signal.
 
 ## Fan Club tier pricing
 
-- Three tiers, with the **middle** designed as the best value.
+- Three tiers — Soldier, Lord, and Prince — with the **middle** designed as the best value.
 - Define **concrete perks** per tier — attention, content, early access — that you can
-  deliver every month.
+  deliver every month. The platform already adds a badge and private messaging.
+
 - Price for **retention**: a slightly lower price that renews beats a high price that
   churns.
 
@@ -74,6 +107,7 @@ Track weekly:
 
 - **Revenue per hour** — the headline, and the figure Stripchat's own description centres
   on.
+
 - **Average transaction value.**
 - **Conversion:** viewer → first tipper, tipper → private, viewer → member.
 - **Which menu items carry the revenue** — usually a small subset.
@@ -105,6 +139,7 @@ happened.
 
 ## Sources
 
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 8 December 2026).
 - Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).

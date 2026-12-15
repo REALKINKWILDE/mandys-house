@@ -96,7 +96,6 @@ Quarterly is frequent enough to catch drift and rare enough to actually happen.
 - **Do not use your personal account for everything.** It makes every year harder.
 - **Do not chase perfect categorisation** in month one. A rough system you keep beats a perfect one
   you abandon.
-
 - **Do not reconstruct at the deadline.** That is the whole reason for the habit.
 - **Do not mix work and personal purchases** on one card if you can avoid it.
 

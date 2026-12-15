@@ -22,14 +22,11 @@ Before you manufacture anything, look at what already exists:
 - **Private Show Rating.** A 1–5 score from viewer votes, visible among your statistics.
 - **Contest placements.** Stripchat runs 3-hour and monthly contests and publishes winners
   publicly. A placement is verifiable.
-
 - **Milestone Awards.** Stripchat's recognition programme, at defined follower thresholds:
   100K, 250K, 500K, 1M, 1.5M and 2M for Girls, Couples and Groups; 50K, 100K, 250K, 500K,
   1M and 1.5M for Solo Male and Trans. Awarded by the platform when you qualify.
-
 - **Feed activity.** New content and contest wins post automatically to the Feed of users
   who have you in their Favorites.
-
 - **Years active, streams completed, hours logged.** Unglamorous and completely honest.
 
 Notice that most of these are small numbers for a new model. That is fine. Small real
@@ -54,10 +51,8 @@ talked to.
 - **Fake screenshots of tips.** Easy to spot, impossible to un-see.
 - **Invented testimonials.** Stripchat's rules on prohibited content and spam apply; more
   importantly, your regulars will recognise a quote nobody said.
-
 - **"Top 1% of models"** with no source. Unverifiable claims are the clearest signal of a
   seller.
-
 - **Manufactured busyness.** Pretending a room is full when it is not.
 
 Every one of these creates a debt. You have to remember the lie, and the audience has to
@@ -71,7 +66,6 @@ When something real happens:
 2. **Credit the people.** Regulars made it happen; say so.
 3. **Do one thing for them.** A longer stream, a free album, a Q&A. Not a discount on
    something they already bought.
-
 4. **Do not turn it into a campaign.** One post, then back to normal.
 
 Stripchat's contest wins post to your Feed automatically. If you won, let it be, and add

@@ -94,17 +94,13 @@ Options:
 
 - **Do not create a private tier that promises more than you can deliver.** Unlimited
   messaging is an unpaid job with a subscription attached.
-
 - **Do not let one person run the room.** Other viewers can see who is being favoured, and
   they leave.
-
 - **Do not accept off-platform payment for platform activity.** Stripchat's Help Centre says
   that is prohibited, and it is the single most common way a "VIP relationship" turns into a
   problem.
-
 - **Do not treat spending as consent to anything.** Boundaries apply to everyone, at every
   price.
-
 - **Do not chase.** If someone stops tipping, a message asking why is not customer service.
 
 ## When a big tipper becomes a problem

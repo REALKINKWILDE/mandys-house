@@ -22,10 +22,8 @@ They are not neutral. An unbought item:
 - **Dilutes attention.** Every extra line makes the good line harder to find.
 - **Signals confusion.** A menu that tries to be everything reads as a menu that knows
   nothing.
-
 - **Creates obligations you forgot.** A tipped item is expected to be performed. An item you
   have not thought about in six months is a small trap.
-
 - **Misleads about your range.** People infer what you do from what you list.
 
 Stripchat allows up to **50 activities**, which is a technical maximum, not a target. Most

@@ -19,7 +19,6 @@ the other is a matter of asking what actually changes afterwards.
 - **Milestone Awards** for follower counts — six tiers, from 100K to 2M for Girls, Couples and Groups, and
   50K to 1.5M for Solo Male and Trans. No sign-up; the platform contacts qualifying models directly, in
   batches.
-
 - **Contests** — 3-hour and monthly, with StripPoints and cash prizes, and public winner lists.
 
 **Industry events** are different: conferences, expos, award ceremonies, meetups. They are not run by
@@ -71,10 +70,8 @@ If you cannot answer three of five, do not book.
 
 - **Platform awards** are worth marking once, with credit to the people who got you there, and then
   returning to normal.
-
 - **Industry awards** vary enormously in credibility. Ask what the judging is, who votes, and whether
   the winners reflect an audience or a panel.
-
 - **Do not campaign hard for an award** you cannot verify the mechanics of. It is a lot of energy for a
   logo.
 

@@ -101,10 +101,8 @@ One change for next month:     ____________________
 - **Leave two slots empty.** Something always happens.
 - **Do not plan what you cannot batch.** If it is not in a batch session, it is not in the
   month.
-
 - **Do not update it mid-week** unless something genuinely changed. Constant editing is
   procrastination with a spreadsheet.
-
 - **Do not show it to anyone** unless they are helping you plan.
 
 ## Why a template at all

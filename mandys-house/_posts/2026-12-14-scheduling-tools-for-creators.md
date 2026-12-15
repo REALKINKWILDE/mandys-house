@@ -26,7 +26,6 @@ deserves more thought than "which one is free".
 - **Your live stream.** The live surface is you, present.
 - **The Topic and Custom Tags on Stripchat.** These are set at the point you go live, not in
   advance. Scheduling everything else should make that ninety seconds easier, not replace it.
-
 - **Replies.** The value of a reply is that it is a person answering.
 
 ## The platform-native option first
@@ -35,7 +34,6 @@ Before adding a third-party tool, use what already exists:
 
 - Most social platforms have built-in scheduling in their web interface. It is free, it does
   not require sharing credentials, and it will not break when an API changes.
-
 - Stripchat handles sequencing differently: content is uploaded and **pre-moderated** before
   it appears, and Feed content is reviewed faster than other uploads. So "scheduling" there
   mostly means uploading early and posting later.
@@ -48,13 +46,10 @@ Non-negotiables:
 
 - **Never give a tool your password.** Use the platform's own authorisation flow where it
   exists. If a tool asks for a login, that is a reason to close the tab.
-
 - **Enable two-factor authentication** on every account, and keep the recovery codes
   somewhere that is not the same device.
-
 - **Assume adult accounts are second-class.** Many tools restrict adult content or will not
   connect to it. Check before paying.
-
 - **Check what the tool stores.** Drafts, images and analytics all live somewhere.
 - **Have an exit plan.** If the tool dies, can you still post? Your content should always
   exist somewhere you control.
@@ -78,10 +73,8 @@ Fill it on Sunday, work through it in ten minutes a day, and nothing is ever inv
 - **Write all the captions first.** Scheduling half-written posts just moves the problem.
 - **Check each caption against the asset.** Mismatched captions are the most common
   scheduling error.
-
 - **Check dates.** "Live tonight" scheduled for Thursday when you are live on Tuesday is worse
   than no post.
-
 - **Leave gaps.** Five posts in one hour looks automated.
 - **Do not schedule the same asset to every platform at the same minute.**
 
@@ -91,7 +84,6 @@ Fill it on Sunday, work through it in ten minutes a day, and nothing is ever inv
 - **Two-factor everywhere**, especially email.
 - **No shared logins**, even with a trusted friend or an editor. Stripchat requires Account
   Holder access only; keep it that way.
-
 - **Review connected apps quarterly** and disconnect anything you no longer use.
 - **Watch for "helpful" DMs** offering growth services that need access. They are the most
   common route to a stolen account.

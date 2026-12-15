@@ -57,7 +57,6 @@ Variations:
 
 - **Once per stream, at a natural pause.** Not in the first thirty seconds, not in the
   last thirty.
-
 - **In the profile bio**, as a quiet line: "Follow for a nudge when I'm live."
 - **In a pinned social post**, where it is expected.
 - **Never in a private message to someone who has not asked you for anything.** That is

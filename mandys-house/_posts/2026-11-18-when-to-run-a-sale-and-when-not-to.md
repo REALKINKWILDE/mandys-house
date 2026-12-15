@@ -57,10 +57,8 @@ You are not running a shop with a red tag system. Your levers are specific:
 
 - **Temporary Private show discount** — one per 24 hours, cannot be cancelled while active,
   and anyone starting during the window keeps the discounted rate.
-
 - **Album and video pricing** — 1 to 9,999 tokens, so a "sale" can be a reprice of one specific
   album.
-
 - **Bundles** — a discount expressed as more for the same money.
 - **Fan Club perks** — subscriber-only discounts, which are a sale that rewards commitment.
 

@@ -61,7 +61,6 @@ One page is enough. Test it with a quiet shift before a busy one.
 - **Run a trial shift** during a low-stakes stream.
 - **Check judgement, not just availability.** The right call in an ambiguous moment matters more than
   speed.
-
 - **Agree terms in writing** — scope, hours, payment, confidentiality.
 - **Have an exit.** Either side should be able to end it cleanly.
 

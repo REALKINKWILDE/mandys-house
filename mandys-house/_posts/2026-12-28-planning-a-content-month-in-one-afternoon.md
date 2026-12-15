@@ -44,7 +44,6 @@ bank is just writing "post something" four times.
 
 - **Write the first line of every caption.** You can finish them later; the hook is the hard
   part.
-
 - **Schedule whatever can be scheduled.**
 - **Upload anything that needs pre-moderation** on Stripchat — albums, panels, covers,
   backgrounds — so the review delay does not land on publish day.

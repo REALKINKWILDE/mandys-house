@@ -19,12 +19,10 @@ Stripchat's own description of ranking is the most reliable thing available:
 
 - **StripScore** is described as an indicator that helps you rank higher, and a higher score may mean
   better placement and more visibility.
-
 - It depends on **many factors**, including earnings, profile completeness and broadcast settings.
 - The article lists specifics: a well-described Tip Menu, stream quality (connection and resolution), a
   microphone turned on during broadcast, an uploaded background, public albums, detailed Goal and Topic,
   a complete profile, and private show rating.
-
 - **Revenue roughly accounts for 50–80%** of the score, with the other factors making up 20–50%.
 - **There are no penalties for taking days off**, and the score will not go down for them.
 
@@ -76,11 +74,9 @@ The last one is the most under-rated personalisation lever: in a grid of images,
 
 - **Chasing "the algorithm" with metadata.** It is not documented, and the effort is better spent on
   revenue levers.
-
 - **Changing tags nightly to "test".** With a small sample you cannot distinguish signal from noise.
 - **Treating a quiet night as a ranking penalty.** It is usually the time of day, the season, or the
   content.
-
 - **Believing a single screenshot proves a theory.** People post these constantly, and they are
   anecdotes.
 

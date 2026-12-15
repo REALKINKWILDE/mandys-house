@@ -89,7 +89,6 @@ audience rather than someone else's.
 - **Running a promotion and a price test together.** Two variables.
 - **Forgetting your own hours.** A busy month you worked twice as hard in is not evidence
   about pricing.
-
 - **Judging in the first 48 hours.** Seasonal traffic arrives in waves.
 
 ## What to do with a positive result

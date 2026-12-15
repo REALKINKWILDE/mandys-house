@@ -81,7 +81,6 @@ Test: can you describe it in one sentence that a stranger would understand and f
 - **Whether your audience likes it.** Only your room can answer that.
 - **Whether it is "growing".** Category size is not published, and a "growing niche" claim is usually
   someone's impression.
-
 - **Whether it pays.** That is a pricing and retention question, not a category one.
 
 ## Checklist

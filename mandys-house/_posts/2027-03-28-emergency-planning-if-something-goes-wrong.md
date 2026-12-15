@@ -89,7 +89,6 @@ Platform enforcement and legal protection are separate. Use both when both apply
 
 - **End the stream** in the Broadcast Centre if you can, or simply stop — a stream that is left
   running shows an empty room.
-
 - **Deal with the emergency.**
 - **Post one line on the Feed** afterwards.
 

@@ -1,3 +1,12 @@
+---
+title: "Collaborating in person: consent and safety"
+description: "A collab looks like a shoot but is a business deal between two people. Agree the content, the money and the limits before anyone travels."
+related:
+  - collaborations-cross-promo
+  - doxxing-harassment-and-leaks
+  - legal-privacy-safety
+date: 2026-12-10
+---
 # 2. Collaborating in person: consent, verification and shared space
 
 *Pathway: In person · Two people, one room, one camera, and a lot of assumptions.*
@@ -12,6 +21,17 @@ mention a third person would be filming, someone thought the split was different
 
 This guide is about making those problems unlikely, and survivable when they happen anyway.
 
+{:.steps}
+
+1. **Verify before you meet** — who they are, who else will be there, and what the rules
+   require.
+2. **Agree it in writing**, even if it is five lines.
+3. **Treat consent as ongoing**, not as a yes you collected once.
+4. **Settle the space and the logistics** before the day arrives.
+5. **Settle the footage** — who can post what, where, and for how long.
+6. **Settle the money** the same way you settled the footage.
+7. **Debrief afterwards**, including when it went wrong.
+
 ## Verify before you meet
 
 This is the part people skip because it feels rude. It isn't. Every serious collaborator
@@ -22,11 +42,14 @@ expects it, and the ones who object are telling you something.
   approved persons whose documents have each been uploaded and approved. It also warns that if
   several people are registered, users must be told who is broadcasting at the time — failing
   to do so can affect placement and even lead to the account being blocked.
+
 - **Different account, same rule.** If the shoot is for someone else's platform account, verify
   it the same way. Their ID and their account, not their word.
+
 - **Video call before agreeing**, as with any first meeting.
 - **Know who the account holder is.** On a group account there's one, and on independent
   accounts it's the person who receives payments. That's the person with the real control.
+
 - **Ask for references** if they've collabed with people you can contact. A creator with a
   history is a different risk to one with a brand-new account and no footprint.
 
@@ -42,10 +65,13 @@ What to put in it:
 - **Date, location, and who will be physically present.**
 - **What will be filmed**, at the level of "solo content with both of us in frame", not a
   script. You don't need to enumerate acts; you do need to rule out what's off the table.
+
 - **Who owns what.** Who uploads where. Whether either of you can sell it, post it, or share it
   with a third party.
+
 - **Whether it can be deleted.** Can you withdraw consent to distribution later, and what
   happens if you do?
+
 - **Money.** Split, timing, and who pays for the venue.
 - **Credit and tagging.** Exactly how you'll be named, and where.
 - **Exit.** How either of you stops the shoot without it becoming a fight.
@@ -59,9 +85,11 @@ hour, not a template from the internet.
 - **Consent to one thing isn't consent to the next.** Check in during, not just before.
 - **A stop word** that means stop immediately, and a way to signal it that works when someone's
   mouth is busy or the music is loud.
+
 - **Anyone can pause.** The camera keeps rolling or it doesn't; the pause happens either way.
 - **Pressure is pressure** even when it's polite. "Come on, we're already here" is not a consent
   argument.
+
 - **If someone withdraws consent mid-shoot**, the footage from that point doesn't get used. Agree
   that in advance so it isn't a negotiation in the moment.
 
@@ -72,10 +100,13 @@ lower. Being the person who says "we're stopping" is a skill worth practising.
 
 - **A neutral venue.** Not your home, not theirs, for a first collab. A hired studio or a
   short-term rental with two exits is better than either of your bedrooms.
+
 - **Know who else will be there** — partners, assistants, a photographer, a friend "just
   hanging out". Surprise guests change the consent picture.
+
 - **Your own transport**, your own phone, your own bag, your own keys. Don't leave with less
   than you arrived with.
+
 - **Tell someone the address**, and set a check-out time.
 - **Agree where phones go.** A third phone on a shelf is a recording device.
 
@@ -85,6 +116,7 @@ lower. Being the person who says "we're stopping" is a skill worth practising.
 - **No hidden recording.** If a second device is filming, it's stated.
 - **Check the frame** for things you don't want published — a window, a letter, a tattoo you
   keep offline.
+
 - **Ask what happens to the raw files.** Deleted? Kept? Backed up? For how long?
 - **Ask what happens if one of you wants out later.** "It stays up forever" is a legitimate
   answer to hear before you shoot, not after.
@@ -113,6 +145,7 @@ questions apply with different mechanics.
 - **Never send raw files to someone you haven't verified.** Watermark previews where you can.
 - **Watch for the "content swap" scam**: they send something worthless, you send something real,
   and your material circulates. If the exchange isn't equal and verifiable, don't do it.
+
 - **Keep the same records.** A DM thread is still a record.
 
 ## If it goes wrong
@@ -122,8 +155,10 @@ questions apply with different mechanics.
 - **Write down what happened** while it's fresh, and keep the messages.
 - **Report on-platform** if the conduct happened on Stripchat or involved its users; the
   reporting routes and action times are in the platform's documentation.
+
 - **Report to the police** if a crime occurred. Collab disputes and crimes are different tracks,
   and you can pursue one without the other.
+
 - **Tell someone.** The instinct to keep it quiet is strong and almost always wrong.
 
 ## Aftercare isn't only for scenes

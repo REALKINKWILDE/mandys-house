@@ -89,7 +89,6 @@ You do not need everyone at the top. You need a base at every level so no single
 - **Inconsistency.** Loyalty is a habit, and habits need cues.
 - **Over-delivery, then withdrawal.** A spectacular month followed by silence reads as a
   downgrade.
-
 - **Chasing new arrivals only.** The room slowly loses its centre of gravity.
 
 ## The one number to track

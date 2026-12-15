@@ -31,7 +31,6 @@ maintaining a delivery rhythm.
 - **Offline tips** — people can tip while you are not broadcasting.
 - **Epic goal** — visible on your profile, accepting contributions even offline, with a minimum of 2,000
   tokens.
-
 - **Paid albums** — priced 1 to 9,999 tokens, sold while you sleep.
 - **Fan Club** — monthly or 3/6/12-month subscriptions.
 - **Private show recordings** — if you choose to record and publish them.

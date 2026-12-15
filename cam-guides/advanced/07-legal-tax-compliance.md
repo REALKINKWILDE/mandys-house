@@ -1,3 +1,10 @@
+---
+related:
+  - money-payouts-burnout
+  - financial-management
+  - signup-verification-security
+date: 2026-12-10
+---
 # A7. Legal, Tax & Compliance for Scale
 
 *Level 3 · Protect the business as it grows.*
@@ -8,10 +15,26 @@ maps the areas to get right and when to pay for professional help.
 It is **general information, not legal or tax advice**. Your obligations depend on where
 you live, and no website can tell you what they are.
 
+## The order most people tackle this in
+
+Local rules decide the detail. This is the sequence that keeps one step from blocking the
+next.
+
+{:.steps}
+
+1. **Decide the business structure**, and register it if your country requires that.
+2. **Open a separate bank account** for the work, before the first payment lands.
+3. **Start the records** — income, expenses, and the date each one arrived.
+4. **Put contracts in writing**, including the ones with collaborators.
+5. **Register for tax** once you pass the threshold where you live.
+6. **Keep verification and consent records** with the rest of the paperwork.
+7. **Pay for professional advice** when the numbers justify it.
+
 ## Business structure
 
 - **Sole trader or individual** — simplest. You and the business are the same legal
   person, which means the risks are too.
+
 - **Limited company or local equivalent** — separates liability, can be more
   tax-efficient, and reads as more professional to partners. Adds administration and
   cost.
@@ -46,6 +69,7 @@ qualified read it before you sign.
 - If your content is reposted without permission, use the platform's takedown route and
   the host's own reporting process. **Takedown is a process, not a guarantee** — copies can
   multiply faster than they're removed.
+
 - Keep **consent records** for anyone who appears in content you distribute.
 
 ## Privacy and data
@@ -63,16 +87,19 @@ data.
 
 - Understand **income tax**, **self-employment or social contributions**, and any
   **VAT/GST registration threshold** where you live.
+
 - International payouts can involve withholding and reporting. Keep clean records.
 - Set money aside **as each payout arrives**, not at the end of the year.
 - Stripchat's tax article states that models are responsible for declaring their earnings
   and filing their own returns. That's the platform's position; the detail is local.
+
 - As income scales, a bookkeeper or accountant usually pays for themselves.
 
 ## Verification and consent records
 
 - **Everyone on camera is 18+ and verified** under the platform's participant
   requirements. Guests, collaborators, and anyone else.
+
 - Keep records of consent for recording and distribution.
 - Platform violations here don't just risk a ban — they can create legal exposure.
 
@@ -83,6 +110,7 @@ something your jurisdiction prohibits, and vice versa.
 
 - **No off-platform payments**, and no promotion of other adult streaming sites — platform
   rules.
+
 - Local law on advertising, taxation, content, and data — separate obligations.
 - Understand the **appeal process** before you need it.
 

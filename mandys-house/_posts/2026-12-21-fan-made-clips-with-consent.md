@@ -50,7 +50,6 @@ Write it once, in a note, and then it stops being a decision you make under pres
 - **Do I allow recording at all?** Check your settings and make them match your answer.
 - **Do I allow reposts with credit?** If yes, say where — and say "ask first" for anything
   else.
-
 - **Do I allow edits?** Compilations and memes are different from re-uploads with a new title.
 - **Do I allow monetised reposts?** Almost always no.
 - **How do people ask?** A named route — a DM, an email, a form.
@@ -81,7 +80,6 @@ Attention feels good, and it is easy to grant broad permission in the moment. Tw
 
 - **Never grant permission you would not grant in writing, on a bad day.** If the answer
   depends on your mood, the answer is no until you have thought about it.
-
 - **Never trade permission for money or gifts.** On Stripchat, accepting payment other than
   tokens for platform activity is prohibited; off-platform, it creates a relationship you did
   not intend.

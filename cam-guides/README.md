@@ -7,6 +7,28 @@ research gathered in this project (`../stripscore-guide`, `../webcam-bio-seo`,
 
 Stripchat only. No reliance on custom profile themes.
 
+## Editing these files
+
+`cam-guides/` (and `cam-news/`) are the master copy. The site's `_guides/` and `_posts/`
+are generated from them by `mandys-house/_build/migrate.py`; edits made there are
+overwritten on the next regeneration, and CI fails if they drift.
+
+Guide sources take optional YAML front matter. Everything else — body and the leading
+H1/subtitle — is used as written:
+
+```yaml
+---
+title: "Short display title"          # default: the H1, minus its number
+description: "Meta description"       # default: first real paragraph
+related:                              # optional related-guide slugs
+  - other-guide-slug
+date: 2026-12-10                      # optional last-edited date
+---
+```
+
+After editing a source file, run `npm run content` in `mandys-house/` to see the drift,
+then `npm run content:write` to update the generated files.
+
 ## How to use it
 
 - **New to camming?** Start at Level 1 and read in order.

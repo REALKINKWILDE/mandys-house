@@ -58,7 +58,6 @@ Escalate in order:
 3. **Mute.** 24 hours is usually enough to reset a room.
 4. **Ban.** 24 hours, 30 days, or forever, with a reason from the list. Note that banning
    deletes their previous tips and comments from the chat.
-
 5. **Report** if the behaviour is harassment or breaches the guidelines.
 
 You can unban or unmute later from **Banned & Muted Users**. That is useful if the person
@@ -71,11 +70,9 @@ for everything else:
 
 - **Spending buys what the menu says it buys.** It does not buy your time, your information,
   or your consent.
-
 - **Off-platform payment for platform activity is prohibited.** Stripchat's guidelines list
   asking for, suggesting or accepting other payment methods as dishonest behaviour — and note
   the violation is complete the moment the details are shared, whether or not money moves.
-
 - **A refund exists.** If someone paid for something you cannot or will not deliver, you can
   refund tokens to the viewer within 20 minutes from the Earnings page. That button defuses
   most entitlement conversations.

@@ -38,7 +38,6 @@ flat because auto-contrast has flattened it.
 
 - **In OBS**, using the colour correction filter on the camera source. This is the cheapest
   option, because it applies before encoding.
-
 - **In the camera's own utility**, if it exposes brightness, contrast and saturation.
 - **In post**, for stills and clips, which is a different workflow.
 
@@ -71,7 +70,6 @@ What costs money is a colour-calibrated monitor, and you do not need one to fix 
 - **Orange and teal.** The default "cinematic" preset. It makes skin orange and it is everywhere.
 - **Crushed blacks.** Shadows turned to pure black look punchy in a screenshot and lose detail in
   motion.
-
 - **Blown highlights.** Once white is clipped, it cannot be recovered.
 - **Heavy sharpening.** Adds a halo, then compression adds another.
 - **Beauty filters.** They resample skin, which is grading doing something it should not.
@@ -81,7 +79,6 @@ What costs money is a colour-calibrated monitor, and you do not need one to fix 
 1. **Look at your hand.** Skin tone is the reference you know best.
 2. **Look at something white.** A wall, a sheet, a page. It should be white, not cream and not
    blue.
-
 3. **Look at the shadow under your chin.** If it is pure black, lift it slightly.
 
 Three references, thirty seconds, and the grade is probably right.

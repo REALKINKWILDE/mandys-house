@@ -45,7 +45,6 @@ Stripchat's earnings page gives you what you need:
 
 - **Paying Users** — each person, broken down by source, with the date of their last tip and
   their total.
-
 - **Tokens History** — every transaction.
 - Period filters for the current month, any of the previous four, or lifetime.
 

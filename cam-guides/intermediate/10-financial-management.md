@@ -1,3 +1,11 @@
+---
+description: "Cam income is uneven. Set up simple cash flow, tax and reinvestment habits so you always know what you earn and what you can spend."
+related:
+  - money-payouts-burnout
+  - legal-tax-compliance
+  - advanced-pricing
+date: 2026-12-10
+---
 # I10. Financial Management & Reinvestment
 
 *Level 2 · Turn irregular income into a business you can read.*
@@ -30,10 +38,13 @@ Revenue is what people ask about. Profit is what you live on.
 
 - **Tax reserve.** Move a percentage of every payout aside as it arrives. Your rate depends
   on where you live; ask a local accountant rather than adopting a number from a forum.
+
 - **Emergency buffer.** Aim for several months of essential costs. Freelance income has
   gaps, and gaps are not emergencies if you've planned for them.
+
 - **Budget on a conservative average**, not your best week. A bad month should be boring,
   not catastrophic.
+
 - **List fixed and variable costs separately.** Fixed costs are what you must earn before
   you earn anything for yourself.
 
@@ -42,6 +53,7 @@ Revenue is what people ask about. Profit is what you live on.
 - One spreadsheet: date, gross, fees, expenses, net.
 - **Keep receipts** for anything you intend to deduct — equipment, software, props, a
   documented home-office share.
+
 - Categorise spending consistently, so next year's you can read it.
 - Reconcile monthly against payout statements.
 
@@ -51,7 +63,10 @@ Keep records good enough that an accountant can work with them.
 
 ## Reinvestment order
 
-Put profit back into whatever raises revenue per hour or removes a bottleneck:
+Put profit back into whatever raises revenue per hour or removes a bottleneck, in this
+order:
+
+{:.steps}
 
 1. **Audio** — the best return per pound, by a distance.
 2. **Lighting** — cheap, immediate visual gain.
@@ -66,6 +81,7 @@ Don't buy gear to feel productive. Buy the thing that's currently costing you mo
 
 - Track your **effective hourly rate**: net profit ÷ all hours worked, including prep,
   editing, and promotion.
+
 - If a task reliably pays less than that rate, automate it, batch it, or stop doing it.
 - Remember that setup, admin, and content creation are work, even when the camera is off.
 

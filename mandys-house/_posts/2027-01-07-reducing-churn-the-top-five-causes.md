@@ -51,7 +51,6 @@ The fix is not promotion. It is presence and notification:
 - **Put the schedule in a profile panel** so it is findable, not just said once.
 - **Rely on followers' notifications.** Stripchat states your profile appears on a follower's
   index page when you go online, and followers can enable "Notify when online".
-
 - **Use the Feed**, which reaches users who have you in their Favorites.
 
 Invisibility is the most fixable cause and the most common.
@@ -99,7 +98,6 @@ You cannot fix this one, and trying to is where models get hurt. You can only:
 
 - **Leave the door visibly open.** A recent Feed post and a current schedule panel say "still
   here".
-
 - **Not take it personally.** The overwhelming majority of departures are circumstantial.
 - **Not chase.** A message asking why someone stopped is rarely welcome.
 

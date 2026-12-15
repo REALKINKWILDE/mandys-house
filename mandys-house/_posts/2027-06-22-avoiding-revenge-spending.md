@@ -38,11 +38,9 @@ You will not out-discipline a scarcity response. Build structure instead.
 
 - **Pay yourself a fixed wage.** Decide a modest amount, transfer it to your spending account, and leave
   the rest alone. Adjust the wage quarterly, not weekly.
-
 - **Separate accounts.** Money you must not touch should not be one tap away.
 - **Hold tax immediately.** Move a set percentage the day the payout arrives. Confirm your local rules
   with official guidance or a qualified adviser; this article is general information, not tax advice.
-
 - **Apply a waiting rule.** Anything non-essential waits 48 hours. Most impulses do not survive it.
 - **Budget on the average, not the peak.** Use your earnings statistics to find a realistic monthly
   baseline, then live on that.

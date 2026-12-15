@@ -77,7 +77,6 @@ other sitting unnoticed for months.
 - **Do not discount.** A plateau is not a demand emergency.
 - **Do not compare with a public number.** Their plateau may be higher; their costs and history are
   invisible.
-
 - **Do not conclude you are failing.** A plateau at a level you would have been delighted by a year ago is
   a success with a bad marketing team.
 

@@ -1,3 +1,11 @@
+---
+description: "What to do in the first 48 hours after a leak, a doxxing attempt or harassment: who to tell, what to remove, and how to keep records."
+related:
+  - signup-verification-security
+  - legal-privacy-safety
+  - chat-moderation
+date: 2026-12-10
+---
 # 2. Doxxing, harassment and leaks: the first 48 hours
 
 *Pathway: Online · What to do in the hours after the thing you hoped wouldn't happen.*
@@ -16,16 +24,18 @@ This guide is organised by time, because the order matters more than the intensi
 
 ## The first hour: stop, capture, don't engage
 
-- **Don't reply.** Not to the harasser, not to the extortionist, not to the account that
-  "just wants to warn you". Replying gives them the reaction they wanted and confirms the
-  account is live.
-- **Capture everything before you report it.** Screenshot with the URL bar, the timestamp and
-  the username visible. Save the page address, not just the picture.
-- **Don't delete your own posts yet.** If someone is building a story out of your content,
-  deleting it can look like a confession and destroys your own record. Hide or archive first,
-  delete later.
-- **Write down the timeline.** What you saw, when you saw it, where. A plain text file with
-  dates beats memory at 3am.
+{:.steps}
+
+1. **Don't reply.** Not to the harasser, not to the extortionist, not to the account that
+   "just wants to warn you". Replying gives them the reaction they wanted and confirms the
+   account is live.
+2. **Capture everything before you report it.** Screenshot with the URL bar, the timestamp
+   and the username visible. Save the page address, not just the picture.
+3. **Don't delete your own posts yet.** If someone is building a story out of your content,
+   deleting it can look like a confession and destroys your own record. Hide or archive
+   first, delete later.
+4. **Write down the timeline.** What you saw, when you saw it, where. A plain text file with
+   dates beats memory at 3am.
 
 ## The next few hours: contain
 
@@ -33,10 +43,12 @@ Think of this as closing doors, cheapest first.
 
 - **Passwords and 2FA** on email, Stripchat and every social account — see
   [the accounts guide]({{ site.baseurl }}/guides/staying-safe/online/accounts-devices-trail/).
+
 - **Check the email attached to your accounts** hasn't been changed.
 - **Lock the personal accounts** the person is trying to connect: set everything to private,
   remove location tags, untag photos, hide your friends list. Don't delete the account
   outright — you lose the ability to monitor it.
+
 - **Pause scheduled posts.** A queued "going live at 8!" is a gift to someone watching you.
 - **Tell one person you trust.** Not the internet, one person. Isolation makes bad decisions
   feel reasonable.
@@ -52,6 +64,7 @@ Two details from that article are worth knowing before you start clicking:
 
 - **Reporting a model who is in your Favorites removes them from it.** Do the reporting from
   the profile, not your saved list, unless you're happy to lose it.
+
 - **Over-reporting carries a penalty.** The article says excessive reports in a short period
   can lead to penalties, and limits model reports to 10 per day. Report what matters, with
   detail, rather than everything at once.
@@ -72,6 +85,7 @@ carefully:
 
 - The service is **provided by a third party**, and Stripchat says it does not control the
   requests.
+
 - Removal **can take months**.
 - For search results specifically, they point to Google's copyright removal form.
 
@@ -81,8 +95,10 @@ Other levers people forget:
 
 - **The host's own abuse form.** Most platforms have one; a DMCA notice to the host is often
   faster than a search delisting.
+
 - **Direct contact with the site** where the content is posted, if there's a real company
   behind it.
+
 - **Your own record.** Keep a folder: URLs, dates, what you filed, what came back. If it
   escalates, that folder is your case.
 
@@ -97,11 +113,14 @@ it to your family or employer.
 
 - **Don't pay.** Payment confirms you'll pay and invites a second demand. It does not buy
   deletion.
+
 - **Don't send more content** to "prove" anything.
 - **Don't negotiate a timeline.** "I need time to think" is fine; a deadline you set is not a
   commitment.
+
 - **Keep every message.** Then report the account on the platform it's happening on, and to
   Stripchat if it involves Stripchat users or content.
+
 - **In many jurisdictions this is a criminal offence.** Consider reporting to the police,
   especially if the person appears to be local or has your real details.
 
@@ -117,8 +136,10 @@ joke is funny.
 
 - **Use the tools you have.** Stripchat's documentation covers banning and muting users; use
   them early and without guilt. You don't owe anyone a warning.
+
 - **Don't argue in public chat.** Every reply is content for them. Silence plus a ban is more
   effective and much better for your mood.
+
 - **Turn off what you can.** Restrict who can DM you, who can see your posts, who can comment.
 - **Take the break.** A week off is cheaper than a month of dread.
 
@@ -129,10 +150,13 @@ today.
 
 - **Eat, sleep, then decide.** Decisions made in the first 48 hours are usually the ones
   people regret.
+
 - **Tell your audience something small and true** if you need space: "Taking a few days,
   back soon." You don't owe a public explanation of a private thing.
+
 - **Talk to someone who does this work.** Another model, a friend, a therapist who isn't
   shocked by the industry. The isolation is the part that makes it feel unsurvivable.
+
 - **Check your finances and your records** if money was involved. Screenshot payout history.
 - **Write down what you'd do differently** — not as self-blame, but as the start of a system.
   That's what the advanced guide in this pathway is for.

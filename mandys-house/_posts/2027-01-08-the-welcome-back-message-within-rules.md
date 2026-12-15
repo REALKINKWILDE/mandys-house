@@ -75,7 +75,6 @@ Specificity is the difference between "you are on a list" and "you are remembere
 
 - **Four to six weeks** after their last visit. Earlier feels like chasing; later feels
   random.
-
 - **Once.** If there is no response, that is the answer.
 - **Never during a promotional push**, or the message reads as marketing.
 

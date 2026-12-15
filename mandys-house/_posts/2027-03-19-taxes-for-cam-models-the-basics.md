@@ -91,10 +91,8 @@ are slightly unusual and you do not want to educate them at your own expense.
 
 - **Do not assume it is too small to matter.** Thresholds exist, and they are lower than people
   think.
-
 - **Do not use a tax adviser who suggests not declaring income.** That is not advice; it is a
   liability transfer.
-
 - **Do not leave it until the deadline.** The deadline is when everyone else asks the same question.
 - **Do not take advice from a forum.** Including this article.
 

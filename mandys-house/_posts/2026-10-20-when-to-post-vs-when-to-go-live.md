@@ -76,7 +76,6 @@ Aim for a rhythm where your account never looks abandoned, even during a week of
 2. Also log viewers at the ten-minute mark, and how many tipped.
 3. Compare **average hourly income** by slot, using Stripchat's own last-30-hours figure as
    a cross-check.
-
 4. Do not draw conclusions from fewer than three sessions per slot.
 5. Then shift one stream by an hour and compare again.
 

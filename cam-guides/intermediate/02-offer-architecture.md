@@ -1,3 +1,12 @@
+---
+description: "Build an offer ladder: tips, private shows, albums and Fan Club tiers that fit together, each at a higher price with a clear reason to exist."
+related:
+  - tokens-pricing-tip-menu
+  - advanced-pricing
+  - converting-viewers
+  - fanclub-recurring-revenue
+date: 2026-12-10
+---
 # I2. Offer Architecture & the Upsell Ladder
 
 *Level 2 · Design how money flows, instead of hoping for tips.*
@@ -24,6 +33,14 @@ Every viewer is somewhere on this ladder, moving up or leaving:
 
 Nobody climbs all of it, and you shouldn't expect them to. The job is to make each step
 **obvious, affordable, and worth taking** for the people already inclined.
+
+Priced in tokens, the same ladder looks like this: a tip at 10–25 tokens, a menu request at
+30–100, a private at several hundred, an album or custom set at 300–500, and a Fan Club tier
+that costs less than one private per month. The gaps matter more than the numbers — each rung
+should be a clear step, not a rounding error.
+
+Three complete menu examples, priced rung by rung, are in
+[tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}).
 
 ## Designing each rung
 
@@ -60,6 +77,7 @@ Upselling, done properly, is **recommending the next step to someone already eng
 
 - **Read intent.** Someone tipping the same small item three times is telling you they
   want more of it. Offer the bundle or the private.
+
 - **Sequence it.** Greet → connect → deliver the free value → suggest one next step.
 - **One ask at a time.** Three competing asks produce paralysis.
 - **Time it.** After a good moment, not in a silence.

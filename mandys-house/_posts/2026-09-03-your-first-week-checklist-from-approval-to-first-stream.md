@@ -20,7 +20,6 @@ tech, then go live briefly.
 - Complete your payment settings, and keep the details private.
 - Review country/region blocking — remembering it reduces exposure but doesn't guarantee
   anonymity.
-
 - Find your platform's content takedown process before you need it.
 
 ## Day 2 — Build the profile

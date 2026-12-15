@@ -32,11 +32,9 @@ late one.
 
 - **You are asked to sign something** you do not fully understand — a studio agreement, an exclusive
   content deal, a distribution contract.
-
 - **Someone threatens legal action.**
 - **You are producing content with other people at any scale** and want your consent records to hold
   up.
-
 - **You have been defamed** or are being harassed in a way that has caused real harm.
 - **You are considering a company or a studio structure.**
 - **You have received a takedown notice**, or someone claims you infringed their rights.
@@ -70,10 +68,8 @@ No article substitutes for a clinician, and this one is not trying to.
 
 - **Ask for a recommendation** from a peer, if you have one. The adult industry has a small network
   of accountants and lawyers who understand it, and they are worth finding.
-
 - **Ask directly whether they have worked with adult industry clients.** You do not want to pay to
   educate someone.
-
 - **Check credentials** with the relevant professional body in your country.
 - **Ask about cost** before the first meeting, and whether there is a fixed fee.
 
@@ -105,7 +101,6 @@ year you need three.
 - **Do not take legal advice from a forum**, including this site.
 - **Do not use an adviser who suggests not declaring income.** That is a liability transfer, not
   advice.
-
 - **Do not sign to end the conversation.** "I'll take it away and read it" is always available.
 - **Do not delay health advice** because the rest of the list is also urgent.
 

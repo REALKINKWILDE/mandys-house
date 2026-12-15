@@ -1,3 +1,10 @@
+---
+related:
+  - accounts-devices-trail
+  - legal-privacy-safety
+  - chat-moderation
+date: 2026-12-10
+---
 # 3. OpSec as a system
 
 *Pathway: Online · Turning good habits into something that survives a bad day.*
@@ -35,8 +42,10 @@ account is far better protected than one with an expensive second phone and a si
 
 - Stage name chosen so it doesn't collide with your real name or an old username you've used
   elsewhere. Check it in a search engine before you commit.
+
 - Stage email, stage handle, stage bio — the same facts everywhere, so a stranger can't stitch
   two personas together.
+
 - **Never** mix in a personal photo, a real first name in a caption, or a landmark that dates
   and places you.
 
@@ -46,14 +55,17 @@ account is far better protected than one with an expensive second phone and a si
 - Disk encryption on. Screen lock on. Backups encrypted.
 - Separate photo library for work content — so a phone handed to a friend doesn't show the
   wrong camera roll.
+
 - No "remember me" on shared hardware.
 
 ### Network
 
 - Home connection is fine; the risk isn't the connection, it's what you say about it. Post
   location only after you've left.
+
 - A VPN changes your apparent location, but it isn't anonymity. It can't help if you name your
   city in chat, and a determined person has other signals.
+
 - Phone plans, delivery apps and ride receipts all carry an address. Treat them as part of the
   identity compartment.
 
@@ -61,9 +73,11 @@ account is far better protected than one with an expensive second phone and a si
 
 - A separate account for platform income, even a basic one, makes tax and disputes much
   simpler.
+
 - Keep payout records; Stripchat publishes a payout report download. The
   [earnings guide]({{ site.baseurl }}/guides/starter/money-payouts-burnout/) covers the
   practical side.
+
 - Never let a third party hold the only login to the account that receives your money.
 
 ## Data minimisation: the less you keep, the less can leak
@@ -72,10 +86,13 @@ Every extra copy of a thing is another place it can escape from.
 
 - **Don't keep raw footage longer than you need.** Decide a retention window — 30 days, 90
   days — and delete to it on a schedule.
+
 - **Don't store ID documents in a phone gallery.** If you must keep a copy, keep it encrypted
   and separate.
+
 - **Prune old accounts.** The forum you joined at 19 with your real name is part of your
   surface area.
+
 - **Check what your platform profile reveals.** Galleries, old posts, follower lists.
 - **Delete, then verify.** "Deleted" from one place often means "still on a backup".
 
@@ -87,8 +104,10 @@ of them is an access decision, and most models never consciously make it.
 - **Never share your password.** Not with a studio, not with a VA, not with a partner. Where
   the platform offers role-based or delegated access, use that instead; where it doesn't, keep
   the account yours and let people work through you.
+
 - **Give the narrowest access that does the job.** A moderator needs chat tools, not your
   payout settings.
+
 - **Revoke when it ends.** A friendly split still needs the logins changed.
 - **Confidentiality agreements are useful, not magic.** They create consequences after a
   breach; they don't prevent one. Don't hand over anything you'd be devastated to see
@@ -106,9 +125,11 @@ Before you sign anything:
 
 - **Keep your own email** on the account if the platform allows it, and your own records of
   documents.
+
 - **Know who the Account Holder is.** Stripchat's documentation says the Account Holder is the
   lead model present in every broadcast and, on independent accounts, the person who receives
   payments. On a group account there can only be one, and it can't simply be swapped later.
+
 - **Ask what happens on exit** — in writing, before you need it.
 - **Take independent advice** if the contract is long or the money is large. This is general
   information, not legal advice.
@@ -131,8 +152,10 @@ Write this before you need it. One page, somewhere offline.
 - **Who to tell first** (one name, one number).
 - **What to change, in order**: email password, platform password, payout details check,
   sessions revoked.
+
 - **Where the evidence goes**: a folder, and a note of what "normal" looks like in payout
   settings.
+
 - **Which reports to file**: platform report, DMCA request, host abuse form, search removal.
 - **Who handles what** if someone helps you — and who has authority to post anything publicly.
 - **A stop rule**: nothing permanent decided in the first 48 hours.

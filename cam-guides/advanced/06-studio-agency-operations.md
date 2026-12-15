@@ -1,3 +1,12 @@
+---
+related:
+  - legal-tax-compliance
+  - brand-content-scale
+  - collaborations-cross-promo
+  - financial-management
+  - business-model-strategy
+date: 2026-12-10
+---
 # A6. Studio & Agency Operations
 
 *Level 3 · Add people and process without losing quality or control.*
@@ -12,8 +21,10 @@ This is general guidance. Take independent advice before signing anything signif
 
 - **Solo plus freelancers.** You keep your own account and hire per task: an editor, an
   assistant, a moderator. Maximum control, maximum admin.
+
 - **Studio.** You work under a studio arrangement with shared resources and, usually, a
   contract. The platform's studio rules and terms apply.
+
 - **Agency representation.** An agency handles promotion or management for a fee. Scrutinise
   the terms; the incentives aren't always aligned with yours.
 
@@ -30,10 +41,12 @@ Five questions to get answered in writing:
 
 1. **Who is the account holder?** Whose name is on the account, and who can change
    settings?
+
 2. **Where do payouts go?** Which recipient is registered, and can it be changed?
 3. **Who owns the content?** What can the studio do with your recordings, and for how long?
 4. **How do you leave?** What's the process to detach or transfer, and what happens to
    your followers and content?
+
 5. **What are the fees** — and are they taken before or after your share?
 
 Keep **personal access to your own email and your own records**, even if the studio
@@ -43,6 +56,8 @@ Don't assume you're an independent contractor, or an employee, or anything else.
 depends on your contract and your jurisdiction. Ask someone qualified.
 
 ## Hiring, in order
+
+{:.steps}
 
 1. **Editor** — clips, thumbnails, repurposing. Biggest leverage first.
 2. **Assistant** — scheduling, admin, first-pass replies.

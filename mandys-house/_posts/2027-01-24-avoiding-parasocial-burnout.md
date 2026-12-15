@@ -59,7 +59,6 @@ therapist substitute; a colleague.
 
 - **For heavy messages:** "That sounds really hard. I'm not the right person to help with it,
   but I'm glad you told me."
-
 - **For demands on your time:** "I'm not around after streams, but I'm back Thursday."
 - **For persistent emotional weight:** "I care, and I also have to look after myself — so I'm
   going to keep this light tonight."

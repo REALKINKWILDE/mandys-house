@@ -1,3 +1,11 @@
+---
+description: "Sound, light, camera and background: the production basics that decide whether people stay. What matters, what to buy, and what to skip."
+related:
+  - equipment-tech-setup
+  - first-broadcast
+  - analytics-experimentation
+date: 2026-12-10
+---
 # I4. Stream Production Deep Dive
 
 *Level 2 · Look and sound professional, and never fail on you.*
@@ -9,6 +17,8 @@ people stay for a good picture and leave for bad sound.
 This guide goes past "buy a mic" into configuring a reliable broadcast.
 
 ## The quality stack, in order of impact
+
+{:.steps}
 
 1. **Audio** — clean, close, no echo. The fastest way to empty a room.
 2. **Lighting** — flattering and consistent.
@@ -23,10 +33,12 @@ Spend in that order. Upgrading the camera while the audio is bad is the classic 
 - Use a **USB mic or a wired headset**, not the laptop's built-in mic.
 - Set **gain** so normal speech peaks safely below clipping; test by recording thirty
   seconds and listening back on headphones.
+
 - Position the mic **close and slightly off-axis** to reduce plosives.
 - Use **headphones** to kill echo and stop the room's audio feeding back in.
 - If your software offers noise suppression or a gate, use it gently — over-gating clips
   the first syllable of every sentence.
+
 - Keep the **mic on and unmuted** for the whole broadcast; silence reads as an empty room.
 
 ## Lighting
@@ -37,6 +49,8 @@ Spend in that order. Upgrading the camera while the audio is bad is the classic 
 - **Match colour temperature** across lights. Warm and cool together look cheap.
 - Avoid a window behind you; you become a silhouette.
 - Check the result on the camera preview, not with your eyes.
+
+{% include figures/studio-light.html caption="Side view of a basic setup. The key light sits between you and the camera, slightly above eye level; a window behind you turns you into a silhouette." %}
 
 ## Camera
 
@@ -55,8 +69,10 @@ scenes and better control.
 
 - **Match canvas and output resolution** to what you broadcast. Mismatches produce
   stretched or soft video.
+
 - **Set a bitrate your upload can sustain.** A stable lower bitrate beats a high one that
   drops.
+
 - **Test CPU and GPU load** with the encoder running before you go live, not during.
 - Build a few scenes: **starting soon**, **main show**, **private**, **back in a moment**.
 - Add sources cleanly: camera, mic, alerts, one subtle overlay.
@@ -67,6 +83,7 @@ scenes and better control.
 - Close heavy applications — other browsers, downloads, cloud sync, backups.
 - Keep **headroom**: if the machine is at 95% before you start, it will fail at the worst
   moment.
+
 - Have a **fallback** — mobile streaming, a second device — and know how to switch to it.
 - Run a **sixty-second test** before every stream: video, audio, alerts, and a check that
   the menu prices are right.

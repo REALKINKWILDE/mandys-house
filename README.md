@@ -48,12 +48,102 @@ npm run content     # cam-guides/ + cam-news/  ->  _guides/, _posts/, _data/
 
 So the edit loop for a guide or article is:
 
-1. Edit the source file in `cam-guides/` or `cam-news/`.
-2. Run `npm run content`.
-3. Commit both the source change and the regenerated files under `mandys-house/`.
+1. Edit the source file in `cam-guides/` or `cam-news/`. Those directories are the
+   master copy. Guide sources may carry optional front matter (`title`, `description`,
+   `related`, `date`); everything else is derived from the Markdown.
+2. Run `npm run content`. It builds into a temporary directory and compares the result
+   with the tracked files. If nothing changed it exits cleanly; if the output drifted it
+   lists the changed files and refuses to overwrite them.
+3. Review the drift, then run `npm run content:write` to accept it. This replaces
+   `_guides/`, `_posts/`, `_data/categories.yml`, `_data/manifest.json` and the generated
+   category pages.
+4. Commit the source change and the regenerated files under `mandys-house/`.
+
+`npm run content:check` is the read-only form used by CI; it fails the build if the
+tracked generated files do not match the sources.
 
 `_guides/` and `_posts/` inside the site are generated — don't hand-edit them, they'll be
 overwritten.
+
+## Content workflow: draft to live
+
+Both `cam-guides/` and `cam-news/` follow the same rule: the source folder is the master
+copy and the files under `mandys-house/` are generated. Journal articles add two editorial
+fields — `status` and a publish date — which control the move from draft to live.
+
+### Journal articles (`cam-news/articles/`)
+
+Each article is a file named `day-NNN-<slug>.md`. Its front matter looks like this:
+
+```yaml
+---
+day: 12
+date: "2026-12-15"
+updated: "2026-12-15"
+category: "Tips & Tricks"
+title: "A beginner's guide to private shows"
+description: "…"
+status: "planned" # planned while drafting, published when finished
+---
+```
+
+1. **Plan.** The topic and day already exist in `cam-news/tracker.json` and
+   `cam-news/EDITORIAL-CALENDAR.md`. `python3 cam-news/generate_calendar.py` creates a
+   placeholder file with `status: "planned"` for any missing day; it never overwrites an
+   existing article.
+2. **Draft.** Write the article in place, following `cam-news/STYLE-GUIDE.md`. Leave
+   `status: "planned"` until the article is complete, and update `updated` whenever the
+   text changes.
+3. **Mark it published.** When the article is finished, change `status` to `"published"`
+   and sync the tracker and calendar:
+
+   ```bash
+   cd cam-news
+   python3 sync_status.py        # front matter -> tracker.json + EDITORIAL-CALENDAR.md
+   ```
+
+   `status` is editorial bookkeeping: it is what the tracker and calendar display. It does
+   **not** gate the Jekyll build — the date is the publish trigger.
+4. **Regenerate the site copy.** From `mandys-house/`:
+
+   ```bash
+   npm run content        # builds in a temp dir, lists drift, refuses to overwrite
+   npm run content:write  # accepts the regenerated _posts/, _guides/ and category pages
+   ```
+
+5. **Commit and push.** Commit the source change together with the regenerated files under
+   `mandys-house/`. CI runs `npm run content:check` and fails if the two sides have drifted.
+
+#### When does an article actually go live?
+
+The site date is derived from the source date: `migrate.py` subtracts `SHIFT` (currently
+93 days) from both `date` and `updated`, so `date: "2026-12-04"` is published on the site
+as `2026-09-02`. Jekyll builds with `future: false`, so:
+
+- **Date already passed (after the shift):** the generated post is included in the next
+  build, so it goes live on the next push to `main` or manual workflow run.
+- **Date in the future:** the post is prepared but hidden. The daily scheduled workflow
+  rebuilds the site at 06:17 UTC; on the day the post's generated date arrives it is built
+  and deployed automatically, with no commit needed.
+
+The Telegram workflow runs at 10:07 and 19:07 UTC. The morning slot sits about
+three hours after the 06:17 rebuild schedule so it still runs after GitHub has queued the
+Pages build (recent rebuilds finished 07:50–08:45 UTC). The evening slot is a retry for a
+failed morning post and catches anything that went live later. Both runs read the Atom
+feed, post newly live articles to the channel and are idempotent; there is also a manual
+`workflow_dispatch` with `dry_run` and `force_latest` inputs.
+
+Because publishing is date-driven, keep a draft's date in the future until it is ready. A
+`planned` file whose generated date has already arrived would still be built and deployed
+with its placeholder content.
+
+### Guides (`cam-guides/`)
+
+Guides have no publish schedule and no status field. Edit the Markdown in
+`cam-guides/<level>/NN-slug.md` (or `cam-guides/safety/<pathway>/NN-slug.md`). Optional
+front matter can set `title`, `description`, `related` and `date`; everything else is
+taken from the heading and body. Then run `npm run content` and `npm run content:write` in
+`mandys-house/`, and commit the source and regenerated files together.
 
 ## Running the site locally
 

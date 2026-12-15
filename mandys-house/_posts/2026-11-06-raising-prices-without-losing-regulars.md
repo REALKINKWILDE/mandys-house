@@ -18,7 +18,6 @@ your best customers into former customers.
 - **You got better.** Audio, lighting, structure, confidence. The offer changed.
 - **Your costs changed.** Equipment, software, rent, the hours you are not doing something
   else.
-
 - **Your floor moved.** A rate you were fine with at twenty streams is not the same rate at
   two hundred.
 
@@ -40,7 +39,6 @@ Order of operations:
 1. **Decide privately.** Write the new number and the date.
 2. **Tell regulars before anyone else.** Not a broadcast; a direct, specific message to the
    people who book regularly.
-
 3. **Announce publicly** a week before it takes effect.
 4. **Update the profile and menu** on the day, not before.
 5. **Hold the number** for at least a month.
@@ -84,7 +82,6 @@ Not the number. These:
 - **Being treated as a wallet.** A rise announced with a hard sell reads as extraction.
 - **A visible drop in quality.** If the price goes up and the session gets shorter, the
   message is that the rise was a tax.
-
 - **Public negotiation.** Never argue about your prices in the room.
 
 ## What keeps them
@@ -93,7 +90,6 @@ Not the number. These:
 - **The same reliability.** The schedule is the product.
 - **A visible reason.** "Better lighting, new camera" is a reason. "Costs went up" is a
   reason too, if said once, plainly.
-
 - **A cheaper option that is still good.** Keep one genuinely low-priced thing so nobody
   has to leave to spend less.
 

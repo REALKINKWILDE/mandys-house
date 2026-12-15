@@ -4,7 +4,7 @@ level: advanced
 order: 7
 subtitle: "Protect the business as it grows."
 description: "As income and complexity grow, informal arrangements turn into liabilities. This guide maps the areas to get right and when to pay for professional help."
-reading_time: 3
+reading_time: 4
 related:
   - money-payouts-burnout
   - financial-management

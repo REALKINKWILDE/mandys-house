@@ -27,13 +27,10 @@ From the Help Centre:
 
 - **Payout day, method, eligibility, minimum, fees and delivery time vary** by provider and country.
   The current payment-methods article and your **Payment Settings** are the authority.
-
 - **Payout timing** varies by provider and can take business days; payouts are not universally
   instant.
-
 - On **independent accounts, payments go to the Account Holder**, who is set automatically and cannot
   be changed. If someone else is to receive payments, the route is a studio account.
-
 - **Non-token payment for platform activity is prohibited**, in both directions.
 
 Two of those are worth repeating because people get them wrong: there is no single universal payout

@@ -18,7 +18,6 @@ From Stripchat's own documentation:
 
 - **Models are paid $0.05 per token.** The article says this explicitly, and repeats it: whichever way
   you count, your earnings stay the same.
-
 - **Users buy tokens in packages**, at set prices, with larger packages costing less per token.
 - **The average paid out is above 55%** of user spending, moving toward 60% with free tokens counted.
 - **Stripchat covers payment processing, payout costs, VAT and taxes, and almost all chargebacks**,
@@ -32,7 +31,6 @@ been consistent in the way it is described.
 - **Package prices**, by country and platform changes.
 - **Payout methods, minimums, fees and timing**, which the Help Centre says vary substantially by
   provider and country.
-
 - **Promotions**, including free token giveaways and contest prizes.
 - **Feature-level token mechanics** — how goals, tips, albums and Fan Club are priced.
 
@@ -69,7 +67,6 @@ If you want to think about the future honestly:
 
 - **Value could change.** Nothing is guaranteed. If it did, every calculation you have changes — which
   is why you should know your own numbers rather than relying on remembered figures.
-
 - **Methods could change.** Build so that no single provider is load-bearing.
 - **Rules could tighten.** Stay inside the uncontroversial centre.
 - **Competition could shift.** Own a channel, so a platform change is an inconvenience rather than an

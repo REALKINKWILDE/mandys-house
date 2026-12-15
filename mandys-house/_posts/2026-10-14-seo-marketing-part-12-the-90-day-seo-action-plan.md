@@ -25,13 +25,10 @@ Weekly actions:
 - **Week 1.** Complete every profile panel. Set Interests. Upload a cover image and an
   avatar that meet the image guidelines. Add a background — Stripchat states it positively
   affects StripScore.
-
 - **Week 2.** Write the bio using the four-second test. Publish your stream schedule.
   Upload a public album with six to ten images.
-
 - **Week 3.** Build the seven-tag set. Write a Topic template you can adapt in ninety
   seconds. Set a Tip Menu you would be happy to fulfil.
-
 - **Week 4.** Review with the earnings page. Note StripScore, followers, and average hourly
   income — as a baseline, not a judgement.
 
@@ -45,13 +42,10 @@ Weekly actions:
 
 - **Week 5.** Choose two social platforms and read their current adult-content policies.
   Claim the same handle everywhere.
-
 - **Week 6.** Build the link-in-bio page: one primary button, a status line, at most three
   secondary links, UTM parameters on each channel.
-
 - **Week 7.** Run the first repurposing shoot. Six to eight assets. Ten outputs mapped
   before editing.
-
 - **Week 8.** Set the weekly batch session. Publish the cadence you can hold on your worst
   week. Prepare three evergreen buffer posts.
 
@@ -63,13 +57,10 @@ Weekly actions:
 
 - **Week 9.** First proper measurement pass. Five numbers, eight weeks of history where you
   have it. Identify one over-performing channel and one under-performing one.
-
 - **Week 10.** Run one controlled test: a new tag set, a new Topic pattern, or a new post
   time. Change one variable only.
-
 - **Week 11.** Collaboration outreach. Two specific proposals, each naming the idea and
   what the other model gets.
-
 - **Week 12.** Reduce. Delete the channel that produced nothing, the panel nobody read, the
   post format you dread. Keep what survived.
 

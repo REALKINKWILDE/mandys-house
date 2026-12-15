@@ -4,7 +4,7 @@ level: intermediate
 order: 3
 subtitle: "Price for profit, then let the data adjust it."
 description: "Stripchat's StripScore article puts revenue in the 50–80% band of its own scoring description, so pricing is the most consequential decision you make repeatedly."
-reading_time: 3
+reading_time: 4
 related:
   - tokens-pricing-tip-menu
   - offer-architecture

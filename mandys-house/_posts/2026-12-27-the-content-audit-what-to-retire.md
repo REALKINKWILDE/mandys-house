@@ -69,10 +69,8 @@ explanation.
 - **Unpublishing** hides content while keeping it. Good for seasonal material.
 - **Deleting** removes it. Check whether the platform asks you to confirm, and take a moment —
   it is usually irreversible.
-
 - **Repricing** is a republish in practice: changing an album's price is a decision about
   what the set is worth now.
-
 - **Reference checking.** If a panel links to an album you deleted, the link breaks. Audit
   links after any deletion.
 

@@ -1,3 +1,11 @@
+---
+title: "Retention: Turning First-Timers into Regulars"
+related:
+  - fanclub-recurring-revenue
+  - retention-engineering
+  - lifecycle-conversion
+date: 2026-12-10
+---
 # 11. Retention & Community: Turning First-Timers into Regulars
 
 *Phase: THEN · Keeping people is cheaper than finding them.*
@@ -57,8 +65,10 @@ Retention work can quietly turn into never being off.
 - **End sessions warmly and firmly.** You don't owe anyone unlimited free time afterwards.
 - **Take your days off** — there's no ranking penalty, and burnout destroys retention far
   more thoroughly than a missed Tuesday.
+
 - **Say no when you need to.** It's cheaper than resenting the room and vanishing for a
   month.
+
 - **Keep something outside the work.** Friends, sleep, interests that aren't content.
 
 ## Metrics worth watching

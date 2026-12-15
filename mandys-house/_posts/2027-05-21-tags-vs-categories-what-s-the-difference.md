@@ -49,7 +49,6 @@ Useful for two reasons:
 
 - **Grey users** have not yet purchased tokens, which is why "hide Grey users' messages" and "restrict
   chat to token-buyers" exist.
-
 - **Ultimate members** are identifiable by an orange badge, and are the only users who can become
   **Knights**.
 

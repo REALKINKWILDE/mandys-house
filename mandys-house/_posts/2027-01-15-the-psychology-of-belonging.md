@@ -39,7 +39,6 @@ Belonging is the mechanism behind retention. A viewer who feels part of a room:
 - Defends the room in chat.
 - Converts at a higher rate, because the transaction is between people rather than a customer
   and a service.
-
 - Stays through a quiet month, because leaving would mean leaving a group.
 
 That last one is the whole business case.
@@ -64,7 +63,6 @@ Give people something to do that is not spending:
 - **Run a running bit** that anyone can join.
 - **Let someone choose** the next song, round, or topic — through the menu if it is a paid
   thing, or freely if it is not.
-
 - **Quote a viewer's joke back** later. Nothing creates belonging faster than being remembered
   by your own words.
 

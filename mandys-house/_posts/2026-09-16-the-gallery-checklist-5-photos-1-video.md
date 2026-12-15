@@ -27,7 +27,6 @@ The baseline is simple: a handful of good public photos and at least one video.
 - **At least one public video** — a short clip is fine.
 - A **mix**: a clear face shot, a fuller shot, a candid, something themed, and something
   that shows personality.
-
 - **Consistency** with your room and your socials, so the same person turns up everywhere.
 
 ## Quality over quantity

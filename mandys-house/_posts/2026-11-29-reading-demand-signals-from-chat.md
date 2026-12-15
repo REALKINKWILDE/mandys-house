@@ -60,7 +60,6 @@ Guard against:
 - **The loudest voice.** One person asking repeatedly is not a market.
 - **The richest voice.** "I'd pay a lot for that" is not a sale. Watch what is bought, not
   what is promised.
-
 - **The flattering voice.** Compliments are lovely and they are not data.
 - **One bad night.** A quiet stream is not a verdict on your menu.
 
@@ -73,7 +72,6 @@ Say three people ask for the same thing in a fortnight.
 
 1. **Price it like the thing it most resembles.** If it takes ten minutes, it belongs in the
    band of other ten-minute items.
-
 2. **Add it as one item**, not a category.
 3. **Give it a month.** Count requests and purchases.
 4. **Keep, reprice or cut**, based on what happened.

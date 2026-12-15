@@ -49,7 +49,6 @@ What it does not buy:
 
 - **4K.** You are sending a compressed stream. Stripchat's browser options top out at 864×480;
   OBS reaches 1080p.
-
 - **High megapixels.** Marketing for stills, irrelevant for video.
 - **"Streaming ready"** — a phrase with no definition.
 - **Bundled ring lights.** Usually the weakest light in the room.

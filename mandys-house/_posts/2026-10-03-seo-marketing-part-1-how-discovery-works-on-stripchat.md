@@ -20,26 +20,20 @@ Stripchat's own Help Centre describes the visible levers:
 - **Index placement.** Your position in the model list is influenced by **StripScore**.
   Stripchat describes revenue as roughly 50–80% of that score, with profile and broadcast
   factors making up the rest.
-
 - **Search.** Viewers can search models, and they can search by **interest** — the tags you
   choose under My Profile → My Information → Interests. Those tags are public and
   searchable.
-
 - **Custom Tags.** Before going live you can add up to **seven** tags of up to 25
   characters each. Stripchat says accurate tags help the right viewers find you. Tags are
   optional and must not contain prohibited words or duplicate existing categories.
-
 - **Your Topic.** The room description that tells viewers what is happening right now.
 - **Profile completeness and background.** Stripchat states that adding a background
   positively affects your StripScore.
-
 - **Public galleries.** Public photo and video albums are listed among the StripScore
   factors.
-
 - **Feed.** New content and posts are surfaced to users who have you in their Favorites.
 - **Followers.** People who follow you see your profile when you go online, and can opt
   into "Notify when online".
-
 - **The New Model window.** A temporary promotion for new accounts — up to 30 days and 80
   streaming hours, ending at whichever comes first.
 

@@ -49,13 +49,10 @@ This is the part people skip, and it has consequences beyond the stream.
 
 - **Commercial music in a stream** is a licensing problem. It can lead to muted or removed
   recordings on other platforms, and it is a risk when you clip highlights.
-
 - **Your recordings** may include the music. If you later publish a clip, you may be publishing
   unlicensed audio.
-
 - **Royalty-free libraries** exist and cost little. Use them if you want music without the
   question.
-
 - **Silence is a valid choice.** Plenty of rooms have no music at all.
 
 If you are unsure, assume that popular music is not safe to reuse in content you publish. The

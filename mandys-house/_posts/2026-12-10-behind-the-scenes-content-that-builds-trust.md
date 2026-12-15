@@ -31,7 +31,6 @@ cable management.
 - **The setup.** Camera, light, desk, the chair with a jacket on it.
 - **The preparation.** Ten minutes before going live: the checklist, the coffee, the
   "where is my other earring".
-
 - **The failure.** The shoot that did not work, the take you deleted.
 - **The process.** Editing a clip, choosing a thumbnail, packing an order.
 - **The end of the night.** Lights off, hair down, honest tiredness.
@@ -43,11 +42,9 @@ This is a safety list, not a style guide. Behind-the-scenes is where privacy lea
 
 - **Anything identifying.** Street signs, post, parcels with addresses, documents, screens
   with your name, a view that identifies your building.
-
 - **Anyone not registered on your account.** Stripchat's Community Guidelines say only
   individuals registered and verified on the account may appear in that account's broadcasts
   and content. A friend in the background is a rule problem, not a nice detail.
-
 - **Photos of other people without consent** — including screenshots of chats.
 - **Metadata.** Strip location data before posting. Most phones embed it silently.
 - **Anything that reveals your schedule of absence** to strangers. "House empty for two

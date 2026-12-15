@@ -34,7 +34,6 @@ Follows are a leading indicator. They often move before income does.
 
 - **What it is:** the first meaningful spend — a first tip, a first private show, a first Fan Club
   subscription.
-
 - **Why it matters:** it tells you whether the room is turning interest into action.
 - **Watch for:** follows rising while conversions stall, which points to a profile or offer problem.
 

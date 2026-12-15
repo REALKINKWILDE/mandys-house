@@ -37,14 +37,11 @@ So: a route exists, it is not instant, and nobody can promise you a result.
 
 - **Do not engage the poster.** Public arguments amplify the post and give the reposter an
   audience.
-
 - **Document before you report.** Full-page screenshots with the URL visible, plus the URL as
   text. Hosting details help later.
-
 - **Submit the URLs** through the DMCA Protection form.
 - **Tell one person.** A friend, a peer, a group. Leaks are isolating and they should not be
   handled alone.
-
 - **Do not repost the leak yourself** to "get ahead of it". It creates a second copy you
   control and cannot delete.
 
@@ -55,7 +52,6 @@ So: a route exists, it is not instant, and nobody can promise you a result.
 - **Search results are separate.** Stripchat's article points to Google's copyright
   infringement form for removing results from search. That is a different request from
   removing the page itself.
-
 - **Some hosts ignore requests.** A takedown route is not a guarantee.
 
 Say all of that to yourself before you start, so the timeline does not become a second
@@ -67,11 +63,9 @@ No measure prevents leaks. These reduce the volume:
 
 - **Watermark with your own handle.** It does not stop theft; it makes the content traceable
   and slightly less useful to reposters.
-
 - **Post teasers, not full sets, in public.** Anything public can be copied in a second.
 - **Keep the best material behind the paid album or Fan Club.** Not because it cannot leak,
   but because fewer people have it.
-
 - **Assume permanence.** If losing control of an image would be unbearable, do not make it.
 - **Separate identity carefully.** A leak of content is different from a leak of your name,
   address or workplace. The second is far more serious — keep them unlinked.
@@ -81,7 +75,6 @@ No measure prevents leaks. These reduce the volume:
 - **Not a verdict on your judgement.** People steal; that is the whole explanation.
 - **Not the end of your income.** Most audiences do not care, and the ones who do were not
   buying.
-
 - **Not your fault.** This is worth saying twice.
 
 ## The practical file

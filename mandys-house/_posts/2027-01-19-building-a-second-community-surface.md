@@ -67,7 +67,6 @@ Rules that keep it sustainable:
 - **State opening hours** for the chat. "I read this on Sundays" is a boundary, not rudeness.
 - **Appoint moderators**, chosen for calm rather than enthusiasm, and give them a written
   protocol.
-
 - **Have a single pinned rules message**, short and behavioural.
 - **Close channels you do not use.** An empty channel looks abandoned.
 - **Never promise 24/7 availability.** You will break it in a week.
@@ -76,11 +75,9 @@ Rules that keep it sustainable:
 
 - **Never post a payment request** in the group. No bank details, no wishlists that function as
   payment, no "cash app me".
-
 - **Never arrange a meet-up.** Not even a "maybe at an event" in DMs.
 - **Keep your own sharing non-repetitive.** Post your link once in a pinned message, not in
   every conversation.
-
 - **Do not advertise other platforms.** Not a competitor cam site, not a subscription site.
 - **Check the current guidelines** before adding any new surface — they change.
 

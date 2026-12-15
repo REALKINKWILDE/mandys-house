@@ -24,7 +24,6 @@ Two rules of thumb that will keep you out of trouble:
 
 1. **Read the sidebar before you post anything.** Every subreddit publishes its rules there,
    including self-promotion limits and whether sellers are allowed at all.
-
 2. **Participate first.** Comment usefully for weeks before you ever link to yourself. If
    that sounds slow, that is the point.
 
@@ -35,7 +34,6 @@ Work outward from your niche, not from your job title.
 - **Interest communities** — the hobby, the aesthetic, the subculture your show is built on.
 - **Creator communities** — places where models and sex workers talk shop. These are for
   learning and peer support, not promotion.
-
 - **Regional communities** — timezone and language audiences, often underserved.
 - **Question communities** — people asking the things you can actually answer.
 
@@ -53,11 +51,9 @@ whole networks.
 
 - **Answers.** The highest-value contribution is a specific, experienced answer to a
   specific question. No link needed.
-
 - **Discussion.** An opinion with reasoning, inviting disagreement.
 - **Original photos** where the community's rules permit, in the style that community
   already posts.
-
 - **A story.** Narrative outperforms marketing copy on every forum ever built.
 
 ## What never to post
@@ -65,10 +61,8 @@ whole networks.
 - **"Check my profile"** as a standalone post.
 - **The same photo across ten subreddits** in an hour. That is what an account suspension is
   for.
-
 - **Anything from a brand-new account.** Karma and age thresholds exist to stop exactly
   this, and triggering them repeatedly is how you get flagged.
-
 - **Fake questions** with your own answer staged in the comments. People notice.
 
 ## Link discipline
@@ -100,14 +94,11 @@ Treat it as a year-long habit, not a campaign.
 
 - Disclose that you are a creator when it is relevant. People forgive a seller; they do not
   forgive a liar.
-
 - Do not argue with moderators. Move on.
 - Do not create alternate accounts to upvote yourself. It is detectable and it is banned
   site-wide.
-
 - Answer questions even when there is nothing in it for you. That is the whole
   transaction.
-
 - If a community helps you, say so in a post that does not contain a link.
 
 ## Checklist

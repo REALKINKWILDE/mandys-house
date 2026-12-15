@@ -1,3 +1,12 @@
+---
+description: "How to turn content into a system instead of a daily scramble. Build a repeatable pipeline that keeps your brand consistent as you grow."
+related:
+  - content-social-funnel
+  - persona-brand-positioning
+  - studio-agency-operations
+  - getting-discovered
+date: 2026-12-10
+---
 # A5. Brand & Content at Scale
 
 *Level 3 · Build a content engine that runs without burning you out.*
@@ -19,6 +28,8 @@ One page is enough, and it's what keeps the brand intact when you're tired or de
 ## The content engine
 
 A pipeline, not a mood:
+
+{:.steps}
 
 1. **Ideas** — a running bank, sorted by your pillars (I6).
 2. **Batch creation** — one session, many assets.

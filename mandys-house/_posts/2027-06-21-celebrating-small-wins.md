@@ -20,7 +20,6 @@ antidote, and they work best when you decide in advance what counts.
 - **They move.** Reach one goal and the next one appears, often larger.
 - **They are comparative.** Milestones invite you to measure yourself against other models' visible
   success, which you cannot see accurately.
-
 - **They arrive without context.** A payout number does not tell you whether the month was sustainable.
 
 ## What counts as a win

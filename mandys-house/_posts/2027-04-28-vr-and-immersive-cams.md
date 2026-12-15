@@ -19,16 +19,13 @@ From the Help Centre:
 - **VR streaming is available from your model account.** You need the right setup.
 - **A Dreamcam VR camera is recommended**, with Dreamcam's setup instructions. The platform notes it
   cannot guarantee stream quality with other devices, though another VR camera can be used.
-
 - **Stereo streaming uses more bandwidth** than a regular 2D stream, because it sends two camera feeds.
   A stable connection is essential.
-
 - **Viewers do not need an app or a PC.** They watch through the headset's built-in browser.
 - **You can preview the stream from the viewer's perspective.**
 - **A Private VR show can be priced differently** from a regular Private show.
 - **The VR provider charges a fee** on tokens earned from VR streams. It appears in a **VR fee** column,
   is deducted **every Monday** for the previous week, and is deducted before tokens reach a studio.
-
 - **VR earnings are visible on the Earnings page.**
 
 That last cluster is the part people miss: VR is not simply a better camera. It is a different revenue
@@ -41,7 +38,6 @@ you:
 
 - **Recommended:** Meta Quest, Quest 2, Quest 3, Quest 3S, Quest Pro; Meta Rift and Rift S; Apple Vision
   Pro.
-
 - **Supported with possible limitations:** Valve Index, HP Reverb, HTC Vive Pro and Vive Pro 2, Pico 4,
   and newer Android devices with Cardboard support.
 
@@ -61,7 +57,6 @@ differentiator. If they are on phones, it is a novelty you will run twice.
 
 1. **Ask the room.** "Would you watch in VR?" A handful of enthusiastic yeses is a signal; silence is
    also a signal.
-
 2. **Check the connection.** Stereo doubles the feed. Run the speed test.
 3. **Do a short VR stream** before scheduling a themed night.
 4. **Watch the fee line.** Understand what it takes before you decide it is worth repeating.

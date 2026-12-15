@@ -81,7 +81,6 @@ with 400 followers sending thirty clicks is outperforming one with 40,000 sendin
 
 - **Follower counts as a goal.** They matter — Stripchat uses Favorites for its follower
   panel and has a Milestone Awards programme — but a large inert following pays nothing.
-
 - **Single-night spikes.** One generous viewer is a data point, not a trend.
 - **Other models' numbers.** You cannot see their hours, their costs or their history.
 - **Any dashboard that is not yours.**
@@ -91,7 +90,6 @@ with 400 followers sending thirty clicks is outperforming one with 40,000 sendin
 1. Total hours live.
 2. Total tokens, converted at the stated $0.05 model token value for a gross figure — not
    take-home pay.
-
 3. Average hourly income, and direction versus last month.
 4. Number of paying users, and how many were new.
 5. One channel that over-performed, one that under-performed.

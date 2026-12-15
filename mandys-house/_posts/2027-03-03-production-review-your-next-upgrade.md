@@ -68,7 +68,6 @@ Before buying anything above a trivial cost:
 - **Wait thirty days.** If the need is real, it survives. If it was a mood, it does not.
 - **During those thirty days**, do the free version: move the mic closer, add a blanket, run a
   cable.
-
 - **Then buy** if the problem is still there.
 
 Half of gear purchases are solved by a free change during the waiting period.

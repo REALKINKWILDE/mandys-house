@@ -21,7 +21,6 @@ Stripchat's Help Centre is brief and precise:
 - **Using fake interactive toys, trying to pass them off as real ones, is strictly prohibited.**
 - **Advertising the use of an interactive toy anywhere on your profile when it is disconnected or
   not working is prohibited.**
-
 - **Consequences may include temporary account suspension.**
 
 Read the second and third together and the principle is clear: **the toy must be real, and the
@@ -49,7 +48,6 @@ the current article for your device:
 - **Confirm the connection is live** in your show controls.
 - **Set the reaction time and vibration level** deliberately — both are adjustable, and both
   affect the experience.
-
 - **Test with a small tip** before a busy stream.
 - **Know how to stop it instantly.**
 
@@ -63,14 +61,11 @@ The platform's rules cover honesty. The safety part is yours:
 - **Set limits before you go live**, not during. Decide the maximum intensity and stick to it.
 - **Use a stop control you can reach without thinking.** You are the one who has to be able to
   end it.
-
 - **Never allow control you cannot revoke.** If a viewer has control, know exactly how to take it
   back.
-
 - **Take breaks.** Long sessions with continuous stimulus are not a flex.
 - **Do not let tips set the intensity upward without a ceiling.** "More tokens, more intensity"
   is a ladder with a top you should choose in advance.
-
 - **Stop when you want to stop.** No tip obliges you to continue, and no arrangement overrides
   that.
 
@@ -81,7 +76,6 @@ disconnections. Practical steps:
 
 - **Use the connection method the current article recommends** for your setup — extension,
   mobile app, or full control.
-
 - **Keep the device charged.** A dying toy disconnects.
 - **Keep the controlling device close.**
 - **Restart the connection if it drops**, and re-test before advertising again.

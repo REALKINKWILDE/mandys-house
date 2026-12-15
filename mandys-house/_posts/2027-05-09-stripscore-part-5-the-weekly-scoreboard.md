@@ -69,7 +69,6 @@ One thing. The scoreboard is for direction, not for optimisation.
 
 - **The StripScore number itself**, if it is displayed in your account — it is a composite you cannot
   decompose, and watching it daily produces anxiety rather than decisions.
-
 - **Viewer counts at a single moment.** They fluctuate for reasons unrelated to you.
 - **Follower totals.** Useful annually, misleading weekly.
 - **Anything you cannot influence.**

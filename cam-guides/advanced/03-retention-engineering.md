@@ -1,3 +1,11 @@
+---
+description: "Turn being nice to regulars into a system: clear VIP tiers, cohorts you can measure, and a community that keeps people coming back."
+related:
+  - retention-community
+  - converting-viewers
+  - fanclub-recurring-revenue
+date: 2026-12-10
+---
 # A3. Retention Engineering & Community Systems
 
 *Level 3 · Make loyalty a system, not an accident.*

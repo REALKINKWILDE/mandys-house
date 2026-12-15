@@ -19,11 +19,9 @@ Before pricing anything, be clear where custom work happens:
 
 - **Inside Stripchat**, custom requests are handled through the tools the platform provides —
   Tip Menu items, the Private menu's custom activities, private shows, and gallery content.
-
 - Stripchat's Help Centre states that **accepting payment other than tokens for platform
   activity is prohibited**. So a custom request that is platform activity gets paid in
   tokens, through the platform.
-
 - Stripchat also states that **promoting other companies or brands on Stripchat is strictly
   prohibited**, which rules out using your room to route people to an outside storefront.
 
@@ -35,7 +33,6 @@ you promise anything.
 
 - **They are high-intent.** Someone who asks for a specific thing has already decided they
   want it.
-
 - **They are low-competition.** Nobody else sells the exact thing your regular wants.
 - **They suit your constraints.** You can decline the ones you cannot do.
 
@@ -66,7 +63,6 @@ For anything that takes real time, build the number from three parts:
 1. **Performance time** — what you actually do on camera.
 2. **Production time** — setup, editing, uploading, delivery. Most models forget this and it
    is usually the larger half.
-
 3. **Admin** — the messages before and after, which are unbilled but real.
 
 Then add a margin for the fact that custom work is unpredictable. A request that "should
@@ -90,14 +86,11 @@ That is not rude. It is the only way custom work stays profitable.
 
 - **Anything outside your limits.** No amount of tokens changes this, and a request you
   resent is a request you will perform badly.
-
 - **Anything outside the platform's rules.** Check them rather than guessing; the rules
   apply to custom work exactly as they do to public shows.
-
 - **Anything involving other people without their documented consent.**
 - **Rush jobs that break your sleep.** The premium for speed should be large enough to be
   worth it, and often it is not.
-
 - **Requests from people who negotiate hard before buying.** They negotiate after too.
 
 ## Delivery that protects you
@@ -105,10 +98,8 @@ That is not rude. It is the only way custom work stays profitable.
 - **Deliver what was paid for, on time.** Reliability is the whole brand.
 - **Keep it inside the platform's tools.** Do not improvise a delivery method that bypasses
   the token system.
-
 - **Log it.** A line in a note: date, requester, what, when delivered. It resolves disputes
   and it tells you what sells.
-
 - **If you cannot deliver**, the Help Centre describes refunding tokens to the viewer within
   20 minutes from the Earnings page. Know where that is.
 

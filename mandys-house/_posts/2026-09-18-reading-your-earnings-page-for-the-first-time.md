@@ -22,7 +22,6 @@ money before you judge it — the token number is designed to feel bigger than i
 - **Tokens earned** in the period.
 - **Money per hour live** — tokens earned ÷ hours, then × $0.05. This is the figure that
   tells you whether a session was worth the evening.
-
 - **Deductions**, if any, and the stated reason.
 - **Payout status** — pending, processing, sent.
 
@@ -33,10 +32,8 @@ time **vary by provider and country**, and they change.
 
 - Your **Payment Settings** are the authority for what's available to you and what it
   costs.
-
 - Stripchat publishes a current payment-methods article and a separate payout-timing
   article.
-
 - Delivery isn't instant across the board. Some methods are same-day; others take business
   days. Plan for the slower case.
 
@@ -51,7 +48,6 @@ the details matter.
 - Keep records accurate enough to answer a query.
 - Never accept payment outside tokens for platform activity — it's prohibited, and it's how
   people get burned.
-
 - Report suspicious behaviour through the platform's own channels.
 
 ## Turn the page into a decision

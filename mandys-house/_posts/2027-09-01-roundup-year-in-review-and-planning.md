@@ -34,19 +34,14 @@ advance, one small decision at a time.
 
 - **[The year in camming: lessons]({{ site.baseurl }}/news/the-year-in-camming-lessons/)** — turning
   experience into rules you can apply, instead of stories you re-learn.
-
 - **[What the data says about your year]({{ site.baseurl }}/news/what-the-data-says-about-your-year/)** —
   the floor, the average, the peak, and the concentration risk hiding inside a good month.
-
 - **[Rebuilding your profile for the new year]({{ site.baseurl }}/news/rebuilding-your-profile-for-the-new-year/)**
   — audit before you change, and refresh for viewers rather than for a score.
-
 - **[Re-pricing for the new year]({{ site.baseurl }}/news/re-pricing-for-the-new-year/)** — one change, a
   written floor, a clear notice, and four weeks before you judge it.
-
 - **[The one metric to watch]({{ site.baseurl }}/news/the-one-metric-to-watch/)** — income per hour paired
   with one capacity metric, so the number cannot lie by omission.
-
 - **[Your first week of the new year]({{ site.baseurl }}/news/your-first-week-of-the-new-year/)** — a
   seven-day template that starts with routine and review, not a launch.
 

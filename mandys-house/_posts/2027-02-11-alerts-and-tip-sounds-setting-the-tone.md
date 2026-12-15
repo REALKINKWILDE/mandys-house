@@ -67,7 +67,6 @@ your microphone. That matters for two reasons:
 
 - **Your mic must not pick up the alert** through your speakers, or you get an echo of every tip.
   Headphones solve it.
-
 - **Desktop audio must be captured** in OBS at a sane level, or alerts are either silent or
   deafening.
 
@@ -86,7 +85,6 @@ and that you should check the Audio Mixer for activity and select the correct de
 
 - **Do not rely on sound alone.** If you can show the tip visually too, some viewers have the
   stream muted and only see the notification.
-
 - **No rapid flashing.** Visual alerts that strobe are a genuine hazard.
 - **No sudden loud bursts.** People listen in headphones, at night, often at volume.
 

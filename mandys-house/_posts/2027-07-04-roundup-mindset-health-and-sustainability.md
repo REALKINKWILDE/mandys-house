@@ -34,19 +34,14 @@ this is soft. Rest, limits, and clear records are what make the work last.
 
 - **[Camming and your sleep]({{ site.baseurl }}/news/camming-and-your-sleep/)** — the thing everything else
   depends on, and the first thing a late stream takes.
-
 - **[Burnout warning signs]({{ site.baseurl }}/news/burnout-warning-signs/)** — the signals worth catching
   early, before the only option is stopping.
-
 - **[Money mindset for irregular income]({{ site.baseurl }}/news/money-mindset-for-irregular-income/)** —
   budget on the average, survive on the floor, never plan on the peak.
-
 - **[Saying no without guilt]({{ site.baseurl }}/news/saying-no-without-guilt/)** — scripts, a menu that is
   itself a boundary, and why guilt is a feeling rather than a verdict.
-
 - **[The myth of the perfect model]({{ site.baseurl }}/news/the-myth-of-the-perfect-model/)** — highlight
   reels, survivorship bias, and the good-enough standard that lets you actually go live.
-
 - **[A kinder year ahead]({{ site.baseurl }}/news/a-kinder-year-ahead/)** — five small decisions that
   survive a bad week, instead of a resolution that lasts a fortnight.
 

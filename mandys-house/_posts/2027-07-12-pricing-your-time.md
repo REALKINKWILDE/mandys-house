@@ -31,7 +31,6 @@ Different activities carry different effort and different value:
 - **Public show** — time live, attention, and the ambient tips that come with it.
 - **Private show** — one-to-one attention, usually higher intensity, plus the opportunity cost of leaving
   the public room.
-
 - **Tip Menu items** — discrete acts with defined duration.
 - **Custom content** — production time, editing, and delivery.
 - **Subscriptions** — recurring access, priced for retention rather than per interaction.

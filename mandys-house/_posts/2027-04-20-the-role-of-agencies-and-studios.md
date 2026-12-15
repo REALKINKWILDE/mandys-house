@@ -21,12 +21,10 @@ From the Help Centre:
 - **The Account Holder is the lead model** on accounts with multiple registered persons, is present in
   every broadcast, and is **set automatically** — the earliest registered model, or the first approved
   person on a new account.
-
 - **The Account Holder cannot be changed**, and **cannot be removed** from a Group or Couple account.
 - **If someone else is to receive the payments**, the route is a studio account.
 - **Models cannot have an active independent account and a studio account at the same time**, or two
   accounts under different studios.
-
 - **Only the studio can decide to detach** your model account from them.
 - **If you already have an active model account when creating a new one**, the previous account is
   rejected automatically once the new one is verified.
@@ -86,13 +84,10 @@ article on professional advice covers what to bring.
 - **Read the agreement** for the notice terms.
 - **Ask to be detached in writing.** Only the studio can detach you, so the request has to be theirs to
   act on.
-
 - **If they refuse**, understand your options — including the blocked-studio detach article, and local
   advice.
-
 - **Assume a gap.** A new account means verification again, and the previous one is rejected once the
   new one is verified.
-
 - **Keep your own records** — content, contacts, payment history — before you start the process.
 
 ## The honest summary

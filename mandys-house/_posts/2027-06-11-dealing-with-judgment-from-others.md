@@ -77,7 +77,6 @@ The hardest judgment is often your own. Two things help:
 
 - **Separate legality, safety and morality.** You can answer each one for yourself, and you do not have to
   accept someone else's answer to any of them.
-
 - **Notice what you actually think**, in writing, on a calm day. It is much harder to be talked out of a
   position you have examined.
 

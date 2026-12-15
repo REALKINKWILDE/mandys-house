@@ -20,7 +20,6 @@ Stripchat's article on Private show rating is brief and precise:
 - Your Private rating becomes **visible once at least 10 people** have rated your shows.
 - To have a rating counted, a viewer must spend **at least 2 minutes** in a Private show
   with you.
-
 - A rating **between 4 and 5** can place you in the **Best for Privates** category.
 - That category is calculated from votes **over the past six months**.
 
@@ -93,10 +92,8 @@ the window keeps the discounted rate.
 
 - **Fix the welcome, not the price.** The first thirty seconds of a private session is where
   ratings are won. Ask what they want, confirm the time, start well.
-
 - **Set a minimum session length** in your head, and say it kindly if someone wants two
   minutes.
-
 - **Price at your floor** — the number you would not resent — and let volume find you.
 - **Watch the sample.** Until you have ten ratings, treat each one as significant.
 - **Ask, afterwards, in public chat.** "If you enjoyed that, the rating helps me a lot."

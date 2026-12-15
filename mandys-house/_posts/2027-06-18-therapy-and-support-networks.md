@@ -28,10 +28,8 @@ None of that means something is wrong with you. It means the working conditions 
 
 - **Non-judgmental about sex work**, stated or demonstrated. Ask directly before booking: "Have you worked
   with clients in the adult industry?"
-
 - **A modality that suits you.** CBT for patterns and anxiety, person-centred for processing, trauma-
   informed if relevant. Most therapists will explain their approach.
-
 - **A practical arrangement** — cost, frequency, whether remote is available.
 - **The right to change your mind.** The first therapist is not always the right one, and switching is
   normal.

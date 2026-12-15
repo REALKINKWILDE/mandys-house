@@ -69,7 +69,6 @@ If a message fails any of the three, treat it as hostile until proven otherwise.
 - **Screenshot it**, with the username visible.
 - **Report it** using the platform's report flow — 5–15 minutes for messages, according to the
   Help Centre's stated action times.
-
 - **Block and mute** as needed.
 - **Tell the room**, briefly, if it is a pattern others might hit: "There's a fake admin DM going
   around, ignore it."

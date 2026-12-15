@@ -57,12 +57,10 @@ number as gospel.
 
 1. **Run a speed test** before you change anything — Stripchat links regional tests in its
    quality article.
-
 2. **Pick the resolution you actually want**, not the biggest one available.
 3. **Start at the middle of the recommended band** for that resolution.
 4. **Watch the OBS stats panel** for dropped frames while streaming. If frames drop, lower the
    bitrate before lowering the resolution.
-
 5. **Ask a viewer** whether it looks blocky or smooth. Their experience is the only measurement
    that counts.
 

@@ -20,7 +20,6 @@ Keep them separate but visible together.
 
 - **Live schedule** — when you broadcast. Stripchat has a broadcast schedule feature, and viewers respond
   to predictability.
-
 - **Production schedule** — recording, editing, design, and publishing deadlines.
 - **Coverage schedule** — who is moderating or assisting, and when.
 - **Admin schedule** — payouts, bookkeeping, and reviews.

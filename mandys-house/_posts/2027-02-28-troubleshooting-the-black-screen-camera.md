@@ -23,7 +23,6 @@ black screen when you start broadcasting. Its steps, in its own order:
 3. **Disconnect the camera from your computer.**
 4. **Close any applications that may be using the camera** — the article names video call apps,
    OBS and screen splitters.
-
 5. **Restart your browser and your device.**
 6. **Check browser permissions**: settings → content settings → camera → allow, and the same for
    the microphone.
@@ -62,10 +61,8 @@ Beyond the official list:
 - **Try a different port.** Front-panel ports are often unreliable.
 - **Try the camera in another application** — a system camera app. If it fails there too, the
   problem is hardware or driver, not the browser.
-
 - **Check the camera's privacy shutter.** Some models have a physical slider. It has caught
   everyone at least once.
-
 - **Reinstall the driver** — and note that this is a last resort, because driver updates can
   introduce new problems.
 

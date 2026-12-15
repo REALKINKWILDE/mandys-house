@@ -52,7 +52,6 @@ usually removes your income to punish someone else's behaviour.
 - **Do not change your whole identity.** One leak is not a reason to start over.
 - **Do not take a break from streaming as a punishment.** If you need a break, take one — but
   decide that separately, later.
-
 - **Do not check the page repeatedly.** Set a time tomorrow, not every ten minutes.
 
 ## If it identifies you
@@ -65,7 +64,6 @@ This is the serious category. Treat it as a safety matter rather than a copyrigh
 - **Tell someone you trust** who can help practically.
 - **Consider local advice** — harassment and privacy law vary, and in some places there are
   specific remedies.
-
 - **Report** through the platform's reporting routes, and to the host or search engine.
 
 The platform's guidelines prohibit unauthorised exposure of personal information, and the Help

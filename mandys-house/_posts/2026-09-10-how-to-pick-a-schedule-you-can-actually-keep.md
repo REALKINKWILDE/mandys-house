@@ -38,7 +38,6 @@ schedule you abandon teaches them not to rely on you.
 
 - Schedule days off. Stripchat states there's no ranking penalty for time away, so the
   only cost of resting is your own momentum.
-
 - Don't stack back-to-back marathons.
 - Leave buffer around streams so you're not rushing in from something else.
 

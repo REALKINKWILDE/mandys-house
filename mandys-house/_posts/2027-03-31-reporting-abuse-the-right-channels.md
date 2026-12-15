@@ -34,7 +34,6 @@ From the Help Centre, the routes are:
 - **Content (photos and videos)** — open the item, three dots, "Report Content".
 - **Accounts** — hover a username, "Report" on the profile card; or "Report Model" on a model
   profile.
-
 - **Report form** — from the sidebar.
 
 Stated action times: **5–15 minutes** for a message, **1–2 hours** for a model profile or uploaded
@@ -57,7 +56,6 @@ If your content has been reposted elsewhere, two routes:
 
 - **The platform's DMCA Protection** service, from Settings and Privacy — third-party, and it **may
   take a few months**.
-
 - **Google's copyright infringement form**, for search results.
 
 Part 5 of this month covers making those requests effective.

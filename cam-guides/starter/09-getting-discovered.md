@@ -1,3 +1,11 @@
+---
+title: "Getting Discovered: Tags, Topics and Search"
+related:
+  - build-your-profile
+  - content-social-funnel
+  - persona-brand-positioning
+date: 2026-12-10
+---
 # 9. Getting Discovered: Search, Tags, Topics & Promotion
 
 *Phase: THEN · A profile nobody finds earns nothing.*
@@ -26,7 +34,7 @@ them; inaccurate ones bring clicks that bounce, which is worse than no clicks at
 
 Completeness is one of the listed StripScore factors, and it's also the difference between
 a listing someone clicks and one they scroll past. Bio, menu, Goal, Topic, background,
-gallery, schedule — all of it, before the promotion window opens (guide 5).
+gallery, schedule — all of it, before the promotion window opens ([profile guide]({{ '/guides/starter/build-your-profile/' | relative_url }})).
 
 ### Use the new-model window deliberately
 
@@ -42,7 +50,7 @@ reason to follow rather than forget you.
 ### Keep a rhythm
 
 Regular live time is the most reliable discovery you can generate without spending money.
-It also builds the follower habit that drives return visits (guide 11).
+It also builds the follower habit that drives return visits ([retention guide]({{ '/guides/starter/retention-community/' | relative_url }})).
 
 ## Outside the platform
 
@@ -84,14 +92,18 @@ compliant:
 
 - **Don't advertise other adult streaming sites or payment services.** It breaks
   Stripchat's rules.
+
 - **Don't share personal information** anywhere a viewer can see it.
 - **Don't keyword-stuff** your bio or tags.
 - **Don't buy viewers or bots.** They don't spend, and they make your numbers lie to you.
 
 ## A simple discovery routine
 
+{:.steps}
+
 1. **Before launch:** finished profile, honest tags, clear Topic, populated gallery, three
    teaser posts, link-in-bio live.
+
 2. **Every week:** stream on schedule, post three to five teasers, reply to people.
 3. **Every month:** look at which topics and teasers brought followers, and do more of
    that.

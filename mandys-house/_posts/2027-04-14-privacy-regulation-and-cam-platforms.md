@@ -30,10 +30,8 @@ hiding certain content from UK viewers.
 - **Verification** of everyone who appears on camera, per account.
 - **Geo-blocking**, which you control from Settings and Privacy, and which the Help Centre notes may
   reduce traffic.
-
 - **Age and country settings**, including the option to opt out of the Current Month Top contest under
   Country & Age Settings.
-
 - **Regional content responses**, as described in the Guidelines.
 - **A "Your Local Laws" section** stating that users and models are responsible for following the local
   laws that apply to them.

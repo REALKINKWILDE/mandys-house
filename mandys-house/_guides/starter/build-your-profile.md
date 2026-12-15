@@ -4,7 +4,7 @@ level: starter
 order: 5
 subtitle: "Your profile is the shopfront. The built-in fields are enough."
 description: "Custom panel themes are a nice-to-have, and they may not be available to you at all. They also aren't what the platform measures."
-reading_time: 3
+reading_time: 4
 related:
   - getting-discovered
   - persona-brand-positioning

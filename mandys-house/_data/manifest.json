@@ -33,7 +33,7 @@
    "level": "starter",
    "slug": "build-your-profile",
    "order": 5,
-   "title": "Build a Profile That Gets You Found (No Themes Needed)",
+   "title": "Build a Profile That Gets You Found",
    "subtitle": "Your profile is the shopfront. The built-in fields are enough."
   },
   {
@@ -61,7 +61,7 @@
    "level": "starter",
    "slug": "getting-discovered",
    "order": 9,
-   "title": "Getting Discovered: Search, Tags, Topics & Promotion",
+   "title": "Getting Discovered: Tags, Topics and Search",
    "subtitle": "A profile nobody finds earns nothing."
   },
   {
@@ -75,7 +75,7 @@
    "level": "starter",
    "slug": "retention-community",
    "order": 11,
-   "title": "Retention & Community: Turning First-Timers into Regulars",
+   "title": "Retention: Turning First-Timers into Regulars",
    "subtitle": "Keeping people is cheaper than finding them."
   },
   {
@@ -231,7 +231,7 @@
   {
    "day": 2,
    "date": "2026-09-03",
-   "title": "Your first-week checklist: from approval to first stream",
+   "title": "Your first-week checklist",
    "category": "Tips & Tricks",
    "slug": "your-first-week-checklist-from-approval-to-first-stream",
    "url": "/news/your-first-week-checklist-from-approval-to-first-stream/"
@@ -239,7 +239,7 @@
   {
    "day": 3,
    "date": "2026-09-04",
-   "title": "Why your first stream should be short (and what to do in it)",
+   "title": "Why your first stream should be short",
    "category": "Tips & Tricks",
    "slug": "why-your-first-stream-should-be-short-and-what-to-do-in-it",
    "url": "/news/why-your-first-stream-should-be-short-and-what-to-do-in-it/"
@@ -247,7 +247,7 @@
   {
    "day": 4,
    "date": "2026-09-05",
-   "title": "The 5-minute pre-stream test that prevents disasters",
+   "title": "The 5-minute pre-stream test",
    "category": "Tips & Tricks",
    "slug": "the-5-minute-pre-stream-test-that-prevents-disasters",
    "url": "/news/the-5-minute-pre-stream-test-that-prevents-disasters/"
@@ -263,7 +263,7 @@
   {
    "day": 6,
    "date": "2026-09-07",
-   "title": "The one-sentence bio formula that clarifies your offer",
+   "title": "The one-sentence bio formula",
    "category": "Tips & Tricks",
    "slug": "the-one-sentence-bio-formula-that-clarifies-your-offer",
    "url": "/news/the-one-sentence-bio-formula-that-clarifies-your-offer/"
@@ -295,7 +295,7 @@
   {
    "day": 10,
    "date": "2026-09-11",
-   "title": "StripScore vs StripPoints vs contests: what's the difference",
+   "title": "StripScore vs StripPoints vs contests",
    "category": "Tips & Tricks",
    "slug": "stripscore-vs-strippoints-vs-contests-what-s-the-difference",
    "url": "/news/stripscore-vs-strippoints-vs-contests-what-s-the-difference/"
@@ -471,7 +471,7 @@
   {
    "day": 32,
    "date": "2026-10-03",
-   "title": "SEO & Marketing Part 1: How discovery works on Stripchat",
+   "title": "SEO & Marketing 1: how discovery works",
    "category": "SEO & Marketing",
    "slug": "seo-marketing-part-1-how-discovery-works-on-stripchat",
    "url": "/news/seo-marketing-part-1-how-discovery-works-on-stripchat/"
@@ -479,7 +479,7 @@
   {
    "day": 33,
    "date": "2026-10-04",
-   "title": "SEO & Marketing Part 2: Choosing keywords viewers actually search",
+   "title": "SEO & Marketing 2: keywords viewers search",
    "category": "SEO & Marketing",
    "slug": "seo-marketing-part-2-choosing-keywords-viewers-actually-sear",
    "url": "/news/seo-marketing-part-2-choosing-keywords-viewers-actually-sear/"
@@ -487,7 +487,7 @@
   {
    "day": 34,
    "date": "2026-10-05",
-   "title": "SEO & Marketing Part 3: Writing a bio that ranks and converts",
+   "title": "SEO & Marketing 3: a bio that converts",
    "category": "SEO & Marketing",
    "slug": "seo-marketing-part-3-writing-a-bio-that-ranks-and-converts",
    "url": "/news/seo-marketing-part-3-writing-a-bio-that-ranks-and-converts/"
@@ -495,7 +495,7 @@
   {
    "day": 35,
    "date": "2026-10-06",
-   "title": "SEO & Marketing Part 4: Tags, topics and categories done right",
+   "title": "SEO & Marketing 4: tags and categories",
    "category": "SEO & Marketing",
    "slug": "seo-marketing-part-4-tags-topics-and-categories-done-right",
    "url": "/news/seo-marketing-part-4-tags-topics-and-categories-done-right/"
@@ -503,7 +503,7 @@
   {
    "day": 36,
    "date": "2026-10-07",
-   "title": "SEO & Marketing Part 5: Building a link-in-bio that clicks",
+   "title": "SEO & Marketing 5: a link-in-bio that clicks",
    "category": "SEO & Marketing",
    "slug": "seo-marketing-part-5-building-a-link-in-bio-that-clicks",
    "url": "/news/seo-marketing-part-5-building-a-link-in-bio-that-clicks/"
@@ -511,7 +511,7 @@
   {
    "day": 37,
    "date": "2026-10-08",
-   "title": "SEO & Marketing Part 6: Social platform playbooks",
+   "title": "SEO & Marketing 6: platform playbooks",
    "category": "SEO & Marketing",
    "slug": "seo-marketing-part-6-social-platform-playbooks",
    "url": "/news/seo-marketing-part-6-social-platform-playbooks/"
@@ -519,7 +519,7 @@
   {
    "day": 38,
    "date": "2026-10-09",
-   "title": "SEO & Marketing Part 7: Repurposing one shoot into ten posts",
+   "title": "SEO & Marketing 7: one shoot, ten posts",
    "category": "SEO & Marketing",
    "slug": "seo-marketing-part-7-repurposing-one-shoot-into-ten-posts",
    "url": "/news/seo-marketing-part-7-repurposing-one-shoot-into-ten-posts/"
@@ -527,7 +527,7 @@
   {
    "day": 39,
    "date": "2026-10-10",
-   "title": "SEO & Marketing Part 8: Content calendars that don't burn you out",
+   "title": "SEO & Marketing 8: calendars that last",
    "category": "SEO & Marketing",
    "slug": "seo-marketing-part-8-content-calendars-that-don-t-burn-you-o",
    "url": "/news/seo-marketing-part-8-content-calendars-that-don-t-burn-you-o/"
@@ -535,7 +535,7 @@
   {
    "day": 40,
    "date": "2026-10-11",
-   "title": "SEO & Marketing Part 9: Measuring what marketing actually works",
+   "title": "SEO & Marketing 9: measuring what works",
    "category": "SEO & Marketing",
    "slug": "seo-marketing-part-9-measuring-what-marketing-actually-works",
    "url": "/news/seo-marketing-part-9-measuring-what-marketing-actually-works/"
@@ -543,7 +543,7 @@
   {
    "day": 41,
    "date": "2026-10-12",
-   "title": "SEO & Marketing Part 10: Collaborations as a discovery channel",
+   "title": "SEO & Marketing 10: collaborations",
    "category": "SEO & Marketing",
    "slug": "seo-marketing-part-10-collaborations-as-a-discovery-channel",
    "url": "/news/seo-marketing-part-10-collaborations-as-a-discovery-channel/"
@@ -551,7 +551,7 @@
   {
    "day": 42,
    "date": "2026-10-13",
-   "title": "SEO & Marketing Part 11: Avoiding shadowban and spam traps",
+   "title": "SEO & Marketing 11: shadowbans",
    "category": "SEO & Marketing",
    "slug": "seo-marketing-part-11-avoiding-shadowban-and-spam-traps",
    "url": "/news/seo-marketing-part-11-avoiding-shadowban-and-spam-traps/"
@@ -559,7 +559,7 @@
   {
    "day": 43,
    "date": "2026-10-14",
-   "title": "SEO & Marketing Part 12: The 90-day SEO action plan",
+   "title": "SEO & Marketing 12: a 90-day plan",
    "category": "SEO & Marketing",
    "slug": "seo-marketing-part-12-the-90-day-seo-action-plan",
    "url": "/news/seo-marketing-part-12-the-90-day-seo-action-plan/"
@@ -687,7 +687,7 @@
   {
    "day": 59,
    "date": "2026-10-30",
-   "title": "The long tail: evergreen content that keeps giving",
+   "title": "The long tail: evergreen content",
    "category": "SEO & Marketing",
    "slug": "the-long-tail-evergreen-content-that-keeps-giving",
    "url": "/news/the-long-tail-evergreen-content-that-keeps-giving/"
@@ -703,7 +703,7 @@
   {
    "day": 61,
    "date": "2026-11-01",
-   "title": "Pricing Psychology Part 1: Anchoring your menu",
+   "title": "Pricing Psychology 1: anchoring your menu",
    "category": "Monetisation",
    "slug": "pricing-psychology-part-1-anchoring-your-menu",
    "url": "/news/pricing-psychology-part-1-anchoring-your-menu/"
@@ -711,7 +711,7 @@
   {
    "day": 62,
    "date": "2026-11-02",
-   "title": "Pricing Psychology Part 2: Bundles and decoys",
+   "title": "Pricing Psychology 2: bundles and decoys",
    "category": "Monetisation",
    "slug": "pricing-psychology-part-2-bundles-and-decoys",
    "url": "/news/pricing-psychology-part-2-bundles-and-decoys/"
@@ -719,7 +719,7 @@
   {
    "day": 63,
    "date": "2026-11-03",
-   "title": "Pricing Psychology Part 3: Goal design and reward framing",
+   "title": "Pricing Psychology 3: goal design",
    "category": "Monetisation",
    "slug": "pricing-psychology-part-3-goal-design-and-reward-framing",
    "url": "/news/pricing-psychology-part-3-goal-design-and-reward-framing/"
@@ -727,7 +727,7 @@
   {
    "day": 64,
    "date": "2026-11-04",
-   "title": "Pricing Psychology Part 4: Private show pricing per minute",
+   "title": "Pricing Psychology 4: private pricing",
    "category": "Monetisation",
    "slug": "pricing-psychology-part-4-private-show-pricing-per-minute",
    "url": "/news/pricing-psychology-part-4-private-show-pricing-per-minute/"
@@ -735,7 +735,7 @@
   {
    "day": 65,
    "date": "2026-11-05",
-   "title": "Pricing Psychology Part 5: Fan Club tier economics",
+   "title": "Pricing Psychology 5: Fan Club tiers",
    "category": "Monetisation",
    "slug": "pricing-psychology-part-5-fan-club-tier-economics",
    "url": "/news/pricing-psychology-part-5-fan-club-tier-economics/"
@@ -975,7 +975,7 @@
   {
    "day": 95,
    "date": "2026-12-05",
-   "title": "Content Engine Part 4: a sustainable posting calendar",
+   "title": "Content Engine 4: a calendar that lasts",
    "category": "Content",
    "slug": "content-engine-part-4-a-sustainable-posting-calendar",
    "url": "/news/content-engine-part-4-a-sustainable-posting-calendar/"

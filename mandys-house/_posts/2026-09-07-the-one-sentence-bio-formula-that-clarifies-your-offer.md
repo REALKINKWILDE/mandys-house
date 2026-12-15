@@ -21,10 +21,8 @@ Fill it in, then cut it by a third. Three example shapes, with the names left bl
 
 - "I'm [name], a gamer-next-door for people who want playful chat and chaos. My shows feel like hanging out
   with a friend — start by saying hi."
-
 - "I'm [name], a cosplay performer for viewers who love character play. Expect immersive themes; start with
   the wheel."
-
 - "I'm [name], a late-night chat host for people who want company and teasing. Start with a small tip and
   pick the vibe."
 

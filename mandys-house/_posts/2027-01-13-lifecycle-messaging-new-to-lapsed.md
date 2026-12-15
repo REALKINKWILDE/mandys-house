@@ -82,7 +82,6 @@ Four to six weeks of silence. This is the only stage where a message is genuinel
 
 - **One message**, three sentences, no obligation to reply (Part 7 of this month covers the
   wording).
-
 - **Channel:** Friends list or Fan Club, whichever applies.
 - **Then stop.** One attempt.
 

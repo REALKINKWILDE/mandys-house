@@ -70,7 +70,6 @@ practical way to separate your work identity from your home.
 4. **Move forward** until spill is gone.
 5. **Key it in OBS** with the chroma key filter on the camera source, then adjust similarity and
    smoothness slowly.
-
 6. **Judge on the stream**, not in the preview. Compression changes everything.
 
 ## The cheaper alternative

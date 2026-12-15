@@ -31,7 +31,6 @@ The sequence that works has three beats:
 
 1. **Finish the moment.** Do not cut it short to sell. Let the laugh land, finish the song,
    complete the thing they paid for.
-
 2. **Mark it.** One line: "That was a good one." Acknowledging the moment makes it real.
 3. **Point at the next thing.** Once, specifically, with a reason.
 
@@ -60,13 +59,10 @@ The pattern: **the upsell extends the pleasure they just had**. It does not swit
 
 - **Ask for a tip immediately after a tip.** It reads as a slot machine that pays out in
   demands.
-
 - **Upsell to a new person.** A stranger who just arrived has no good moment behind them
   yet.
-
 - **Upsell in private messages uninvited.** That is spam, and it is the fastest way to lose
   a regular.
-
 - **Bundle the upsell with guilt.** "If you liked that, you'd tip more" is not an offer.
 - **Repeat the same upsell three times.** Once is an offer; three times is a nag.
 

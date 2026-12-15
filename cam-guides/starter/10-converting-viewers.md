@@ -1,3 +1,11 @@
+---
+description: "Most viewers never spend, and that is normal. Make the path to paying clear and easy for the people who are ready, without pushing the rest away."
+related:
+  - tokens-pricing-tip-menu
+  - offer-architecture
+  - lifecycle-conversion
+date: 2026-12-10
+---
 # 10. Converting Viewers into Paying Fans
 
 *Phase: THEN · Traffic is worthless if nobody spends.*
@@ -35,10 +43,13 @@ any given moment.
 
 You're not selling; you're making it easy to say yes.
 
+{:.steps}
+
 1. **Greet** people by name as they arrive.
 2. **Ask** something simple: what they like, how they found you.
 3. **Recommend** the relevant option — a menu item, a private, the Fan Club — based on
    what they've actually said.
+
 4. **Invite** rather than push: "want me to start that?"
 5. **Deliver** immediately and thank them specifically.
 
@@ -67,6 +78,10 @@ also a trust signal for future buyers.
 
 - **Structure, not tricks.** A clear low, middle, and high option makes the middle feel
   reasonable without anyone being deceived.
+
+- **Name the number when you invite.** “Want me to start that? It’s 50 tokens” lands better
+  than a vague offer, and it saves the awkwardness of asking later.
+
 - **Bundle honestly** — three of something at a small saving, or a Goal that unlocks a set.
 - **Scarcity only when true.** "Tonight only" that happens every night is just noise.
 - **Raise prices gradually** as demand grows, and say so in the menu rather than in chat.

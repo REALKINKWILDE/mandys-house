@@ -17,10 +17,8 @@ costume of feedback. The skill is telling them apart quickly, then responding in
 
 - **Constructive criticism** — specific, about the work, and actionable. "Your audio is clipping" is
   this. It is rare in chat, more common from peers you trust.
-
 - **Bad-faith criticism** — designed to wound or to negotiate a boundary down. It is usually vague,
   personal, and repeated.
-
 - **Harassment** — insults, threats, stalking, or attempts to extract personal information. This is not
   criticism at all and does not deserve engagement.
 
@@ -50,7 +48,6 @@ persist.
 - **Do not reply in the heat.** A reply made at midnight is rarely the one you would choose.
 - **Correct facts, ignore opinion.** If something is factually wrong and matters, a short correction
   may be worth it. Opinions are not.
-
 - **Remember the audience is small.** Most hostile posts are read by very few people.
 - **Report threats.** Harassment and doxxing may breach platform rules and, depending on where you are,
   the law. Keep records.

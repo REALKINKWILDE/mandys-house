@@ -23,7 +23,6 @@ Three things models frequently miss:
 - **Spies can enter a Private show.** A private show is not necessarily two people.
 - **Spy mode has its own price**, set separately, and Stripchat's article describes a range
   of 4–60 tokens per minute. Viewers get 15 seconds free before deciding to pay.
-
 - **A temporary discount exists**, but it is constrained: you can set one once in 24 hours,
   it cannot be cancelled mid-period, and a viewer who starts during the discount continues
   paying the discounted per-minute rate even after the period ends.
@@ -55,15 +54,12 @@ The temptation is to price low to get volume. The arithmetic usually fails:
 
 - **Time is fixed.** Two cheap sessions do not equal one good one; they equal two blocks of
   your evening.
-
 - **Spies multiply the cost.** A low rate is multiplied by however many people are watching
   and whatever the session length becomes.
-
 - **The rating is at stake.** Stripchat describes the Private show rating as visible once at
   least ten people have rated you, and says a rating between 4 and 5 can put you in the
   Best for Privates category, based on votes over the past six months. A cheap, rushed
   session is not usually a well-rated one.
-
 - **It anchors you.** Regulars learn the low price, and every future increase becomes a
   negotiation.
 
@@ -77,10 +73,8 @@ button:
 - **Set it once a week, not once a day.** You only get one per 24 hours.
 - **Make the window long enough to be seen, short enough to matter.** Ten minutes at a
   quiet hour is wasted; a two-hour happy hour is legible.
-
 - **Accept the lock-in.** Anyone who starts during it keeps the rate. If that is
   unacceptable at your numbers, do not discount.
-
 - **Announce it in the Topic**, so it is a published offer rather than a secret.
 
 ## What the viewer is buying

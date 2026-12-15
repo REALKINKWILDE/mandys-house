@@ -60,7 +60,6 @@ Misrepresentation is both an ethical problem and a rules problem.
 - **Do not post your referral link in your room chat or on your profile.** The programme's own terms
   prohibit it, and only people who have never registered are eligible — so never ask an existing user to
   re-register.
-
 - Do not promote competing brands in ways the guidelines prohibit.
 - Do not use viewer data for outreach they did not agree to.
 - Do not solicit off-platform payment for platform activity.

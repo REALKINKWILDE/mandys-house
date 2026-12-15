@@ -1,3 +1,11 @@
+---
+description: "A small analytics setup you will actually keep: one spreadsheet, a few numbers, twenty minutes a week, and simple tests that show what works."
+related:
+  - getting-discovered
+  - data-experimentation-scale
+  - financial-management
+date: 2026-12-10
+---
 # I7. Analytics & Experimentation
 
 *Level 2 · Replace guesswork with a measurement habit you'll actually keep.*
@@ -12,6 +20,7 @@ Start with the outcome and work backwards to the things you control:
 
 1. **Revenue per hour** — the headline. Stripchat's published description of StripScore
    gives revenue the largest share, which is why it's the number to watch.
+
 2. **Average transaction value** — how much each spender spends.
 3. **Conversion rates:**
    - viewer → first tipper
@@ -54,6 +63,7 @@ Find the biggest drop-off, and fix that — not the part that looks best in a gr
 
 1. **Hypothesis.** "Raising the wheel from 30 to 40 tokens will keep its usage roughly
    flat and lift revenue per hour."
+
 2. **One variable.** Change only that.
 3. **Comparable runs.** Same days, similar hours, similar promotion.
 4. **Measure.** Revenue per hour and the specific conversion you expected to move.
@@ -73,10 +83,12 @@ These are the numbers that decide whether growth is real or just turnover.
 
 ## The twenty-minute weekly review
 
-- Update the spreadsheet.
-- Compute revenue per hour and the key conversions.
-- Write down **one** win and **one** problem.
-- Choose **one** change for next week.
+{:.steps}
+
+1. **Update the spreadsheet.**
+2. **Compute revenue per hour** and the key conversions.
+3. **Write down one win and one problem.**
+4. **Choose one change** for next week.
 
 That ritual alone puts you ahead of most of the platform — not because the numbers are
 magic, but because most people never look.

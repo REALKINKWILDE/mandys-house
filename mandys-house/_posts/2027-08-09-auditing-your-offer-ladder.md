@@ -83,7 +83,6 @@ An offer ladder you resent is not sustainable, however well it converts.
 
 - Platform activity is paid in tokens. The help centre says other forms of payment for platform
   interactions are prohibited.
-
 - Promotions and off-platform links have their own rules.
 - Contests and events have terms.
 - Fan Club and private-show features each have their own conditions.

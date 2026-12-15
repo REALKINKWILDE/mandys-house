@@ -20,11 +20,9 @@ Stripchat's Help Centre is specific:
 - **Lovense and Kiiroo toys are supported** for use during streams.
 - There are documented setup methods for Lovense across **browser extension, mobile, and full room
   control**, plus a dedicated article for Kiiroo.
-
 - It is **strictly prohibited to use fake interactive toys** and pass them off as real.
 - It is **prohibited to advertise the use of an interactive toy anywhere on your profile when it is
   disconnected or not working**.
-
 - Consequences may include **temporary account suspension**.
 
 The Community Guidelines reinforce the second point, listing **using fake interactive toys** among
@@ -92,7 +90,6 @@ This is the template for evaluating anything new:
 1. **Is it documented by the platform?** If not, be sceptical.
 2. **What does it promise the viewer?** If the promise is the product, the honesty rules will be
    strict.
-
 3. **What is the failure mode?** For toys: disconnection. For everything: know it before you buy.
 4. **What is the ceiling on your side?** Any tool that lets someone else affect you needs one.
 5. **Test small.** A fortnight, one variable, one number.

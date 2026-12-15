@@ -50,7 +50,6 @@ The most reliable method is not discipline. It is separation.
 - **A separate user account** for streaming, with nothing personal in it.
 - **Or a second desktop** (Windows and macOS both support multiple desktops), used only for the
   stream.
-
 - **Or a dedicated browser profile**, with no logged-in accounts.
 
 Then "close everything" becomes "switch to the stream desktop", which you cannot forget.
@@ -68,7 +67,6 @@ Window sharing is safer because it shows one application rather than everything:
 
 - **Games.** Share the game window. Keep chat overlays off if they contain viewer names you have
   not cleared for broadcast.
-
 - **Music production.** Share the DAW. Make sure no personal file paths are visible.
 - **Browsing together.** Use a clean profile. Do not type personal details on screen.
 - **Reactions.** Share the video player, not the whole desktop.

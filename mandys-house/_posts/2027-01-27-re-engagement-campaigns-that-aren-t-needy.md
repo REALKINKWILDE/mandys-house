@@ -19,7 +19,6 @@ Stripchat limits what you can do, which is a good thing:
 
 - **Mass messages** reach Fan Club subscribers and Friends, **one per day**, no two paid
   messages in a row.
-
 - **Private messages** work with Friends, and with users whose preferences allow it.
 - **The Feed** reaches users who have you in their Favorites.
 - **Followers** get your presence when you go online, not your DMs.
@@ -74,10 +73,8 @@ referencing something real.
 
 - **After a gap, not during one.** Announcing a return is natural; announcing a return you have
   not made yet is not.
-
 - **Before a known event**, not after. A message about Thursday sent on Sunday works; sent on
   Friday it is an apology.
-
 - **Never in a quiet panic.** If you are messaging because the room is empty, the neediness is
   audible.
 

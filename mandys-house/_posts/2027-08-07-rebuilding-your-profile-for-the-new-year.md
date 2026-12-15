@@ -57,7 +57,6 @@ This is the part most worth rebuilding.
 
 - Remove anything you will not perform. The Tip Menu documentation says a paid item is expected to be
   performed, so an item you dread is a liability.
-
 - Update prices to match what you charge now.
 - Rewrite descriptions so a newcomer understands what they are buying.
 - Check that the ordering makes sense — entry items first, premium later.

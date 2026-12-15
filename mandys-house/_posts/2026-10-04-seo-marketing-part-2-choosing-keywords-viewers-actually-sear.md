@@ -19,7 +19,6 @@ Before inventing anything, look at the words Stripchat already gives you:
 
 - **Your custom tags** must not duplicate existing categories, which tells you the category
   list is the platform's canonical vocabulary.
-
 - **Your interests** are searchable, so the interest list is a second built-in keyword set.
 - **Your Topic** is free text, but it is supposed to be show- and profile-related.
 
@@ -48,11 +47,9 @@ You do not need paid tools. You need ears:
 - **Listen in your own chat.** What words do regulars use about you? Write them down.
 - **Read your own search terms.** If a referring-URL report is available to you, the
   queries people typed are the highest-quality keyword research that exists.
-
 - **Read the category and interest lists** and note which phrases recur.
 - **Use a plain search engine** and watch the autocomplete. Those suggestions are real
   queries, ranked by volume.
-
 - **Check what people ask in other models' public chats** — publicly visible, no scraping
   required.
 
@@ -60,10 +57,8 @@ You do not need paid tools. You need ears:
 
 - **Interests:** pick the ones you honestly fit. This is a searchable field, so treat it
   as your primary keyword set.
-
 - **Custom Tags:** up to seven per stream, up to 25 characters, letters/numbers/spaces
   only. Mix one descriptive, one situational, one niche. Rotate occasionally to test.
-
 - **Topic:** one sentence using your strongest phrase plus what is happening now.
 - **Bio panels:** the first line should contain your main phrase in plain language.
 - **Social bios:** the same phrase, spelled the same way, on every platform. Consistency
@@ -87,7 +82,6 @@ spam block.
 - It reads as spam to the humans who decide whether to stay.
 - Stripchat's Community Guidelines prohibit certain content and spam-like behaviour; check the
   current Guidelines rather than guessing where the line is.
-
 - Repeated words do not add information. Different words do.
 
 ## Test, don't guess

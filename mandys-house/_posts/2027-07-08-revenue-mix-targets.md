@@ -64,7 +64,6 @@ income. The number serves the experiment; the experiment is not reverse-engineer
 - **Do not copy someone else's percentages.** Their audience, hours, and boundaries differ.
 - **Do not chase a source that conflicts with your limits.** A revenue mix that requires acts you will
   not perform is not a plan.
-
 - **Do not treat a peak month as proof.** One viral night is not a mix.
 - **Do not ignore costs.** A source with high fees or chargebacks may be worth less than it looks.
 
@@ -74,7 +73,6 @@ Revenue mix decisions are also compliance decisions:
 
 - **Platform activity is paid in tokens.** Stripchat's help centre says accepting payment in other ways
   for platform interactions is prohibited.
-
 - **Off-platform promotion has rules.** Read the current guidance before pushing viewers elsewhere.
 - **Contests and promotions have terms.** Check them rather than assuming.
 

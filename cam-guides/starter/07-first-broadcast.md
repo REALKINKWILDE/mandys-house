@@ -1,3 +1,10 @@
+---
+related:
+  - equipment-tech-setup
+  - converting-viewers
+  - retention-community
+date: 2026-12-10
+---
 # 7. Your First Broadcast, Step by Step
 
 *Phase: FOLLOW · The first stream is for learning, not earning.*
@@ -10,8 +17,8 @@ Treat the first few streams as practice with an audience, not a performance revi
 
 ## The night before
 
-- Finish the profile: bio, menu, Goal and Topic, gallery, background, schedule (guide 5).
-- Do a **private test** of camera, microphone, light, and connection (guide 4).
+- Finish the profile: bio, menu, Goal and Topic, gallery, background, schedule ([profile guide]({{ '/guides/starter/build-your-profile/' | relative_url }})).
+- Do a **private test** of camera, microphone, light, and connection ([equipment guide]({{ '/guides/starter/equipment-tech-setup/' | relative_url }})).
 - Decide your **limits for this stream** and write them down.
 - Write your **room rules** — they save you improvising later.
 - Put water and something to eat within reach. You'll talk more than you expect.
@@ -27,12 +34,17 @@ Treat the first few streams as practice with an audience, not a performance revi
 - [ ] Background loaded.
 - [ ] Phone silenced; notifications off.
 
+{% include figures/frame.html caption="Example: eye-level framing. Keep a strip of headroom above the head, put the eyes in the upper part of the frame, and let the shoulders fill the bottom." %}
+
 ## Going live
+
+{:.steps}
 
 1. Start the broadcast and check the preview actually looks and sounds right.
 2. Confirm your chat and moderation settings.
 3. **Say hello to an empty room.** People arrive quietly, and a room that looks dead
    stays dead.
+
 4. Introduce yourself briefly: who you are, what you're doing tonight, and the Goal.
 5. Mention the Tip Menu **once**, casually. Then get on with the show.
 
@@ -57,6 +69,7 @@ This is the skill that separates a quiet room from a dead one.
 
 - **"Not tonight" is a complete sentence.** You don't owe a reason, and you don't owe an
   apology.
+
 - **Offer the alternative** if you have one: "not that — but here's what I do".
 - **Mute or ban** anyone who pushes after a clear no. A tip is not a permission slip.
 - If a request is against the rules, decline and, where relevant, report it.

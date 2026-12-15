@@ -55,7 +55,6 @@ An out-of-date browser is both a compatibility risk and a security risk.
 - **Update it on a schedule**, not when prompted.
 - **Clear cache and cookies** if you see odd behaviour after an update — the troubleshooting
   article lists this explicitly.
-
 - **Check permissions** afterwards: browsers sometimes reset camera and microphone access, which
   presents as a black screen.
 

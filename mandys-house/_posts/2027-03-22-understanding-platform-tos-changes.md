@@ -30,7 +30,6 @@ So: the document you read last year is not the document in force now. That is th
 - **Local law compliance.** The Guidelines already contain a worked example of a change in England
   and Wales law on depictions of strangulation or suffocation, including hiding such content from UK
   viewers and refusing to show certain accounts to them.
-
 - **Payment and payout specifics** — providers, minimums, timing.
 - **Feature behaviour** — how a menu, goal or recording setting works.
 - **Enforcement detail** — what gets a warning versus a suspension.
@@ -40,7 +39,6 @@ So: the document you read last year is not the document in force now. That is th
 - **The core prohibitions** — minors, non-consensual content, bestiality, violence, hate speech.
 - **The honesty principles** — perform what you sell, do not pass off pre-recorded as live, do not
   move payments off-platform.
-
 - **The verification requirement.**
 
 If you remember the principles, you will usually be right about the details.
@@ -49,10 +47,8 @@ If you remember the principles, you will usually be right about the details.
 
 - **Read the article's "updated" date.** Help Centre articles show when they were last changed. A
   recent date means something changed.
-
 - **Re-read the Guidelines once a quarter.** It takes twenty minutes and it is the only way to
   notice an insertion.
-
 - **Watch the announcements** the platform publishes, if you use them.
 - **Listen to peers**, cautiously. A rumour is not a change; a link to the article is.
 
@@ -93,7 +89,6 @@ and occasionally works.
 
 - **Do not assume a rule does not exist because you have not been caught.** Enforcement is not
   permission.
-
 - **Do not rely on a YouTube video from three years ago.**
 - **Do not treat a support agent's informal comment as the rule.** Ask for the article.
 - **Do not ignore a change because it seems aimed at someone else.** It applies to you.

@@ -80,7 +80,6 @@ An editor without a brief will invent a style you then have to undo. One page:
 - **Export settings:** MP4, H.264, and the platform's size limits.
 - **Do not:** add music you do not have rights to, change the colour grade beyond mild
   correction, or use effects.
-
 - **Turnaround:** a named day.
 
 ## What it costs

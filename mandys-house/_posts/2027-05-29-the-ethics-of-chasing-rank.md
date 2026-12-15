@@ -31,7 +31,6 @@ From the Community Guidelines, several of the "growth" tactics people discuss ar
 - **Advertising a toy as interactive when it is disconnected or not working.**
 - **Pre-recorded content presented as live** — though BRB screens and intro loops are fine if clearly not
   live.
-
 - **Misleading titles for ticket or group shows.**
 - **Asking for or accepting payment methods other than those offered by the platform.**
 - **Advertising other live-streaming platforms or content subscription services.**

@@ -90,10 +90,8 @@ The correction is sequence. Own one thing properly before starting the next.
 
 - **The rules still apply.** Own audiences do not exempt you from platform policy, and pushing people
   off-platform is explicitly a violation.
-
 - **Non-token payment stays prohibited** for platform activity, regardless of where the relationship
   started.
-
 - **Consent still governs email.** A list built without it is a liability, not an asset.
 
 ## Measuring it

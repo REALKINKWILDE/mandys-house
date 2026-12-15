@@ -33,7 +33,6 @@ The window closes either way. The only question is what you have built when it d
 
 - **Marathon streams to "use up" the hours.** You will be tired for the last third, and tired streams do
   not convert.
-
 - **Streaming every day regardless of what works.** You will learn nothing about which night is yours.
 - **Assuming the promotion guarantees viewers.** It is visibility, not an audience.
 - **Building nothing else.** A window without a profile, a menu and a schedule produces traffic that

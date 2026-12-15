@@ -52,7 +52,6 @@ Rules for the bank:
 - **Capture first, judge later.** An idea you delete at capture time is gone.
 - **Write the hook, not the idea.** "Why my mic is under the desk" is a post. "Audio" is a
   note to yourself.
-
 - **Add the pillar as a tag** so you can find it when that pillar is thin.
 - **Refill it weekly**, not when it runs dry. Ten minutes on a Sunday.
 
@@ -73,10 +72,8 @@ surfaces:
 
 - **Custom panels** on your profile, which can hold schedules, announcements and short
   written pieces with images and links.
-
 - **Feed**, where Stripchat posts your activity automatically and where you can add your own
   posts.
-
 - **Galleries and albums**, public and paid.
 - **Your Topic**, rewritten each stream.
 - **Mass messages**, to Fan Club subscribers and Friends, one per day.

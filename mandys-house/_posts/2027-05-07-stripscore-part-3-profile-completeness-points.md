@@ -76,7 +76,6 @@ means:
 
 - **Topic** describes your chat room and everything that happens in it — show announcements, anything
   viewers should know — always show- and profile-related.
-
 - **Goal** announces a special public performance tied to a token amount, with up to five per stream, and
   a reached goal's promised show must start.
 

@@ -71,7 +71,6 @@ useful and become decoration.
 - **When the outcome is not yours to give.** Your limits are not a ballot.
 - **When the question is about a person.** "Should Sam leave?" is not a vote; it is bullying
   with a tally.
-
 - **When the room is tiny.** Three voters is three voters; just ask them.
 - **When you have already decided.** A fake poll is worse than no poll.
 
