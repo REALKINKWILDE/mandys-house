@@ -14394,3 +14394,22 @@ h2.chapter__title,
     max-width: 46ch;
   }
 }
+
+/* Article footer aligns with the prose column's left edge */
+.article__foot {
+  width: 100%;
+  max-width: 68ch;
+  margin: var(--space-2xl) 0 0;
+}
+
+.article__filed,
+.article__support,
+.related,
+.related__list {
+  width: 100%;
+  margin-inline: 0;
+}
+
+.related__list {
+  padding-inline-start: 0;
+}
