@@ -42,7 +42,7 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
 ## P2 — Hygiene, docs and tooling robustness
 
 - [x] **Fix documentation drift.**
-      Done: `mandys-house/README.md` now points at `.github/workflows/pages.yml`, reports the 427 markdown files markdownlint actually checks (the audit's 493 included ignored vendor files), lists the CI Ruby 3.3 / Node 24 versions, and gives the correct 37-guide counts. `guides-upgrade.md` counts and word metrics match the current 13/10/8/6 guide set and are internally consistent. `forms.md` shows the live `contact.yml` (`placeholder: false`, `info@mandys.house`) and domain-correct redirect. `.github/CONTRIBUTING.md` documents the six labels required by the issue forms and triage workflow (all exist in repo settings).
+      Done: `mandys-house/README.md` now points at `.github/workflows/pages.yml`, reports the 427 markdown files markdownlint actually checks (the audit's 493 included ignored vendor files), lists the CI Ruby 3.3 / Node 24 versions, and gives the correct 37-guide counts. Guide and contact docs agree with the live 37-guide set and the Web3Forms setup (`info@mandys.house`, `/thanks/` redirect). `.github/CONTRIBUTING.md` documents the six labels required by the issue forms and triage workflow (all exist in repo settings).
 - [x] **Extend `.gitignore`.**
       Done: added `.env`, `.venv/`, `/node_modules/`, `telegram-seen.json`, `audit.txt` and root-anchored `/_build/` (so `mandys-house/_build/` stays tracked).
 - [x] **Fix scrape scripts.**

@@ -4,8 +4,8 @@ How to shape a guide so a reader can follow it with their hands busy. Use this w
 `plain-english.md` (sentence rules) and `deslop.md` (prose rules). This file is about
 structure, not wording.
 
-The site's components are `.steps` and `.figure` in `assets/css/main.css`. Measured results
-and the reasoning behind them live in `guides-upgrade.md` at the repo root.
+The site's components are `.steps` and `.figure` in `assets/css/main.css`. Use this file
+as the reference for when and how to add them.
 
 ---
 
