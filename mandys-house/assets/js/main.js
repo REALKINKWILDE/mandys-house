@@ -759,14 +759,22 @@
 
       if (!text && figcaption) text = figcaption.textContent.replace(/\s+/g, " ").trim();
       if (!text && thumb) text = thumb.alt;
-      if (lbCaption) lbCaption.textContent = text;
 
       lightbox.dataset.index = String(index);
       if (lbPrev) lbPrev.disabled = index === 0;
       if (lbNext) lbNext.disabled = index === current.length - 1;
       if (lbCaption) {
-        lbCaption.textContent =
-          "Image " + (index + 1) + " of " + current.length + (text ? ": " + text : "");
+        lbCaption.textContent = "";
+        var count = doc.createElement("span");
+        count.className = "lightbox__count";
+        count.textContent = "Image " + (index + 1) + " of " + current.length;
+        lbCaption.appendChild(count);
+        if (text) {
+          var copy = doc.createElement("span");
+          copy.className = "lightbox__text";
+          copy.textContent = text;
+          lbCaption.appendChild(copy);
+        }
       }
       if (
         (focused === lbPrev && lbPrev && lbPrev.disabled) ||
