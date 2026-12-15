@@ -126,12 +126,14 @@ as `2026-09-02`. Jekyll builds with `future: false`, so:
   rebuilds the site at 06:17 UTC; on the day the post's generated date arrives it is built
   and deployed automatically, with no commit needed.
 
-The Telegram workflow runs at 10:07 and 19:07 UTC. The morning slot sits about
-three hours after the 06:17 rebuild schedule so it still runs after GitHub has queued the
-Pages build (recent rebuilds finished 07:50–08:45 UTC). The evening slot is a retry for a
-failed morning post and catches anything that went live later. Both runs read the Atom
-feed, post newly live articles to the channel and are idempotent; there is also a manual
-`workflow_dispatch` with `dry_run` and `force_latest` inputs.
+The Telegram workflow runs at 15:07 and 19:07 UTC. The main slot is chosen for the
+audience's two largest regions — 10:07 in Bogotá, 17:07 in Riga and 18:07 in Moscow —
+and sits well after the 06:17 rebuild schedule so GitHub's queued Pages build (recent
+finish times 07:50–08:45 UTC) has already deployed. The 19:07 slot is a retry for a failed
+main post (14:07 Bogotá, 21:07 Riga, 22:07 Moscow) and catches anything that went live
+later. Both runs read the Atom feed, post newly live articles to the channel and are
+idempotent; there is also a manual `workflow_dispatch` with `dry_run` and `force_latest`
+inputs.
 
 Because publishing is date-driven, keep a draft's date in the future until it is ready. A
 `planned` file whose generated date has already arrived would still be built and deployed
