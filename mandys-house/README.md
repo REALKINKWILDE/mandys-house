@@ -94,7 +94,8 @@ This repository is set up for **`REALKINKWILDE/mandys-house`** and serves
    this folder to `main`.
 2. `.github/workflows/pages.yml` **at the repository root** runs three gates: format/lint →
    build + link/sitemap audit → deploy. Only `main` deploys; pull requests run the checks
-   without publishing. A daily 06:17 UTC run publishes the next scheduled article.
+   without publishing. Daily 06:17 UTC runs (retried at 12:17 UTC) publish the next
+   scheduled article.
 3. Pages itself is enabled once with `build_type: workflow`, and the workflow keeps reading
    its settings from then on.
 
@@ -205,8 +206,8 @@ category.
 All 365 articles and 12 roundups exist as files, but they are **future-dated**:
 
 - `_config.yml` sets `future: false`, so Jekyll only builds posts dated today or earlier.
-- The workflow runs on a **daily cron (`06:17 UTC`)** as well as on push, so a scheduled
-  article goes live on its date without anyone touching the repo.
+- The workflow runs on **daily crons (`06:17 UTC`, retried `12:17 UTC`)** as well as on
+  push, so a scheduled article goes live on its date without anyone touching the repo.
 - To publish early, change the date in the filename and front matter — or run
   **Actions → Build and deploy → Run workflow** after removing the date from the queue.
 

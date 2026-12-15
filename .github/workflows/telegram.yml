@@ -1,8 +1,8 @@
 name: Post new articles to Telegram
 
-# The journal publishes one article a day, on its date. The site rebuild is
-# scheduled for 06:17 UTC, but GitHub often queues scheduled runs by an hour or
-# more (recent Pages builds finished between 07:50 and 08:45 UTC). The main
+# The journal publishes one article a day, on its date. Site rebuilds are scheduled
+# for 06:17 UTC with a 12:17 UTC retry, and GitHub often queues scheduled runs by an
+# hour or more (recent Pages builds finished between 07:50 and 08:45 UTC). The main
 # announcement runs at 15:07 UTC, aimed at the two largest audiences: 10:07 in
 # Bogotá and 17:07–18:07 in Riga/Moscow (later in eastern Russia). The evening
 # run is a safety net: it retries anything the morning run failed to send and

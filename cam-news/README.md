@@ -64,7 +64,8 @@ for the index, or jump straight to a theme:
 
 `status` is editorial bookkeeping only — what actually decides when an article goes live
 is its `date`, shifted back by 93 days by `mandys-house/_build/migrate.py`. A due date
-publishes on the next deploy; a future date is held until the daily 06:17 UTC rebuild.
+publishes on the next deploy; a future date is held for the daily rebuilds (06:17 UTC,
+retried at 12:17 UTC).
 Keep draft dates in the future so placeholder files never deploy. The full workflow is in
 the repository root `README.md`.
 

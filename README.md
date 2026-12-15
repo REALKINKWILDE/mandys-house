@@ -123,8 +123,9 @@ as `2026-09-02`. Jekyll builds with `future: false`, so:
 - **Date already passed (after the shift):** the generated post is included in the next
   build, so it goes live on the next push to `main` or manual workflow run.
 - **Date in the future:** the post is prepared but hidden. The daily scheduled workflow
-  rebuilds the site at 06:17 UTC; on the day the post's generated date arrives it is built
-  and deployed automatically, with no commit needed.
+  rebuilds the site at 06:17 UTC, with a 12:17 UTC retry in case the first build fails or
+  is delayed; on the day the post's generated date arrives it is built and deployed
+  automatically, with no commit needed.
 
 The Telegram workflow runs at 15:07 and 19:07 UTC. The main slot is chosen for the
 audience's two largest regions — 10:07 in Bogotá, 17:07 in Riga and 18:07 in Moscow —
@@ -174,7 +175,8 @@ Every push to `main` runs `.github/workflows/pages.yml`, which has three gates:
 3. **Deploy** — only if both pass, and only on `main`. Pull requests run gates 1–2 without
    deploying.
 
-A daily scheduled run at 06:17 UTC rebuilds so the next queued article goes live on its date.
+Scheduled runs at 06:17 UTC (primary) and 12:17 UTC (retry) rebuild so the next queued
+article goes live on its date, with the retry landing before the Telegram announcement.
 Pages is already enabled (`build_type: workflow`), so nothing needs clicking in Settings.
 
 ### Search indexing is off
