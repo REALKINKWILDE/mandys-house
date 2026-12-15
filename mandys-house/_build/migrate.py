@@ -8,7 +8,7 @@ Reads  : ../cam-guides/{starter,intermediate,advanced}/*.md
 Writes : _guides/<level>/<slug>.md
          _guides/staying-safe/<pathway>/<slug>.md
          _posts/YYYY-MM-DD-<slug>.md
-         _data/categories.yml, _data/manifest.json
+         _data/categories.yml
 
 Rules
 - shift every news date by SHIFT days so ~3 months are published and the
@@ -550,7 +550,7 @@ def migrate_roundups(post_urls):
 
 # ---------------------------------------------------------------- main
 TRACKED_DIRS = ("_guides", "_posts")
-TRACKED_FILES = (os.path.join("_data", "categories.yml"), os.path.join("_data", "manifest.json"))
+TRACKED_FILES = (os.path.join("_data", "categories.yml"),)
 
 
 def snapshot(root):
@@ -685,17 +685,6 @@ def generate(out_root):
         for i, c in enumerate(categories, 1):
             fh.write("- name: %s\n  slug: %s\n  starts: %s\n  order: %d\n  count: %d\n" %
                      (yaml_str(c), category_map[c], starts.get(c, ""), i, counts[c]))
-
-    # manifest for sanity checks / nav helpers
-    manifest = dict(
-        shift_days=SHIFT,
-        guides=[dict(level=l, slug=s, order=o, title=t, subtitle=st) for l, s, o, t, st in guides],
-        posts=sorted(posts, key=lambda p: p["day"]),
-        roundups=roundups,
-        categories=[dict(name=c, slug=category_map[c], count=counts[c]) for c in categories],
-    )
-    with open(os.path.join(out_root, "_data", "manifest.json"), "w", encoding="utf-8") as fh:
-        json.dump(manifest, fh, indent=1)
 
     return dict(guides=guides, safety=safety, posts=posts, roundups=roundups)
 

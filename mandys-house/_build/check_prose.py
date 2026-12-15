@@ -29,7 +29,6 @@ SOURCES = [
     "privacy/*.md",
     "support/*.md",
     "resources/**/*.md",
-    "news/categories/*.md",
 ]
 
 # Ban list — kept in step with references/deslop.md. Matched case-insensitively

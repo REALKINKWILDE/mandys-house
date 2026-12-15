@@ -36,9 +36,8 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
       Done: `pages.yml` uses `group: pages-${{ github.ref }}` (each PR gets its own queue) and `actions/configure-pages` is gated to `github.event_name != 'pull_request'`.
 - [x] **Harden Telegram posting.**
       Done: `telegram.py` retries `URLError`, timeouts, 5xx and 429 with bounded backoff, redacts bot tokens/URLs from all errors, and catches unexpected exceptions without printing tracebacks. Posted state now lives permanently on the `telegram-state` branch (outside `main`, so it never triggers Pages); the first run migrates the existing `telegram-seen-*` cache via `actions/cache/restore`, and state is saved even after a partial failure so retries never double-post.
-- [ ] **Remove or regenerate dead generated data; fix dead prose glob.**
-      `_data/manifest.json` uses old title logic and is read by no template. `_build/check_prose.py` lists `news/categories/*.md`, which doesn't exist.
-      *Fix: delete/regenerate manifest with a drift check; drop or correct the glob.*
+- [x] **Remove or regenerate dead generated data; fix dead prose glob.**
+      Done: removed `_data/manifest.json` and its generation/tracking from `migrate.py` (it was read by no template), cleaned up docs/prettierignore references, and dropped the nonexistent `news/categories/*.md` glob from `check_prose.py`.
 
 ## P2 — Hygiene, docs and tooling robustness
 

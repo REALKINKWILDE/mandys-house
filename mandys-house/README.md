@@ -533,9 +533,8 @@ python3 _build/make_pages.py          # rebuild news/category/<slug>/ pages + fe
 
 `migrate.py` shifts every date, rewrites cross-links to site URLs, strips duplicate H1s
 and writes front matter. It stages the output in a temporary directory and refuses to
-replace `_guides/`, `_posts/`, `_data/categories.yml` or `_data/manifest.json` when they
-differ unless `--force` is passed, so hand edits in generated files are never silently
-destroyed. Hand-written data files (`levels.yml`, `support.yml`, `contact.yml`) are left
+replace `_guides/`, `_posts/` or `_data/categories.yml` when they differ unless `--force`
+is passed, so hand edits in generated files are never silently destroyed. Hand-written data files (`levels.yml`, `support.yml`, `contact.yml`) are left
 alone. `make_pages.py --check` does the same comparison for the category pages.
 
 ---

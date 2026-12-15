@@ -56,8 +56,7 @@ So the edit loop for a guide or article is:
    with the tracked files. If nothing changed it exits cleanly; if the output drifted it
    lists the changed files and refuses to overwrite them.
 3. Review the drift, then run `npm run content:write` to accept it. This replaces
-   `_guides/`, `_posts/`, `_data/categories.yml`, `_data/manifest.json` and the generated
-   category pages.
+   `_guides/`, `_posts/`, `_data/categories.yml` and the generated category pages.
 4. Commit the source change and the regenerated files under `mandys-house/`.
 
 `npm run content:check` is the read-only form used by CI; it fails the build if the
