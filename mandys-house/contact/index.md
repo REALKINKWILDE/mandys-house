@@ -53,6 +53,8 @@ usually within a few days.
   </ul>
 </div>
 
+{% include contact-form.html %}
+
 ## What to write about
 
 - **A correction.** If a guide states something wrong about how Stripchat works, tell me
@@ -69,5 +71,3 @@ usually within a few days.
 I can't help with account bans, verification disputes or payment problems — those need
 Stripchat support directly, and I have no influence over them. I also can't give legal,
 tax or medical advice; the guides point you at the right professionals instead.
-
-{% include contact-form.html %}
