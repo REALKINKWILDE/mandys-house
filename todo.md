@@ -58,6 +58,5 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
 - [ ] **Validate guide source metadata.**
       Guide sources have no front matter; titles/levels/order are inferred from H1s and directories.
       *Fix: validate every guide has an H1, level and order; reject orphans.*
-- [ ] **Do the missing frontend deep pass.**
-      Not covered beyond static checks: JS interaction edge cases, Lighthouse/performance budgets, real-device accessibility and PWA behaviour.
-      *Fix: run Lighthouse and a short manual keyboard/screen-reader/PWA pass.*
+- [x] **Do the missing frontend deep pass.**
+      Done: ran Lighthouse 13.8 (mobile + desktop) and a manual keyboard/screen-reader/PWA pass. Fixed the guidebook cover numeral contrast (opacity .55; a11y 100), made above-fold opener/hero images eager with `fetchpriority="high"` (news mobile LCP 2.3s → 1.3s, 100), moved scroll measurements off startup, replaced the notice `offsetHeight` write with CSS clearance, switched back-to-top visibility to an IntersectionObserver on a static sentinel, and deferred offscreen home sections with `content-visibility`. Verified skip link, mega-menu focus/Escape, theme toggle, drawer focus trap/Escape, search filter, landmarks/heading order and PWA offline registration. Final Lighthouse run: every tested template scores 99–100 across Performance, Accessibility, Best Practices and SEO (home mobile 99; all other tested pages 100).

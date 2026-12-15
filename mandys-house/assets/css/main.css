@@ -1527,7 +1527,13 @@
      over-estimate for the no-JavaScript case, where the control never
      appears anyway. */
   body:has(.notice) .to-top {
-    inset-block-end: calc(1.25rem + var(--notice-h, 4rem));
+    inset-block-end: calc(1.25rem + var(--notice-h, 5.5rem));
+  }
+
+  @media (max-width: 47.99rem) {
+    body:has(.notice) .to-top {
+      --notice-h: 8rem;
+    }
   }
 
   /* ── service-worker update bar ──────────────────────────────────────
@@ -11476,6 +11482,25 @@ body {
   visibility: visible;
 }
 
+.scroll-sentinel {
+  position: absolute;
+  inset-block-start: 100vh;
+  inset-inline-start: 0;
+  inline-size: 1px;
+  block-size: 1px;
+  pointer-events: none;
+}
+
+/* Defer off-screen sections so first layout does not style and lay out the
+   whole long-form homepage in one task. Browsers without support ignore it. */
+.hero__strip,
+.chapter,
+.spread,
+.quote-wall-band {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 44rem;
+}
+
 body:has(:focus-visible) .to-top:not(:focus-visible) {
   visibility: hidden;
 }
@@ -12600,7 +12625,7 @@ a:hover {
 
 .cover__num {
   font-size: clamp(2.5rem, 4vw, 4rem);
-  opacity: 0.2;
+  opacity: 0.55;
 }
 
 .cover__plate {

@@ -308,19 +308,15 @@
   };
 
   var paintScroll = function () {
-    if (bar && article) {
-      var total = articleHeight - window.innerHeight * 0.6;
-      var done = Math.min(
-        Math.max(window.scrollY - articleTop + window.innerHeight * 0.2, 0),
-        Math.max(total, 1)
-      );
-      /* scaleX rather than width: a width change relayouts the document on
-         every scroll frame, a transform is composited on the GPU. */
-      bar.style.transform = "scaleX(" + (total > 0 ? done / total : 0).toFixed(4) + ")";
-    }
-    if (toTop) {
-      toTop.classList.toggle("is-visible", window.scrollY > window.innerHeight);
-    }
+    if (!bar || !article) return;
+    var total = articleHeight - window.innerHeight * 0.6;
+    var done = Math.min(
+      Math.max(window.scrollY - articleTop + window.innerHeight * 0.2, 0),
+      Math.max(total, 1)
+    );
+    /* scaleX rather than width: a width change relayouts the document on
+       every scroll frame, a transform is composited on the GPU. */
+    bar.style.transform = "scaleX(" + (total > 0 ? done / total : 0).toFixed(4) + ")";
   };
 
   var queueScroll = function () {
@@ -328,23 +324,71 @@
     scrollFrame = true;
     window.requestAnimationFrame(function () {
       scrollFrame = false;
+      if (bar && article && !articleHeight) measureArticle();
       paintScroll();
     });
   };
 
-  if (bar && article) measureArticle();
-  if ((bar && article) || toTop) {
-    paintScroll();
+  /* Schedule measurements after the first paint rather than during script
+     evaluation. Reading layout synchronously here forces a full document
+     style/layout pass inside the deferred script task, which adds a long
+     task on content-heavy pages. The CSS fallbacks cover the brief gap. */
+  var scheduleChrome = function (fn) {
+    if ("requestIdleCallback" in window) {
+      window.requestIdleCallback(fn, { timeout: 1200 });
+    } else {
+      window.setTimeout(fn, 200);
+    }
+  };
+
+  if (bar && article) {
     window.addEventListener("scroll", queueScroll, { passive: true });
     window.addEventListener("resize", function () {
       measureArticle();
       queueScroll();
     });
-    if (article && "ResizeObserver" in window) {
-      new ResizeObserver(function () {
-        measureArticle();
-        queueScroll();
-      }).observe(article);
+    scheduleChrome(function () {
+      measureArticle();
+      paintScroll();
+      if ("ResizeObserver" in window) {
+        new ResizeObserver(function () {
+          measureArticle();
+          queueScroll();
+        }).observe(article);
+      }
+    });
+  }
+
+  /* Show back-to-top once the first viewport has scrolled away. An
+     IntersectionObserver avoids reading scrollY on every frame and keeps
+     the scroll path free of layout reads. */
+  if (toTop) {
+    var sentinel = doc.querySelector(".scroll-sentinel");
+    if (sentinel && "IntersectionObserver" in window) {
+      new IntersectionObserver(
+        function (entries) {
+          var entry = entries[0];
+          toTop.classList.toggle(
+            "is-visible",
+            !entry.isIntersecting && entry.boundingClientRect.top < 0
+          );
+        },
+        { threshold: 0 }
+      ).observe(sentinel);
+    } else {
+      var topFrame = false;
+      window.addEventListener(
+        "scroll",
+        function () {
+          if (topFrame) return;
+          topFrame = true;
+          window.requestAnimationFrame(function () {
+            topFrame = false;
+            toTop.classList.toggle("is-visible", window.scrollY > window.innerHeight);
+          });
+        },
+        { passive: true }
+      );
     }
   }
 
@@ -360,24 +404,6 @@
         main.focus({ preventScroll: true });
       }
     });
-  }
-
-  /* ── 4b. Notice bar clearance ────────────────────────────
-     The notice sits at the end of the document, so the back-to-top control
-     has to float above it rather than over it. Measuring keeps the offset
-     right when the message wraps onto a second line at narrow widths. */
-  var notice = doc.querySelector(".notice");
-  if (notice) {
-    var measureNotice = function () {
-      doc.documentElement.style.setProperty("--notice-h", notice.offsetHeight + "px");
-    };
-    measureNotice();
-    if ("ResizeObserver" in window) {
-      var noticeWatcher = new ResizeObserver(measureNotice);
-      noticeWatcher.observe(notice);
-    } else {
-      window.addEventListener("resize", measureNotice);
-    }
   }
 
   /* ── 5. Table-of-contents scrollspy ────────────────────── */
@@ -1117,7 +1143,7 @@
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   if (header && !reducedMotion.matches) {
-    var lastY = window.scrollY;
+    var lastY = null;
     var headerHidden = false;
     var queued = false;
     var headerDrawers = header.querySelectorAll(".drawer");
@@ -1159,6 +1185,9 @@
 
       window.requestAnimationFrame(function () {
         var y = Math.max(0, window.scrollY);
+        if (lastY === null) {
+          lastY = y;
+        }
         var delta = y - lastY;
 
         if (y < 80) setHeader(false);
