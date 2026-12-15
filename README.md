@@ -23,14 +23,15 @@ Everything outside `mandys-house/` is source material. Only the site is deployed
 ### Deliberately not committed
 
 The scraped research corpora — `stripchat-academy/`, `littlered-academy/`, `ynot/`,
-`stripscore-guide/`, `webcam-bio-seo/`, `stripchat-bio-themes/` — are third-party content
-held locally to research platform rules and competitor copy. They are excluded via
+`stripscore-guide/`, `webcam-bio-seo/`, `stripchat-bio-themes/`, `myclub/` — are third-party
+content held locally to research platform rules and competitor copy. They are excluded via
 `.gitignore` so the repository contains only original work and pages that are actually
 published. Re-create them with the `scrape_*.py` scripts when needed:
 
 ```bash
 python3 scrape_stripchat_support.py    # Support Center snapshot
 python3 scrape_bio_research.py         # bio / SEO research
+python3 scrape_myclub.py               # My.Club help centre, blog + references
 ```
 
 The editorial skill still references those paths, so the sourcing workflow is described
