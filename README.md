@@ -179,16 +179,26 @@ Scheduled runs at 06:17 UTC (primary) and 12:17 UTC (retry) rebuild so the next 
 article goes live on its date, with the retry landing before the Telegram announcement.
 Pages is already enabled (`build_type: workflow`), so nothing needs clicking in Settings.
 
-### Search indexing is off
+### Search indexing is on
 
-`noindex_site: true` in `mandys-house/_config.yml` keeps the whole site out of search results
-while it is being prepared. It emits a site-wide `noindex, nofollow` meta tag and a
-`Disallow: /` robots file. Set it to `false`, commit and push to launch — the deploy log
-tells you which state you are in either way.
+The site is live and open to search engines: `noindex_site: false` in
+`mandys-house/_config.yml` emits no site-wide robots tag, `robots.txt` allows all crawlers
+and points at `https://mandys.house/sitemap.xml`. Pages that should stay out of the index
+opt out individually with `noindex: true` in front matter — currently `/404.html`,
+`/offline/` and `/search/` — and category pages with no published articles yet are
+`noindex` automatically until their first post goes live. Setting `noindex_site: true`
+flips the whole site back to a
+`noindex, nofollow` meta tag and a `Disallow: /` robots file if it ever needs to come down
+politely; the deploy log reports the current state either way.
+
+The site is registered in Google Search Console and Bing Webmaster Tools, with
+`https://mandys.house/sitemap.xml` as its sitemap index.
 
 The site is served at **<https://mandys.house>**, published from the `mandys-house/`
-folder in this repository. GitHub Pages still does the building; the custom domain is set in
-the repository's Pages settings, so the deployment's base path is `/` and the `url` in
+folder in this repository. The `Build, test and deploy` workflow
+(`.github/workflows/pages.yml`) builds the site with Jekyll in GitHub Actions and deploys
+the built artifact to GitHub Pages; the custom domain is set in the repository's Pages
+settings, so the deployment's base path is `/` and the `url` in
 `mandys-house/_config.yml` is `https://mandys.house`.
 
 The GitHub project URL (`https://realkinkwilde.github.io/mandys-house/`) redirects to the

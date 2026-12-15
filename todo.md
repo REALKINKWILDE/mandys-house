@@ -13,7 +13,7 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
 
 - [x] **Make `npm run content` non-destructive and reproducible.**
       `mandys-house/_build/migrate.py` originally ran `shutil.rmtree` on `_guides/` and `_posts/`, wiping hand-authored edits in 37 guides. Done: guide front matter (`title`, `description`, `related`, `date`) and edited bodies were backported into `cam-guides/` (master copy), `migrate.py` reads that optional front matter, stages output in a temp dir and refuses to overwrite without `--force` (`--check` for CI), `make_pages.py` gained `--check`, `npm run content:write` / `content:check` were added, and `pages.yml` runs `content:check`. Also fixed `normalise_spacing` splitting lists, restored `starts` in `categories.yml`, and regenerated the 227 drifted generated files.
-- [ ] **Reconcile indexing/launch state between config and docs.**
+- [x] **Reconcile indexing/launch state between config and docs.**
       `mandys-house/_config.yml:26` has `noindex_site: false` (indexable), while `README.md:90`, `mandys-house/README.md:109`, and `analytics.md:200,238` say indexing is off. `README.md:96` also claims "GitHub Pages still does the building", contradicting the Actions build/deploy in `pages.yml:87-149`.
       *Fix: confirm the intended state, update the three docs, and correct the deploy description.*
 - [ ] **Stop `categories.yml` regeneration from breaking category pages.**

@@ -32,11 +32,20 @@
 {%- comment -%}
   Indexing switch. `noindex_site` in _config.yml keeps the whole site out of
   search results while it is being prepared; per-page `noindex` still works
-  for individual staging pages when the site is live.
+  for individual staging pages when the site is live. A category page with no
+  published articles yet is kept out of the index until its first post goes
+  live, so future topics do not show up as empty pages.
 {%- endcomment -%}
+{%- assign category_indexable = true -%}
+{%- if page.layout == 'category' -%}
+  {%- assign category_posts = site.posts | where: 'category', page.category -%}
+  {%- if category_posts.size == 0 -%}
+    {%- assign category_indexable = false -%}
+  {%- endif -%}
+{%- endif -%}
 {%- if site.noindex_site %}
   <meta name="robots" content="noindex, nofollow">
-{%- elsif page.noindex %}
+{%- elsif page.noindex or category_indexable == false %}
   <meta name="robots" content="noindex">
 {%- endif %}
 <meta name="theme-color" content="#faf6f0" media="(prefers-color-scheme: light)">

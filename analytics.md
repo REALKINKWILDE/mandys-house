@@ -197,10 +197,10 @@ which is one line.
 
 The snippet is the easy part. These are the parts that make it honest.
 
-1. **Flip off `noindex`.** The site is currently `noindex_site: true`. Until that
-   changes, search traffic is zero and every dashboard will be empty. (This is
-   also why Lighthouse SEO scores 63–66 — `is-crawlable` is the only failing
-   audit.)
+1. **Indexing is already on.** `noindex_site: false` is set in `_config.yml`, so
+   search traffic can arrive and dashboards will have data (Lighthouse SEO now
+   passes `is-crawlable`). If it is ever flipped back to `true`, search traffic
+   drops to zero and every dashboard goes empty.
 2. **Update three pages**, with a date on the privacy policy:
    - `privacy/index.md` — which tool, what it collects, that it sets no cookies,
      and where the data is stored.
@@ -227,13 +227,17 @@ The snippet is the easy part. These are the parts that make it honest.
    `npm run perf:frames` — a third-party script is the first thing this site has
    ever loaded from another origin, and it should not be the thing that costs the
    60fps or the 100s.
-7. **Add Search Console** once indexing is on, and submit `sitemap.xml`. It gives
-   queries and impressions, which no analytics tool can.
+7. **Search Console and Bing Webmaster Tools are set up.** Both are registered
+   with the site, with `https://mandys.house/sitemap.xml` to submit or keep
+   submitted. They give queries and impressions, which no analytics tool can.
 
 ## Free baseline you can do today
 
 Without changing anything:
 
 - Repository → Insights → Traffic, for a rough view of referrals and clones.
-- Keep the site `noindex` and treat it as pre-launch. There is no honest way to
-  read traffic data on a site you have told search engines to ignore.
+- Google Search Console and Bing Webmaster Tools, already registered for the
+  live site, for queries, impressions and indexed pages — the useful baseline
+  while no analytics script is installed.
+- Nothing else is needed: the site is live and indexable (`noindex_site: false`),
+  so leaving analytics unimplemented costs no search visibility.

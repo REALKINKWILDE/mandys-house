@@ -107,13 +107,19 @@ the PWA installs correctly in either position without a code change.
 
 If you rename the repository, nothing needs editing: the base path comes from Pages.
 
-### Indexing is off until you say otherwise
+### Indexing is on
 
-`noindex_site: true` in `_config.yml` emits `<meta name="robots" content="noindex, nofollow">`
-on every page and a `Disallow: /` `robots.txt`. Flip it to `false`, commit and push to open
-the site to search engines; the deploy log reports the current state on every run.
+`noindex_site: false` in `_config.yml` is the live setting: the site is open to search
+engines, `robots.txt` allows all crawlers and points at `https://mandys.house/sitemap.xml`,
+and `sitemap.xml` is split into page, guide and journal maps. The site is registered in
+Google Search Console and Bing Webmaster Tools. Individual pages opt out with `noindex: true`
+in front matter — currently only `/404.html`, `/offline/` and `/search/` — and category
+pages with no published articles yet get `noindex` automatically until their first post
+goes live. Setting `noindex_site: true` emits `<meta name="robots" content="noindex, nofollow">` on every page
+and a `Disallow: /` `robots.txt` if the site ever needs to come down politely; the deploy
+log reports the current state on every run.
 
-### Before you go live
+### Launch checklist
 
 | Thing | Where | What to change |
 |---|---|---|
