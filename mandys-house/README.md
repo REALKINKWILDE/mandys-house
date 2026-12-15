@@ -125,6 +125,7 @@ log reports the current state on every run.
 |---|---|---|
 | Canonical origin | `_config.yml` → `url` | `https://mandys.house`. Canonical URLs, sitemaps, feeds, `robots.txt` and social cards all derive from it, so keep it in step with the custom domain. |
 | Email address | `_data/contact.yml` → `email` | `info@mandys.house`. `stephen@mandys.house` is on the founder's profile in `_data/people.yml`; `admin@mandys.house` is the technical and abuse address and is not published. |
+| Contact form | `_data/contact.yml` → `endpoint`, `hidden` | Web3Forms is live; submissions redirect to `/thanks/` and are disclosed on the privacy page. |
 | Tip links | `_data/support.yml` | Replace the placeholder URLs, then set `placeholder: false`. |
 | Custom domain | GitHub → Settings → Pages | The domain is set there, not by a `CNAME` file in this repo: the Pages action takes the base path from the deployment, so moving to `mandys.house` also empties the project-path prefix. |
 | Repo description / topics | GitHub repo settings | Optional, but helps discoverability. |

@@ -5,6 +5,8 @@ for this specific site.
 
 Last checked: 4 December 2026. Quotas and prices change — re-check before you commit.
 
+**Status:** live with Web3Forms as of 15 December 2026. The comparison below is kept for reference.
+
 ---
 
 ## The problem
@@ -30,22 +32,23 @@ The form already exists in `_includes/contact-form.html` and posts four fields:
 | --- | --- | --- |
 | Name | `name` | required |
 | Email | `{{ site.data.contact.email_field }}` | configurable, so the reply-to field can match whichever provider you pick |
-| Topic | `topic` | a `<select>` with four fixed options |
+| Topic | `topic` | a `<select>` with five fixed options |
 | Message | `message` | required |
 
-It is hidden until `endpoint` is set in `_data/contact.yml`:
+It is wired up through `_data/contact.yml`:
 
 ```yaml
 # _data/contact.yml (current values)
-placeholder: false
 email: "info@mandys.house"
-endpoint: ""            # ← set this to switch the form on
+endpoint: "https://api.web3forms.com/submit"
 email_field: "email"
 response_time: "Usually within a few days"
+hidden:
+  access_key: "..." # public Web3Forms destination key
+  redirect: "https://mandys.house/thanks/"
 ```
 
-The contact address is live (`placeholder: false`) and shown as `info@mandys.house`.
-Only the form section itself is hidden, because `endpoint` is empty.
+The contact address and form are live, and submissions redirect to `/thanks/`.
 
 So the requirements are narrow:
 
@@ -147,14 +150,13 @@ Four changes, all small.
 
 ```yaml
 # _data/contact.yml
-placeholder: false
 email: "info@mandys.house"
 endpoint: "https://api.web3forms.com/submit"
 email_field: "email"
 ```
 
-`placeholder: false` reveals the address in the contact card. That is already the live
-setting for `info@mandys.house`; adding `endpoint` is the switch that turns the form on.
+The endpoint is live for `info@mandys.house`; setting `endpoint` is the switch that turns
+the form on.
 
 ### 2. Add the provider's hidden fields, generically
 
@@ -232,7 +234,7 @@ three years, configurable down to seven days — set it short).
 
 ## Testing checklist
 
-Before switching `placeholder` to `false`:
+Before relying on the live form:
 
 - [ ] Submit the form with JavaScript disabled. You land on `/thanks/`.
 - [ ] Submit with JavaScript on. Same destination.

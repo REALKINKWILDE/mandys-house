@@ -2,7 +2,7 @@
 layout: page
 title: "Privacy"
 subtitle: "What this site knows about you, which is almost nothing."
-description: "Mandy’s House privacy policy: no analytics, no cookies, no tracking, no newsletter. Just a theme preference stored in your browser."
+description: "Mandy’s House privacy policy: no analytics, no cookies, no tracking. Your theme preference stays in your browser; the contact form uses Web3Forms."
 permalink: /privacy/
 eyebrow: "Legal"
 ---
@@ -10,7 +10,7 @@ Short version: this site doesn't track you, and there's nothing to opt out of.
 
 ## What I collect
 
-**Nothing.** There is no analytics script, no advertising pixel, no social embed, no
+**Nothing as you browse.** There is no analytics script, no advertising pixel, no social embed, no
 session recording tool and no newsletter signup. I don't know how many people visit, what
 pages they read, or where they came from. If you choose to send a message through the
 contact form, the form provider handles it as described under [Contact form](#contact-form).
@@ -59,9 +59,9 @@ needs to be kept.
 
 ## Outbound links
 
-The site links to external resources, and the support page links to payment providers.
-Once you follow a link, that provider's privacy policy applies, not mine. I don't embed
-third-party widgets or load external fonts or scripts on any page.
+The site links to external resources, and the support page will link to payment providers
+once tip links are live. Once you follow a link, that provider's privacy policy applies,
+not mine. I don't embed third-party widgets or load external fonts or scripts on any page.
 
 ## Children
 
@@ -71,7 +71,8 @@ explicit imagery, but the subject matter is adult.
 ## Your rights
 
 Because I hold no personal data unless you email me or use the contact form: there is
-nothing to export, and nothing to delete except our correspondence. Ask and I'll delete it.
+nothing to export, and nothing to delete except our correspondence. Ask and I'll delete our
+correspondence and request deletion of any contact-form submission held by Web3Forms.
 
 ## Changes
 
@@ -79,4 +80,4 @@ If this policy changes — for example if I ever add a privacy-respecting, cooki
 analytics tool — it will be updated here with a date, and it will be described in plain
 language rather than a paragraph of legalese.
 
-<p class="muted">Last updated: December 2026.</p>
+<p class="muted">Last updated: 15 December 2026.</p>

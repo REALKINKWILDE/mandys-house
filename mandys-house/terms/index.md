@@ -31,6 +31,14 @@ everything is current or correct — platforms change, and I'm one person. Where
 time-sensitive it is flagged. If you find an error, telling me is genuinely useful:
 see the [contact page]({{ '/contact/' | relative_url }}).
 
+## Messages and contact
+
+The [contact page]({{ '/contact/' | relative_url }}) lists the ways to get in touch. If you
+use the contact form, don't send unlawful, threatening or abusive material, or someone
+else's private information without their consent. Messages are processed as described in
+the [privacy policy]({{ '/privacy/' | relative_url }}). I read every message, but I can't
+promise a reply to every one.
+
 ## No guarantees
 
 Nothing here promises income, ranking, followers or outcomes. Results depend on your
@@ -74,4 +82,4 @@ I'm not responsible for their content, accuracy or privacy practices.
 
 These terms may be updated as the site changes. The date below will change with them.
 
-<p class="muted">Last updated: December 2026.</p>
+<p class="muted">Last updated: 15 December 2026.</p>

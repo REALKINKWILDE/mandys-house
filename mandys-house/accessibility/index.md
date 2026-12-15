@@ -75,11 +75,11 @@ them than claim a clean sheet.
 
 - **Links to other sites.** Guides cite Stripchat's own help centre and other external
   sources. Those pages are not mine to fix.
-- **The contact form is not live yet.** Until it is enabled, the page shows the address as
-  being set up and offers email and Telegram instead. When the form is switched on,
-  submissions will be handled by a third-party form provider, and this page will say which
-  one and what it receives.
-- **Tip and social links are placeholders** while the site is being finished.
+- **The contact form hands off to a third party.** It posts to Web3Forms, which processes
+  the submission before emailing it to me. The provider's own processing and error pages
+  are outside my control; the [privacy policy]({{ '/privacy/' | relative_url }}#contact-form)
+  describes what it receives.
+- **Tip links are placeholders** while the site is being finished.
 
 ### Nothing claimed under disproportionate burden
 
@@ -87,7 +87,7 @@ No part of this site is excluded on the grounds of disproportionate burden.
 
 ## Preparation of this statement
 
-This statement was prepared on **4 December 2026** and last reviewed on **4 December
+This statement was prepared on **4 December 2026** and last reviewed on **15 December
 2026**.
 
 It was prepared by the site owner, not by a third party, using:
@@ -110,7 +110,8 @@ navigation or the content structure changes substantially.
 If something on this site is inaccessible to you, I want to know — a specific page, what you
 were trying to do, and the browser or assistive technology you were using is enough to start.
 
-- The [contact page]({{ '/contact/' | relative_url }}) has the email address and Telegram.
+- The [contact page]({{ '/contact/' | relative_url }}) has the message form, email address
+  and Telegram.
 - Corrections and accessibility reports are read by me directly, and I aim to reply within a
   few days.
 

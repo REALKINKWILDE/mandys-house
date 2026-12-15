@@ -1,6 +1,4 @@
 # Contact details
-# Set placeholder: true to hide the address while it is being changed.
-placeholder: false
 email: "info@mandys.house"
 
 # Leave empty to hide the form (email only).

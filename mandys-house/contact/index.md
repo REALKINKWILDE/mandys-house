@@ -2,7 +2,7 @@
 layout: page
 title: "Contact"
 subtitle: "Corrections, questions, and things I got wrong."
-description: "How to contact Mandy’s House — corrections, guide requests and press."
+description: "How to contact Mandy’s House: send a message through the form, email info@mandys.house, or find the house on Telegram."
 permalink: /contact/
 eyebrow: "Contact"
 ---
@@ -17,11 +17,6 @@ usually within a few days.
 
 <div class="contact-card">
   <p class="contact-card__label">Email</p>
-  {% if site.data.contact.placeholder %}
-  <p class="contact-card__address"><em>Address being set up</em></p>
-  <p class="muted">The mailbox is not live yet. Corrections are still welcome once it is — the
-  platform documentation remains the final word in the meantime.</p>
-  {% else %}
   <p class="contact-card__address">
     <a href="mailto:{{ site.data.contact.email }}">{{ site.data.contact.email }}</a>
   </p>
@@ -33,7 +28,6 @@ usually within a few days.
   >
     Copy address
   </button>
-  {% endif %}
 </div>
 
 <div class="contact-card">
