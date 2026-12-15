@@ -15,7 +15,10 @@
 {%- if notice and notice != '' -%}
   <aside class="notice" aria-label="Site notice">
     <div class="wrap">
-      <p class="notice__text">{{ notice }}</p>
+      <p class="notice__text">
+        <span class="notice__badge">Site notice</span>
+        <span>{{ notice }}</span>
+      </p>
     </div>
   </aside>
 {%- endif -%}

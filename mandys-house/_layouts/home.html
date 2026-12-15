@@ -243,8 +243,8 @@ body_class: "home"
   {%- endif -%}
 
   {%- comment -%} ── MANIFESTO ──────────────────────────────────────────{%- endcomment -%}
-  <section class="field field--butter" aria-label="What this site is for">
-    <div class="wrap">
+  <section class="field field--butter quote-wall-band" aria-label="What this site is for">
+    <div class="wrap quote-wall">
       <span class="quote-wall__mark" aria-hidden="true">“</span>
       <p class="quote-wall__text">
         No hype. No invented numbers. Just what the platform <em>actually</em> does — and how to
@@ -461,11 +461,7 @@ body_class: "home"
 
       {% include testimonial.html %}
 
-      <p class="promise__cta">
-        <a class="btn btn--ghost" href="{{ '/support/' | relative_url }}"
-          >How to support the site</a
-        >
-      </p>
+      {% include support-cta.html %}
     </div>
   </section>
 </main>

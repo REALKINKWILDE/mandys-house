@@ -13769,3 +13769,406 @@ a:hover .topic-card__name,
   color: var(--accent-hover);
   text-decoration-thickness: 2.5px;
 }
+
+/* ══════════════════════════════════════════════════════════════════════════
+   EDITORIAL RESTORE + UX FIXES
+   Big magazine display scale, editorial masthead/nav, quote centring,
+   support CTA component, alert notice colour, and a solid mega-menu hover
+   bridge.
+   ══════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --alert-bg: light-dark(#9e0b2e, #ff6b86);
+  --alert-ink: light-dark(#fff8fa, #170208);
+  --alert-border: light-dark(#6f0a24, #b3123b);
+}
+
+/* ── Header: editorial masthead nav + reliable mega hover ─────────────── */
+
+@media (max-width: 70rem) {
+  .nav {
+    display: none;
+  }
+
+  .header-tools .nav__support {
+    display: none;
+  }
+
+  .drawer {
+    display: block;
+  }
+
+  .mn-list a,
+  .mn-group__label,
+  .drawer__title span {
+    font-size: var(--step--2);
+  }
+}
+
+@media (min-width: 70.0625rem) {
+  .drawer {
+    display: none;
+  }
+
+  .site-header__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-s);
+  }
+
+  .brand,
+  .header-tools {
+    align-self: center;
+  }
+
+  .header-tools {
+    justify-self: end;
+    margin-inline-start: 0;
+  }
+
+  .nav {
+    display: flex;
+    align-self: stretch;
+    justify-self: center;
+    margin-inline-start: 0;
+  }
+
+  .nav__list {
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .nav__item {
+    align-items: stretch;
+  }
+
+  .nav__link {
+    display: inline-flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 0.65rem;
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--ink-2);
+  }
+
+  .nav__link:hover,
+  .nav__link:focus-visible,
+  .nav__link[aria-current="page"] {
+    color: var(--accent-hover);
+    background: transparent;
+  }
+
+  .nav__item + .nav__item::before {
+    align-self: center;
+    height: 1.05rem;
+    margin-inline: 0.35rem 0.45rem;
+    background: var(--line-strong);
+    opacity: 0.55;
+  }
+
+  .nav__link::after {
+    inset-block-end: 0.55rem;
+    background: var(--accent);
+  }
+
+  .mega {
+    top: 100%;
+  }
+
+  /* Invisible bridge so pointer travel across the header rule never drops hover */
+  .mega::before {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    inset-block-start: -1rem;
+    height: 1rem;
+  }
+
+  .mega__title {
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 1.3rem + 0.7vw, 1.875rem);
+    line-height: 1.15;
+  }
+
+  .mega__kicker,
+  .mega__feature-kicker {
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .mega__list a,
+  .mega__list--lead a,
+  .mega__more {
+    font-size: var(--step--2);
+  }
+
+  .mega__feature strong {
+    font-size: 1.25rem;
+  }
+}
+
+/* ── Editorial masthead + label voice ──────────────────────────────────── */
+
+.masthead__issue {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+@media (min-width: 48rem) {
+  .masthead__inner {
+    font-family: var(--font-mono);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+}
+
+.chapter__kicker,
+.opener__kicker,
+.pin,
+.fold__brief-m {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ── Hero: bigger magazine cover scale and tall photo strip ───────────── */
+
+.hero__copy {
+  padding-block: clamp(2.25rem, 4vw, 4.5rem);
+  padding-inline: var(--gutter) var(--space-l);
+}
+
+.hero__copy-inner {
+  max-width: 36rem;
+}
+
+.hero__title {
+  max-width: 13ch;
+  margin-block: var(--space-s) var(--space-m);
+  font-size: clamp(2.25rem, 1.45rem + 3.1vw, 4rem);
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+}
+
+.hero__lede {
+  max-width: 44ch;
+  font-size: var(--step-1);
+  line-height: 1.55;
+}
+
+.hero__media img {
+  height: clamp(20rem, 42vw, 38rem);
+}
+
+.hero__strip {
+  padding-block: var(--space-m);
+}
+
+.hero__strip img {
+  aspect-ratio: 3 / 4;
+  height: clamp(14rem, 22vw, 20rem);
+  max-height: none;
+  object-fit: cover;
+}
+
+@media (max-width: 40rem) {
+  .hero__strip img {
+    aspect-ratio: 3 / 4;
+    height: 13rem;
+  }
+}
+
+/* ── Headings: big display layer, body stays calm ─────────────────────── */
+
+h1.chapter__title,
+.opener__title,
+.guide-hero__title,
+.cover__title {
+  font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+h2.chapter__title,
+.section__title,
+.ed-head__title,
+.book-index__title,
+.path__title,
+.lead-story__title,
+.archive__year-title,
+.spread__title {
+  font-size: clamp(1.875rem, 1.45rem + 1.5vw, 2.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+}
+
+.fold__title {
+  font-size: clamp(1.75rem, 1.4rem + 1.1vw, 2.25rem);
+  line-height: 1.14;
+}
+
+.feature__title {
+  font-size: clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem);
+  line-height: 1.2;
+}
+
+.about-band .about-band__statement {
+  font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.5rem);
+  line-height: 1.18;
+}
+
+/* ── Quote wall: actually centred through the new wrapper class ───────── */
+
+.quote-wall-band .wrap {
+  padding-block: var(--space-2xl) var(--space-xl);
+}
+
+.quote-wall {
+  text-align: center;
+}
+
+.quote-wall__mark {
+  display: block;
+  margin-inline: auto;
+  font-size: clamp(4rem, 8vw, 7rem);
+  line-height: 0.7;
+  color: var(--accent);
+}
+
+.quote-wall__text {
+  max-width: 26ch;
+  margin-inline: auto;
+  margin-block-start: var(--space-s);
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.35rem + 1.5vw, 2.75rem);
+  line-height: 1.22;
+  color: var(--ink);
+}
+
+.quote-wall__text em {
+  color: var(--accent);
+}
+
+.quote-wall__by {
+  margin-block-start: var(--space-s);
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: var(--step--2);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+/* ── Support CTA: its own centred component ───────────────────────────── */
+
+.support-cta {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-xs);
+  max-width: 48rem;
+  margin: var(--space-xl) auto 0;
+  padding: var(--space-xl) var(--space-l);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-card);
+  background: light-dark(#fff0f7, #2b0c22);
+  box-shadow: 0 24px 60px -42px light-dark(rgb(143 13 70 / 0.45), rgb(0 0 0 / 0.55));
+  text-align: center;
+}
+
+.support-cta__icon {
+  width: 2rem;
+  height: 2rem;
+  color: var(--accent);
+}
+
+.support-cta__kicker {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.support-cta__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.support-cta__text {
+  max-width: 46ch;
+  margin: 0;
+  font-size: var(--step-0);
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+.support-cta .btn {
+  justify-self: center;
+  margin-block-start: var(--space-xs);
+}
+
+/* ── Alert notice: traffic-light crimson, AAA contrast ────────────────── */
+
+.notice {
+  background: var(--alert-bg);
+  color: var(--alert-ink);
+  border-block-start: 3px solid var(--alert-border);
+}
+
+.notice .wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.notice__text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem 0.9rem;
+  padding-block: 0.7rem;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--step--1);
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--alert-ink);
+}
+
+.notice__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.16rem 0.6rem;
+  border: 1px solid currentcolor;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+@media (min-width: 70.0625rem) {
+  .mega {
+    max-height: calc(100dvh - var(--header-h));
+    overflow-y: auto;
+  }
+}

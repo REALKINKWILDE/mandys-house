@@ -171,14 +171,19 @@
     if (!mega.id) mega.id = "mega-" + (index + 1);
     trigger.setAttribute("aria-controls", mega.id);
     trigger.setAttribute("aria-expanded", "false");
+    var closeTimer = 0;
     var setExpanded = function (open) {
       trigger.setAttribute("aria-expanded", open ? "true" : "false");
     };
     item.addEventListener("pointerenter", function () {
+      window.clearTimeout(closeTimer);
       setExpanded(true);
     });
     item.addEventListener("pointerleave", function () {
-      setExpanded(false);
+      window.clearTimeout(closeTimer);
+      closeTimer = window.setTimeout(function () {
+        setExpanded(false);
+      }, 160);
     });
     item.addEventListener("focusin", function () {
       setExpanded(!item.classList.contains("mega-dismissed"));
