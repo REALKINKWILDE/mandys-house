@@ -11035,7 +11035,7 @@ body {
 .form textarea,
 .form select,
 .search__form {
-  border-radius: var(--radius-control);
+  border-radius: 0;
 }
 
 /* ── colour fields: theme-aware pastel / deep plum ────────────────────── */
