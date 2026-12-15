@@ -12,7 +12,8 @@ Short version: this site doesn't track you, and there's nothing to opt out of.
 
 **Nothing.** There is no analytics script, no advertising pixel, no social embed, no
 session recording tool and no newsletter signup. I don't know how many people visit, what
-pages they read, or where they came from.
+pages they read, or where they came from. If you choose to send a message through the
+contact form, the form provider handles it as described under [Contact form](#contact-form).
 
 ## Cookies
 
@@ -44,9 +45,15 @@ linking your work identity to your legal name.
 
 ## Contact form
 
-The contact form sends your message through a third-party form service. That service
-receives your name, email address and message so it can pass them to me. It keeps its own
-privacy policy. I use your details only to reply, and I never add them to a mailing list.
+The contact form is processed by Web3Forms, a third-party form service that accepts the
+submission and forwards it to my inbox. Web3Forms receives your name, email address,
+message, topic, IP address and browser details so it can deliver and filter the message.
+Its own privacy policy is at [web3forms.com/privacy](https://web3forms.com/privacy).
+
+Web3Forms stores submissions on AWS for its configured retention period, up to three years
+by default. I use your details only to reply, and I never add them to a mailing list. I keep
+the message until our conversation is resolved, and I delete correspondence that no longer
+needs to be kept.
 
 {% endif %}
 
@@ -63,8 +70,8 @@ explicit imagery, but the subject matter is adult.
 
 ## Your rights
 
-Because I hold no personal data unless you email me: there is nothing to export, and
-nothing to delete except our correspondence. Ask and I'll delete it.
+Because I hold no personal data unless you email me or use the contact form: there is
+nothing to export, and nothing to delete except our correspondence. Ask and I'll delete it.
 
 ## Changes
 

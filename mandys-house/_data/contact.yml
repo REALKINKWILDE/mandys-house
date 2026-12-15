@@ -4,10 +4,16 @@ placeholder: false
 email: "info@mandys.house"
 
 # Leave empty to hide the form (email only).
-# Example: "https://formspree.io/f/xxxxxxxx"
-endpoint: ""
+# The contact form posts directly to Web3Forms; no JavaScript is required.
+endpoint: "https://api.web3forms.com/submit"
 
 # Name of the field used by your form service for the reply address.
 email_field: "email"
 
 response_time: "Usually within a few days"
+
+# Hidden fields passed through to the form provider. The Web3Forms access key is
+# public by design (it identifies the destination inbox, not a secret).
+hidden:
+  access_key: "853d3f3d-5692-42a5-9254-a3661a5e2f89"
+  redirect: "https://mandys.house/thanks/"

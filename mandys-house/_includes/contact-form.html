@@ -3,6 +3,13 @@
   <section class="form-wrap" aria-labelledby="form-title">
     <h2 id="form-title">Or send a message</h2>
     <form class="form" action="{{ c.endpoint }}" method="POST">
+      {%- for field in c.hidden %}
+        <input type="hidden" name="{{ field[0] | escape }}" value="{{ field[1] | escape }}">
+      {%- endfor %}
+      <div hidden aria-hidden="true">
+        <label for="cf-website">Leave this field empty</label>
+        <input id="cf-website" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off">
+      </div>
       <div class="form__row">
         <label for="cf-name">Name <span class="req">(required)</span></label>
         <input id="cf-name" name="name" type="text" autocomplete="name" required>

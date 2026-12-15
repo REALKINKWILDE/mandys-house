@@ -9,9 +9,8 @@ eyebrow: "Contact"
 <!--
   OWNER NOTES (not rendered):
   • The email address is set in `_data/contact.yml`.
-  • To enable the contact form, set `endpoint:` in _data/contact.yml to a form
-    service URL (Formspree, Basin, Getform…). It posts as a normal HTML form,
-    so it works without JavaScript.
+  • The contact form posts to Web3Forms via `_data/contact.yml`; it is a normal
+    HTML POST, so it works without JavaScript and redirects to `/thanks/`.
 -->
 The fastest way to reach me is email. I read everything and I reply to most things,
 usually within a few days.
