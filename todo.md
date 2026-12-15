@@ -55,8 +55,7 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
       *Fix: derive status from the shifted date or add `scheduled`/`planned` and keep tracker consistent.*
 - [x] **Enforce meta description lengths.**
       Done: rewrote all 57 out-of-range daily article descriptions (plus the short roundup, 7 guide descriptions and support page) to 110–165 chars in the master sources, regenerated `_posts/` and `_guides/`, and added a blocking description-length check to `check_prose.py` (422 descriptions checked, 0 out of range).
-- [ ] **Validate guide source metadata.**
-      Guide sources have no front matter; titles/levels/order are inferred from H1s and directories.
-      *Fix: validate every guide has an H1, level and order; reject orphans.*
+- [x] **Validate guide source metadata.**
+      Done: `_build/migrate.py` validates every `cam-guides/` source before migration — exactly one leading H1, valid level/pathway and contiguous filename order, required description (110–165 chars), ISO date, non-empty `related` list whose slugs all resolve, no unknown front-matter keys, no duplicate slugs/orders and no orphan guide files. Errors fail `npm run content:check` (and block `content:write`) in CI; all 37 existing guides pass.
 - [x] **Do the missing frontend deep pass.**
       Done: ran Lighthouse 13.8 (mobile + desktop) and a manual keyboard/screen-reader/PWA pass. Fixed the guidebook cover numeral contrast (opacity .55; a11y 100), made above-fold opener/hero images eager with `fetchpriority="high"` (news mobile LCP 2.3s → 1.3s, 100), moved scroll measurements off startup, replaced the notice `offsetHeight` write with CSS clearance, switched back-to-top visibility to an IntersectionObserver on a static sentinel, and deferred offscreen home sections with `content-visibility`. Verified skip link, mega-menu focus/Escape, theme toggle, drawer focus trap/Escape, search filter, landmarks/heading order and PWA offline registration. Final Lighthouse run: every tested template scores 99–100 across Performance, Accessibility, Best Practices and SEO (home mobile 99; all other tested pages 100).

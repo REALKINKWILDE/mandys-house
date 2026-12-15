@@ -557,6 +557,12 @@ python3 _build/migrate.py --force     # rebuild _guides/ and _posts/ from the so
 python3 _build/make_pages.py          # rebuild news/category/<slug>/ pages + feeds
 ```
 
+Before writing anything, `migrate.py` validates every guide source under `cam-guides/`:
+exactly one leading H1, a valid level/pathway and contiguous filename order, required
+front matter (`description` 110–165 chars, `related` slugs that resolve, ISO `date`;
+optional `title`), no unknown front-matter keys, no duplicate slugs/orders and no orphan
+guide files. It also validates article categories against `cam-news/tracker.json`.
+
 `migrate.py` shifts every date, rewrites cross-links to site URLs, strips duplicate H1s
 and writes front matter. It stages the output in a temporary directory and refuses to
 replace `_guides/`, `_posts/` or `_data/categories.yml` when they differ unless `--force`

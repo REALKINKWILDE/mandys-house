@@ -51,8 +51,10 @@ the text. Never draw platform interface or menu paths; they change. See
 
 - **One page, one job.** Split pages that mix a beginner setup task with advanced strategy.
 - **Metadata is part of the writing.**
-  - Guides use front matter such as `title`, `level`, `order`, `subtitle`, `description`,
-    `reading_time` and `related`. Match the fields the generator expects.
+  - Guide sources in `cam-guides/` require `description` (110–165 chars), `related`
+    (existing guide slugs) and `date` (YYYY-MM-DD); `title` is optional. Level and order
+    come from the path/filename, and the generated copy adds `level`, `order`, `subtitle`
+    and `reading_time`. `npm run content:check` validates these fields before CI.
   - Articles use their day, title, category and description fields.
   - Pages and resources use `title`, `description`, `eyebrow` and `permalink` where that
     layout uses them.

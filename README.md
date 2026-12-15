@@ -49,8 +49,11 @@ npm run content     # cam-guides/ + cam-news/  ->  _guides/, _posts/, _data/
 So the edit loop for a guide or article is:
 
 1. Edit the source file in `cam-guides/` or `cam-news/`. Those directories are the
-   master copy. Guide sources may carry optional front matter (`title`, `description`,
-   `related`, `date`); everything else is derived from the Markdown.
+   master copy. Guide sources require YAML front matter (`description`, `related`, `date`;
+   `title` optional) and exactly one leading H1. Level and order come from the path
+   (`cam-guides/<level>/NN-slug.md` or `cam-guides/safety/<pathway>/NN-slug.md`);
+   `migrate.py` rejects orphan files, unknown keys, bad metadata and unresolved related
+   slugs before regenerating.
 2. Run `npm run content`. It builds into a temporary directory and compares the result
    with the tracked files. If nothing changed it exits cleanly; if the output drifted it
    lists the changed files and refuses to overwrite them.
@@ -58,8 +61,8 @@ So the edit loop for a guide or article is:
    `_guides/`, `_posts/`, `_data/categories.yml` and the generated category pages.
 4. Commit the source change and the regenerated files under `mandys-house/`.
 
-`npm run content:check` is the read-only form used by CI; it fails the build if the
-tracked generated files do not match the sources.
+`npm run content:check` is the read-only form used by CI; it validates guide metadata and
+fails the build if the tracked generated files do not match the sources.
 
 `_guides/` and `_posts/` inside the site are generated — don't hand-edit them, they'll be
 overwritten.
@@ -153,9 +156,11 @@ with its placeholder content.
 ### Guides (`cam-guides/`)
 
 Guides have no publish schedule and no status field. Edit the Markdown in
-`cam-guides/<level>/NN-slug.md` (or `cam-guides/safety/<pathway>/NN-slug.md`). Optional
-front matter can set `title`, `description`, `related` and `date`; everything else is
-taken from the heading and body. Then run `npm run content` and `npm run content:write` in
+`cam-guides/<level>/NN-slug.md` (or `cam-guides/safety/<pathway>/NN-slug.md`). Every source
+needs YAML front matter with `description` (110–165 chars), `related` slugs that exist and
+an ISO `date`; `title` is optional and defaults to the H1. The guide must have exactly one
+leading H1, a valid level/pathway and contiguous order in its filename (see
+`cam-guides/README.md`). Then run `npm run content` and `npm run content:write` in
 `mandys-house/`, and commit the source and regenerated files together in a pull request.
 
 ## Running the site locally
