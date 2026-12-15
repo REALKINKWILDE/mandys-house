@@ -20,6 +20,25 @@ Use the issue form that fits your report:
 Blank issues are turned off, so every report arrives with a label and enough
 detail to act on.
 
+## Issue labels
+
+The issue forms apply the first label automatically. The triage workflow
+(`.github/workflows/triage.yml`) adds `needs-triage` to every new issue and adds
+`platform-fact` or `safety` when the content-change form reports those kinds.
+
+| Label           | Applied by                                      |
+| --------------- | ----------------------------------------------- |
+| `bug`           | Bug report form                                 |
+| `enhancement`   | Improvement form                                |
+| `content`       | Content change form                             |
+| `needs-triage`  | Triage workflow, always                         |
+| `platform-fact` | Triage workflow, Outdated platform fact report  |
+| `safety`        | Triage workflow, Safety concern report          |
+
+These six labels must exist in the repository settings. All are present today;
+if the repository is recreated, create them before enabling the triage workflow,
+otherwise `gh issue edit` will fail when it tries to add them.
+
 ## Code of Conduct
 
 Everyone who takes part agrees to the [Code of Conduct](CODE_OF_CONDUCT.md).

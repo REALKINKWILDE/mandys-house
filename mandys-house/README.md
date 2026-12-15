@@ -4,7 +4,7 @@ A static site for **Mandy's House** — straight-talking, safety-first guides fo
 starting out on Stripchat. Built with Jekyll 4 and deployed to GitHub Pages with GitHub
 Actions.
 
-- **31 in-depth guides** in three levels (starter / intermediate / advanced)
+- **37 in-depth guides**: 13 starter, 10 intermediate, 8 advanced and 6 safety-track guides
 - **365 daily articles** plus **12 monthly roundups**
 - **No JavaScript required** — everything readable and navigable without it
 - Light/dark theme that follows the OS and can be overridden
@@ -15,7 +15,7 @@ Actions.
 ## Quick start
 
 ```bash
-# Ruby 3.1+ (bundler) and Node 22.22+ (tooling only — stylelint 18 needs it)
+# CI uses Ruby 3.3 and Node 24; package.json also allows Node 22.22+, 24.15+ or 26+
 bundle install
 npm install
 
@@ -53,7 +53,7 @@ bundle exec jekyll serve --baseurl /repo-name
 | `npm run css:prefix` | Prefix `_site/assets/css/main.css` only |
 | `npm run format` | Prettier across templates, JS, CSS, YAML, JSON |
 | `npm run format:check` | Fail if anything is unformatted (CI) |
-| `npm run lint` | ESLint + Stylelint + markdownlint |
+| `npm run lint` | ESLint + Stylelint + markdownlint + prose checks |
 | `npm run check` | Format check → lint → build → link/HTML checks |
 | `npm run content` | Regenerate in a temp dir; list drift and refuse to overwrite if it differs |
 | `npm run content:write` | Accept the regeneration and replace `_posts/`, `_guides/`, category pages |
@@ -74,12 +74,12 @@ into the service worker.
 formatting rules are off because the CSS is organised in cascade layers, where source order
 is not a reliable signal.
 
-**markdownlint** runs over all 417 markdown files. Line length, inline HTML and
+**markdownlint** runs over all 427 markdown files in `mandys-house/`. Line length, inline HTML and
 heading-in-front-matter rules are off because the guides are long-form prose; structural
 rules (blank lines around headings, lists, tables and fences) are on. `_build/migrate.py`
 normalises that spacing, so regenerated content stays clean.
 
-CI runs formatting and all three linters on every push via `.github/workflows/lint.yml`.
+CI runs formatting, linting (including prose) and the content drift check on every push via the `quality` job in `.github/workflows/pages.yml`.
 `.editorconfig` keeps editors consistent (2-space, LF, final newline).
 
 ---
@@ -92,8 +92,8 @@ This repository is set up for **`REALKINKWILDE/mandys-house`** and serves
 
 1. Create the repository (public — Pages on a private repo needs a paid plan), then push
    this folder to `main`.
-2. `.github/workflows/pages.yml` **at the repository root** runs three gates: format/lint →
-   build + link/sitemap audit → deploy. Only `main` deploys; pull requests run the checks
+2. `.github/workflows/pages.yml` **at the repository root** runs three gates: format/lint/content drift →
+   build + PWA/link/sitemap audit → deploy. Only `main` deploys; pull requests run the checks
    without publishing. Daily 06:17 UTC runs (retried at 12:17 UTC) publish the next
    scheduled article.
 3. Pages itself is enabled once with `build_type: workflow`, and the workflow keeps reading
@@ -227,7 +227,7 @@ index, category pages, sitemap and feeds all reflect only what is live.
 
 ## Design system
 
-- **One stylesheet**, `assets/css/main.css`, ~1,900 lines, organised in CSS cascade layers
+- **One stylesheet**, `assets/css/main.css`, ~15,000 lines, organised in CSS cascade layers
   (`reset → tokens → base → layout → components → utilities`). No Sass, no build step.
 - **Colour** uses `light-dark()` with `color-scheme`, so light and dark are declared once
   and the OS preference is followed. `html[data-theme]` overrides it; the choice is saved
@@ -470,7 +470,7 @@ Liquid so they inherit `url` and `baseurl`:
 | File | Contents |
 |---|---|
 | `sitemap-pages.xml` | Standalone pages: home, about, contact, support, resources, legal |
-| `sitemap-guides.xml` | 31 guides plus the guides index and three level hubs |
+| `sitemap-guides.xml` | 37 guides plus the guides index and three level hubs |
 | `sitemap-journal.xml` | Articles, roundups, news index + pagination, category pages, archive |
 | `sitemap-images.xml` | Optional — only linked once `_data/images.yml` has entries |
 
@@ -512,7 +512,7 @@ that every `<loc>` resolves to a built file.
 ### The human-readable page
 
 `/sitemap/` is the HTML counterpart — same structure, written for people. It lists every
-section, all 31 guides (numbered by level), the topics that actually have published
+section, all 37 guides (numbered by level), the topics that actually have published
 articles, the live roundups, resources and site pages, and an **expandable list of every
 article**, grouped by month.
 

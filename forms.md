@@ -36,13 +36,16 @@ The form already exists in `_includes/contact-form.html` and posts four fields:
 It is hidden until `endpoint` is set in `_data/contact.yml`:
 
 ```yaml
-# _data/contact.yml
-placeholder: true
-email: "hello@mandyshouse.example"
+# _data/contact.yml (current values)
+placeholder: false
+email: "info@mandys.house"
 endpoint: ""            # ← set this to switch the form on
 email_field: "email"
 response_time: "Usually within a few days"
 ```
+
+The contact address is live (`placeholder: false`) and shown as `info@mandys.house`.
+Only the form section itself is hidden, because `endpoint` is empty.
 
 So the requirements are narrow:
 
@@ -145,12 +148,13 @@ Four changes, all small.
 ```yaml
 # _data/contact.yml
 placeholder: false
+email: "info@mandys.house"
 endpoint: "https://api.web3forms.com/submit"
 email_field: "email"
 ```
 
-`placeholder: false` reveals the address in the contact card. Only flip it once `email:`
-holds a real mailbox — right now it is still `hello@mandyshouse.example`.
+`placeholder: false` reveals the address in the contact card. That is already the live
+setting for `info@mandys.house`; adding `endpoint` is the switch that turns the form on.
 
 ### 2. Add the provider's hidden fields, generically
 
@@ -161,7 +165,7 @@ data file carry any hidden fields:
 # _data/contact.yml
 hidden:
   access_key: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
-  redirect: "https://realkinkwilde.github.io/mandys-house/thanks/"
+  redirect: "https://mandys.house/thanks/"
 ```
 
 …and in `_includes/contact-form.html`, immediately inside `<form>`:

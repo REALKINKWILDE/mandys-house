@@ -3,15 +3,15 @@
 An audit of the 37 guides plus the instructional patterns worth adopting. Written for
 whoever edits the guides next, not for visitors.
 
-Audited 8 December 2026. Numbers come from `_guides/**/*.md` and the built site.
+Audited 8 December 2026; measurements refreshed 15 December 2026. Numbers come from `_guides/**/*.md` and the built site.
 
 ---
 
 ## The short version
 
 The prose is fine. Reading age, sentence length and structure all sit where they should.
-What the guides lack is **shape**: 21 of 37 have no ordered sequence, and **none of the 37
-contains a single image**. Instructions are written as sentences inside sections, which
+What the guides lacked was **shape**: before this pass 21 of 37 had no ordered sequence, and **none of the 37
+contained a single image**. Instructions are written as sentences inside sections, which
 works when you are reading and fails when you are setting up a ring light with both hands
 busy.
 
@@ -30,20 +30,21 @@ Both are now in `assets/css/main.css` and used across 21 of the 37 guides.
 
 | Measure | Value |
 | --- | --- |
-| Guides | 37 (13 starter, 8 intermediate, 8 advanced, 8 safety) |
-| Total words | 31,563 |
-| Mean length | 853 words (range 563–1,479) |
+| Guides | 37 (13 starter, 10 intermediate, 8 advanced, 6 safety) |
+| Total words | 31,897 |
+| Mean length | 862 words (range 541–1,490) |
 | H2 sections per guide | 7–13 |
-| Guides with a numbered sequence | 16 |
-| Guides with no sequence at all | 21 |
-| Guides with a table | 14 |
-| Guides ending in a checklist | 37 |
+| Guides with a `.steps` sequence | 20 |
+| Guides with any numbered list | 25 |
+| Guides with no numbered sequence | 12 |
+| Guides with a table | 15 |
+| Guides ending in a checklist | 36 (the launch plan closes with a rules section) |
 | **Images in any guide** | **0** |
 
 Two more figures worth knowing:
 
-- The six safety guides run 1,382–1,479 words, roughly double a starter guide, and carry
-  the most consequential content on the site.
+- The six safety guides run 1,397–1,490 words, roughly one and a half to two and a half
+  times a starter guide, and carry the most consequential content on the site.
 - `analytics-experimentation` and `studio-agency-operations` already run to ten numbered
   items each. The appetite for sequence exists; it just is not standardised.
 
