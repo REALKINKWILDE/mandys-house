@@ -4,7 +4,7 @@ layout: default
 {%- assign person = site.data.people | where: 'key', page.person | first -%}
 {%- if person -%}
   <main id="main" class="page">
-    <header class="opener{% unless person.portrait %} opener--solo{% endunless %}">
+    <header class="opener opener--profile{% unless person.portrait %} opener--solo{% endunless %}">
       <div class="wrap opener__inner">
         <div class="opener__copy">
           <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
