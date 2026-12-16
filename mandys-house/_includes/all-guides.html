@@ -1,0 +1,42 @@
+{%- assign all_guides = site.guides | where_exp: 'g', 'g.level != nil' -%}
+<section class="section all-guides" aria-labelledby="all-title">
+  <header class="chapter__head">
+    <div class="chapter__heading">
+      <p class="chapter__kicker">Everything</p>
+      <h2 class="chapter__title" id="all-title">All {{ all_guides.size }} guides</h2>
+      <p class="chapter__lede">
+        The full Stripchat curriculum in reading order, from your first setup to running the
+        business.
+      </p>
+    </div>
+  </header>
+
+  <div class="guide-columns">
+    {%- for l in site.data.levels %}
+      {%- assign items = site.guides | where: 'level', l.key | sort: 'order' %}
+      <div class="guide-column">
+        <h3 class="guide-column__title">
+          <a href="{{ '/guides/' | append: l.key | append: '/' | relative_url }}">
+            {{- l.name -}}
+          </a>
+          <span>{{ items.size }}</span>
+        </h3>
+        <ol class="guide-column__list">
+          {%- for g in items %}
+            <li>
+              <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+            </li>
+          {%- endfor %}
+        </ol>
+      </div>
+    {%- endfor %}
+  </div>
+
+  <p class="all-guides__more">
+    Also in the house:
+    <a href="{{ '/guides/staying-safe/' | relative_url }}">Staying safe</a>,
+    <a href="{{ '/guides/myclub/' | relative_url }}">My.Club pathway</a>,
+    <a href="{{ '/guidebook/' | relative_url }}">the guidebook</a>, and
+    <a href="{{ '/news/' | relative_url }}">every journal article</a>.
+  </p>
+</section>
