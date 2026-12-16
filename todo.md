@@ -14,8 +14,11 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
 - [x] **Make `npm run content` non-destructive and reproducible.**
       `mandys-house/_build/migrate.py` originally ran `shutil.rmtree` on `_guides/` and `_posts/`, wiping hand-authored edits in 37 guides. Done: guide front matter (`title`, `description`, `related`, `date`) and edited bodies were backported into `cam-guides/` (master copy), `migrate.py` reads that optional front matter, stages output in a temp dir and refuses to overwrite without `--force` (`--check` for CI), `make_pages.py` gained `--check`, `npm run content:write` / `content:check` were added, and `pages.yml` runs `content:check`. Also fixed `normalise_spacing` splitting lists, restored `starts` in `categories.yml`, and regenerated the 227 drifted generated files.
 - [x] **Reconcile indexing/launch state between config and docs.**
-      `mandys-house/_config.yml:26` has `noindex_site: false` (indexable), while `README.md:90`, `mandys-house/README.md:109`, and `analytics.md:200,238` say indexing is off. `README.md:96` also claims "GitHub Pages still does the building", contradicting the Actions build/deploy in `pages.yml:87-149`.
-      *Fix: confirm the intended state, update the three docs, and correct the deploy description.*
+      `mandys-house/_config.yml:26` has `noindex_site: false` (indexable), while `README.md:90`
+      and `mandys-house/README.md:109` say indexing is off. `README.md:96` also claims
+      "GitHub Pages still does the building", contradicting the Actions build/deploy in
+      `pages.yml:87-149`.
+      *Fix: confirm the intended state, update the docs, and correct the deploy description.*
 - [x] **Stop `categories.yml` regeneration from breaking category pages.**
       `migrate.py:499-503` writes only `name/slug/order/count`, dropping `starts`, which `mandys-house/news/categories/index.html:58` renders. Category names also disagree between article front matter, `tracker.json`, and `_build/make_pages.py:16-29`:
       - `Wellbeing` (15) + `Mindset & Health` (16) split one topic → 13 categories instead of 12.
