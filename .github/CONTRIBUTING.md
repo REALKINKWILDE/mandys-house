@@ -2,7 +2,7 @@
 
 Thanks for helping. This site gives safety-first, plain-English guides to new
 Stripchat models. Every change must keep it accurate, accessible, and free of
-trackers.
+ad trackers and cookies.
 
 ## Before you open an issue
 
@@ -52,10 +52,13 @@ It is short and written in plain English. Safety comes before everything else.
   `.agents/skills/stripchat/references/deslop.md`.
 - **Source platform facts.** Payout amounts, rules, fees, features, and screen
   paths must cite the official Stripchat page and the date you checked it.
-- **No tracking.** The site loads no third-party fonts, scripts, ads, or
-  analytics. Any change that adds a third-party request will fail the build. The page CSP
-  in `mandys-house/_includes/head.html` enforces the same boundary in visitors' browsers;
-  changing allowed origins is a security decision, not a routine edit.
+- **No ad tracking.** The site loads no third-party fonts, ads, cookies, or ad trackers.
+  The single reviewed exception is the production-gated, cookieless Umami Cloud analytics
+  script, allowlisted in `mandys-house/_build/check_links.py` and permitted by the CSP in
+  `mandys-house/_includes/head.html`. Any other third-party request fails the build. The
+  CSP enforces the same boundary in visitors' browsers, so changing allowed origins is a
+  security decision, not a routine edit. Any analytics change must also update the privacy
+  policy and the public copy that describes it.
 
 ## Pull requests
 

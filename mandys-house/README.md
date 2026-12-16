@@ -131,6 +131,7 @@ log reports the current state on every run.
 | Canonical origin | `_config.yml` → `url` | `https://mandys.house`. Canonical URLs, sitemaps, feeds, `robots.txt` and social cards all derive from it, so keep it in step with the custom domain. |
 | Email address | `_data/contact.yml` → `email` | `info@mandys.house`. `stephen@mandys.house` is on the founder's profile in `_data/people.yml`; `admin@mandys.house` is the technical and abuse address and is not published. |
 | Contact form | `_data/contact.yml` → `endpoint`, `hidden` | Web3Forms is live; submissions redirect to `/thanks/` and are disclosed on the privacy page. |
+| Analytics | `_includes/head.html` + `_build/check_links.py` | Umami Cloud website id `90799533-6aeb-4262-988f-7703d130096c`; production-gated. `cloud.umami.is` is the allowlisted script host, `gateway.umami.is` the event endpoint in the CSP. Change the privacy policy and public copy with it. |
 | Tip links | `_data/support.yml` | Replace the placeholder URLs, then set `placeholder: false`. |
 | Custom domain | GitHub → Settings → Pages | The domain is set there, not by a `CNAME` file in this repo: the Pages action takes the base path from the deployment, so moving to `mandys.house` also empties the project-path prefix. |
 | Repo description / topics | GitHub repo settings | Optional, but helps discoverability. |
@@ -142,9 +143,18 @@ Nothing else needs editing for a first deploy.
 - **Headers via meta:** every normal page carries `<meta name="referrer" content="no-referrer">`
   and a Content-Security-Policy meta tag from `_includes/head.html`. The CSP restricts
   scripts, styles, fonts, images and connections to the site, allows the Web3Forms form
-  endpoint, and blocks objects and frames. GitHub Pages cannot set custom HTTP headers, so
-  `frame-ancestors`, HSTS, COOP and similar header-only controls are not available.
-- **Forms:** the only external submission is the contact form's POST to Web3Forms. Its
+  endpoint and the production-only Umami analytics hosts (`cloud.umami.is` for the script,
+  `gateway.umami.is` for cookieless events), and blocks objects and frames. GitHub Pages
+  cannot set custom HTTP headers, so `frame-ancestors`, HSTS, COOP and similar header-only
+  controls are not available.
+- **Analytics:** production pages load the cookieless Umami Cloud script
+  (`cloud.umami.is/script.js`, website id `90799533-6aeb-4262-988f-7703d130096c`), which
+  sends events to `gateway.umami.is`. The snippet in `_includes/head.html` is gated on
+  `jekyll.environment == "production"`, so local builds and previews do not load it.
+  `check_links.py` allowlists `cloud.umami.is` as the only third-party subresource host,
+  and the privacy policy (dated 16 December 2026) describes what is recorded. It sets no
+  cookies and writes nothing to local storage.
+- **Forms:** the only external form submission is the contact form's POST to Web3Forms. Its
   `access_key` is public by design; the redirect target is fixed to `/thanks/`. Inputs have
   length limits and the form carries a honeypot.
 - **Supply chain:** GitHub secret scanning and push protection are enabled (zero open
@@ -608,7 +618,8 @@ alone. `make_pages.py --check` does the same comparison for the category pages.
 
 ## What is deliberately missing
 
-- **Analytics** — add your own if you want it; nothing is wired in.
+- **Ad tracking and cookies** — none. The only analytics is production-gated, cookieless
+  Umami Cloud; see Security and the privacy policy.
 - **Newsletter** — the RSS feed is the distribution channel.
 - **Comments** — not needed for a reference site.
 - **Explicit imagery** — this is an educational site; the design is typographic on purpose.

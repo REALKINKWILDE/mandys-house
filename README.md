@@ -243,12 +243,14 @@ is hosted here, and nothing in this repository receives mail.
   script and `gateway.umami.is` for cookieless events); objects and frames are blocked.
   GitHub Pages does not allow custom HTTP response headers, so `frame-ancestors`, HSTS,
   COOP and similar header-only controls remain hosting limitations.
-- **One reviewed third-party script:** production pages load Umami Cloud analytics (`cloud.umami.is/script.js`, website id `90799533-6aeb-4262-988f-7703d130096c`), which sends cookieless events to `gateway.umami.is`. The snippet is gated on `jekyll.environment == "production"`.
-  `check_links.py` fails the build on any other off-origin stylesheet, script, font, image
-  or resource hint; `cloud.umami.is` is the only allowlisted host. Other external requests
-  are user-triggered only: the contact-form POST to Web3Forms and outbound links. Its
-  `access_key` in `mandys-house/_data/contact.yml` is public by design (it identifies the
-  destination inbox, not a secret).
+- **One reviewed third-party script:** production pages load Umami Cloud analytics
+  (`cloud.umami.is/script.js`, website id `90799533-6aeb-4262-988f-7703d130096c`), which
+  sends cookieless events to `gateway.umami.is`. The snippet is gated on
+  `jekyll.environment == "production"`. `check_links.py` fails the build on any other
+  off-origin stylesheet, script, font, image or resource hint; `cloud.umami.is` is the only
+  allowlisted host. Other external requests are user-triggered only: the contact-form POST
+  to Web3Forms and outbound links. Its `access_key` in `mandys-house/_data/contact.yml` is
+  public by design (it identifies the destination inbox, not a secret).
 - **Secrets and dependencies:** no keys or credentials are tracked. GitHub secret scanning
   and push protection are enabled (zero open alerts); Dependabot alerts and security updates
   are enabled; CI runs `npm audit --audit-level=high`, and Ruby gems are pinned in
