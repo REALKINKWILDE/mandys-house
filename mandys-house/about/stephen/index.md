@@ -2,6 +2,6 @@
 layout: profile
 person: stephen
 title: "Stephen “KINK” Wilde"
-description: "Stephen “KINK” Wilde is a 37-year-old former cam model from England. He writes Mandy’s House to help newcomers avoid the mistakes he made."
+description: "Stephen “KINK” Wilde (KINKWILDE) is a former cam model and kink-positive founder of Mandy’s House. He writes about Stripchat, kink, consent and fantasy."
 permalink: /about/stephen/
 ---
