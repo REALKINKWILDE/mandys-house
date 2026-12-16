@@ -2,11 +2,11 @@
 layout: page
 title: "Privacy"
 subtitle: "What this site knows about you, which is almost nothing."
-description: "Mandy’s House privacy policy: cookieless Umami analytics, no cookies or ad tracking, local theme storage and the Web3Forms contact form."
+description: "Mandy’s House privacy policy: Umami analytics with no cookies, no ad tracking, local theme storage and the Web3Forms contact form."
 permalink: /privacy/
 eyebrow: "Legal"
 ---
-Short version: this site counts visits with a cookieless analytics tool. It sets no cookies, shows no ads, and builds no cross-site profile.
+Short version: this site counts visits with an analytics tool that sets no cookies. It shows no ads and builds no cross-site profile.
 
 ## What I collect
 
@@ -18,7 +18,7 @@ There is no advertising pixel, no social embed, no session recorder and no newsl
 
 ## Cookies
 
-This site sets no cookies. Umami is cookieless.
+This site sets no cookies. Umami uses no cookies.
 
 ## Local storage
 

@@ -84,8 +84,8 @@ guarantee, but it is a very different starting point from Mailchimp or Beehiiv.
 
 **It is privacy-first by default.** Buttondown says it does not collect data about you or
 your subscribers unless you switch analytics on. That fits a site that already uses
-cookieless Umami analytics and refuses ad tracking. You can still turn analytics on later,
-but the default is the honest one.
+Umami analytics with no cookies and refuses ad tracking. You can still turn analytics on
+later, but the default is the honest one.
 
 It also fits the mechanics: a plain HTML sign-up form, double opt-in, a custom domain, an
 exportable list, Markdown or HTML, an RSS-to-email add-on (useful for the daily journal),
@@ -162,9 +162,9 @@ GDPR.
 
 ### 3. Add the privacy disclosure
 
-The privacy page currently describes the site's cookieless analytics and says there is no
-newsletter. That second part stops being true the moment you switch this on. Add a section
-under "What I collect" after the analytics paragraphs:
+The privacy page currently describes the site's analytics (which sets no cookies) and says
+there is no newsletter. That second part stops being true the moment you switch this on.
+Add a section under "What I collect" after the analytics paragraphs:
 
 > **Newsletter.** If you subscribe, [provider] stores your email address so it can send
 > you the newsletter. I use it only to send the newsletter; I do not add you to any other
