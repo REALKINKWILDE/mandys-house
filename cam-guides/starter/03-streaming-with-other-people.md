@@ -7,9 +7,9 @@ related:
   - collaborating-in-person
 date: 2026-12-16
 ---
-# 13. Streaming With Other People: Couples, Groups & Guests
+# 3. Streaming With Other People: Couples, Groups & Guests
 
-*Phase: END · Before you share a stream with a partner, friend or guest.*
+*Phase: START · Decide before you add another person to the account.*
 
 You can add more than one person to a Stripchat model account. Adding someone does not make them approved to appear. Stripchat's rules say every person on camera or in content must be registered and verified on that specific account.
 

@@ -1,7 +1,7 @@
 ---
 title: "Money, Payouts, Taxes & Burnout"
 level: starter
-order: 12
+order: 13
 subtitle: "Keep the business healthy, not just the stream."
 description: "How to turn token earnings into a cash figure you can plan with, choose a payout method from your Payment Settings, keep records and spot burnout."
 reading_time: 4

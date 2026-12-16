@@ -7,7 +7,7 @@ related:
   - first-broadcast
 date: 2026-12-15
 ---
-# 5. Build a Profile That Gets You Found (No Themes Needed)
+# 6. Build a Profile That Gets You Found (No Themes Needed)
 
 *Phase: FOLLOW · Use the built-in profile fields, not custom themes.*
 

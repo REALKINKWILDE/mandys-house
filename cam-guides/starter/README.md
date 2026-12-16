@@ -9,26 +9,26 @@ Finished the starter series? Continue to `../intermediate/`.
 
 ## Read in this order
 
-### Phase 1 — START (before you sign up)
+### Phase 1 — START (first decisions)
 1. [How Stripchat Works (and What It Really Takes)](01-how-stripchat-works.md)
 2. [Sign-Up, Age Verification & Account Security](02-signup-verification-security.md)
-3. [Legal, Privacy & Safety Foundations](03-legal-privacy-safety.md)
+3. [Streaming With Other People: Couples, Groups & Guests](03-streaming-with-other-people.md)
+4. [Legal, Privacy & Safety Foundations](04-legal-privacy-safety.md)
 
 ### Phase 2 — FOLLOW (build and go live)
-4. [Equipment & Tech Setup](04-equipment-tech-setup.md)
-5. [Build a Profile That Gets You Found (No Themes Needed)](05-build-your-profile.md)
-6. [Tokens, Pricing & Your Tip Menu](06-tokens-pricing-tip-menu.md)
-7. [Your First Broadcast, Step by Step](07-first-broadcast.md)
+5. [Equipment & Tech Setup](05-equipment-tech-setup.md)
+6. [Build a Profile That Gets You Found (No Themes Needed)](06-build-your-profile.md)
+7. [Tokens, Pricing & Your Tip Menu](07-tokens-pricing-tip-menu.md)
+8. [Your First Broadcast, Step by Step](08-first-broadcast.md)
 
 ### Phase 3 — THEN (understand and grow)
-8. [Understanding StripScore & Ranking](08-understanding-stripscore.md)
-9. [Getting Discovered: Search, Tags, Topics & Promotion](09-getting-discovered.md)
-10. [Converting Viewers into Paying Fans](10-converting-viewers.md)
-11. [Retention & Community](11-retention-community.md)
+9. [Understanding StripScore & Ranking](09-understanding-stripscore.md)
+10. [Getting Discovered: Search, Tags, Topics & Promotion](10-getting-discovered.md)
+11. [Converting Viewers into Paying Fans](11-converting-viewers.md)
+12. [Retention & Community](12-retention-community.md)
 
 ### Phase 4 — END (sustain and launch)
-12. [Money, Payouts, Taxes & Burnout](12-money-payouts-burnout.md)
-13. [Streaming With Other People: Couples, Groups & Guests](13-streaming-with-other-people.md)
+13. [Money, Payouts, Taxes & Burnout](13-money-payouts-burnout.md)
 14. [Your 30-Day Launch Plan (Capstone)](14-30-day-launch-plan.md)
 
 ## What these guides draw on

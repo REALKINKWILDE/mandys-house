@@ -6,7 +6,7 @@ related:
   - 30-day-launch-plan
 date: 2026-12-15
 ---
-# 4. Equipment & Tech Setup
+# 5. Equipment & Tech Setup
 
 *Phase: FOLLOW · Check the basics once, then stop thinking about them.*
 

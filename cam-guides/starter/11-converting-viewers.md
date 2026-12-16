@@ -6,7 +6,7 @@ related:
   - lifecycle-conversion
 date: 2026-12-15
 ---
-# 10. Converting Viewers into Paying Fans
+# 11. Converting Viewers into Paying Fans
 
 *Phase: THEN · Make the next step easy for viewers who want to spend.*
 

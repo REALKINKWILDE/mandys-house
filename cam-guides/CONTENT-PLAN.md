@@ -9,17 +9,17 @@ levels depend on each other.
 
 1. How Stripchat Works
 2. Sign-Up, Verification & Security
-3. Legal, Privacy & Safety
-4. Equipment & Tech Setup
-5. Build Your Profile
-6. Tokens, Pricing & Tip Menu
-7. First Broadcast
-8. Understanding StripScore
-9. Getting Discovered
-10. Converting Viewers
-11. Retention & Community
-12. Money, Payouts & Burnout
-13. Streaming With Other People
+3. Streaming With Other People
+4. Legal, Privacy & Safety
+5. Equipment & Tech Setup
+6. Build Your Profile
+7. Tokens, Pricing & Tip Menu
+8. First Broadcast
+9. Understanding StripScore
+10. Getting Discovered
+11. Converting Viewers
+12. Retention & Community
+13. Money, Payouts & Burnout
 14. 30-Day Launch Plan
 
 → `starter/README.md`, `starter/CONTENT-PLAN.md`

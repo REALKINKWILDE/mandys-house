@@ -7,7 +7,7 @@ related:
   - lifecycle-conversion
 date: 2026-12-15
 ---
-# 11. Retention & Community: Turning First-Timers into Regulars
+# 12. Retention & Community: Turning First-Timers into Regulars
 
 *Phase: THEN · Keeping people is cheaper than finding them.*
 

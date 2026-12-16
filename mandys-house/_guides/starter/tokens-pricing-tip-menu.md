@@ -1,7 +1,7 @@
 ---
 title: "Tokens, Pricing & Your Tip Menu"
 level: starter
-order: 6
+order: 7
 subtitle: "Where the money is actually made."
 description: "Learn what a token is worth, how to build a Tip Menu that viewers can buy from, and how to price private shows, group shows, and the Fan Club."
 reading_time: 5
