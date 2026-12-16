@@ -2,6 +2,6 @@
 layout: profile
 person: stephen
 title: "Stephen “KINK” Wilde"
-description: "Stephen “KINK” Wilde (KINKWILDE) founded Mandy’s House after two years camming on Chaturbate. He writes the guides and checks the platform details."
+description: "Stephen “KINK” Wilde founded Mandy’s House after two years in the cam industry. He is a male performer, a mostly dominant switch, and writes the guides."
 permalink: /about/stephen/
 ---
