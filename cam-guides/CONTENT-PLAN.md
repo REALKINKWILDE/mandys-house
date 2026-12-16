@@ -1,8 +1,8 @@
-# Master Content Plan — Three Levels
+# Master Content Plan — Three Levels + My.Club pathway
 
-The full curriculum: **Starter → Intermediate → Advanced**. Each level has its own
-folder with a detailed plan and index. This page shows the whole arc and how the
-levels depend on each other.
+The full curriculum: **Starter → Intermediate → Advanced**, plus a separate **My.Club**
+pathway. Each level has its own folder with a detailed plan and index. This page shows the
+whole arc and how the levels depend on each other.
 
 ## Level 1 — Starter (14 guides)
 *Never webcammed before. Get approved, set up, go live, understand the basics.*
@@ -54,12 +54,30 @@ levels depend on each other.
 
 → `advanced/README.md`, `advanced/CONTENT-PLAN.md`
 
+## Dedicated pathway — My.Club (10 guides)
+*Separate platform that connects to a Stripchat account. Read in order.*
+
+1. My.Club for Stripchat Models: What It Is and How It Fits
+2. Connect My.Club to Your Stripchat Account (Creator and Studio Flows)
+3. Verify Your Identity and Set Up Your My.Club Club
+4. Importing Content from Stripchat, OnlyFans, Fansly and AVN Stars
+5. Ways to Earn on My.Club: Memberships, Posts, Messages and Extras
+6. Getting Paid: My.Club Payouts, Minimums, Fees and Records
+7. Digital Twin and AI Tools on My.Club
+8. Promoting Your My.Club: Stripchat Links, Trial Links, Referrals and Socials
+9. Rules, Consent, Privacy and Keeping Your My.Club Account Safe
+10. Studio and Agency Path: Managing My.Club Accounts
+
+→ `myclub/README.md`, `myclub/CONTENT-PLAN.md`
+
 ## Dependency flow
 
 ```
 Level 1 (foundation)
    └─ Level 2 (systems & revenue)
           └─ Level 3 (business & scale)
+
+My.Club pathway (parallel; separate platform connected to Stripchat)
 ```
 
 Each guide cites the research files it draws from. Cross-level links point to the
@@ -67,6 +85,9 @@ neighbouring level so readers can move up or revisit fundamentals.
 
 ## Non-negotiables (all levels)
 
-- Stripchat only; no off-platform payments or other adult streaming sites.
+- The three-level Stripchat curriculum is Stripchat only: no off-platform payments or other
+  adult streaming sites.
+- The My.Club pathway is separate and follows My.Club's own rules; never present it as
+  owned by Stripchat.
 - 18+, consent, privacy.
 - No reliance on custom profile themes.

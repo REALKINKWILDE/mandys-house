@@ -51,7 +51,8 @@ It is short and written in plain English. Safety comes before everything else.
 - **No AI slop.** Avoid the banned words and filler listed in
   `.agents/skills/stripchat/references/deslop.md`.
 - **Source platform facts.** Payout amounts, rules, fees, features, and screen
-  paths must cite the official Stripchat page and the date you checked it.
+  paths must cite the official Stripchat page and the date you checked it. My.Club pathway
+  guides cite official My.Club pages the same way; the two platforms' rules are separate.
 - **No ad tracking.** The site loads no third-party fonts, ads, cookies, or ad trackers.
   The single reviewed exception is the production-gated, cookieless Umami Cloud analytics
   script, allowlisted in `mandys-house/_build/check_links.py` and permitted by the CSP in

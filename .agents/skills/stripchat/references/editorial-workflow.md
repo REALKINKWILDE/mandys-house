@@ -10,9 +10,9 @@ Use it with `plain-english.md`, `deslop.md` and `guide-structure.md`.
 
 Six lines, beside the draft:
 
-- **Reader.** Where they are: starter, intermediate, advanced or safety track. What device
-  and situation: phone, late at night, busy, worried about privacy or money. What they
-  already know.
+- **Reader.** Where they are: starter, intermediate, advanced, safety track or My.Club
+  pathway. What device and situation: phone, late at night, busy, worried about privacy or
+  money. What they already know.
 - **Job.** One sentence: what the reader can do or decide after reading. If the page has
   two unrelated jobs, split it into two pages.
 - **Page shape.** How-to, concept, checklist, troubleshooting or reference. Only a how-to
@@ -52,20 +52,21 @@ the text. Never draw platform interface or menu paths; they change. See
 - **One page, one job.** Split pages that mix a beginner setup task with advanced strategy.
 - **Metadata is part of the writing.**
   - Guide sources in `cam-guides/` require `description` (110–165 chars), `related`
-    (existing guide slugs) and `date` (YYYY-MM-DD); `title` is optional. Level and order
-    come from the path/filename, and the generated copy adds `level`, `order`, `subtitle`
-    and `reading_time`. `npm run content:check` validates these fields before CI.
+    (existing guide slugs) and `date` (YYYY-MM-DD); `title` is optional. Level/pathway and
+    order come from the path/filename (`<level>/NN-slug.md`, `safety/<pathway>/NN-slug.md`
+    or `myclub/NN-slug.md`), and the generated copy adds `level` or `track`, `order`,
+    `subtitle` and `reading_time`. `npm run content:check` validates these fields before CI.
   - Articles use their day, title, category and description fields.
   - Pages and resources use `title`, `description`, `eyebrow` and `permalink` where that
     layout uses them.
   - Descriptions are **110–165 characters**; state the job of the page, not generic
     marketing.
 - **Taxonomy.** Use the existing levels (starter, intermediate, advanced), safety pathways
-  (online and in person) and journal categories. Do not invent a parallel category when an
-  existing one fits; category names must stay consistent across content, navigation and
-  data files.
+  (online and in person), the My.Club pathway and journal categories. Do not invent a
+  parallel category when an existing one fits; category names must stay consistent across
+  content, navigation and data files.
 - **Navigation and findability.** A new page should be reachable from its level hub,
-  safety pathway, category listing, guidebook or related links. No orphans. Use the words
+  safety pathway, My.Club hub, category listing, guidebook or related links. No orphans. Use the words
   readers use in the title, subtitle, description and headings; keep acronyms and platform
   terms consistent with the glossary.
 - **Relationships.** Link forward to the next task, back to the prerequisite, and sideways

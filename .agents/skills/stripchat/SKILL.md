@@ -22,13 +22,14 @@ Create practical, respectful educational content for adult performers using Stri
 3. Cite/link the exact source and include its last-checked date for volatile claims. If a source is inaccessible, contradictory, or does not confirm the claim, say that; qualify or omit the claim rather than filling gaps with hearsay.
 4. Treat official promotional or performance claims as claims by Stripchat, not independent evidence or guarantees. Never turn correlation or a platform's ranking description into a guaranteed outcome.
 5. Re-run `python3 scrape_stripchat_support.py` to refresh the local support-center snapshot. The scrape records the source URL and retrieval timestamp; review changes before relying on them.
+6. **My.Club pathway guides:** treat My.Club as a separate platform connected to Stripchat. Use My.Club's Help Centre (`https://help.my.club/`), Terms, Privacy and DMCA pages, and the local `../../../myclub/` research archive. Cite official My.Club URLs with a checked date, keep its rules and payouts separate from Stripchat's, and never call My.Club owned by Stripchat.
 
 ## Before drafting: reader, job and page shape
 
 Write a six-line brief before a new guide or a substantial rewrite:
 
-- **Reader.** Starter, intermediate, advanced or safety track; device and situation; what
-  they already know.
+- **Reader.** Starter, intermediate, advanced, safety track or My.Club pathway; device and
+  situation; what they already know.
 - **Job.** What the reader can do or decide after reading. One job per page; split pages
   with two unrelated jobs.
 - **Shape.** How-to, concept, checklist, troubleshooting or reference. Only a how-to gets
@@ -37,9 +38,9 @@ Write a six-line brief before a new guide or a substantial rewrite:
 - **Prerequisites and outcome.** What the reader needs first and what success looks like.
 - **Proof.** The concrete example, worked calculation or checked source the draft will
   show. If none exists yet, the draft is still an outline.
-- **Metadata.** Title, level, order, subtitle, description (110–165 characters), reading
-  time, related guides. Match the page type's fields; do not bolt generic tutorial boxes
-  ("What you'll learn", "Difficulty") onto a template that has no place for them.
+- **Metadata.** Title, level or pathway, order, subtitle, description (110–165 characters),
+  reading time, related guides. Match the page type's fields; do not bolt generic tutorial
+  boxes ("What you'll learn", "Difficulty") onto a template that has no place for them.
 
 ## Evidence-first drafting
 

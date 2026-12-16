@@ -10,10 +10,12 @@ year-end planning.
 - **`EDITORIAL-CALENDAR.md`** — all **365** days, with dates, category, series label and
   status. No topic is repeated; series are explicitly numbered (e.g. *SEO & Marketing
   Part 1…12*).
-- **`articles/`** — **365 day files, all published** (~84,000 words). Each has full
-  front matter (`day`, `date`, `title`, `category`, `series`, `status: "published"`),
-  a hook, sections, a checklist and a `## Sources` section of dated Stripchat Support
-  Center links (checked 3 December 2026).
+- **`articles/`** — **365 day files** (~84,000 words). Each has full front matter
+  (`day`, `date`, `title`, `category`, `series`, `status`, `description`), a hook, sections,
+  a checklist and a `## Sources` section of dated Stripchat Support Center links (checked
+  3 December 2026). All finished drafts currently carry `status: "published"`; that status
+  is editorial bookkeeping — the shifted `date` decides when each one goes live, so many
+  are still future-dated on the site.
 - **`roundups/`** — **12 monthly "best of" posts**, one per month theme, each with a
   short intro, six curated highlights and a full month index (see below).
 - **`tracker.json`** — machine-readable status of every day.
