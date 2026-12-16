@@ -1,8 +1,16 @@
 # Analytics
 
-What to measure, with what, and what has to change before any of it goes live.
+What we measure, with what, and what changed before it went live.
 
-**Status: not implemented.** This is a decision document. Nothing is wired up yet.
+**Status: implemented with Umami Cloud (16 December 2026).** Production pages load the
+cookieless Umami script (`cloud.umami.is/script.js`, website id
+`90799533-6aeb-4262-988f-7703d130096c`), which sends events to `gateway.umami.is`. The
+snippet is gated on `jekyll.environment == "production"`, so local builds and previews do
+not report. The site privacy policy, about page, homepage facts and footer now say that
+cookieless analytics is in use; the privacy policy is dated 16 December 2026. The CSP
+allows `https://cloud.umami.is` for scripts and `https://gateway.umami.is` for connections,
+and `check_links.py` allowlists `cloud.umami.is` as the only third-party subresource host.
+The rest of this document records the decision and the checks behind it.
 
 ---
 
@@ -29,16 +37,21 @@ It is a useful sanity check ("is anyone even finding this?") and nothing more.
 It will not tell you which page a visitor read, how long they stayed, or where
 they came from beyond a referring URL.
 
-## Two promises this has to survive
+## The promises this had to survive
 
-The site currently states, in three places:
+Before this change, the site stated:
 
-| Page | Claim |
+| Page | Former claim |
 | --- | --- |
 | Home | "**0** trackers or ads" |
 | Privacy | "There is no analytics script, no advertising pixel, no social embed" |
 | Privacy | "This site sets no cookies" |
 | About | "There is no analytics script on this site by default" |
+
+The live pages now say cookieless Umami analytics is in use, and the privacy policy is
+dated 16 December 2026. The bar is still set by the site: analytics must be cookieless
+and privacy-respecting, and any change must update the pages and date the policy in plain
+language.
 
 And it already commits to the future it wants:
 
@@ -193,7 +206,7 @@ which is one line.
 
 ---
 
-## Before it goes live
+## Before it went live
 
 The snippet is the easy part. These are the parts that make it honest.
 

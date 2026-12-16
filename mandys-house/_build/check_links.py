@@ -8,6 +8,7 @@ Fails (exit 1) on any of:
   • future-dated posts leaking into the output
   • a sitemap index pointing at a missing child, or a <loc> with no file
   • a page loading a font or other subresource from a third-party origin
+    (except the allowlisted Umami analytics script)
   • a @font-face pointing at a remote URL or a file that is not shipped
 
 Run after `npm run build`. Exits 0 when clean.
@@ -36,6 +37,10 @@ EXTERNAL_HTML = [
     (re.compile(r'<(?:img|iframe|video|audio)\b[^>]*\bsrc="(https?://[^"]+)"', re.I), "media"),
     (re.compile(r'<(?:source|img)\b[^>]*\bsrcset="((?:[^"]*https?://)[^"]+)"', re.I), "srcset"),
 ]
+# Third-party subresources that were reviewed and allowed. Umami Cloud is the
+# cookieless analytics script, loaded in production only; its event endpoint is
+# gateway.umami.is (not a subresource, so the CSP covers it separately).
+ALLOWED_EXTERNAL_HOSTS = {"cloud.umami.is"}
 EXTERNAL_CSS = [
     (re.compile(r'@import\s+(?:url\()?["\']?(https?://[^"\')]+)', re.I), "import"),
     (re.compile(r'url\(\s*["\']?(https?://[^"\')]+)', re.I), "url"),
@@ -130,11 +135,12 @@ def site_host():
 def check_external():
     """Flag third-party subresources and the hints that would accompany them.
 
-    The site is deliberately single-origin: no CDN, no analytics, nothing to
-    preconnect to. A `preconnect` to a host we never load is dead weight, and
-    pointing one at the social links in the footer would open a connection to
-    an adult platform on every page view before the reader has clicked anything.
-    Fonts are self-hosted, so a font URL leaving this origin is still a failure.
+    The site is single-origin apart from one reviewed exception: Umami Cloud's
+    analytics script, allowlisted below. A `preconnect` to a host we never load
+    is dead weight, and pointing one at the social links in the footer would
+    open a connection to an adult platform on every page view before the reader
+    has clicked anything. Fonts are self-hosted, so a font URL leaving this
+    origin is still a failure.
     """
     findings = []
     own = site_host()
@@ -143,7 +149,10 @@ def check_external():
         src = open(path, encoding="utf-8", errors="ignore").read()
         for pattern, kind in EXTERNAL_HTML:
             for match in pattern.findall(src):
-                if own and urlparse(match).netloc == own:
+                host = urlparse(match).netloc
+                if own and host == own:
+                    continue
+                if host in ALLOWED_EXTERNAL_HOSTS:
                     continue
                 findings.append((os.path.relpath(path, SITE), kind, match))
 
@@ -152,7 +161,10 @@ def check_external():
         src = open(path, encoding="utf-8", errors="ignore").read()
         for pattern, kind in EXTERNAL_CSS:
             for match in pattern.findall(src):
-                if own and urlparse(match).netloc == own:
+                host = urlparse(match).netloc
+                if own and host == own:
+                    continue
+                if host in ALLOWED_EXTERNAL_HOSTS:
                     continue
                 findings.append((os.path.relpath(path, SITE), kind, match))
 
@@ -221,6 +233,7 @@ def main():
     print(f"unrendered liquid  {len(liquid)}")
     print(f"future posts       {len(future)}")
     print(f"third-party assets {len(external)}")
+    print(f"allowed third-party  {', '.join(sorted(ALLOWED_EXTERNAL_HOSTS))}")
     for name, count in sm_stats:
         print(f"sitemap            {name}: {count} urls")
     print(f"sitemap problems   {len(sm_problems)}")

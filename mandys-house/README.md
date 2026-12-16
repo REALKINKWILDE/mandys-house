@@ -4,11 +4,11 @@ A static site for **Mandy's House** — straight-talking, safety-first guides fo
 starting out on Stripchat. Built with Jekyll 4 and deployed to GitHub Pages with GitHub
 Actions.
 
-- **37 in-depth guides**: 13 starter, 10 intermediate, 8 advanced and 6 safety-track guides
+- **48 in-depth guides**: 14 starter, 10 intermediate, 8 advanced, 6 safety-track and 10 My.Club pathway guides
 - **365 daily articles** plus **12 monthly roundups**
 - **No JavaScript required** — everything readable and navigable without it
 - Light/dark theme that follows the OS and can be overridden
-- No analytics, no cookies, no trackers, no external fonts
+- **Cookieless Umami analytics** in production; no cookies, no ad trackers, no external fonts
 
 ---
 
