@@ -120,6 +120,10 @@
       icon: stripchat
       url: "https://stripchat.com/user/kinkwilde"
       note: "Where to find me"
+    - name: "Reddit"
+      icon: reddit
+      url: "https://www.reddit.com/user/REALKINKWILDE/"
+      note: "u/REALKINKWILDE"
     - name: "Email Stephen"
       icon: mail
       url: "mailto:stephen@mandys.house"
