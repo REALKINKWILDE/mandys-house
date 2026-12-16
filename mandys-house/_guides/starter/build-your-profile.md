@@ -1,7 +1,7 @@
 ---
 title: "Build a Profile That Gets You Found"
 level: starter
-order: 5
+order: 6
 subtitle: "Use the built-in profile fields, not custom themes."
 description: "Build a profile that gets found and converts: a clear bio, a described Tip Menu, a Goal and Topic, a gallery, a background, and an honest schedule."
 reading_time: 4

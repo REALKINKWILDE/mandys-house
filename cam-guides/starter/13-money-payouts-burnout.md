@@ -6,7 +6,7 @@ related:
   - longevity-sustainability
 date: 2026-12-15
 ---
-# 12. Money, Payouts, Taxes & Burnout
+# 13. Money, Payouts, Taxes & Burnout
 
 *Phase: END · Keep the business healthy, not just the stream.*
 

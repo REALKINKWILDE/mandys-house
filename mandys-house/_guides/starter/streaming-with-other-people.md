@@ -1,8 +1,8 @@
 ---
 title: "Streaming With Other People: Couples, Groups & Guests"
 level: starter
-order: 13
-subtitle: "Before you share a stream with a partner, friend or guest."
+order: 3
+subtitle: "Decide before you add another person to the account."
 description: "How to stream with another person on Stripchat: add approved models, disclose who is on camera, and follow Account Holder rules."
 reading_time: 7
 related:

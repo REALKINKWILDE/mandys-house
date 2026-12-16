@@ -1,7 +1,7 @@
 ---
 title: "Understanding StripScore & Ranking"
 level: starter
-order: 8
+order: 9
 subtitle: "Use what Stripchat publishes about ranking."
 description: "How Stripchat describes StripScore: the listed factors, the 50 to 80% revenue share, what the score is not, and the numbers to track each week."
 reading_time: 4

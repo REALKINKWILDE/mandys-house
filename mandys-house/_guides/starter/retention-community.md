@@ -1,7 +1,7 @@
 ---
 title: "Retention: Turning First-Timers into Regulars"
 level: starter
-order: 11
+order: 12
 subtitle: "Keeping people is cheaper than finding them."
 description: "Turn first-time viewers into regulars with a schedule you can hold, small weekly rituals, named recognition, and Fan Club perks you deliver."
 reading_time: 3

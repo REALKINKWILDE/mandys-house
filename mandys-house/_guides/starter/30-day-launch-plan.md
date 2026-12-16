@@ -39,7 +39,7 @@ Follow the weeks in order. Each week assumes the work before it is finished. The
 
 **Goal:** get comfortable live and learn the controls.
 
-- [ ] If someone else will appear on camera, complete the checks in [guide 13: Streaming With Other People]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) first.
+- [ ] If someone else will appear on camera, complete the checks in [guide 3: Streaming With Other People]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) first.
 - [ ] Run 3 or 4 short streams at your posted times ([first-broadcast guide]({{ '/guides/starter/first-broadcast/' | relative_url }})).
 - [ ] Greet each arrival by name, and keep talking when the room is quiet.
 - [ ] Practise the flow: greet, ask, recommend, invite, deliver ([conversion guide]({{ '/guides/starter/converting-viewers/' | relative_url }})).
@@ -68,7 +68,7 @@ Follow the weeks in order. Each week assumes the work before it is finished. The
 - [ ] Hold the same schedule, and add one "regulars' moment".
 - [ ] Promote the Fan Club with the perks you actually deliver.
 - [ ] Calculate weekly revenue per hour, returning viewers, and follows.
-- [ ] Check the factors in [guide 8: Understanding StripScore & Ranking]({{ '/guides/starter/understanding-stripscore/' | relative_url }}), and fix the weakest one.
+- [ ] Check the factors in [guide 9: Understanding StripScore & Ranking]({{ '/guides/starter/understanding-stripscore/' | relative_url }}), and fix the weakest one.
 - [ ] Plan month 2: 1 experiment for growth and 1 improvement to retention.
 
 **Measure the week by returning viewers** and by a completed review.

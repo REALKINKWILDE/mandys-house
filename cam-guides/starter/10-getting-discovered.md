@@ -7,7 +7,7 @@ related:
   - persona-brand-positioning
 date: 2026-12-15
 ---
-# 9. Getting Discovered: Search, Tags, Topics & Promotion
+# 10. Getting Discovered: Search, Tags, Topics & Promotion
 
 *Phase: THEN · Help viewers find you on Stripchat and outside it.*
 
@@ -64,7 +64,7 @@ Post your schedule, say what is coming next, and announce when you will be live.
 Broadcasting with another model can introduce you to that model's audience. Keep the arrangement safe and within the rules.
 
 - Agree on the content, the boundaries, and the promotion **before** the broadcast.
-- Every person on camera must be verified and must consent. Check the current Community Guidelines for participant verification, and see [guide 13: Streaming With Other People]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) if they will be on your account.
+- Every person on camera must be verified and must consent. Check the current Community Guidelines for participant verification, and see [guide 3: Streaming With Other People]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) if they will be on your account.
 - Do not move the arrangement off-platform. Do not share personal details to arrange it.
 
 ## What not to do

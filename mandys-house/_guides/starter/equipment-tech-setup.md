@@ -1,7 +1,7 @@
 ---
 title: "Equipment & Tech Setup"
 level: starter
-order: 4
+order: 5
 subtitle: "Check the basics once, then stop thinking about them."
 description: "You do not need a studio. A camera, microphone, and front light are enough. Check the equipment, connection, and settings before your first stream."
 reading_time: 4

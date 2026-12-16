@@ -6,7 +6,7 @@ related:
   - fanclub-recurring-revenue
 date: 2026-12-15
 ---
-# 6. Tokens, Pricing & Your Tip Menu
+# 7. Tokens, Pricing & Your Tip Menu
 
 *Phase: FOLLOW · Where the money is actually made.*
 

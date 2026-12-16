@@ -1,7 +1,7 @@
 ---
 title: "Converting Viewers into Paying Fans"
 level: starter
-order: 10
+order: 11
 subtitle: "Make the next step easy for viewers who want to spend."
 description: "Most viewers never spend, and that is normal. Make the path to paying clear and easy for the people who are ready, without pushing the rest away."
 reading_time: 3

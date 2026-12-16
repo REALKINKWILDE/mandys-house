@@ -44,7 +44,7 @@ Find the step where most viewers stop, then fix that step.
 - Many viewers, few tips: the Tip Menu needs clearer items, or the room needs more conversation (guides I2 and I5).
 - Tips, few private shows: check the private show price and description (guide I3).
 - Private shows, no Fan Club members: check the perks and how you promote them (guide I8).
-- Good first visits, few returns: work on retention (starter guide 11).
+- Good first visits, few returns: work on retention (starter guide 12).
 
 ## Run a test
 

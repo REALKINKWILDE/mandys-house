@@ -6,7 +6,7 @@ related:
   - tokens-pricing-tip-menu
 date: 2026-12-15
 ---
-# 8. Understanding StripScore & Ranking
+# 9. Understanding StripScore & Ranking
 
 *Phase: THEN · Use what Stripchat publishes about ranking.*
 
