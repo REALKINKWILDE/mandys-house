@@ -38,7 +38,7 @@ EXTERNAL_HTML = [
     (re.compile(r'<(?:source|img)\b[^>]*\bsrcset="((?:[^"]*https?://)[^"]+)"', re.I), "srcset"),
 ]
 # Third-party subresources that were reviewed and allowed. Umami Cloud is the
-# cookieless analytics script, loaded in production only; its event endpoint is
+# Umami analytics script with no cookies, loaded in production only; its event endpoint is
 # gateway.umami.is (not a subresource, so the CSP covers it separately).
 ALLOWED_EXTERNAL_HOSTS = {"cloud.umami.is"}
 EXTERNAL_CSS = [

@@ -8,7 +8,7 @@ Actions.
 - **365 daily articles** plus **12 monthly roundups**
 - **No JavaScript required** — everything readable and navigable without it
 - Light/dark theme that follows the OS and can be overridden
-- **Cookieless Umami analytics** in production; no cookies, no ad trackers, no external fonts
+- **Umami analytics with no cookies** in production; no ad trackers, no external fonts
 
 ---
 
@@ -144,12 +144,13 @@ Nothing else needs editing for a first deploy.
   and a Content-Security-Policy meta tag from `_includes/head.html`. The CSP restricts
   scripts, styles, fonts, images and connections to the site, allows the Web3Forms form
   endpoint and the production-only Umami analytics hosts (`cloud.umami.is` for the script,
-  `gateway.umami.is` for cookieless events), and blocks objects and frames. GitHub Pages
+  `gateway.umami.is` for analytics events), and blocks objects and frames. GitHub Pages
   cannot set custom HTTP headers, so `frame-ancestors`, HSTS, COOP and similar header-only
   controls are not available.
-- **Analytics:** production pages load the cookieless Umami Cloud script
+- **Analytics:** production pages load the Umami Cloud script
   (`cloud.umami.is/script.js`, website id `90799533-6aeb-4262-988f-7703d130096c`), which
-  sends events to `gateway.umami.is`. The snippet in `_includes/head.html` is gated on
+  sends analytics events with no cookies to `gateway.umami.is`. The snippet in
+  `_includes/head.html` is gated on
   `jekyll.environment == "production"`, so local builds and previews do not load it.
   `check_links.py` allowlists `cloud.umami.is` as the only third-party subresource host,
   and the privacy policy (dated 16 December 2026) describes what is recorded. It sets no
@@ -618,8 +619,8 @@ alone. `make_pages.py --check` does the same comparison for the category pages.
 
 ## What is deliberately missing
 
-- **Ad tracking and cookies** — none. The only analytics is production-gated, cookieless
-  Umami Cloud; see Security and the privacy policy.
+- **Ad tracking and cookies** — none. The only analytics is production-gated Umami Cloud
+  with no cookies; see Security and the privacy policy.
 - **Newsletter** — the RSS feed is the distribution channel.
 - **Comments** — not needed for a reference site.
 - **Explicit imagery** — this is an educational site; the design is typographic on purpose.

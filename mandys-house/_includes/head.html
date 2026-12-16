@@ -18,7 +18,7 @@
 </script>
 
 {%- if jekyll.environment == 'production' -%}
-  <!-- Cookieless Umami analytics. Loaded in production only; see /privacy/. -->
+  <!-- Umami analytics with no cookies. Loaded in production only; see /privacy/. -->
   <script
     defer
     src="https://cloud.umami.is/script.js"
@@ -157,8 +157,8 @@
 
   The site is single-origin apart from one reviewed exception: the deferred
   Umami analytics script (cloud.umami.is), loaded only in production, which
-  sends cookieless events to gateway.umami.is. There is no CDN and no embed.
-  A preconnect to the footer's social or Stripchat link would open a
+  sends analytics events to gateway.umami.is with no cookies. There is no CDN and no
+  embed. A preconnect to the footer's social or Stripchat link would open a
   connection to an adult platform on every page view, before the reader has
   clicked anything, and hand that host and their DNS resolver a log of the
   visit.

@@ -142,8 +142,8 @@ compliance rules depend on where you live; the guides tell you what to ask an ac
 lawyer, not what your answer is.
 
 **No dark patterns.** No email capture walls, no pop-ups, no "sign up to read the rest", no
-tracking pixels and no ad networks. This site uses one privacy-friendly, cookieless
-analytics script (Umami Cloud) to count visits; it sets no cookies and builds no cross-site
+tracking pixels and no ad networks. This site uses one privacy-friendly analytics
+script (Umami Cloud) to count visits; it sets no cookies and builds no cross-site
 profile. The [privacy policy]({{ '/privacy/' | relative_url }}) explains what it records.
 
 ## What this is not
