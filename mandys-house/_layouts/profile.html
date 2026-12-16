@@ -17,13 +17,9 @@ layout: default
           <p class="opener__kicker">{{ person.kicker | default: person.role }}</p>
           <h1 class="opener__title">{{ person.name }}</h1>
           <p class="opener__lede">{{ person.summary }}</p>
-          {%- if person.pronouns or person.role %}
+          {%- if person.role %}
             <p class="opener__meta">
               <span>{{ person.role }}</span>
-              {%- if person.pronouns %}
-                <span aria-hidden="true">·</span>
-                <span>{{ person.pronouns }}</span>
-              {%- endif %}
             </p>
           {%- endif %}
         </div>
