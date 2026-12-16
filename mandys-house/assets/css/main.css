@@ -502,7 +502,7 @@
 
   /* ══════════════════════════════════════════════════════════════════════════
    THE HOUSE EDITORIAL KIT — a six-colour plate palette
-   So the guidebook reads as a gallery rather than 37 identical cards.
+   So the guidebook reads as a gallery rather than a wall of identical cards.
    ══════════════════════════════════════════════════════════════════════════ */
   [data-cat^="tone-"] {
     --cat-ink: var(--ink-3);

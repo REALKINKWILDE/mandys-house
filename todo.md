@@ -5,8 +5,8 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
 ## Current baseline (healthy)
 
 - Formatting/lint clean: prettier, eslint, stylelint, markdownlint all pass.
-- `check_links.py` passes: 207 built pages, 0 broken internal links, 0 duplicate IDs, 0 unrendered Liquid, sitemaps valid.
-- All 365 articles have unique titles, contiguous daily dates and a `## Sources` section; all root-relative links resolve.
+- `check_links.py` passes: 222 built pages, 0 broken internal links, 0 duplicate IDs, 0 unrendered Liquid, 0 disallowed third-party assets (the production-only Umami Cloud script is allowlisted), sitemaps valid.
+- 48 guides (14 starter, 10 intermediate, 8 advanced, 6 safety-track, 10 My.Club) validate and migrate cleanly; all 365 articles have unique titles, contiguous daily dates and a `## Sources` section; all root-relative links resolve.
 - Built HTML baseline passes: lang, single `<h1>`, image alt, canonical, meta description, JSON-LD, no duplicate IDs.
 
 ## P0 — Correctness / launch blockers
@@ -45,7 +45,7 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
 ## P2 — Hygiene, docs and tooling robustness
 
 - [x] **Fix documentation drift.**
-      Done: `mandys-house/README.md` now points at `.github/workflows/pages.yml`, reports the 427 markdown files markdownlint actually checks (the audit's 493 included ignored vendor files), lists the CI Ruby 3.3 / Node 24 versions, and gives the correct 37-guide counts. Guide and contact docs agree with the live 37-guide set and the Web3Forms setup (`info@mandys.house`, `/thanks/` redirect). `.github/CONTRIBUTING.md` documents the six labels required by the issue forms and triage workflow (all exist in repo settings).
+      Done: `mandys-house/README.md` now points at `.github/workflows/pages.yml`, reports the markdown files markdownlint actually checks (439 now; 427 when this audit ran; the audit's 493 included ignored vendor files), lists the CI Ruby 3.3 / Node 24 versions, and keeps the guide counts in step with the source set (48 after the My.Club pathway). Guide and contact docs agree with the guide set and the Web3Forms setup (`info@mandys.house`, `/thanks/` redirect). `.github/CONTRIBUTING.md` documents the six labels required by the issue forms and triage workflow (all exist in repo settings).
 - [x] **Extend `.gitignore`.**
       Done: added `.env`, `.venv/`, `/node_modules/`, `telegram-seen.json`, `audit.txt` and root-anchored `/_build/` (so `mandys-house/_build/` stays tracked).
 - [x] **Fix scrape scripts.**
@@ -54,11 +54,11 @@ Generated 2026-12-15 from the cross-aspect repo audit. Check items off as they a
 ## P3 — Content and editorial
 
 - [ ] **Make article `status` meaningful.**
-      All 365 articles and tracker rows say `published`, yet after the 93-day migration shift only 105 are live and 260 are future-dated (tracked `_posts` run 2026-09-02 → 2027-09-01).
+      All 365 articles and tracker rows say `published`, yet after the 93-day migration shift only 106 are live and 259 are future-dated (tracked `_posts` run 2026-09-02 → 2027-09-01).
       *Fix: derive status from the shifted date or add `scheduled`/`planned` and keep tracker consistent.*
 - [x] **Enforce meta description lengths.**
       Done: rewrote all 57 out-of-range daily article descriptions (plus the short roundup, 7 guide descriptions and support page) to 110–165 chars in the master sources, regenerated `_posts/` and `_guides/`, and added a blocking description-length check to `check_prose.py` (422 descriptions checked, 0 out of range).
 - [x] **Validate guide source metadata.**
-      Done: `_build/migrate.py` validates every `cam-guides/` source before migration — exactly one leading H1, valid level/pathway and contiguous filename order, required description (110–165 chars), ISO date, non-empty `related` list whose slugs all resolve, no unknown front-matter keys, no duplicate slugs/orders and no orphan guide files. Errors fail `npm run content:check` (and block `content:write`) in CI; all 37 existing guides pass.
+      Done: `_build/migrate.py` validates every `cam-guides/` source before migration — exactly one leading H1, valid level/pathway and contiguous filename order, required description (110–165 chars), ISO date, non-empty `related` list whose slugs all resolve, no unknown front-matter keys, no duplicate slugs/orders and no orphan guide files. Errors fail `npm run content:check` (and block `content:write`) in CI; all 48 current source guides pass (37 when this audit ran).
 - [x] **Do the missing frontend deep pass.**
       Done: ran Lighthouse 13.8 (mobile + desktop) and a manual keyboard/screen-reader/PWA pass. Fixed the guidebook cover numeral contrast (opacity .55; a11y 100), made above-fold opener/hero images eager with `fetchpriority="high"` (news mobile LCP 2.3s → 1.3s, 100), moved scroll measurements off startup, replaced the notice `offsetHeight` write with CSS clearance, switched back-to-top visibility to an IntersectionObserver on a static sentinel, and deferred offscreen home sections with `content-visibility`. Verified skip link, mega-menu focus/Escape, theme toggle, drawer focus trap/Escape, search filter, landmarks/heading order and PWA offline registration. Final Lighthouse run: every tested template scores 99–100 across Performance, Accessibility, Best Practices and SEO (home mobile 99; all other tested pages 100).

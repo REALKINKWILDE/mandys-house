@@ -1,11 +1,13 @@
-# Stripchat Cam Guides — Starter · Intermediate · Advanced
+# Stripchat Cam Guides — Starter · Intermediate · Advanced, plus My.Club pathway
 
-A complete, three-level curriculum for building a Stripchat cam career, from never
-having streamed to running it like a business. All guides are original syntheses of the
-research gathered in this project (`../stripscore-guide`, `../webcam-bio-seo`,
-`../stripchat-academy`, `../stripchat-bio-themes/reference`, `../ynot`).
+A complete, three-level Stripchat curriculum from never having streamed to running it
+like a business, plus a dedicated My.Club pathway. All guides are original syntheses of
+the research gathered in this project (`../stripscore-guide`, `../webcam-bio-seo`,
+`../stripchat-academy`, `../stripchat-bio-themes/reference`, `../ynot`, `../myclub`).
 
-Stripchat only. No reliance on custom profile themes.
+The three-level curriculum is Stripchat only. The My.Club pathway covers a separate
+platform that connects to a Stripchat account; it has its own rules, help centre and
+payouts. No reliance on custom profile themes.
 
 ## Editing these files
 
@@ -78,7 +80,10 @@ See [CONTENT-PLAN.md](CONTENT-PLAN.md) for the full curriculum and dependencies.
 
 ## Ground rules across all levels
 
-- Stripchat only; no off-platform payments, no promoting other adult streaming sites.
+- The three-level Stripchat curriculum is Stripchat only: no off-platform payments and no
+  promoting other adult streaming sites.
+- The My.Club pathway is separate: follow My.Club's own rules and the guidance in
+  `myclub/`; do not present My.Club as owned by Stripchat.
 - 18+, consent, and privacy first.
 - No dependence on custom profile themes.
 

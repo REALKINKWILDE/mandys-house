@@ -209,7 +209,7 @@ The site is live and open to search engines: `noindex_site: false` in
 `mandys-house/_config.yml` emits no site-wide robots tag, `robots.txt` allows all crawlers
 and points at `https://mandys.house/sitemap.xml`. Pages that should stay out of the index
 opt out individually with `noindex: true` in front matter — currently `/404.html`,
-`/offline/` and `/search/` — and category pages with no published articles yet are
+`/offline/`, `/search/` and `/thanks/` — and category pages with no published articles yet are
 `noindex` automatically until their first post goes live. Setting `noindex_site: true`
 flips the whole site back to a
 `noindex, nofollow` meta tag and a `Disallow: /` robots file if it ever needs to come down

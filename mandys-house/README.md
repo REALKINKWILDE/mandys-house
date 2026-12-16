@@ -74,7 +74,7 @@ into the service worker.
 formatting rules are off because the CSS is organised in cascade layers, where source order
 is not a reliable signal.
 
-**markdownlint** runs over all 427 markdown files in `mandys-house/`. Line length, inline HTML and
+**markdownlint** runs over all 439 markdown files in `mandys-house/`. Line length, inline HTML and
 heading-in-front-matter rules are off because the guides are long-form prose; structural
 rules (blank lines around headings, lists, tables and fences) are on. `_build/migrate.py`
 normalises that spacing, so regenerated content stays clean.
@@ -118,7 +118,7 @@ If you rename the repository, nothing needs editing: the base path comes from Pa
 engines, `robots.txt` allows all crawlers and points at `https://mandys.house/sitemap.xml`,
 and `sitemap.xml` is split into page, guide and journal maps. The site is registered in
 Google Search Console and Bing Webmaster Tools. Individual pages opt out with `noindex: true`
-in front matter — currently only `/404.html`, `/offline/` and `/search/` — and category
+in front matter — currently only `/404.html`, `/offline/`, `/search/` and `/thanks/` — and category
 pages with no published articles yet get `noindex` automatically until their first post
 goes live. Setting `noindex_site: true` emits `<meta name="robots" content="noindex, nofollow">` on every page
 and a `Disallow: /` `robots.txt` if the site ever needs to come down politely; the deploy
@@ -549,7 +549,7 @@ What the generated files do instead:
   reliable modification time without a plugin, and a wrong `lastmod` is worse than none.
 - **No `changefreq` or `priority`** — Google has stated it ignores both.
 - **`sitemap: false` or `noindex`** in front matter excludes a page (used by `404.html`,
-  `offline/`, the feeds and the manifest).
+  `offline/`, `search/`, `thanks/`, the feeds and the manifest).
 - **Sorted output**, so diffs stay stable between builds.
 
 ### About news and image sitemaps
@@ -599,7 +599,7 @@ guide files. It also validates article categories against `cam-news/tracker.json
 `migrate.py` shifts every date, rewrites cross-links to site URLs, strips duplicate H1s
 and writes front matter. It stages the output in a temporary directory and refuses to
 replace `_guides/`, `_posts/` or `_data/categories.yml` when they differ unless `--force`
-is passed, so hand edits in generated files are never silently destroyed. Hand-written data files (`levels.yml`, `support.yml`, `contact.yml`) are left
+is passed, so hand edits in generated files are never silently destroyed. Hand-written data files (`levels.yml`, `safety.yml`, `myclub.yml`, `support.yml`, `contact.yml`) are left
 alone. `make_pages.py --check` does the same comparison for the category pages.
 
 ---

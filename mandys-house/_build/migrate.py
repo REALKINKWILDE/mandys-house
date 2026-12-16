@@ -35,7 +35,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # mandys-hou
 SRC = os.path.dirname(ROOT)  # mhc
 OUT = ROOT  # where generated files are staged before the tree is touched
 
-SHIFT = 93  # days. day 1: 2026-12-04 -> 2026-09-02 (93 posts live, 272 scheduled)
+SHIFT = 93  # days. day 1: 2026-12-04 -> 2026-09-02
 
 LEVELS = ["starter", "intermediate", "advanced"]
 
