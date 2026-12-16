@@ -1,8 +1,8 @@
 ---
 title: "Your 30-Day Launch Plan (Capstone)"
 level: starter
-order: 13
-subtitle: "Guides 1–12, arranged into four weeks."
+order: 14
+subtitle: "Guides 1–13, arranged into four weeks."
 description: "A four-week launch plan for a new Stripchat model: finish the profile, run the first streams, test one change a week, and review your numbers."
 reading_time: 4
 related:
@@ -39,6 +39,7 @@ Follow the weeks in order. Each week assumes the work before it is finished. The
 
 **Goal:** get comfortable live and learn the controls.
 
+- [ ] If someone else will appear on camera, complete the checks in [guide 13: Streaming With Other People]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) first.
 - [ ] Run 3 or 4 short streams at your posted times ([first-broadcast guide]({{ '/guides/starter/first-broadcast/' | relative_url }})).
 - [ ] Greet each arrival by name, and keep talking when the room is quiet.
 - [ ] Practise the flow: greet, ask, recommend, invite, deliver ([conversion guide]({{ '/guides/starter/converting-viewers/' | relative_url }})).

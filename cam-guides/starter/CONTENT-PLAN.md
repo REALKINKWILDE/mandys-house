@@ -27,7 +27,8 @@ experienced lurker can jump to Phase 3.
 | 10 | THEN | Converting Viewers into Paying Fans | Offer ladder, CTAs, ratings |
 | 11 | THEN | Retention & Community | Turning first-timers into regulars |
 | 12 | END | Money, Payouts, Taxes & Burnout | Getting paid; staying sustainable |
-| 13 | END | Your 30-Day Launch Plan | Capstone: put it all together |
+| 13 | END | Streaming With Other People: Couples, Groups & Guests | Who may appear; adding models; Account Holder rules |
+| 14 | END | Your 30-Day Launch Plan | Capstone: put it all together |
 
 ---
 
@@ -107,7 +108,13 @@ Payout methods, frequency and minimums, chargeback protection, bookkeeping,
 and pacing yourself.
 **Sources:** support "How does Stripchat work"; `webcam-bio-seo` burnout pieces
 
-### 13. Your 30-Day Launch Plan (Capstone)
+### 13. Streaming With Other People: Couples, Groups & Guests
+Who may appear on camera, adding a second model, couple and group account rules,
+show-person disclosure, Account Holder limits, guests, public places and video-call
+screens.
+**Sources:** support "How to add a second Model to the account", "Stripchat Community Guidelines", "What is Account Holder?", "How to start a Group Show"
+
+### 14. Your 30-Day Launch Plan (Capstone)
 A week‑by‑week plan sequencing everything: setup, first streams, growth experiments,
 retention, review.
 **Sources:** all of the above; `../../stripscore-guide/GUIDE.md` §7
@@ -121,7 +128,7 @@ retention, review.
                      ↘
                        8 → 9 → 10 → 11   (growth after you can stream)
                                   ↘
-                                    12 → 13   (sustain once you have data)
+                                    12 → 13 → 14   (sustain, shared streams, launch)
 ```
 
 ## Non‑negotiables baked into every guide

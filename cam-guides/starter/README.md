@@ -1,6 +1,6 @@
 # Starter Guides — for a brand-new cam model
 
-A 13-part series for someone who has **never webcammed before**, focused only on
+A 14-part series for someone who has **never webcammed before**, focused only on
 **Stripchat**. No reliance on profile themes. Read in order — each guide assumes the
 previous ones.
 
@@ -28,7 +28,8 @@ Finished the starter series? Continue to `../intermediate/`.
 
 ### Phase 4 — END (sustain and launch)
 12. [Money, Payouts, Taxes & Burnout](12-money-payouts-burnout.md)
-13. [Your 30-Day Launch Plan (Capstone)](13-30-day-launch-plan.md)
+13. [Streaming With Other People: Couples, Groups & Guests](13-streaming-with-other-people.md)
+14. [Your 30-Day Launch Plan (Capstone)](14-30-day-launch-plan.md)
 
 ## What these guides draw on
 

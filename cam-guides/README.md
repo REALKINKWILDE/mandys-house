@@ -50,7 +50,7 @@ then `npm run content:write` to update the generated files.
 ### Level 1 — [Starter](starter/)
 For someone who has never webcammed. Orientation, setup, first stream, and the
 fundamentals of ranking, discovery, conversion and retention.
-→ [Index](starter/README.md) · [Plan](starter/CONTENT-PLAN.md) · 13 guides
+→ [Index](starter/README.md) · [Plan](starter/CONTENT-PLAN.md) · 14 guides
 
 ### Level 2 — [Intermediate](intermediate/)
 The "advanced basics" the starter series doesn't cover: positioning and brand, offer
