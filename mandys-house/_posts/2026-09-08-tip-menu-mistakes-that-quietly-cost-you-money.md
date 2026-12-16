@@ -1,11 +1,11 @@
 ---
-title: "Tip menu mistakes that quietly cost you money"
+title: "Stripchat tip menu mistakes that cost you money"
 date: 2026-09-08
 updated: 2026-09-08
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 7
-description: "Your Tip Menu is a pricing page and a conversion tool at once. Small mistakes here leak revenue every stream — and they're cheap to fix."
+description: "Your Stripchat Tip Menu is a pricing page and a conversion tool at once. Small mistakes here leak revenue every stream — and they're cheap to fix."
 reading_time: 2
 layout: post
 ---

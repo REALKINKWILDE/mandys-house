@@ -3,8 +3,8 @@ day: 30
 date: "2027-01-02"
 updated: "2027-01-02"
 category: "Tips & Tricks"
-title: "A 30-minute weekly review ritual"
-description: "Streaming more is not how you improve. A thirty-minute weekly review is, and most models never build the habit. Here is a simple version."
+title: "A 30-minute weekly review for Stripchat models"
+description: "Streaming more is not how you improve. A thirty-minute weekly review is, and most Stripchat models never build the habit. Here is a simple version."
 status: "published"
 ---
 

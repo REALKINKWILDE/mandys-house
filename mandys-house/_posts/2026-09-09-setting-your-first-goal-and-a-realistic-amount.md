@@ -1,11 +1,11 @@
 ---
-title: "Setting your first Goal (and a realistic amount)"
+title: "Setting your first Stripchat Goal"
 date: 2026-09-09
 updated: 2026-09-09
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 8
-description: "A Goal gives viewers something concrete to tip toward. How to pick a realistic amount, write it clearly, and use it in your room."
+description: "A Stripchat Goal gives viewers something concrete to tip toward. How to pick a realistic amount, write it clearly, and use it in your room."
 reading_time: 2
 layout: post
 ---

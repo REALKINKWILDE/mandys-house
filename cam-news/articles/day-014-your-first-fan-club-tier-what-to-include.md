@@ -3,8 +3,8 @@ day: 14
 date: "2026-12-17"
 updated: "2026-12-17"
 category: "Tips & Tricks"
-title: "Your first Fan Club tier: what to include"
-description: "A Fan Club turns one-off tips into recurring income, which is the most stabilising money a cam model can have."
+title: "Your first Stripchat Fan Club tier"
+description: "A Stripchat Fan Club turns one-off tips into recurring income, which is the most stabilising money a cam model can have. Here is what to include first."
 status: "published"
 ---
 # Your first Fan Club tier: what to include

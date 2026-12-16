@@ -1,11 +1,11 @@
 ---
-title: "Your first-week checklist"
+title: "First week on Stripchat: approval to first stream"
 date: 2026-09-03
 updated: 2026-09-03
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 2
-description: "The gap between approved and your first good stream is where new models lose momentum. Here is the order that works, from account security to going live."
+description: "The gap between approval and your first good stream is where new Stripchat models lose momentum. Here is the order that works, from account security to going live."
 reading_time: 2
 layout: post
 ---

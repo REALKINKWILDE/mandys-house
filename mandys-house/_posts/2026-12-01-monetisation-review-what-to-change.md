@@ -1,11 +1,11 @@
 ---
-title: "Monetisation review: what to change"
+title: "Stripchat monetisation review: what to change"
 date: 2026-12-01
 updated: 2026-12-01
 category: "Monetisation"
 category_slug: monetisation
 day: 91
-description: "Month three is done. Before moving on, spend thirty minutes deciding what to keep, what to change, and what to stop."
+description: "Month three on Stripchat is done. Before moving on, spend thirty minutes deciding what to keep, what to change, and what to stop."
 reading_time: 4
 layout: post
 ---

@@ -28,7 +28,13 @@ noindex_site: false
 # ── Author / publisher ─────────────────────────────────────
 author:
   name: "KINKWILDE"
+  display_name: "Stephen “KINK” Wilde"
+  profile: "/about/stephen/"
   bio: "Founder of Mandy’s House. Former cam model, writing with a small team of working Stripchat models."
+  sameAs:
+    - "https://www.reddit.com/user/REALKINKWILDE/"
+    - "https://t.me/kinkwilde"
+    - "https://stripchat.com/user/kinkwilde"
 
 # ── Permalinks ─────────────────────────────────────────────
 permalink: /news/:title/
@@ -103,6 +109,7 @@ social:
   # engine ties this domain to the accounts that speak for it.
   links:
     - "https://t.me/mandyshousechannel"
+    - "https://www.reddit.com/r/mandyshouse/"
     - "https://stripchat.com/user/kinkwilde"
 
 logo: /assets/img/logo.svg

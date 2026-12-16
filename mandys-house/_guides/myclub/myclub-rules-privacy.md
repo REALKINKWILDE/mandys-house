@@ -1,5 +1,5 @@
 ---
-title: "Rules, Consent, Privacy and Keeping Your My.Club Account Safe"
+title: "My.Club Rules, Consent and Privacy"
 track: myclub
 pathway: myclub
 order: 9

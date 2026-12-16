@@ -1,11 +1,11 @@
 ---
-title: "Privacy settings to lock before day one"
+title: "Stripchat privacy settings to lock before day one"
 date: 2026-09-25
 updated: 2026-09-25
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 24
-description: "Privacy isn't a nice-to-have. It's infrastructure, and retrofitting it after something goes wrong is much harder than setting it up now."
+description: "Privacy isn't a nice-to-have on Stripchat. It's infrastructure, and retrofitting it after something goes wrong is much harder than setting it up now."
 reading_time: 2
 layout: post
 ---

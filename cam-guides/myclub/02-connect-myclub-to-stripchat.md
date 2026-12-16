@@ -7,7 +7,7 @@ related:
   - myclub-studio-agency
 date: 2026-12-16
 ---
-# 2. Connect My.Club to Your Stripchat Account (Creator and Studio Flows)
+# 2. Connect My.Club to Stripchat: Creator & Studio
 
 *Pathway: My.Club · Where to click, what syncs, and what to check first.*
 

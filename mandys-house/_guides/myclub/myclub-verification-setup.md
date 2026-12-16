@@ -1,5 +1,5 @@
 ---
-title: "Verify Your Identity and Set Up Your My.Club Club"
+title: "Verify Your Identity and Set Up My.Club"
 track: myclub
 pathway: myclub
 order: 3

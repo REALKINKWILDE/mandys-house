@@ -1,11 +1,11 @@
 ---
-title: "Month one: what to change next"
+title: "Month one on Stripchat: what to change next"
 date: 2026-10-02
 updated: 2026-10-02
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 31
-description: "You've finished your first month. Before diving into month two, pause and decide what to change — using your own numbers, not a stranger's advice."
+description: "You've finished your first month on Stripchat. Before diving into month two, pause and decide what to change — using your own numbers, not a stranger's advice."
 reading_time: 2
 layout: post
 ---

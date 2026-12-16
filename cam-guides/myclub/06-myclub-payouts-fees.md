@@ -7,7 +7,7 @@ related:
   - legal-tax-compliance
 date: 2026-12-16
 ---
-# 6. Getting Paid: My.Club Payouts, Minimums, Fees and Records
+# 6. My.Club Payouts, Fees and Records
 
 *Pathway: My.Club · How the payout cycle works, what each method costs, and what to keep.*
 

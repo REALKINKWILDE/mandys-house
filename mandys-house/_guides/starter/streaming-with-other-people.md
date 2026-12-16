@@ -1,5 +1,5 @@
 ---
-title: "Streaming With Other People: Couples, Groups & Guests"
+title: "Streaming With Other People: Couples & Guests"
 level: starter
 order: 3
 subtitle: "Decide before you add another person to the account."

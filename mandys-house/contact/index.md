@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Contact"
+title: "Contact Mandy’s House"
 subtitle: "Corrections, questions, and things I got wrong."
 description: "How to contact Mandy’s House: send a message through the form, email info@mandys.house, or find the house on Telegram and Reddit."
 permalink: /contact/

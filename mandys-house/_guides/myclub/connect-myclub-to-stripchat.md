@@ -1,5 +1,5 @@
 ---
-title: "Connect My.Club to Your Stripchat Account (Creator and Studio Flows)"
+title: "Connect My.Club to Stripchat: Creator & Studio"
 track: myclub
 pathway: myclub
 order: 2

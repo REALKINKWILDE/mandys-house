@@ -1,5 +1,5 @@
 ---
-title: "Importing Content from Stripchat, OnlyFans, Fansly and AVN Stars"
+title: "Importing Content to My.Club"
 track: myclub
 pathway: myclub
 order: 4

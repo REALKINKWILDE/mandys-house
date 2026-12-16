@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Support the site"
+title: "Support Mandy’s House"
 subtitle: "Free to read, forever. Tips keep it that way."
 description: "Mandy's House has no ads, no paywall and no affiliate links. If the guides helped, you can leave a tip to keep the site free."
 permalink: /support/

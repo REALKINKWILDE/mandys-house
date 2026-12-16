@@ -1,11 +1,11 @@
 ---
-title: "Reading your earnings page for the first time"
+title: "Reading your Stripchat earnings page"
 date: 2026-09-18
 updated: 2026-09-18
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 17
-description: "Your earnings page can look like a wall of numbers. Here's what actually matters, so you can read it in two minutes and make a decision with it."
+description: "Your Stripchat earnings page can look like a wall of numbers. Here's what actually matters, so you can read it in two minutes and make a decision with it."
 reading_time: 2
 layout: post
 ---

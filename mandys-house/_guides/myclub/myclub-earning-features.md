@@ -1,5 +1,5 @@
 ---
-title: "Ways to Earn on My.Club: Memberships, Posts, Messages and Extras"
+title: "Ways to Earn on My.Club"
 track: myclub
 pathway: myclub
 order: 5
