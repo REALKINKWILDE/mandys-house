@@ -62,5 +62,5 @@ body:
     attributes:
       label: Before you send
       options:
-        - label: This change keeps the site free of trackers, ads, and third-party scripts.
+        - label: This change keeps the site free of ads, cookies, and unapproved third-party scripts (Umami Cloud is the reviewed analytics exception).
           required: true

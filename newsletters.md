@@ -3,8 +3,8 @@
 How to add an email newsletter to a static GitHub Pages site, and which providers are
 worth using for this audience.
 
-Last checked: 8 December 2026. Quotas, prices and content policies change — re-check
-before you commit.
+Last checked: 8 December 2026; analytics context updated 16 December 2026. Quotas, prices
+and content policies change — re-check before you commit.
 
 ---
 
@@ -22,9 +22,9 @@ and a suspended account takes the subscriber list with it.
 
 **2. A mailing list is personal data.** Under UK GDPR and EU GDPR you need a lawful basis,
 a clear sign-up, a confirmation step, an easy unsubscribe, and a way to delete a person's
-data. The site also promises "no trackers", and most newsletter tools add an invisible
-open-tracking pixel and rewrite every link for click tracking. That is a tracking
-technology, even if it is not a cookie.
+data. The site also promises no cookies and no ad tracking, and most newsletter tools add
+an invisible open-tracking pixel and rewrite every link for click tracking. That is a
+tracking technology, even if it is not a cookie.
 
 So the requirements are narrower than "the biggest brand".
 
@@ -83,9 +83,9 @@ intellectual-property infringement. There is no adult-content clause. That is no
 guarantee, but it is a very different starting point from Mailchimp or Beehiiv.
 
 **It is privacy-first by default.** Buttondown says it does not collect data about you or
-your subscribers unless you switch analytics on. That is the only shape that fits a site
-that promises "no trackers". You can still turn analytics on later, but the default is
-the honest one.
+your subscribers unless you switch analytics on. That fits a site that already uses
+cookieless Umami analytics and refuses ad tracking. You can still turn analytics on later,
+but the default is the honest one.
 
 It also fits the mechanics: a plain HTML sign-up form, double opt-in, a custom domain, an
 exportable list, Markdown or HTML, an RSS-to-email add-on (useful for the daily journal),
@@ -162,8 +162,9 @@ GDPR.
 
 ### 3. Add the privacy disclosure
 
-The privacy page currently says the site collects nothing and has no newsletter. That
-stops being true the moment you switch this on. Add a section under "What I collect":
+The privacy page currently describes the site's cookieless analytics and says there is no
+newsletter. That second part stops being true the moment you switch this on. Add a section
+under "What I collect" after the analytics paragraphs:
 
 > **Newsletter.** If you subscribe, [provider] stores your email address so it can send
 > you the newsletter. I use it only to send the newsletter; I do not add you to any other
@@ -174,8 +175,8 @@ If the provider tracks opens or clicks, say so, and say how a reader can avoid i
 example, by blocking remote images). If you use Buttondown with analytics off, say that
 too — it is a selling point.
 
-Also update the front-matter description and the "Nothing" paragraph on `/privacy/`,
-which currently say "no newsletter signup".
+Also update the front-matter description and the sentence in "What I collect" on
+`/privacy/` that says there is no newsletter signup.
 
 ### 4. Add the sign-up page
 

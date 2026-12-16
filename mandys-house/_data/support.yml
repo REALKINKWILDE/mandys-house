@@ -36,7 +36,7 @@ monthly:
 # What the money goes to. Keep this honest.
 uses:
   - title: Hosting and the domain
-    body: "Keeping the site online, ad-free and without tracking."
+    body: "Keeping the site online, ad-free and cookieless."
   - title: Research time
     body: "Reading platform help centres and community threads so the guides stay accurate."
   - title: New guides
