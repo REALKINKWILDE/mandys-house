@@ -1,12 +1,12 @@
 ---
 layout: page
 title: "Tip menu templates"
-subtitle: "Three complete menus you can copy, cut down and price as your own."
-description: "Worked tip menu templates with token prices and earnings: non-nude, teasing and kink menus, plus sporty, elegant and soft-domme versions."
+subtitle: "Four complete menus you can copy, cut down and price as your own."
+description: "Worked tip menu templates with token prices: non-nude, soft, nude and kink menus, plus a gradual non-nude to nude pricing ladder."
 permalink: /resources/tip-menu-templates/
 eyebrow: "Templates"
 ---
-A menu is a price list, not a performance. These are three shapes that work, priced in
+A menu is a price list, not a performance. These are four shapes that work, priced in
 tokens, so you can see how the entry point, the middle and the anchor relate to each other.
 Take one, delete half of it, and replace the rest with what you will actually do.
 
@@ -24,6 +24,48 @@ is paid for, Stripchat expects it to be performed.
   package they bought, it changes, and it is not your number to quote.
 
 None of these menus are explicit. They price a structure, and you choose the wording.
+
+---
+
+## Non-nude vs nude
+
+A non-nude menu sells attention, personality and anticipation. A nude menu sells
+nudity and explicit access. The price bands change with what the viewer is buying.
+
+| Stage | Typical tokens | USD to you | What the viewer buys | What to watch |
+| --- | ---: | ---: | --- | --- |
+| Fully non-nude | 5–500 | $0.25–$25 | Chat, personality, small requests | Keep 2 or 3 entry items at 5–15 tokens. |
+| Soft or sensual | 15–1,000 | $0.75–$50 | Covered teasing, slow undress | Do not promise nudity at a low price. Set one price per act. |
+| Nude | 15–1,000 | $0.75–$50 | Full nudity, poses, play | Full nudity should cost more than the covered version. |
+| Nude with toys or explicit | 15–1,500 | $0.75–$75 | Time, performance, cleanup | Define the act. List only what you will perform every time. |
+
+The ranges overlap because the top price depends on time and definition, not nudity alone.
+A 15-token "say my name" item can sit in any room. A 1,500-token item needs a clear scope
+and a performer who can deliver it on a bad day.
+
+**What the comparison shows.** Soft, mild and dirty menu examples often start at 15
+tokens, while the non-nude template below starts at 5. Add two or three entry items at
+5–15 tokens if you want first-time tippers to join. In many ready-made sets, "fully nude"
+costs 75 tokens in the soft menu but 55 in the mild and dirty menus, and light touch costs
+150–200 in soft but 75 in the others. Set one price for the same act across all your menus.
+Never make an earlier rung cheaper when you add a more explicit one.
+
+## Moving from non-nude to nude
+
+Use one menu and add one rung at a time. Do not paste three menus into one list.
+
+1. Start with the non-nude template below. Keep 12–16 items, including two or three at
+   5–15 tokens.
+2. Add a covered teasing rung first: covered breast tease or a slow top-only strip at
+   40–55 tokens. Keep the fully clothed anchor.
+3. Add partial undress in its own week: lingerie change, a turn-around pose or a slow
+   dance at 75–120 tokens.
+4. Add one slow nude item at 150–300 tokens when you are sure you will perform it. Keep
+   an anchor above it at 400–500.
+5. Add toy or explicit rows last, at 200–300 and up. Define each act and remove any row
+   you would resent on a bad day.
+6. When you add a higher rung, raise the old row for the same act. Cut items nobody buys.
+   Stay at 12–18 rows.
 
 ---
 
@@ -58,6 +100,37 @@ everything above them look reasonable, and to give a regular somewhere to go.
 
 **Adapt it.** A persona menu (catgirl, sporty, elegant) swaps the wording and keeps the
 prices. Rename eight items and the same ladder reads as a completely different show.
+
+---
+
+## Soft and sensual: the slow ladder
+
+A bridge from the non-nude menu to full nudity. Stop at the last row you are comfortable
+with. Add one rung at a time; the top two rows are anchors, not a target.
+
+| Stage | Activity | Tokens | You receive |
+| --- | --- | ---: | ---: |
+| Clothed | Blow a kiss or wink | 10 | $0.50 |
+| Clothed | Soft smile and eye contact | 20 | $1.00 |
+| Clothed | Show my feet or stretch | 30 | $1.50 |
+| Covered | Tease my breasts, still covered | 40 | $2.00 |
+| Covered | Slow strip, top only | 50 | $2.50 |
+| Partial | Turn around in lingerie | 75 | $3.75 |
+| Partial | Slow body caress | 100 | $5.00 |
+| Partial | Change into lingerie | 120 | $6.00 |
+| Partial | Soft touch, underwear on | 150 | $7.50 |
+| Nude | Fully nude, slow | 200 | $10.00 |
+| Nude | Soft play, no toys | 300 | $15.00 |
+| Anchor | Long sensual session, five minutes | 400 | $20.00 |
+| Anchor | Defined soft request | 500 | $25.00 |
+
+**Why it works.** The 10-token entry lets a first-time tipper join. The 40–120 band is the
+covered and partial stage, where the menu earns most. The 200+ rows pay for nudity and
+time. The top two give regulars a place to go without inventing a vague request.
+
+**Adapt it.** Stop before any row you would hesitate to perform. If you never go fully
+nude, remove the two nude rows and keep a longer session as your anchor. Add toys later
+using the same bands; do not add them on the same day as your first nude row.
 
 ---
 
@@ -153,7 +226,7 @@ as any other item.
 
 ## Turning a template into your menu
 
-1. **Pick one template**, not three. A menu that mixes a playful tier, a nude tier and a
+1. **Pick one template**, not four. A menu that mixes a playful tier, a nude tier and a
    kink tier in one list reads as an argument with itself. Pick the voice that matches your
    persona, and keep the prices.
 2. **Cut it to twelve to eighteen items.** Long menus cause decision fatigue and cost you
@@ -162,7 +235,8 @@ as any other item.
    no exceptions.
 4. **Put your best value in the middle.** The middle is what most people buy.
 5. **Keep one anchor at the top** so the middle looks reasonable.
-6. **Re-price once a quarter**, one change at a time.
+6. **Re-price once a quarter**, one change at a time. If you are moving from non-nude to
+   nude, add one rung from the slow ladder at a time and raise the old row for the same act.
 
 When you are ready to test prices rather than set them, read
 [Advanced pricing]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) and

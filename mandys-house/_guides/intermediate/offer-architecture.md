@@ -31,7 +31,7 @@ No viewer buys every rung. Your job is to make each rung obvious, affordable and
 
 In tokens, the ladder can look like this. These numbers are examples. A tip sits at 10 to 25 tokens, a menu item at 30 to 100, and a private show at several hundred. An album or custom set sits at 300 to 500, and a Fan Club tier at less than 1 private show per month. The gaps matter more than the exact figures. Each rung should be a clear step, not a rounding error.
 
-[Tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) contains 3 complete menus priced rung by rung.
+[Tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) contains 4 complete menus priced rung by rung, from non-nude through soft and nude to kink.
 
 ## Design each rung
 

@@ -51,7 +51,7 @@ No formula gives the right price in advance. You find it by moving and watching.
 
 These figures are examples. The gaps matter more than the numbers. Each band should be about double the one below it, so a step up reads as a decision. If nothing sits between 100 and 1,000 tokens, that gap is where you lose money.
 
-[Tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) contains 3 complete menus priced this way.
+[Tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) contains 4 complete menus priced this way.
 
 ## Set Goals that convert
 

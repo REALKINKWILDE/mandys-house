@@ -4,7 +4,7 @@ level: starter
 order: 6
 subtitle: "Where the money is actually made."
 description: "Learn what a token is worth, how to build a Tip Menu that viewers can buy from, and how to price private shows, group shows, and the Fan Club."
-reading_time: 4
+reading_time: 5
 related:
   - advanced-pricing
   - offer-architecture
@@ -66,7 +66,9 @@ A menu with an easy entry point and a clear top price is easier to buy from.
 
 Treat the table as a shape, not a script. The shape is 2 or 3 cheap items, 3 mid-tier items that do most of the work, and 1 anchor above them. Convert each row to currency before you publish the menu, so you know what a "small" request pays.
 
-Three complete menus (non-nude, teasing, and kink) are in [Tip Menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}). Adapt the items and prices to your comfort, your time, and what viewers buy.
+Four complete menus (non-nude, soft and sensual, teasing to nude, and kink) are in [Tip Menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}). Adapt the items and prices to your comfort, your time, and what viewers buy.
+
+If you are moving from a non-nude menu to nude, do not swap the whole menu at once. Add one rung, keep 12–18 items, and check sales for a week or two. The [non-nude vs nude comparison]({{ '/resources/tip-menu-templates/#non-nude-vs-nude' | relative_url }}) sets out the stages and price bands.
 
 ## Private, group, and ticket shows
 
