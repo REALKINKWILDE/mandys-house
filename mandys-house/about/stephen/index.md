@@ -2,6 +2,6 @@
 layout: profile
 person: stephen
 title: "Stephen “KINK” Wilde"
-description: "Stephen “KINK” Wilde founded Mandy’s House after two years in the cam industry. He is a male performer, a mostly dominant switch, and writes the guides."
+description: "Stephen “KINK” Wilde is a 37-year-old former cam model from England. He writes Mandy’s House to help newcomers avoid the mistakes he made."
 permalink: /about/stephen/
 ---

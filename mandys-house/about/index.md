@@ -21,7 +21,8 @@ usually wrong in the specifics.</p>
 
 ## How this started
 
-I'm Stephen — KINKWILDE. I cammed for two years on Chaturbate, and I learned most of what
+I'm Stephen — KINKWILDE. I'm 37, from England, and I grew up around computers and video
+games. I spent two years in the cam industry, mostly solo, and I learned most of what
 matters the hard way: what a room actually exposes about your life, how quickly a boundary
 gets tested, how little of the advice online is written by anyone who has done the work.
 
