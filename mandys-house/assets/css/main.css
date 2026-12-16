@@ -15448,3 +15448,113 @@ h1.chapter__title,
     grid-template-columns: 1fr;
   }
 }
+
+/* Error pages (404 and offline): a little more love, plus the full guide index */
+.error-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.error-hero > .wrap {
+  position: relative;
+  z-index: 1;
+  padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(2rem, 4vw, 3.5rem);
+}
+
+.error-hero__code {
+  position: absolute;
+  z-index: 0;
+  inset-block-start: clamp(-2rem, -1vw, 0rem);
+  inset-inline-end: clamp(0.5rem, 5vw, 4rem);
+  margin: 0;
+  color: color-mix(in oklab, var(--on-block) 9%, transparent);
+  font-family: var(--font-display);
+  font-size: clamp(7rem, 20vw, 16rem);
+  font-weight: 700;
+  line-height: 0.8;
+  letter-spacing: -0.06em;
+  pointer-events: none;
+  user-select: none;
+}
+
+.error-hero__code--word {
+  inset-block-start: clamp(0.5rem, 2vw, 2rem);
+  font-size: clamp(3.5rem, 11vw, 9rem);
+  letter-spacing: -0.045em;
+}
+
+.error-hero .chapter__head {
+  position: relative;
+  z-index: 1;
+}
+
+.error-search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  width: min(100%, 34rem);
+  margin-block: 0 var(--space-l);
+}
+
+.error-search input {
+  flex: 1 1 16rem;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.8rem;
+  color: var(--ink);
+  background: var(--surface);
+  border: 2px solid var(--on-block);
+  border-radius: 0;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.error-search .btn {
+  flex: none;
+}
+
+.error-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-l);
+}
+
+.error-panel {
+  padding: var(--space-l);
+  background: color-mix(in oklab, var(--surface) 82%, transparent);
+  border: 1px solid color-mix(in oklab, var(--on-block) 18%, transparent);
+}
+
+.error-panel h2 {
+  margin: 0 0 var(--space-s);
+  padding-block-end: var(--space-2xs);
+  border-block-end: 2px solid currentColor;
+  font-size: var(--step-1);
+}
+
+.error-panel .related__list {
+  margin: 0;
+}
+
+.error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+  align-items: center;
+}
+
+.all-guides__more {
+  margin-block: var(--space-m) 0;
+  color: var(--ink-2);
+}
+
+@media (max-width: 48rem) {
+  .error-panels {
+    grid-template-columns: 1fr;
+  }
+
+  .error-hero__code {
+    inset-inline-end: -0.5rem;
+    opacity: 0.7;
+  }
+}

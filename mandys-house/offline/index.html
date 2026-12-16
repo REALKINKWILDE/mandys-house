@@ -1,15 +1,16 @@
 ---
 layout: default
 title: "You’re offline"
-description: "This page needs a connection. Pages you’ve already visited are still available."
+description: "You’re offline. Pages you’ve already opened are still available on this device; everything else will load when your connection returns."
 permalink: /offline/
 noindex: true
 sitemap: false
 ---
-<main id="main">
-  <section class="field field--lilac">
+<main id="main" class="error-page">
+  <section class="field field--lilac error-hero">
+    <p class="error-hero__code error-hero__code--word" aria-hidden="true">Offline</p>
     <div class="wrap">
-      <div class="chapter__head">
+      <header class="chapter__head">
         <div class="chapter__heading">
           <p class="chapter__kicker">No connection</p>
           <h1 class="chapter__title">You&rsquo;re offline.</h1>
@@ -18,37 +19,67 @@ sitemap: false
             available — everything else will load as soon as you're back online.
           </p>
         </div>
+      </header>
+
+      <div class="error-panels">
+        <section class="error-panel notfound__col" aria-labelledby="offline-first-title">
+          <h2 id="offline-first-title">Try first</h2>
+          <ul class="related__list">
+            <li>
+              <a href="{{ '/' | relative_url }}"><span class="related__name">Home</span></a>
+            </li>
+            <li>
+              <a href="{{ '/guides/' | relative_url }}"
+                ><span class="related__name">All guides</span></a
+              >
+            </li>
+            <li>
+              <a href="{{ '/search/' | relative_url }}"
+                ><span class="related__name">Search the site</span></a
+              >
+            </li>
+          </ul>
+        </section>
+        <section class="error-panel notfound__col" aria-labelledby="offline-later-title">
+          <h2 id="offline-later-title">When you're back online</h2>
+          <ul class="related__list">
+            <li>
+              <a href="{{ '/news/' | relative_url }}"
+                ><span class="related__name">Latest articles</span></a
+              >
+            </li>
+            <li>
+              <a href="{{ '/news/categories/' | relative_url }}"
+                ><span class="related__name">Topics</span></a
+              >
+            </li>
+            <li>
+              <a href="{{ '/roundups/' | relative_url }}"
+                ><span class="related__name">Monthly roundups</span></a
+              >
+            </li>
+            <li>
+              <a href="{{ '/news/archive/' | relative_url }}"
+                ><span class="related__name">Full archive</span></a
+              >
+            </li>
+            <li>
+              <a href="{{ '/sitemap/' | relative_url }}"
+                ><span class="related__name">Sitemap</span></a
+              >
+            </li>
+          </ul>
+        </section>
       </div>
 
-      <ul class="related__list">
-        <li>
-          <a href="{{ '/' | relative_url }}"><span class="related__name">Home</span></a>
-        </li>
-        <li>
-          <a href="{{ '/guides/' | relative_url }}"
-            ><span class="related__name">All guides</span></a
-          >
-        </li>
-        <li>
-          <a href="{{ '/news/' | relative_url }}"
-            ><span class="related__name">Latest articles</span></a
-          >
-        </li>
-        <li>
-          <a href="{{ '/roundups/' | relative_url }}"
-            ><span class="related__name">Monthly roundups</span></a
-          >
-        </li>
-        <li>
-          <a href="{{ '/search/' | relative_url }}"
-            ><span class="related__name">Search the site</span></a
-          >
-        </li>
-      </ul>
-
-      <p class="mt-xl">
+      <div class="error-actions mt-xl">
         <a class="btn btn--accent" href="{{ '/' | relative_url }}">Try again</a>
-      </p>
+        <a class="btn btn--ghost" href="{{ '/guides/' | relative_url }}">Browse guides</a>
+      </div>
     </div>
   </section>
+
+  <div class="wrap">
+    {% include all-guides.html %}
+  </div>
 </main>

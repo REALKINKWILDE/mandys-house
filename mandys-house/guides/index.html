@@ -95,36 +95,6 @@ permalink: /guides/
       {%- endfor %}
     </div>
 
-    <section class="section" aria-labelledby="all-title">
-      <header class="chapter__head">
-        <div class="chapter__heading">
-          <p class="chapter__kicker">Everything</p>
-          <h2 class="chapter__title" id="all-title">All {{ all_guides.size }} guides</h2>
-        </div>
-      </header>
-
-      <div class="guide-columns">
-        {%- for l in site.data.levels %}
-          {%- assign items = site.guides | where: 'level', l.key | sort: 'order' %}
-          <div class="guide-column">
-            <h3 class="guide-column__title">
-              <a href="{{ '/guides/' | append: l.key | append: '/' | relative_url }}">
-                {{- l.name -}}
-              </a>
-              <span>{{ items.size }}</span>
-            </h3>
-            <ol class="guide-column__list">
-              {%- for g in items %}
-                <li>
-                  <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
-                </li>
-              {%- endfor %}
-            </ol>
-          </div>
-        {%- endfor %}
-      </div>
-    </section>
-
     <section class="section" aria-labelledby="safety-title">
       <header class="chapter__head">
         <div class="chapter__heading">

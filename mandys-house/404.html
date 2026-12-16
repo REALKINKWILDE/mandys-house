@@ -1,27 +1,47 @@
 ---
 layout: default
 title: "Page not found"
+description: "That page isn’t here. Search Mandy’s House or browse every Stripchat guide, article, resource and pathway instead."
 permalink: /404.html
 sitemap: false
 noindex: true
 ---
 {%- assign starters = site.guides | where: 'level', 'starter' | sort: 'order' -%}
-<main id="main">
-  <section class="field field--lime">
+<main id="main" class="error-page">
+  <section class="field field--lime error-hero">
+    <p class="error-hero__code" aria-hidden="true">404</p>
     <div class="wrap">
       <header class="chapter__head">
         <div class="chapter__heading">
           <p class="chapter__kicker">Wrong room</p>
           <h1 class="chapter__title">That page isn&rsquo;t here.</h1>
           <p class="chapter__lede">
-            Either it moved, or the link was wrong. Both happen. Try one of these instead.
+            Either it moved, or the link was wrong. Both happen. Search below, start with guide one,
+            or browse every guide on the site.
           </p>
         </div>
       </header>
 
-      <div class="notfound">
-        <div class="notfound__col">
-          <h2>Start a guide</h2>
+      <form
+        class="error-search"
+        role="search"
+        action="{{ '/search/' | relative_url }}"
+        method="get"
+      >
+        <label class="sr-only" for="error-search-q">Search Mandy&rsquo;s House</label>
+        <input
+          id="error-search-q"
+          name="q"
+          type="search"
+          placeholder="Search guides and articles…"
+          autocomplete="off"
+        >
+        <button class="btn btn--accent" type="submit">Search</button>
+      </form>
+
+      <div class="error-panels">
+        <section class="error-panel notfound__col" aria-labelledby="error-start-title">
+          <h2 id="error-start-title">Start a guide</h2>
           <ul class="related__list">
             {%- for g in starters limit: 4 %}
               <li>
@@ -31,9 +51,9 @@ noindex: true
               </li>
             {%- endfor %}
           </ul>
-        </div>
-        <div class="notfound__col">
-          <h2>Browse</h2>
+        </section>
+        <section class="error-panel notfound__col" aria-labelledby="error-browse-title">
+          <h2 id="error-browse-title">Browse</h2>
           <ul class="related__list">
             <li>
               <a href="{{ '/news/' | relative_url }}"
@@ -61,12 +81,17 @@ noindex: true
               >
             </li>
           </ul>
-        </div>
+        </section>
       </div>
 
-      <p class="mt-xl">
-        <a class="btn btn--accent" href="{{ '/search/' | relative_url }}">Search the site</a>
-      </p>
+      <div class="error-actions mt-xl">
+        <a class="btn btn--ghost" href="{{ '/' | relative_url }}">Back to home</a>
+        <a class="btn btn--ghost" href="{{ '/guides/' | relative_url }}">All guides</a>
+      </div>
     </div>
   </section>
+
+  <div class="wrap">
+    {% include all-guides.html %}
+  </div>
 </main>
