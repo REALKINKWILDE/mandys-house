@@ -173,48 +173,44 @@ permalink: /guides/
       </div>
     </section>
 
-    <section class="section section--alt" aria-labelledby="myclub-title">
-      <header class="chapter__head">
-        <div class="chapter__heading">
-          <p class="chapter__kicker">Platform pathway</p>
-          <h2 class="chapter__title" id="myclub-title">My.Club</h2>
-          <p class="chapter__lede">
-            {{ myclub.size }} guides for adding My.Club beside your Stripchat work: connecting the
-            accounts, verification, importing content, earning features, payouts, the Digital Twin,
-            promotion, rules and studio accounts.
-          </p>
-        </div>
-      </header>
-
-      <div class="paths">
-        <article class="path path--myclub">
-          <div class="path__top">
-            <span class="path__kicker">Separate platform</span>
-            <span class="path__count">{{ myclub.size }} guides</span>
-          </div>
-          <h3 class="path__title">
+    <section class="section" aria-labelledby="myclub-title">
+      <article class="myclub-feature">
+        <div class="myclub-feature__intro">
+          <p class="chapter__kicker">Platform pathway · {{ myclub.size }} guides</p>
+          <h2 class="myclub-feature__title" id="myclub-title">
             <a href="{{ '/guides/myclub/' | relative_url }}">My.Club pathway</a>
-          </h3>
-          <p class="path__body">
-            My.Club has its own verification, rules and payouts. This pathway starts with what the
-            platform is and how it connects to Stripchat, then takes you through setup, earning,
-            getting paid and keeping the account safe.
+          </h2>
+          <p class="myclub-feature__lede">
+            Add a subscription club beside your Stripchat work: connect the accounts, verify, import
+            content, choose your earning features, get paid, promote it without spam and keep your
+            studio or agency setup straight.
           </p>
-          <ul class="path__list">
-            {%- for g in myclub %}
-              <li>
-                <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
-              </li>
-            {%- endfor %}
-          </ul>
-          <a class="path__cta" href="{{ '/guides/myclub/' | relative_url }}">
+          <p class="myclub-feature__note">
+            <strong>Separate platform.</strong> My.Club runs its own verification, rules and
+            payouts. This pathway takes you through it in order, from what My.Club is to keeping the
+            account safe.
+          </p>
+          <a class="btn btn--accent" href="{{ '/guides/myclub/' | relative_url }}">
             Open the My.Club pathway
             <svg class="icon icon--xs" aria-hidden="true">
               <use href="#i-arrow"></use>
             </svg>
           </a>
-        </article>
-      </div>
+        </div>
+
+        <ol class="myclub-feature__list">
+          {%- for g in myclub %}
+            <li>
+              <a href="{{ g.url | relative_url }}">
+                <span class="myclub-feature__num" aria-hidden="true">
+                  {{- forloop.index | prepend: '0' | slice: -2, 2 -}}
+                </span>
+                <span>{{ g.title }}</span>
+              </a>
+            </li>
+          {%- endfor %}
+        </ol>
+      </article>
     </section>
 
     <aside class="callout">
