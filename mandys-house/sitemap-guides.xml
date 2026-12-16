@@ -6,9 +6,10 @@ sitemap: false
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {%- comment -%}
-  The three-level curriculum: every guide, the guides index and the three level
-  hubs. No <lastmod>: guides are edited in place and Jekyll has no reliable
-  modification timestamp without a plugin, and a wrong lastmod is worse than none.
+  The guide library: the three-level curriculum, the staying-safe track and
+  the My.Club pathway, plus their hub pages. No <lastmod>: guides are edited in
+  place and Jekyll has no reliable modification timestamp without a plugin, and
+  a wrong lastmod is worse than none.
 {%- endcomment -%}
   <url>
     <loc>{{ '/guides/' | absolute_url }}</loc>
@@ -28,6 +29,11 @@ sitemap: false
     <loc>{{ '/guides/staying-safe/' | append: p.key | append: '/' | absolute_url }}</loc>
   </url>
 {%- endfor %}
+{%- comment -%} the My.Club pathway is also a parallel branch; its hub is listed here
+   and its guides are picked up by the collection loop below {%- endcomment -%}
+  <url>
+    <loc>{{ '/guides/myclub/' | absolute_url }}</loc>
+  </url>
 {%- assign guides = site.guides | sort: "url" %}
 {%- for g in guides %}
   <url>

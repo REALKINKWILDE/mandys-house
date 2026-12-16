@@ -1,11 +1,12 @@
 ---
 layout: default
 title: "Guides"
-description: "Starter, intermediate and advanced guides for Stripchat models — setup, pricing, StripScore, safety and scaling."
+description: "Starter, intermediate and advanced guides for Stripchat models, plus a dedicated My.Club pathway and a staying-safe track."
 permalink: /guides/
 ---
-{%- assign all_guides = site.guides | where_exp: 'g', "g.track != 'safety'" %}
+{%- assign all_guides = site.guides | where_exp: 'g', 'g.level != nil' %}
 {%- assign safety = site.guides | where: 'track', 'safety' %}
+{%- assign myclub = site.guides | where: 'track', 'myclub' | sort: 'order' %}
 
 <main id="main">
   <header class="opener">
@@ -20,16 +21,19 @@ permalink: /guides/
         <p class="opener__kicker">The curriculum</p>
         <h1 class="opener__title">Every guide, in reading order</h1>
         <p class="opener__lede">
-          {{ all_guides.size }} guides written for one platform, plus a separate safety track. Start
-          at the beginning if you have never broadcast; skip to whichever level describes where you
-          actually are. Every guide is standalone, but they're sequenced so nothing assumes a jump.
+          {{ all_guides.size }} Stripchat guides, plus a separate safety track and a My.Club
+          pathway. Start at the beginning if you have never broadcast; skip to whichever level
+          describes where you actually are. Every guide is standalone, but they're sequenced so
+          nothing assumes a jump.
         </p>
         <p class="opener__meta">
-          <span>{{ all_guides.size }} guides</span>
+          <span>{{ all_guides.size }} Stripchat guides</span>
           <span aria-hidden="true">·</span>
           <span>{{ site.data.levels.size }} levels</span>
           <span aria-hidden="true">·</span>
           <span>{{ safety.size }} safety guides</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ myclub.size }} My.Club guides</span>
         </p>
       </div>
       <figure class="opener__photo">
@@ -48,12 +52,14 @@ permalink: /guides/
   <div class="wrap page__body">
     <ul class="cover-stats" role="list">
       <li>
-        <strong>{{ all_guides.size }}</strong><span>guides</span>
+        <strong>{{ all_guides.size }}</strong><span>Stripchat guides</span>
       </li>
       <li>
         <strong>{{ site.data.levels.size }}</strong><span>levels</span>
       </li>
-      <li><strong>1</strong><span>platform</span></li>
+      <li>
+        <strong>{{ myclub.size }}</strong><span>My.Club guides</span>
+      </li>
     </ul>
 
     <div class="paths">
@@ -164,6 +170,50 @@ permalink: /guides/
             </a>
           </article>
         {%- endfor %}
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="myclub-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Platform pathway</p>
+          <h2 class="chapter__title" id="myclub-title">My.Club</h2>
+          <p class="chapter__lede">
+            {{ myclub.size }} guides for adding My.Club beside your Stripchat work: connecting the
+            accounts, verification, importing content, earning features, payouts, the Digital Twin,
+            promotion, rules and studio accounts.
+          </p>
+        </div>
+      </header>
+
+      <div class="paths">
+        <article class="path path--myclub">
+          <div class="path__top">
+            <span class="path__kicker">Separate platform</span>
+            <span class="path__count">{{ myclub.size }} guides</span>
+          </div>
+          <h3 class="path__title">
+            <a href="{{ '/guides/myclub/' | relative_url }}">My.Club pathway</a>
+          </h3>
+          <p class="path__body">
+            My.Club has its own verification, rules and payouts. This pathway starts with what the
+            platform is and how it connects to Stripchat, then takes you through setup, earning,
+            getting paid and keeping the account safe.
+          </p>
+          <ul class="path__list">
+            {%- for g in myclub %}
+              <li>
+                <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+              </li>
+            {%- endfor %}
+          </ul>
+          <a class="path__cta" href="{{ '/guides/myclub/' | relative_url }}">
+            Open the My.Club pathway
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </a>
+        </article>
       </div>
     </section>
 

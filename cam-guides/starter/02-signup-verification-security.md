@@ -33,6 +33,8 @@ Complete the steps below in this order.
 
 Stripchat sends a single-use password to that email address. Log in, then change the password immediately. Use a password manager to generate and store a unique password.
 
+Adding My.Club later means a second account with its own verification, rules and payouts. Read [the My.Club pathway]({{ '/guides/myclub/' | relative_url }}) before you connect the two accounts.
+
 ## Age verification and approval
 
 Verification requires identity documents. Review the following details before you upload.

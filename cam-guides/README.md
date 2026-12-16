@@ -28,9 +28,9 @@ date: 2026-12-10                      # required; YYYY-MM-DD last-edited date
 
 - The body must start with exactly one H1, after the front matter.
 - Level and order come from the path: `cam-guides/<level>/NN-slug.md` for starter,
-  intermediate and advanced, or `cam-guides/safety/<pathway>/NN-slug.md` for online and
-  in-person. Order numbers must be unique and contiguous from 1 within each level/pathway;
-  safety orders map to stages 1–3.
+  intermediate and advanced, `cam-guides/safety/<pathway>/NN-slug.md` for online and
+  in-person, or `cam-guides/myclub/NN-slug.md` for the My.Club pathway. Order numbers must
+  be unique and contiguous from 1 within each level/pathway; safety orders map to stages 1–3.
 - Unknown front-matter keys, missing fields, duplicate slugs/orders, unresolved `related`
   slugs and files outside these directories are rejected before anything is generated.
   `npm run content:check` runs this validation in CI.
@@ -63,6 +63,14 @@ Operating like a business: strategy and KPIs, lifecycle conversion, retention
 engineering, experimentation at scale, brand/content at scale, studio/agency
 operations, legal/tax for scale, and long-term sustainability.
 → [Index](advanced/README.md) · [Plan](advanced/CONTENT-PLAN.md) · 8 guides
+
+## Dedicated pathways
+
+### My.Club — [myclub](myclub/)
+A parallel pathway for the My.Club platform, which connects to a Stripchat account.
+Ten guides cover connecting accounts, verification, importing content, earning features,
+payouts, the Digital Twin, promotion, rules and studio accounts.
+→ [Index](myclub/README.md) · 10 guides
 
 ## Roadmap
 

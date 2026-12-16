@@ -121,6 +121,8 @@ A template covers the simple parts. For anything significant, get local advice.
   applies to anyone who works for you. Stripchat's help pages say that payment for platform
   activity other than tokens is prohibited.
 
+If you manage My.Club accounts as a studio, read [the My.Club studio and agency guide]({{ '/guides/myclub/myclub-studio-agency/' | relative_url }}). Studio payouts go to the studio balance and are paid outside My.Club.
+
 ## Risks to watch
 
 - Quality drift as you delegate.

@@ -1,13 +1,14 @@
 ---
 layout: default
 title: "Sitemap — every page on Mandy’s House"
-description: "Everything on Mandy’s House in one place: all 37 guides, every article by month, the roundups, the resources and the site pages."
+description: "Everything on Mandy’s House in one place: every guide, every article by month, the roundups, the resources and the site pages."
 permalink: /sitemap/
 ---
 {%- assign guides = site.guides -%}
 {%- assign starter = guides | where: 'level', 'starter' | sort: 'order' -%}
 {%- assign intermediate = guides | where: 'level', 'intermediate' | sort: 'order' -%}
 {%- assign advanced = guides | where: 'level', 'advanced' | sort: 'order' -%}
+{%- assign myclub = guides | where: 'track', 'myclub' | sort: 'order' -%}
 {%- assign live_posts = site.posts -%}
 {%- assign roundups = live_posts | where: 'category', 'Roundup' -%}
 {%- assign articles = live_posts | where_exp: 'p', "p.category != 'Roundup'" -%}
@@ -169,6 +170,21 @@ permalink: /sitemap/
               </ol>
             </div>
           {%- endfor %}
+          {%- if myclub.size > 0 %}
+            <div class="sitemap__level">
+              <h3>
+                <a href="{{ '/guides/myclub/' | relative_url }}">My.Club</a>
+                <span>{{ myclub.size }}</span>
+              </h3>
+              <ol class="sitemap__list">
+                {%- for g in myclub %}
+                  <li>
+                    <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                  </li>
+                {%- endfor %}
+              </ol>
+            </div>
+          {%- endif %}
         </div>
       </section>
 

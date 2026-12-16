@@ -51,6 +51,8 @@ Point every social profile at one page that leads to your room. Order the links 
 
 Post clips and stills that make a viewer curious. Keep the full experience on Stripchat. One photo session can produce a dozen posts if you plan the session.
 
+Teaser rules differ on other platforms. If you add My.Club, check [the My.Club promotion guide]({{ '/guides/myclub/myclub-promotion-referrals/' | relative_url }}) before you share a link.
+
 ## Choose a cadence you can keep
 
 A steady 3 to 5 posts a week is easier to sustain than a burst of 15 posts followed by a month of silence. Each post should include a route back to your profile.

@@ -96,6 +96,20 @@ layout: default
           </a>
         </li>
       {%- endfor %}
+      {%- assign myclub = site.guides | where: 'track', 'myclub' | sort: 'order' %}
+      {%- for g in myclub %}
+        <li
+          data-type="guide"
+          data-level="myclub"
+          data-search="{{ g.title | escape }} {{ g.description | escape }} myclub my.club {{ g.subtitle | escape }}"
+        >
+          <a href="{{ g.url | relative_url }}">
+            <span class="search__title">{{ g.title }}</span>
+            <span class="search__meta"> My.Club guide · {{ g.reading_time }} min</span>
+            <span class="search__desc">{{ g.description | truncatewords: 20 }}</span>
+          </a>
+        </li>
+      {%- endfor %}
       {%- for post in site.posts %}
         <li
           data-type="{% if post.category == 'Roundup' %}roundup{% else %}post{% endif %}"

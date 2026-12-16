@@ -12,7 +12,7 @@ the website is the `mandys-house/` folder and deploys to GitHub Pages from here.
 | Path                        | What it is                                                                                      |
 | --------------------------- | ----------------------------------------------------------------------------------------------- |
 | `mandys-house/`             | The Jekyll site that gets published. This is what you edit to change the website.               |
-| `cam-guides/`               | Source guides (starter / intermediate / advanced / safety) as plain Markdown. Original writing. |
+| `cam-guides/`               | Source guides (starter / intermediate / advanced / safety / My.Club) as plain Markdown. Original writing. |
 | `cam-news/`                 | Source daily articles and monthly roundups. Original writing.                                   |
 | `scrape_*.py`               | Re-scrape helpers for the research corpora.                                                     |
 | `examples/tip-menus/`       | Third-party reference examples only; not original writing and not published.                    |
@@ -52,9 +52,9 @@ So the edit loop for a guide or article is:
 1. Edit the source file in `cam-guides/` or `cam-news/`. Those directories are the
    master copy. Guide sources require YAML front matter (`description`, `related`, `date`;
    `title` optional) and exactly one leading H1. Level and order come from the path
-   (`cam-guides/<level>/NN-slug.md` or `cam-guides/safety/<pathway>/NN-slug.md`);
-   `migrate.py` rejects orphan files, unknown keys, bad metadata and unresolved related
-   slugs before regenerating.
+   (`cam-guides/<level>/NN-slug.md`, `cam-guides/safety/<pathway>/NN-slug.md`, or
+   `cam-guides/myclub/NN-slug.md`); `migrate.py` rejects orphan files, unknown keys, bad
+   metadata and unresolved related slugs before regenerating.
 2. Run `npm run content`. It builds into a temporary directory and compares the result
    with the tracked files. If nothing changed it exits cleanly; if the output drifted it
    lists the changed files and refuses to overwrite them.
@@ -157,7 +157,8 @@ with its placeholder content.
 ### Guides (`cam-guides/`)
 
 Guides have no publish schedule and no status field. Edit the Markdown in
-`cam-guides/<level>/NN-slug.md` (or `cam-guides/safety/<pathway>/NN-slug.md`). Every source
+`cam-guides/<level>/NN-slug.md` (or `cam-guides/safety/<pathway>/NN-slug.md` or
+`cam-guides/myclub/NN-slug.md`). Every source
 needs YAML front matter with `description` (110–165 chars), `related` slugs that exist and
 an ISO `date`; `title` is optional and defaults to the H1. The guide must have exactly one
 leading H1, a valid level/pathway and contiguous order in its filename (see

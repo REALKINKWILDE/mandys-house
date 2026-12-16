@@ -79,6 +79,8 @@ If you feel hopeless or unsafe, contact a local doctor or crisis service. This s
 - Improve the weakest part of your setup first. That is usually sound.
 - Skip multistreaming if it splits your attention or lowers the quality.
 
+My.Club is a separate platform that connects to a Stripchat account. Read [the My.Club pathway]({{ '/guides/myclub/' | relative_url }}) before you add it. Its verification, rules and payouts are separate.
+
 ## Checklist
 
 - [ ] Payout method chosen from the options in my Payment Settings.
