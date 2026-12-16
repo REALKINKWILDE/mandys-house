@@ -15295,3 +15295,31 @@ h1.chapter__title,
     ),
     linear-gradient(160deg, color-mix(in oklab, var(--mint) 22%, var(--surface)), var(--bg));
 }
+
+/* Profile page: align the body with the hero wrap and give it breathing room */
+.page__inner--profile {
+  width: min(var(--wrap), 100% - clamp(2rem, 6vw, 5rem));
+  max-width: none;
+  margin-inline: auto;
+  padding-block-start: clamp(2rem, 3.5vw, 3rem);
+}
+
+.profile {
+  gap: var(--space-2xl);
+}
+
+.profile .profile__bio {
+  padding-block: 0;
+}
+
+.profile__facts {
+  padding: var(--space-m);
+}
+
+@media (min-width: 52rem) {
+  .profile__intro {
+    grid-template-columns: minmax(0, 1fr) 21rem;
+    gap: clamp(2rem, 4vw, 4rem);
+    align-items: start;
+  }
+}
