@@ -6,9 +6,9 @@ related:
   - tokens-pricing-tip-menu
 date: 2026-12-15
 ---
-# 13. Your 30-Day Launch Plan (Capstone)
+# 14. Your 30-Day Launch Plan (Capstone)
 
-*Phase: END · Guides 1–12, arranged into four weeks.*
+*Phase: END · Guides 1–13, arranged into four weeks.*
 
 Follow the weeks in order. Each week assumes the work before it is finished. The goal for month one is a working system: a profile that explains your room, a schedule you can keep, and numbers you understand. Income is not the measure at this stage.
 
@@ -38,6 +38,7 @@ Follow the weeks in order. Each week assumes the work before it is finished. The
 
 **Goal:** get comfortable live and learn the controls.
 
+- [ ] If someone else will appear on camera, complete the checks in [guide 13: Streaming With Other People]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) first.
 - [ ] Run 3 or 4 short streams at your posted times ([first-broadcast guide]({{ '/guides/starter/first-broadcast/' | relative_url }})).
 - [ ] Greet each arrival by name, and keep talking when the room is quiet.
 - [ ] Practise the flow: greet, ask, recommend, invite, deliver ([conversion guide]({{ '/guides/starter/converting-viewers/' | relative_url }})).

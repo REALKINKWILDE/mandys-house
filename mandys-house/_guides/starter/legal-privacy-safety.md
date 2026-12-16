@@ -17,7 +17,7 @@ Camming carries two kinds of risk: legal and financial risk, and personal exposu
 
 - **Every person on camera must be 18 or older, verified, and consenting.** This rule applies to every session, not once only.
 - **Consent continues during a session.** You can decline any request, at any time, for any reason. A voluntary tip does not buy an activity that is not on your Tip Menu. A Tip Menu payment obliges you to perform the listed activity, so list only activities you will always perform.
-- **Check the rules for other people on camera.** Stripchat's Community Guidelines cover participant registration and verification. Read the current page before you broadcast with another person.
+- **Check the rules for other people on camera.** Stripchat's Community Guidelines cover participant registration and verification. Read the current page, and [guide 13: Streaming With Other People]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}), before you broadcast with another person.
 - **Recordings and sales need consent.** Agree before a session on how you will use the footage, who may share it, and how someone can withdraw consent.
 
 Stripchat's Community Guidelines are the authority on permitted content, participant registration, and recording rules. Read the current page at the source. Do not rely on a summary, including this guide.

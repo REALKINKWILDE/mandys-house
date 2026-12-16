@@ -4,7 +4,7 @@ The full curriculum: **Starter → Intermediate → Advanced**. Each level has i
 folder with a detailed plan and index. This page shows the whole arc and how the
 levels depend on each other.
 
-## Level 1 — Starter (13 guides)
+## Level 1 — Starter (14 guides)
 *Never webcammed before. Get approved, set up, go live, understand the basics.*
 
 1. How Stripchat Works
@@ -19,7 +19,8 @@ levels depend on each other.
 10. Converting Viewers
 11. Retention & Community
 12. Money, Payouts & Burnout
-13. 30-Day Launch Plan
+13. Streaming With Other People
+14. 30-Day Launch Plan
 
 → `starter/README.md`, `starter/CONTENT-PLAN.md`
 

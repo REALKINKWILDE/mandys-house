@@ -18,6 +18,7 @@ You may feel awkward during your first broadcast. Viewers usually notice less th
 - Test camera, microphone, light, and connection in a private session ([equipment guide]({{ '/guides/starter/equipment-tech-setup/' | relative_url }})).
 - Decide your **limits for this stream** and write them down.
 - Write **room rules** for your room. The rules save you from improvising later.
+- If someone else will be on camera, read [guide 13: Streaming With Other People]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) and set **Current Show Persons** before you start.
 - Put water and food within reach. You will talk more than you expect.
 
 ## The five-minute check

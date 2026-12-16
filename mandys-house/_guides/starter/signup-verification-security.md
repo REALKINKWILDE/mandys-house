@@ -41,6 +41,7 @@ Verification requires identity documents. Review the following details before yo
 - **Match the name exactly.** The name on the document must match the name you entered. Use the same name for your payout details.
 - **Upload clear images.** Blurry, cropped, expired, or glare-covered documents usually cause a rejection and a delay.
 - **Wait for approval before you broadcast.** Stripchat describes the review process in its Help Center. A verified account avoids an interruption during your first stream.
+- **Adding another person to the account?** Each person who will appear needs their own approved documents on that account. See [guide 13: Streaming With Other People]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}).
 
 Check Stripchat's current help article for review timing. Any turnaround time you read elsewhere, including in older guides, may be out of date. If your review does not progress, use Stripchat's support and appeal channels.
 
