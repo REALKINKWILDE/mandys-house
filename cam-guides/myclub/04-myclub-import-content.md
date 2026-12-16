@@ -7,7 +7,7 @@ related:
   - signup-verification-security
 date: 2026-12-16
 ---
-# 4. Importing Content from Stripchat, OnlyFans, Fansly and AVN Stars
+# 4. Importing Content to My.Club
 
 *Pathway: My.Club · Bring existing work across without breaking content, consent or platform rules.*
 

@@ -7,7 +7,7 @@ related:
   - tokens-pricing-tip-menu
 date: 2026-12-16
 ---
-# 5. Ways to Earn on My.Club: Memberships, Posts, Messages and Extras
+# 5. Ways to Earn on My.Club
 
 *Pathway: My.Club · Understand each earning feature before you switch it on.*
 

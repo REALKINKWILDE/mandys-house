@@ -7,7 +7,7 @@ related:
   - myclub-rules-privacy
 date: 2026-12-16
 ---
-# 3. Verify Your Identity and Set Up Your My.Club Club
+# 3. Verify Your Identity and Set Up My.Club
 
 *Pathway: My.Club · Verify first, then set the club live with clear prices and limits.*
 

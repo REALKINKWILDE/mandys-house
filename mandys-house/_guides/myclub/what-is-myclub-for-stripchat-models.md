@@ -1,5 +1,5 @@
 ---
-title: "My.Club for Stripchat Models: What It Is and How It Fits"
+title: "What Is My.Club for Stripchat Models?"
 track: myclub
 pathway: myclub
 order: 1

@@ -1,11 +1,11 @@
 ---
-title: "Choosing a stage name that's searchable"
+title: "Choosing a searchable Stripchat stage name"
 date: 2026-10-17
 updated: 2026-10-17
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 46
-description: "Your stage name is free marketing and hard to change later. Choose one that is easy to spell, say and search, and safe for your privacy."
+description: "Your stage name is free marketing and hard to change later. Choose one that is easy to spell, say and search on Stripchat, and safe for your privacy."
 reading_time: 3
 layout: post
 ---

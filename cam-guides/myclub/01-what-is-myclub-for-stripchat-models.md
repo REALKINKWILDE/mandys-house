@@ -7,7 +7,7 @@ related:
   - money-payouts-burnout
 date: 2026-12-16
 ---
-# 1. My.Club for Stripchat Models: What It Is and How It Fits
+# 1. What Is My.Club for Stripchat Models?
 
 *Pathway: My.Club · What the platform is and where it fits beside your Stripchat work.*
 

@@ -1,11 +1,11 @@
 ---
-title: "How to pick a schedule you can actually keep"
+title: "How to pick a Stripchat schedule you can keep"
 date: 2026-09-10
 updated: 2026-09-10
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 9
-description: "The best schedule is not the one with the most hours. It is the one you still keep in three months. Consistency beats intensity, every time."
+description: "The best Stripchat schedule is not the one with the most hours. It is the one you still keep in three months. Consistency beats intensity, every time."
 reading_time: 2
 layout: post
 ---

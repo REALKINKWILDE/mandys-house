@@ -7,7 +7,7 @@ related:
   - collaborating-in-person
 date: 2026-12-16
 ---
-# 3. Streaming With Other People: Couples, Groups & Guests
+# 3. Streaming With Other People: Couples & Guests
 
 *Phase: START · Decide before you add another person to the account.*
 

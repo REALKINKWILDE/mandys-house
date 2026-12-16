@@ -3,8 +3,8 @@ day: 15
 date: "2026-12-18"
 updated: "2026-12-18"
 category: "Tips & Tricks"
-title: "The gallery checklist: 5 photos + 1 video"
-description: "Your gallery works while you are offline. Five photos and one video give a first-time visitor a reason to follow. A simple checklist."
+title: "Stripchat gallery checklist: 5 photos and 1 video"
+description: "Your Stripchat gallery works while you are offline. Five photos and one video give a first-time visitor a reason to follow. A simple checklist."
 status: "published"
 ---
 

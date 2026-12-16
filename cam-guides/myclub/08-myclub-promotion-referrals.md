@@ -1,5 +1,5 @@
 ---
-title: "Promoting Your My.Club: Stripchat Links, Trial Links, Referrals and Socials"
+title: "Promoting Your My.Club: Links and Referrals"
 description: "How to share your My.Club club link, create capped free trial links, announce posts on X, use the Referral Program, and promote without spam."
 related:
   - myclub-earning-features
@@ -8,7 +8,7 @@ related:
   - getting-discovered
 date: 2026-12-16
 ---
-# 8. Promoting Your My.Club: Stripchat Links, Trial Links, Referrals and Socials
+# 8. Promoting Your My.Club
 
 *Pathway: My.Club · Share the club without spamming, guessing, or breaking platform rules.*
 

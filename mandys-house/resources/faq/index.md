@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Questions new models ask"
+title: "Stripchat FAQ for new models"
 subtitle: "Short answers to the things that come up first."
 description: "FAQ for people starting on Stripchat: earnings, hours, safety, payouts, getting seen and what to expect in month one."
 permalink: /resources/faq/
@@ -28,7 +28,9 @@ prose_class: prose--wide
   <div class="faq__body">
     <p>Enough to build a habit, not so many that you burn out. Two or three shorter
     sessions a week beats one marathon. Because revenue per hour drives your ranking,
-    being tired and empty for six hours is worse than being sharp for two.</p>
+    being tired and empty for six hours is worse than being sharp for two. The
+    <a href="{{ '/guides/starter/money-payouts-burnout/' | relative_url }}">money, payouts
+    and burnout guide</a> covers pacing in more detail.</p>
   </div>
 </details>
 
@@ -61,7 +63,9 @@ prose_class: prose--wide
     <p>It's your ongoing ranking score. Stripchat describes it as depending on several
     factors, with revenue (roughly 50–80% on its page) plus profile and broadcast quality
     making up the rest. Chase the inputs — pricing, conversion, retention, a complete
-    profile — rather than the number. There's no penalty for taking days off.</p>
+    profile — rather than the number. There's no penalty for taking days off. The
+    <a href="{{ '/guides/starter/understanding-stripscore/' | relative_url }}">StripScore
+    guide</a> breaks down each factor.</p>
   </div>
 </details>
 
@@ -72,7 +76,9 @@ prose_class: prose--wide
     sent on Tuesdays, with some methods paid every other week. Frequency, minimums, fees
     and delivery time all vary by method and region, so check the
     <a href="https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts">payment-methods
-    article</a> and your own Payment Settings rather than a forum post.</p>
+    article</a> and your own Payment Settings rather than a forum post. The
+    <a href="{{ '/guides/starter/money-payouts-burnout/' | relative_url }}">payout guide</a>
+    explains how to keep your own records.</p>
   </div>
 </details>
 
@@ -81,7 +87,9 @@ prose_class: prose--wide
   <div class="faq__body">
     <p>No. A phone or laptop with a decent camera, a wired connection, one light and a
     microphone you've actually tested will get you started. Audio matters more than video:
-    viewers forgive a soft image and never forgive crackle.</p>
+    viewers forgive a soft image and never forgive crackle. The
+    <a href="{{ '/guides/starter/equipment-tech-setup/' | relative_url }}">equipment and
+    tech setup guide</a> shows the minimum that works.</p>
   </div>
 </details>
 
@@ -90,7 +98,9 @@ prose_class: prose--wide
   <div class="faq__body">
     <p>Assume anything you broadcast can be recorded, because it can. Decide in advance
     what you're comfortable with being permanent, and price accordingly. The platform has
-    recording controls, but they reduce risk rather than remove it.</p>
+    recording controls, but they reduce risk rather than remove it. The
+    <a href="{{ '/guides/starter/legal-privacy-safety/' | relative_url }}">privacy and safety
+    guide</a> covers what to do next.</p>
   </div>
 </details>
 
@@ -118,7 +128,9 @@ prose_class: prose--wide
     <p>In many places you'll be treated as self-employed, which means records, deductions
     and deadlines — but status varies by jurisdiction, so confirm it locally. Keep every
     payout statement, reserve a percentage as you earn, and talk to an accountant who has
-    seen creator income before. This site can't tell you your local rules.</p>
+    seen creator income before. This site can't tell you your local rules, but the
+    <a href="{{ '/guides/advanced/legal-tax-compliance/' | relative_url }}">legal and tax
+    guide</a> lists the questions to ask.</p>
   </div>
 </details>
 

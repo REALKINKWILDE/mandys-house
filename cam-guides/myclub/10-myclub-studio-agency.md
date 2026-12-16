@@ -7,7 +7,7 @@ related:
   - studio-agency-operations
 date: 2026-12-16
 ---
-# 10. Studio and Agency Path: Managing My.Club Accounts
+# 10. My.Club Studio and Agency Guide
 
 *Pathway: My.Club · What changes when a studio controls the account and the payouts.*
 

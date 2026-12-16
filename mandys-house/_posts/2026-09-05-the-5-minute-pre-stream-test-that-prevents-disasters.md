@@ -1,11 +1,11 @@
 ---
-title: "The 5-minute pre-stream test"
+title: "The 5-minute pre-stream test before you go live"
 date: 2026-09-05
 updated: 2026-09-05
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 4
-description: "Almost every broken stream is preventable. Five minutes before you go live catches the faults that ruin a night: no audio, black video, buffering, missed alerts."
+description: "Almost every broken Stripchat stream is preventable. Five minutes before going live catches the faults that ruin a night: no audio, black video or buffering."
 reading_time: 1
 layout: post
 ---

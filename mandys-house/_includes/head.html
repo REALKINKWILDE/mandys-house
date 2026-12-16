@@ -26,7 +26,7 @@
   ></script>
 {%- endif -%}
 
-{% seo %}
+{% include seo.html %}
 {%- if page.collection == 'guides' or page.layout == 'post' or page.layout == 'roundup' -%}
   <meta property="article:section" content="{{ page.category | default: page.level | escape }}">
 {%- endif %}
@@ -61,6 +61,8 @@
   <meta name="robots" content="noindex, nofollow">
 {%- elsif page.noindex or category_indexable == false %}
   <meta name="robots" content="noindex">
+{%- else %}
+  <meta name="robots" content="index, follow, max-image-preview:large">
 {%- endif %}
 <meta name="theme-color" content="#fdf6fb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b070c" media="(prefers-color-scheme: dark)">

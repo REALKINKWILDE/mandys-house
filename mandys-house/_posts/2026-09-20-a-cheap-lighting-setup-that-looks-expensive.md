@@ -1,11 +1,11 @@
 ---
-title: "A cheap lighting setup that looks expensive"
+title: "Cheap Stripchat lighting that looks expensive"
 date: 2026-09-20
 updated: 2026-09-20
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 19
-description: "You do not need a studio to look professional. A simple, cheap lighting setup beats overhead light, and it changes how your whole room reads."
+description: "You do not need a studio to look professional on Stripchat. A simple, cheap lighting setup beats overhead light, and it changes how your whole room reads."
 reading_time: 2
 layout: post
 ---

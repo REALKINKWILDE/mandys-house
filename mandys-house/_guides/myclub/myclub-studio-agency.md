@@ -1,5 +1,5 @@
 ---
-title: "Studio and Agency Path: Managing My.Club Accounts"
+title: "My.Club Studio and Agency Guide"
 track: myclub
 pathway: myclub
 order: 10

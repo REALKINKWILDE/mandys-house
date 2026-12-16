@@ -1,5 +1,5 @@
 ---
-title: "Promoting Your My.Club: Stripchat Links, Trial Links, Referrals and Socials"
+title: "Promoting Your My.Club: Links and Referrals"
 track: myclub
 pathway: myclub
 order: 8

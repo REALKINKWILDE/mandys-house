@@ -1,11 +1,11 @@
 ---
-title: "The one-sentence bio formula"
+title: "The one-sentence Stripchat bio formula"
 date: 2026-09-07
 updated: 2026-09-07
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 6
-description: "A bio's job is not to describe you. It is to help a viewer decide in five seconds: is this for me, and what do I do next?"
+description: "A bio's job is not to describe you. It is to help a Stripchat viewer decide in five seconds: is this for me, and what do I do next?"
 reading_time: 2
 layout: post
 ---

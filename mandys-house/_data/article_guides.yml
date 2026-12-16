@@ -1,0 +1,63 @@
+# Category-specific guide links for the journal article sidebar.
+# Keyed by the canonical category slug. Keep URLs as site-relative paths and
+# titles matching the guide pages (check_links validates every href).
+tips-and-tricks:
+  - title: "Build a Profile That Gets You Found"
+    url: "/guides/starter/build-your-profile/"
+  - title: "Tokens, Pricing & Your Tip Menu"
+    url: "/guides/starter/tokens-pricing-tip-menu/"
+seo-and-marketing:
+  - title: "Getting Discovered: Tags, Topics and Search"
+    url: "/guides/starter/getting-discovered/"
+  - title: "Content Marketing & the Social Funnel"
+    url: "/guides/intermediate/content-social-funnel/"
+monetisation:
+  - title: "Advanced Pricing & Revenue Optimisation"
+    url: "/guides/intermediate/advanced-pricing/"
+  - title: "Offer Architecture & the Upsell Ladder"
+    url: "/guides/intermediate/offer-architecture/"
+content:
+  - title: "Brand & Content at Scale"
+    url: "/guides/advanced/brand-content-scale/"
+  - title: "Content Marketing & the Social Funnel"
+    url: "/guides/intermediate/content-social-funnel/"
+retention:
+  - title: "Retention: Turning First-Timers into Regulars"
+    url: "/guides/starter/retention-community/"
+  - title: "Retention Engineering & Community Systems"
+    url: "/guides/advanced/retention-engineering/"
+tech-and-production:
+  - title: "Equipment & Tech Setup"
+    url: "/guides/starter/equipment-tech-setup/"
+  - title: "Stream Production: Sound, Light and Camera"
+    url: "/guides/intermediate/stream-production/"
+safety-and-legal:
+  - title: "Legal, Privacy & Safety Foundations"
+    url: "/guides/starter/legal-privacy-safety/"
+  - title: "Doxxing, harassment and leaks: the first 48 hours"
+    url: "/guides/staying-safe/online/doxxing-harassment-and-leaks/"
+industry-updates:
+  - title: "How Stripchat Works (and What It Really Takes)"
+    url: "/guides/starter/how-stripchat-works/"
+  - title: "Understanding StripScore & Ranking"
+    url: "/guides/starter/understanding-stripscore/"
+stripscore-and-discovery:
+  - title: "Understanding StripScore & Ranking"
+    url: "/guides/starter/understanding-stripscore/"
+  - title: "Getting Discovered: Tags, Topics and Search"
+    url: "/guides/starter/getting-discovered/"
+mindset-and-health:
+  - title: "Money, Payouts, Taxes & Burnout"
+    url: "/guides/starter/money-payouts-burnout/"
+  - title: "Longevity, Burnout & Career Sustainability"
+    url: "/guides/advanced/longevity-sustainability/"
+business-and-scaling:
+  - title: "Business Model & Long-Term Strategy"
+    url: "/guides/advanced/business-model-strategy/"
+  - title: "Financial Management & Reinvestment"
+    url: "/guides/intermediate/financial-management/"
+review-and-planning:
+  - title: "Your 30-Day Launch Plan (Capstone)"
+    url: "/guides/starter/30-day-launch-plan/"
+  - title: "Analytics & Experimentation"
+    url: "/guides/intermediate/analytics-experimentation/"

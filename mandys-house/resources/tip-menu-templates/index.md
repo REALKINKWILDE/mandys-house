@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Tip menu templates"
+title: "Stripchat tip menu templates"
 subtitle: "Four complete menus you can copy, cut down and price as your own."
 description: "Worked tip menu templates with token prices: non-nude, soft, nude and kink menus, plus a gradual non-nude to nude pricing ladder."
 permalink: /resources/tip-menu-templates/

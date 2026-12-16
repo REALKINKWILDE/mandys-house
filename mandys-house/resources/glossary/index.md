@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Glossary"
+title: "Stripchat glossary for models"
 subtitle: "Every term on this site, in plain English."
-description: "Stripchat terminology explained: tokens, StripScore, StripPoints, private shows, Fan Club, chargebacks and more."
+description: "Stripchat terminology explained in plain English: tokens, StripScore, StripPoints, private shows, Fan Club, chargebacks and more."
 permalink: /resources/glossary/
 eyebrow: "Reference"
 wide: true

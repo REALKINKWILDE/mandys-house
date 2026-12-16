@@ -3,8 +3,8 @@ day: 13
 date: "2026-12-16"
 updated: "2026-12-16"
 category: "Tips & Tricks"
-title: "When to say no: scripts for awkward requests"
-description: "Every model gets requests they do not want. Calm streams come from having answers ready. Simple scripts for saying no without losing the room."
+title: "When to say no on Stripchat: boundary scripts"
+description: "Every Stripchat model gets requests they do not want. Calm streams come from having answers ready. Simple scripts for saying no without losing the room."
 status: "published"
 ---
 

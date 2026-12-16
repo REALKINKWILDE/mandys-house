@@ -11,62 +11,62 @@ CATEGORIES = [
     (
         "tips-and-tricks",
         "Tips & Tricks",
-        "Small, practical wins you can try on your next stream.",
+        "Practical, small wins for Stripchat models: profile tweaks, room habits, better stream routines and quick fixes you can test on your next broadcast.",
     ),
     (
         "seo-and-marketing",
         "SEO & Marketing",
-        "Getting found inside Stripchat and out — without spamming.",
+        "How Stripchat models get discovered: search-friendly profiles, tags, content marketing, social promotion and sustainable self-promotion without spam.",
     ),
     (
         "monetisation",
         "Monetisation",
-        "Pricing, tip menus, goals, privates and the maths behind them.",
+        "Pricing, token tips, tip menus, private shows and goals for Stripchat models: how the maths works and how to price without guessing.",
     ),
     (
         "content",
         "Content",
-        "Photos, video, promo clips and what to post where.",
+        "Content ideas and workflow for Stripchat models: photos, video, teasers, promo clips, batching and where each piece belongs.",
     ),
     (
         "retention",
         "Retention",
-        "Turning first-time viewers into regulars who come back.",
+        "How Stripchat models turn first-time viewers into regulars: chat habits, returning-viewer rituals, community and steady retention.",
     ),
     (
         "tech-and-production",
         "Tech & Production",
-        "Cameras, audio, lighting, OBS, connections and fixing it fast.",
+        "Cameras, audio, lighting, OBS settings, connections and quick fixes for Stripchat models who want a clean, steady broadcast.",
     ),
     (
         "safety-and-legal",
         "Safety & Legal",
-        "Privacy, boundaries, chargebacks, records and the rules.",
+        "Privacy, boundaries, chargebacks, records, consent and platform rules for Stripchat models, explained in plain English for real life.",
     ),
     (
         "industry-updates",
         "Industry Updates",
-        "Analysis of what's changing in live cam — with the caveats attached.",
+        "Plain-English analysis of changes and trends in live cam and Stripchat, with caveats and practical implications for working models.",
     ),
     (
         "stripscore-and-discovery",
         "StripScore & Discovery",
-        "How ranking works, what moves it and what doesn't.",
+        "How Stripchat's StripScore and discovery work, what moves ranking, what does not, and what models can realistically control.",
     ),
     (
         "mindset-and-health",
         "Mindset & Health",
-        "Staying sane, rested and in the game for years, not months.",
+        "Staying rested, grounded and in the game: mindset, boundaries, burnout prevention and sustainable routines for cam models.",
     ),
     (
         "business-and-scaling",
         "Business & Scaling",
-        "Systems, numbers and the boring work that compounds.",
+        "Systems, numbers, reinvestment and the unglamorous work that helps working Stripchat models build a business that lasts.",
     ),
     (
         "review-and-planning",
         "Review & Planning",
-        "Monthly reviews, quarterly resets and planning the next move.",
+        "Monthly reviews, quarterly resets and simple planning for Stripchat models: what to measure, what to change and what to ignore.",
     ),
 ]
 

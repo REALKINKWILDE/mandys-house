@@ -145,6 +145,19 @@ layout: default
             </svg>
           </a>
         </div>
+        {%- assign article_guides = site.data.article_guides[page.category_slug] -%}
+        {%- if article_guides and article_guides.size > 0 %}
+          <div class="aside-card">
+            <p class="aside-card__title">Go deeper</p>
+            <ul class="aside-card__list">
+              {%- for g in article_guides %}
+                <li>
+                  <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                </li>
+              {%- endfor %}
+            </ul>
+          </div>
+        {%- endif %}
       </aside>
     </div>
   </article>

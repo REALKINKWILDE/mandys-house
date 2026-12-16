@@ -7,7 +7,7 @@ related:
   - legal-privacy-safety
 date: 2026-12-16
 ---
-# 9. Rules, Consent, Privacy and Keeping Your My.Club Account Safe
+# 9. My.Club Rules, Consent and Privacy
 
 *Pathway: My.Club · The rules that remove accounts fastest, and the controls that limit exposure.*
 

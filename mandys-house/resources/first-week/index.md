@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "First-week checklist"
+title: "Stripchat first-week checklist"
 subtitle: "Seven days from approved to actually streaming."
 description: "A printable day-by-day checklist for your first week on Stripchat: verification, privacy, profile, pricing, test stream and first broadcast."
 permalink: /resources/first-week/

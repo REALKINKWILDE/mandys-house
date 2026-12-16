@@ -1,5 +1,5 @@
 ---
-title: "Getting Paid: My.Club Payouts, Minimums, Fees and Records"
+title: "My.Club Payouts, Fees and Records"
 track: myclub
 pathway: myclub
 order: 6
