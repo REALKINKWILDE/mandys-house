@@ -6,17 +6,15 @@ layout: default
 {%- assign advanced = site.guides | where: 'level', 'advanced' | sort: 'order' -%}
 {%- assign roundups = site.posts | where: 'category', 'Roundup' -%}
 {%- assign safety = site.guides | where: 'track', 'safety' -%}
+{%- assign myclub = site.guides | where: 'track', 'myclub' | sort: 'order' -%}
+{%- assign curriculum_total = starter.size | plus: intermediate.size | plus: advanced.size -%}
 {%- assign motifs = 'heel,lipstick,ring-light,hanger,mirror,envelope,lips,star,cassette,glass,flower,bow,sweet'
   | split: ','
 -%}
 {%- assign mcount = motifs.size -%}
 {%- assign palette = 'tone-1,tone-2,tone-3,tone-4,tone-5,tone-6' | split: ',' -%}
 {%- assign pcount = palette.size -%}
-{%- assign total = starter.size
-  | plus: intermediate.size
-  | plus: advanced.size
-  | plus: safety.size
--%}
+{%- assign total = curriculum_total | plus: safety.size | plus: myclub.size -%}
 
 <main id="main">
   <section class="cover" data-cat="starter">
@@ -39,6 +37,7 @@ layout: default
         <li>Intermediate — building the machine ({{ intermediate.size }} guides)</li>
         <li>Advanced — scale, brand and the long game ({{ advanced.size }} guides)</li>
         <li>Staying safe — online and in person ({{ safety.size }} guides)</li>
+        <li>My.Club — a subscription club beside Stripchat ({{ myclub.size }} guides)</li>
       </ul>
       <div class="hero__actions">
         <a class="btn btn--accent" href="{{ '/guides/starter/' | relative_url }}">
@@ -103,6 +102,12 @@ layout: default
           <a class="book-jump__item" href="#lb-safety">
             <span class="book-jump__name">Staying safe</span>
             <span class="book-jump__count">{{ safety.size }} guides</span>
+          </a>
+        {%- endif %}
+        {%- if myclub.size > 0 %}
+          <a class="book-jump__item" href="#lb-myclub">
+            <span class="book-jump__name">My.Club</span>
+            <span class="book-jump__count">{{ myclub.size }} guides</span>
           </a>
         {%- endif %}
         {%- if roundups.size > 0 %}
@@ -221,6 +226,40 @@ layout: default
     </div>
   </section>
 
+  {%- comment -%} ── MY.CLUB ──────────────────────────────────────────── {%- endcomment -%}
+  {%- if myclub.size > 0 %}
+    <section class="section" aria-labelledby="lb-myclub">
+      <div class="wrap">
+        <div class="ed-head ed-head--row">
+          <div>
+            <p class="ed-head__rule">Platform pathway · {{ myclub.size }} guides</p>
+            <h2 class="ed-head__title" id="lb-myclub">My.Club</h2>
+            <p class="ed-head__lede">
+              A separate platform that connects to your Stripchat account. Ten guides cover
+              verification, importing content, earning features, payouts, the Digital Twin and
+              keeping the account safe.
+            </p>
+          </div>
+          <a class="link-arrow" href="{{ '/guides/myclub/' | relative_url }}">
+            Open the My.Club pathway
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </a>
+        </div>
+        <ul class="plates">
+          {%- for g in myclub %}
+            {%- assign mi = forloop.index0 | plus: 4 | modulo: mcount -%}
+            {%- assign mi_motif = motifs[mi] -%}
+            {%- assign pidx = forloop.index0 | modulo: pcount -%}
+            {%- assign ptone = palette[pidx] -%}
+            {%- include plate.html item=g kicker="My.Club" motif=mi_motif num=g.order tone=ptone %}
+          {%- endfor %}
+        </ul>
+      </div>
+    </section>
+  {%- endif %}
+
   {%- comment -%} ── ROUNDUPS ─────────────────────────────────────────── {%- endcomment -%}
   {%- if roundups.size > 0 %}
     <section class="section section--alt" aria-labelledby="lb-roundups">
@@ -266,7 +305,7 @@ layout: default
           <a class="rooms__link" href="{{ '/guides/' | relative_url }}">
             <span class="rooms__num" aria-hidden="true">01</span>
             <span class="rooms__name">The curriculum</span>
-            <span class="rooms__note">{{ total }} guides in three levels</span>
+            <span class="rooms__note">{{ curriculum_total }} guides in three levels</span>
           </a>
         </li>
         <li>

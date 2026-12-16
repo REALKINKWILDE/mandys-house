@@ -4,7 +4,7 @@ level: starter
 order: 2
 subtitle: "Do this once, carefully."
 description: "Create your model account, pass age verification, and protect it with two-factor authentication, a unique password, and private settings."
-reading_time: 3
+reading_time: 4
 related:
   - legal-privacy-safety
   - equipment-tech-setup
@@ -33,6 +33,8 @@ Complete the steps below in this order.
 3. **Enter the separate email address**, not the address linked to your personal social accounts, bank, or family.
 
 Stripchat sends a single-use password to that email address. Log in, then change the password immediately. Use a password manager to generate and store a unique password.
+
+Adding My.Club later means a second account with its own verification, rules and payouts. Read [the My.Club pathway]({{ '/guides/myclub/' | relative_url }}) before you connect the two accounts.
 
 ## Age verification and approval
 

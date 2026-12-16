@@ -1,0 +1,158 @@
+---
+description: "Which My.Club rules close accounts fastest, how consent works for other people, what country blocking hides, and how to secure your account."
+related:
+  - myclub-verification-setup
+  - myclub-import-content
+  - myclub-studio-agency
+  - legal-privacy-safety
+date: 2026-12-16
+---
+# 9. Rules, Consent, Privacy and Keeping Your My.Club Account Safe
+
+*Pathway: My.Club · The rules that remove accounts fastest, and the controls that limit exposure.*
+
+My.Club's rules page opens with 7 general rules. Four of them concern identity, and three concern what you upload. The same page also carries a longer prohibited list, with zero tolerance promised for every item on it. This guide covers the rules that close accounts fastest, the consent route for other people, and the controls that limit your exposure. It gives general information, not legal advice.
+
+## The identity rules
+
+My.Club lists 4 identity rules for creators.
+
+- **You must be 18 or older.** My.Club's parental control guide adds the age of majority in your country, if that age is higher.
+- **Your identity must match your ID document.** The name on the account must match the document you send.
+- **One verified creator account per person.** A second verified account breaks the rule.
+- **One verified person per account.** Another person cannot share your verified account. My.Club applies the same limit to accounts built around a 3D or cartoon character.
+
+My.Club reviews your documents before it approves the account. If My.Club rejects a document, the rejection email gives the reason. Read that reason before you upload again. [Guide 3: verification and club setup]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}) covers the upload and the review.
+
+## The upload rules
+
+My.Club lists 3 rules for what you upload.
+
+- **Post only content you own.** My.Club's rules allow only content that you own. The terms also require the rights and releases for any third-party material in your content.
+- **Remove other people's watermarks and logos.** A clip that still shows another platform's logo breaks this rule. So does a logo from a company or a person other than you.
+- **Keep nudity off the public surfaces.** Profile photos, cover photos, teaser posts and stories must not contain nudity.
+
+The rules also limit the account to you. You must not sell, rent, transfer, license or share the account, or content you obtained from My.Club.
+
+The prohibited list is longer than the general rules. It covers minors, unregistered participants, coercion, animals, violence, illegal drugs, weapons, escort arrangements, off-site payments, advertising for other subscription sites, and spam. This summary is shorter than the list, and the exact wording controls. Read [the My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) before you post anything unusual.
+
+[Guide 4: importing content from other platforms]({{ '/guides/myclub/myclub-import-content/' | relative_url }}) covers the review step for copied posts.
+
+## Consent and releases for other people
+
+Another person in a clip or photo needs one of 2 routes.
+
+- **Registered creators use Connected Creators.** Open Account Settings and scroll to Connected Creators. Enter the email address linked to the other creator's My.Club account. Click Request to Join, and wait for that creator to accept.
+- **Unregistered people use the release form.** The same block holds an Unregistered Persons option. Download the release form, fill it in with the person, and upload the signed form with the requested photos. You can also click Request Consent by Link and send the link to the person.
+
+My.Club reviews the request before it adds the person.
+
+The terms set a second condition. You must have written consent, release or permission from each identifiable person for the use of their name or likeness. You must also keep written documentation that every person in your content was 18 or older. The terms make you responsible for keeping those records, so keep copies.
+
+We recommend agreeing the scope before you publish: which clips, which platforms, and how long consent lasts. If someone withdraws consent, stop using the content and ask My.Club support about removal.
+
+## Banned Countries and what a block cannot do
+
+Account Settings holds a Banned Countries list. Add a country and save. A visitor in a blocked country sees that the account is unavailable. My.Club describes no other effect.
+
+- A block uses the country that My.Club sees, and a VPN can change that country.
+- A block does not stop a member from taking screenshots or recording a show.
+- A block does not recall content that already left the platform.
+- A block hides your club from possible members in those countries too.
+
+Treat the list as one control, not as anonymity. [OpSec as a system]({{ '/guides/staying-safe/online/opsec-as-a-system/' | relative_url }}) covers the wider routine. [Legal, Privacy and Safety Foundations]({{ '/guides/starter/legal-privacy-safety/' | relative_url }}) covers identity separation.
+
+## Copyright claims and 2257 records
+
+My.Club is based in Cyprus, and its DMCA policy says the site is not based in the United States. The same policy says My.Club follows the notice and takedown process of the Digital Millennium Copyright Act. A rights holder sends a notice to the designated agent, DMCA Now LLC, at notice@dmcanow.io. The notice identifies the work, the location of the material, and the sender. A creator can answer with a counter-notice. My.Club may then restore the material within 10 to 14 days unless the claimant starts a court action.
+
+The terms and the DMCA page describe repeat infringement in different words. The terms say 3 good-faith and effective complaints in any 6-month period end your right to use the site. The DMCA page says repeat infringement includes anyone who has been the subject of more than one notice. Check both pages for the current wording. The terms page shows an effective date of 15 December 2026.
+
+My.Club says it is not subject to United States law and still follows 18 U.S.C. § 2257 voluntarily. Every person who appears in a visual depiction of sexually explicit conduct was over 18 when the image was produced. Warmtech Ltd in Limassol, Cyprus keeps the records as custodian. The terms put a record duty on you as well, and you must keep copies of the evidence. For a claim against you, ask a qualified lawyer in your country.
+
+## Privacy and cookies in short
+
+Warmtech Ltd, registered in Cyprus (HE 418620), operates My.Club. Its privacy policy sets out the following.
+
+- **The data.** Account details, email address and password. For creators, also date of birth, address, government ID number and a photo holding the ID. Usage data and cookie data sit alongside these.
+- **The sharing.** Service providers that handle payments, fraud checks, support, analytics and site function. The policy states that My.Club has never sold personal data and will never sell it.
+- **The transfers.** Some providers sit outside the European Economic Area. The policy describes safeguards for those transfers.
+- **The rights.** Access, correction, erasure, objection and portability, subject to local law. My.Club can ask for proof of identity before it acts. Some requests need the account to be closed.
+- **The cookies.** Session and persistent cookies, in performance, functionality and targeting types. Third parties can also set cookies. You can refuse cookies in your browser, and parts of the site may stop working.
+- **The licence.** You keep ownership of your content. My.Club receives a licence to use, publish and adapt it while the account is live, and the licence ends when the account closes. The terms also let My.Club record and log your activity, including chats.
+
+You can delete the account from Account Settings. If you return later, you need a new account, and the old data does not come back.
+
+## Passwords, access and account security
+
+The terms make account security your responsibility. You must maintain the security of your login password, and you are fully responsible for all use of the account.
+
+- **Do not share the password.** That includes a studio, an agency, a manager, an assistant and a member. A studio has its own route through its dashboard ([guide 10: studio and agency path]({{ '/guides/myclub/myclub-studio-agency/' | relative_url }})), and that route does not need your password.
+- **Use one password for this account only.** A password manager makes this practical.
+- **Protect the email address.** The reset link arrives by email. Anyone who can read that inbox can reset the account.
+- **Check for two-factor authentication.** My.Club's public help articles do not describe a two-factor option. Check your account settings for the current tools, and do not assume the option exists until you see it.
+- **Ignore links that ask for a login.** A support message that asks for your password is a phishing attempt. Type my.club into the address bar instead.
+- **Log out on shared devices.** Do not let a shared browser save the password. My.Club's parental control guide gives the same advice to adults who share a device.
+
+If you think another person has your login, change the password and secure the email address. Check the payout details, then write to help@my.club.
+
+## What My.Club expects from members
+
+My.Club's Community Guidelines also bind the members who follow you. A member must not do any of these things.
+
+- Insist that you do something you have declined.
+- Solicit, spam, or redirect to other adult subscription platforms.
+- Offer to move you off My.Club, or offer an alternative payment method.
+- Post a personal email address or other contact information in public.
+- Use another person's account without permission.
+- Threaten or harass anyone on the platform.
+
+These rules tell you what to report. A member who offers an alternative payment method breaks both lists. Report the offer, and do not accept it.
+
+## Reporting, blocking and support
+
+My.Club's help article gives 3 tools for a member who bothers you.
+
+- **Restrict** stops the person messaging you, commenting on your posts and using your Request Menu.
+- **Block** stops the person viewing or joining your club. A member who is already in the club loses access. To block, open the chat, click the three-dot icon, choose Block, pick the period, then confirm. You can also delete that person's comments.
+- **Report** sends the case to My.Club for investigation. You can block at the same time.
+
+Every public post has a Report button. The support address for abuse reports and general questions is help@my.club.
+
+My.Club's terms describe the complaint process. A report about unlawful or non-compliant content is reviewed and resolved within 5 business days. The action can be content removal, a warning to the creator, or no action. My.Club says its decision is final.
+
+My.Club says it emails the reason when it blocks an account. Check the spam folder. If the email is missing, write to help@my.club.
+
+Report offers to break the rules. My.Club's rules say a creator who agrees to split earnings outside My.Club can be blocked permanently and lose earnings. The same applies to a creator who fails to report suspicious activity.
+
+We recommend keeping screenshots of abuse before you block. If you feel unsafe, tell someone you trust and contact local police.
+
+## If a studio runs your account
+
+A studio can control your earnings and sign in as your creator account. Read [guide 10: studio and agency path]({{ '/guides/myclub/myclub-studio-agency/' | relative_url }}) before you accept a studio request. Check the contract for the terms.
+
+## Checklist
+
+- [ ] I am 18 or older, and my ID document matches the name on my account.
+- [ ] I hold one verified creator account, and nobody else shares it.
+- [ ] Every other person in my content is a connected creator or has a signed release.
+- [ ] No clip carries another person's or company's watermark or logo.
+- [ ] My profile photo, cover photo, teaser posts and stories contain no nudity.
+- [ ] I have read the full prohibited list at the My.Club help centre.
+- [ ] My Banned Countries list is set, and I know what a block cannot hide.
+- [ ] I have copies of every release and identity record.
+- [ ] My password is unique, stored in a password manager, and not shared.
+- [ ] I have checked whether two-factor authentication is available.
+- [ ] I know the restrict, block and report tools, and I have saved help@my.club.
+- [ ] I have read the studio terms before accepting any studio request.
+
+## Sources
+
+- My.Club Help Centre — [My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) (checked 16 December 2026).
+- My.Club Help Centre — [Content featuring other people](https://help.my.club/hc/en-us/articles/4411562626193-Content-featuring-other-people) (checked 16 December 2026).
+- My.Club Help Centre — [How can I block users by certain countries?](https://help.my.club/hc/en-us/articles/4566901505681-How-can-I-block-users-by-certain-countries) (checked 16 December 2026).
+- My.Club Help Centre — [How to block someone rude?](https://help.my.club/hc/en-us/articles/10639915520017-How-to-block-someone-rude) and [Why is my account blocked?](https://help.my.club/hc/en-us/articles/4405390800145-Why-is-my-account-blocked) (checked 16 December 2026).
+- My.Club Help Centre — [Community Guidelines](https://help.my.club/hc/en-us/articles/20015411587857-Community-Guidelines) and [Terms and conditions](https://help.my.club/hc/en-us/articles/20015567746321-Terms-and-conditions) (checked 16 December 2026).
+- My.Club — [Terms & Conditions](https://my.club/terms) (effective date 15 December 2026; checked 16 December 2026).
+- My.Club — [Privacy Policy](https://my.club/privacy), [Cookies Policy](https://my.club/cookies-policy) and [Parental Control Guide](https://my.club/parental-guide) (checked 16 December 2026).
+- My.Club — [DMCA Policy](https://my.club/dmca) and [18 U.S.C. 2257 Record-Keeping Requirements Compliance Statement](https://my.club/2257) (checked 16 December 2026).

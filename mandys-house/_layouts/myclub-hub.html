@@ -1,0 +1,90 @@
+---
+layout: default
+---
+{%- assign path = site.data.myclub -%}
+{%- assign items = site.guides | where: 'track', 'myclub' | sort: 'order' -%}
+
+<main id="main">
+  <header class="opener opener--tinted" data-cat="myclub">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/guides/' | relative_url }}">Guides</a></li>
+            <li>My.Club</li>
+          </ol>
+        </nav>
+
+        <p class="opener__kicker">{{ path.kicker }} · {{ items.size }} guides</p>
+        <h1 class="opener__title">{{ path.name }} beside your Stripchat work</h1>
+        <p class="opener__lede">{{ path.blurb }}</p>
+        <p class="opener__meta">
+          <span>{{ items.size }} guides</span>
+          <span aria-hidden="true">·</span>
+          <span>Read in order</span>
+          <span aria-hidden="true">·</span>
+          <span>Separate platform</span>
+        </p>
+      </div>
+      <figure class="opener__photo">
+        {%-
+          include picture.html
+          name=path.image
+          alt=path.image_alt
+          width=1400
+          height=1750
+          loading="eager"
+          fetchpriority="high"
+        %}
+        <figcaption>A second income stream, kept separate.</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <div class="wrap page__body">
+    <p class="profile__notice" role="note">
+      <strong>Start with guide 1 if My.Club is new to you.</strong> My.Club is a separate platform
+      from Stripchat. It runs its own verification, rules and payouts. These guides explain the
+      documented connection and the checks to make before you earn.
+    </p>
+
+    <ol class="ix ix--myclub" role="list">
+      {%- for g in items %}
+        <li class="ix__row">
+          <a class="ix__link" href="{{ g.url | relative_url }}">
+            <span class="ix__num" aria-hidden="true">
+              {{- g.order | prepend: '0' | slice: -2, 2 -}}
+            </span>
+            <span class="ix__body">
+              <span class="ix__meta">
+                {{- path.name }} · Guide {{ forloop.index }} of {{ items.size -}}
+              </span>
+              <span class="ix__title">{{ g.title }}</span>
+              <span class="ix__desc">{{ g.description }}</span>
+              <span class="ix__meta">{{ g.reading_time }} min read</span>
+            </span>
+            <span class="ix__go" aria-hidden="true">
+              <svg class="icon" focusable="false">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+      {%- endfor %}
+    </ol>
+
+    <aside class="callout callout--next mt-xl">
+      <p class="pin">Where this fits</p>
+      <strong>My.Club runs beside the Stripchat curriculum, not inside it.</strong>
+      If you are still setting up your Stripchat account, start with
+      <a href="{{ '/guides/starter/signup-verification-security/' | relative_url }}"
+        >Sign-Up, Age Verification &amp; Account Security</a
+      >. For the money basics that apply on both platforms, read
+      <a href="{{ '/guides/starter/money-payouts-burnout/' | relative_url }}"
+        >Money, Payouts, Taxes &amp; Burnout</a
+      >. For privacy and account security, use the
+      <a href="{{ '/guides/staying-safe/' | relative_url }}">Staying safe track</a>.
+    </aside>
+  </div>
+</main>

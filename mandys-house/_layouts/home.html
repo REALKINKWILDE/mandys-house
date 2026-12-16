@@ -7,6 +7,7 @@ body_class: "home"
 {%- assign starter = site.guides | where: 'level', 'starter' | sort: 'order' -%}
 {%- assign lead = starter | first -%}
 {%- assign briefs = starter | slice: 1, 6 -%}
+{%- assign myclub = site.guides | where: 'track', 'myclub' | sort: 'order' -%}
 {%- assign latest = site.posts | where_exp: 'p', "p.category != 'Roundup'" | slice: 0, 5 -%}
 {%- assign roundup = site.posts | where: 'category', 'Roundup' | first -%}
 
@@ -83,7 +84,7 @@ body_class: "home"
       </div>
       <div>
         <dt>Platform</dt>
-        <dd>Stripchat<span class="sr-only"> only</span></dd>
+        <dd>Stripchat + My.Club</dd>
       </div>
     </dl>
   </div>
@@ -185,6 +186,15 @@ body_class: "home"
           </li>
         {%- endfor %}
       </ol>
+
+      {%- if myclub.size > 0 %}
+        <aside class="callout mt-xl">
+          <strong>Also in the house: the My.Club pathway.</strong>
+          {{ myclub.size }} guides for adding My.Club beside your Stripchat work: connecting
+          accounts, verification, payouts, the Digital Twin and keeping the rules straight.
+          <a href="{{ '/guides/myclub/' | relative_url }}">Open the My.Club pathway →</a>
+        </aside>
+      {%- endif %}
     </div>
   </section>
 

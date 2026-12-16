@@ -255,6 +255,7 @@
     --lilac: #dcc6ff;
     --cobalt: #cfe4ff;
     --coral: #ffd4c9;
+    --mint: #c8f1e3;
     --cherry: #ff2e88;
     --on-block: #170810;
     --on-block-soft: #2c111d;
@@ -301,6 +302,7 @@
       --lilac: light-dark(#dcc6ff, #c9a6ff);
       --cobalt: light-dark(#cfe4ff, #9bc2ff);
       --coral: light-dark(#ffd4c9, #ffb09c);
+      --mint: light-dark(#c8f1e3, #7fe7ca);
       --panel: light-dark(#fff8fc, #100b12);
       --panel-ink: light-dark(#1b0e17, #f8eff6);
       --band: light-dark(#f8e6f1, #221521);
@@ -469,6 +471,14 @@
     --cat-l-ink: 31;
     --cat-l-dark: 72;
     --cat-l-ink-dark: 81;
+  }
+
+  [data-cat="myclub"] {
+    --hue: 164;
+    --cat-l: 34;
+    --cat-l-ink: 24;
+    --cat-l-dark: 68;
+    --cat-l-ink-dark: 76;
   }
 
   /* --cat must be recomputed on the element that carries --hue, otherwise
@@ -15231,4 +15241,57 @@ h1.chapter__title,
 .prose .people > li,
 .prose .people > li + li {
   margin: 0;
+}
+
+/* My.Club pathway — dedicated parallel track */
+.guide-hero[data-level="myclub"] {
+  --tone: var(--mint);
+  --hero-ink: var(--on-block);
+  --hero-ink-2: var(--on-block-soft);
+  --hero-line: color-mix(in oklab, var(--on-block) 32%, transparent);
+}
+
+.docs__layout[data-level="myclub"] {
+  --level-tone: var(--mint);
+}
+
+.ix--myclub .ix__link:hover,
+.ix--myclub .ix__link:focus-visible {
+  color: var(--on-block);
+  background: var(--mint);
+}
+
+.path--myclub {
+  --cat: var(--mint);
+
+  color: var(--on-block);
+  background: var(--mint);
+  border-block-start: 3px solid var(--on-block);
+}
+
+.path--myclub
+  :is(.path__body, .path__list, .path__title a, .path__cta, .path__kicker, .path__count) {
+  color: var(--on-block);
+}
+
+.path--myclub .path__list a {
+  color: var(--on-block-soft);
+}
+
+.path--myclub .path__list a:hover,
+.path--myclub .path__cta:hover {
+  color: var(--on-block);
+}
+
+.opener--tinted[data-cat="myclub"] {
+  --level-tone: var(--mint);
+  --wash: var(--mint);
+
+  background:
+    radial-gradient(
+      circle at 88% 12%,
+      color-mix(in oklab, var(--mint) 26%, transparent),
+      transparent 32rem
+    ),
+    linear-gradient(160deg, color-mix(in oklab, var(--mint) 22%, var(--surface)), var(--bg));
 }

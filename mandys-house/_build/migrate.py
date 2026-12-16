@@ -3,10 +3,12 @@
 
 Reads  : ../cam-guides/{starter,intermediate,advanced}/*.md
          ../cam-guides/safety/{online,in-person}/*.md
+         ../cam-guides/myclub/*.md
          ../cam-news/articles/*.md
          ../cam-news/roundups/month-*.md
 Writes : _guides/<level>/<slug>.md
          _guides/staying-safe/<pathway>/<slug>.md
+         _guides/myclub/<slug>.md
          _posts/YYYY-MM-DD-<slug>.md
          _data/categories.yml
 
@@ -387,6 +389,78 @@ def migrate_safety():
     return written
 
 
+# ---------------------------------------------------------------- myclub
+#
+# My.Club is a dedicated parallel pathway, not a fourth curriculum level:
+# it covers a separate platform that models connect to their Stripchat
+# account. Its guides carry track/pathway 'myclub' so they stay out of the
+# three-level curriculum views.
+MYCLUB_KEY = "myclub"
+
+
+def migrate_myclub():
+    """cam-guides/myclub/NN-slug.md -> _guides/myclub/slug.md"""
+    written = []
+    src_dir = os.path.join(SRC, "cam-guides", MYCLUB_KEY)
+    out_dir = os.path.join(OUT, "_guides", MYCLUB_KEY)
+    os.makedirs(out_dir, exist_ok=True)
+    for path in sorted(glob.glob(os.path.join(src_dir, "*.md"))):
+        base = os.path.basename(path)
+        if base in ("README.md", "CONTENT-PLAN.md"):
+            continue
+        num = int(base[:2])
+        slug = re.sub(r"^\d+-", "", base[:-3])
+        meta, raw = parse_source(path)
+
+        lines = raw.split("\n")
+        title = ""
+        while lines and not lines[0].strip():
+            lines.pop(0)
+        if lines and lines[0].startswith("#"):
+            title = re.sub(r"^[A-Z]?\d+\.\s*", "", lines.pop(0).lstrip("# ").strip())
+        title = meta.get("title") or title
+        while lines and not lines[0].strip():
+            lines.pop(0)
+        subtitle = ""
+        if lines and re.match(r"^\*[^*].*\*$", lines[0].strip()):
+            subtitle = lines.pop(0).strip().strip("*")
+            subtitle = re.sub(r"^Pathway:\s*[^·]+·\s*", "", subtitle)
+        body = "\n".join(lines).strip()
+
+        # markdown links between myclub sources -> live URLs
+        def relink(m):
+            target = m.group(2)
+            mm = re.match(r"^(\d+)-(.+)\.md$", target)
+            if mm:
+                return "]({{ site.baseurl }}/guides/myclub/%s/)" % mm.group(2)
+            return m.group(0)
+
+        body = re.sub(r"\]\(([^)]*/)?([^)/]+\.md)\)", relink, body)
+        body = normalise_spacing(body)
+        body = re.sub(r"\n{3,}", "\n\n", body).strip()
+        body = re.sub(r"\n+-{3,}\s*$", "", body).strip() + "\n"
+
+        fm = [
+            "---",
+            "title: %s" % yaml_str(one_line(title)),
+            "track: myclub",
+            "pathway: myclub",
+            "order: %d" % num,
+            "subtitle: %s" % yaml_str(subtitle),
+            "description: %s" % yaml_str(meta.get("description") or description_from(body) or subtitle),
+            "reading_time: %d" % max(1, round(words_in(body) / 220)),
+            "layout: guide-myclub",
+        ] + meta_tail(meta) + [
+            "---",
+            "",
+        ]
+        out = os.path.join(out_dir, slug + ".md")
+        with open(out, "w", encoding="utf-8") as fh:
+            fh.write("\n".join(fm) + body)
+        written.append((MYCLUB_KEY, slug, num, one_line(title), subtitle))
+    return written
+
+
 # ---------------------------------------------------------------- posts
 def migrate_posts(category_map):
     out_dir = os.path.join(OUT, "_posts")
@@ -601,12 +675,15 @@ def validate_guides():
             parts = rel.split("/")
             if len(parts) == 3 and parts[1] in LEVELS:
                 kind, group = "level", parts[1]
+            elif len(parts) == 3 and parts[1] == MYCLUB_KEY:
+                kind, group = "myclub", MYCLUB_KEY
             elif len(parts) == 4 and parts[1] == "safety" and parts[2] in SAFETY_PATHS:
                 kind, group = "safety", parts[2]
             else:
                 errors.append(
-                    "%s: orphan guide source (expected cam-guides/<level>/NN-slug.md "
-                    "or cam-guides/safety/<pathway>/NN-slug.md)" % rel
+                    "%s: orphan guide source (expected cam-guides/<level>/NN-slug.md, "
+                    "cam-guides/myclub/NN-slug.md, or cam-guides/safety/<pathway>/NN-slug.md)"
+                    % rel
                 )
                 continue
 
@@ -632,7 +709,12 @@ def validate_guides():
                     % (rel, order)
                 )
             group_dir = "cam-guides/"
-            group_dir += parts[1] if kind == "level" else "safety/" + parts[2]
+            if kind == "level":
+                group_dir += parts[1]
+            elif kind == "safety":
+                group_dir += "safety/" + parts[2]
+            else:
+                group_dir += MYCLUB_KEY
             groups.setdefault(group_dir, []).append((order, rel))
 
             raw = open(path, encoding="utf-8").read()
@@ -838,6 +920,7 @@ def generate(out_root):
 
     guides = migrate_guides()
     safety = migrate_safety()
+    myclub = migrate_myclub()
     posts = migrate_posts(category_map)
     roundups = migrate_roundups({p["slug"]: p["url"] for p in posts})
 
@@ -853,7 +936,7 @@ def generate(out_root):
             fh.write("- name: %s\n  slug: %s\n  starts: %s\n  order: %d\n  count: %d\n" %
                      (yaml_str(c), category_map[c], starts.get(c, ""), i, counts[c]))
 
-    return dict(guides=guides, safety=safety, posts=posts, roundups=roundups)
+    return dict(guides=guides, safety=safety, myclub=myclub, posts=posts, roundups=roundups)
 
 
 def install(staged_root):
@@ -884,6 +967,7 @@ def report(stats):
     live = [p for p in posts if p["date"] <= today]
     print("guides : %d" % len(stats["guides"]))
     print("safety : %d" % len(stats["safety"]))
+    print("myclub : %d" % len(stats["myclub"]))
     print("posts  : %d (live %d, scheduled %d)" % (len(posts), len(live), len(posts) - len(live)))
     print("roundups: %d (live %d)" % (len(roundups), len([r for r in roundups if r["date"] <= today])))
     print("first/last post: %s .. %s" % (posts[0]["date"], posts[-1]["date"]))

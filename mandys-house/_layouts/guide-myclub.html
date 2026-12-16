@@ -1,0 +1,135 @@
+---
+layout: default
+---
+<div class="progress" aria-hidden="true"><span class="progress__bar" data-progress></span></div>
+
+{%- assign path = site.data.myclub -%}
+{%- assign items = site.guides | where: 'track', 'myclub' | sort: 'order' -%}
+{%- assign prevg = false -%}
+{%- assign nextg = false -%}
+{%- assign total = items.size -%}
+{%- for g in items %}
+  {%- if g.url == page.url %}
+    {%- assign pi = forloop.index0 | minus: 1 %}
+    {%- assign ni = forloop.index0 | plus: 1 %}
+    {%- if forloop.index0 > 0 %}{% assign prevg = items | slice: pi, 1 | first %}{% endif %}
+    {%- if ni < total %}{% assign nextg = items | slice: ni, 1 | first %}{% endif %}
+  {%- endif %}
+{%- endfor %}
+
+<main id="main">
+  <section class="guide-hero" data-level="myclub">
+    <div class="wrap">
+      <div class="guide-hero__top">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/guides/' | relative_url }}">Guides</a></li>
+            <li><a href="{{ '/guides/myclub/' | relative_url }}">My.Club</a></li>
+          </ol>
+        </nav>
+        <span>{{ path.name }} · Guide {{ page.order }} of {{ total }}</span>
+      </div>
+
+      <div class="guide-hero__body">
+        <p class="guide-hero__num" aria-hidden="true">
+          {{- page.order | prepend: '0' | slice: -2, 2 -}}
+        </p>
+        <h1 class="guide-hero__title">{{ page.title }}</h1>
+        {%- if page.subtitle %}
+          <p class="guide-hero__sub">{{ page.subtitle }}</p>
+        {% endif %}
+        <p class="guide-hero__meta">
+          <span>{{ page.reading_time }} min read</span>
+          <span aria-hidden="true">·</span>
+          <span>My.Club pathway</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    {% include toc.html content=content id="guide-toc" class="toc--band" %}
+  </div>
+
+  <div class="wrap docs__layout" data-level="myclub">
+    <aside class="docs__sidebar" aria-label="Guide navigation">
+      <div class="level-switch" role="group" aria-label="Guide pathway">
+        <a
+          class="level-switch__item is-active"
+          href="{{ '/guides/myclub/' | relative_url }}"
+          aria-current="true"
+        >
+          My.Club
+        </a>
+      </div>
+
+      <details class="docs__drawer" open>
+        <summary>All {{ total }} My.Club guides &amp; this page</summary>
+
+        <nav class="docs__nav" aria-labelledby="docs-nav-title">
+          <p class="docs__nav-title" id="docs-nav-title">My.Club · {{ total }} guides</p>
+          <ol class="docs__list">
+            {%- for g in items %}
+              <li
+                {% if g.url == page.url %}
+                  class="is-current"
+                {% endif %}
+              >
+                <a href="{{ g.url | relative_url }}">
+                  <span class="docs__num">{{ g.order }}</span>
+                  <span class="docs__text">{{ g.title }}</span>
+                </a>
+              </li>
+            {%- endfor %}
+          </ol>
+        </nav>
+      </details>
+    </aside>
+    {% include docs-drawer-collapse.html %}
+
+    <article class="docs__main" data-level="myclub">
+      <div class="prose prose--guide">
+        {{ content }}
+      </div>
+
+      {%- assign updated = page.updated | default: page.date -%}
+      {% include guide-updated.html date=updated %}
+
+      {%- if page.related %}
+        {% include related-guides.html items=page.related skip=prevg.url skip2=nextg.url %}
+      {%- endif %}
+
+      <nav class="guide-pager" aria-label="Guide pagination">
+        {%- if prevg != false %}
+          <a
+            class="guide-pager__link guide-pager__link--prev"
+            href="{{ prevg.url | relative_url }}"
+          >
+            <span class="guide-pager__label">← Previous</span>
+            <span class="guide-pager__title">{{ prevg.title }}</span>
+          </a>
+        {%- else -%}
+          <span></span>
+        {%- endif %}
+
+        {%- if nextg != false %}
+          <a
+            class="guide-pager__link guide-pager__link--next"
+            href="{{ nextg.url | relative_url }}"
+          >
+            <span class="guide-pager__label">Next →</span>
+            <span class="guide-pager__title">{{ nextg.title }}</span>
+          </a>
+        {%- else %}
+          <a
+            class="guide-pager__link guide-pager__link--next"
+            href="{{ '/guides/myclub/' | relative_url }}"
+          >
+            <span class="guide-pager__label">End of the pathway</span>
+            <span class="guide-pager__title">Back to the My.Club hub</span>
+          </a>
+        {%- endif %}
+      </nav>
+    </article>
+  </div>
+</main>

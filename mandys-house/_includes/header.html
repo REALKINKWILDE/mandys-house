@@ -59,6 +59,14 @@
               <div class="mega__features">
                 <a
                   class="mega__feature mega__feature--alt"
+                  href="{{ '/guides/myclub/' | relative_url }}"
+                >
+                  <span class="mega__feature-kicker">Platform pathway</span>
+                  <strong>My.Club</strong>
+                  <span>Ten guides to connect, verify, earn and get paid.</span>
+                </a>
+                <a
+                  class="mega__feature mega__feature--alt"
                   href="{{ '/guides/staying-safe/' | relative_url }}"
                 >
                   <span class="mega__feature-kicker">Parallel track</span>
@@ -322,6 +330,7 @@
                     >
                   </li>
                 {%- endfor %}
+                <li><a href="{{ '/guides/myclub/' | relative_url }}">My.Club</a></li>
                 <li><a href="{{ '/guides/staying-safe/' | relative_url }}">Staying safe</a></li>
                 <li><a href="{{ '/guides/' | relative_url }}">All guides</a></li>
               </ul>

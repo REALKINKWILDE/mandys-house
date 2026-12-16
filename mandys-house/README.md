@@ -204,6 +204,29 @@ Permalinks are `/guides/staying-safe/<pathway>/<slug>/`. The hub is
 defined in `_data/safety.yml`. Add a guide file and it appears in the hub, the pathway
 page, the sidebar, prev/next, search and the guidebook.
 
+### My.Club pathway — `_guides/myclub/<slug>.md`
+
+A dedicated parallel pathway for the separate My.Club platform, outside the three levels.
+Source files live in `cam-guides/myclub/` and are migrated by `_build/migrate.py` with its
+own front matter shape:
+
+```yaml
+---
+title: "What My.Club Is and How It Fits"
+track: myclub                 # keeps it out of `where: 'level'` queries
+pathway: myclub
+order: 1                      # position within the pathway
+subtitle: "..."
+description: "..."
+reading_time: 6
+layout: guide-myclub
+---
+```
+
+Permalinks are `/guides/myclub/<slug>/`. The hub is `/guides/myclub/`
+(`layout: myclub-hub`), and pathway metadata lives in `_data/myclub.yml`. Add a guide file
+and it appears in the hub, the sidebar, prev/next, search, the guidebook and the sitemap.
+
 ### Journal articles — `_posts/YYYY-MM-DD-slug.md`
 
 ```yaml
@@ -496,7 +519,7 @@ Liquid so they inherit `url` and `baseurl`:
 | File | Contents |
 |---|---|
 | `sitemap-pages.xml` | Standalone pages: home, about, contact, support, resources, legal |
-| `sitemap-guides.xml` | 37 guides plus the guides index and three level hubs |
+| `sitemap-guides.xml` | 48 guides plus the guides index, three level hubs, the staying-safe hub and pathways, and the My.Club hub |
 | `sitemap-journal.xml` | Articles, roundups, news index + pagination, category pages, archive |
 | `sitemap-images.xml` | Optional — only linked once `_data/images.yml` has entries |
 
@@ -538,7 +561,7 @@ that every `<loc>` resolves to a built file.
 ### The human-readable page
 
 `/sitemap/` is the HTML counterpart — same structure, written for people. It lists every
-section, all 37 guides (numbered by level), the topics that actually have published
+section, all 48 guides (numbered by level and pathway), the topics that actually have published
 articles, the live roundups, resources and site pages, and an **expandable list of every
 article**, grouped by month.
 
