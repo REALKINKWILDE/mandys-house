@@ -2,22 +2,23 @@
 layout: page
 title: "Privacy"
 subtitle: "What this site knows about you, which is almost nothing."
-description: "Mandy’s House privacy policy: no analytics, no cookies, no tracking. Your theme preference stays in your browser; the contact form uses Web3Forms."
+description: "Mandy’s House privacy policy: cookieless Umami analytics, no cookies or ad tracking, local theme storage and the Web3Forms contact form."
 permalink: /privacy/
 eyebrow: "Legal"
 ---
-Short version: this site doesn't track you, and there's nothing to opt out of.
+Short version: this site counts visits with a cookieless analytics tool. It sets no cookies, shows no ads, and builds no cross-site profile.
 
 ## What I collect
 
-**Nothing as you browse.** There is no analytics script, no advertising pixel, no social embed, no
-session recording tool and no newsletter signup. I don't know how many people visit, what
-pages they read, or where they came from. If you choose to send a message through the
-contact form, the form provider handles it as described under [Contact form](#contact-form).
+**As you browse.** This site uses Umami Cloud, a hosted version of the open-source Umami analytics tool, to count visits and see which pages are read. The script loads from `cloud.umami.is` and sends an event to `gateway.umami.is`. It records the page you viewed, the page that referred you, your rough country, browser and device type, and when a visit starts and ends. The script runs only on the live production site.
+
+Umami sets no cookies and writes nothing to your browser's local storage. It does not store visitor IP addresses in its analytics records, though its infrastructure may keep security logs like any web service. I see aggregate reports only; I cannot identify you from them. Umami's own privacy policy is at [umami.is/privacy](https://umami.is/privacy).
+
+There is no advertising pixel, no social embed, no session recorder and no newsletter signup. If you send a message through the contact form, the form provider handles it as described under [Contact form](#contact-form).
 
 ## Cookies
 
-This site sets no cookies.
+This site sets no cookies. Umami is cookieless.
 
 ## Local storage
 
@@ -62,8 +63,8 @@ needs to be kept.
 The site links to external resources, and the support page will link to payment providers
 once tip links are live. Once you follow a link, that provider's privacy policy applies,
 not mine. Outbound links send no referrer, so the destination does not learn which page
-you came from. I don't embed third-party widgets or load external fonts or scripts on any
-page.
+you came from. I don't embed third-party widgets or load external fonts. The only
+third-party script is the Umami analytics script described above.
 
 ## Children
 
@@ -72,14 +73,15 @@ explicit imagery, but the subject matter is adult.
 
 ## Your rights
 
-Because I hold no personal data unless you email me or use the contact form: there is
-nothing to export, and nothing to delete except our correspondence. Ask and I'll delete our
-correspondence and request deletion of any contact-form submission held by Web3Forms.
+Because I hold no personal data unless you email me or use the contact form, and the
+analytics I see are aggregate: there is nothing to export, and nothing to delete except our
+correspondence. Ask and I'll delete our correspondence and request deletion of any
+contact-form submission held by Web3Forms.
 
 ## Changes
 
-If this policy changes — for example if I ever add a privacy-respecting, cookieless
-analytics tool — it will be updated here with a date, and it will be described in plain
-language rather than a paragraph of legalese.
+If this policy changes — for example if I change analytics provider or add another tool —
+it will be updated here with a date, and it will be described in plain language rather than
+a paragraph of legalese.
 
-<p class="muted">Last updated: 15 December 2026.</p>
+<p class="muted">Last updated: 16 December 2026.</p>
