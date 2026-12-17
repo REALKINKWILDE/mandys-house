@@ -101,9 +101,13 @@ the text. Never draw platform interface or menu paths; they change. See
 - **Date volatility.** Payouts, fees, rules, feature names, technical requirements and
   promotions carry a source link and a last-checked date. Treat platform promotional claims
   as claims by Stripchat, not independent proof.
-- **Say when the source is missing.** If a source is inaccessible, conflicting or does not
+- **Say when the source is missing.** If an official source is inaccessible, conflicting or does not
   confirm a detail, write that and qualify the claim. Do not fill the gap with hearsay or an
-  old video.
+  old video. Third-party research may be used only after the verification steps in the skill's
+  source-link rule, and it is never linked or named.
+- **Outbound links go only to official platforms.** Published sources may link only to official
+  Stripchat or My.Club pages, the site's own social links, or `ideas.mandys.house` for content
+  ideas. Third-party research is fact-checked, rewritten and never linked, named or attributed.
 
 ---
 
@@ -145,7 +149,8 @@ later pass exposes a structural problem.
 - [ ] Description is 110–165 characters and describes the page's job.
 - [ ] Title, subtitle, headings and anchors are spelled consistently.
 - [ ] Dates use `12 March 2026`; money uses a clear currency and amount.
-- [ ] Source links work, point at the exact page and carry the checked date where needed.
+- [ ] Source links work, point at the exact official Stripchat or My.Club page and carry the checked date where needed.
+- [ ] No third-party source links, names or attributions appear in prose or Sources; only official Stripchat/My.Club, site socials or `ideas.mandys.house` are linked out.
 - [ ] Markdown renders: list attribute line, links, tables, bullets and checklists.
 - [ ] No placeholder links, empty sections, orphaned headings or copied old UI paths.
 
@@ -163,6 +168,7 @@ later pass exposes a structural problem.
 ### Pass 3 — evidence and scrutiny
 
 - [ ] Every platform rule or volatile fact has a source and a checked date.
+- [ ] All external source links point only to official Stripchat or My.Club pages; third-party research is unlinked, unnamed and rewritten.
 - [ ] `must`, `we recommend` and `you can` are not mixed.
 - [ ] Numbers, formulas and assumptions are explicit and consistent with the source.
 - [ ] Vague claims have been challenged (executive scrutiny) and either sourced, narrowed
