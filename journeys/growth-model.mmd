@@ -1,0 +1,24 @@
+flowchart TB
+  A(["Streams are steady<br/>want more consistency"]):::start --> B["Track 3 numbers for 2 weeks<br/>tokens per hour, regulars, repeat days"]:::step
+  B --> C["Goal Progression<br/>Low rung first, then raise"]:::guide
+  C --> D{"Is every Goal reward<br/>something I would happily perform?"}:::decision
+  D -->|"No"| E["Replace it. Do not list what you dread"]:::support
+  D -->|"Yes"| F["Queue up to 5 Goals<br/>Reward = effort = price"]:::action
+  E --> F
+  F --> G["Offer architecture<br/>Tip Menu, private, group, ticket"]:::guide
+  G --> H["Test one price or one reward<br/>for 2 comparable weeks"]:::step
+  H --> I{"Did revenue per hour<br/>or retention improve?"}:::decision
+  I -->|"Yes"| J["Keep and document the change"]:::action
+  I -->|"No"| K["Revert or adjust one variable"]:::action
+  J --> L["Fan Club and retention<br/>Give regulars a reason to return"]:::guide
+  K --> L
+  L --> M["Payouts, records and tax reserve<br/>Burnout check"]:::guide
+  M --> N(["A business you can repeat<br/>and pause without guilt"]):::finish
+
+  classDef start fill:#ffe1ee,stroke:#a8134f,color:#2b1a22,stroke-width:2px;
+  classDef finish fill:#e6f7ef,stroke:#2f7d61,color:#173d33,stroke-width:2px;
+  classDef action fill:#fff9fc,stroke:#a8134f,color:#2b1a22;
+  classDef guide fill:#f4edff,stroke:#7656b5,color:#2b1a22;
+  classDef decision fill:#fff3e0,stroke:#b86b1d,color:#3a2410;
+  classDef support fill:#ffe8ee,stroke:#c23b6b,color:#3a1624;
+  classDef step fill:#eef7f2,stroke:#4f8a78,color:#173d33;

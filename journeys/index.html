@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mandy's House · User journeys</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #fdf6fb;
+        --surface: #fff9fc;
+        --ink: #2b1a22;
+        --muted: #6f4357;
+        --line: #e7c4d5;
+        --accent: #a8134f;
+        --pink: #ffd6e7;
+        --lilac: #efe4ff;
+        --mint: #e4f5ec;
+        --serif: Georgia, 'Times New Roman', serif;
+        --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        line-height: 1.55;
+      }
+      header {
+        padding: 4rem 1.5rem 2.5rem;
+        border-bottom: 1px solid var(--line);
+        background:
+          radial-gradient(circle at 15% 20%, #ffe1ee 0, transparent 45%),
+          radial-gradient(circle at 85% 0%, #eadfff 0, transparent 40%),
+          var(--bg);
+      }
+      .wrap { max-width: 1080px; margin: 0 auto; }
+      .kicker {
+        font-size: 0.75rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--accent);
+        font-weight: 700;
+        margin: 0 0 1rem;
+      }
+      h1 {
+        font-family: var(--serif);
+        font-weight: 700;
+        font-size: clamp(2.4rem, 6vw, 4.6rem);
+        line-height: 1.02;
+        letter-spacing: -0.02em;
+        margin: 0 0 1rem;
+      }
+      .lede { max-width: 62ch; font-size: 1.1rem; color: var(--muted); }
+      main { padding: 3rem 1.5rem 4rem; }
+      .grid { display: grid; gap: 2rem; }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        overflow: hidden;
+        box-shadow: 0 12px 30px rgba(74, 12, 48, 0.08);
+      }
+      .card__head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.5rem;
+        padding: 1.4rem 1.5rem 0.6rem;
+      }
+      .card h2 {
+        font-family: var(--serif);
+        font-size: clamp(1.7rem, 3vw, 2.3rem);
+        line-height: 1.1;
+        margin: 0;
+      }
+      .tag {
+        font-size: 0.7rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        background: var(--pink);
+        color: #661333;
+        padding: 0.35rem 0.6rem;
+        border-radius: 999px;
+        font-weight: 700;
+      }
+      .card p { padding: 0 1.5rem; margin: 0.4rem 0 1rem; color: var(--muted); max-width: 75ch; }
+      .card__image {
+        background: #fdf6fb;
+        border-top: 1px solid var(--line);
+        padding: 1.25rem;
+        overflow-x: auto;
+      }
+      .card__image img { display: block; width: 100%; max-width: 860px; height: auto; margin: 0 auto; }
+      .card__links { padding: 0 1.5rem 1.4rem; font-size: 0.9rem; }
+      .card__links a { color: var(--accent); font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+      footer { padding: 2rem 1.5rem 4rem; color: var(--muted); font-size: 0.9rem; }
+      @media (min-width: 900px) {
+        .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+        .card--wide { grid-column: 1 / -1; }
+      }
+      @media print {
+        header { background: none; padding: 0 0 1rem; }
+        .card { break-inside: avoid; box-shadow: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <p class="kicker">Mandy's House · Journey maps</p>
+        <h1>Six people, six ways through the house.</h1>
+        <p class="lede">
+          Editable Mermaid maps for the models and readers the site is built for. Each map
+          shows the moment of doubt, the next step, and the guide that answers it.
+        </p>
+      </div>
+    </header>
+    <main>
+      <div class="wrap grid">
+        <article class="card">
+          <div class="card__head"><h2>New model</h2><span class="tag">Never been live</span></div>
+          <p>From the start router to a first stream and a working 30-day routine. The quiet first room is normal, not a verdict.</p>
+          <div class="card__image"><img src="svg/new-model.svg" alt="User journey for a new model from start router to first month" /></div>
+          <p class="card__links"><a href="svg/new-model.svg">SVG</a> · <a href="png/new-model.png">PNG</a> · <a href="new-model.mmd">Mermaid</a></p>
+        </article>
+        <article class="card">
+          <div class="card__head"><h2>Struggling model</h2><span class="tag">10 viewers, no tips</span></div>
+          <p>For the model who is losing hope. Pause the comparison, pick one friction point, test one change for two weeks.</p>
+          <div class="card__image"><img src="svg/struggling-model.svg" alt="User journey for a discouraged model with few viewers" /></div>
+          <p class="card__links"><a href="svg/struggling-model.svg">SVG</a> · <a href="png/struggling-model.png">PNG</a> · <a href="struggling-model.mmd">Mermaid</a></p>
+        </article>
+        <article class="card">
+          <div class="card__head"><h2>Growth model</h2><span class="tag">More consistency</span></div>
+          <p>Track three numbers, build a Goal ladder you are happy to perform, test one price, then keep regulars and protect rest.</p>
+          <div class="card__image"><img src="svg/growth-model.svg" alt="User journey for a model growing from steady streams to consistent income" /></div>
+          <p class="card__links"><a href="svg/growth-model.svg">SVG</a> · <a href="png/growth-model.png">PNG</a> · <a href="growth-model.mmd">Mermaid</a></p>
+        </article>
+        <article class="card">
+          <div class="card__head"><h2>My.Club creator</h2><span class="tag">Separate platform</span></div>
+          <p>Add a subscription club beside Stripchat: connect, verify, import, launch first 30 days, price, promote and get paid.</p>
+          <div class="card__image"><img src="svg/myclub-creator.svg" alt="User journey for a Stripchat model adding My.Club" /></div>
+          <p class="card__links"><a href="svg/myclub-creator.svg">SVG</a> · <a href="png/myclub-creator.png">PNG</a> · <a href="myclub-creator.mmd">Mermaid</a></p>
+        </article>
+        <article class="card">
+          <div class="card__head"><h2>Safety incident</h2><span class="tag">Leak or threat</span></div>
+          <p>For a leak, threat, doxxing or account action: do not pay, secure accounts, save evidence, report or appeal, tell someone.</p>
+          <div class="card__image"><img src="svg/safety-incident.svg" alt="User journey for a model dealing with a safety incident" /></div>
+          <p class="card__links"><a href="svg/safety-incident.svg">SVG</a> · <a href="png/safety-incident.png">PNG</a> · <a href="safety-incident.mmd">Mermaid</a></p>
+        </article>
+        <article class="card card--wide">
+          <div class="card__head"><h2>Site reader</h2><span class="tag">From search or social</span></div>
+          <p>How someone lands, gets the answer, uses a tool, follows a next step and comes back.</p>
+          <div class="card__image"><img src="svg/site-reader.svg" alt="User journey for a reader arriving from search, Reddit or Telegram" /></div>
+          <p class="card__links"><a href="svg/site-reader.svg">SVG</a> · <a href="png/site-reader.png">PNG</a> · <a href="site-reader.mmd">Mermaid</a></p>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        Mermaid sources are in this folder. Re-render with <code>./render.sh</code>. The site
+        itself uses inline SVGs in <code>mandys-house/_includes/figures/</code>.
+      </div>
+    </footer>
+  </body>
+</html>

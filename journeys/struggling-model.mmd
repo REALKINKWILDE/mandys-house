@@ -1,0 +1,29 @@
+flowchart TB
+  A(["Only 10 viewers<br/>nobody tipping yet"]):::start --> B{"How am I judging tonight?"}:::decision
+  B -->|"By the viewer count"| C["Pause. A quiet room is normal<br/>and it is not a verdict on your looks"]:::support
+  B -->|"By what I practised"| D["Good. Look for one sign of progress"]:::support
+  C --> E["Choose one thing to check<br/>not five"]:::action
+  D --> E
+  E --> F{"What is the biggest friction?"}:::decision
+  F -->|"Nobody clicks"| G["Profile and thumbnail<br/>Clear bio, cover, 1 described menu, tags"]:::guide
+  F -->|"People click and leave"| H["Sound first, then light and camera<br/>Pre-stream check"]:::guide
+  F -->|"People chat, nobody buys"| I["Offer ladder and low Goal<br/>One clear next step"]:::guide
+  F -->|"I feel drained and resentful"| J["Pacing and boundaries<br/>Shorter shifts, only what you enjoy"]:::guide
+  G --> K["Write the change and test it for 2 weeks"]:::step
+  H --> K
+  I --> K
+  J --> K
+  K --> L{"Did the one change help?"}:::decision
+  L -->|"Yes"| M["Keep it. Try one new thing next"]:::action
+  L -->|"No"| N["Revert or adjust. A quiet week is data"]:::action
+  M --> O["Next: getting discovered<br/>or retention and community"]:::guide
+  N --> O
+  O --> P(["Back in the room with a plan<br/>Support first, numbers second"]):::finish
+
+  classDef start fill:#ffe1ee,stroke:#a8134f,color:#2b1a22,stroke-width:2px;
+  classDef finish fill:#e6f7ef,stroke:#2f7d61,color:#173d33,stroke-width:2px;
+  classDef action fill:#fff9fc,stroke:#a8134f,color:#2b1a22;
+  classDef guide fill:#f4edff,stroke:#7656b5,color:#2b1a22;
+  classDef decision fill:#fff3e0,stroke:#b86b1d,color:#3a2410;
+  classDef support fill:#ffe8ee,stroke:#c23b6b,color:#3a1624;
+  classDef step fill:#eef7f2,stroke:#4f8a78,color:#173d33;

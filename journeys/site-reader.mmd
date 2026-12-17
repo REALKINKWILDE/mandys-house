@@ -1,0 +1,23 @@
+flowchart TB
+  A(["Sees a guide shared<br/>on Reddit, Telegram or search"]):::start --> B["Lands on home, guide<br/>or topic hub"]:::action
+  B --> C{"Does the page answer<br/>the immediate question?"}:::decision
+  C -->|"Yes"| D["Reads the guide<br/>Sees sources, checked date, byline"]:::guide
+  C -->|"No"| E["Uses search, start router<br/>or topics to find the right page"]:::action
+  E --> D
+  D --> F["Uses a checklist, template<br/>or tool"]:::action
+  F --> G["Follows a next-step link<br/>to the next guide"]:::guide
+  G --> H["Reads a journal post<br/>or topic hub"]:::guide
+  H --> I{"What next?"}:::decision
+  I -->|"Save for later"| J["Marks guide read; continues where left off"]:::action
+  I -->|"Keep learning"| K["Starts the level or chooses related guide"]:::action
+  I -->|"Share or follow"| L["Shares guide; joins Telegram or RSS"]:::action
+  J --> M(["Returns and continues"]):::finish
+  K --> M
+  L --> M
+
+  classDef start fill:#ffe1ee,stroke:#a8134f,color:#2b1a22,stroke-width:2px;
+  classDef finish fill:#e6f7ef,stroke:#2f7d61,color:#173d33,stroke-width:2px;
+  classDef action fill:#fff9fc,stroke:#a8134f,color:#2b1a22;
+  classDef guide fill:#f4edff,stroke:#7656b5,color:#2b1a22;
+  classDef decision fill:#fff3e0,stroke:#b86b1d,color:#3a2410;
+  classDef support fill:#ffe8ee,stroke:#c23b6b,color:#3a1624;
