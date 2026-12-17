@@ -446,15 +446,153 @@ body_class: "home"
         </div>
       </header>
 
-      <div class="hero__actions">
-        <a class="link-arrow" href="{{ '/resources/' | relative_url }}">Reference shelf →</a>
-        <a class="link-arrow" href="{{ '/tools/' | relative_url }}">Tools →</a>
-        <a class="link-arrow" href="{{ '/topics/' | relative_url }}">Start by problem →</a>
-        <a class="link-arrow" href="{{ '/editorial/' | relative_url }}">Editorial standards →</a>
-        <a class="link-arrow" href="{{ '/corrections/' | relative_url }}">Corrections log →</a>
-        <a class="link-arrow" href="{{ '/updates/' | relative_url }}">Updates →</a>
-        <a class="link-arrow" href="{{ '/community/' | relative_url }}">Community →</a>
-        <a class="link-arrow" href="{{ '/search/' | relative_url }}">Search the site →</a>
+      <div class="ref-grid">
+        <a class="ref-card" href="{{ '/resources/' | relative_url }}">
+          <span class="ref-card__top">
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-book"></use>
+            </svg>
+            <span class="ref-card__kicker">Look it up</span>
+          </span>
+          <strong class="ref-card__title">Reference shelf</strong>
+          <span class="ref-card__text"
+            >Glossary, printable checklists, templates and short answers to the questions that come
+            up first.</span
+          >
+          <span class="ref-card__go">
+            Open the shelf
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+        <a class="ref-card" href="{{ '/tools/' | relative_url }}">
+          <span class="ref-card__top">
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-spark"></use>
+            </svg>
+            <span class="ref-card__kicker">Run the numbers</span>
+          </span>
+          <strong class="ref-card__title">Calculators</strong>
+          <span class="ref-card__text"
+            >Token value, revenue per hour and a Tip Menu builder that checks every item is one you
+            are happy to perform.</span
+          >
+          <span class="ref-card__go">
+            Open the tools
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+        <a class="ref-card" href="{{ '/topics/' | relative_url }}">
+          <span class="ref-card__top">
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-tag"></use>
+            </svg>
+            <span class="ref-card__kicker">Find the fix</span>
+          </span>
+          <strong class="ref-card__title">Start by problem</strong>
+          <span class="ref-card__text"
+            >Topic hubs for getting seen, pricing, privacy, identity and the first 30 days.</span
+          >
+          <span class="ref-card__go">
+            Browse problems
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+        <a class="ref-card" href="{{ '/editorial/' | relative_url }}">
+          <span class="ref-card__top">
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-shield"></use>
+            </svg>
+            <span class="ref-card__kicker">How it is made</span>
+          </span>
+          <strong class="ref-card__title">Editorial standards</strong>
+          <span class="ref-card__text"
+            >Who writes the guides, which sources we trust and how each page is checked.</span
+          >
+          <span class="ref-card__go">
+            Read the standards
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+        <a class="ref-card" href="{{ '/corrections/' | relative_url }}">
+          <span class="ref-card__top">
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-clock"></use>
+            </svg>
+            <span class="ref-card__kicker">What changed</span>
+          </span>
+          <strong class="ref-card__title">Corrections log</strong>
+          <span class="ref-card__text"
+            >Every correction in public, with the date and what was wrong.</span
+          >
+          <span class="ref-card__go">
+            Read the log
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+        <a class="ref-card" href="{{ '/updates/' | relative_url }}">
+          <span class="ref-card__top">
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-rss"></use>
+            </svg>
+            <span class="ref-card__kicker">What is new</span>
+          </span>
+          <strong class="ref-card__title">Updates</strong>
+          <span class="ref-card__text"
+            >New guides, new resources and changes across the library.</span
+          >
+          <span class="ref-card__go">
+            See what is new
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+        <a class="ref-card" href="{{ '/community/' | relative_url }}">
+          <span class="ref-card__top">
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-heart"></use>
+            </svg>
+            <span class="ref-card__kicker">Where to talk</span>
+          </span>
+          <strong class="ref-card__title">Community</strong>
+          <span class="ref-card__text"
+            >The Telegram channel, the group and the rules for both spaces.</span
+          >
+          <span class="ref-card__go">
+            Read the rules
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+        <a class="ref-card" href="{{ '/search/' | relative_url }}">
+          <span class="ref-card__top">
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-search"></use>
+            </svg>
+            <span class="ref-card__kicker">Find a page</span>
+          </span>
+          <strong class="ref-card__title">Search the site</strong>
+          <span class="ref-card__text"
+            >Search every guide, article, resource, tool and topic hub.</span
+          >
+          <span class="ref-card__go">
+            Search now
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
       </div>
     </div>
   </section>
