@@ -30,10 +30,10 @@ full AAA claim is set out under [Non-accessible content](#non-accessible-content
 
 What is in place, and how it was verified:
 
-- **No JavaScript required.** Navigation, the mobile menu, the FAQ accordions, the
-  slideshow, search and every page of content work with scripting disabled. JavaScript adds
-  the theme toggle, the header's hide-on-scroll and the service worker's background
-  caching, and removing it breaks none of them.
+- **No JavaScript required for reading.** Navigation, the mobile menu, the FAQ accordions
+  and every page of content work with scripting disabled. Search filtering needs JavaScript;
+  the search page lists every page as a fallback. JavaScript adds the theme toggle, the
+  header's hide-on-scroll and the service worker's background caching.
 - **Keyboard only.** There is a skip link to the main content, focus is always visible, the
   mobile menu traps focus while open and releases it on Escape, and no component requires a
   pointer.
@@ -42,7 +42,7 @@ What is in place, and how it was verified:
 - **Two themes.** A light and a dark theme, following the operating system by default, with
   a manual toggle that is remembered. Both were contrast-tested separately.
 - **Reduced motion is honoured.** If your system asks for less animation, transitions and
-  the slideshow's autoplay are switched off.
+  animated effects are switched off.
 - **Forced colours work.** Under Windows High Contrast the site keeps its rules, borders and
   text instead of collapsing into flat blocks.
 - **Every image has a description or is marked decorative.** Illustrative photographs in

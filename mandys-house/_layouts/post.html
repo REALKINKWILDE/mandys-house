@@ -123,16 +123,16 @@ layout: default
             <div>
               <h2>Did this help?</h2>
               <p>
-                The guides are free and there's no paywall. If this saved you a bad night, you can
-                leave a tip.
+                The guides are free and there is no paywall. Share one with someone starting out, or
+                send a correction.
               </p>
             </div>
-            <a class="btn btn--accent" href="{{ '/support/' | relative_url }}">Support the site</a>
+            <a class="btn btn--accent" href="{{ '/support/' | relative_url }}">Ways to help</a>
           </section>
         </footer>
       </div>
 
-      <aside class="article__aside">
+      <div class="article__aside">
         {% include toc.html content=content id="article-toc" %}
         <div class="aside-card">
           <p class="aside-card__title">New here?</p>
@@ -160,7 +160,7 @@ layout: default
             </ul>
           </div>
         {%- endif %}
-      </aside>
+      </div>
     </div>
   </article>
 </main>

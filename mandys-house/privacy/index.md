@@ -10,7 +10,7 @@ Short version: this site counts visits with an analytics tool that sets no cooki
 
 ## What I collect
 
-**As you browse.** This site uses Umami Cloud, a hosted version of the open-source Umami analytics tool, to count visits and see which pages are read. The script loads from `cloud.umami.is` and sends an event to `gateway.umami.is`. It records the page you viewed, the page that referred you, your rough country, browser and device type, and when a visit starts and ends. The script runs only on the live production site.
+**As you browse.** This site uses Umami Cloud, a hosted version of the open-source Umami analytics tool, to count visits and see which pages are read. The script loads from `cloud.umami.is` and sends an event to `gateway.umami.is`. It records the page you viewed, your rough country, browser and device type, and when a visit starts and ends. No referrer is sent. The script runs only on the live production site.
 
 Umami sets no cookies and writes nothing to your browser's local storage. It does not store visitor IP addresses in its analytics records, though its infrastructure may keep security logs like any web service. I see aggregate reports only; I cannot identify you from them. Umami's own privacy policy is at [umami.is/privacy](https://umami.is/privacy).
 

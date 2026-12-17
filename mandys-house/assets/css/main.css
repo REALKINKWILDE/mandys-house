@@ -4090,7 +4090,10 @@
   }
 
   .table-wrap table {
+    display: table;
     width: 100%;
+    min-width: 0;
+    overflow: visible;
     border-collapse: collapse;
     font-size: var(--step--1);
   }
