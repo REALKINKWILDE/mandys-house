@@ -274,7 +274,7 @@
   }
 
   function renderHomeCard() {
-    /* Place the card under the whole hero band (hero, facts bar and photo strip). */
+    /* Place the card above the hero photo strip, just below the facts bar. */
     var anchor =
       doc.querySelector("main#main > .hero__strip") || doc.querySelector("main#main > .hero");
     if (!anchor || !anchor.parentNode) return;
@@ -331,7 +331,7 @@
     card.appendChild(title);
     card.appendChild(meta);
     card.appendChild(row);
-    anchor.parentNode.insertBefore(card, anchor.nextSibling);
+    anchor.parentNode.insertBefore(card, anchor);
   }
 
   /* ── checklists ──────────────────────────────────────────────────────── */
