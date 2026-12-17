@@ -108,7 +108,7 @@ layout: default
           <p class="chapter__lede">{{ lvl.blurb }}</p>
           <p class="level-outcome">
             <span class="level-outcome__label">By the end</span>
-            you can {{ outcome }}
+            <span class="level-outcome__text">you can {{ outcome }}</span>
           </p>
           <p class="ix__meta">
             <span>{{ items.size }} guides</span>
@@ -117,20 +117,18 @@ layout: default
             <span aria-hidden="true">·</span>
             <span>about {{ total_time }} of reading</span>
           </p>
-          <p class="level-actions">
+          <div class="level-actions">
             <a class="btn btn--accent" href="{{ first_guide.url | relative_url }}">
-              Start guide 01: {{ first_guide.title }}
+              Start guide 01
               <svg class="icon icon--xs" aria-hidden="true">
                 <use href="#i-arrow"></use>
               </svg>
             </a>
-            <a
-              class="btn btn--ghost"
-              href="{{ '/guidebook/' | relative_url }}#lb-{{ page.level }}"
-            >
-              See the guidebook map
-            </a>
-          </p>
+            <p class="level-start">
+              <span class="level-start__label">First guide</span>
+              <span class="level-start__title">{{ first_guide.title }}</span>
+            </p>
+          </div>
         </div>
         <div class="chapter__aside">
           <div class="level-switch" role="group" aria-label="Guide level">
