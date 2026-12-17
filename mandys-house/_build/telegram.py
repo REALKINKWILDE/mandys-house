@@ -10,6 +10,8 @@ Standard library only: no pip step in CI, nothing to keep patched.
 Environment
   TELEGRAM_BOT_TOKEN  BotFather token (repository secret)
   TELEGRAM_CHAT_ID    channel id, usually -100… (repository secret)
+  TELEGRAM_GROUP_URL  discussion group link shown on each post; default
+                      https://t.me/mandyshousegroup, set empty to hide
   FEED_URL            default https://mandys.house/feed.xml
   STATE_FILE          default telegram-seen.json, restored from the
                       telegram-state branch and saved back after each run
@@ -32,6 +34,9 @@ ATOM = "{http://www.w3.org/2005/Atom}"
 FEED_URL = os.environ.get("FEED_URL", "https://mandys.house/feed.xml")
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+GROUP_URL = os.environ.get(
+    "TELEGRAM_GROUP_URL", "https://t.me/mandyshousegroup"
+).strip()
 STATE = Path(os.environ.get("STATE_FILE", "telegram-seen.json"))
 DRY_RUN = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
 FORCE_LATEST = os.environ.get("FORCE_LATEST", "").lower() in ("1", "true", "yes")
@@ -126,6 +131,16 @@ def message_text(entry):
     return text
 
 
+def reply_markup(link):
+    """Buttons under an announcement: the article and the discussion group."""
+    rows = []
+    if link:
+        rows.append([{"text": "Read the article", "url": link}])
+    if GROUP_URL:
+        rows.append([{"text": "Join the group discussion", "url": GROUP_URL}])
+    return {"inline_keyboard": rows} if rows else None
+
+
 def send(text, link):
     payload = {
         "chat_id": CHAT_ID,
@@ -133,10 +148,9 @@ def send(text, link):
         "parse_mode": "HTML",
         "disable_web_page_preview": True,
     }
-    if link:
-        payload["reply_markup"] = {
-            "inline_keyboard": [[{"text": "Read the article", "url": link}]]
-        }
+    markup = reply_markup(link)
+    if markup:
+        payload["reply_markup"] = markup
 
     body = json.dumps(payload).encode("utf-8")
     for attempt in range(MAX_ATTEMPTS):

@@ -147,7 +147,11 @@ and sits well after the 06:17 rebuild schedule so GitHub's queued Pages build (r
 finish times 07:50–08:45 UTC) has already deployed. The 19:07 slot is a retry for a failed
 main post (14:07 Bogotá, 21:07 Riga, 22:07 Moscow) and catches anything that went live
 later. Both runs read the Atom feed, post newly live articles to the channel and are
-idempotent; there is also a manual `workflow_dispatch` with `dry_run` and `force_latest`
+idempotent; each post has a button to the article and a second button to the discussion
+group (@mandyshousegroup). Set `TELEGRAM_GROUP_URL` empty in the workflow to hide the
+group button. For native per-post comment threads, link @mandyshousegroup as the channel's
+Discussion Group in Telegram's channel settings; Telegram then adds its own comment button
+to each post. There is also a manual `workflow_dispatch` with `dry_run` and `force_latest`
 inputs.
 
 Because publishing is date-driven, keep a draft's date in the future until it is ready. A
