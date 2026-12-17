@@ -78,7 +78,8 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          TELEGRAM_GROUP_URL: "https://t.me/mandyshousegroup"
+          TELEGRAM_EXTRA_BUTTON_URL: "https://t.me/mandyshousegroup"
+          TELEGRAM_EXTRA_BUTTON_TEXT: "Join the group discussion"
           DRY_RUN: ${{ inputs.dry_run }}
           FORCE_LATEST: ${{ inputs.force_latest }}
         run: python3 mandys-house/_build/telegram.py
