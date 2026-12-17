@@ -15,14 +15,24 @@ Create practical, respectful educational content for adult performers using Stri
 - Distinguish official Stripchat rules from general safety recommendations and from the writer's own suggestions. Cite the exact current policy when stating a platform rule.
 - For legal, tax, financial, or crisis questions, give general information only and direct readers to qualified local help or relevant official agencies.
 
-## Source and verification workflow
+## Source links and verification workflow
+
+**Outbound link rule.** Published guides, resources and journal posts may link out only to
+official Stripchat pages (`stripchat.com`, including `support.stripchat.com`) or official
+My.Club pages (`my.club`, including `help.my.club` and `my.club/blog`). Never add a link,
+domain, brand name, forum name or attribution to any other third-party source in Sources,
+prose, tables, captions or inline citations. The only exceptions are the site's own social
+links (for example Telegram and Reddit) where a social link belongs, and links to the Ideas
+microsite (`ideas.mandys.house`) for content ideas. Internal links to our own guides and
+resources are always allowed.
 
 1. Prefer current official Stripchat Support Center articles, Terms of Use, Community Guidelines, and the signed-in model dashboard for platform-specific claims. Start with the locally archived sources in `../../../stripchat-academy/support-center/` and their URLs in that folder's index.
 2. Before giving volatile details (payout options/minimums, feature availability, UI paths, rules, ranking, promotions, technical requirements), check the original source and the user's dashboard where relevant. Do not infer current facts from old academy/blog videos.
-3. Cite/link the exact source and include its last-checked date for volatile claims. If a source is inaccessible, contradictory, or does not confirm the claim, say that; qualify or omit the claim rather than filling gaps with hearsay.
-4. Treat official promotional or performance claims as claims by Stripchat, not independent evidence or guarantees. Never turn correlation or a platform's ranking description into a guaranteed outcome.
+3. When a claim comes from official Stripchat or My.Club documentation, link the exact official page and include its last-checked date for volatile claims. If an official source is inaccessible, contradictory, or does not confirm the claim, say that; qualify or omit the claim rather than filling gaps with hearsay.
+4. Treat official promotional or performance claims as claims by Stripchat or My.Club, not independent evidence or guarantees. Never turn correlation or a platform's ranking description into a guaranteed outcome.
 5. Re-run `python3 scrape_stripchat_support.py` to refresh the local support-center snapshot. The scrape records the source URL and retrieval timestamp; review changes before relying on them.
-6. **My.Club pathway guides:** treat My.Club as a separate platform connected to Stripchat. Use My.Club's Help Centre (`https://help.my.club/`), Terms, Privacy and DMCA pages, and the local `../../../myclub/` research archive. Cite official My.Club URLs with a checked date, keep its rules and payouts separate from Stripchat's, and never call My.Club owned by Stripchat.
+6. **My.Club pathway guides:** treat My.Club as a separate platform connected to Stripchat. Use My.Club's Help Centre (`https://help.my.club/`), Terms, Privacy and DMCA pages, its official blog (`https://my.club/blog`), and the local `../../../myclub/` research archive. Cite official My.Club URLs with a checked date, keep its rules and payouts separate from Stripchat's, and never call My.Club owned by Stripchat. Stripchat and My.Club guides may also cite official Stripchat pages where relevant; no other external source links are allowed.
+7. **Third-party research is input, not a citation.** When the user asks for information from third-party sources, or asks to scrape more information to strengthen guide content: (a) collect the material; (b) fact-check every factual claim against official Stripchat or My.Club sources first; (c) if the platform does not document the claim, check it against 2–4 independent other sources; (d) rewrite the verified information in our own words without copying wording, structure or distinctive examples; (e) use it only after verification; (f) never link to, name, quote or attribute those third-party sources in published content; and (g) if the claim cannot be verified, omit it or qualify it. Third-party material must never appear in a `Sources` list.
 
 ## Before drafting: reader, job and page shape
 
@@ -67,7 +77,7 @@ mechanical, task and structure, evidence and scrutiny, voice and accessibility, 
 publish and maintain.
 
 - **Mechanical:** metadata and 110–165-character description, exact terminology, dates and
-  money formats, working source links, no placeholder links or stale UI paths.
+  money formats, working official source links, no placeholder links or stale UI paths.
 - **Task and structure:** prerequisites before steps, correct order, verb-first steps,
   captioned figures explained in the text, logical headings, real next-step links. Follow
   your own instructions at 390px and 1440px.
@@ -199,6 +209,7 @@ rules, markup and caption examples: `references/guide-structure.md`.
 - Guaranteed earnings, get-rich-quick framing, fabricated typical income, or pressure to work longer.
 - Uncited claims about algorithm weighting, visibility boosts, peak times, conversion, or platform rules.
 - Advice to break platform rules, evade verification, move prohibited transactions off-platform, or stream unregistered participants.
+- Linking to, naming or attributing third-party sources, blogs, forums or competitors in published content. Use them only as uncredited research inputs under the source-link rule.
 - Treating geo-blocking or content takedown as a guarantee of privacy or removal.
 - Revealing or requesting personal identifying information unnecessarily.
 
