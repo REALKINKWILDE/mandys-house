@@ -292,7 +292,7 @@
     var position = list.indexOf(target) + 1;
 
     var card = doc.createElement("section");
-    card.className = "wrap reader-continue";
+    card.className = "reader-continue";
     card.setAttribute("aria-labelledby", "reader-continue-title");
 
     var kicker = doc.createElement("p");
