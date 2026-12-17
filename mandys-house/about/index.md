@@ -77,8 +77,8 @@ contribute to it.
 
 ## Who writes it
 
-Working Stripchat models — people I've helped over the years — read drafts before they go
-up. They stay anonymous, for the same reason this site exists: their safety comes before our
+Working Stripchat models — people I've helped over the years — read drafts where they can.
+They stay anonymous, for the same reason this site exists: their safety comes before our
 marketing.
 
 They are the ones who say "no, that's not what the dashboard actually looks like now", or
@@ -124,8 +124,8 @@ not published here or in the guides.
 - **Then a second pass for scepticism.** If a claim can't be traced to a primary source, it is
   framed as opinion or left out. Where a number is a range, you get the range, not a fabricated
   precise figure.
-- **Then it gets tested.** Anything about pricing, scripting or layout is tried in a real room
-  before it is written up as advice.
+- **Then it gets tested.** Anything about pricing, scripting or layout that can be tested with
+  a working model is tested before it is written up as advice.
 
 **What we won't do:** invent earnings screenshots, make up "average model income" statistics,
 or pretend a tactic works universally. If something depends on your body,
