@@ -9,80 +9,101 @@ description: "Every social platform rewards a different behaviour. Posting the s
 reading_time: 3
 layout: post
 ---
-Each social platform rewards a different behaviour. Posting the same thing everywhere is why many models decide that social media does not work. Choose 2 platforms, learn what each one rewards, and ignore the rest for now.
+Each social platform rewards a different behaviour. Posting the same thing everywhere is why
+many models decide that social media does not work. Choose 2 platform types, learn what each
+type rewards, and ignore the rest for now.
 
 ## Read this first
 
-Adult-content rules differ by platform, and they change often. Before you build a following anywhere, read that platform's current rules on adult content, nudity and spam. Read them again every few months.
+Adult-content rules differ by platform, and the rules change often. Before you build a
+following anywhere, read that platform's current rules on adult content, nudity and spam.
+Read the rules again every few months.
 
-Two habits keep you safer on any platform:
+2 habits keep you safer on any platform:
 
-- **Keep public posts non-explicit.** A hint is fine. Explicit images put your account at risk and narrow who can share you.
-- **Assume every post can be copied.** Anyone can screenshot or re-upload your post. Post only what you would be content to see in a search result.
+- Keep public posts non-explicit. A hint is fine. Explicit images put your account at risk
+  and narrow who can share you.
+- Assume every post can be copied. Anyone can screenshot or re-upload your post, so post
+  only what you would be content to see in a search result.
 
-## The platforms
+## The platform types
 
-**X.** Text first and fast. It allows adult content under its own rules. Replies matter more than polish. Post several times a week, answer people, and pin your link-in-bio page.
+Text-first networks reward speed and conversation, and replies matter more than polish. Post several times a week, answer people, and pin your link-in-bio page.
 
-**Reddit.** Community first, and unfriendly to promotion. Each subreddit sets its own rules. Many ban sellers, and many enforce limits on self-promotion. You succeed by taking part as a person before you ever mention a link.
+Community forums put the community first and treat promotion with suspicion.
+Each community sets its own rules, and many ban sellers or limit self-promotion. You
+succeed by taking part as a person before you ever mention a link.
 
-**Instagram.** Visual, brand-friendly and strict about adult content. It is good for personality and lifestyle. It will not let you be explicit. Treat it as a channel for your face and your interests.
+Visual lifestyle platforms are brand-friendly and strict about adult content. They suit personality and lifestyle, and they will not let you be explicit.
+Treat them as a channel for your face and your interests.
 
-**TikTok.** Reach can be very large, and it is not predictable. Rules are strict, and adult creators are often limited. Do not build a business on it. Use it as one extra channel.
+Short-video platforms. Reach can be very large, and reach is not predictable. Rules are
+strict, and adult creators are often limited. Do not build a business on 1 of these
+platforms, and use the platform as 1 extra channel.
 
-**YouTube.** This is the search platform. People look for answers there. A short video about how you set up your stream can keep finding viewers for years. It is slow to start.
+Video search platforms. People look for answers there. A short video about how you prepare your stream can keep finding viewers for years, but
+growth is slow at the start.
 
-**Discord.** This is where regulars gather. It helps you keep the audience you already have. It is also a community you must moderate, and moderation is unpaid work.
+Private chat servers are where regulars gather, so a server helps you keep the audience
+you already have. The server is also a community you must moderate, and moderation
+is unpaid work.
 
-## Choose two, and match the job
+## Choose 2, and match the job
 
 | Goal | Best fit |
 |---|---|
-| Discovery at speed | X, TikTok |
-| Reaching one niche | Reddit |
-| Personality and brand | Instagram |
-| Search traffic that lasts | YouTube |
-| Keeping existing fans | Discord |
+| Discovery at speed | Text-first network, short-video platform |
+| Reaching 1 niche | Community forum |
+| Personality and brand | Visual lifestyle platform |
+| Search traffic that lasts | Video search platform |
+| Keeping existing fans | Private chat server |
 
-A sensible pairing for a new model is X for reach plus one niche community, such as a subreddit or a Discord server. Add a third only when the first two are steady.
+A sensible pairing for a new model is 1 text-first network for reach plus 1 niche community,
+such as a forum or a chat server. Add a 3rd only when the first 2 are steady.
 
 ## The 7-2-1 content mix
 
 For every 10 posts:
 
-- **7 give something.** A tip, a joke, a photo, a story, an answer.
-- **2 invite a reply.** A question, a poll, a comment thread.
-- **1 promotes.** "Live now", or "new album".
+- 7 give something: a tip, a joke, a photo, a story, an answer.
+- 2 invite a reply: a question, a poll, a comment thread.
+- 1 promotes: "Live now", or "new album".
 
-An account that only promotes gets muted. An account that never mentions its shows gets forgotten.
+An account that only promotes gets muted. An account that never mentions its shows gets
+forgotten.
 
 ## A pace you can keep
 
-3 posts a week for a year beats 30 posts in a fortnight and then silence. Pick a pace you can hold in your worst week, not your best.
+3 posts a week for a year beats 30 posts in 2 weeks and then silence. Pick a pace you can
+hold in your worst week, not your best.
 
 ## Same content, different shape
 
-- **X:** one line and an image.
-- **Instagram:** a carousel of 3 images, with a caption that tells a story.
-- **TikTok:** a 9-second video with the point in the first second.
-- **Reddit:** a comment that happens to be useful, not a post that happens to be an advertisement.
+- Text-first network: 1 line and an image.
+- Visual lifestyle platform: a carousel of 3 images, with a caption that tells a story.
+- Short-video platform: a 9-second video with the point in the first second.
+- Community forum: a comment that happens to be useful, not a post that happens to be an
+  advertisement.
 
-## One more rule
+## 1 more rule
 
-Stripchat allows you to share your own social accounts. It does not allow you to advertise another cam platform, a payment service or a subscription site from your Stripchat room or profile. Keep the traffic moving one way: from social, toward your Stripchat profile.
+Stripchat allows you to share your own social accounts. Stripchat does not allow you to
+advertise another cam platform, a payment service or a subscription site from your Stripchat
+room or profile. Keep the traffic moving 1 way: from social, toward your Stripchat profile.
 
 ## What comes next
 
-Part 7 shows how to take one shoot and turn it into a week of posts without shooting again.
+Part 7 shows how to take 1 shoot and turn the shoot into a week of posts without shooting
+again.
 
 ## Checklist
 
-- [ ] 2 platforms chosen on purpose.
-- [ ] Current adult-content policy read on each.
-- [ ] Public posts kept non-explicit.
-- [ ] 7-2-1 mix in use.
-- [ ] A pace you can hold in a bad week.
-- [ ] Handles and photos consistent everywhere.
+- [ ] 2 platform types are chosen on purpose.
+- [ ] The current adult-content policy is read on each platform.
+- [ ] Public posts are kept non-explicit.
+- [ ] The 7-2-1 mix is in use.
+- [ ] The pace is 1 I can hold in a bad week.
+- [ ] Handles and photos are consistent everywhere.
 
 ## Sources
 

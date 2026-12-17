@@ -6,87 +6,83 @@ category: "Tech & Production"
 category_slug: tech-and-production
 day: 178
 description: "Ten checks cover the faults that end a stream early. Run them in 5 minutes before you go live, and keep the longer test for a monthly review."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-Most streams fail for a small number of reasons. The list below covers the ones you can find in 5 minutes before you go live.
+Most streams fail for a small number of reasons. The list below covers the reasons you can find in 5 minutes before you go live. Nothing on the list is about looking impressive, because the list is about not failing in public.
 
-## Why the order matters
+## Why the order of the list matters
 
-The checks run from the fault that hurts most to the one that only causes confusion.
+The checks run from the fault that hurts most to the fault that only causes confusion.
 
-- Checks 1 to 4 stop an unwatchable stream. No picture, no sound or a frozen image ends a show.
-- Checks 5 to 7 stop an amateur-looking stream. They cover how the picture looks and whether your key is safe.
-- Checks 8 to 10 stop avoidable mistakes, including a broadcast that stays live after you leave.
-
-None of the list is about looking impressive. It is about not failing in public.
+- Checks 1 to 4 stop an unwatchable stream, because no picture, no sound or a frozen image ends a show.
+- Checks 5 to 7 stop an amateur-looking stream, because they cover how the picture looks and whether your key is safe.
+- Checks 8 to 10 stop avoidable mistakes, including a broadcast that stays live after you leave the room.
 
 ## The 5-minute version
 
-Short of time? Do these 4 and accept the risk:
+If you are short of time, do these 4 checks and accept the risk.
 
-- The Audio Mixer moves when you speak.
-- The camera device is correct.
-- Your face is exposed correctly.
-- The broadcast is started on the platform.
+- The Audio Mixer moves when you speak into the microphone.
+- The camera device selected is the correct camera.
+- Your face is exposed correctly, and not the wall behind you.
+- The broadcast is started on the platform, and not only inside OBS.
 
 ## The monthly version
 
-Once a month, in your update hour:
+Once a month, in your update hour, do 5 extra tasks.
 
-- Update the browser.
-- Check camera and microphone permissions.
-- Export OBS scenes and profile.
-- Run a short recording test.
-- Clean the lens. Dust builds up, and the haze is hard to notice until it is gone.
+- Update the browser to the current version of the browser.
+- Check the camera and microphone permissions in the browser.
+- Export the OBS scenes and your profile as a backup.
+- Run a short recording test and listen to the recording back.
+- Clean the lens, because dust builds up and the haze is hard to notice until the dust is gone.
 
 ## What to leave off the list
 
-- Anything you will skip. A 20-item list becomes a 15-item list you ignore.
-- Styling checks. This is a technical list.
-- Things you do not control, such as viewer numbers.
-- Anything that takes longer than a minute. Move it to the monthly list.
+- Anything that you will skip, because a 20-item list becomes a 15-item list that you ignore.
+- Styling checks, because this list is a technical list and not a design review of the room.
+- Things you do not control, such as the number of viewers in the room.
+- Anything that takes longer than 1 minute, so move that task to the monthly list.
 
-## The habit
+## The habit of the checklist
 
-The first week, work through all ten and time yourself. It takes about 8 minutes.
-
-By week 3 it takes 4, because half the items are a glance. A checklist is not a ritual. It is a way of not forgetting the same thing twice.
+The first week, work through all 10 checks and time yourself, because the full list takes about 8 minutes at first. By week 3 the list takes 4 minutes, because half the items are a glance. A checklist is not a ritual, because a checklist is a way of not forgetting the same thing twice on a busy night.
 
 ## Keep the list where you can see it
 
-Save the list on your phone, or tape a copy beside the camera. A checklist works when you can read it with your hands busy. A file you have to open is a file you skip.
+Save the list on your phone, or tape a printed copy beside the camera. A checklist works when you can read the checklist with your hands busy, because a file you have to open is a file you skip.
 
-Read each item aloud once. A question such as "is the stream key private?" is easier to answer than a label such as "security".
+Read each item aloud once, because a question such as "is the stream key private?" is easier to answer than a label such as "security".
 
-## After the stream
+## After the stream ends
 
-Check 3 things while the setup is still warm:
+Check 3 things while the setup is still warm.
 
 - Did the audio stay level for the whole show?
-- Did the picture freeze or break up?
-- Did any scene look wrong?
+- Did the picture freeze or break up at any point?
+- Did any scene look wrong when you switched to it?
 
-Write the answer on the same page as your settings. If a fault appeared, note the time it happened. A problem that starts at the same minute every night is usually another device on the network or a scheduled update.
+Write the answer on the same page as your settings, because the page becomes your record. If a fault appeared, note the time it happened. A problem that starts at the same minute every night is usually another device or a scheduled update.
 
 If you change a setting, run the list again before you go live.
 
 ## Where the checks come from
 
-Stripchat's troubleshooting article starts with the camera working and a stable connection. Then it covers sound permission and a restart. Its OBS guide says to keep the stream key private and to start the broadcast on Stripchat after OBS. It also says to end the broadcast in the Broadcast Center. The camera article covers browser permissions. Each check above comes from one of those pages.
+Stripchat's troubleshooting article starts with the camera working and a stable connection, and then covers sound permission and a restart. The OBS guide says to keep the stream key private and to start the broadcast on Stripchat after OBS. The guide also says to end the broadcast in the Broadcast Centre. The camera article covers browser permissions, and each check above comes from 1 of those pages.
 
 ## Checklist
 
-- [ ] Connection. Is the cable in? Is anything else using the line? Run a speed test if unsure.
-- [ ] Camera. Is the right device selected, not the default your computer chose?
-- [ ] Audio devices. Are the microphone and desktop audio selected in Settings → Audio?
-- [ ] Audio quality. Record 10 seconds. No hiss, no echo, voice above the music.
-- [ ] Exposure and white balance. Is your face clear, with white objects still white?
-- [ ] Scenes and framing. Switch through every scene. Check for cropping and missing sources.
-- [ ] Stream key. Is it private? Never show it on stream or paste it into chat.
+- [ ] Connection. Is the cable in, and is anything else using the line? Run a speed test if unsure.
+- [ ] Camera. Is the right device selected, and not the default device that the computer chose?
+- [ ] Audio devices. Are the microphone and desktop audio both selected in Settings then Audio?
+- [ ] Audio quality. Record 10 seconds and check for hiss, for echo, and for your voice above the music.
+- [ ] Exposure and white balance. Is your face clear, and are white objects still white?
+- [ ] Scenes and framing. Switch through every scene, and check for cropping and missing sources.
+- [ ] Stream key. Is the key private? Never show the key on stream or paste the key into chat.
 - [ ] Broadcast start. Will you start the broadcast on Stripchat? OBS alone does not begin the stream.
-- [ ] Room and frame. Is there anything behind you or in front of the camera that should not be?
-- [ ] The end. Do you know how to end the broadcast in the Broadcast Center?
+- [ ] Room and frame. Is there anything behind you or in front of the camera that must not be there?
+- [ ] The end. Do you know how to end the broadcast in the Broadcast Centre?
 
 ## Sources
 

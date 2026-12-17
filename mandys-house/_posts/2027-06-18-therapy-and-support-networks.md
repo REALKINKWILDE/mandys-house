@@ -6,39 +6,50 @@ category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 290
 description: "This work is emotionally demanding and often done alone. What to look for in a therapist, what to say in a first session, and where low-cost help exists."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-This work is emotionally demanding in ways that are rarely acknowledged, and much of it happens alone. That combination is exactly what a support network is for. This article is about finding support, not about diagnosing anyone.
+This work is emotionally demanding in ways that are rarely acknowledged, and much of the
+work happens alone. That combination is exactly what a support network is for. This article
+is about finding support, and the article is not about diagnosing anyone. You do not need a
+diagnosis to deserve support.
 
 ## Why therapy fits this work
 
-- Emotional labour is the job, not an occasional feature.
+- Emotional labour is the job rather than an occasional feature.
 - Isolation removes the informal support that most workplaces provide.
-- Boundaries are tested constantly and take skill to hold.
+- Boundaries are tested constantly, and boundaries take skill to hold.
 - Income is variable, which produces a particular kind of worry.
 - Privacy can make it hard to talk to friends about the job.
-- Family and friends may not be able to hear it neutrally.
+- Family and friends may not be able to hear the job neutrally.
 
-None of that means something is wrong with you. The working conditions are unusual.
+None of that means something is wrong with you, because the working conditions are unusual.
+Those conditions are the reason a therapist who understands the industry is worth
+searching for.
 
 ## What to look for in a therapist
 
-**No judgment about sex work.** Ask directly before you book: "Have you worked with clients in the adult industry?"
+Look for no judgment about sex work, and ask directly before you book: "Have you worked with
+clients in the adult industry?"
 
-**An approach that suits you.** Some therapies focus on patterns and anxiety, and others focus on processing. Ask how the therapist works and why.
+Look for an approach that suits you. Some therapies focus on patterns and anxiety, and other
+therapies focus on processing, so ask how the therapist works and why. Ask about experience
+with trauma too, because many clients bring trauma to the room.
 
-**A practical arrangement.** Ask about cost, frequency, and whether remote sessions are available.
+Look for a practical arrangement, and ask about cost, frequency and whether remote sessions
+are available.
 
-**The right to change your mind.** The first therapist is not always the right one, and switching is normal.
+You keep the right to change your mind. The first therapist is not always the right
+therapist, and switching is normal.
 
 ## What to say in the first session
 
-You do not have to explain the industry. A short version is enough:
+You do not have to explain the industry, because a short version is enough:
 
 > "I do online adult work. The job is isolating and the boundaries are constant. I would like somewhere to think about that."
 
-If a therapist reacts badly, that is information. You can leave and find someone else.
+If a therapist reacts badly, that reaction is information, and you can leave and find
+someone else. Write the sentence on a card, so the words are ready when the session starts.
 
 ## Cost and access
 
@@ -47,36 +58,46 @@ If a therapist reacts badly, that is information. You can leave and find someone
 - Some charities offer free counselling for specific issues.
 - Crisis lines are free and do not ask for a diagnosis.
 
-Routes differ greatly by country, so search locally and ask what is available.
+Routes differ greatly by country, so search locally and ask what is available, including
+waiting times. Ask about sliding scales, because many therapists offer a lower rate on
+request.
 
 ## Peer support
 
-Peer support is often cheaper and faster than therapy.
+Peer support is often cheaper and faster than therapy, and peer support is worth having
+even while you wait for a therapist.
 
 - Other models understand the specific texture of the work.
-- Online or local groups let people talk shop without explaining the basics.
+- Online or local groups let people talk about the work without explaining the basics.
 - Moderation and clear norms matter more than the size of a group.
 
-Two cautions. A group that is all complaint amplifies anxiety, and peer support is not a substitute for professional help when something is clinical.
+There are 2 cautions here. A group that is all complaint increases anxiety, and peer support
+is not a substitute for professional help when something is clinical. Meet people outside
+the group too, because a group is a start rather than a whole network.
 
 ## When the problem is practical
 
 Some of what feels like a mental health problem is a logistics problem.
 
-- Sleep: fix the wind-down before you assume insomnia.
+- Sleep: fix the preparation window before you assume insomnia.
 - Money: know your floor and your average, because uncertainty is worse than a low number.
-- Boundaries: a written rule beats a resolution.
-- Burnout: reduce before you add discipline.
+- Boundaries: a written rule works better than a resolution.
+- Burnout: reduce the load before you add discipline.
 
-Therapy helps with all of those, and it helps faster when the practical layer is stable.
+Therapy helps with all of those problems, and therapy helps faster when the practical layer
+is stable.
 
 ## When it is urgent
 
-If you have thoughts of harming yourself, contact a crisis line or emergency services today. That is the correct use of the system, not an overreaction. Nothing in this article is medical advice.
+If you have thoughts of harming yourself, contact a crisis line or emergency services today.
+That call is the correct use of the system rather than an overreaction. Save the number in
+your phone before you need the number. Nothing in this article is medical advice.
 
 ## Asking is a professional skill
 
-Asking for help is not evidence that you cannot do the job. People in demanding jobs ask for help, and the earlier they ask, the cheaper it is.
+Asking for help is not evidence that you cannot do the job, because people in demanding jobs
+ask for help. The earlier they ask, the lower the cost. Asking early also prevents a small
+problem from becoming an expensive 1.
 
 ## Checklist
 
@@ -84,9 +105,9 @@ Asking for help is not evidence that you cannot do the job. People in demanding 
 - [ ] First-session wording prepared.
 - [ ] Cost and access routes checked locally.
 - [ ] Peer support found.
-- [ ] Practical layer addressed: sleep, money, boundaries.
+- [ ] Practical layer addressed: sleep, money and boundaries.
 - [ ] Crisis line number saved.
-- [ ] Permission to switch therapists given.
+- [ ] Permission to switch therapists given to yourself.
 - [ ] No diagnosis attempted from an article.
 
 ## Sources

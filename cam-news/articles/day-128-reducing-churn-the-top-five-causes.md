@@ -4,25 +4,25 @@ date: "2027-04-10"
 updated: "2027-04-10"
 category: "Retention"
 title: "Reducing churn: the top five causes"
-description: "Churn is quiet. People stop visiting without saying why, so you must find the cause. These five causes cover most departures."
+description: "Churn is quiet, because people stop visiting without saying why. These five causes explain most departures, and four of the five are yours to fix."
 status: "published"
 ---
 
 # Reducing churn: the top five causes
 
-Churn is quiet. People rarely write to say they have stopped visiting. They simply stop. You must find the cause from the pattern, and 5 causes cover most departures.
+Churn is quiet, because people rarely write to say they have stopped visiting. Viewers simply stop arriving, so you must find the cause from the pattern. Five causes cover most departures, and 4 of the 5 causes are yours to fix.
 
-## The five causes
+## The five causes of a quiet departure
 
-- Invisibility. You were not live when they looked, and nothing reminded them.
+- Invisibility. You were not live when the viewer looked, and nothing reminded the viewer.
 - Broken expectations. You moved the schedule, changed the format, or promised something that did not happen.
-- Value drift. The offer stopped matching the price. Perhaps the session got shorter or the menu got thinner.
-- Room climate. Someone hassled a regular, one tipper took over the room, or you left a moderation problem unanswered.
-- Life. They moved, changed jobs, ran out of money, or found something else to do. This cause is not about you.
+- Value drift. The offer stopped matching the price, because the session got shorter or the Tip Menu got thinner.
+- Room climate. Someone hassled a regular, one tipper took over the room, or a moderation problem stayed unanswered.
+- Life. The viewer moved, changed jobs, used all their money, or found something else to do.
 
-Four of the 5 are yours to fix. The fifth is not, and it is often the largest group.
+Four of the 5 causes are yours to fix. The fifth cause is not about you, and the fifth cause is often the largest group.
 
-## Tell them apart
+## Tell the causes apart from the pattern
 
 | What you saw | Likely cause |
 |---|---|
@@ -32,85 +32,85 @@ Four of the 5 are yours to fix. The fifth is not, and it is often the largest gr
 | Left after one bad night | Room climate |
 | Stopped suddenly, with no pattern | Life |
 
-Look at the pattern. A sudden stop after a normal week is often life. A slow decline usually points to something you can fix.
+Read the pattern of visits rather than one quiet week in the data. A sudden stop after a normal week is often life, and a slow decline usually points to something you can fix.
 
-## Cause 1: invisibility
+## Cause 1: invisibility on the profile page
 
-The fix is not more promotion. The fix is presence and a reminder:
+The fix is not more promotion, because the fix is presence and a reminder.
 
-- Keep the schedule you published. People plan around it.
-- Put the schedule in a profile panel, so it is easy to find.
-- Use the Broadcast Schedule widget in My Profile. Enable it, select your slots, then choose "Save and Publish".
-- Know how followers hear from you. Stripchat says users can add you to Favorites and press "Notify when online" for email and push messages.
-- Use the Feed. Your posts reach users who have you in their Favorites.
+- Keep the schedule you published, because people plan their week around the published days.
+- Put the schedule in a profile panel, so the schedule is easy for anyone to find.
+- Use the Broadcast Schedule widget in My Profile to publish the days. Enable the widget, select your slots, then choose "Save and Publish".
+- Know how followers hear from you, because followers have 2 tools. Stripchat says users can add you to Favorites and press "Notify when online" for email and push messages.
+- Use the Feed, because your posts reach users who have added you to Favorites.
 
-Invisibility is the most common cause, and it is the easiest to reduce.
+Invisibility is the most common cause of a quiet departure, and invisibility is the easiest cause to reduce.
 
-## Cause 2: broken expectations
+## Cause 2: broken expectations from a promise
 
-People forgive a cancelled stream. They do not forgive a silent one.
+People forgive a cancelled stream, but people do not forgive a silent one.
 
-- Announce a change 1 week ahead in your profile panel.
-- Say what happened when you miss a night. One sentence is enough.
-- Do not promise what you cannot repeat. A one-off big show becomes a standard that later streams fail.
+- Announce a change 1 week ahead in your profile panel, so people can move their plans.
+- Say what happened when you miss a night, because one clear sentence is enough.
+- Do not promise what you cannot repeat, because a one-off big show becomes a standard that later streams fail.
 
-## Cause 3: value drift
+## Cause 3: value drift over several months
 
-You may not notice value drift, because you are inside it. The offer and the price move apart slowly.
+You may not notice value drift, because you are inside the offer every week. The offer and the price move apart slowly, and a member notices the gap before you do.
 
-Check once a quarter:
+Check the offer once a quarter with 3 honest questions.
 
-- Is the session the same length and energy as when they subscribed?
-- Has the Tip Menu lost items without gaining any?
-- Has a Fan Club perk become harder to deliver, so it arrives late?
+- Is the session the same length and the same energy as when the member subscribed?
+- Has the Tip Menu lost items without gaining any new items back?
+- Has a Fan Club perk become harder to deliver, so the perk arrives late?
 
-If yes, either restore the value or change the price honestly. A quiet reduction is worse than a clear change.
+If the answer is yes to any question, either restore the value or change the price honestly. A quiet reduction is worse than a clear change in price.
 
-## Cause 4: room climate
+## Cause 4: room climate and chat problems
 
-A regular may leave because:
+A regular may leave because of another person in the room.
 
-- One tipper took over the conversation.
-- Someone was abusive, and nobody handled it.
-- The chat became a place they did not want to be seen in.
+- One tipper took over the conversation for the whole night.
+- Someone was abusive in chat, and nobody handled the abuse.
+- The chat became a place the regular did not want to be seen in.
 
-You have tools for this. You can mute or ban a user for 24 hours, 30 days or forever. You can add up to 300 words and phrases to the Blocked Words & Phrases filter. Messages with those words are hidden from everyone, and the sender is not told. You can also restrict who can chat, or clear the chat.
+You have tools for this problem, and the tools are simple to use. You can mute or ban a user for 24 hours, 30 days or forever. You can add up to 300 words and phrases to the Blocked Words & Phrases filter. Messages with those words are hidden from everyone, and the sender is not told. You can also restrict who can chat, or clear the chat.
 
-Using these tools is not an overreaction. It is maintenance.
+Using these tools is not an overreaction, because the tools are routine maintenance for a room.
 
-## Cause 5: life
+## Cause 5: life outside the room and the platform
 
-You cannot fix this cause. Trying to fix it is how models get hurt. You can:
+You cannot fix this cause, and trying to fix this cause is how models get hurt. You can still do 3 useful things for the account.
 
 - Keep a recent Feed post and a current schedule panel, so the profile shows you are still active.
 - Accept that most departures are about circumstances outside the room.
-- Avoid chasing. A message asking why someone stopped is rarely welcome.
+- Avoid chasing the person, because a message asking why someone stopped is rarely welcome.
 
-## The monthly review
+## The monthly review of departures
 
-Set aside 10 minutes:
+Set aside 10 minutes for the review at the start of each month.
 
 1. Who tipped last month and not this month?
-2. What changed for each person? Schedule, price, or nothing?
-3. Which cause fits each person?
-4. Which cause appears most often?
-5. What one change will you make?
+2. What changed for each person: schedule, price, or nothing at all?
+3. Which cause fits each person on the list?
+4. Which cause appears most often across the whole list?
+5. What one change will you make this month?
 
-Make one change. Next month will show whether the diagnosis was right.
+Make one change only, because next month will show whether the diagnosis was right.
 
-## A realistic goal
+## A realistic target for churn
 
-You will always have some churn. A healthy account loses people each month and gains others. The goal is not zero losses. The goal is to know which losses were avoidable and to fix those.
+You will always have some churn, because a healthy account loses people each month and gains others. The target is not zero losses on the account. The target is to know which losses were avoidable and to fix those losses first.
 
 ## Checklist
 
-- [ ] Lapsed tippers identified from the Paying Users tab.
-- [ ] Each person given a likely cause.
-- [ ] Most common cause identified.
-- [ ] One fix chosen and applied.
-- [ ] Schedule panel current.
-- [ ] Moderation tools used when needed.
-- [ ] Losses caused by life accepted, not chased.
+- [ ] Lapsed tippers identified from the Paying Users tab in the earnings page.
+- [ ] Each person on the list given a likely cause from the 5 causes.
+- [ ] Most common cause identified for the month from that list.
+- [ ] One fix chosen and applied for 30 days without other changes.
+- [ ] Schedule panel checked and current on the profile page.
+- [ ] Moderation tools used when a viewer caused trouble in the room.
+- [ ] Losses caused by life accepted, not chased with messages.
 
 ## Sources
 

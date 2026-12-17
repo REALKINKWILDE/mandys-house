@@ -9,65 +9,65 @@ description: "Colour grading sounds like a paid professional step. Most of what 
 reading_time: 3
 layout: post
 ---
-Colour grading sounds like a professional step with a professional price. In practice, most of what makes a stream look polished is correction rather than grading, and correction is free.
+Colour grading sounds like a professional step with a professional price. In practice, most of what makes a stream look polished is correction rather than grading, and correction is free in OBS.
 
-## The difference
+## The difference between correction and grading
 
-Correction fixes problems. The image is too blue, too dark or too flat. Grading adds a look, such as warm cinematic or cool clinical.
+Correction fixes problems, because the image is too blue, too dark or too flat. Grading adds a look, such as warm cinematic or cool clinical, and grading comes after correction.
 
-Most streams need correction and nothing else. Grading on top of uncorrected footage is how you get orange skin and lost shadow detail. Correction is quick to learn, and it makes every later change easier to judge.
+Most streams need correction and nothing else. Grading on top of uncorrected footage is how you get orange skin and lost shadow detail. Correction is quick to learn, and correction makes every later change easier to judge.
 
 ## The 4 corrections, in order
 
-1. White balance. Make white things white. If your whites are blue, the whole image feels cold, and if they are orange, everything looks tanned.
-2. Exposure. Set brightness so faces are clear without the wall turning white. One step either way is often the whole fix.
-3. Contrast. Lift the shadows a little and pull the brightest areas down a little. Many webcam images look flat because automatic contrast has flattened them.
-4. Saturation. Adjust it last, and gently. If skin starts to look plastic, you have gone too far.
+1. White balance. Make white things white, because a blue cast makes the whole image feel cold and an orange cast makes everything look tanned.
+2. Exposure. Set brightness so faces are clear without the wall turning white, because 1 step either way is often the whole fix.
+3. Contrast. Lift the shadows a little and pull the brightest areas down a little, because many webcam images look flat after automatic contrast.
+4. Saturation. Adjust saturation last and gently, because skin starts to look plastic when you go too far.
 
-## Where to do it
+## Where to do the correction
 
-In OBS, use the colour correction filter on the camera source. This is the cheapest option, because the filter works before encoding. Some cameras also expose brightness, contrast and saturation in their own software. For stills and clips, you can work in an editor afterwards.
+In OBS, use the colour correction filter on the camera source. This filter is the cheapest option, because the filter works before encoding. Some cameras also show brightness, contrast and saturation in their own software. For stills and clips, you can work in an editor afterwards.
 
-For a live stream, do the work in OBS and then leave it alone. Changing the colour during a stream distracts both you and the audience.
+For a live stream, do the work in OBS and then leave the settings alone. Changing the colour during a stream distracts both you and the audience.
 
 ## Consistency matters more than style
 
-The point of colour work is not a look. It is the same look every night. Set it once in your normal lighting, and do not touch it when the light changes a little. Fix the light instead. Keep the same setting across sessions so your clips and stills match the stream.
+The point of colour work is not a look, because the point is the same look every night. Set the correction once in your normal lighting, and do not touch the correction when the light changes a little. Fix the light instead. Keep the same setting across sessions, so your clips and stills match the stream.
 
-An audience that sees a consistent image starts to recognise it before they read your name.
+An audience that sees a consistent image starts to recognise the image before they read your name.
 
-## What budget means
+## What budget means here
 
-Everything here is free. A white sheet or wall works as a reference for white balance, and OBS filters do the correction. Free editors handle stills, and your own eyes can compare against something neutral. A calibrated monitor costs money, and you do not need one to fix a blue cast.
+Everything here is free, because a white sheet or a wall works as a reference for white balance and OBS filters do the correction. Free editors handle stills, and your own eyes can compare against something neutral. A calibrated monitor costs money, and you do not need a monitor to fix a blue cast.
 
-## Traps to avoid
+## Traps to avoid in colour work
 
-- Orange and teal, the common cinematic preset, which pushes skin orange.
+- Orange and teal, the common cinematic preset, because the preset pushes skin orange.
 - Crushed blacks, which look strong in a screenshot and lose detail in motion.
-- Blown whites, which cannot be recovered once they are clipped.
-- Heavy sharpening, which adds a halo before compression adds another.
+- Blown whites, which cannot be recovered once the pixels are clipped.
+- Heavy sharpening, which adds a halo before compression adds another halo.
 - Beauty filters, which resample skin and change what the camera recorded.
 
 ## A 30-second check
 
-Look at your hand, because skin tone is the reference you know best. Look at something white, such as a wall or a page, and check that it is white and not cream or blue. Then look at the shadow under your chin, and lift it slightly if it is pure black.
+Check your hand first, because skin tone is the reference you know best. Check something white, such as a wall or a page, and confirm that the white is white and not cream or blue. Then check the shadow under your chin, and lift the shadow slightly if it is pure black.
 
-3 references and 30 seconds, and the correction is probably right. Repeat the check every time the light changes.
+3 references and 30 seconds, and the correction is probably right. Repeat the check every time the light changes during the year.
 
-## When to change it
+## When to change the correction
 
-Change it after a new light, a new room or a new camera. Change it also if you move from daytime to night streaming and you rely on window light. Otherwise leave it alone, because a correction you never adjust never surprises you.
+Change the correction after a new light, a new room or a new camera. Change the correction also if you move from daytime to night streaming and you rely on window light. Otherwise leave the correction alone, because a correction you never adjust never surprises you.
 
 ## Checklist
 
-- [ ] White balance corrected, not stylised.
-- [ ] Exposure set for faces.
-- [ ] Shadows lifted slightly and brightest areas pulled down slightly.
-- [ ] Saturation adjusted gently, if at all.
-- [ ] Applied in OBS, not during a live stream.
-- [ ] Skin tone checked against your hand.
-- [ ] Same setting across stream, clips and stills.
-- [ ] No preset applied before correction.
+- [ ] White balance corrected, and not stylised for a look.
+- [ ] Exposure set for the face and not the wall.
+- [ ] Shadows lifted slightly and the brightest areas pulled down.
+- [ ] Saturation adjusted gently, and only if it needs it.
+- [ ] Filter applied in OBS, and not during a live stream.
+- [ ] Skin tone checked against your own hand.
+- [ ] Same setting used across the stream, clips and stills.
+- [ ] No preset applied before the correction is finished.
 
 ## Sources
 

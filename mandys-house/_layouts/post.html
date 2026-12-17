@@ -1,7 +1,72 @@
 ---
 layout: default
 ---
-{%- assign guide_anchor = site.data.article_guides[page.category_slug] | first -%}
+{%- comment -%}
+  The "Read the guide behind this" callout resolves in three steps:
+  1. the post's own `guide:` front matter (guide slug or /guides/ URL);
+  2. the per-article fallback in _data/article_guides.yml (`by_post`, keyed
+     by post slug) so every live post points at the closest guide;
+  3. the category list in the same file, first entry, as the last resort.
+{%- endcomment -%}
+{%- assign guide_anchor = false -%}
+{%- assign guide_ref = page.guide | default: '' -%}
+{%- if guide_ref != '' -%}
+  {%- assign guide_ref_slash = '/' | append: guide_ref | append: '/' -%}
+  {%- for g in site.guides -%}
+    {%- if g.url == guide_ref or g.slug == guide_ref or g.url contains guide_ref_slash -%}
+      {%- assign guide_anchor = g -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- unless guide_anchor -%}
+  {%- assign mapped_guide = site.data.article_guides.by_post[page.slug] -%}
+  {%- if mapped_guide -%}
+    {%- assign guide_anchor = site.guides | where: 'url', mapped_guide.url | first -%}
+  {%- endif -%}
+{%- endunless -%}
+{%- unless guide_anchor -%}
+  {%- assign guide_anchor = site.data.article_guides[page.category_slug] | first -%}
+{%- endunless -%}
+
+{%- comment -%}
+  Series backlink. `page.series` (for example "SEO & Marketing — Part 9") is
+  matched against _data/series.yml by series name or hub key; until the post
+  generator carries `series:` through, the slug patterns the series hubs
+  already list match instead. A series with no hub (StripScore Deep Dive)
+  matches nothing and renders no block.
+{%- endcomment -%}
+{%- assign series = null -%}
+{%- assign series_label = page.series | default: '' -%}
+{%- for s in site.data.series -%}
+  {%- assign s_key = s[0] -%}
+  {%- assign s_val = s[1] -%}
+  {%- if series_label != '' -%}
+    {%- if series_label == s_key or series_label contains s_val.name -%}
+      {%- assign series = s_val -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- elsif s_val.slug_match and page.slug contains s_val.slug_match -%}
+    {%- assign series = s_val -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign series_part = 0 -%}
+{%- assign series_total = 0 -%}
+{%- if series -%}
+  {%- assign series_total = series.parts | default: 0 -%}
+  {%- assign series_hub_page = site.pages | where: 'url', series.hub | first -%}
+  {%- if series_hub_page and series_hub_page.part_urls -%}
+    {%- assign series_total = series_hub_page.part_urls.size -%}
+    {%- for u in series_hub_page.part_urls -%}
+      {%- if u == page.url -%}
+        {%- assign series_part = forloop.index -%}
+        {%- break -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+{%- endif -%}
+
 {%- if guide_anchor %}
   <link
     rel="stylesheet"
@@ -90,6 +155,27 @@ layout: default
       <div class="article__body">
         <div class="prose prose--article">
           {{ content }}
+          {%- if series %}
+            <aside class="callout post-series" aria-labelledby="post-series-title">
+              <p class="pin" id="post-series-title">
+                {%- if series_part > 0 and series_total > 0 -%}
+                  Part {{ series_part }} of {{ series_total }}
+                {%- else -%}
+                  Series
+                {%- endif %}
+                · {{ series.name }}
+              </p>
+              <strong>
+                <a href="{{ series.hub | relative_url }}">
+                  Read the {{ series.name }} series in order
+                </a>
+              </strong>
+              <p class="post-guide__note">
+                This article is one part. The series index lists every part, with a short summary of
+                each.
+              </p>
+            </aside>
+          {%- endif %}
           {%- if guide_anchor %}
             <aside class="callout post-guide" aria-labelledby="post-guide-title">
               <p class="pin" id="post-guide-title">Read the guide behind this</p>

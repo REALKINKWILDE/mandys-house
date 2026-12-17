@@ -4,110 +4,111 @@ date: "2027-10-07"
 updated: "2027-10-07"
 category: "Business & Scaling"
 title: "Writing SOPs for your channel"
-description: "A standard operating procedure is a short written answer to how this task is done here. Which six to write first, and how to keep them usable."
+description: "A standard operating procedure (SOP) is a short written answer to how a task happens on your channel. Here are the 6 to write first and how to keep them useful."
 status: "published"
 ---
 
 # Writing SOPs for your channel
 
-A standard operating procedure is a short written answer to "how do we do this here?". An SOP is not corporate theatre. An SOP is the difference between a channel that survives a sick week and one that stops when you do. The aim is not to document everything. The aim is to document the handful of tasks that must happen the same way every time.
+A standard operating procedure is a short written answer to one question, and the rest of this article calls it an SOP. How does this task happen on this channel? An SOP lets the work continue when the usual person is ill, tired, or on holiday. The aim is not to write a manual for every small job. The aim is to write the 6 tasks that must happen in the same way every time.
 
-## Why write them
+## Why the effort is worth it
 
-- **Consistency.** Quality stops depending on your mood.
-- **Delegation.** You cannot hand over a task that exists only in your head.
-- **Recovery.** After a break, you restart from a document instead of from memory.
-- **Training.** A new collaborator or moderator learns faster.
-- **Protection.** The rules you will not break are written down, not remembered under pressure.
+- Quality stops depending on your mood on a particular day.
+- Delegation becomes possible, because a task that lives only in your head cannot be handed over.
+- After a break you restart from a document instead of from memory.
+- A new collaborator or moderator learns the task in less time.
+- The rules you will not break are written down before a viewer tests them.
 
-## The six to write first
+## The six procedures to write first
 
-Start small. These cover most of the risk.
+Start with these 6 and leave the rest for later.
 
-### 1. Go-live
+### Go-live
 
-- The pre-stream checklist: camera, audio, light, connection, room, menu.
-- The order things are switched on.
-- What to do if the camera or the connection fails.
+- The checks before a stream: camera, sound, light, connection, room, Tip Menu.
+- The order in which you switch the camera, the light, and the sound on.
+- The step to take when the camera or the connection fails.
 
-### 2. Close-down
+### Close-down
 
-- Ending the stream.
-- Saving or discarding recordings.
-- Logging the shift in one line.
-- Shutting down the equipment.
+- The steps that end the stream.
+- The decision to save or delete each recording, and the place where it goes.
+- One line in a log that records the shift, the time, and any fault.
+- The order for switching the equipment off at the end of the night.
 
-### 3. Technical check
+### Technical check
 
-- The exact settings you use, where they live, and how to restore them.
-- A short troubleshooting order for the common failures.
+- The settings you use, where they live, and how to restore them.
+- A short order of checks for the failures that happen most often.
 
-### 4. Moderation
+### Moderation
 
-- Who can moderate, what they may do, and what needs escalation.
-- The word filter and chat settings in use.
-- How a ban is recorded.
+- Who can moderate, what each person may do, and what needs staff support.
+- The chat settings and the word filter that you use in every stream.
+- How you record each ban, the reason for it, and the date.
 
-### 5. Content publishing
+### Content publishing
 
-- Naming convention, formats, captions, and where each asset goes.
-- The approval step before anything publishes.
+- The file names, formats, captions, and the place where each asset goes.
+- The approval step before anything becomes public on your profile.
 
-### 6. Money
+### Money
 
-- Payout schedule, where records are stored, and what happens on payout day.
-- The tax set-aside step.
-- Who has access to what.
+- The payout schedule, the place where records live, and the tasks for payout day.
+- The share of income that you save for tax each month.
+- Who can see each record, and who can change it.
 
-## How to write one
+## How to write one procedure
 
-1. Name it after the task, not the department. "Go-live checklist" beats "Operations".
-2. Start with the trigger: "When you are about to go live...".
-3. Number the steps, with one action per step.
-4. Include the exception, which is what to do when step 3 fails.
-5. Name the owner. A procedure with no owner decays.
-6. Keep it to 1 page. If it is longer, split it.
+1. Name the procedure after the task, for example "Go-live checklist".
+2. Start with the trigger, such as "When you are about to go live".
+3. Number the steps and write 1 action for each step.
+4. Add the exception, which is what to do when a step fails.
+5. Name the owner, because a procedure with no owner stops being updated.
+6. Keep it to 1 page, and split the procedure if it grows longer.
 
-Write in the second person and the present tense: "Open OBS, select the scene, check the audio meter." Do not write "the operator should confirm that audio is configured appropriately".
+Write in the second person and in the present tense, as if you were speaking to the reader. For example, "Open the broadcasting software, select the scene, and check the audio meter." Do not write "the operator should confirm that audio is configured appropriately".
 
-## Test it on someone else
+## Test the procedure on another person
 
-The real test of an SOP is whether a competent person who has never done the task can follow it. Give it to a collaborator and watch where they get stuck. Every point of confusion is a missing sentence.
+The useful test is simple in practice. Give the procedure to someone who has never done the task and watch where that person hesitates. Each hesitation points at a missing sentence or an unclear step. Fix the document while you watch, and then ask the person to follow the new version without your help.
 
-## Store it where it is used
+## Store it where the task happens
 
-- Next to the task, not in a folder nobody opens.
-- One canonical copy, versioned with a date.
-- Available when the tools are down. A printed checklist is not a failure.
+- Keep the procedure next to the task, not in a folder that nobody opens.
+- Keep 1 current copy with a date, so you know which version is current.
+- Keep a copy that works when the internet is down, because a printed checklist is not a failure.
 
-## Keep it alive
+## Keep each procedure current
 
-- Review after any incident. The procedure that failed is the one to fix.
-- Date every change so you know which version is current.
-- Retire procedures that no longer match how you work.
+- Review the procedure after any incident, because the procedure that failed needs a fix.
+- Date each change so that the team knows which version applies.
+- Retire the procedures that no longer match the way you work each week.
 
 ## Common mistakes
 
-- Documenting everything, because nobody reads a 40-page manual.
-- Vague steps. "Make it look good" is not a step.
-- No owner, because unowned documents rot.
-- Never testing. A procedure nobody has followed is a guess.
-- Writing for an audience. Write for the person doing the task at 11pm.
+- Documenting everything, because nobody reads a 40-page manual during a busy week.
+- Writing vague steps, such as "make it look good", which guide nobody.
+- Leaving the procedure with no owner, so nobody updates it.
+- Never testing the procedure, which leaves it as a guess on paper.
+- Writing for an audience instead of the person doing the task at 23:00.
 
 ## Checklist
 
-- [ ] Six core procedures identified.
-- [ ] Each starts with a trigger.
-- [ ] Steps numbered, one action each.
-- [ ] Exceptions covered.
-- [ ] Owner named.
-- [ ] One page each.
-- [ ] Tested on someone who has not done the task.
-- [ ] Stored where the task happens and dated.
+- [ ] The 6 core procedures are identified and named after their tasks.
+- [ ] Each procedure starts with the trigger that begins the task.
+- [ ] Steps are numbered, and each step contains 1 action only.
+- [ ] The exception for each common failure is written in the same page.
+- [ ] Each procedure names the person who owns it.
+- [ ] Each procedure fits on 1 page when it is printed.
+- [ ] Another person has followed the procedure without your help.
+- [ ] The stored copy is dated and sits next to the task.
 
 ## Sources
 
-- Stripchat Help Centre — [How to go live on Stripchat: start your stream and broadcast](https://support.stripchat.com/hc/en-us/articles/4410740328593-How-to-go-live-on-Stripchat-start-your-stream-and-broadcast) (checked 17 December 2026).
-- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 17 December 2026).
-- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
-- Stripchat Help Centre — [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
+- Stripchat Help Centre: [How to go live on Stripchat: start your stream and broadcast](https://support.stripchat.com/hc/en-us/articles/4410740328593-How-to-go-live-on-Stripchat-start-your-stream-and-broadcast) gives the steps to start a stream (checked 17 December 2026).
+- Stripchat Help Centre: [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) lists checks for common stream faults (checked 17 December 2026).
+- Stripchat Help Centre: [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) explains where your schedule appears to viewers (checked 17 December 2026).
+- Stripchat Help Centre: [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) explains the panels on your profile (checked 17 December 2026).
+

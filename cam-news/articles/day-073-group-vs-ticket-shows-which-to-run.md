@@ -10,22 +10,22 @@ status: "published"
 
 # Group vs ticket shows: which to run
 
-A Group show charges each viewer for every minute, while a Ticket show charges one fixed price for the whole event. The choice depends on what you sell: time, or one event.
+A Group show charges each viewer for every minute, and a Ticket show charges 1 fixed price for the whole event. The choice depends on what you sell: time, or 1 event.
 
 ## How a Group show works
 
 Stripchat describes a Group show as a Private show that several viewers can join at a lower price. You set a price per minute per viewer and write a short description.
 
-You can start at once, or after 5, 10 or 15 minutes, and the delay shows you how many viewers have reserved a slot.
+You can start at once, or after 5, 10 or 15 minutes. A delay shows you how many viewers reserved a slot before the show begins.
 
-- Everyone can see the group chat, but only participants can type in it.
-- Viewers can enter and leave at any time, and Stripchat sets no limit on the number of participants.
-- You can cancel before the show starts, because viewers pay only once the show begins, and you can stop it at any time.
-- During the show, your profile picture changes every few minutes to show what is happening. That invites viewers to join.
+- Everyone can see the group chat, but only participants can type in the group chat.
+- Viewers can enter and leave at any time. Stripchat sets no limit on the number of participants.
+- You can cancel before the show starts, because viewers pay only once the show begins. You can also stop the show at any time.
+- During the show, your profile picture changes every few minutes to show what is happening. The changing picture invites viewers to join.
 
 ## How a Ticket show works
 
-A Ticket show has the same structure but a fixed price for the entire show, between 8 and 1,000 tokens. Viewers can book a spot before the start, or join after it has started. Stripchat says models usually announce Ticket shows in advance.
+A Ticket show uses the same structure with a fixed price for the entire show, between 8 and 1,000 tokens. Viewers can book a spot before the start, or join after the show has started. Stripchat says models usually announce Ticket shows in advance.
 
 ## The main difference
 
@@ -40,16 +40,16 @@ In a Group show, the viewer's cost grows with time. In a Ticket show, the viewer
 ## When a Group show fits
 
 - You expect an audience of unknown size, with no cap and viewers arriving over time.
-- The show has a natural rhythm, because games, talk and music give viewers a reason to stay.
-- You want a low entry cost, so a viewer can join for a few minutes and leave.
-- You are testing demand, because you can cancel before the start with no cost.
+- The show has a natural rhythm, such as games, talk or music, which gives viewers a reason to stay.
+- You want a low entry cost, so a viewer can join for a few minutes and then leave.
+- You are testing demand, because you can cancel before the start at no cost.
 
-If viewers leave, the income stops, and a Group show with two quiet viewers pays a group price for a private experience.
+If viewers leave, the income stops. A Group show with 2 quiet viewers pays a group price for a private experience.
 
 ## When a Ticket show fits
 
-- The show is one event, such as a performance, a countdown or a themed hour.
-- The best part comes early, and late viewers pay less for that high point in a per-minute show.
+- The show is 1 event, such as a performance, a countdown or a themed hour.
+- The best part comes early, and late viewers would pay less for that part in a per-minute show.
 - You want commitment, because a viewer who pays in advance is more likely to arrive.
 - You want to sell in advance, because bookings show whether the show will work.
 
@@ -57,10 +57,10 @@ If nobody books, you have a scheduled show and an empty room.
 
 ## The arithmetic
 
-Stripchat states a token value of USD 0.05 for models, and the figures below are illustrative examples, not forecasts or take-home pay.
+Stripchat states a token value of USD 0.05 for models. The figures below are illustrative examples, not forecasts or take-home pay.
 
-- Group show at 12 tokens per minute per viewer: five viewers for 20 minutes is 1,200 tokens, or USD 60 gross.
-- Ticket show at 200 tokens: ten attendees is 2,000 tokens, or USD 100 gross, whatever the length.
+- Example: a Group show at 12 tokens per minute per viewer, with 5 viewers for 20 minutes, is 1,200 tokens or USD 60 gross.
+- Example: a Ticket show at 200 tokens, with 10 attendees, is 2,000 tokens or USD 100 gross, whatever the length.
 
 The result depends on turnout and length, so choose the format that matches the shape of the show.
 
@@ -70,21 +70,21 @@ The result depends on turnout and length, so choose the format that matches the 
 2. If bookings are strong, run the full event as planned.
 3. If bookings are weak, cancel before the show starts, because viewers have not paid yet.
 
-You can cancel before the start, so you can choose the format that matches demand.
+You can cancel before the start, so the delay gives you a real decision point.
 
 ## Prepare the details
 
 - Write a real description that names the theme, the length and what happens.
-- Do not use a misleading title, because Stripchat's Community Guidelines list misleading titles for Ticket and Group shows as a violation.
-- Be careful with goals inside a Ticket show. A room goal inside a Ticket show counts as misleading unless the goal text says "in ticket show". A ticket emoji or a spoken announcement is not enough.
-- Give notice, and state the price plainly. Five minutes is enough for viewers in the room, and 15 minutes is better for viewers you told in advance.
-- Decide a stop point in advance. A Ticket show that runs for six hours because the room is enjoying it is a pricing mistake, not a success.
+- Do not use a misleading title. Stripchat's Community Guidelines list misleading titles for Ticket and Group shows as a violation.
+- Be careful with goals inside a Ticket show. A room goal inside a Ticket show counts as misleading unless the goal text itself says "in ticket show". A ticket emoji or a spoken announcement is not enough.
+- Give notice and state the price plainly. Five minutes is enough for viewers already in the room, and 15 minutes is better for viewers you told in advance.
+- Decide a stop point in advance. A Ticket show that runs for 6 hours because the room is enjoying it is a pricing mistake, not a success.
 
 ## What to try first
 
-If you have never run either format, start with a Group show at a modest per-minute rate on a night you would be live anyway. You need no new promotion, an empty room costs you nothing, and you learn what viewers will pay to stay.
+If you have never run either format, start with a Group show at a modest per-minute rate on a night you would be live anyway. The format needs no new promotion, an empty room costs you nothing, and you learn what viewers will pay to stay.
 
-Then run one Ticket show with a 15-minute delay and advance notice, and compare the two nights on tokens per hour. That comparison is worth more than general advice.
+Then run 1 Ticket show with a 15-minute delay and advance notice. Compare the 2 nights on tokens per hour, because that comparison is worth more than general advice.
 
 ## Checklist
 
@@ -94,12 +94,12 @@ Then run one Ticket show with a 15-minute delay and advance notice, and compare 
 - [ ] Delay chosen: instant, 5, 10 or 15 minutes.
 - [ ] Rule for cancelling decided in advance.
 - [ ] Stop point agreed before the start.
-- [ ] Both formats tested on one night each.
+- [ ] Both formats tested on 1 night each.
 
 ## Sources
 
-- Stripchat Help Centre — [How to start a Group Show](https://support.stripchat.com/hc/en-us/articles/4410740201745-How-to-start-a-Group-Show) (checked 17 December 2026).
-- Stripchat Help Centre — [How to start a Ticket show?](https://support.stripchat.com/hc/en-us/articles/4410727725457-How-to-start-a-Ticket-show) (checked 17 December 2026).
-- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
+- [How to start a Group Show](https://support.stripchat.com/hc/en-us/articles/4410740201745-How-to-start-a-Group-Show). Stripchat Help Centre, checked 17 December 2026.
+- [How to start a Ticket show?](https://support.stripchat.com/hc/en-us/articles/4410727725457-How-to-start-a-Ticket-show). Stripchat Help Centre, checked 17 December 2026.
+- [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices). Stripchat Help Centre, checked 17 December 2026.
+- [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines). Stripchat Help Centre, checked 17 December 2026.
+- [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models). Stripchat Help Centre, checked 17 December 2026.

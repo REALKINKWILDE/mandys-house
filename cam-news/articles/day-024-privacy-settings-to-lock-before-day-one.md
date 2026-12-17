@@ -11,27 +11,29 @@ status: "published"
 # Privacy settings to lock before day one
 
 Privacy is easier to set before the first stream than to repair afterwards. Each control
-below is limited, and none of them guarantees anonymity. Together they lower the risk.
+below is limited, and none of the controls guarantees anonymity. Together the controls
+lower the risk.
 
 ## Account security
 
-- **Turn on two-factor authentication.** Stripchat prompts for a code from an authenticator
-  app when it detects a suspicious login.
-- Use a strong, unique password, stored in a password manager.
+- Turn on two-factor authentication. Stripchat prompts for a code from an authenticator app
+  when the platform detects a suspicious login.
+- Use a strong password that you do not use on another site, and store the password in a
+  password manager.
 - Use an email address that is not tied to your personal life.
-- Save the recovery details somewhere offline.
+- Save the recovery details offline, where a platform cannot reach them.
 - Never share your login. The Community Guidelines say every account is for its own
   registered user only.
 
 ## Region controls
 
 - Block countries or regions you have ties to. Stripchat shows the option in Settings and
-  Privacy, and it lets you block regions inside many countries.
+  Privacy, and the option lets you block regions inside many countries.
 - Expect a cost. Stripchat says blocking may reduce traffic in your room.
 - Understand the limit. Region blocking is a visibility control. A viewer with a VPN may
   still reach you, and nothing stops a determined person from recording what they see.
-- Your country flag is assigned from your identity documents. You can hide the flag and
-  your country tag, but you cannot change the country itself.
+- Your country flag comes from your identity documents. You can hide the flag and your
+  country tag, but you cannot change the country itself.
 
 ## Personal information
 
@@ -46,18 +48,18 @@ below is limited, and none of them guarantees anonymity. Together they lower the
 
 - Decide who may chat. Stripchat lets you choose between everyone, registered users, and
   users who have bought tokens or subscriptions.
-- Add words to the Blocked Words and Phrases list before you need it.
+- Add words to the Blocked Words and Phrases list before you need the list.
 - Learn the difference between a mute and a ban. A mute lasts 24 hours. A ban removes the
   viewer, and the Banned Users list lets you undo a mistake.
 - Note that Stripchat does not allow arranging in-person meetings through the platform.
 
 ## Content takedown
 
-- Find the DMCA protection form under Settings and Privacy, and note where it sits.
+- Find the DMCA protection form under Settings and Privacy, and note where the form sits.
 - Understand the limits. Stripchat says an outside company handles these requests, and
   removal can take months.
-- Takedown is a process, not a guarantee. Copies can spread faster than they are removed,
-  so prevention is worth more than a cure.
+- Takedown is a process, not a guarantee. Copies can spread faster than the platform
+  removes them, so prevention protects you more than takedown.
 
 ## Recording and video calls
 
@@ -68,8 +70,8 @@ below is limited, and none of them guarantees anonymity. Together they lower the
 
 ## Social accounts
 
-- Keep work accounts separate from personal ones.
-- Check the privacy settings on every account, including old ones you forgot.
+- Keep work accounts separate from personal accounts.
+- Check the privacy settings on every account, including old accounts you forgot.
 - Do not cross-post anything that links the two identities.
 - You may share your own social accounts, but Stripchat does not allow advertising another
   live-streaming platform or a content subscription service.
@@ -77,7 +79,7 @@ below is limited, and none of them guarantees anonymity. Together they lower the
 ## Payment safety
 
 - Treat payout details as sensitive. Stripchat sends a link to your verified email before
-  it shows or changes them.
+  the platform shows or changes payout details.
 - Confirm any unexpected change through the platform, not through a message.
 - Never discuss bank details in chat, and never accept payment outside tokens.
 
@@ -97,13 +99,13 @@ calendar.
 
 ## Checklist
 
-- [ ] Two-factor authentication enabled.
-- [ ] Separate email address in use.
-- [ ] Regions blocked.
-- [ ] No personal information in public places.
-- [ ] Chat controls and blocked words set.
-- [ ] Takedown route located.
-- [ ] Quarterly review booked.
+- [ ] Two-factor authentication is enabled.
+- [ ] A separate email address is in use.
+- [ ] Regions are blocked.
+- [ ] No personal information sits in public places.
+- [ ] Chat controls and blocked words are set.
+- [ ] The takedown route is located.
+- [ ] A quarterly review is booked.
 
 ## Sources
 

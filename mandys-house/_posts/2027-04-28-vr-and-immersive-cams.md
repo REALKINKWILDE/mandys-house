@@ -9,32 +9,32 @@ description: "Virtual reality streaming exists on Stripchat, with its own equipm
 reading_time: 4
 layout: post
 ---
-Virtual reality is one of the few future-of-camming ideas with a help article behind it. VR streaming exists, it has requirements, and it comes with a fee that most people do not expect.
+Virtual reality (VR) is one of the few future-of-camming ideas with a help article behind it. VR streaming exists, VR has requirements, and VR comes with a fee that most people do not expect.
 
 ## What Stripchat documents
 
-- **VR streaming is available from a model account.** You need the right setup.
-- **The platform recommends a specific VR camera**, and points to that provider's setup instructions. Stripchat says it cannot guarantee stream quality with other devices, though another VR camera can be used.
-- **Stereo streaming uses more bandwidth** than a normal stream, because it sends 2 camera feeds. A stable connection is required.
-- **You can preview the stream** from the viewer's perspective before you go live.
-- **A Private VR show can have its own price**, separate from a regular Private show.
-- **VR earnings appear on your Earnings page.**
+- VR streaming is available from a model account, and you need the right setup.
+- The platform recommends a specific VR camera and points to that provider's setup instructions. Stripchat says it cannot guarantee stream quality with other devices, though another VR camera can be used.
+- Stereo streaming uses more bandwidth than a normal stream, because stereo sends 2 camera feeds, so a stable connection is required.
+- You can preview the stream from the viewer's perspective before you go live.
+- A Private VR show can have its own price, separate from a regular Private show.
+- VR earnings appear on your Earnings page.
 
-The [VR streaming article](https://support.stripchat.com/hc/en-us/articles/52483317908241-How-does-VR-streaming-work) (checked 17 December 2026) is short, and worth reading before you buy equipment.
+The [VR streaming article](https://support.stripchat.com/hc/en-us/articles/52483317908241-How-does-VR-streaming-work) (checked 17 December 2026) is short, and the article is worth reading before you buy equipment.
 
 ## The fee that changes the maths
 
-A VR provider charges a fee on tokens earned from VR streams. Stripchat shows the amount in a VR fee column, and deducts it every Monday for the previous week.
+A VR provider charges a fee on tokens earned from VR streams. Stripchat shows the amount in a VR fee column, and deducts the fee every Monday for the previous week.
 
-For a studio account, the fee is taken before tokens reach the studio, and it is not charged twice.
+For a studio account, the fee is taken before tokens reach the studio, and the platform does not charge the fee twice.
 
-The fee detail matters. A VR stream is not simply a better camera. VR is a different payment arrangement, so compare your VR earnings after the fee with your normal hourly rate.
+The fee detail matters, because a VR stream is not just a better camera. VR is a different payment arrangement, so compare your VR earnings after the fee with your normal hourly rate.
 
 ## Who can watch
 
-A viewer needs a headset. Stripchat says viewers do not need to install an app or connect a headset to a computer, because they watch through the headset's built-in browser.
+A viewer needs a headset. Stripchat says viewers do not need to install an app or connect a headset to a computer, because viewers watch through the headset's built-in browser.
 
-The Help Centre lists recommended headsets and other devices that work with some limits. The list is useful because it shows the size of the audience. A viewer without a headset cannot watch your VR stream at all.
+The Help Centre lists recommended headsets and other devices that work with some limits. The list is useful because the list shows the size of the audience. A viewer without a headset cannot watch your VR stream at all.
 
 ## Bandwidth and setup
 
@@ -48,33 +48,33 @@ Test your connection before a scheduled VR night. A dropped frame in a headset i
 2. Would you watch a VR show if I scheduled one?
 3. Which evenings would work for a shorter, experimental stream?
 
-A handful of enthusiastic answers is a signal. Silence is also a signal, and it costs nothing to hear.
+A handful of enthusiastic answers is a signal, and silence is also a signal. The questions cost nothing.
 
 ## Test before you invest
 
-1. **Ask the room.**
-2. **Check the connection and run a speed test.**
-3. **Try one short VR stream** rather than a themed event.
-4. **Read the VR fee line** on your earnings page afterwards.
-5. **Compare earnings per hour** with a normal stream.
+1. Ask the room.
+2. Check the connection and run a speed test.
+3. Try one short VR stream rather than a themed event.
+4. Read the VR fee line on your earnings page afterwards.
+5. Compare earnings per hour with a normal stream.
 
-If the result is close to your usual rate, VR is a feature you can offer occasionally. If the audience is not there, a second camera will not create one.
+If the result is close to your usual rate, VR is a feature that you can offer occasionally. If the audience is not there, a second camera will not create an audience.
 
 ## What VR does not fix
 
-- **An empty room.** New equipment does not bring viewers.
-- **A weak profile.** The path from clip to profile to room stays the same.
-- **Poor audio.** Stereo video with bad sound is a worse experience than good ordinary video.
+- An empty room, because new equipment does not bring viewers.
+- A weak profile, because the path from clip to profile to room stays the same.
+- Poor audio, because stereo video with bad sound is a worse experience than good ordinary video.
 
 ## Safety and rules
 
-VR changes the camera, not the rules. Everyone who appears must be verified on the account, and only registered people may appear. Your limits stay yours, and a private show is still a private show.
+VR changes the camera and not the rules. Everyone who appears must be verified on the account, and only registered people may appear. Your limits stay yours, and a private show is still a private show.
 
-Set expectations before you run a VR stream. Tell viewers what the show includes and how long it lasts, so nobody arrives expecting something else.
+Set expectations before you run a VR stream. Tell viewers what the show includes and how long the show lasts, so nobody arrives expecting something else.
 
 ## What to expect
 
-VR is real, documented and narrow. It suits a room with viewers who already own headsets. It costs more bandwidth, it carries a provider fee and it needs equipment that most models do not own. Try it once before you build a plan around it.
+VR is real, documented and narrow. VR suits a room with viewers who already own headsets. VR costs more bandwidth, carries a provider fee and needs equipment that most models do not own. Try VR once before you build a plan around VR.
 
 ## Checklist
 
@@ -89,7 +89,7 @@ VR is real, documented and narrow. It suits a room with viewers who already own 
 
 ## Sources
 
-- Stripchat Help Centre: [How does VR streaming work?](https://support.stripchat.com/hc/en-us/articles/52483317908241-How-does-VR-streaming-work) (checked 17 December 2026).
-- Stripchat Help Centre: [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 17 December 2026).
-- Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
-- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How does VR streaming work?](https://support.stripchat.com/hc/en-us/articles/52483317908241-How-does-VR-streaming-work) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

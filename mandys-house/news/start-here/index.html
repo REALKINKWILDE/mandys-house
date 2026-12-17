@@ -1,0 +1,255 @@
+---
+layout: default
+title: "Start here: five paths through the journal"
+description: "Five short journal reading paths for Stripchat models: new models, a slow first month, growth and retention, safety and boundaries, and platform knowledge."
+permalink: /news/start-here/
+paths:
+  - key: new-models
+    kicker: "Path 1 · New models"
+    title: "Your first two weeks"
+    lede: >-
+      Start with the week before your first broadcast. These six articles cover approval, a short
+      first stream, the pre-stream test and a schedule you can keep. They also cover the New Model
+      window and your first payout page. Read them in order before you add anything else.
+    urls:
+      - /news/your-first-week-checklist-from-approval-to-first-stream/
+      - /news/why-your-first-stream-should-be-short-and-what-to-do-in-it/
+      - /news/the-5-minute-pre-stream-test-that-prevents-disasters/
+      - /news/how-to-pick-a-schedule-you-can-actually-keep/
+      - /news/how-to-use-the-new-model-window-properly/
+      - /news/reading-your-earnings-page-for-the-first-time/
+  - key: slow-start
+    kicker: "Path 2 · A slow first month"
+    title: "When the first month is quiet"
+    lede: >-
+      A quiet room in week two is normal. These six articles help you read what is happening and
+      change one thing at a time. They cover the honest picture of month-one income, a weekly
+      review, the metrics that matter, greeting lurkers and reading demand in chat.
+    urls:
+      - /news/the-honest-truth-about-month-one-income/
+      - /news/month-one-what-to-change-next/
+      - /news/a-30-minute-weekly-review-ritual/
+      - /news/the-three-metrics-to-check-after-every-stream/
+      - /news/how-to-greet-lurkers-without-scaring-them-off/
+      - /news/reading-demand-signals-from-chat/
+  - key: growth-retention
+    kicker: "Path 3 · Growth and retention"
+    title: "Bring viewers in and keep them"
+    lede: >-
+      Once your first stream works, growth comes from two jobs: being found and being worth
+      returning to. These six articles cover discovery, the teaser-to-profile funnel, ending a
+      stream well, asking for a follow, VIP regulars and evergreen content.
+    urls:
+      - /news/seo-marketing-part-1-how-discovery-works-on-stripchat/
+      - /news/the-teaser-to-profile-funnel/
+      - /news/how-to-end-a-stream-so-people-come-back/
+      - /news/how-to-ask-for-the-follow-without-begging/
+      - /news/building-a-whale-worthy-vip-experience/
+      - /news/the-long-tail-evergreen-content-that-keeps-giving/
+  - key: safety
+    kicker: "Path 4 · Safety and boundaries"
+    title: "Protect the account, the money and yourself"
+    lede: >-
+      Set these before you need them. These six articles cover the privacy settings to lock first,
+      boundary scripts, chargebacks, big tippers and leaked teasers. The last one covers the
+      hidden cost of free requests.
+    urls:
+      - /news/privacy-settings-to-lock-before-day-one/
+      - /news/when-to-say-no-scripts-for-awkward-requests/
+      - /news/your-first-chargeback-scare-what-to-know/
+      - /news/managing-big-tippers-without-losing-the-room/
+      - /news/handling-leaks-of-your-teasers/
+      - /news/the-hidden-cost-of-free-requests/
+  - key: platform
+    kicker: "Path 5 · Platform knowledge"
+    title: "How Stripchat works underneath"
+    lede: >-
+      The platform has its own score, points, contests, token value and payout page. These six
+      articles explain how the pieces fit together. You can tell what you can change and what you
+      cannot.
+    urls:
+      - /news/the-7-profile-fields-that-move-stripscore-most/
+      - /news/stripscore-vs-strippoints-vs-contests-what-s-the-difference/
+      - /news/what-revenue-per-hour-really-means-for-your-rank/
+      - /news/followers-friends-and-fans-the-difference/
+      - /news/how-contests-actually-work-and-how-to-enter/
+      - /news/token-to-cash-pricing-with-real-money/
+---
+{%- assign live_articles = site.posts | where_exp: 'p', "p.category != 'Roundup'" -%}
+{%- assign listed = 0 -%}
+{%- for path in page.paths -%}
+  {%- for u in path.urls -%}
+    {%- assign p = site.posts | where: 'url', u | first -%}
+    {%- if p -%}
+      {%- assign listed = listed | plus: 1 -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/topics.css' | relative_url }}?v={{ site.asset_version }}"
+>
+<main id="main" class="page topic-hub">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
+            <li aria-current="page">Start here</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Journal · Start here</p>
+        <h1 class="opener__title">Start here: five paths through the journal</h1>
+        <p class="opener__lede">
+          The journal is one article a day. These are five short reading paths for the questions
+          that come up most: starting out, a quiet first month, growth, safety and how the platform
+          works.
+        </p>
+        <p class="opener__meta">
+          <span>{{ page.paths.size }} paths</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ listed }} articles in all</span>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/news/categories/' | relative_url }}">Browse by thread</a>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/news/series/' | relative_url }}">Journal series</a>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap page__body">
+    <p class="topic-intro">
+      The journal publishes one article a day, and every article stays online. That is
+      {{ live_articles.size }} articles so far, which is too many to read in order. This page picks
+      five starting points. Each path is a short list of articles in the order to read them, and
+      every article in it is live now. Follow one path, then come back for another.
+    </p>
+
+    {%- for path in page.paths %}
+      <section class="section" aria-labelledby="path-{{ path.key }}">
+        <header class="chapter__head">
+          <div class="chapter__heading">
+            <p class="chapter__kicker">{{ path.kicker }}</p>
+            <h2 class="chapter__title" id="path-{{ path.key }}">{{ path.title }}</h2>
+            <p class="chapter__lede">{{ path.lede }}</p>
+          </div>
+        </header>
+
+        <ol class="ix">
+          {%- for u in path.urls -%}
+            {%- assign p = site.posts | where: 'url', u | first -%}
+            {%- if p %}
+              <li class="ix__row">
+                <a class="ix__link" href="{{ p.url | relative_url }}">
+                  <span class="ix__num" aria-hidden="true">
+                    {{- forloop.index | prepend: '0' | slice: -2, 2 -}}
+                  </span>
+                  <span class="ix__body">
+                    <span class="ix__title">{{ p.title }}</span>
+                    <span class="ix__desc">{{ p.description }}</span>
+                    <span class="ix__meta">
+                      <span>{{ p.reading_time }} min read</span>
+                      <span aria-hidden="true">·</span>
+                      <time datetime="{{ p.date | date_to_xmlschema }}">
+                        {{- p.date | date: '%-d %b %Y' -}}
+                      </time>
+                    </span>
+                  </span>
+                  <span class="ix__go" aria-hidden="true">
+                    <svg class="icon" focusable="false">
+                      <use href="#i-arrow"></use>
+                    </svg>
+                  </span>
+                </a>
+              </li>
+            {%- endif -%}
+          {%- endfor %}
+        </ol>
+      </section>
+    {%- endfor %}
+
+    <section class="section" aria-labelledby="start-more-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Other ways in</p>
+          <h2 class="chapter__title" id="start-more-title">If a path is not quite it</h2>
+        </div>
+      </header>
+
+      <ul class="related__list">
+        <li>
+          <a href="{{ '/news/' | relative_url }}">
+            <span class="related__name">The journal, latest first</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/news/categories/' | relative_url }}">
+            <span class="related__name">Journal threads: every running theme</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/news/series/' | relative_url }}">
+            <span class="related__name">Journal series: three subjects read in order</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/topics/' | relative_url }}">
+            <span class="related__name">Topics: the guides and posts grouped by problem</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/guides/' | relative_url }}">
+            <span class="related__name">Every guide, in reading order</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/news/archive/' | relative_url }}">
+            <span class="related__name">The archive, by date</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <p class="topic-back">
+      <a href="{{ '/news/' | relative_url }}">The journal, latest first</a>
+    </p>
+  </div>
+
+  {%- capture start_items -%}
+    {%- assign pos = 0 -%}
+    {%- for path in page.paths -%}
+      {%- for u in path.urls -%}
+        {%- assign p = site.posts | where: 'url', u | first -%}
+        {%- if p -%}
+          {%- assign pos = pos | plus: 1 -%}
+          {%- if pos > 1 -%},{%- endif -%}
+          {"@type": "ListItem", "position": {{ pos }}, "name": {{ p.title | jsonify }}, "url": {{ p.url | absolute_url | jsonify }}}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": {{ page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "numberOfItems": {{ pos | jsonify }},
+      "itemListElement": [{{ start_items }}]
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": "Journal", "item": {{ '/news/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 3, "name": "Start here", "item": {{ page.url | absolute_url | jsonify }}}
+      ]
+    }
+  </script>
+</main>

@@ -137,6 +137,15 @@ Stripchat's own help centre is always the final word.
   <dd>One-to-one paid time at your per-minute rate. Your private-show rating is a factor
   in your score, so a rushed cheap private can cost more than it earns.</dd>
 
+  <dt id="private-show-rating">Private show rating</dt>
+  <dd>A rating viewers give to your Private shows. Stripchat says it becomes visible
+  once at least 10 people have rated you. A viewer must spend at least 2 minutes in a
+  Private show to rate it. A rating between 4 and 5 can place you in the Best for
+  Privates category, using votes from the past 6 months. It is also a StripScore
+  factor. The
+  <a href="{{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}">pricing guide</a>
+  covers how to earn one honestly.</dd>
+
   <dt id="exclusive-private">Exclusive Private</dt>
   <dd>One-to-one paid time at 8 to 150 tokens per minute. It can include extra activities
   you define and a Cam2Cam option, and no one can spy on it. The
@@ -173,6 +182,14 @@ Stripchat's own help centre is always the final word.
   higher earnings. The
   <a href="{{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}">extensions guide</a>
   covers the settings.</dd>
+
+  <dt id="full-toy-control">Full Toy Control</dt>
+  <dd>An option in the Lovense toy settings that lets one viewer move a slider to change
+  the intensity of your toy. Stripchat says viewers see it in the Lovense Toy tab, in
+  public and Private shows, beside the low, medium and high levels. A queue can form
+  when 2 viewers pay at the same time. The
+  <a href="{{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}">interactive toys guide</a>
+  covers the limits.</dd>
 
   <dt id="tip-menu-preset">Tip Menu preset</dt>
   <dd>A saved Tip Menu kept in your Tip Menu panel. Stripchat lets you save up to 5 presets
@@ -242,6 +259,15 @@ Stripchat's own help centre is always the final word.
   <a href="{{ '/guides/intermediate/non-nude-and-flirting-mode/' | relative_url }}">non-nude guide</a>
   lists the public show rules.</dd>
 
+  <dt id="vtuber">VTuber</dt>
+  <dd>A special category for streams that use an animated 2D or 3D avatar instead of a
+  face. Stripchat requires facial and motion tracking, a distinct personality, voice or
+  story, a themed background and a short stream-specific video. The video shows you
+  without the character and then switches it on. Still images and static overlays are
+  rejected, and streaming without the character in this category is prohibited. The
+  <a href="{{ '/guides/intermediate/seasonal-and-special-categories/' | relative_url }}">special categories guide</a>
+  covers the application.</dd>
+
   <dt id="new-model-window">New Model window</dt>
   <dd>Stripchat's promotion for new models: up to 30 days and 80 streaming hours, ending
   when either limit is reached. It gives a “NEW” badge and placement in the New Models
@@ -281,6 +307,42 @@ Stripchat's own help centre is always the final word.
   <dd>A viewer who returns on a rhythm. Worth far more than a hundred passing viewers,
   which is why retention work compounds. The
   <a href="{{ '/guides/starter/retention-community/' | relative_url }}">retention guide</a> turns that into a routine.</dd>
+</dl>
+
+## Chat and moderation
+
+<dl class="glossary">
+  <dt id="hide-grey-users-messages">Hide Grey users' messages</dt>
+  <dd>A chat setting that hides messages from Grey users from your view. Other viewers
+  still see the messages. You can undo it in the chat settings at any time. Stripchat
+  warns that enabling it may reduce chat activity and interaction in your room. The
+  <a href="{{ '/guides/intermediate/disabled-and-chronically-ill-models/' | relative_url }}">disabled and chronically ill models guide</a>
+  covers quiet-room settings.</dd>
+
+  <dt id="message-translation">Message Translation</dt>
+  <dd>A setting in Settings and Privacy that turns the messages you receive in public
+  and private chats into your chosen language. A small symbol appears beside each
+  message; click it to see the translation. Stripchat says users cannot translate
+  messages from you, so keep your replies short and clear. The
+  <a href="{{ '/guides/intermediate/disabled-and-chronically-ill-models/' | relative_url }}">disabled and chronically ill models guide</a>
+  and the
+  <a href="{{ '/guides/intermediate/persona-brand-positioning/' | relative_url }}">persona guide</a>
+  cover it.</dd>
+
+  <dt id="who-can-chat">Who can chat</dt>
+  <dd>A panel in My Show Controls where you choose who can type in your room: users who
+  have bought tokens or subscriptions, or registered users with verified email addresses.
+  Stripchat recommends the verified-email option. If Hide Grey users' messages is on, it
+  turns off when you limit chat to users who have bought tokens. The
+  <a href="{{ '/guides/intermediate/chat-moderation/' | relative_url }}">chat moderation guide</a>
+  covers the settings.</dd>
+
+  <dt id="silencing-guests">Silencing Guests</dt>
+  <dd>A gentler option than a ban for unpleasant guests, set under Who can chat. Stripchat
+  warns that it may reduce traffic in your room, and suggests banning or muting a
+  specific rude user instead. The
+  <a href="{{ '/guides/intermediate/chat-moderation/' | relative_url }}">chat moderation guide</a>
+  covers the controls.</dd>
 </dl>
 
 ## Safety and legal

@@ -10,127 +10,115 @@ status: "published"
 
 # Building an owned audience
 
-An owned audience is one you can reach without depending on 1 platform's discovery. It is a sensible
-long-term aim, and it is also an area where good plans meet platform rules.
+An owned audience is a group of people that you can reach without depending on 1 platform's search results. It is a sensible long-term aim, and it is also an area where a good plan can meet a platform rule.
 
-This article separates 2 things: what you can build, and what you must not do to build it.
+This article keeps 2 things apart, which are what you can build and what you must not do to build it.
 
-## Why ownership matters
+## Why an owned audience helps
 
 - If an account is restricted or a platform changes, you still have a way to reach viewers.
-- You can tell people about a schedule change or a new release.
-- Your income does not rest on one feed.
-- A reachable audience is an asset in any negotiation.
+- You can tell people about a schedule change or a new release without waiting.
+- Your income does not rest on 1 feed or on 1 ranking.
+- A reachable audience helps in any negotiation about your work.
 
 ## Start with the rules
 
-Stripchat's help centre says promoting other companies and brands on Stripchat is strictly prohibited.
-The help centre also says payment in any form other than tokens for platform activity is prohibited.
+Stripchat's Help Centre says that promoting other companies and brands on Stripchat is strictly prohibited. The same help area says that payment in any form other than tokens for platform activity is prohibited.
 
-Read the Community Guidelines before you build anything. In plain terms:
+Read the Community Guidelines before you build anything, and follow the current version instead of an old guide. In plain terms, these 4 rules apply to your room and to your messages.
 
-- Do not ask for payment outside tokens for platform activity.
-- Do not spam links or adverts in chat.
-- Do not promote other companies or brands in ways the platform prohibits.
-- Follow the current rules, not an old guide.
+- Do not ask for payment outside tokens for any platform activity.
+- Do not spam links or advertisements in the chat room.
+- Do not promote other companies or brands in ways that the platform prohibits.
+- Do not move paid platform activity to another service or another person.
 
-Building an audience is allowed. Moving paid platform activity off the platform is not. Keep those 2
-facts apart.
+Building an audience is allowed, and moving paid platform activity off the platform is not. Keep those 2 facts apart in every plan.
 
 ## What you can own
 
-- A mailing list, if you collect it lawfully and with consent.
-- Social accounts under your stage name.
-- A website or landing page for information.
-- A community space you moderate.
-- A content archive you control.
+- A mailing list, if you collect the addresses lawfully and with consent.
+- Social accounts that use your stage name.
+- A website or a simple landing page with information.
+- A community space that you moderate.
+- A content archive that you control and can export.
 
-Ownership means you can export the list, post without waiting for an algorithm, and move without losing
-everyone.
+Ownership means that you can export the list, post without waiting for an algorithm, and move without losing everybody.
 
-## Ask first
+## Ask first, and record the answer
 
-An owned audience starts with consent, not reach.
+An owned audience starts with consent and not with reach.
 
-- Ask before you add anyone to a list.
-- Say what they will get and how often.
-- Make leaving the list easy.
-- Never buy a list.
-- Never scrape or export viewer data in breach of platform rules.
+- Ask before you add any person to a list.
+- Say what they will get and how often they will get it.
+- Make leaving the list easy, with 1 clear step.
+- Never buy a list, because a bought list is not consent.
+- Never scrape or export viewer data in breach of the platform rules.
 
 A small list of people who chose to hear from you is worth more than a large list of people who did not.
 
 ## Use the platform tools first
 
-Before you build elsewhere, use what Stripchat gives you.
+Before you build anything elsewhere, use the tools that Stripchat gives you.
 
-- Fan Club, for recurring support.
-- Feed, for updates.
-- Mass messages, for news. Stripchat says you can send these only to Fan Club subscribers and Friends,
-  with 1 message a day.
-- Personal Offers, for a first private show discount aimed at returning viewers.
+- Fan Club, for recurring support from regular viewers.
+- Feed, for updates that appear to viewers who added you.
+- Mass messages, for news, sent to Fan Club subscribers and Friends only.
+- Your profile panels, for a schedule and a short description of your shows.
 
-These tools keep the relationship on the platform, where the rules are clearest.
+Stripchat says that you can send 1 mass message each day, and that you cannot send 2 paid mass messages in a row. Stripchat also says that followers cannot be transferred from 1 model account to another, so a following on the platform stays with the account.
 
 ## Then cross over, carefully
 
-If you build outside the platform, do it where the rules allow.
+If you build outside the platform, do it where the rules allow and where the audience expects you.
 
-- Share a link only where the platform permits it.
-- Invite people to follow you, not to pay you elsewhere.
-- Keep the content suitable for the place you send them.
-- Never suggest that paying off-platform gives access to platform content.
+- Share a link only in the places where the platform permits a link.
+- Invite people to follow you, and never invite them to pay you elsewhere.
+- Keep the content suitable for the place that you send people.
+- Never suggest that payment off the platform gives access to platform content.
 
-Check the current guidance before you post a link. When in doubt, ask support.
+Check the current guidance before you post any link, and ask support when you are unsure. A short question to support costs less than a blocked account.
 
 ## Measure what you own
 
-- List size and growth.
-- Open or engagement rate, not the subscriber count alone.
-- Retention: how many people stay after a month.
-- Direct visits to your own pages.
+- The size of the list and its growth each month.
+- An open or engagement rate, and not the subscriber count alone.
+- Retention, which is how many people stay after 1 month.
+- Direct visits to your own pages, from outside the platform.
 
-Follower counts flatter you. Retention tells the truth.
-
-## It takes time
-
-Owned audience work is slow. It grows through steady, useful messages and a clear reason to follow.
-
-It is not a shortcut, and it does not replace the platform. Think of it as insurance.
+A follower count flatters you, and retention tells the truth about the audience. Track both numbers in the same simple table each month.
 
 ## Keep a simple record
 
-Write down when and how each person agreed to hear from you. A date, the source and the words you used
-are enough. If someone asks you to delete their details, do it and note the date.
+Note when and how each person agreed to hear from you. A date, the source, and the words that you used are enough for your records. If someone asks you to delete their details, delete them and note the date of the request.
 
 ## When a request breaks the rules
 
-A viewer may ask for your other contact details or offer to pay you directly. Decline once, keep the
-message, and block the account if the request repeats. That protects your account and your income.
+A viewer may ask for your other contact details or offer to pay you directly. Decline once, keep the message, and block the account if the request repeats. That protects your account, your income, and your boundaries at the same time.
 
 ## Common mistakes
 
-- Asking for payment outside tokens. That breaks a platform rule.
-- Spamming links in chat, which harms the room and the rules.
-- Buying a list, which is not an audience.
-- Building only on 1 social platform. That is renting, not owning.
-- No consent record, so you cannot show permission.
+- Asking for payment outside tokens, which breaks a platform rule.
+- Spamming links in chat, which harms the room and breaks the rules.
+- Buying a list, which is not an audience and not consent.
+- Building only on 1 social platform, which is still renting the audience.
+- No record of consent, so you cannot show permission if asked.
 
 ## Checklist
 
-- [ ] Current rules on promotion and payment read.
-- [ ] Platform tools used first.
-- [ ] Consent-based list started.
-- [ ] Clear reason to follow defined.
-- [ ] Leaving the list easy.
-- [ ] Links shared only where permitted.
-- [ ] Retention measured, not just reach.
-- [ ] Support asked when unsure.
+- [ ] The current rules on promotion and on payment are read in full.
+- [ ] The platform tools for Fan Club, Feed, and messages are used first.
+- [ ] A consent-based list is started with a clear sign-up step.
+- [ ] The reason to follow you is written in 1 short sentence.
+- [ ] Leaving the list takes 1 clear step for the reader.
+- [ ] Links are shared only in the places that the platform permits.
+- [ ] Retention is measured each month and not only reach.
+- [ ] Support is asked when a link or a request is unclear.
 
 ## Sources
 
-- Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 17 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
-- Stripchat Help Centre — [Can I transfer followers from one account to another](https://support.stripchat.com/hc/en-us/articles/4410734158225-Can-I-transfer-followers-from-one-account-to-another) (checked 17 December 2026).
+- Stripchat Help Centre: [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) states the rules on promoting other brands (checked 17 December 2026).
+- Stripchat Help Centre: [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) states that models must not accept payment other than tokens (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) is the rule document to check before you describe any restriction (checked 17 December 2026).
+- Stripchat Help Centre: [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) explains bulk messages to fans (checked 17 December 2026).
+- Stripchat Help Centre: [Can I transfer followers from one account to another?](https://support.stripchat.com/hc/en-us/articles/4410734158225-Can-I-transfer-followers-from-one-account-to-another) states that followers stay with the account (checked 17 December 2026).
+

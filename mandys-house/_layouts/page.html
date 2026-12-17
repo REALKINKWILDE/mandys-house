@@ -32,7 +32,7 @@ layout: default
     href="{{ '/assets/css/resources.css' | relative_url }}?v={{ site.asset_version }}"
   >
 {%- endif -%}
-<main id="main" class="page">
+<main id="main" class="page" tabindex="-1">
   {%- if page.eyebrow or page.title %}
     <header class="opener{% unless page.portrait %} opener--solo{% endunless %}">
       <div class="wrap opener__inner">

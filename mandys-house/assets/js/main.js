@@ -902,13 +902,29 @@
     run(false);
   }
 
-  /* ── 8. Copy-to-clipboard buttons ──────────────────────── */
+  /* ── 8. Copy-to-clipboard buttons ────────────────────────
+     The button's own label flips to "Copied" for 1.6s, which is a changing
+     accessible name on the focused control and inconsistently announced. A
+     single sr-only status node carries the confirmation instead. */
+  var copyStatus = null;
+  var announceCopy = function (message) {
+    if (!copyStatus) {
+      copyStatus = doc.createElement("span");
+      copyStatus.className = "sr-only";
+      copyStatus.setAttribute("role", "status");
+      copyStatus.setAttribute("aria-live", "polite");
+      doc.body.appendChild(copyStatus);
+    }
+    copyStatus.textContent = "";
+    copyStatus.textContent = message;
+  };
   doc.querySelectorAll("[data-copy]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var value = btn.dataset.copy;
       var done = function () {
         var old = btn.textContent;
         btn.textContent = "Copied";
+        announceCopy("Copied to clipboard");
         setTimeout(function () {
           btn.textContent = old;
         }, 1600);
@@ -956,6 +972,17 @@
     var drag = null;
     var pinch = null;
     var suppressClick = false;
+
+    /* The viewer may resolve to the mobile or AVIF frame, whose pixel size
+       differs from the desktop JPEG attributes copied from the thumbnail.
+       Sync the attributes to the frame that actually loaded so the box keeps
+       the real aspect ratio. */
+    lbImg.addEventListener("load", function () {
+      if (lbImg.naturalWidth && lbImg.naturalHeight) {
+        lbImg.setAttribute("width", lbImg.naturalWidth);
+        lbImg.setAttribute("height", lbImg.naturalHeight);
+      }
+    });
 
     function clamp(value, min, max) {
       return Math.max(min, Math.min(max, value));

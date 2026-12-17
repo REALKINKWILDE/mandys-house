@@ -4,103 +4,104 @@ date: "2027-08-23"
 updated: "2027-08-23"
 category: "StripScore & Discovery"
 title: "The gallery as a discovery tool"
-description: "Your gallery does two jobs: it is one of Stripchat's published StripScore factors, and it is what a visitor looks at while you are offline. Here is how to do both."
+description: "Your gallery does 2 jobs: it is a published StripScore factor, and it is what a visitor looks at while you are offline. How to do both jobs well."
 status: "published"
 ---
 
 # The gallery as a discovery tool
 
-Your gallery does two jobs at once. Stripchat lists public photo albums and videos among the
-StripScore factors. The gallery is also what a visitor looks at when you are offline or busy in a
-private show.
+Your gallery does 2 jobs at once. Stripchat lists public photo albums and videos
+among the StripScore factors. The gallery is also what a visitor looks at when you are
+offline or busy in a private show.
 
-Most accounts do one job and ignore the other.
+Most accounts do 1 job and ignore the other.
 
 ## The ranking job
 
-Two lines from Stripchat's pages set the requirement:
+2 lines from Stripchat's pages set the requirement:
 
 - Public photo albums and videos are listed among the StripScore factors.
-- The gallery article adds a threshold: you need at least 1 public album with 5 photos to gain a good
-  StripScore.
+- The gallery article adds a threshold: you need at least 1 public album with 5 photos to gain a good StripScore.
 
-Five photos is a floor, not a target. Below 5, a documented factor is empty. Above 5, you are doing
-a different job, which is helping a visitor decide to come back.
+5 photos is a floor rather than a target, because below 5 photos a documented factor
+is empty. Above 5 photos, you are doing a different job, which is helping a visitor
+decide to return. The floor is small, and the factor is free.
 
 ## The discovery job
 
-Stripchat's gallery article describes the second role plainly. A photo gallery gives visitors
-something to look at while you are offline or busy in a private show. Stripchat says fresh
-material can help you promote yourself while you are offline.
+Stripchat's gallery article describes the second role plainly. A photo gallery gives
+visitors something to look at while you are offline or busy in a private show.
+Stripchat says fresh material can help you promote yourself while you are offline.
 
-A gallery of old, unrelated images does not do that. It looks like an archive rather than a current
-room.
+A gallery of old, unrelated images does not do that job. A gallery of old images looks
+like an archive rather than a current room.
 
-## Four audiences
+## 4 audiences
 
-Stripchat lets you set who can see each album. That choice is the main design decision:
+Stripchat lets you set who can see each album, and that choice is the main design
+decision:
 
 | Audience | What it is for |
-| --- | --- |
+|---|---|
 | Free for all | Shows that you exist, and feeds the ranking factor |
 | Registered users | A small reward for creating an account |
-| Friends list | Appreciation for regulars, at no token cost |
+| Friends list | Appreciation for regulars at no token cost |
 | Paid | The product |
 
-A structure that works: the free album shows enough to be interesting and not enough to be
-complete. The registered album adds a little. The paid album holds the best material.
+A structure that works: the free album shows enough to be interesting and not enough
+to be complete. The registered album adds a little more, and the paid album holds the best material.
 
 Stripchat lets you price a photo album or a video gallery between 1 and 9,999 tokens.
 
 ## What belongs in a public album
 
-- One face-forward image, so people recognise you.
-- One full frame that shows the setting.
-- One detail, such as hands, a prop or a texture.
-- One image in a different setting, so the album is not 5 crops of one photo.
-- One recent image, so the album does not look abandoned.
+- 1 face-forward image, so people recognise you.
+- 1 full frame that shows the setting.
+- 1 detail, such as hands, a prop or a texture.
+- 1 image in a different setting, so the album is not 5 crops of 1 photo.
+- 1 recent image, so the album does not look abandoned, because regulars notice old photos.
 
-Five images, five jobs. That is the whole curation.
+5 images, and 5 jobs. That curation is the whole work.
 
 ## What damages a gallery
 
-- Duplication between the free and paid albums. It reads as a bait-and-switch.
-- No descriptions. Stripchat gives each album a description field, and a browsing visitor reads it.
-- Stale content. A gallery frozen for 2 years describes a different person.
-- Too many images. Thirty average photos may convert worse than 8 good ones.
-- Technical problems. Check the limits before you build a set: JPG or PNG, under 10 MB, and between
-  100 x 100 and 3840 x 3840 pixels.
+- Duplication between the free and paid albums, because duplication reads as a bait-and-switch.
+- No descriptions, because Stripchat gives each album a description field and a browsing visitor reads the field.
+- Stale content, because a gallery frozen for 2 years describes a different person.
+- Too many images, because 30 average photos may sell worse than 8 good photos.
+- Technical problems, so check the limits first: JPG or PNG, under 10 MB, and between 100 x 100 and 3840 x 3840 pixels.
 
 ## Upload timing
 
-Stripchat pre-moderates uploaded content. Photo albums, panel photos, background media, videos and
-cover images stay hidden until they pass review. Stripchat says Feed content has priority and is
-reviewed sooner than the rest.
+Stripchat pre-moderates uploaded content. Photo albums, panel photos, background
+media, videos and cover images stay hidden until the content passes review. Stripchat
+says Feed content has priority and is reviewed sooner than the rest.
 
-Upload a day or two before you plan to publish. A set uploaded at 19:55 will not appear at 20:00.
+Upload 1 or 2 days before you plan to publish. A set uploaded at 19:55 will not appear
+at 20:00.
 
 ## Quarterly maintenance
 
 Once every 3 months:
 
 - Retire the oldest sets, or reprice them.
-- Add one new image to the public album.
+- Add 1 new image to the public album.
 - Check that the paid album still represents your current look.
-- Rewrite one description, starting with the most-read album.
+- Rewrite 1 description, starting with the album that visitors read most.
 
-Small, regular changes keep the gallery current without a new photo shoot.
+Small, regular changes keep the gallery current without a new photo shoot. Write the
+review date in your calendar, because a gallery that nobody reviews gets older
+quietly.
 
 ## What the gallery cannot do
 
-- It cannot replace a stream. It entertains people between visits. It does not create a habit.
-- It cannot outweigh revenue. Stripchat describes revenue as roughly 50 to 80% of StripScore, and the
-  gallery is one of the remaining factors.
-- It cannot fix a weak profile. If the first panel does not interest a visitor, the album may never
-  be opened.
+- The gallery cannot replace a stream, because the gallery entertains people between visits and does not create a habit.
+- The gallery cannot outweigh revenue, because Stripchat describes revenue as roughly 50 to 80% of StripScore and the gallery is 1 of the remaining factors.
+- The gallery cannot fix a weak profile, because the album may never be opened when the first panel does not interest a visitor.
 
 ## Common mistakes
 
-- Treating 5 photos as the finish line and never adding another.
+- Treating 5 photos as the finish line and never adding another photo.
 - Repeating the same photo in the free and paid albums.
 - Skipping the description field.
 - Uploading 20 minutes before a stream.
@@ -109,13 +110,13 @@ Small, regular changes keep the gallery current without a new photo shoot.
 ## Checklist
 
 - [ ] Public album with 5 or more images.
-- [ ] Five different jobs covered.
+- [ ] 5 different jobs covered by the images.
 - [ ] Audience for each album chosen on purpose.
 - [ ] No duplication between free and paid albums.
-- [ ] Descriptions written.
-- [ ] Technical limits checked.
+- [ ] Descriptions written for every album.
+- [ ] Technical limits checked before upload.
 - [ ] Upload made early enough for pre-moderation.
-- [ ] Quarterly review in the calendar.
+- [ ] Quarterly review booked in your calendar.
 
 ## Sources
 

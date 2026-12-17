@@ -1,0 +1,27 @@
+# Journal series that have a page under /news/series/.
+#
+# Keys are the hub slug, so the hub URL is /news/series/<key>/. Only series
+# with a real hub belong here: a post whose `series` value does not match an
+# entry (for example "StripScore Deep Dive", which has no hub yet) gets no
+# series block rather than a link to a page that does not exist.
+#
+# A post is matched by its `series` front matter prefix ("SEO & Marketing —
+# Part 9" contains `name`), or by the hub key itself. Until the article
+# generator carries `series:` into the generated posts, `slug_match` matches
+# the post slug instead - the same part suffixes the series hubs already list
+# in their own `part_urls`. Remove `slug_match` once every post has `series:`.
+seo-and-marketing:
+  name: "SEO & Marketing"
+  hub: "/news/series/seo-and-marketing/"
+  parts: 12
+  slug_match: "seo-marketing-part-"
+pricing-psychology:
+  name: "Pricing Psychology"
+  hub: "/news/series/pricing-psychology/"
+  parts: 5
+  slug_match: "pricing-psychology-part-"
+content-engine:
+  name: "Content Engine"
+  hub: "/news/series/content-engine/"
+  parts: 4
+  slug_match: "content-engine-part-"

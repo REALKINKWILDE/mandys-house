@@ -5,145 +5,68 @@ updated: 2027-07-28
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 330
-description: "A system is tested when you are away, not when you are there. Write the critical steps, name a deputy and keep a small bank of ready content."
+description: "A system is tested when you are away and not when you are there. Write the critical steps, name a deputy, and keep a few approved items ready to publish."
 reading_time: 4
 layout: post
 ---
-The test of a system is not how it works while you are there. It is how it works when you are not.
-Illness, a holiday, a family emergency or a simple week off should not close the channel.
+A system is tested when you are away and not when you are there. Illness, a holiday, a family emergency, or a simple week off need not close the channel. A channel that needs you every day is not protected yet.
 
-If an absence closes everything, the business is not a business yet. It is a job with no cover.
+## What an absence exposes
 
-## What absence exposes
-
-- Processes that nobody wrote down.
-- Access that only you hold.
-- Content that waits for you to publish it.
-- No deputy to moderate or reply.
-- No plan for telling viewers.
-
-Each of these is fixable before you need it.
+An absence shows you the processes that nobody wrote in a document and the access that only you hold. The absence also shows the content that waits for you to publish and the messages that wait for a reply. Each of these is fixable before you need it, and each one takes less time than an emergency.
 
 ## Start with the calendar
 
-An absence is easier when you plan it.
-
-- Block the dates before the week fills up.
-- Tell your helpers early.
-- Move deadlines instead of squeezing them.
-- Do not plan a launch for the week you return.
-
-An unplanned absence works the same way, only faster.
+An absence is easier when you plan it in advance, and the same steps help when an absence arrives suddenly. Block the dates before the week fills up and tell your helpers early. Move the deadlines instead of squeezing the same work into fewer days, and do not plan a launch for the week that you return.
 
 ## Write the critical path
 
-Write the minimum needed for the channel to keep running.
+Write 1 page for each area that the channel needs to keep running. The first page explains how to go live, with the equipment, the settings, and the order of steps. The second page explains how to end a stream, including the recording, the log, and the shutdown. The third page explains how to moderate, with the room rules, the order of responses, and the person to call. The fourth page explains how to publish, with the place where files sit and the person who approves them. The fifth page explains how to handle money, with the payout dates, the records, and the access.
 
-- How to go live: equipment, settings and the order of steps.
-- How to end a stream: saving, logging and shutting down.
-- How to moderate: rules, escalation and who to call.
-- How to publish: where the files sit and who approves them.
-- How to handle money: payout dates, records and access.
-
-One page each. Test each page on someone else.
+Test each page on another person, and fix the page where that person hesitates.
 
 ## Name a deputy
 
-A deputy can do the critical tasks when you cannot.
+A deputy can do the critical tasks when you cannot, so name the person in writing and tell the team. Give the person the written pages and walk through each one once. Give the person only the access that the role needs, and run a trial in a quiet week. A deputy who has never done the task is only a hope.
 
-- Name the person clearly.
-- Give them the written steps.
-- Give them only the access the role needs.
-- Run a trial in a quiet week.
+## Keep a few items ready to publish
 
-A deputy who has never done the task is a hope, not a deputy.
+A few approved items are the simplest protection for an absence. Keep them ready to publish at short notice, and schedule posts in advance where the tools allow it. Do not publish the whole collection during a good week, and add new items before any planned break.
 
-## Queue content
+Stripchat explains the Offline Status panel in its Help Centre, and you can find the panel on the broadcasting page under My Details. The text that you write there appears on your broadcast window each time you go offline. Before the break, add a short notice with the dates and the return date. After the break, post a simple return message and not a long apology for resting. Mention the next stream date, so that viewers know when to come back.
 
-A small backlog is the simplest protection.
+## Protect access and money
 
-- Keep a bank of approved assets ready to publish.
-- Schedule posts in advance where the tools allow it.
-- Do not empty the bank on a good week.
-- Refill the bank before a planned break.
+Absence planning must not create a security problem in the account. Use named accounts for deputies, keep two-factor authentication under your own control, and never share passwords. Remove the temporary access on the day that you return. Keep your savings funded before the break begins, and know which payouts will arrive while you are away.
 
-## Decide what must keep running
+## Test the plan and decide what to stop
 
-Not every task has to continue while you are away. Choose 3 tasks that must carry on, and let the rest
-wait a week. Your deputy needs a short list far more than a long one.
+Run a short absence on purpose, so that the plan is tested before you need it. Take 2 days off, let a deputy cover moderation, and publish from the collection that you prepared. Note every step that failed or needed your help, because a failure found in a test costs little.
 
-## A short notice template
-
-Example: "I am away from 3 to 10 May. The next stream is on 11 May at 19:00. Messages will be answered
-when I return."
-
-## Tell viewers
-
-Stripchat's help centre explains the Offline Status panel. You can find it on the broadcasting page under
-My Details. Whatever you write there appears on your broadcast window each time you go offline.
-
-- Before: a short notice that you will be away, and the date you return.
-- During: use the Offline Status panel instead of improvising.
-- After: a simple return message, not an apology for resting.
-
-Mention your next stream date in the panel, so viewers know when to come back.
-
-## Protect access
-
-Absence planning must not open a security hole.
-
-- Use named accounts for deputies.
-- Keep two-factor authentication under your control.
-- Do not share passwords.
-- Remove temporary access when you return.
-
-## Money while you are away
-
-- Keep the buffer funded.
-- Know which payouts will arrive while you are away.
-- Make sure records are still captured, even if nobody reads them yet.
-- Do not plan large costs for the week you are unavailable.
-
-Read the list of critical steps again after every absence, and after any change to your setup.
-
-## Test it first
-
-Run a short absence on purpose.
-
-- Take 2 days off.
-- Let a deputy cover moderation.
-- Publish from the queue.
-- Note what breaks.
-
-Failures found on a test are cheap. The same failures in an emergency are not.
-
-## When cancelling is the right move
-
-If you are ill, cancel. A gap in the schedule costs less than a stream you cannot do safely. Post a short
-notice and rest.
+If you are ill, cancel the stream. A gap in the schedule costs less than a stream that you cannot do safely, so post a short notice and rest.
 
 ## Common mistakes
 
-- No written steps, so the process lives in your head.
-- No deputy, so one illness stops everything.
-- No content bank, so the room goes silent.
-- Sharing passwords to create cover, which risks the account.
-- Never testing the plan, so it stays a theory.
+- No written steps, so the process lives only in your head.
+- No deputy, so 1 illness stops every part of the work.
+- No ready content, so the room stays silent for a week.
+- Sharing passwords to create cover, which puts the account at risk.
+- Never testing the plan, so it stays a theory on paper.
 
 ## Checklist
 
-- [ ] Absence dates blocked in the calendar.
-- [ ] Critical steps written down.
-- [ ] Deputy named and briefed.
-- [ ] Trial run completed.
-- [ ] Content bank stocked.
-- [ ] Communication plan written.
-- [ ] Access limited and removable.
-- [ ] Buffer funded for the period.
+- [ ] Absence dates are blocked in the calendar well before the week.
+- [ ] The critical steps are written on 1 page for each of the 5 areas.
+- [ ] A deputy is named, briefed, and given a trial run.
+- [ ] A small collection of approved content is ready to publish.
+- [ ] The Offline Status panel text is written with the return date.
+- [ ] Access is limited, and it is removed on the day you return.
+- [ ] Savings are funded for the weeks that you are away.
+- [ ] The plan is tested on a short absence and the gaps are fixed.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat status: what is offline mode](https://support.stripchat.com/hc/en-us/articles/4410734410513-Stripchat-status-what-is-offline-mode) (checked 17 December 2026).
-- Stripchat Help Centre — [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
-- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat status: what is offline mode](https://support.stripchat.com/hc/en-us/articles/4410734410513-Stripchat-status-what-is-offline-mode) explains the offline status message (checked 17 December 2026).
+- Stripchat Help Centre: [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) explains where your schedule appears to viewers (checked 17 December 2026).
+- Stripchat Help Centre: [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) explains the panels on your profile (checked 17 December 2026).
+- Stripchat Help Centre: [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) gives the current steps for account security (checked 17 December 2026).

@@ -6,47 +6,47 @@ category: "Safety & Legal"
 category_slug: safety-and-legal
 day: 206
 description: "First, the rule: Stripchat's Community Guidelines prohibit arranging in-person meetings through the platform. Here is how to collaborate safely offline."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-The rule comes first. Stripchat's Community Guidelines prohibit arranging in-person meetings through the platform. The rule covers a meeting for content and a meeting for anything else. Industry events are different: you can announce that you will attend. A private meeting with one user is not something the platform can be used for.
+The rule comes first. Stripchat's Community Guidelines prohibit arranging in-person meetings through the platform. The rule covers a meeting for content and a meeting for anything else. Industry events are different, because you can announce that you will attend. A private meeting with one user is not something the platform can be used for.
 
-Models still collaborate in person, after connecting somewhere else. This is the protocol for that situation. It assumes nothing about the other person except that you have not met them yet.
+Models still collaborate in person after connecting somewhere else. This is the protocol for that situation. The protocol assumes nothing about the other person except that you have not met yet.
 
 ## Before you agree
 
-- Check identity independently. A profile and a video call are not enough. Look for something that survives a search.
-- Confirm the other person is registered and verified on the account where the content will appear. This is a platform rule, and it also shows that a real person passed a check.
+- Check identity independently, because a profile and a video call are not enough. Look for something that survives a search.
+- Confirm the other person is registered and verified on the account where the content will appear. Verification is a platform rule, and it also shows that a real person passed a check.
 - Talk on a call, ideally with video, before you meet.
 - Agree the content in writing, including what is out of scope.
-- Agree any money and how it is handled. Platform activity is paid in tokens, and in-person content for the platform is still platform activity.
+- Agree any money and how the money is handled. Platform activity is paid in tokens, and in-person content for the platform is still platform activity.
 
 ## The first meeting
 
-**Public, daytime, short.** Choose a café, not a hotel room. Plan 90 minutes, not a weekend.
+Meet in a public place, in daytime, for a short time. Choose a café, not a hotel room, and plan 90 minutes, not a weekend.
 
-**Tell someone.** Give them a name, a place, a time and a check-in time. Send them a photo of the person if you have one. You would do the same for a date with a stranger.
+Tell someone. Give them a name, a place, a time and a check-in time, and send them a photo of the person if you have one. You would do the same for a date with a stranger.
 
-**Travel independently.** Use your own transport both ways. Do not let someone drive you on a first meeting.
+Travel independently. Use your own transport both ways, and do not let someone drive you to a first meeting.
 
-**Keep your phone charged and with you.**
+Keep your phone charged and with you.
 
-**Prepare an exit line.** "I have to be somewhere at four." Plan it in advance and use it without apology.
+Prepare an exit line such as "I have to be somewhere at four." Plan the line in advance and use the line without apology.
 
 ## The shoot itself
 
 - Choose a neutral place yourself, or use a studio with staff present.
 - Make sure someone else knows the address and the expected finish time.
-- Set a check-in at the start and the end. Use a text, a call or a code word.
+- Set a check-in at the start and at the end, through a text, a call or a code word.
 - Use your own transport again.
-- Allow no unregistered people on camera. Not for a second, and not in the background. Verification rules apply to every person who appears.
-- Record consent. Everyone confirmed on the account, in writing, before filming.
-- Keep the right to stop. You may stop at any point, for any reason, without a discussion. Say this before you start, so the rule exists before anyone needs it.
+- Allow no unregistered people on camera, not for a second and not in the background. Verification rules apply to every person who appears.
+- Record consent in writing before filming, with everyone confirmed on the account.
+- Keep the right to stop. You may stop at any point, for any reason and without a discussion. Say this before you start, so the rule exists before anyone needs it.
 
 ## Money and the platform rules
 
 - Do not accept cash for platform content.
-- Do not accept a bank transfer for platform activity. Payment other than tokens is prohibited, in both directions.
+- Do not accept a bank transfer for platform activity, because payment other than tokens is prohibited in both directions.
 - Platform activity is paid in tokens, so the money runs through the account. On an independent account, payouts go to the Account Holder.
 - A non-platform shoot is a different arrangement with different rules. A mainstream modelling job, for example, needs a written agreement and, ideally, advice.
 
@@ -59,7 +59,7 @@ Models still collaborate in person, after connecting somewhere else. This is the
 - An offer to arrange your transport to a first meeting.
 - Any suggestion that you tell nobody.
 
-Any one of these is enough to cancel. Cancelling costs you a rearranged afternoon.
+Any one of these points is enough to cancel, and cancelling costs you only a rearranged afternoon.
 
 ## If something goes wrong
 
@@ -72,7 +72,7 @@ Any one of these is enough to cancel. Cancelling costs you a rearranged afternoo
 
 ## What this article does not say
 
-It does not say that in-person collaboration is wrong. It says the safety steps are the same as for meeting any stranger, plus the platform's verification rules. The steps do not become optional because you have talked for months.
+This article does not say that in-person collaboration is wrong. The safety steps are the same as for meeting any stranger, plus the platform's verification rules. The steps do not become optional because you have talked for months.
 
 ## Checklist
 

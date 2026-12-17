@@ -13,38 +13,67 @@ sitemap: false
   pagination, per-category feeds and any generated *.html path. Those either
   duplicate page one or are not HTML, and listing them was the main thing making
   the old map noisy. Canonical pages only.
+
+  Hub lastmods follow what the hub actually lists: /news/, /news/archive/,
+  /news/categories/ and /roundups/ take the newest post, a thread page takes
+  its newest post, and a series page takes its newest part.
 {%- endcomment -%}
+{%- assign newest_post = site.posts | sort: 'date' | last -%}
+{%- assign newest_lastmod = newest_post.updated | default: newest_post.date | default: site.time -%}
   <url>
     <loc>{{ '/news/' | absolute_url }}</loc>
+    <lastmod>{{ newest_lastmod | date_to_xmlschema }}</lastmod>
   </url>
   <url>
     <loc>{{ '/news/archive/' | absolute_url }}</loc>
+    <lastmod>{{ newest_lastmod | date_to_xmlschema }}</lastmod>
   </url>
   <url>
     <loc>{{ '/news/categories/' | absolute_url }}</loc>
+    <lastmod>{{ newest_lastmod | date_to_xmlschema }}</lastmod>
+  </url>
+  <url>
+    <loc>{{ '/news/start-here/' | absolute_url }}</loc>
+    <lastmod>{{ newest_lastmod | date_to_xmlschema }}</lastmod>
   </url>
   <url>
     <loc>{{ '/news/series/' | absolute_url }}</loc>
+    <lastmod>{{ newest_lastmod | date_to_xmlschema }}</lastmod>
   </url>
+{%- assign series_urls = '/news/series/seo-and-marketing/,/news/series/pricing-psychology/,/news/series/content-engine/' | split: ',' -%}
+{%- for surl in series_urls -%}
+  {%- assign spage = site.pages | where: 'url', surl | first -%}
+  {%- assign series_epoch = 0 -%}
+  {%- assign series_lastmod = newest_lastmod -%}
+  {%- if spage and spage.part_urls -%}
+    {%- for purl in spage.part_urls -%}
+      {%- assign spost = site.posts | where: 'url', purl | first -%}
+      {%- if spost -%}
+        {%- assign spost_updated = spost.updated | default: spost.date -%}
+        {%- assign spost_epoch = spost_updated | date: '%s' | plus: 0 -%}
+        {%- if spost_epoch > series_epoch -%}{%- assign series_epoch = spost_epoch -%}{%- assign series_lastmod = spost_updated -%}{%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif %}
   <url>
-    <loc>{{ '/news/series/seo-and-marketing/' | absolute_url }}</loc>
+    <loc>{{ surl | absolute_url }}</loc>
+    <lastmod>{{ series_lastmod | date_to_xmlschema }}</lastmod>
   </url>
-  <url>
-    <loc>{{ '/news/series/pricing-psychology/' | absolute_url }}</loc>
-  </url>
-  <url>
-    <loc>{{ '/news/series/content-engine/' | absolute_url }}</loc>
-  </url>
+{%- endfor %}
   <url>
     <loc>{{ '/roundups/' | absolute_url }}</loc>
+    <lastmod>{{ newest_lastmod | date_to_xmlschema }}</lastmod>
   </url>
 {%- for c in site.data.categories %}
   {%- assign cposts = site.posts | where: 'category_slug', c.slug %}
   {%- assign cpage_url = '/news/category/' | append: c.slug | append: '/' %}
   {%- assign cpage = site.pages | where: 'url', cpage_url | first %}
   {%- if cposts.size > 0 and cpage.sitemap != false and cpage.noindex != true %}
+  {%- assign cnewest = cposts | sort: 'date' | last %}
+  {%- assign clastmod = cnewest.updated | default: cnewest.date | default: newest_lastmod %}
   <url>
     <loc>{{ cpage_url | absolute_url }}</loc>
+    <lastmod>{{ clastmod | date_to_xmlschema }}</lastmod>
   </url>
   {%- endif %}
 {%- endfor %}

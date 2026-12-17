@@ -9,84 +9,84 @@ description: "One short message to a quiet viewer can feel warm. The same messag
 reading_time: 4
 layout: post
 ---
-A viewer who stopped coming has not forgotten you. They are busy, or they moved on. One short message can reopen the door. The same message sent too often, or sent with guilt, closes it.
+A viewer who stopped coming has not forgotten you, because the viewer is busy or moved on. One short message can reopen the door, but the same message sent too often or sent with guilt closes the door again.
 
 ## What the tools allow
 
-Stripchat limits what you can send, and the limits help you.
+Stripchat limits what you can send, and the limits help you in 4 ways.
 
-- Mass messages reach Fan Club subscribers and Friends only. You can send 1 mass message per day, and you cannot send 2 paid mass messages in a row.
-- Private messages go to Friends. A user can choose to receive private messages only from Friends and Favorites, so a Friend request may be the only way in.
-- Feed posts reach the users who have you in their Favorites.
-- Followers see that you are online. They do not receive your private messages.
+- Mass messages reach Fan Club subscribers and Friends only, with a limit of 1 mass message per day. You cannot send 2 paid mass messages in a row.
+- Private messages go to Friends only, because a user can choose to receive private messages from Friends and Favorites alone.
+- Feed posts reach the users who have added you to their Favorites list.
+- Followers see that you are online when you stream, and Followers do not receive your private messages.
 
-So a re-engagement plan is 2 messages and one Feed post a month. It is not an email series, and you should design for the tools you have.
+So a re-engagement plan is 2 messages and 1 Feed post a month. The plan is not an email series, and you can design the plan around the 4 tools you have.
 
-## The structure for one month
+## The structure for 1 month
 
-Message one carries information. "A new album is up. The Thursday ritual is back." It asks for nothing else.
+Message 1 carries information for the viewer, and the message asks for nothing else. Example: "A new album is up, and the Thursday ritual is back."
 
-Message two is an invitation. "Thursday is the big one, if you want it." One line, one date.
+Message 2 is an invitation to 1 specific night, with 1 line and 1 date. Example: "Thursday is the big one, if you want it."
 
-There is no message three. That is the discipline.
+There is no message 3, and the missing message 3 is the discipline of the plan.
 
 ## What makes a message unwelcome
 
-- Sending the same message again. Once is news, and 3 times is a request for attention.
-- Asking why they left. "Did I do something wrong?" is your worry, not their problem.
-- Guilt. "Nobody comes any more" uses emotion as pressure.
-- False urgency. A countdown to a stream that runs every week.
-- A discount as the opening line. It tells people your price was never real.
-- A private message after no reply. That is how a message becomes a problem.
+- Sending the same message again, because once is news and 3 times is a request for attention.
+- Asking why the person left, because "did I do something wrong?" is your worry and not the viewer's problem.
+- Guilt, because "nobody comes any more" uses emotion as pressure on a viewer.
+- False urgency, such as a countdown to a stream that runs every week of the year.
+- A discount as the opening line, because a discount tells people your price was never real.
+- A private message after no reply, because that is how a message becomes a problem.
 
 ## What makes a message welcome
 
-- It carries something, such as a photo, a date or one piece of news.
-- It has a reason. "Back after a week away" is a reason, and "just checking in" is not.
-- It is short. 3 sentences is enough.
-- It removes the duty to answer. "No need to reply" is the kindest line in the message.
-- It is sent once.
+- The message carries something for the viewer, such as a photo, a date or 1 piece of news.
+- The message has a reason. "Back after a week away" is a reason, while "just checking in" is not.
+- The message is short, because 3 sentences is enough to carry the news.
+- The message removes the duty to answer, because "no need to reply" is the kindest line in it.
+- The message is sent once to the person and never repeated afterwards.
 
 ## Who to write to
 
-Fan Club members pay for access, so write about what they get rather than about attendance. Friends are warmer than followers and less committed than members, and a short personal note works if it mentions something real.
+Fan Club members pay for access, so write about what the member gets rather than about attendance. Friends are warmer than Followers and less committed than members, so a short personal note works if the note mentions something real.
 
-Lapsed regulars are the main target. Send one message 4 to 6 weeks after their last visit, and mention something specific.
+Lapsed regulars are the main target of the plan. Send 1 message 4 to 6 weeks after the last visit, and mention something specific about the person in the message.
 
-You can send a Friend request to a user who has added you to Favorites, or who has visited your room. You can also send one to a user who has talked with you as an Ultimate member.
+You can send a Friend request to a user who has added you to Favorites, or who has visited your room. You can also send a request to a user who has talked with you as an Ultimate member.
 
-Everyone else is out of reach. That is fine, and it is not a failure of your plan.
+Everyone else is out of reach, because the platform gives you no channel to them. That limit is fine, and the limit is not a failure of your plan.
 
-## When to send it
+## When to send the message
 
-Send after a gap, not during one. "I am back" works when you are actually back.
+Send after a gap and not during the gap, because "I am back" works when you are actually back in the room.
 
-Send before an event, not after it. A message about Thursday works on Sunday, and on Friday it reads as an apology.
+Send before an event and not after the event. A message about Thursday works on Sunday, and the same message on Friday reads as an apology.
 
-Never send simply because the room is empty. If you write out of panic, the panic arrives with the message.
+Never send a message simply because the room is empty. If you write out of panic, the panic arrives with the message.
 
-## What to measure
+## What to measure after a message
 
-You will not see open rates, so look at results instead. Did anyone arrive who had been away for a month? Did a lapsed regular return in the next 2 weeks? Did anyone leave your Fan Club or block you?
+You will not see open rates, so check results instead. Did anyone arrive who had been away for a month? Did a lapsed regular return in the next 2 weeks? Did anyone leave your Fan Club or block you?
 
-The third question is the useful negative signal. If a message costs you members, it was too much, however many people came back.
+The third question is the useful negative signal. If a message costs you members, the message was too much, however many people came back.
 
 ## The plan that never feels needy
 
-The best re-engagement is not a message. It is a schedule that has not changed, and a ritual that still runs. It is a Feed that is not empty, and a room that feels the same when someone returns.
+The best re-engagement is not a message, because the best re-engagement is a schedule that has not changed. The best re-engagement is also a ritual that still runs and a Feed that is not empty. A room that feels the same when someone returns works better than any message.
 
 A lapsed viewer who returns to the same room tends to stay. A lapsed viewer who returns to a stranger leaves again, whatever the message said.
 
 ## Checklist
 
-- [ ] Channel checked: Fan Club, Friends or Feed.
-- [ ] One mass message per month at most.
-- [ ] Message carries news, not a request.
-- [ ] No guilt, no countdown, no discount opening.
-- [ ] "No need to reply" included.
-- [ ] Sent after a gap and before an event.
-- [ ] Returning viewers counted.
-- [ ] Fan Club exits watched.
+- [ ] Channel checked: Fan Club subscribers, Friends or Feed only.
+- [ ] One mass message per month at most, and never 2 paid in a row.
+- [ ] Message carries news, and not a request for attention.
+- [ ] No guilt, no countdown and no discount opening line.
+- [ ] "No need to reply" included in the message text.
+- [ ] Message sent after a gap and before an event, not during.
+- [ ] Returning viewers counted in the 2 weeks after the message.
+- [ ] Fan Club exits watched as the negative signal.
 
 ## Sources
 

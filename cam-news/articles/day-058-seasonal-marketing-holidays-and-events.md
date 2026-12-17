@@ -10,23 +10,39 @@ status: "published"
 
 # Seasonal marketing: holidays and events
 
-Audiences behave differently at different times of year. Some of that is a calendar: holidays, school terms and paydays. Some of it is the platform's event schedule. Both reward planning.
+Audiences behave differently at different times of year. Some of the difference comes from a
+calendar: holidays, school terms and paydays. Some of the difference comes from the
+platform's event schedule, and both kinds of season reward planning.
 
-## Two kinds of season
+## 2 kinds of season
 
-**Calendar seasons.** New Year, Valentine's Day, spring, summer, Halloween, Christmas. These arrive on the same date every year, so you can prepare for them.
+Calendar seasons: New Year, Valentine's Day, spring, summer, Halloween, Christmas. The calendar dates arrive on the same date every year, so you can prepare for the dates.
 
-**Platform seasons.** Seasonal categories and contests that Stripchat runs. Seasonal categories appear in Stream Specifics, and each requires a sample video. Contests run on a published schedule.
+Platform seasons: seasonal categories and contests that Stripchat runs. Seasonal categories
+appear in Stream Specifics, and each category needs a sample video. Contests run on a
+published schedule.
 
 ## Check what the platform runs
 
-Stripchat's [Stream Specifics](https://support.stripchat.com/hc/en-us/articles/4410734287889-What-are-Stream-Specifics) page lists seasonal categories such as Halloween, Christmas, Easter Celebration, Valentine's Day and Cosplay Con. Each one needs a sample video of at least 30 seconds, with sound, in MP4, MOV or MPEG format. Staff review the sample and send a notification if it is approved.
+Stripchat's
+[Stream Specifics](https://support.stripchat.com/hc/en-us/articles/4410734287889-What-are-Stream-Specifics)
+page lists seasonal categories such as Halloween, Christmas, Easter Celebration, Valentine's
+Day and Cosplay Con. Each category needs a sample video of at least 30 seconds, with sound,
+in MP4, MOV or MPEG format. Staff review the sample and send a notification if the sample is
+approved.
 
-The [Christmas category](https://support.stripchat.com/hc/en-us/articles/15268563091345-Christmas-category) article shows the standard. The outfit must match the theme completely. A Christmas tree in the background is not enough. Dates for each event are announced in Model News.
+The
+[Christmas category](https://support.stripchat.com/hc/en-us/articles/15268563091345-Christmas-category)
+article shows the standard. The outfit must match the theme completely, and a Christmas tree
+in the background is not enough. Stripchat announces dates for each event in Model News.
 
-Contests are separate. The [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) article describes a 3-hour contest and a monthly contest, and says Boost Time earns double StripPoints. Check the current contest page for dates rather than assuming last year's schedule.
+Contests are separate. The
+[Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests)
+article describes a 3-hour contest and a monthly contest, and says Boost Time earns double
+StripPoints. Check the current contest page for dates rather than assuming last year's
+schedule.
 
-## Plan three months ahead
+## Plan 3 months ahead
 
 | When | Prepare | Run |
 |---|---|---|
@@ -36,53 +52,63 @@ Contests are separate. The [Model Contests](https://support.stripchat.com/hc/en-
 | March to April | Spring refresh and a new avatar | April |
 | June | Summer content and a lighter schedule | July and August |
 
-Shooting out of season feels odd, and it works. A Halloween set shot in September costs no stress. A set shot on 29 October costs a night.
+Shooting out of season feels odd, and shooting out of season works. A Halloween set shot in
+September costs no stress. A set shot on 29 October costs a night.
 
-Keep the props simple. A costume you will wear again, one string of lights and a plain background cover most themes. Expensive props do not earn more tokens than a clear idea.
+Keep the props simple. A costume you will wear again, 1 string of lights and a plain
+background cover most themes. Expensive props do not earn more tokens than a clear idea.
 
 ## What works
 
-- **A themed stream.** One evening, one theme, announced a week ahead. Give it a short name and use that name in the Topic.
-- **A themed album.** A small set that matches the season, in the gallery and on the Feed.
-- **One seasonal Tip Menu item**, and only if you will perform it all month. A seasonal line is still a menu item: by listing it you agree to perform it whenever it is paid.
-- **A yearly tradition.** The same stream, with the same name, in the same week each year.
+- A themed stream: 1 evening, 1 theme, announced 1 week ahead. Give the stream a short name
+  and use the name in the Topic.
+- A themed album: a small set that matches the season, in the gallery and on the Feed.
+- 1 seasonal Tip Menu item, and only if you will perform the item all month. A seasonal line
+  is still a menu item, and by listing the line you agree to perform the item whenever
+  someone pays.
+- A yearly tradition: the same stream, with the same name, in the same week each year.
 
 ## What fails
 
 - Following a trend you do not understand.
-- Discounting everything. A permanent sale is not a sale.
+- Discounting everything, because a permanent sale is not a sale.
 - Pretending scarcity with "only tonight" every night.
 - Ignoring timezones. Your Christmas Eve may be Boxing Day morning for a viewer.
 - Working every hour in December.
 
 ## Quiet periods
 
-Late January, mid-August and the first week of September are quiet for many models. Use those weeks for the quarterly profile refresh, batch shooting, small experiments and rest. Fewer viewers also means a failed experiment costs less.
+Late January, mid-August and the first week of September are quiet for many models. Use
+those weeks for the quarterly profile refresh, batch shooting, small experiments and rest.
+Fewer viewers also means a failed experiment costs less.
 
-## Prepare for the two big ones
+## Prepare for the 2 big ones
 
 December and Valentine's Day carry most of the seasonal work in this industry.
 
 - Shoot 6 weeks ahead.
-- Write the stream plan on one page.
-- Announce 2 weeks ahead, not 2 days.
+- Write the stream plan on 1 page.
+- Announce 2 weeks ahead, not 2 days ahead.
 - Keep buffer content in case you get ill.
 - Plan the following week off in advance, so the rest is scheduled.
 
 ## The alternative
 
-If seasonal marketing does not interest you, consistency is a valid choice. Same days, same time, same format, all year. Few models do this well. Choose the approach you can sustain. A calendar you abandon in March is worse than no calendar.
+If seasonal marketing does not interest you, consistency is a valid choice: same days, same
+time, same format, all year. Choose the approach you can sustain. A calendar you abandon in
+March is worse than no calendar.
 
-A middle path also works. Pick 2 events a year, such as Halloween and Christmas, and ignore the rest. Two themed weeks you can plan properly beat a full calendar you dread.
+A middle path also works. Pick 2 events a year, such as Halloween and Christmas, and ignore
+the rest. 2 themed weeks you can plan properly beat a full calendar you dread.
 
 ## Checklist
 
-- [ ] Seasonal calendar sketched for the next 12 months.
-- [ ] Out-of-season shoots booked.
-- [ ] One named recurring event per quarter.
-- [ ] Quiet weeks given to a refresh or rest.
-- [ ] Current category and contest requirements checked.
-- [ ] A recovery week scheduled after December.
+- [ ] A seasonal calendar is sketched for the next 12 months.
+- [ ] Out-of-season shoots are booked.
+- [ ] 1 named recurring event per quarter is planned.
+- [ ] Quiet weeks are given to a refresh or rest.
+- [ ] Current category and contest requirements are checked.
+- [ ] A recovery week is scheduled after December.
 
 ## Sources
 

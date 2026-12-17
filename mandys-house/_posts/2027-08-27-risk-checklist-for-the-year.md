@@ -6,97 +6,95 @@ category: "Review & Planning"
 category_slug: review-and-planning
 day: 360
 description: "A compact risk checklist for a working year: backup gear, records, security, rules, privacy, and health. Fix what is cheap and revisit it every quarter."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
-This is a compact checklist rather than a full risk register. Its purpose is to make sure the obvious failures have an answer before the year starts. Work through it once, fix what is cheap to fix, and revisit it every quarter.
+This is a compact checklist rather than a full risk register. Its purpose is to make sure the obvious failures have an answer before the year starts. Work through it once, fix what is cheap to fix, and book a review every 3 months.
 
 ## Technical
 
-- [ ] A backup camera or device that has been tested.
-- [ ] A backup connection, with a phone hotspot at minimum.
-- [ ] Spare cables for the parts that break.
-- [ ] Settings written down so you can restore them.
-- [ ] Recordings saved somewhere reliable.
+- [ ] A backup camera or device is ready and has been tested with a short stream.
+- [ ] A backup connection exists, and a phone hotspot is tested at the minimum.
+- [ ] Spare cables are stored for the parts that break most often in your setup.
+- [ ] The settings you use are written down in 1 place so you can restore them.
+- [ ] Recordings are saved somewhere that you have checked works for 1 month.
 
-A plan you have never run is a guess. Plug in the backup camera once and start a short test stream from the hotspot. The day you need either one is the worst day to learn that it fails.
+A plan that you have never run is only a guess. Plug in the backup camera once and start a short test stream from the hotspot. The day you need either 1 is the worst day to learn that it fails.
 
 ## Financial
 
-- [ ] Payout reports downloaded and archived for the year.
-- [ ] Payment settings current and correct.
-- [ ] Tax percentage set aside from each payout.
-- [ ] Buffer funded to a target you chose.
-- [ ] Fees and currency conversion understood.
-- [ ] Chargeback and payment issue routes known.
+- [ ] Payout reports are downloaded and archived for each month of the year.
+- [ ] Payment settings are current and match the bank details that you hold.
+- [ ] A tax percentage is saved from each payout on the day that it arrives.
+- [ ] Savings are funded to a target that you chose for the whole year.
+- [ ] Fees and currency conversion costs are recorded in your own bookkeeping.
+- [ ] The routes for chargebacks and payment problems are known and saved.
 
-Stripchat's chargeback article says models are protected for chargebacks, with two exceptions. The platform reserves the right to deduct tokens in cases of fraudulent activity. It also reserves that right when a user complains about an unsatisfactory show and the model refused or could not deliver what was promised. Report suspicious tipping through support rather than handling it in the room.
+Stripchat's chargeback page says that models are protected for chargebacks, with 2 exceptions. The platform reserves the right to deduct tokens for fraudulent activity, which includes viewers who tip suspicious amounts. It also reserves that right when a viewer complains that a promised show was not delivered.
 
 ## Compliance
 
-- [ ] Current Community Guidelines read this year.
-- [ ] Every Tip Menu item is one you will perform.
-- [ ] No payment for platform activity outside tokens.
-- [ ] Every participant on the account is verified.
-- [ ] Promotions and links checked against the rules.
+- [ ] The current Community Guidelines have been read in full this year.
+- [ ] Every Tip Menu item is something that you would perform on a tired night.
+- [ ] No payment for platform activity is accepted outside tokens at any time.
+- [ ] Every participant on the account has verified documents before streaming.
+- [ ] Promotions and links are checked against the current rules before posting.
 
-Stripchat says accepting payment other than tokens for platform activity is prohibited. It also expects models to report suspicious activity in their room. The Community Guidelines also treat a listed Tip Menu item as a promise. An item you cannot perform is a compliance risk rather than a marketing choice.
+Stripchat says that accepting payment other than tokens for platform activity is prohibited. The Guidelines also treat a listed Tip Menu item as a promise. A menu that lists only activities you will perform protects your account and your viewers.
 
 ## Privacy
 
-- [ ] Two-factor authentication on every account.
-- [ ] Unique passwords, stored in a password manager.
-- [ ] Photos checked for hidden location data before upload.
-- [ ] Access limited to people who need it.
-- [ ] Geo-blocking understood as a limited control.
-- [ ] Takedown and reporting routes saved.
-- [ ] An incident plan written for a leak or a threat.
+- [ ] Two-factor authentication is on for every account that offers it.
+- [ ] Passwords are unique for each account and stored in a password manager.
+- [ ] Photos are checked for location data before they are uploaded to the platform.
+- [ ] Access is limited to the people who need it for the task and no more.
+- [ ] Geo-blocking is understood as a limited control and not as a guarantee.
+- [ ] Takedown and reporting routes are saved where you can find them quickly.
+- [ ] An incident plan is written for a leak, a threat, or a lost device.
 
-Geo-blocking hides your profile from selected countries and regions. Stripchat notes that it may reduce traffic. Geo-blocking cannot stop a VPN, a screenshot, or a recording, so treat it as a filter rather than as anonymity.
+Geo-blocking hides your profile from the countries you select, and Stripchat notes that it may reduce traffic. Geo-blocking cannot stop a VPN, a screenshot, or a recording, so treat it as 1 filter among several.
 
-For copied content, Stripchat offers a DMCA form under Settings and Privacy, where you list the infringing links. Its article says removal can take a few months and that the service is run by another company. Keep your own copies of every request.
+For copied content, Stripchat offers a takedown request form under Settings and Privacy, where you list the links. Its article says that removal can take a few months and that another company runs the service.
 
 ## Health
 
-- [ ] Hours ceiling written down.
-- [ ] Days off blocked in the calendar.
-- [ ] Sleep window protected.
-- [ ] Voice care habits in place.
-- [ ] Support contacts saved.
-- [ ] Professional help identified for anything persistent.
+- [ ] An hours maximum is written down in numbers and kept each week.
+- [ ] Days off are blocked in the calendar before the week fills up.
+- [ ] A sleep window is protected on each working day, without exceptions.
+- [ ] Voice care habits are in place before and after each long stream.
+- [ ] Support contacts and crisis lines are saved in your phone already.
+- [ ] Professional help is identified for anything that persists past 2 weeks.
 
-This is general guidance and not medical advice, and the same applies to the rest of this section.
+This section gives general guidance and not medical advice.
 
 ## Platform and account
 
-- [ ] Account recovery options current.
-- [ ] Support and appeal routes saved.
-- [ ] Key feature terms checked this year.
-- [ ] A content bank ready for quiet weeks.
-- [ ] A permitted way to reach your audience.
+- [ ] Account recovery options are current for the email address on the account.
+- [ ] Support and appeal routes are saved in notes that you can reach offline.
+- [ ] The terms of the features you rely on are checked once this year.
+- [ ] A small store of approved content is ready for quiet weeks or illness.
+- [ ] A permitted way to reach your audience exists outside the room and chat.
 
-Stripchat sends an email with a link when it applies certain actions. Those include blocks, content rejections, removal from categories, and failed reports. That link is the appeal route, so keep access to the email address on the account.
+Stripchat sends an email with a link when it applies certain actions, such as blocks, content rejections, or removals from categories. That link is the appeal route, so keep access to the email address on the account.
 
 ## Reputation
 
-- [ ] Written terms for collaborators.
-- [ ] A professional way to end a working relationship.
-- [ ] Evidence kept for disputes.
-- [ ] No public retaliation planned, ever.
+- [ ] Written terms exist for every collaborator that you work with.
+- [ ] A professional way to end a working relationship is written in advance.
+- [ ] Evidence is kept for any dispute, with dates, links, and context.
+- [ ] No public reply is planned in anger, under any circumstances at all.
 
-## Fix in this order
+## Fix in this order and review quarterly
 
-Rank the gaps by how likely they are and how much they would cost. Account security comes first, because it is cheap and the impact is large. A backup connection comes second, because it is cheap before a failure and expensive after one. Compliance comes third, because it can remove the business overnight. Then the buffer, then the health basics, which everything else depends on.
+Rank the gaps by how likely they are and by how much they would cost. Account security comes first, because it is cheap now and the impact is large. A backup connection comes second, because it is cheap before you need it and expensive on the night it fails.
 
-## Review quarterly
-
-Ask what changed, what is now out of date, and what is still unfixed because it is uncomfortable. The uncomfortable items are usually the important ones.
+Review the list every 3 months and ask what changed. Ask what is now out of date and what is still unfixed because it is uncomfortable. The uncomfortable items are usually the important ones.
 
 ## Sources
 
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [Chargeback protection](https://support.stripchat.com/hc/en-us/articles/4410727783569-Chargeback-protection) (checked 17 December 2026).
-- Stripchat Help Centre — [How to take down my content that is used on other sites](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).
-- Stripchat Help Centre — [How to submit an appeal](https://support.stripchat.com/hc/en-us/articles/15413983450769-How-to-submit-an-appeal) (checked 17 December 2026).
-- Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 17 December 2026).
+- Stripchat Help Centre: [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) gives the current steps for account security (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) is the rule document to check before you describe any restriction (checked 17 December 2026).
+- Stripchat Help Centre: [Chargeback protection](https://support.stripchat.com/hc/en-us/articles/4410727783569-Chargeback-protection) explains chargeback protection (checked 17 December 2026).
+- Stripchat Help Centre: [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) explains the takedown process for copied content (checked 17 December 2026).
+- Stripchat Help Centre: [How to submit an appeal](https://support.stripchat.com/hc/en-us/articles/15413983450769-How-to-submit-an-appeal) explains how to appeal a decision (checked 17 December 2026).
+- Stripchat Help Centre: [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) explains the limits of country blocking (checked 17 December 2026).

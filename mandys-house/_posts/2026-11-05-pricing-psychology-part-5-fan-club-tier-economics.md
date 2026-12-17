@@ -9,82 +9,82 @@ description: "A Fan Club earns while you are offline, so its maths is different.
 reading_time: 4
 layout: post
 ---
-A Fan Club is the part of your income that arrives while you are offline. That makes the economics different. You are not pricing a moment. You are pricing a subscription, and the costs repeat each month whether or not the member attends.
+A Fan Club produces income while you are offline, and that changes the maths. You are not pricing one moment of your time. You are pricing a subscription, and the cost to you repeats each month whether or not the member attends a stream.
 
 ## What you are selling
 
 Stripchat describes the Fan Club as a paid subscription feature with 3 tiers: Soldier, Lord and Prince. The model-side [Fan Club article](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) explains the mechanics:
 
-- You set the price for each tier, from predefined values or a custom price.
-- Subscriptions can be paid monthly, or upfront for 3, 6 or 12 months.
-- Subscribers get a badge in your room.
+- You set the price for each tier. You can choose a predefined value or enter a custom price.
+- Subscribers can pay monthly, or upfront for 3, 6 or 12 months.
+- Each subscriber gets a badge in your room.
 - You receive tokens based on the price you set for that tier.
-- You can adjust prices at any time.
+- You can change prices at any time.
 
-What each tier contains is up to you. Stripchat lists the optional benefits for subscribers. These include discounts on your Tip Menu and Private shows, exclusive Fan Club photos and videos, private messaging and a direct way to support you.
+What each tier contains is your decision. Stripchat lists the optional benefits for subscribers. Fan Club benefits include discounts on your Tip Menu and Private shows. They also include exclusive Fan Club photos and videos, private messaging, free spying on Private shows and a direct way to support you.
 
-Deciding what each tier contains is the hard part. Many Fan Clubs fail because nobody decided what the tiers mean.
+Deciding what each tier contains is the hard part. Many Fan Clubs lose members because nobody decided what the tiers mean.
 
 ## Three tiers, three different jobs
 
-A common mistake is to make the tiers "the same, but more". A more useful pattern is that each tier answers a different question:
+A common mistake is to make the tiers the same offer with more items. A more useful pattern is that each tier answers a different question from the subscriber:
 
-| Tier | The subscriber's question | What it should answer |
+| Tier | The subscriber's question | What the tier should answer |
 |---|---|---|
-| Entry | "I like you. What is the cheapest way to say so?" | Belonging, a badge, a small perk |
-| Middle | "I want more than the public room." | Access: albums, messages, discounts |
-| Top | "I want to be close to this." | Attention: priority replies, recognition |
+| Entry | "I like you. What is the cheapest way to support you?" | Belonging, a badge and a small benefit |
+| Middle | "I want more than the public room gives me." | Access to albums, messages and discounts |
+| Top | "I want your attention." | Attention, such as priority replies and recognition |
 
-The tier names are fixed. You decide what each tier contains. If the middle and top tiers differ only in quantity, the top tier will feel like a tax.
+The tier names are fixed, and you decide what each tier contains. If the middle and top tiers differ only in quantity, the top tier will not feel different enough to justify its price.
 
 ## Price each tier against its cost to you
 
-A subscription is a promise. Before you set a price, answer these questions honestly:
+A subscription is a promise that runs every month. Before you set a price, answer these questions honestly:
 
-- **How many messages will this tier generate?** Private messaging is a benefit you choose to offer. Unlimited messaging is unpaid work.
-- **How much exclusive content does it need?** An album a month is a monthly shoot.
-- **Does the discount eat your margin?** A Fan Club discount on Private shows applies against your per-minute rate. That is fine if you planned for it.
-- **What happens in a busy month?** If you cannot deliver the perks in your worst month, the tier is too full.
+- How many messages will this tier produce? Private messaging is a benefit you choose to give, and unlimited messaging is unpaid work.
+- How much exclusive content does the tier need? An album each month means a photo session each month.
+- Does the discount reduce your income? A Fan Club discount on Private shows applies against your per-minute rate. A discount is fine if you planned for it.
+- What happens in a busy month? If you cannot give the benefits in your busiest month, the tier promises too much.
 
-This is why the entry tier should be cheap and light, and the top tier should be expensive and clearly bounded. "Priority replies" is a limit. "Message me anytime" is not.
+We recommend keeping the entry tier cheap and light, and making the top tier more expensive with clear limits. "Priority replies" is a limit that you can keep. "Message me anytime" is not a limit you can keep.
 
 ## The annual option
 
-3, 6 and 12-month upfront subscriptions do two useful things. They reduce the number of renewals you have to win, and they give you predictable income.
+Upfront subscriptions of 3, 6 and 12 months do 2 useful things. An upfront subscription reduces the number of renewals you have to earn, and it gives you income you can plan for.
 
-They also lock you into the perks for the whole period. A 12-month tier should contain only perks you are sure you can sustain for 12 months. If in doubt, offer 3 months.
+An upfront subscription also commits you to the same benefits for the whole period. We recommend offering 12 months only for benefits you are sure you can give for 12 months. If you are unsure, offer 3 months.
 
 ## What happens if you pause
 
-Stripchat says that if a model suspends the Fan Club, existing subscribers keep their membership until they cancel it. Plan a pause before you need one, and tell members what will happen to their perks.
+Stripchat says that if a model suspends the Fan Club, existing subscribers keep their membership until they cancel it themselves. We recommend planning a pause before you need one, and telling members what will happen to their benefits.
 
-## Why a subscription is different from a tip
+## How a subscription differs from a tip
 
-A tip is gratitude. A subscription is a decision about identity: "I support this person". That lasts longer than a mood, which is why Fan Club income can survive a quiet month.
+A tip is a single payment for a moment. A subscription is a repeating payment for ongoing access, and that makes it easier to plan around.
 
-The cost is expectation. Members who pay monthly expect to be recognised. A room that ignores its Fan Club members loses them quietly.
+The cost of a subscription is expectation. Members who pay each month expect to be recognised, so a room that never names its Fan Club members will lose them slowly.
 
 ## The practical setup
 
-- **Name the perks in the tier description**, not in a pinned post that nobody reads.
-- **Keep one unmistakable perk per tier.** A badge, an album or a discount. If a member cannot say what they get, they will not renew.
-- **Review prices quarterly.** Renewal numbers take time to show a trend.
-- **Tell existing members before a price change** and honour the current price until their period ends.
-- **Do not promise "all my content forever"** unless you mean it. That is an open-ended promise.
+- Name the benefits in the tier description, not in a pinned post that few viewers read.
+- Keep 1 clear benefit per tier, such as a badge, an album or a discount. A member who cannot say what they receive will not renew.
+- Review prices every 3 months. Renewal numbers need time before they show a trend.
+- Tell existing members before a price change, and keep the current price until their paid period ends.
+- Do not promise "all my content forever" unless you mean it. That promise is open-ended.
 
 ## Checklist
 
-- [ ] 3 tiers, each answering a different question.
-- [ ] Every perk named in the tier description.
-- [ ] Message load estimated and bounded.
-- [ ] Content obligation costed per month.
+- [ ] 3 tiers, each answering a different subscriber question.
+- [ ] Every benefit named in the tier description.
+- [ ] Message volume estimated and limited.
+- [ ] Content cost estimated for each month.
 - [ ] Discounts checked against Private rates.
-- [ ] The annual option used only for perks you can sustain.
-- [ ] Quarterly price review scheduled.
+- [ ] The annual option used only for benefits you can sustain.
+- [ ] A price review every 3 months.
 
 ## Sources
 
-- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
-- Stripchat Help Centre — [What is Stripchat Fan Club and how does it work?](https://support.stripchat.com/hc/en-us/articles/4410734539665-What-is-Stripchat-Fan-Club-and-how-does-it-work) (checked 17 December 2026).
-- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
+- [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club). Stripchat Help Centre, checked 17 December 2026.
+- [What is Stripchat Fan Club and how does it work?](https://support.stripchat.com/hc/en-us/articles/4410734539665-What-is-Stripchat-Fan-Club-and-how-does-it-work). Stripchat Help Centre, checked 17 December 2026.
+- [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery). Stripchat Help Centre, checked 17 December 2026.
+- [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models). Stripchat Help Centre, checked 17 December 2026.

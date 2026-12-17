@@ -9,26 +9,37 @@ description: "Three fields do most of the work in getting the right viewer into 
 reading_time: 4
 layout: post
 ---
-Three fields carry most of the work of getting the right viewer into your room: your category, your Topic and your Custom Tags. Most models set them once and never look again. This guide is the 20-minute fix.
+3 fields carry most of the work of getting the right viewer into your room: your category,
+your Topic and your Custom Tags. Most models set the 3 fields once and never check the
+fields again. The steps below take 20 minutes.
 
-## Category: set it correctly, then leave it
+## Category: set the category correctly, then leave it
 
-Stripchat runs separate rankings and contests by category: Girls and Couples, Guys, and Trans. The Help Centre says to check your broadcaster gender before you go live, so your StripPoints go to the right ranking.
+Stripchat runs separate rankings and contests by category: Girls and Couples, Guys, and
+Trans. The Help Centre says to check your broadcaster gender before you start a broadcast,
+so your StripPoints go to the right ranking.
 
-Your category comes from the gender on your account, not from a field you edit each night. Only Stripchat Support can change it. If the gender on your account is wrong, contact Support before you build a plan around contests.
+Your category comes from the gender on your account, not from a field you edit each night.
+Only Stripchat Support can change the category. If the gender on your account is wrong,
+contact Support before you build a plan around contests.
 
-Treat the category as a setup fact, not a marketing lever. A wrong category costs contest points, and it also shows your room to viewers who are looking for something else.
+Treat the category as a setup fact, not a marketing lever. A wrong category costs contest
+points, and a wrong category also shows your room to viewers who are looking for something
+else.
 
 ## Topic: the line above your room
 
-Stripchat describes Topic as the field that describes your chat room and what happens in it. Show announcements belong there too. Stripchat asks you to keep it about your show and your profile. You set Topic in My Show Controls, and you can edit it again on the confirmation screen before you go live.
+Stripchat describes Topic as the field that describes your chat room and what happens in
+it. Show announcements belong in the Topic too. Stripchat asks you to keep the Topic about
+your show and your profile. You set the Topic in My Show Controls, and you can edit the
+Topic again on the confirmation screen before you start.
 
 What makes a good Topic:
 
-- **Present tense.** "Reading tarot and taking questions" beats "tarot available".
-- **One specific thing.** Not a list of six.
-- **A time signal if it matters.** "Sunday reset, coffee, no rush".
-- **No price list.** Prices belong in the Tip Menu.
+- Present tense. "Reading tarot and taking questions" beats "tarot available".
+- 1 specific thing, not a list of 6.
+- A time signal if the time matters: "Sunday reset, coffee, no rush".
+- No price list, because prices belong in the Tip Menu.
 
 ### Topic patterns that work
 
@@ -39,59 +50,67 @@ What makes a good Topic:
 | Occasion | "Birthday stream, saving for a new microphone" |
 | Series | "Episode 4: ranking every biscuit" |
 
-Avoid "tips equal fun", "message me" and "cheap private now". They put pressure on the reader and say nothing about the show.
+Avoid "tips equal fun", "message me" and "cheap private now". The phrases put pressure on the reader
+and say nothing about the show.
 
 ## Custom Tags: the rules
 
-Stripchat's article on Custom Tags is precise. Follow it exactly.
+Stripchat's article on Custom Tags is precise, so follow the article exactly.
 
-- **Up to 7 tags per stream.**
-- **Up to 25 characters each.**
-- **Letters, numbers and spaces only.** No special characters, no emoji.
-- **Create your own, or pick from the suggestions.**
-- **No prohibited words, and no copying an existing category.**
-- **Tags are optional**, but Stripchat recommends them so more viewers can find you.
-- **Tags are not translated.** They appear exactly as you typed them, in any language.
+- Up to 7 tags per stream.
+- Up to 25 characters each.
+- Letters, numbers and spaces only. No special characters and no emoji.
+- Create your own tag, or pick a tag from the suggestions.
+- No prohibited words, and no copying an existing category.
+- Tags are optional, but Stripchat recommends tags so more viewers can find you.
+- Tags are not translated. Tags appear exactly as you typed the tags, in any language.
 
-You add tags in the window that opens when you click Start Show. You can edit or remove them before you go live.
+You add tags in the window that opens when you click Start Show. You can edit or remove the
+tags before you start the broadcast.
 
 ### Why "not translated" matters
 
-If you type a tag in your own language, every viewer sees that language. That helps if your audience is local. It limits you if you want viewers from other countries. Choose on purpose.
+If you type a tag in your own language, every viewer sees that language. A tag in your own
+language helps if your audience is local. A tag in your own language limits you if you want
+viewers from other countries. Choose on purpose.
 
 ## A balanced set of 7
 
-1. **Two descriptive tags.** How a viewer would search for your look.
-2. **Two situational tags.** The mood or activity of tonight's show.
-3. **One niche tag.** The thing that makes you you.
-4. **One recurring tag.** The same phrase every stream, so regulars can find you.
-5. **One spare.** For tonight's special.
+1. 2 descriptive tags: how a viewer would search for your look.
+2. 2 situational tags: the mood or activity of tonight's show.
+3. 1 niche tag: the thing that makes your show distinctive.
+4. 1 recurring tag: the same phrase every stream, so regulars can find you.
+5. 1 spare tag: for tonight's special.
 
-Change the first three when your show changes. Never tag something you are not doing. A tag is a promise about the next 2 hours.
+Change the first 3 tags when your show changes. Never tag something you are not doing,
+because a tag is a promise about the next 2 hours.
 
 ## The category trap
 
-Do not tag around a category you are not in. Stripchat does not allow a tag that copies a category name, and the viewers you attract would be a poor match anyway. Being the best match for a small, accurate niche beats being a poor match for a large one.
+Do not tag around a category you are not in. Stripchat does not allow a tag that copies a
+category name, and the viewers you attract would be a poor match anyway. Being the best
+match for a small, accurate niche beats being a poor match for a large category.
 
-## A 5-minute check before you go live
+## A 5-minute check before you start
 
 - [ ] Category correct for the account.
 - [ ] Topic written for today, not yesterday.
-- [ ] Up to 7 tags chosen, none of them filler.
+- [ ] Up to 7 tags chosen, none of the tags filler.
 - [ ] Recurring tag included.
-- [ ] Nothing in the tags you will not deliver.
+- [ ] Nothing in the tags I will not deliver.
 
 ## What comes next
 
-Part 5 takes the same care off-platform, to the link-in-bio page that catches social traffic.
+Part 5 takes the same care off platform, to the link-in-bio page that catches social
+traffic.
 
 ## Checklist
 
-- [ ] You know which category your account is in.
-- [ ] Topic uses present tense and one activity.
+- [ ] I know which category my account is in.
+- [ ] The Topic uses present tense and 1 activity.
 - [ ] Up to 7 tags, inside the character and content rules.
-- [ ] Recurring tag defined.
-- [ ] Tags match tonight's show.
+- [ ] A recurring tag is defined.
+- [ ] The tags match tonight's show.
 
 ## Sources
 

@@ -9,7 +9,13 @@
   without a Sources section simply do not show a count.
 
   Params: date (required), content (optional; supplied by guide.html and
-  guide-safety.html so the sources count can be taken).
+  guide-safety.html so the sources count can be taken), mode (optional:
+  `compact` renders the same byline, review date and source count as one
+  hero line instead of the footer, so the guide shows its provenance before
+  the first paragraph as well as after Sources).
+
+  Both modes read the same front matter, so the hero line and the footer
+  cannot show different dates or counts.
 {%- endcomment -%}
 {%- if include.date -%}
   {%- assign trust_sources = 0 -%}
@@ -30,55 +36,80 @@
   {%- assign share_url = page.url | absolute_url -%}
   {%- assign share_body = 'I thought this guide might help: ' | append: share_url -%}
   {%- assign trust_telegram = site.data.social | where: 'name', 'Telegram' | first -%}
-  <footer class="guide-trust" aria-label="About this guide">
-    <p class="guide-trust__byline">
-      By <a href="{{ trust_profile | relative_url }}">{{ trust_name }}</a>, founder
-    </p>
-    <p class="guide-updated">
-      <span class="guide-updated__label">Reviewed</span>
-      <time datetime="{{ include.date | date_to_xmlschema }}">
-        {{- include.date | date: '%-d %B %Y' -}}
-      </time>
+  {%- if include.mode == 'compact' -%}
+    <p class="guide-hero__meta guide-hero__meta--trust">
+      <span>
+        By <a href="{{ trust_profile | relative_url }}">{{ trust_name }}</a>, founder
+      </span>
+      <span aria-hidden="true">·</span>
+      <span>
+        <span class="guide-updated__label">Reviewed</span>
+        <time datetime="{{ include.date | date_to_xmlschema }}">
+          {{- include.date | date: '%-d %B %Y' -}}
+        </time>
+      </span>
       {%- if trust_sources > 0 %}
         <span aria-hidden="true">·</span>
         <span class="guide-trust__sources">
-          {{- trust_sources }} sources, checked {{ include.date | date: '%-d %B %Y' -}}
+          <a href="#sources">{{ trust_sources }} sources</a>
         </span>
       {%- endif %}
-    </p>
-    <p class="guide-trust__actions">
-      <a href="{{ '/corrections/' | relative_url }}">Report a correction</a>
       <span aria-hidden="true">·</span>
-      <a href="mailto:{{ trust_email }}?subject={{ trust_subject | uri_escape }}">
-        Email a correction
-      </a>
-      <span aria-hidden="true">·</span>
-      <button
-        type="button"
-        class="reader-btn guide-trust__print"
-        data-print
-        data-enhance
-        hidden
-      >
-        Print this page
-      </button>
+      <span>
+        <a href="{{ '/editorial/' | relative_url }}">How this guide is written</a>
+      </span>
     </p>
-    <p class="guide-trust__actions">
-      <a
-        href="mailto:?subject={{ share_subject | uri_escape }}&amp;body={{ share_body | uri_escape }}"
-      >
-        Share this guide
-      </a>
-      {%- if trust_telegram %}
+  {%- else -%}
+    <footer class="guide-trust" aria-label="About this guide">
+      <p class="guide-trust__byline">
+        By <a href="{{ trust_profile | relative_url }}">{{ trust_name }}</a>, founder
+      </p>
+      <p class="guide-updated">
+        <span class="guide-updated__label">Reviewed</span>
+        <time datetime="{{ include.date | date_to_xmlschema }}">
+          {{- include.date | date: '%-d %B %Y' -}}
+        </time>
+        {%- if trust_sources > 0 %}
+          <span aria-hidden="true">·</span>
+          <span class="guide-trust__sources">
+            {{- trust_sources }} sources, checked {{ include.date | date: '%-d %B %Y' -}}
+          </span>
+        {%- endif %}
+      </p>
+      <p class="guide-trust__actions">
+        <a href="{{ '/corrections/' | relative_url }}">Report a correction</a>
         <span aria-hidden="true">·</span>
-        <span>New articles:</span>
-        <a href="{{ trust_telegram.url }}" rel="noopener" target="_blank">Telegram</a>
-      {%- else %}
+        <a href="mailto:{{ trust_email }}?subject={{ trust_subject | uri_escape }}">
+          Email a correction
+        </a>
         <span aria-hidden="true">·</span>
-        <span>New articles:</span>
-      {%- endif %}
-      <span aria-hidden="true">·</span>
-      <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a>
-    </p>
-  </footer>
+        <button
+          type="button"
+          class="reader-btn guide-trust__print"
+          data-print
+          data-enhance
+          hidden
+        >
+          Print this page
+        </button>
+      </p>
+      <p class="guide-trust__actions">
+        <a
+          href="mailto:?subject={{ share_subject | uri_escape }}&amp;body={{ share_body | uri_escape }}"
+        >
+          Share this guide
+        </a>
+        {%- if trust_telegram %}
+          <span aria-hidden="true">·</span>
+          <span>New articles:</span>
+          <a href="{{ trust_telegram.url }}" rel="noopener" target="_blank">Telegram</a>
+        {%- else %}
+          <span aria-hidden="true">·</span>
+          <span>New articles:</span>
+        {%- endif %}
+        <span aria-hidden="true">·</span>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a>
+      </p>
+    </footer>
+  {%- endif -%}
 {%- endif -%}

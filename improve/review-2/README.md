@@ -41,5 +41,6 @@ The P0/P1 findings were fixed in PR #45 (17 December 2026):
 
 Consent evidence for the 13 reader quotes, a documented crisis-directory link exception,
 further contributor evidence, photo licences and a newsletter stance remain founder decisions
-and were not invented. Search-page payload, further CSS consolidation and home font preload
-trimming are P2 polish for a later pass.
+and were not invented. P2 polish shipped in PR #49: search-page payload trim, global font
+preload reduction, image dimension/lazy-loading audit, sitemap lastmod and richer schema.
+Further CSS consolidation (main.css duplicate selectors) remains a deferred design-system pass.

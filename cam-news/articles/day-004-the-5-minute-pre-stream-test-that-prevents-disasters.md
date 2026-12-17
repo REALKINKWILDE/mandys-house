@@ -10,108 +10,112 @@ status: "published"
 
 # The 5-minute pre-stream test that prevents disasters
 
-Most broken streams share one of four causes. No audio, black video, buffering, or a
-setting you forgot. Five minutes of checks catch all four before a viewer sees them.
+Most broken streams have 1 of 4 causes. No audio, black video, buffering, or a setting
+you forgot. A 5-minute check finds each cause before a viewer sees the problem.
 
 ## Start with the right upload speed
 
-Stripchat's recommended equipment article asks for at least 4 Mbps upload speed. It also
-suggests a cable connection, because WiFi can be less stable. Run a speed test before
-your first stream and again if the picture starts to stutter.
+Stripchat's recommended equipment article asks for at least 4 Mbps upload speed. The same
+article also suggests a cable connection, because WiFi can be less stable. Run a speed
+test before your first stream, and run the test again if the picture starts to stutter.
 
-If you use OBS, choose a bitrate your upload can carry for an hour without drops. The
-official OBS guide lists a table of resolutions and bitrates. Match your encoder
+If you use OBS, choose a bitrate that your upload can carry for an hour without drops.
+Stripchat's OBS guide lists a table of resolutions and bitrates. Match the encoder
 resolution to the site setting so the image does not stretch.
 
-## The five-minute sequence
+## The 5-minute sequence
 
-**Minute 1: video**
+### Minute 1: video
 
-- Select the camera and confirm the preview shows a picture.
-- Check the frame is at eye level, with nothing private in shot.
-- Look at exposure and white balance.
-- Confirm the image is not black or frozen.
+- Select the camera and confirm that the preview shows a picture.
+- Check that the frame is at eye level, and check that nothing private is in the frame.
+- Look at the exposure and the white balance before you continue.
+- Confirm that the image is not black and not frozen.
 
-**Minute 2: audio**
+### Minute 2: audio
 
-- Select the correct microphone, not the laptop's built-in mic by default.
-- Speak a sentence and watch the level meter.
-- Confirm the sound is not clipping and not too quiet.
-- Put headphones on if the room echoes.
+- Select the correct microphone, and do not accept the laptop's built-in microphone by
+  default.
+- Speak 1 sentence and watch the level meter move.
+- Confirm that the sound is not clipping and not too quiet.
+- Wear headphones if the room echoes during the broadcast.
 
-**Minute 3: connection**
+### Minute 3: connection
 
-- Confirm you are on a cable connection if you have one.
-- Close other browsers, downloads and updates.
-- Check the bitrate is one your upload can sustain.
+- Use a cable connection if you have one at your desk.
+- Close other browsers, downloads and updates before you start.
+- Check that the bitrate is one your upload can sustain for an hour.
 
-**Minute 4: show setup**
+### Minute 4: show setup
 
-- Set the Goal and Topic.
+- Set the Goal and the Topic for this broadcast.
 - Open the Tip Menu and check that every item is described and performable.
-- Confirm the background is showing.
-- Test your alerts, if you use them.
+- Confirm that the background is showing in the preview.
+- Test your alerts before the broadcast, if you use alerts.
 
-**Minute 5: you**
+### Minute 5: you
 
-- Put water within reach.
-- Silence the phone and turn off notifications.
-- Keep your limits written down where you can see them.
-- Close the door, and tell anyone at home that you are working.
+- Put water within reach of your chair.
+- Silence the phone and turn off notifications during the broadcast.
+- Keep your limits written on paper where you can see them.
+- Close the door and tell anyone at home that you are working.
 
 ## If something fails
 
-- **Black video:** check the camera source is selected, then restart the broadcast.
-- **No audio:** check the microphone is selected and unmuted, then restart the encoder.
-- **Buffering:** lower the bitrate or resolution, and use a cable connection.
-- **Pixelated image or wrong shape:** match the encoder resolution to the site setting.
-- **Camera access denied:** follow the official steps. Update the browser and clear its
-  cache and cookies. Then disconnect the camera and close other apps that use it.
-  Restart the device, and allow camera and microphone access for the site in your browser
-  settings.
+- Black video: check that the camera source is selected, then restart the broadcast.
+- No audio: check that the microphone is selected and not muted, then restart the encoder.
+- Buffering: lower the bitrate or the resolution, and use a cable connection.
+- Pixelated image or wrong shape: match the encoder resolution to the site setting.
+- Camera access denied: follow the official steps. Update the browser and clear the
+  browser cache and cookies. Disconnect the camera and close other apps that use the
+  camera. Restart the device, then allow camera and microphone access for the site in your
+  browser settings.
 
-Do not debug in front of an audience if you can avoid it. Fix the fault before you start.
+Do not diagnose a fault in front of an audience if you can avoid it. Fix the fault before
+you start the broadcast.
 
-## Check it from the viewer side
+## Check from the viewer side
 
-Open your own room in a second browser or on a phone, without signing in as the model.
-Watch for a few seconds. Check that the image is sharp enough to read your face and that
-your voice arrives before the picture moves. This quick check finds a muted microphone
+Open your own room in a second browser or on a phone, and do not sign in as the model.
+Watch for a few seconds and check that the image is sharp enough to show your face. Check
+that your voice arrives before the picture moves. The quick check finds a muted microphone
 and a wrong camera faster than the controls do.
 
 ## Make the test a habit
 
 Run the same checks in the same order every time. A fixed order is quicker than a new
 plan each evening, and it stops you skipping the audio check because you are in a hurry.
-Keep the checklist beside your desk for the first two weeks.
+Keep the checklist beside your desk for the first 2 weeks.
 
-## If you stream from a phone
+## If you broadcast from a phone
 
 Stripchat supports mobile broadcasting from a browser, but not every device works. The
-help page says Honor, ZTE and Huawei phones cannot broadcast. It lists Samsung Galaxy S8
-and later, iPhone 7 and above, Google Pixel 2, Sony Xperia and tablets as recommended.
+help page says Honor, ZTE and Huawei phones cannot broadcast. The help page lists Samsung
+Galaxy S8+ and newer models, iPhone 7 and newer models, Google Pixel 2, Sony Xperia and
+tablets as recommended devices.
 
-On a phone the same five checks apply with fewer controls. Confirm the browser is
+On a phone the same 5 checks apply with fewer controls. Confirm that the browser is
 current, and set the orientation before you start. The help page says you cannot rotate
 the screen once the broadcast begins. A phone on a stand at eye level is steadier than a
 phone in your hand.
 
-## Why the five minutes matter
+## Why the 5 minutes matter
 
-Stripchat lists stream quality and a turned-on microphone among its StripScore factors.
-The same article names an uploaded background and a well-described Tip Menu. A short
-check protects those inputs, and it also protects your viewers' patience.
+Stripchat lists stream quality and a microphone that is on during the broadcast among its
+StripScore factors. The same article names an uploaded background and a well-described
+Tip Menu. A short check protects those inputs, and a short check also protects your
+viewers' patience.
 
-A viewer who sees a black screen for two minutes has little reason to wait. A viewer who
-hears you clearly in the first ten seconds has a reason to say hello.
+A viewer who sees a black screen has little reason to wait. A viewer who hears you clearly
+in the first 10 seconds has a reason to say hello.
 
 ## Checklist
 
-- [ ] Video preview correct.
-- [ ] Microphone live and levelled.
-- [ ] Cable connection, heavy apps closed, bitrate sustainable.
-- [ ] Goal, Topic, menu and background ready.
-- [ ] Water, quiet phone and limits within reach.
+- [ ] The video preview shows the correct camera and frame.
+- [ ] The microphone is live, selected and levelled.
+- [ ] The connection is cabled, heavy apps are closed and the bitrate is sustainable.
+- [ ] The Goal, Topic, Tip Menu and background are ready.
+- [ ] Water, a quiet phone and written limits are within reach.
 
 ## Sources
 

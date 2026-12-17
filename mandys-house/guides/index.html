@@ -61,6 +61,8 @@ permalink: /guides/
           width=1400
           height=1750
           alt="Illustration: a model in a black dress against a white wall, showing the clean, simple setup the starter guides begin with."
+          loading="eager"
+          fetchpriority="high"
         %}
         <figcaption>Start simple, then build.</figcaption>
       </figure>
@@ -160,6 +162,26 @@ permalink: /guides/
                 {{- safety_m }} min
               {%- endif -%}
               )
+            </span>
+          </a>
+        </li>
+      </ul>
+
+      <p class="router__more-label" id="router-where-label">Or start from where you are</p>
+      <ul class="router__more" role="list" aria-labelledby="router-where-label">
+        <li>
+          <a class="router__alt" href="{{ '/topics/identity/' | relative_url }}">
+            <span class="router__alt-ask">I’m starting from who I am</span>
+            <span class="router__alt-go">
+              Identity and access: male, couples, disabled, non-nude and profile guides
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="router__alt" href="{{ '/resources/hard-week/' | relative_url }}">
+            <span class="router__alt-ask">I’m having a hard week</span>
+            <span class="router__alt-go">
+              Quiet rooms, rest, scripts for a slow night and safety routes
             </span>
           </a>
         </li>

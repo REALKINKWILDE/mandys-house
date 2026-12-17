@@ -9,7 +9,7 @@ status: "published"
 ---
 # DMCA: using takedowns effectively
 
-Stripchat offers a takedown service for content that other sites have copied. It works best with precise URLs and recorded evidence. The same service fails when a request is vague.
+Stripchat offers a takedown service for content that other sites have copied. The service works best with precise URLs and recorded evidence, and the same service fails when a request is vague.
 
 ## What the service is
 
@@ -18,22 +18,22 @@ Stripchat's help article on taking down content describes the route:
 1. Log in to your model account.
 2. Open Settings and Privacy.
 3. Find the DMCA Protection field at the bottom of the page.
-4. File a request by giving all infringed URLs.
+4. File a request and give every infringing URL.
 
-The article sets expectations in plain words. A request may take a few months before the content is removed. The service is run by a third-party company, and Stripchat does not control submitted requests.
+The article sets expectations in plain words. A request may take a few months before the content is removed. An outside company runs the service, and Stripchat does not control submitted requests.
 
-The same article links a separate copyright removal form for search results. That form removes results from a search index. It does not remove the page itself.
+The same article links a separate copyright removal form for search results. That form removes a result from a search index, but the form does not remove the page itself.
 
-The Community Guidelines also prohibit copying, reproducing, distributing, publishing or exploiting content from Stripchat on third-party sites without authorisation.
+The Community Guidelines also prohibit copying or distributing Stripchat content on other sites without authorisation.
 
 ## Why requests fail
 
 Most weak requests fail for one of 4 reasons:
 
 1. The URL is wrong. It points at a gallery page rather than the file, or the page is gone by review time.
-2. There is no evidence that the content is yours.
-3. The request is vague. "Remove everything on this site" cannot be acted on.
-4. The host ignores it. A request is not a guarantee.
+2. The request has no evidence that the content is yours.
+3. The request is vague. A host cannot act on "Remove everything on this site".
+4. The host ignores the request. A takedown request is not a guarantee.
 
 ## Make a request that works
 
@@ -41,41 +41,41 @@ Most weak requests fail for one of 4 reasons:
 - Record evidence first. Take a screenshot that shows the page and the address bar, and save the URL as text. If the page disappears before review, the evidence remains.
 - Be consistent. Use the same stage name or watermark across requests.
 - Send batches. One request with 20 URLs is easier to process than 20 requests.
-- Keep a log. Date, site, URLs and result. The log becomes evidence for the next round.
+- Keep a log, and record the date, the site, the URLs and the result. The log becomes evidence for the next round.
 
 ## What a report can add
 
-When you report a page, give the platform the URL list and the date you found it. A report that names several pages from the same host helps the reviewer see a pattern.
+When you report a page, give the platform the URL list and the date when you found the page. A report that names several pages from the same host shows the reviewer a pattern.
 
 Keep your own copy of every report. If a page returns after removal, the earlier record shows the history.
 
-## The mirror problem
+## Copies on other sites
 
-Removing one page does not remove the copies. A mirror appears with a different host. The same file is uploaded again under a new title.
+Removing one page does not remove the copies. A copy may appear on a different host. The same file may be uploaded again under a new title.
 
-That is a reason to set a routine, not a reason to stop. Book 30 minutes once a month to submit new URLs. Do not check the same page every hour.
+Copies are a reason to set a routine, not a reason to stop. Book 30 minutes once a month to submit new URLs. Do not check the same page every hour.
 
 ## The first hour
 
-1. Do not message the person who posted it.
-2. Document the page: screenshots, URLs and times.
+1. Do not message the person who posted the content.
+2. Document the page with screenshots, URLs and times.
 3. Submit the URLs through DMCA Protection.
 4. Use the search-result form if search results matter more than the page.
-5. Tell one person you trust.
+5. Tell one person whom you trust.
 
-## What a takedown cannot do
+## Limits of a takedown
 
-- It cannot undo exposure. Assume someone has seen the content.
-- It cannot remove every copy. The internet is larger than one service.
-- It cannot tell you who leaked it.
-- It cannot stop a re-upload.
-- It is not instant. Stripchat says months.
+- A takedown cannot undo exposure. Assume that someone has seen the content.
+- A takedown cannot remove every copy, because one request covers one host at a time.
+- A takedown cannot tell you who leaked the content.
+- A takedown cannot stop a re-upload.
+- A takedown is not instant. Stripchat says a request may take months.
 
-A plan that needs every copy to vanish will fail. A plan that reduces what exists, removes what you find and keeps going will not.
+A plan that needs every copy to disappear will fail. A plan that removes what you find and keeps going will work better.
 
 ## Prevention, briefly
 
-Takedowns handle the clean-up. Prevention handles the rest:
+Takedowns handle the clean-up. Prevention reduces the number of files that exist:
 
 - Add your stage name as a small watermark.
 - Keep the best material behind paid access.
@@ -84,7 +84,7 @@ Takedowns handle the clean-up. Prevention handles the rest:
 
 ## The legal side
 
-This article describes the platform's service, not the law in your country. Copyright rules differ, and some places give you rights you can use directly. If a leak identifies you or causes serious harm, ask for local advice rather than relying on one platform tool.
+This article describes the platform's service, not the law in your country. Copyright rules differ between countries, and some places give you rights that you can use directly. If a leak identifies you or causes serious harm, ask for local advice. Do not rely on one platform tool for a legal problem.
 
 ## Checklist
 

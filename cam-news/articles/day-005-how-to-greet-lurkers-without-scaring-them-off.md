@@ -10,111 +10,113 @@ status: "published"
 
 # How to greet lurkers without scaring them off
 
-Most people in your room at any moment are watching in silence. They are not being rude.
-They are deciding whether to stay. A greeting is an invitation, not a spotlight.
+Most people in your room are watching in silence. They are not being rude, because they
+are deciding whether to stay. A greeting is an invitation, not a spotlight.
 
-## Talk to the room, not only the chat
+## Talk to the whole room
 
-If nobody has spoken yet, talk as though someone is listening, because someone is. Say
-what you are doing, what tonight's show is about, and what the Goal is. Silence feels
-like a closed shop. Light talk feels like an open room.
+If nobody has spoken yet, talk as if someone is listening. Someone is listening. Say what
+you are doing, what tonight's show is about, and what the Goal is. Silence gives a viewer
+nothing to reply to, and light talk gives a viewer a way to start.
 
 ## Use open questions
 
-- "What are you up to tonight?"
-- "Is this your first time here?"
+- "What are you doing tonight?"
+- "Where are you joining from?"
 - "What should I do next?"
 
-A yes or no question gets one word and then silence, while an open question gives
-someone something to answer with.
+A yes or no question gets 1 word and then silence. An open question gives someone
+something to answer with.
 
 ## Acknowledge without pressure
 
 - Use a viewer's name when they speak.
-- Do not demand a reply. "Why are you not talking?" closes a door.
-- Do not call out silent viewers by name. Being noticed is not always the reward you
-  imagine.
+- Do not demand a reply. The question "Why are you not talking?" closes the conversation.
+- Do not call out silent viewers by name, because being noticed is not always a reward.
 
 ## Make entry easy
 
 Explain how to take part once, in a casual way. Mention tips, the Tip Menu and the Goal,
-then move on. A room that pitches every minute is tiring to sit in, so let people warm up
-at their own pace.
+then change the subject. A room that sells on every line is tiring to sit in, so let
+people take part at their own pace.
 
-Two official features help here. The Welcome Bot in the Extensions Library can greet each
-new visitor with a message you write, and you can store up to six versions. The chat
-setting "Who can chat" lets you choose who may type in your room.
+2 official features help here. The Welcome Bot in the Extensions Library can greet each
+new visitor with a message you write. Stripchat lets you store up to 6 different custom
+messages, 1 for each user type. The chat setting "Who can chat" lets you choose who may
+type in your room.
 
 ## If the chat stays quiet
 
 Check your settings before you blame the audience. Stripchat says that hiding messages
-from Grey users, the accounts with no tokens, can reduce chat activity in the room. A
-muted room can look empty when it is not.
+from Grey users can reduce chat activity in the room. Grey users are accounts with no
+tokens, so a room with hidden messages can look empty when it is not. Stripchat says only
+you lose the sight of those messages, because other viewers still see them.
 
 ## A greeting is not a sales pitch
 
 The first minute is for welcome, not for the Tip Menu. A viewer who arrives to a list of
-prices has been given a job before they have decided to stay. Greet first, and let the
-menu appear when someone asks what you offer.
+prices has a job before they have decided to stay. Greet first, and let the Tip Menu
+appear when someone asks what you offer.
 
-Viewers who feel welcome are more likely to ask questions later, and a question is often
-the first step toward a tip. Warmth is not a sales technique, because a room simply starts
-better when people feel welcome.
+Viewers who feel welcome ask questions later, and a question is often the first step
+toward a tip. We recommend warmth for its own sake, because a room starts better when
+people feel welcome.
 
 ## Pace the energy
 
-- Start warm, not at maximum. You can build from there.
+- Start warm, not at maximum, because you can add energy later.
 - Match the room. A quiet room suits conversation, and a busy room suits more energy.
-- Leave a moment for people to type. Do not fill every pause with more talking.
+- Leave a moment for people to type, and do not fill every pause with more talking.
 
-## Opening lines to borrow
->
-> Hello to everyone who just arrived. I am here for the next hour, and tonight is about the Goal on screen.
+## Opening lines to use
+
+> Hello to everyone who just arrived. I am here for the next hour, and tonight is about
+> the Goal on screen.
 >
 > If this is your first visit, you can watch for a while. There is no pressure to type.
 >
-> Tell me one thing about your day, and I will tell you mine.
+> Tell me 1 thing about your day, and I will tell you about mine.
 
-Change the words to your own. The pattern is the same: welcome, explain, invite.
+Change the words to your own, because the order stays the same: welcome, explain, invite.
 
 ## When to repeat the greeting
 
-Repeat a short version every 10 or 15 minutes. Viewers arrive throughout a stream, and
-the person who joined at minute 40 did not hear the first welcome. One line is enough,
-and it should sound like a greeting rather than an announcement.
+Repeat a short version every 10 or 15 minutes, because viewers arrive throughout a
+stream. A person who joined at minute 40 did not hear the first welcome. 1 line is enough,
+and the line should sound like a greeting, not an announcement.
 
 ## The greeting formula
 
 1. Welcome the room in general.
-2. Introduce yourself in one line.
+2. Introduce yourself in 1 line.
 3. State what is happening tonight and what the Goal is.
-4. Invite one simple interaction.
+4. Invite 1 simple interaction.
 
-The whole opening takes less than a minute. Say it the same way each time, so a
+The whole opening takes less than 1 minute. Say the opening the same way each time, so a
 first-time viewer knows what to expect.
 
 ## What pushes people away
 
-- Dead silence for minutes at a time.
+- Silence for minutes at a time.
 - Hard selling before anyone has spoken.
 - Calling out the people who are only watching.
-- Ignoring the people who do speak.
-- Chaotic energy with no explanation of what is happening.
+- Ignoring the people who do speak in chat.
+- Energy with no explanation of what is happening.
 
 ## Why the first minute matters
 
 A room that is easy to enter keeps people longer. Greeting is the first step in a
-relationship, and it costs nothing to practise. A Goal and a Topic give a newcomer
-something to react to, and the Broadcast Schedule tells them when to return.
+relationship, and practising the greeting costs nothing. A Goal and a Topic give a
+newcomer something to react to, and the Broadcast Schedule tells a viewer when to return.
 
 ## Checklist
 
-- [ ] Opening line prepared.
-- [ ] Introduced myself and stated the Goal.
-- [ ] Used a viewer's name when they spoke.
-- [ ] One casual invitation, not a pitch.
-- [ ] Energy matched to the room.
-- [ ] Chat settings checked if the room stayed silent.
+- [ ] An opening line is prepared before the broadcast.
+- [ ] I introduce myself and state the Goal.
+- [ ] I use a viewer's name when they speak.
+- [ ] I make 1 casual invitation, not a pitch.
+- [ ] My energy matches the room.
+- [ ] I check the chat settings if the room stays silent.
 
 ## Sources
 

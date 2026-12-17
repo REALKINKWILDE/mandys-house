@@ -10,84 +10,86 @@ status: "published"
 
 # A kinder year ahead
 
-This month covered the person behind the stream: sleep, boundaries, comparison, burnout, money, confidence, voice, support, and planning. This last piece is about carrying that forward. Not with a resolution, which tends to last 2 weeks, but with a small number of decisions that make the next year easier to live.
+Many people make a resolution in January, and most resolutions describe a result you cannot control. A small decision describes what you do each week, so you can keep it during a busy month.
 
-## Start from what you know
+## Start from what this year showed you
 
-You now have evidence rather than intentions.
+You have more evidence about your work than you had 12 months ago. Your earnings records show which hours produce income, and your notes show which requests you refuse. Your calendar shows which weeks you worked without a day off. Write 5 lines in a notebook before you choose anything.
 
-- Which hours actually work for you.
-- Which requests you will and will not take.
-- What your realistic average looks like.
-- Which people you can call.
-- Which warning signs are yours.
+- The hours when you work well and your room is active.
+- The requests you always refuse, and the reason for each refusal.
+- Your average income for a normal month, taken from your records.
+- The 2 people you can call when work goes badly.
+- The signs that you need rest, such as poor sleep or a short temper.
 
-That knowledge is the year's foundation. Anything you plan should fit it rather than contradict it.
+We recommend that every decision for next year fits these 5 lines. If a decision contradicts your evidence, delete the decision, because a plan that ignores your records is only a wish.
 
-## Kindness is maintenance
+## Kindness means practical choices
 
-Being kind to yourself in this work is not indulgence. Kindness to yourself is maintenance.
+Kindness in this work is not a feeling, and we recommend that you treat kindness as a set of practical choices. Each choice protects your health or your income in a way that you can check.
 
-- Rest protects the voice, the mood, and the judgment that the job depends on.
-- Boundaries protect your willingness to keep going.
-- Support protects your ability to make good decisions under pressure.
-- Realistic expectations protect you from the comparison trap.
+- Sleep gives you the voice, the attention, and the judgement that a long show needs.
+- A clear boundary protects your willingness to work next month.
+- A support contact helps you make careful decisions when a viewer is rude or a payout is late.
+- A realistic income range protects you from comparing your quiet month with another model's best month.
 
-A model who is exhausted and resentful does not work well. A model who is rested and clear does. That is not a wellness slogan, it is how sustainable work functions.
+Tired performers make mistakes with boundaries and with money, while rested performers make fewer mistakes. Rest is a work decision, not a reward for finishing your hours.
 
-## Five decisions for the year
+## Five decisions for next year
 
-Keep it to 5. Each one should be small enough to keep on a bad week.
+Choose 5 decisions, and make each decision small enough to keep during a bad week.
 
-1. **An hours ceiling.** A maximum, not a target, written down.
-2. **A real day off.** Scheduled before the week fills.
-3. **One boundary held consistently.** The one that matters most.
-4. **A monthly money hour.** Payouts, tax, and records, once a month.
-5. **One support contact kept warm.** A message, not a crisis call.
+1. Set an hours maximum for each week and add it to your calendar.
+2. Choose 1 day each week with no streaming and no work messages.
+3. Choose 1 boundary that you keep every time, such as a request you always refuse.
+4. Book 1 hour each month for money, including payouts, receipts, and tax records.
+5. Choose 1 support contact and message that person once a month, before you need help.
 
-## What not to promise yourself
+An hours maximum is not a target, so stop and rest if you reach your maximum early.
 
-- A number you cannot control, because rankings and traffic move for reasons outside you.
-- A perfect record. You will break a boundary once, and the recovery matters more than the streak.
-- A timeline for success, because there is no honest schedule for this work.
-- That you will never change your mind.
+## Do not promise yourself these things
 
-## Revisit, do not restart
+Some promises fail because they depend on other people, and we recommend that you leave 4 promises out of your plan.
 
-The failure mode is the January reset: everything changes, then everything reverts. Avoid it by reviewing instead of restarting.
+- A specific income for the year, because traffic and ranking change for reasons outside your control.
+- A perfect record on every boundary, because you will say yes once when you are tired.
+- A timeline for success, because no honest schedule exists for this work.
+- A rule that you will never change your mind, because a good plan changes when your evidence changes.
 
-- Check the 5 decisions monthly, briefly.
-- Adjust one thing at a time.
-- Keep the wins log going.
-- Reread your values quarterly.
-- Do a sustainability review each quarter.
+Repair after a broken boundary matters more than a perfect count of good weeks.
 
-## A note on the platform
+## Review the year instead of restarting it
 
-Stripchat's Help Centre describes token value, payout percentages, StripScore, and promotions as current platform information, and those details can change. Check the live articles and your dashboard rather than relying on any guide, including this one.
+A January reset usually fails in the same way, because everything changes in the first week. By March you follow your old routine again, and the energy from January is gone. A review costs less energy than a reset and gives you information you can use.
 
-The platform describes a new-model promotion of up to 30 days and 80 streaming hours, ending when either limit is reached. Do not use it as a reason to overwork.
+- Check the 5 decisions once a month for 10 minutes.
+- Change 1 decision at a time so you can see the result of that change.
+- Keep a short record of what went well, such as a calm show or a payout that arrived on time.
+- Read your values each quarter and check that your decisions still match them.
 
-## A year you can picture
+## Check the platform details
 
-No article can promise that next year will be better. A plan can make the year more legible: fewer surprises, clearer limits, a steadier floor, and people around you. That is a reasonable thing to aim at, and it is enough.
+Stripchat's Help Centre describes the token value, payout percentages, StripScore, and the new-model promotion. Stripchat can change those details at any time, so check the live articles and your dashboard instead of trusting any guide. Stripchat describes the new-model promotion as up to 30 days and 80 streaming hours, and the promotion ends when either limit is reached. Do not treat the promotion as a reason to work more hours than your health allows.
 
-Nothing here is medical or financial advice. For anything clinical, financial, or legal, speak to a qualified local professional.
+## What a good year looks like
+
+No article can promise that next year will earn more, but a plan can make the year more predictable. Fewer surprises and clearer limits are reasonable aims, and they are enough for a good year. This article gives general information only. For a medical, legal, or tax question, speak to a qualified local professional.
 
 ## Checklist
 
-- [ ] Evidence from this year written down.
-- [ ] Hours ceiling set.
-- [ ] Day off scheduled in advance.
-- [ ] One boundary chosen to hold consistently.
-- [ ] Monthly money hour booked.
-- [ ] Support contact kept warm.
-- [ ] No promises about uncontrollable numbers.
-- [ ] Monthly review, quarterly values and sustainability checks.
+- [ ] 5 lines of evidence from this year are written in your notebook.
+- [ ] An hours maximum for each week is entered in your calendar.
+- [ ] 1 day each week is marked with no streaming and no work messages.
+- [ ] 1 boundary is written in a single sentence that you can repeat.
+- [ ] A money hour is booked for each month of the next quarter.
+- [ ] 1 support contact has received a message from you this month.
+- [ ] A review date is set for the first week of next month.
+- [ ] The token value and promotion articles are checked in your dashboard today.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [What is a promo period for new models?](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 17 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
-- Stripchat Help Centre — [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) is the rule document to check before you describe any restriction (checked 17 December 2026).
+- Stripchat Help Centre: [What is a promo period for new models?](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) describes the limits of the new-model promotion (checked 17 December 2026).
+- Stripchat Help Centre: [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) states the token value for models (checked 17 December 2026).
+- Stripchat Help Centre: [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) explains the payout percentage in the model's terms (checked 17 December 2026).
+

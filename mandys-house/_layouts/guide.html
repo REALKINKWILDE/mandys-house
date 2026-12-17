@@ -54,6 +54,8 @@ layout: default
   {%- assign continue_rt = 0 -%}
 {%- endif -%}
 
+{%- assign updated = page.updated | default: page.date -%}
+
 <main id="main">
   <section class="guide-hero" data-level="{{ page.level }}">
     <div class="wrap">
@@ -84,6 +86,12 @@ layout: default
           <span aria-hidden="true">·</span>
           <span>{{ level.kicker }}</span>
         </p>
+        {%- comment -%}
+          Trust line in the hero: byline, review date, source count and the
+          standards page, before the reader commits to the article. The full
+          trust footer after Sources is unchanged and reads the same data.
+        {%- endcomment -%}
+        {% include guide-updated.html date=updated content=content mode="compact" %}
       </div>
     </div>
   </section>
@@ -156,7 +164,6 @@ layout: default
         {{ content }}
       </div>
 
-      {%- assign updated = page.updated | default: page.date -%}
       {% include guide-updated.html date=updated content=content %}
 
       <div class="reader-finish" data-reader-finish>
@@ -183,6 +190,71 @@ layout: default
 
       {%- if page.related %}
         {% include related-guides.html items=page.related skip=prevg.url skip2=nextg.url %}
+      {%- endif %}
+
+      {%- comment -%}
+        From the journal: live posts whose guide mapping (the post's `guide:`
+        front matter, else _data/article_guides.yml `by_post`) points at this
+        guide. site.posts already excludes future-dated posts; roundups are
+        not journal articles, so only layout `post` is listed.
+      {%- endcomment -%}
+      {%- assign journal_count = 0 -%}
+      {%- for p in site.posts -%}
+        {%- if p.layout == 'post' -%}
+          {%- assign p_map = site.data.article_guides.by_post[p.slug] -%}
+          {%- assign p_guide = p.guide | default: p_map.url -%}
+          {%- if p_guide and p_guide != '' -%}
+            {%- if p_guide == page.url -%}
+              {%- assign journal_count = journal_count | plus: 1 -%}
+            {%- else -%}
+              {%- assign p_needle = '/' | append: p_guide | append: '/' -%}
+              {%- assign p_hay = page.url | append: '/' -%}
+              {%- if p_hay contains p_needle -%}
+                {%- assign journal_count = journal_count | plus: 1 -%}
+              {%- endif -%}
+            {%- endif -%}
+          {%- endif -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- if journal_count > 0 %}
+        <section class="related related--journal" aria-labelledby="journal-from-title">
+          <h2 class="related__title" id="journal-from-title">From the journal</h2>
+          <ul class="related__list">
+            {%- assign journal_shown = 0 -%}
+            {%- for p in site.posts -%}
+              {%- if p.layout == 'post' -%}
+                {%- assign p_map = site.data.article_guides.by_post[p.slug] -%}
+                {%- assign p_guide = p.guide | default: p_map.url -%}
+                {%- assign p_match = false -%}
+                {%- if p_guide and p_guide != '' -%}
+                  {%- if p_guide == page.url -%}
+                    {%- assign p_match = true -%}
+                  {%- else -%}
+                    {%- assign p_needle = '/' | append: p_guide | append: '/' -%}
+                    {%- assign p_hay = page.url | append: '/' -%}
+                    {%- if p_hay contains p_needle -%}
+                      {%- assign p_match = true -%}
+                    {%- endif -%}
+                  {%- endif -%}
+                {%- endif -%}
+                {%- if p_match -%}
+                  <li>
+                    <a href="{{ p.url | relative_url }}">
+                      <span class="related__name">{{ p.title }}</span>
+                      <time datetime="{{ p.date | date_to_xmlschema }}">
+                        {{- p.date | date: '%-d %b %Y' -}}
+                      </time>
+                    </a>
+                  </li>
+                  {%- assign journal_shown = journal_shown | plus: 1 -%}
+                  {%- if journal_shown >= 6 -%}
+                    {%- break -%}
+                  {%- endif -%}
+                {%- endif -%}
+              {%- endif -%}
+            {%- endfor -%}
+          </ul>
+        </section>
       {%- endif %}
 
       {% include guide-reference-shelf.html %}

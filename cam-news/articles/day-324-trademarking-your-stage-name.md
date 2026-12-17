@@ -10,132 +10,109 @@ status: "published"
 
 # Trademarking your stage name
 
-A stage name is a brand asset. It is how viewers find you, how collaborators refer to you, and how your
-content is credited. Protecting it is part brand planning and part legal question.
+Your stage name is how viewers find you, how collaborators refer to you, and how your content is credited. Protecting the name is part of brand planning and part legal question, because trademark law works country by country.
 
-This article gives general information only. It is not legal advice. Trademark law works country by
-country, and a local professional should handle anything formal.
+This article gives general information only, and it is not legal advice. Ask a local professional to handle anything formal.
 
 ## Why the name matters
 
-- It is the search term viewers use.
-- The same name across platforms builds recognition.
-- It links content to you, not to an imitator.
-- A distinctive name is easier to license or defend.
-- A known name can outlast 1 platform.
+- The name is the search term that viewers type to find you.
+- The same name on several platforms builds recognition over time.
+- A distinctive name is easier to license and easier to defend.
+- A name that viewers already know can outlast 1 platform.
 
 ## What a trademark is
 
-A trademark identifies where goods or services come from. Registration gives stronger rights in one
-country, but registration is not the only way rights appear.
+A trademark identifies where goods or services come from. Registration gives stronger rights in 1 country, but registration is not the only way that rights appear. In some countries, use alone creates limited rights, and in other countries registration matters much more.
 
-In some countries, use alone creates limited rights. In others, registration matters much more. The
-details are local.
+There are also classes of goods and services, and a registration in 1 class does not cover everything. Entertainment services and online content may sit in different classes, depending on the system.
 
-There are also classes of goods and services. A registration in one class does not cover everything.
-Entertainment services and online content may sit in different classes, depending on the system.
+## Check the name before you commit
 
-## Check before you commit
+- Search the platform for models who already use the same name.
+- Search social handles and domain names for the same spelling.
+- Search the trademark register in your country for similar names.
+- Search for a well-known brand that might object to your name.
 
-Before you invest in a name:
-
-- Search the platform for models who already use it.
-- Search social handles and domain names.
-- Search the trademark register in your country.
-- Search for a well-known brand that might object.
-
-A name that is already in use is expensive to change later.
+A name that is already in use costs money and time to change later.
 
 ## Make it distinctive
 
-- Avoid words that simply describe the service.
+- Avoid words that only describe the service that you offer.
 - Avoid names that sit close to existing brands, especially famous ones.
-- Check pronunciation and spelling in your viewers' languages.
-- Check that the handle is free on the platforms you use.
+- Check the pronunciation and the spelling in your viewers' languages.
+- Check that the handle is free on every platform that you use.
 
-A distinctive name is easier to protect and easier to remember.
+A distinctive name is easier to protect, and it is also easier to remember.
 
-## Secure the easy assets first
+## Secure the easy parts first
 
-Registration is slow. Handles are fast.
+Registration is slow and handles are fast, so start with the assets that take 1 afternoon.
 
-- Register the handle on the platforms you use, including ones you may add later.
-- Register the matching domain if the price is fair.
-- Use one spelling everywhere.
-- Write down the date you first used the name in public.
+- Register the handle on the platforms that you use, including ones you may add later.
+- Register the matching domain name if the price is fair.
+- Use 1 spelling everywhere, including in captions and in alt text.
+- Note the date when you first used the name in public.
 
-Stripchat lets an independent model change a username once every 60 days. Studio models must ask the
-studio to make the change. The new name must never have been used on Stripchat and must not be taken by
-someone else.
+## Stripchat's username rules
 
-You cannot return to an old username, so treat yours as part of the brand from day 1. By default, viewers
-can still find you by the old name. Stripchat offers a box for a fresh start if you do not want that.
+Stripchat says that you can change your username once every 60 days, and that an independent model can make the change alone. Studio models must ask the studio, because only the studio can change the username.
+
+The new username must never have been used on Stripchat, and nobody else must already hold the name. You cannot return to an old username after a change, so treat the current name as part of the brand from day 1.
+
+By default, viewers can still find you by the old username, which appears in search results next to the new name. Viewers can also open your profile through the old profile link. Stripchat offers a special box in My Username if you want a fresh start without the old name.
 
 ## Decide whether to register
 
-Consider registration when:
+Consider registration when the name is central to your income and you are investing in brand assets. Consider it also when you license work, work with others, or plan to work for years.
 
-- The name is central to your income.
-- You are investing in brand assets.
-- You are licensing work or working with others.
-- You have found someone else using the name.
-- You plan to work for years.
-
-Consider waiting when:
-
-- The name may still change.
-- You cannot afford the filing and the renewals.
-- You have not checked whether the name is free.
+Wait when the name may still change, or when you cannot afford the filing and the renewals. Wait also when you have not checked yet whether the name is free in your country.
 
 ## What registration cannot do
 
-- It does not stop every copy by itself.
-- It does not cover every country.
-- It does not replace the platform's reporting routes.
+- It does not stop every copy of your work by itself.
+- It does not cover every country in the world.
+- It does not replace the platform's own reporting options.
 - It does not turn a weak name into a strong one.
 
-Enforcement is separate work, and it is often expensive.
+Enforcement is separate work, and it is often expensive, so plan for it.
 
 ## Practical enforcement
 
-- Report impersonation through the platform's report form.
-- Send a cease-and-desist letter, usually through a lawyer.
-- Use takedown routes for content used without permission.
-- Keep evidence: screenshots with dates, links and context.
+- Report impersonation through the platform's own reporting options.
+- Send a letter that asks the person to stop, usually through a lawyer.
+- Use takedown routes for content that is used without your permission.
+- Keep evidence such as screenshots with dates, links, and context.
 
-Stripchat offers a copyright takedown request form, called DMCA, under Settings and Privacy. Stripchat
-says a third party runs the service and that removal can take a few months. Stripchat also says it has no
-control over the requests.
-
-Takedown is not a guaranteed result, so plan for partial success.
+Stripchat offers a copyright takedown service in Settings and Privacy, and Stripchat says a third-party company runs the service. Stripchat says that removal can take a few months and that it has no control over the requests. Takedown is not a guaranteed result, so plan for partial success.
 
 ## Costs and upkeep
 
-Registration usually means filing fees, possibly agent fees, and renewal every few years. Budget for the
-whole life of the mark, including renewals. Ask for the yearly cost before you file.
+Registration usually means filing fees and possibly agent fees, with renewal every few years. Budget for the whole life of the mark, including each renewal. Ask for the yearly cost before you file anything.
 
 ## Common mistakes
 
-- Choosing a name you cannot register, because it is generic or too close to another.
-- Not searching first, then finding a conflict after you build an audience.
+- Choosing a name that you cannot register, because it is generic or too close to another.
+- Not searching first, then finding a conflict after you have built an audience.
 - Registering in the wrong class, so the mark does not cover your activity.
-- Assuming one country covers the world. It does not.
-- No evidence of use. Dates and records matter.
+- Assuming that 1 country covers the world, because it does not.
+- No evidence of use, when dates and records matter in a dispute.
 
 ## Checklist
 
-- [ ] Name searched on the platform and on social handles.
-- [ ] Trademark register searched locally.
-- [ ] Name checked for distinctiveness.
-- [ ] Handles and domain secured where affordable.
-- [ ] First-use date recorded.
-- [ ] Registration decision made with advice.
-- [ ] Classes and countries identified.
-- [ ] Renewal and enforcement costs budgeted.
+- [ ] The name is searched on the platform and across social handles.
+- [ ] The trademark register in your country is searched for similar names.
+- [ ] The name is checked for distinctiveness and for pronunciation.
+- [ ] Handles and a matching domain are secured where affordable.
+- [ ] The date of first public use is noted with evidence.
+- [ ] The registration decision is made with local legal advice.
+- [ ] The classes and the countries for filing are identified.
+- [ ] Renewal costs and enforcement costs are budgeted in advance.
 
 ## Sources
 
-- Stripchat Help Centre — [How to change username](https://support.stripchat.com/hc/en-us/articles/11343002422545-How-to-change-username) (checked 17 December 2026).
-- Stripchat Help Centre — [How to take down my content that is used on other sites](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).
-- Stripchat Help Centre — [How can I report users and models for violating the rules](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre: [How to change username](https://support.stripchat.com/hc/en-us/articles/11343002422545-How-to-change-username) explains how to change your username (checked 17 December 2026).
+- Stripchat Help Centre: [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) explains the takedown process for copied content (checked 17 December 2026).
+- Stripchat Help Centre: [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) explains how to report a rule breach (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) is the rule document to check before you describe any restriction (checked 17 December 2026).
+

@@ -11,85 +11,112 @@ status: "published"
 
 # SEO & Marketing Part 3: Writing a bio that ranks and converts
 
-Your profile has two jobs. It has to get found, and it has to make a stranger decide to stay. Most profiles do the first job and lose the visitor in the second.
+Your profile has 2 jobs. The profile has to get found, and the profile has to make a stranger
+decide to stay. Most profiles do the first job and lose the visitor on the second job.
 
 ## What the profile is
 
-Stripchat calls the sections of your profile **custom panels**. You create them yourself. A panel can hold a title, a description and an image with a link. You can add as many panels as you like and drag them into the order you want.
+Stripchat calls the sections of your profile custom panels, and you create the panels
+yourself. A panel can hold a title, a description and an image with a link. You can add as
+many panels as you like and drag the panels into the order you want.
 
-Your avatar and profile text sit under My Profile. A background photo or video is part of the profile too, and Stripchat states that adding one helps your StripScore.
+Your avatar and profile text sit under My Profile. A background photo or video is part of
+the profile too, and Stripchat states that adding a background helps your StripScore.
 
 So you are not filling in a form. You are building a page.
 
 ## Limits to know before you design
 
-- **Avatars must be non-nude.** Stripchat asks that sensitive body parts are covered. The image must show the real performer, with no minors, no prohibited content and no watermarks.
-- **Cover images follow the same rules.** Stripchat requires a cover image before you can start a broadcast.
-- **Keep text tied to your show.** Stripchat's Topic guidance asks for show and profile content. Apply the same rule to your panels.
-- **Panel images** must be PNG, JPG or GIF, and no larger than 5 MP.
+- Avatars must be non-nude. Stripchat asks that sensitive body parts are covered. The image
+  must show the real performer, with no minors, no prohibited content and no watermarks.
+- Cover images follow the same rules. Stripchat requires a cover image before you can start
+  a broadcast.
+- Keep text tied to your show. Stripchat's Topic guidance asks for show and profile content,
+  so apply the same rule to your panels.
+- Panel images must be PNG, JPG or GIF, and no larger than 5 MP.
 
-## The four-second test
+## The 4-second test
 
-Read your first panel as a stranger who is deciding whether to click. It needs four answers:
+Read your first panel as a stranger who is deciding whether to click. The panel needs 4
+answers:
 
-1. **Who** are you? A picture a person can form in their head.
-2. **What happens** in the room? Chat, games, music, shows.
-3. **When** are you live? Plain words, not a timezone puzzle.
-4. **Why stay?** One line of personality that sounds like you.
+1. Who are you? A picture a person can form in their head.
+2. What happens in the room? Chat, games, music, shows.
+3. When are you live? Plain words, not a timezone puzzle.
+4. Why stay? 1 line of personality that sounds like you.
 
-If a stranger cannot answer all four, the profile is doing neither job.
+If a stranger cannot answer all 4 questions, the profile is doing neither job.
 
 ## A structure that works
 
-**Panel 1: the opening, 2 or 3 lines.** Put your strongest phrase in a sentence you would say out loud. A viewer should meet the words they searched for in the first line.
+### Panel 1: the opening, 2 or 3 lines
 
-**Panel 2: what a session looks like.** Three or four short points. What you do, what you do not do, how the room runs. This is where you turn away the wrong kind of visitor before they arrive.
+Put your strongest phrase in a sentence you would say aloud. A viewer should meet the words
+they searched for in the first line.
 
-**Panel 3: schedule.** Stripchat's model guide suggests posting your schedule on your profile. The Broadcast Schedule widget does this for you. Written times beat "message me for times".
+### Panel 2: what a session looks like
 
-**Panel 4: one pointer.** A single line about your Tip Menu, your Fan Club or your gallery. One call to action, not three.
+Write 3 or 4 short points: what you do, what you do not do, and how the room runs. Panel 2
+is where you turn away the wrong kind of visitor before that visitor arrives.
 
-**Panel 5: the human detail.** A hobby, a pet, a running joke. This is the part that turns a visitor into a regular.
+### Panel 3: schedule
+
+Stripchat's model guide suggests posting your schedule on your profile, and the Broadcast
+Schedule widget does this for you. Written times beat "message me for times".
+
+### Panel 4: 1 pointer
+
+A single line about your Tip Menu, your Fan Club or your gallery. 1 call to action, not 3.
+
+### Panel 5: the human detail
+
+A hobby, a pet, a running joke. Panel 5 is the part that turns a visitor into a regular.
 
 ## Writing rules
 
-- **Short sentences.** Nine words beat nineteen.
-- **Second person.** "You will find me here at 20:00" beats "The model offers evening shows".
-- **Concrete beats abstract.** "Two cats and a deadlift habit" beats "animal lover".
-- **No walls of capitals, no repeated emoji.** They read as noise.
-- **No invented scarcity.** "Only tonight" every night teaches viewers to ignore you.
-- **No promises you cannot control.** Not income, not exclusivity, not ranking.
+- Short sentences. 9 words beat 19 words.
+- Second person. "You will find me here at 20:00" beats "The model offers evening shows".
+- Concrete beats abstract. "2 cats and a deadlift habit" beats "animal lover".
+- No walls of capitals and no repeated emoji, because both read as noise.
+- No invented scarcity. "Only tonight" every night teaches viewers to ignore you.
+- No promises you cannot control: not income, not exclusivity, not ranking.
 
 ## What happens after the click
 
-Your text is only half the work. The other half is the page around it.
+Your text is only half the work. The other half is the page around the text.
 
-- **Feed and Fan Club tab.** Stripchat shows a combined tab on your profile. If it is empty, the profile looks abandoned.
-- **Gallery.** Public albums count toward StripScore, and viewers browse them while you are offline or in a Private show.
-- **Topic and Goal.** Once a viewer is in the room, a clear Topic says what they walked into. A Goal says what their tip will pay for. Stripchat requires you to perform a Goal once it is completed.
+- Feed and Fan Club tab: Stripchat shows a combined tab on your profile. An empty tab makes
+  the profile look abandoned.
+- Gallery: public albums count toward StripScore, and viewers browse the albums while you
+  are offline or in a private show.
+- Topic and Goal: once a viewer is in the room, a clear Topic says what the viewer walked
+  into. A Goal says what a tip will pay for, and Stripchat requires you to perform a Goal
+  once the Goal is completed.
 
-## Rewrite it in 20 minutes
+## Rewrite the profile in 20 minutes
 
-1. Open your profile on a phone, not a laptop. Most viewers will see it there.
-2. Time yourself reading it. More than 10 seconds means it is too long.
-3. Delete the first line. Does it still work? If yes, the line was a warm-up.
-4. Swap one abstract word for a concrete one.
-5. Check your main phrase appears once, in the first panel.
-6. Ask one regular what they think you do, from the profile alone.
+1. Open your profile on a phone, not a laptop, because most viewers will see the profile on
+   a phone.
+2. Time yourself reading the profile. More than 10 seconds means the profile is too long.
+3. Delete the first line. Does the profile still work? If the profile still works, the line
+   was a warm-up.
+4. Swap 1 abstract word for a concrete word.
+5. Check that your main phrase appears once, in the first panel.
+6. Ask 1 regular what they think you do, from the profile alone.
 
 ## What comes next
 
-Part 4 covers tags, topics and categories. Those fields decide who sees the profile at all.
+Part 4 covers tags, topics and categories. The 3 fields decide who sees the profile at all.
 
 ## Checklist
 
-- [ ] The first line passes the four-second test.
+- [ ] The first line passes the 4-second test.
 - [ ] The main phrase appears once, naturally.
 - [ ] The schedule is written, not implied.
-- [ ] One call to action, not three.
-- [ ] Avatar and cover meet the image guidelines.
+- [ ] There is 1 call to action, not 3.
+- [ ] The avatar and cover meet the image guidelines.
 - [ ] Feed has a recent post.
-- [ ] Read on a phone and timed.
+- [ ] The profile is read on a phone and timed.
 
 ## Sources
 

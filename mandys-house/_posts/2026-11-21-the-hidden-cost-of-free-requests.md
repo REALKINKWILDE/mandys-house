@@ -9,27 +9,27 @@ description: "Free requests arrive in every stream: can you do the thing quickly
 reading_time: 4
 layout: post
 ---
-Every stream produces them: can you do the thing, just quickly, for free. Sometimes the request is charming, but over a year it becomes a real cost that most models never count.
+Every stream produces free requests: can you do the thing, just quickly, for no tokens. One request can be a kind gesture, and over a year the total becomes a real cost that most models never count.
 
-## What a free request really costs you
+## What a free request costs you
 
 Three costs never appear on your earnings page.
 
-Time is the first cost: five minutes is five minutes, and ten free five-minute requests use most of an hour that had a price.
+Time is the first cost. Five minutes is five minutes, and 10 free five-minute requests use most of an hour that had a price.
 
-Menu credibility is the second cost. If the thing costs 100 tokens on your Tip Menu and you do it free, the menu stops being a price list. The next viewer who pays 100 tokens learns that patience is worth more than tokens.
+Menu credibility is the second cost. If the thing costs 100 tokens on your Tip Menu and you do it free, the menu stops being a price list. The next viewer who pays 100 tokens learns that waiting produces a lower price than paying.
 
-Audience composition is the third cost, because a room where free requests work attracts viewers who want free requests. They are not bad people, but they are the wrong audience for a paid menu.
+Audience composition is the third cost. A room where free requests work attracts viewers who want free requests. Those viewers are not bad people, but the room becomes a poor match for a paid menu.
 
 ## The arithmetic of a free request
 
-Use Stripchat's stated token value of USD 0.05 for this example. A free five-minute request priced at 60 tokens is a USD 3 gift. Six of those in a week is USD 18, which is USD 936 in a year of menu income given away.
+Use Stripchat's stated token value of USD 0.05 for this example. A free five-minute request priced at 60 tokens is USD 3. Six of those requests in 1 week is USD 18. Over 52 weeks, USD 18 each week is USD 936 of menu income given away.
 
-You do not need to treat every request as a transaction, but see the total once so the decision is deliberate.
+You do not need to treat every request as a transaction. Look at the annual total once so that the decision is deliberate.
 
 ## Why saying yes feels easier
 
-Honesty helps here, because the fix depends on the reason:
+Naming the reason helps, because the fix depends on the reason:
 
 - Saying no feels rude, although a menu is a menu.
 - The room is quiet, and something feels better than nothing.
@@ -37,68 +37,69 @@ Honesty helps here, because the fix depends on the reason:
 - The real issue is a boundary problem rather than a pricing problem.
 - You answered before you thought, which happens to everyone.
 
-## What the rules say about your requests
+## What the rules say about requests
 
-Stripchat's Community Guidelines draw the line more clearly than many models expect.
+Stripchat's Community Guidelines set the line more clearly than many models expect.
 
 - Requests outside the menu are yours to accept or refuse. You are never obliged to accept something you do not want to perform.
-- Once you agree and the viewer pays, it becomes a commitment.
-- If you cannot perform a tipped item, the guidelines give you two options: agree an alternative with the viewer, or refund. If the viewer does not accept the alternative, refund.
+- Once you agree and the viewer pays, the activity becomes a commitment.
+- If you cannot perform a tipped item, the guidelines give you 2 options: agree an alternative with the viewer, or refund. If the viewer does not accept the alternative, refund.
 
-A warm yes is not free, because it becomes a commitment the moment tokens arrive, which is why the redirects below matter.
+A warm yes is not free, because the yes becomes a commitment the moment tokens arrive. The commitment is why the replies below matter.
 
 ## How to redirect a request politely
 
-You do not need to refuse, only to offer a clear alternative.
+You do not need to refuse. You only need to offer a clear alternative.
 
 To send the request to your menu, say: "That is on the menu at 60 tokens, so tap it and I will do it now."
 
-To offer a shorter version, say: "The full thing is 60 tokens, but I will do a short version for free."
+To offer a shorter version, say: "The full thing is 60 tokens, but I will do a short version for no tokens."
 
 To move the request to a later slot, say: "That is a Saturday thing, so remind me then and it goes first."
 
 To point to a Group show, say: "That is the kind of thing we do in the Group show, at 10 tokens a minute."
 
-To give a firm no, say: "That is not something I do, but anything on the menu is fair game."
+To give a firm no, say: "That is not something I do, but anything on the menu is fine."
 
-Each reply keeps the conversation warm while keeping the price intact.
+Each reply keeps the conversation warm while keeping the price unchanged.
 
-## The one free thing rule for a stream
+## A rule for 1 free thing each stream
 
-A useful policy is one small free thing per stream, chosen by you. It is generous, which keeps the room warm, and it is bounded, so it cannot become a pattern. It is also your choice, so it is a gift rather than a demand.
+A useful policy is 1 small free thing per stream, chosen by you. The policy is generous, which keeps the room warm, and the policy is bounded, so it cannot become a pattern. The choice is also yours, so the free thing is a gift rather than a demand.
 
-Say it out loud: "That is tonight's free one" turns an expectation into a finished transaction.
+Say the limit aloud. "That is tonight's free one" turns an expectation into a finished exchange.
 
 ## Regulars are a separate case
 
-Regulars are different, because they have paid repeatedly, and treating them like strangers is cold and bad for business.
+Regulars are different, because they have paid repeatedly, and treating a regular like a stranger is cold and bad for business.
 
-The difference is reciprocity rather than niceness: a regular who tips weekly can ask for a small thing occasionally.
+The difference is reciprocity rather than niceness:
 
-- A stranger who has never tipped and asks immediately is asking for something else.
+- A regular who tips weekly can ask for a small thing occasionally.
+- A stranger who has never tipped and asks immediately is making a different request.
 - A regular who starts asking for more each week is testing whether the relationship has a price.
 
-Keep a note of who actually supports you, because generosity should reach them first.
+Keep a note of who actually supports you, because generosity should reach those viewers first.
 
 ## When you already said yes
 
-You will say yes by accident sometimes. The recovery is one sentence, with no apology, no drama and no explanation of your finances: "I did that free yesterday because the room was quiet, but it is on the menu normally, so from tonight it is 60 tokens."
+You will say yes by accident sometimes. The correction is 1 sentence, with no apology, no drama and no explanation of your finances. Say: "I did that free yesterday because the room was quiet, but it is on the menu normally, so from tonight it is 60 tokens."
 
 ## Predictable rooms are easier to buy from
 
-Rooms that pay are not rooms where nobody asks for anything free. They are rooms where the answer is predictable, so viewers know what costs what and know the answer will be the same every time. Unpredictability is the real problem, rather than free requests.
+Rooms that earn well are not rooms where nobody asks for anything free. Rooms that earn well are rooms where the answer is predictable. Viewers know what costs what, and they know the answer will be the same each time. Unpredictability is the real problem, rather than free requests.
 
 ## Checklist
 
 - [ ] Menu price known for everything viewers ask for.
 - [ ] Redirect scripts ready for the menu, a short version, a later slot and a no.
-- [ ] One-free-thing policy decided and stated.
-- [ ] Regular and stranger treated differently.
+- [ ] A 1-free-item policy decided and stated.
+- [ ] Regulars and strangers treated differently.
 - [ ] Correction script ready for a free thing you regret.
 - [ ] Weekly count of free requests kept, just to see the number.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu). Stripchat Help Centre, checked 17 December 2026.
+- [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models). Stripchat Help Centre, checked 17 December 2026.
+- [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines). Stripchat Help Centre, checked 17 December 2026.

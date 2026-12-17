@@ -6,36 +6,40 @@ category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 6
 description: "A bio has one job: help a viewer decide in five seconds whether this room is for them and what to do next. A simple sentence shape does that work."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-A bio does not need to describe your whole personality. It needs to help a viewer decide
-in five seconds: is this room for me, and what do I do next? A vague bio loses the click
-that your streaming time already earned.
+A bio does not need to describe your whole personality. The bio needs to help a viewer
+decide in 5 seconds: is this room for me, and what do I do next? A vague bio loses the
+click that your streaming time already earned.
 
 ## The formula
 
->
 > I am [name], a [what you are] for viewers who want [what they get]. My shows feel
 > [tone], and the best place to start is [one action].
 
-Fill it in, then cut it by a third. Here are three example shapes, with the names left
-blank:
->
-> I am [name], a gamer next door for people who want playful chat. My shows feel like hanging out with a friend, so start by saying hello.
->
-> I am [name], a cosplay performer for viewers who love character play. Expect a theme every week, and start with the wheel.
->
-> I am [name], a late-night host for people who want company and teasing. Start with a small tip and pick the mood.
+Complete the sentence, then cut the sentence by a third. Here are 3 example shapes, with
+the names left blank:
 
-These are examples, not templates to copy. The useful part is the shape: who you are, who
-it is for, how it feels, and one next step.
+> I am [name], a gamer next door for people who want playful chat. My shows feel like
+> hanging out with a friend, so start by saying hello.
+>
+> I am [name], a cosplay performer for viewers who love character play. Expect a theme
+> every week, and start with the wheel.
+>
+> I am [name], a late-night host for people who want company and teasing. Start with a
+> small tip and pick the mood.
+
+Use the examples as a starting point, not as templates to copy. The useful part is the shape: who you are, who
+the show is for, how the show feels, and 1 next step.
 
 ## Why one sentence works
 
-- It forces a decision. If you cannot write the sentence, the offer is not clear yet.
-- It carries the essentials: who you are, who it is for, what they get, and one action.
-- It reads on a phone, where most viewers see two lines before they scroll.
+- The sentence forces a decision. If you cannot write the sentence, the offer is not
+  clear yet.
+- The sentence carries the essentials: who you are, who the show is for, what they get,
+  and 1 action.
+- The sentence reads on a phone, where most viewers see 2 lines before they scroll.
 
 ## Where the bio sits
 
@@ -43,15 +47,15 @@ Stripchat shows your profile information in panels that you arrange and fill you
 You can add images and links to the panels, so the bio can sit at the top and the details
 can follow. Your avatar photo must not contain nudity, and all sensitive body parts must
 be covered. The cover photo appears on the broadcast window while you are offline, and
-Stripchat says you cannot start a broadcast without one.
+Stripchat says you cannot start a broadcast without 1.
 
 ## Then expand
 
 After the hook, add:
 
-- One or two lines about the style of the show.
+- 1 or 2 lines about the style of the show.
 - Your schedule and your time zone.
-- One honest detail, such as how long you have been streaming.
+- 1 honest detail, such as how long you have been streaming.
 - The same single action you used in the hook.
 
 ## What to leave out
@@ -66,37 +70,37 @@ account, but keep that account separate from your personal life.
 ## Use searchable words in a natural way
 
 Include the words a viewer would type: your niche, your language and the type of show.
-Do not stuff the sentence with keywords. Write for a person first, and the search benefit
-follows from being clear.
+Do not fill the sentence with keywords. Write for a person first, because the search
+benefit follows from being clear.
 
-Three settings support the bio. Interests are tags you choose under My Profile and then
-My Information, and Stripchat says viewers can search models by interest. Categories
-describe the room and the profile. Language is a category too, and you can choose up to
-three languages, so pick only the ones you speak well.
+3 settings support the bio. Interests are tags you choose under My Profile and then My
+Information, and Stripchat says viewers can search models by interest. Categories
+describe the room and the profile. Language is a category too, and you can choose up to 3
+languages, so pick only the languages you speak well.
 
 ## Test it
 
-Run the bio for two weeks before you judge it. If the right viewers are not staying,
-either the promise or the wording is wrong. Change one element and compare, not both at
-once. Then give the new version the same two weeks, because a single stream tells you
-very little about a written page.
+Run the bio for 2 weeks before you judge the bio. If the right viewers are not staying,
+either the promise or the wording is wrong. Change 1 element and compare, not both at
+once. Then give the new version the same 2 weeks, because 1 stream tells you very little
+about a written page.
 
 ## Common mistakes
 
-- "Welcome to my room" says nothing that another model could not say.
-- Listing features instead of what the viewer gets.
-- Five competing actions, so the viewer takes none.
+- An opener such as "Welcome to my room" says nothing that another model could not say.
+- A list of features instead of what the viewer gets.
+- 5 competing actions, so the viewer takes none.
 - A bio that promises a show the room does not deliver.
 
 ## Checklist
 
-- [ ] One-sentence formula written.
-- [ ] Niche and audience included.
-- [ ] One clear action.
-- [ ] Searchable words, not stuffed.
-- [ ] Full bio written in the profile panels.
-- [ ] Interests, category and languages set.
-- [ ] Two-week test planned.
+- [ ] The one-sentence formula is written.
+- [ ] The niche and the audience are included.
+- [ ] 1 clear action is named.
+- [ ] Searchable words are used, without keyword stuffing.
+- [ ] The full bio is written in the profile panels.
+- [ ] Interests, category and languages are set.
+- [ ] A 2-week test is planned.
 
 ## Sources
 

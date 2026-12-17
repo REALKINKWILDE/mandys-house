@@ -9,36 +9,36 @@ description: "The best schedule is the one you still keep in three months. Choos
 reading_time: 4
 layout: post
 ---
-The best schedule is not the one with the most hours. It is the one you still keep in
-three months. A timetable that survives a bad week is worth more than an ambitious one
-that ends in month one.
+The best schedule is not the one with the most hours. The best schedule is the one you
+still keep in 3 months. A timetable that survives a bad week is worth more than an
+ambitious timetable that ends in month 1.
 
 ## Start from your real life
 
 Before you choose days, answer these questions honestly:
 
-- When do you reliably have energy, not only free time?
+- When do you reliably have energy, not just free time?
 - When can you be alone and undisturbed for an hour?
-- How many hours a week can you work without dreading them?
+- How many hours a week can you work without dreading the hours?
 - When is your audience awake in the time zones you reach?
 
 Write the answers down. A schedule that ignores your energy is a plan to cancel.
 
 ## Choose fewer days, then keep them
 
-Two or three fixed days work better than five vague ones. Regulars plan around
-predictability. A schedule you abandon teaches them not to rely on you.
+2 or 3 fixed days work better than 5 vague ones. Regulars plan around predictability. A
+schedule you abandon teaches them not to rely on you.
 
-If you are new, start with two sessions a week. Add a third when the first two feel easy
+If you are new, start with 2 sessions a week. Add a 3rd session when the first 2 feel easy
 and your other work allows it.
 
-## Post it and protect it
+## Post the schedule and protect it
 
 - Add your hours with the Broadcast Schedule widget in My Profile.
-- Publish the schedule so viewers see it on your profile.
-- Tell followers they can choose "Notify when online".
-- Announce a change before the day you would have streamed.
-- Treat the time like an appointment, because other people have planned around it.
+- Publish the schedule so viewers see the schedule on your profile.
+- Tell followers about "Notify when online".
+- Announce a change before the day you would have broadcast.
+- Treat the time like an appointment, because other people have planned around the time.
 
 Stripchat shows your schedule in each viewer's own time zone, so you do not need to
 explain the conversion in every sentence of your bio.
@@ -49,66 +49,66 @@ explain the conversion in every sentence of your bio.
   off.
 - Do not stack long streams on back-to-back days.
 - Leave a gap around each stream, so you are not rushing in from another task.
-- Keep one evening a week free of any work at all.
+- Keep 1 evening a week free of any work.
 
-Stripchat also notes that fans tend to stay with models who stream often and regularly.
-That is a reason to choose a rhythm you can keep, not a reason to work through
+Stripchat also notes that fans tend to stay with models who broadcast often and regularly.
+The point is a reason to choose a rhythm you can keep, not a reason to work through
 exhaustion.
 
 ## Match the schedule to your format
 
-- A late-night host streams late, when that audience is awake.
-- A morning host can claim a quieter slot and keep it.
-- A weekend event can repeat each week, so it becomes a habit rather than a one-off.
+- A late-night host broadcasts late, when that audience is awake.
+- A morning host can claim a quieter slot and keep the slot.
+- A weekend event can repeat each week, so the event becomes a habit rather than a
+  1-off event.
 
 The slot matters less than the repetition. A modest slot that you hold every week is
-easier to remember than a busy one that moves.
+easier to remember than a busy slot that moves.
 
 ## An example week
 
-Example: two evening streams on Tuesday and Friday, from 20:00 to 22:00, with Sunday
-free. That is four hours a week, which fits around most jobs and leaves days between
-sessions.
+Example: 2 evening streams on Tuesday and Friday, from 20:00 to 22:00, with Sunday free.
+The plan is 4 hours a week, which fits around most jobs and leaves days between sessions.
 
-Write the plan in your own time zone, then check what time it lands in the zones where
-your viewers live. A time that suits you at noon may be the middle of the night for the
-audience you want to reach.
+Write the plan in your own time zone, then check what time the plan lands in the zones
+where your viewers live. A time that suits you at noon may be the middle of the night for
+the audience you want to reach.
 
-When two weeks pass without a missed session, add a third evening. If you miss two in a
-row, remove it again.
+When 2 weeks pass without a missed session, add a 3rd evening. If you miss 2 sessions in a
+row, remove the 3rd evening again.
 
 ## Review once a month
 
 - Which sessions had the best energy and the best income per hour?
-- Are you keeping the plan, or quietly skipping it?
+- Are you keeping the plan, or quietly skipping the plan?
 - Does the schedule still fit your job, study or family?
 
-Adjust one thing, then hold the new version for a month. If you change everything at
-once, you cannot tell what helped.
+Adjust 1 thing, then hold the new version for a month. If you change everything at once,
+you cannot tell what helped.
 
 ## When you miss a session
 
-Missing one session is normal and needs no apology tour. A short note in the room or on
-your profile the next time you are live is enough. Missing two in a row is a signal, so
-look at the plan before you look at your motivation. The slot may be wrong for your week,
-and a smaller plan you keep is better than a larger one you abandon.
+Missing 1 session is normal and needs no long apology. A short note in the room or on your
+profile the next time you are live is enough. Missing 2 in a row is a signal, so check the
+plan before you check your motivation. The slot may be wrong for your week, and a smaller
+plan you keep is better than a larger plan you abandon.
 
 ## Common mistakes
 
-- Promising hours in week one that you cannot keep in week three.
+- Promising hours in week 1 that you cannot keep in week 3.
 - Changing the schedule every week.
-- Streaming while exhausted because the calendar says so.
+- Broadcasting while exhausted because the calendar says so.
 - Saying nothing when plans change.
 - Copying another model's hours without checking your own time zone.
 
 ## Checklist
 
-- [ ] Realistic weekly hours chosen.
-- [ ] Two or three fixed days set.
-- [ ] Schedule published in my profile.
-- [ ] Days off scheduled.
-- [ ] Times matched to my audience and my energy.
-- [ ] Monthly review booked.
+- [ ] Realistic weekly hours are chosen.
+- [ ] 2 or 3 fixed days are set.
+- [ ] The schedule is published in my profile.
+- [ ] Days off are scheduled.
+- [ ] Times match my audience and my energy.
+- [ ] A monthly review is booked.
 
 ## Sources
 

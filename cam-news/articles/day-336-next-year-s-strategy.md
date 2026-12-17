@@ -10,139 +10,74 @@ status: "published"
 
 # Next year's strategy
 
-Strategy is the set of choices that decide where you compete for attention and income, and where you do
-not. It is not a list of hopes.
-
-It is a small number of decisions, made once, that stop you from deciding again every week. This article
-turns the year's review into next year's direction.
+Strategy is the set of choices that decides where you compete for attention and income, and where you do not compete at all. It is not a list of hopes, and it is a small number of decisions that stop you deciding the same question every week.
 
 ## Start from the review
 
-You cannot choose a direction without knowing where you are.
+You cannot choose a direction without knowing where you are now. Start with your quietest month and your average income, and with the real costs of the work. Compare the hours that you worked with the hours that you planned, and note what broke and what held. Note also what you learned about the acts and the requests that you will not accept.
 
-- What was your income floor and average?
-- What were the real costs?
-- How many hours did you work?
-- What broke, and what held?
-- What did you learn about what you will and will not do?
+If you have not done the review yet, do it first, because a strategy built on memory is built on flattery.
 
-If you have not done the review yet, do it first. A strategy built on memory is built on flattery.
+## Choose 1 theme and a position
 
-## Choose 1 theme
+Pick the one word that describes the year you want. Consolidate means fixing quality, systems, and savings, and recover means fewer hours and better health. Reach means more discovery and a wider audience, margin means higher prices and lower costs, and build means hiring help and writing systems. One theme makes trade-offs easy, because the question moves from "do I want this offer" to "does it serve the theme".
 
-Pick the single word that describes the year you want.
+Position is who you are for and what you are known for, so write it in 4 lines. Name the audience that you want and the experience or niche that you offer. Name the reason to choose you over the room next door, and name the limits that define your brand. You do not need a rare niche, and you do need a clear one.
 
-- Consolidate: fix quality, systems and the buffer.
-- Reach: grow discovery and audience.
-- Margin: raise prices and cut waste.
-- Recover: reduce hours and rebuild health.
-- Build: hire and write systems for scale.
+## Set the money shape and protect capacity
 
-One theme makes trade-offs easy. "Should I take this offer?" becomes "does it serve the theme?"
+- The revenue mix, with the sources that you will protect and the one that you will test.
+- Pricing, with 1 change at a time and a minimum that you will not go below.
+- Costs, with what to reduce, what to keep, and what to reinvest.
+- Savings, with 1 target for the year that you can check each quarter.
 
-## Decide your position
+Use the platform's current earning methods as your menu and the current rules as the boundary. Stripchat says that payment outside tokens for platform activity is prohibited, so we recommend a plan that does not depend on it.
 
-Position is who you are for and what you are known for.
+Protect capacity with an hours maximum, days off, sleep, and voice care. Add 1 commitment outside work that matters to you, because a strategy that needs more hours than you can give is not a strategy.
 
-- Who: the audience you want.
-- What: the experience or niche you offer.
-- Why you: the reason to choose you over the room next door.
-- What you will not do: the limits that define the brand.
+## Choose 3 moves and what to drop
 
-You do not need a rare niche. You need a clear one.
+Do not plan 12 months in detail, and plan the first 90 days instead. Choose 1 move that serves the theme and 1 move that fixes a known weakness. Add 1 move that protects your capacity, and give each move an owner, a deadline, and a way to tell whether it worked.
 
-## Set the money shape
+A strategy with no cuts is not a decision, so name at least 1 activity or habit that you will stop. Examples are a stream slot that never earns, a custom request that you dislike, or an account that you no longer use.
 
-- Revenue mix: which sources you will protect and which you will test.
-- Pricing: 1 change at a time, with a floor.
-- Costs: what to cut, what to keep and what to reinvest.
-- Buffer: the target for the year.
+## Write the limits and the risks
 
-Use the platform's current earning methods as your menu, and the current rules as the boundary. Stripchat
-says payment outside tokens for platform activity is prohibited, so no plan should depend on it.
+This section is the most useful part of the plan. Write what you will not do, such as working past your hours maximum or accepting requests outside your limits. Add that you will not accept payment outside tokens, will not hire without a trial, and will not trade sleep for a stream.
 
-## Protect capacity
+List what could stop the plan, the mitigation for each risk, and the early warning sign. Review that list every 3 months and not every week.
 
-- An hours ceiling.
-- Days off.
-- Sleep and voice.
-- 1 non-work commitment that matters.
+## Keep it to one page and review it quarterly
 
-A strategy that needs more hours than you can give is not a strategy. It is a wish with a calendar.
+Write the strategy on 1 page, as you would with a business plan. If it needs more pages, it is probably a list of goals and not a direction.
 
-## Choose 3 moves for the first quarter
-
-Do not plan 12 months in detail. Plan the first 90 days.
-
-- 1 move that serves the theme.
-- 1 move that fixes a known weakness.
-- 1 move that protects capacity.
-
-Each move needs an owner, a deadline and a way to tell whether it worked.
-
-## Choose what to drop
-
-A strategy with no cuts is not a decision. Name at least 1 activity, offer or habit you will stop.
-Examples are a stream slot that never earns, a custom request you dread, or an account you no longer use.
-
-## Write the risks
-
-- What could stop the plan?
-- What is the mitigation?
-- What is the early warning sign?
-
-Review the list every 3 months, not every week.
-
-## Say what you will not do
-
-This is the most useful part of the plan.
-
-- I will not work past my hours ceiling.
-- I will not accept requests outside my limits.
-- I will not take payment outside tokens.
-- I will not hire without a trial.
-- I will not trade sleep for a stream.
-
-Limits make a strategy survivable.
-
-## Keep it to one page
-
-Write the strategy on one page, like the business plan. If it needs more pages, it is probably a list of
-goals rather than a direction.
-
-## Review every 3 months
-
-- Did the theme hold?
-- Did the 3 moves happen?
-- What changed in the data?
-- What needs adjusting?
-
-Adjust the plan, do not restart it. A strategy rewritten every month is not a strategy.
+Review every 3 months with 4 questions. Did the theme hold, and did the 3 moves happen? What changed in the data, and what needs adjusting? Adjust the plan and do not restart it, because a strategy rewritten every month is not a strategy.
 
 ## Common mistakes
 
 - A list of goals instead of choices, so there are no trade-offs and no direction.
-- Planning on the peak month. The average is the truth.
-- No capacity limit, so the plan uses up the person.
+- Planning on the peak month, when the average month is the truth.
+- No capacity limit, so the plan uses up the person who runs it.
 - Too many moves, so nothing gets a fair test.
-- No review, so the plan drifts out of date.
+- No review date, so the plan drifts out of date within a quarter.
 
 ## Checklist
 
-- [ ] Year reviewed with real data.
-- [ ] One theme chosen.
-- [ ] Position written in 4 lines.
-- [ ] Revenue mix and pricing decisions made.
-- [ ] Buffer target set.
-- [ ] Capacity limits written.
-- [ ] 3 first-quarter moves chosen.
-- [ ] Risks and early warnings listed.
-- [ ] "Will not" limits written.
-- [ ] Review every 3 months scheduled.
+- [ ] The year is reviewed with real data from your own records.
+- [ ] 1 theme is chosen and written at the top of the page.
+- [ ] The position is written in 4 lines with the limits included.
+- [ ] The revenue mix, pricing, costs, and savings target are decided.
+- [ ] Capacity limits are written as an hours maximum and days off.
+- [ ] 3 moves for the first quarter are chosen with deadlines.
+- [ ] At least 1 activity or habit is dropped from the plan.
+- [ ] Risks and early warning signs are listed in the same document.
+- [ ] The "will not" limits are written in your own words.
+- [ ] A review is booked every 3 months for the year.
 
 ## Sources
 
-- Stripchat Help Centre — [How to make money on Stripchat: ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
-- Stripchat Help Centre — [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
+- Stripchat Help Centre: [How to make money on Stripchat: ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) lists the current ways to earn on the platform (checked 17 December 2026).
+- Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) shows where your earnings are recorded (checked 17 December 2026).
+- Stripchat Help Centre: [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) explains where your schedule appears to viewers (checked 17 December 2026).
+- Stripchat Help Centre: [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) states that models must not accept payment other than tokens (checked 17 December 2026).
+

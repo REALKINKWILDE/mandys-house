@@ -10,146 +10,77 @@ status: "published"
 
 # Business review: the year
 
-A business review turns 12 months of experience into decisions for the next 12. It is not a scorecard and
-it is not a judgement.
-
-It is a structured look at what happened, using real data where you have it and honest notes where you do
-not.
+A business review turns 12 months of experience into decisions for the next 12 months. It is not a scorecard and it is not a judgement. It is a structured look at what happened, using real data where you have it.
 
 ## Before you start
 
-- Pick a day off, not a streaming day.
-- Gather earnings statistics, payout reports and tax records.
-- Open your stream log or your notes.
-- Give yourself 2 hours and put the phone away.
-
-Book the time in your calendar, so the review does not slide into a busy week.
+Pick a day off and not a streaming day, and gather your earnings statistics, payout reports, and tax records. Open your stream log or your notes, and give yourself 2 hours with the phone in another room. Book the time in your calendar, so that the review does not slide into a busy week.
 
 ## The 6 sections
 
-Work through the 6 sections below in order. Each one asks for numbers, not impressions.
+Work through these 6 sections in order, and ask for numbers in each one rather than impressions.
 
-### 1. Income
+The first section is income. Note gross earnings, and note net income after fees and after the share you save for tax. Note the quietest month, the average month, and the peak month, and note income for each hour if you tracked your hours. Note also how much came from 1 viewer or from 1 source.
 
-- Gross earnings.
-- Net income after fees and tax set-aside.
-- The floor month, the average month and the peak month.
-- Income per hour, if you tracked hours.
-- Concentration: how much came from 1 viewer or 1 source.
+Use the platform's earnings statistics and payout reports, and not memory. The statistics page shows your StripScore, your follower count, your private show rating, and your average hourly income for recent broadcasts. A peak month is a data point and not a starting level for next year.
 
-Use the platform's earnings statistics and payout reports, not memory. The statistics page shows your
-rating, your followers, your private show rating and your average hourly income for your last 30 hours of
-broadcasts.
+The second section is costs. Add equipment and software, internet and space, and the people who help you with editing, design, moderation, or accounting. Add fees, currency conversion, and tax. Compare the total with the income, because the difference is the real result of the year.
 
-A peak month is a data point, not your baseline.
+The third section is hours and capacity. Compare planned hours with actual hours, and planned days off with days off that you took. Note the weeks that broke the pattern and note why, and note how often you worked past your own maximum.
 
-### 2. Costs
+The fourth section is audience and content. Note what you published and what you retired, and what performed well. Note whether regular viewers stayed, and note which formats felt sustainable and which used too much energy.
 
-- Equipment and software.
-- Internet and space.
-- People: editing, design, moderation and accounting.
-- Fees and currency conversion.
-- Tax.
+The fifth section is health and sustainability. Note sleep, voice, energy, and mood, and note the warning signs that appeared and what you did about them. This section is general reflection and not a diagnosis, so talk to a qualified professional if something persists.
 
-Compare the total with the income. The gap is the real business result.
-
-### 3. Hours and capacity
-
-- Planned hours against actual hours.
-- Days off planned against days off taken.
-- The weeks that broke the pattern, and why.
-- How often you worked past your own ceiling.
-
-Hours are the easiest input to overspend. Review them honestly.
-
-### 4. Audience and content
-
-- What you published and what you retired.
-- What performed, and what you learned from it.
-- Retention: did regulars stay?
-- Which formats felt sustainable, and which drained you.
-
-### 5. Health and sustainability
-
-- Sleep, voice, energy and mood.
-- Warning signs that appeared.
-- What you did about them.
-- What you ignored.
-
-This is general reflection, not a diagnosis. If something persists, talk to a qualified professional.
-
-### 6. Systems and people
-
-- Which processes worked without you?
-- Which tasks still lived only in your head?
-- Who helped, and how well?
-- What would break if you took 2 weeks off?
+The sixth section is systems and people. Ask which processes worked without you and which tasks lived only in your head. Ask who helped and how well, and ask what would break if you took 2 weeks off.
 
 ## Read the platform description with care
 
-Stripchat describes StripScore as depending on several factors, including revenue, profile, stream
-quality, settings and ratings. The help page says revenue is roughly 50 to 80% of the score.
+Stripchat describes StripScore as depending on several factors, including revenue, profile, stream quality, settings, and ratings. The help page says that revenue is roughly 50 to 80% of the score.
 
-That is the platform's description. It is not a guarantee and not a full explanation of your results. Use
-it as context, not as a verdict on your year.
-
-## Keep each section short
-
-A few lines per section is enough. A long review you never finish is worse than a short one with 3 honest
-numbers. Where a section has no data, write what you would need to track next year.
+That figure is the platform's description and not a guarantee, and it does not explain your results by itself. Use the description as context and not as a verdict on your year.
 
 ## Ask the hard questions
 
-- What did I do that only felt productive?
-- What did I avoid because it was uncomfortable?
-- What worked that I stopped doing?
-- What am I pretending not to know?
-- What would I keep if I had to cut half the business?
+- What did I do that only felt productive at the time?
+- What did I avoid because it was uncomfortable to face?
+- What worked that I stopped doing for no clear reason?
+- What am I pretending not to know about my hours or my income?
+- What would I keep if I had to cut half of the business?
 
-Write the answers, even when they are uncomfortable. They are the useful part.
+Write the answers, even when they are uncomfortable, because the answers are the useful part of the review.
 
 ## End with 3 decisions
 
-A review that produces no decision is a diary entry.
+A review that produces no decision is only a diary entry. Write 1 thing to stop, 1 thing to continue, and 1 thing to start. Make each decision specific enough to act on next week.
 
-- One thing to stop.
-- One thing to continue.
-- One thing to start.
+If you work with a helper or an accountant, show them the review and ask what they would stop, continue, and start. An outside view often names the thing that you have stopped noticing.
 
-Make each decision specific enough to act on next week.
-
-## Ask someone to read it
-
-If you work with a helper or an accountant, show them the review. Ask what they would stop, continue and
-start. An outside view often names the thing you have stopped noticing.
-
-## Keep the notes
-
-Write the review in one document and date it. Next year you will compare against it. A review you cannot
-find again is wasted work.
+Keep the review in 1 document and date it, because next year you will compare against it. A review that you cannot find again is wasted work.
 
 ## Common mistakes
 
 - Reviewing only the money, which hides the cost of earning it.
-- Judging the year on the peak month. The average is the truth.
-- No records, so memory flatters and punishes unevenly.
-- No decisions, because insight without action fades.
-- Doing the review on a streaming day, when you will rush it.
+- Judging the year on the peak month, when the average month is the truth.
+- No records, so memory flatters some months and punishes others.
+- No decisions, because an insight without an action fades within a week.
+- Doing the review on a streaming day, when you will rush through it.
 
 ## Checklist
 
-- [ ] Day off booked.
-- [ ] Earnings statistics and payout reports gathered.
-- [ ] 6 sections reviewed.
-- [ ] Income floor and average identified.
-- [ ] Costs totalled.
-- [ ] Hours and days off compared with the plan.
-- [ ] Health checked honestly.
-- [ ] 3 decisions written: stop, continue, start.
+- [ ] A day off is booked for the review and the phone is away.
+- [ ] Earnings statistics and payout reports are gathered before you start.
+- [ ] All 6 sections are completed with numbers where you have them.
+- [ ] The quietest month and the average month are identified.
+- [ ] Costs are totalled and compared with the income for the year.
+- [ ] Hours and days off are compared with the plan.
+- [ ] Health is checked honestly and the warning signs are noted.
+- [ ] 3 decisions are written: stop, continue, and start.
 
 ## Sources
 
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
-- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
-- Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).
+- Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) shows where your earnings are recorded (checked 17 December 2026).
+- Stripchat Help Centre: [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) explains how to request your payout report by email (checked 17 December 2026).
+- Stripchat Help Centre: [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) describes the factors that Stripchat says affect your score (checked 17 December 2026).
+- Stripchat Help Centre: [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) states that models declare their own earnings and file their own returns (checked 17 December 2026).
+

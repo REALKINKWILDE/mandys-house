@@ -10,68 +10,73 @@ status: "published"
 
 # Reviewing collaborations
 
-Collaborations can bring new viewers, new energy, and better content. They can also bring boundary problems, privacy risk, and paperwork you never did. A yearly review of who you worked with, and how it went, keeps the good ones. It also stops you repeating the bad ones.
+Partner projects can bring new viewers, new energy, and better content. They can also bring problems with limits, with privacy, and with paperwork that nobody did. A yearly review of who you worked with keeps the good ones and stops the bad ones repeating.
 
-## List them
+## List every project
 
-For each collaboration, write down who it was, what you made, when it ran, what it produced, and what it cost. The cost is not only money, and it includes your time and your stress.
+For each project, note who it was, what you made, when it ran, what it produced, and what it cost. The cost is not only money, because it includes your time and your stress.
 
-If you cannot remember the details of a collaboration, that is information about how much it mattered.
+If you cannot recall the details of a project, that fact tells you how much the project mattered to you.
 
 ## What worked
 
-Ask whether it brought viewers who stayed, whether it produced content you still use, and whether communication was clear. Ask whether your boundaries were respected, and whether you would work with the person again.
+Ask whether the project brought viewers who stayed, and whether it produced content that you still use. Ask whether the messages were clear, whether your limits were respected, and whether you would work with the person again.
 
-Most people under-repeat the collaborations that scored well, because a good collaboration never feels urgent. Put the good ones in next year's plan on purpose.
+Most people repeat good projects too rarely, because a good project never feels urgent. Put the good ones into next year's plan on purpose.
 
 ## What did not work
 
-Common problems include boundary drift, where small requests grow over time, and unclear scope, where each side expected different output. Payment and credit problems are common too, along with privacy concerns from too much access or too much information shared. Reliability is the last, in the form of late changes and missed sessions.
+Common problems include small requests that grow over time, and duties that each side read in a different way. Problems with pay and with credit are common too, along with privacy problems from sharing too much material.
 
-Write down the specific behaviour rather than an opinion about the person's character. Behaviour can be checked for next time and character cannot.
+Note the exact behaviour rather than an opinion about the person, because behaviour can be checked next time and character cannot.
 
-## Verify before you collaborate
+## Run the checks before you work with someone
 
-This is a platform requirement as well as a safety practice. Stripchat's Community Guidelines cover who may take part, and the help centre explains how to add a second model to an account. A group account holds between 2 and 6 approved people, and every person who appears must be verified.
+This is a platform rule as well as a safety habit. Stripchat's Community Guidelines cover who may take part, and the Help Centre explains how to add a second model to an account. A group account holds between 2 and 6 approved people, so each person on camera must have documents approved before the stream.
 
-Stripchat also asks you to tell viewers who is broadcasting at the time. Its article says leaving that information out can affect your placement in categories and can lead to a block. You can set this on the broadcast page under My Details, then confirm who is streaming in the confirmation panel after you press Start Show.
+Stripchat also asks you to tell viewers who is on air at the time. Its page says that leaving that out can affect your place in the categories and can lead to a blocked account. Set it in the panel under My Details, or in the last panel before you go live.
 
 ## Agree the details in writing
 
-Even a short agreement is better than none. Cover the scope and what you will deliver, and the payment and the split. Then set out the ownership and the licence, confidentiality, the term and the exit, and what happens to the footage afterwards.
+A short agreement works better than none. Cover the work and what each side will deliver, and cover the pay and the split. Then set out who owns the content and who may use it, with the privacy terms and the way the arrangement ends. Say also what happens to the files at the end.
 
-This is general guidance and not legal advice. For anything significant, ask someone local to read the agreement before you sign it.
+This article gives general guidance and not legal advice. For anything large, ask someone local to read the deal before you sign.
 
 ## Check the platform rules
 
-Content must follow the current Community Guidelines, participants must be verified, and recording and distribution have their own rules. Promotion of other brands or platforms is restricted. Payment for platform activity is limited to tokens, because Stripchat says other forms of payment for those interactions are prohibited. A collaborator cannot authorise something the platform forbids, and agreeing to it does not move the risk away from you.
+Content must follow the current Community Guidelines, and each person needs checks before they appear. Recording and sharing have their own rules, and promoting other brands or sites is restricted. Pay for platform activity must be in tokens, because Stripchat says other ways to pay for platform activity are prohibited.
 
 ## Keep the records
 
-Keep the agreement, the consent record, and the dates and platforms where the content went. Keep any takedown request or complaint as well. If a dispute starts later, records are the difference between a conversation and a problem.
+Keep the agreement, the consent note, and the dates and sites where the content went. Keep any takedown request or complaint as well, because in a later dispute records are the gap between a talk and a problem.
 
-## Write three rules for next year
+## Write 3 rules for next year
 
-From the review, write three rules. State who you will work with again, what you will ask for in writing before you start, and what you will decline. Rules make the next decision faster and less emotional, especially when an offer arrives with a short deadline.
+From the review, write 3 rules. Say who you will work with again, what you will ask for in writing before you start, and what you will refuse. Rules make the next choice faster and less driven by mood, especially when a request arrives in a busy week.
 
 ## Mistakes to avoid
 
-Skipping the review means the same problems repeat with new people. Verbal agreements rely on memory, and memory becomes generous on both sides. Skipping verification is a safety failure and a platform failure at the same time. Unclear ownership produces disputes over footage months later. Ignoring a warning sign because a collaboration was exciting is the most expensive mistake on this list.
+- Skipping the review, so the same problems repeat with new people.
+- Verbal deals, which rely on memory, and memory favours both sides.
+- Skipping the checks, which is a safety failure and a platform failure.
+- No written terms, so a later dispute becomes a matter of opinion.
+- No record of where content went, so takedown becomes guesswork.
 
 ## Checklist
 
-- [ ] Every collaboration listed, with what it produced and cost.
-- [ ] What worked and what did not recorded in behaviours.
-- [ ] Verification and consent confirmed for each person involved.
-- [ ] Written terms present, or noted as missing.
-- [ ] Ownership and publication rights clear.
-- [ ] Platform rules checked for this year.
-- [ ] Records archived in one place.
-- [ ] Three rules written for next year.
+- [ ] Every project is listed with what it produced and what it cost.
+- [ ] What worked and what did not are noted as behaviours.
+- [ ] Checks and consent are confirmed for every person involved.
+- [ ] Written terms exist, or are noted as missing for next time.
+- [ ] Ownership and rights to publish are clear for each piece of content.
+- [ ] The current platform rules are checked for this year.
+- [ ] Records are stored in 1 place that you control.
+- [ ] 3 rules are written for next year's projects.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [How to add a second Model to the account](https://support.stripchat.com/hc/en-us/articles/4410740218257-How-to-add-a-second-Model-to-the-account) (checked 17 December 2026).
-- Stripchat Help Centre — [Model Agreement information](https://support.stripchat.com/hc/en-us/articles/4410727759761-Model-Agreement-information) (checked 17 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) is the rule document to check before you describe any restriction (checked 17 December 2026).
+- Stripchat Help Centre: [How to add a second Model to the account](https://support.stripchat.com/hc/en-us/articles/4410740218257-How-to-add-a-second-Model-to-the-account) explains adding another person to an account (checked 17 December 2026).
+- Stripchat Help Centre: [Model Agreement information](https://support.stripchat.com/hc/en-us/articles/4410727759761-Model-Agreement-information) describes the agreement you sign before you broadcast (checked 17 December 2026).
+- Stripchat Help Centre: [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) states that models must not accept payment other than tokens (checked 17 December 2026).
+

@@ -9,80 +9,60 @@ description: "Identity checks protect everyone on camera. Here is what Stripchat
 reading_time: 4
 layout: post
 ---
-Stripchat requires every person who appears on camera or in content to pass identity verification (KYC) on that account. The check confirms that everyone is 18 or older. There is no safe shortcut.
+Every person who appears on camera or in content must pass identity verification (KYC) on that account. The check confirms that everyone is 18 or older, and there is no safe shortcut.
 
 ## What the process asks for
 
 Stripchat's Help Centre describes the flow. You give your documents, a photo and a selfie in real time, and the system guides you through each step.
 
-Accepted documents include:
+Accepted documents include a passport, a national ID card or a driver licence, including a learner or provisional licence. A residence permit and some country-specific cards also work.
 
-- Passport.
-- National ID card.
-- Driver licence, including a learner or provisional licence.
-- Residence permit.
-- Some country-specific cards.
+You photograph the document on both sides. The document must be valid, not a screen or a copy, and up to date. The document must also be clear enough to read, with your personal information and photo visible. Then you take a photo of yourself, with your face inside the frame on the screen.
 
-You photograph the document on both sides. The document must be:
+If Stripchat rejects your documents, the team may ask for more. The team may ask for a colour close-up of your ID, both sides. The team may also ask for a colour photo of you holding your ID near your face. The photo must include a piece of paper with the current date and your account username in handwriting. Images must be over 500 × 500 pixels, with the details readable.
 
-- Valid, not a screen or a copy.
-- Up to date.
-- Clear enough to read.
-- Showing your personal information and photo.
-
-Then you take a photo of yourself, with your face inside the frame on the screen.
-
-If your documents are rejected, you may be asked for:
-
-- A colour close-up of your ID, both sides.
-- A colour photo of you holding your ID near your face. The photo must include a piece of paper with the current date and your account username, written by hand.
-- Images over 500 × 500 pixels, with the details readable.
-
-Stripchat says documents are usually reviewed within 24 hours. You receive an approval notice or the reason for rejection. You can also check the status in the Documents menu.
+Stripchat says the team usually reviews documents within 24 hours. You receive an approval notice or the reason for rejection, and you can also check the status in the Documents menu.
 
 ## Common rejections
 
-Stripchat lists the most common reasons:
+Stripchat lists the most common reasons for rejection:
 
-- A poor-quality photo that cannot be read.
-- Expired documents.
-- No birth date on the ID.
-- No face on the ID.
-- Digitally modified photos.
-- Only part of the document visible.
-- Personal information that does not match.
-- A verification process that was not completed.
-- An existing account on the platform.
+- a poor-quality photo that nobody can read.
+- expired documents.
+- no birth date or no face on the ID.
+- digitally modified photos.
+- only part of the document visible.
+- personal information that does not match.
+- a verification process that was not completed.
+- an existing account on the platform.
 
-That last reason surprises people. Stripchat says an application can be rejected if you already have another account on the platform.
+The last reason surprises people. Stripchat says an application can be rejected if you already have another account on the platform.
 
-If the Request Approval button does not activate, Stripchat's help page suggests deleting it and entering your name again. Review after resubmission usually takes up to 24 hours.
+If the Request Approval button does not activate, Stripchat's help page suggests deleting the entry and entering your name again. Review after resubmission usually takes up to 24 hours.
 
 ## Why the rule is firm
 
-- Laws in many countries require adult platforms to verify that performers are adults. Stripchat is checked on this.
-- Verification is per account. Approval on one account does not cover another.
+- Laws in many countries require adult platforms to verify that performers are adults, and Stripchat must follow these laws.
+- Verification is per account, so approval on one account does not cover another account.
 - An unverified person on camera puts you, that person and the platform at risk.
-- Screens count as appearing. An unverified person on a video call in your frame breaks the same rule.
-- The rule covers photos and videos, not only live shows.
+- Screens count as appearing, so an unverified person on a video call in your frame breaks the same rule.
+- The rule covers photos and videos as well as live shows.
 
 ## Why the selfie step exists
 
-A document photo proves that a document exists. A selfie shows the person who holds it, at the time of verification.
-
-That is why a borrowed ID does not solve the problem. The check links the document to a live person, not to a file on a phone.
+A document photo proves that a document exists, while a selfie shows the person who holds the document at the time of verification. That is why a borrowed ID does not solve the problem, because the check links the document to a live person.
 
 ## What to prepare
 
 - Your document, in date, front and back.
-- Good light and a surface that is not reflective.
+- Good light and a surface that does not reflect light.
 - A phone camera or scanner that produces a readable image over 500 × 500 pixels.
-- Paper and a pen, for the date-and-username photo if it is requested.
+- Paper and a pen, for the date-and-username photo if Stripchat requests the photo.
 - 10 quiet minutes, so you do not rush.
 
-Doing it once, properly, is faster than 3 rejections.
+If you prepare well, one attempt is faster than 3 rejections.
 
-## If you are rejected
+## If Stripchat rejects your documents
 
 1. Read the reason in the Documents menu, and in the email if your address is confirmed.
 2. Compare your upload with the requirements list.
@@ -91,17 +71,17 @@ Doing it once, properly, is faster than 3 rejections.
 
 ## What not to do
 
-- Do not borrow or alter a document. That is fraud, and it can go beyond the platform.
+- Do not borrow or alter a document, because document fraud is a crime and the consequences can go beyond the platform.
 - Do not use another person's account.
-- Do not reply to anyone who offers to verify you by message or link. Verification happens inside your account.
+- Do not reply to anyone who offers to verify you by message or link, because verification happens inside your account.
 - Do not put an unverified friend on camera, even for a second.
 
 ## The privacy side
 
-Identity documents are sensitive. Stripchat's process runs inside your account, not in chat.
+Identity documents are sensitive, and Stripchat's process runs inside your account, not in chat.
 
 - Do not send documents by email or message to anyone who claims to be support.
-- Stripchat lets you remove the documents of people who are not the Account Holder. That matters when a collaboration ends.
+- Stripchat lets you remove the documents of people who are not the Account Holder, which matters when a collaboration ends.
 
 ## Checklist
 
