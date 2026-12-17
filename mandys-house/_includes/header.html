@@ -53,7 +53,9 @@
                           tabindex="{% if tab_first %}0{% else %}-1{% endif %}"
                         >
                           <span>
-                            <span class="guides-mega__tab-kicker">{{ lvl.name }}</span>
+                            <span class="guides-mega__tab-kicker">
+                              {{- lvl.name }} · {{ grp.range -}}
+                            </span>
                             {{ grp.label }}
                           </span>
                           <span class="guides-mega__tab-count">{{ length }}</span>
@@ -148,7 +150,8 @@
                               class="mega__more"
                               href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}"
                             >
-                              All {{ items.size }} guides
+                              All {{ items.size }}
+                              {{ lvl.name | downcase }} guides
                               <svg class="icon icon--xs" aria-hidden="true">
                                 <use href="#i-arrow"></use>
                               </svg>
@@ -189,7 +192,8 @@
                             class="mega__more"
                             href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}"
                           >
-                            All {{ items.size }} guides
+                            All {{ items.size }}
+                            {{ lvl.name | downcase }} guides
                             <svg class="icon icon--xs" aria-hidden="true">
                               <use href="#i-arrow"></use>
                             </svg>

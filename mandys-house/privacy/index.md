@@ -4,7 +4,15 @@ title: "Privacy"
 subtitle: "What this site knows about you, which is almost nothing."
 description: "Mandy’s House privacy policy: Umami analytics with no cookies, no ad tracking, local theme storage and the Web3Forms contact form."
 permalink: /privacy/
+toc: true
 eyebrow: "Legal"
+next_steps:
+  - label: "Terms & disclaimer"
+    url: "/terms/"
+    note: "Educational content only, and the limits of it."
+  - label: "Accessibility"
+    url: "/accessibility/"
+    note: "How the site is built to be usable."
 ---
 Short version: this site counts visits with an analytics tool that sets no cookies. It shows no ads and builds no cross-site profile.
 

@@ -92,7 +92,7 @@
     if (!summary || !panel) return;
 
     var behind = [doc.querySelector("main"), doc.querySelector(".site-footer")].filter(Boolean);
-    var desktop = window.matchMedia("(min-width: 62.0625rem)");
+    var desktop = window.matchMedia("(min-width: 75rem)");
 
     function focusables() {
       var inner = Array.prototype.slice.call(

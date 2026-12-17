@@ -106,10 +106,20 @@ layout: default
           <p class="chapter__kicker">{{ lvl.kicker }}</p>
           <h1 class="chapter__title">{{ lvl.name }}</h1>
           <p class="chapter__lede">{{ lvl.blurb }}</p>
-          <p class="level-outcome">
-            <span class="level-outcome__label">By the end</span>
-            <span class="level-outcome__text">you can {{ outcome }}</span>
-          </p>
+          <div class="level-band">
+            <p class="level-band__row">
+              <span class="level-band__label">By the end</span>
+              <span class="level-band__text">you can {{ outcome }}</span>
+            </p>
+            <p class="level-band__row">
+              <span class="level-band__label">First guide</span>
+              <span class="level-band__text">
+                <a class="level-band__title" href="{{ first_guide.url | relative_url }}">
+                  {{ first_guide.title }}
+                </a>
+              </span>
+            </p>
+          </div>
           <p class="ix__meta">
             <span>{{ items.size }} guides</span>
             <span aria-hidden="true">·</span>
@@ -119,15 +129,11 @@ layout: default
           </p>
           <div class="level-actions">
             <a class="btn btn--accent" href="{{ first_guide.url | relative_url }}">
-              Start guide 01
+              Start guide 01<span class="sr-only">: {{ first_guide.title }}</span>
               <svg class="icon icon--xs" aria-hidden="true">
                 <use href="#i-arrow"></use>
               </svg>
             </a>
-            <p class="level-start">
-              <span class="level-start__label">First guide</span>
-              <span class="level-start__title">{{ first_guide.title }}</span>
-            </p>
           </div>
         </div>
         <div class="chapter__aside">
@@ -242,14 +248,18 @@ layout: default
           </p>
           <div class="handoff__actions">
             <a class="btn btn--accent" href="{{ next_first.url | relative_url }}">
-              Start {{ next_lvl.name | downcase }} guide 01
+              Start {{ next_lvl.name | downcase }} guide 01<span class="sr-only"
+                >: {{ next_first.title -}}
+              </span>
               <svg class="icon icon--xs" aria-hidden="true">
                 <use href="#i-arrow"></use>
               </svg>
             </a>
             <p class="level-start handoff__start">
               <span class="level-start__label">First guide</span>
-              <span class="level-start__title">{{ next_first.title }}</span>
+              <a class="level-start__title" href="{{ next_first.url | relative_url }}">
+                {{ next_first.title }}
+              </a>
             </p>
             <a
               class="btn btn--ghost"

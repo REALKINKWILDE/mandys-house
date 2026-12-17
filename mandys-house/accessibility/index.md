@@ -4,7 +4,15 @@ title: "Accessibility"
 subtitle: "How accessible this site is, how it was tested, and what I know is still missing."
 description: "Accessibility statement for Mandy’s House: WCAG 2.2 targets, testing method, known gaps, and how to report an accessibility problem."
 permalink: /accessibility/
+toc: true
 eyebrow: "Legal"
+next_steps:
+  - label: "Contact"
+    url: "/contact/"
+    note: "Report an accessibility problem."
+  - label: "Editorial standards"
+    url: "/editorial/"
+    note: "How the site is made and maintained."
 ---
 Mandy’s House is committed to making this site usable by everyone who needs it, including
 people who use screen readers, magnification, keyboard-only navigation, or a high-contrast

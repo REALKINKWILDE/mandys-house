@@ -17,6 +17,15 @@ layout: default
     {%- if ni < total %}{% assign nextg = items | slice: ni, 1 | first %}{% endif %}
   {%- endif %}
 {%- endfor %}
+{%- if nextg != false -%}
+  {%- assign continue_url = nextg.url -%}
+  {%- assign continue_title = nextg.title -%}
+  {%- assign continue_rt = nextg.reading_time -%}
+{%- else -%}
+  {%- assign continue_url = '/guides/myclub/' -%}
+  {%- assign continue_title = 'Back to the My.Club hub' -%}
+  {%- assign continue_rt = 0 -%}
+{%- endif %}
 
 <main id="main">
   <section class="guide-hero" data-level="myclub">
@@ -56,6 +65,12 @@ layout: default
 
   <div class="wrap">
     {% include toc.html content=content id="guide-toc" class="toc--band" %}
+    <script>
+      (function () {
+        var band = document.querySelector('[data-toc-band]');
+        if (band) band.removeAttribute('open');
+      })();
+    </script>
   </div>
 
   <div class="wrap docs__layout" data-level="myclub">
@@ -74,7 +89,10 @@ layout: default
         <summary>All {{ total }} My.Club guides &amp; this page</summary>
 
         <nav class="docs__nav" aria-labelledby="docs-nav-title">
-          <p class="docs__nav-title" id="docs-nav-title">My.Club · {{ total }} guides</p>
+          <p class="docs__nav-title" id="docs-nav-title">
+            My.Club · {{ total }} guides
+            <span class="docs__nav-progress" data-nav-progress hidden></span>
+          </p>
           <ol class="docs__list">
             {%- for g in items %}
               <li
@@ -99,7 +117,29 @@ layout: default
         {{ content }}
       </div>
 
-      {% include guide-updated.html date=updated %}
+      {% include guide-updated.html date=updated content=content %}
+
+      <div class="reader-finish" data-reader-finish>
+        <p class="reader-finish__kicker">Reached the end?</p>
+        <div class="reader-finish__row">
+          <a
+            class="btn btn--accent reader-finish__btn"
+            href="{{ continue_url | relative_url }}"
+            data-mark-read
+            data-guide-key="{{ page.url }}"
+            data-next-title="{{ continue_title | escape }}"
+          >
+            <span class="reader-finish__label">Mark as read and continue</span>
+            <svg class="icon icon--xs" aria-hidden="true" focusable="false">
+              <use href="#i-arrow"></use>
+            </svg>
+          </a>
+          <span class="reader-finish__next">
+            Next: {{ continue_title -}}
+            {%- if continue_rt > 0 %} · {{ continue_rt }} min{% endif %}
+          </span>
+        </div>
+      </div>
 
       {%- if page.related %}
         {% include related-guides.html items=page.related skip=prevg.url skip2=nextg.url %}
