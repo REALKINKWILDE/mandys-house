@@ -5,72 +5,75 @@ updated: 2027-07-20
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 322
-description: "Growth has a cost, and the cost is usually paid in hours first. That is why channels expand and then collapse: the business outgrows the person."
-reading_time: 3
+description: "Growth costs hours first, so treat your capacity as a fixed input. Grow through price, delegation and systems before you add more hours."
+reading_time: 4
 layout: post
 ---
-Growth has a cost, and the cost is usually paid in hours first. That is why so many channels expand and
-then collapse: the business grows faster than the person can recover. Scaling without burnout means
-treating your capacity as a fixed input, not an infinite resource, and building the business around it.
+Growth has a cost, and you usually pay it in hours first. That is why some channels grow fast and then
+stop: the business outgrows the person.
 
-## Start with capacity, not ambition
+Scaling without burnout means treating your capacity as a fixed input. You build the business around
+your capacity, not around hope.
 
-Before planning growth, answer honestly:
+## Start with capacity
 
-- How many hours can I work per week without degrading?
-- How many of those should be live, and how many production or admin?
-- How many days off do I need to function?
-- What does my energy look like after a four-hour stream?
+Before you plan growth, answer honestly:
 
-Write the numbers down. They are the budget. A plan that exceeds them is a plan to borrow against your
-health.
+- How many hours can I work each week without getting worse at the work?
+- How many of those hours should be live, and how many should be production?
+- How many days off do I need to stay well?
+- How do I feel after a 4-hour stream?
 
-## Grow by leverage, not by hours
+Write the numbers down. They are your budget. A plan above them borrows against your health.
 
-There are only a few ways to grow without adding hours.
+## Grow without adding hours
 
-- **Raise prices** on work you already do.
-- **Improve conversion** so the same hours earn more.
-- **Delegate** the tasks that do not need you.
-- **Reuse** content across formats and time.
-- **Systemise** so setup and admin shrink.
+There are only a few ways to grow without extra hours.
 
-Adding hours is the last lever, not the first.
+- Raise prices on work you already do.
+- Improve conversion, so the same hours earn more.
+- Delegate tasks that do not need you.
+- Reuse content across formats and dates.
+- Build systems, so setup and admin take less time.
 
-## The order that tends to work
+Extra hours are the last lever, not the first.
 
-1. **Stabilise.** Buffer, tax, and a sustainable schedule.
-2. **Systemise.** Checklists, SOPs, and a calendar.
-3. **Delegate one bottleneck.** Usually editing or moderation.
-4. **Raise prices** once quality is consistent.
-5. **Add hours only if capacity allows.**
+## An order that works
 
-Skipping to step five is the common mistake.
+1. Steady the basics: buffer, tax and a schedule you can keep.
+2. Add systems: checklists, written steps and a calendar.
+3. Delegate one bottleneck, often editing or moderation.
+4. Raise prices once quality is steady.
+5. Add hours only if your capacity allows it.
 
-## Watch the warning signs
+Many people jump to step 5. That is the mistake.
 
-- Hours rising while income is flat.
-- Dread before streams.
-- Boundaries enforced only on good days.
-- Days off cancelled repeatedly.
-- Sleep or voice problems that persist.
-- Irritability with viewers who used to be fine.
+## Warning signs
 
-Any of these is a signal to reduce before you optimise.
+- Hours rising while income stays flat.
+- Dread before a stream.
+- Limits that hold only on good days.
+- Days off cancelled again and again.
+- Sleep or voice problems that do not go away.
+- Short temper with viewers who used to be fine.
 
-## The platform context
+Any of these is a signal to reduce the load before you improve anything else.
 
-Stripchat's new-model promotion is described as up to 30 days and 80 streaming hours, ending when either
-limit is reached. It is a platform promotion, not a target to exhaust. Treat any promotion as context for
-planning, not as a reason to work beyond your capacity.
+## What the platform says
 
-StripScore is described by the platform as depending on multiple factors, including revenue and stream
-quality. It is not a lever you can pull by working longer, and chasing it through overwork is a poor
-trade.
+Stripchat describes its new-model promotion as up to 30 days and 80 streaming hours. The promotion ends
+when either limit comes first.
 
-## Protect the inputs
+That is a platform promotion, not a target to use up. Plan around it, and do not work past your capacity
+to reach the end of it.
 
-The things that make good streams possible are not optional extras:
+Stripchat also describes StripScore as depending on several factors, including revenue and stream
+quality. Its help page says revenue is roughly 50 to 80% of the score.
+
+A higher score is not a reason to work past your limits. Treat the score as context for your plan, not as
+an instruction to add hours.
+
+## Protect the basics
 
 - Sleep.
 - Voice rest.
@@ -78,32 +81,43 @@ The things that make good streams possible are not optional extras:
 - Days off.
 - People outside the work.
 
-Schedule them first and let the business fit around them.
+Put these on the calendar first, then fit the business around them.
+
+## Plan rest first
+
+Put your days off in the calendar before you add streams. A day off that waits for a quiet week never
+happens. When a week has no gap, treat that as a design fault, not as a test of willpower.
+
+## Tell people early
+
+If you are close to your limit, say so before you cancel a stream. A short message to viewers and
+collaborators protects trust better than silence. You do not owe anyone a detailed reason.
 
 ## Delegate before you are desperate
 
-Hiring in a crisis produces bad hires and worse terms. Delegate when things are steady:
+Hiring in a crisis leads to poor choices and worse terms. Delegate while things are steady.
 
-- A trial editor before the backlog is unmanageable.
-- A moderator before the chat is hostile.
+- A trial editor before the backlog grows too large.
+- A moderator before the chat turns hostile.
 - An accountant before the deadline.
 
-## Measure the right thing
+## Measure the right things
 
-- **Income per hour**, not hours worked.
-- **Net**, not gross.
-- **Consistency of the floor**, not the size of the peak.
-- **Days off taken**, not just planned.
+- Income per hour, not hours worked.
+- Net income, not gross income.
+- The floor across months, not the size of 1 peak.
+- Days off taken, not days off planned.
 
-If growth is real, the floor rises and the hours hold. If only the hours rise, something else is wrong.
+If growth is real, your floor rises and your hours stay steady. If only the hours rise, look again at the
+plan. Write these 4 numbers beside your capacity budget, so the trade-off stays visible.
 
 ## Common mistakes
 
-- **Adding hours first.** It borrows from the future at a high interest rate.
-- **Delegating nothing.** You become the bottleneck permanently.
-- **Ignoring the body.** It sends invoices eventually.
-- **Chasing a promotion or score** past your limits.
-- **Measuring only revenue.** It hides the cost of earning it.
+- Adding hours first, which borrows from the future at a high price.
+- Delegating nothing, so you stay the bottleneck.
+- Ignoring your body, which sends the bill later.
+- Chasing a promotion or a score past your limits.
+- Measuring only revenue, which hides the cost of earning it.
 
 ## Checklist
 
@@ -112,13 +126,13 @@ If growth is real, the floor rises and the hours hold. If only the hours rise, s
 - [ ] Growth levers ranked, with hours last.
 - [ ] One bottleneck delegated.
 - [ ] Warning signs listed.
-- [ ] Sleep, voice, movement, and days off scheduled first.
+- [ ] Sleep, voice, movement and days off scheduled first.
 - [ ] Income per hour tracked.
 - [ ] Promotion and score treated as context, not targets.
 
 ## Sources
 
-- Stripchat Help Centre — [What is a promo period for new models](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 3 December 2026).
+- Stripchat Help Centre — [What is a promo period for new models](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).

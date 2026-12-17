@@ -7,6 +7,8 @@ guide_urls:
   - /guides/starter/tokens-pricing-tip-menu/
   - /guides/intermediate/advanced-pricing/
   - /guides/intermediate/offer-architecture/
+  - /guides/intermediate/goal-progression/
+  - /guides/intermediate/goal-rewards-and-scripts/
   - /guides/intermediate/fanclub-recurring-revenue/
   - /guides/starter/money-payouts-burnout/
   - /guides/intermediate/financial-management/
@@ -53,7 +55,10 @@ journal_urls:
 {%- endfor -%}
 {%- assign start_guide = site.guides | where: 'url', page.guide_urls[0] | first -%}
 
-<link rel="stylesheet" href="{{ '/assets/css/topics.css' | relative_url }}">
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/topics.css' | relative_url }}?v={{ site.asset_version }}"
+>
 <main id="main" class="page topic-hub">
   <header class="opener opener--solo">
     <div class="wrap opener__inner">
@@ -100,11 +105,11 @@ journal_urls:
 
     <p class="topic-intro">
       Every price on Stripchat starts from one fixed figure: a token is worth USD 0.05 to the model.
-      From there the decisions are yours. What to list on the Tip Menu, how to price a private show
-      per minute, whether a Fan Club tier fits your month, which payout method to use and how much
-      of your income to set aside for tax. The guides below take those decisions in order, from the
-      first menu to a tax reserve. The calculators do the arithmetic on your own numbers, and the
-      journal posts are the worked examples.
+      From there the decisions are yours. What to list on the Tip Menu. How to price a private show
+      per minute and ladder your Goals. Whether a Fan Club tier fits your month, which payout method
+      to use and how much of your income to set aside for tax. The guides below take those decisions
+      in order, from the first menu to a tax reserve. The calculators do the arithmetic on your own
+      numbers, and the journal posts are the worked examples.
     </p>
 
     <p class="callout">
@@ -125,8 +130,8 @@ journal_urls:
           <p class="chapter__kicker">The guides</p>
           <h2 class="chapter__title" id="money-guides-title">From a token's value to a reserve</h2>
           <p class="chapter__lede">
-            Eight guides: the money basics first, then pricing tests and offers, then payout,
-            records and the business side.
+            {{ guide_count }} guides: the money basics first, then pricing tests and offers, then
+            Goal ladders, then payout, records and the business side.
           </p>
         </div>
       </header>
@@ -170,7 +175,9 @@ journal_urls:
           <h2 class="chapter__title" id="money-series-title">The Pricing Psychology series</h2>
           <p class="chapter__lede">
             Five articles on anchoring, bundles, goal design, private-show rates and Fan Club tiers:
-            the why behind the numbers on your menu.
+            the why behind the numbers on your menu. The
+            <a href="{{ '/news/series/pricing-psychology/' | relative_url }}">series index</a> has
+            all five parts in order.
           </p>
         </div>
       </header>
@@ -359,6 +366,27 @@ journal_urls:
           </a>
         </li>
         <li>
+          <a
+            class="resource-card"
+            href="{{ '/resources/goal-progression-templates/' | relative_url }}"
+          >
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-clock"></use>
+            </svg>
+            <h3>Goal progression templates</h3>
+            <p>
+              Printable non-nude and nude Goal ladders, a 5-Goal queue planner and a Goal text
+              checklist.
+            </p>
+            <span class="resource-card__go">
+              Open the templates
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
           <a class="resource-card" href="{{ '/resources/glossary/' | relative_url }}">
             <svg class="icon" aria-hidden="true">
               <use href="#i-search"></use>
@@ -381,11 +409,12 @@ journal_urls:
       <ul class="topic-more__list">
         <li><a href="{{ '/topics/getting-seen/' | relative_url }}">Getting seen</a></li>
         <li><a href="{{ '/topics/privacy-safety/' | relative_url }}">Privacy and safety</a></li>
+        <li><a href="{{ '/topics/identity/' | relative_url }}">Identity and access</a></li>
         <li><a href="{{ '/topics/first-30-days/' | relative_url }}">Your first 30 days</a></li>
       </ul>
     </nav>
     <p class="topic-back">
-      <a href="{{ '/topics/' | relative_url }}">All four topics</a>
+      <a href="{{ '/topics/' | relative_url }}">All five topics</a>
     </p>
   </div>
 

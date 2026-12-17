@@ -5,110 +5,97 @@ updated: 2027-05-03
 category: "Industry Updates"
 category_slug: industry-updates
 day: 244
-description: "A month of trend articles should end with a method, not a list. How to decide what deserves your attention next quarter and what to ignore."
+description: "A trend is only worth your time if it passes four tests. How to decide what to test next quarter, what to ignore, and how to keep a record of both."
 reading_time: 3
 layout: post
 ---
-A month of trend articles ends where it should: with a method, not a list. Here is how to decide what
-deserves your attention next quarter, and what deserves to be ignored.
+A month of trend articles should end with a method rather than a longer list. Here are 4 tests, a short watchlist and a quarterly review you can finish in 20 minutes.
 
-## The four tests
+## Four tests before any change
 
-Any trend has to pass all four before it earns a fortnight of your time.
+**Is it documented?** If the idea involves a platform feature or rule, is there a help article? Without documentation you are relying on somebody's guess about how something behaves.
 
-**1. Is it documented?**
-If it involves a platform feature or rule, is there an article? If not, you are relying on someone's
-inference, which is not the same as information.
+**Can you test it in one stream?** If trying it needs new equipment, a new name or a new persona, it is a change of plan rather than a test. Changes of plan deserve more thought.
 
-**2. Is it testable in one stream?**
-If adopting it requires new equipment, a rebrand, or a new persona, it is not a test. It is a change of
-strategy, and it needs more thought.
+**Does it fit the rules?** Some popular ideas are versions of prohibited things, such as payment outside the platform, misleading claims, fake interactive toys or advertising another site. Enthusiasm does not create an exception.
 
-**3. Does it fit the rules?**
-Several popular trends are variations on prohibited things: off-platform arrangements, misleading
-claims, fake devices, advertising other platforms. Enthusiasm is not an exemption.
+**Is it affordable in hours?** Not money, hours. A habit that costs 5 hours a week competes with your recording session, your weekly segment or your sleep. One of those gives way.
 
-**4. Is it affordable in hours?**
-Not money — hours. A trend that costs five hours a week competes with the batch session, the ritual, or
-sleep. One of those will lose.
+## The watchlist
 
-## What is on the watchlist
+These areas change, and every one can be checked from official sources:
 
-Areas where change is plausible and partly observable:
+**Age checks.** The direction is clear and documented, and the details vary by country. Watch for changes to verification and to regional visibility.
 
-**Age assurance.** Direction is clear and documented; specifics vary by country. Watch for changes to
-verification requirements and regional visibility.
+**Payment methods.** Availability, minimums and timing change. Read Payment Settings rather than rumours.
 
-**Payment methods.** Availability, minimums and timing change. Check Payment Settings rather than
-rumours.
+**VR.** Real, documented and narrow. Watch whether your own room owns headsets.
 
-**VR.** Real, documented, narrow. Watch whether your audience actually owns headsets.
+**Interactive toys.** A tool for engagement with strict honesty rules. Stripchat prohibits fake toys and prohibits advertising a toy that is disconnected or not working. Watch your own results rather than the category.
 
-**Interactive toys.** A conversion tool with strict honesty rules. Watch your own numbers, not the
-category.
+**Editing and admin tools.** Useful for captions, trimming and scheduling. Risky if they replace your voice with something generic.
 
-**AI tooling.** Useful for editing and admin; corrosive if it replaces your voice.
+**Mobile broadcasting.** Already a supported path, with documented limits. Watch whether those limits change.
 
-**Mobile.** Already first-class, with documented limits. Watch whether the limits shift.
-
-Notice what that list has in common: each is checkable from the platform's own documentation, and each
-has a specific effect on a specific part of your work.
+Every item on that list is checkable, and every one affects a specific part of your work.
 
 ## What to ignore
 
-- **"The algorithm changed."** Not verifiable, and not actionable beyond the documented factors.
-- **"Everyone is moving to X."** Anecdote from visible accounts.
-- **Income claims.** Nobody outside your account can produce your number.
-- **Category growth statistics.** Usually vendor data, measured loosely.
-- **Anything requiring you to be more extreme.** Escalation is not a trend; it is a treadmill.
+- **"The algorithm changed."** Not checkable, and not actionable beyond the factors Stripchat publishes.
+- **"Everyone is moving."** That is an impression drawn from the accounts you happen to see.
+- **Income claims.** Nobody outside your account can calculate your numbers.
+- **Category growth statistics.** Usually loose, and rarely measured on your kind of room.
+- **Anything asking you to be more extreme.** Escalation is not a trend. It is a race you cannot win.
 
 ## The quarterly review
 
-Twenty minutes, four times a year:
+Twenty minutes, 4 times a year:
 
-1. **Which of the four tests did each candidate pass?**
-2. **What did I actually test last quarter, and what happened?**
-3. **Which trend am I tempted by for reasons that are not business ones?**
-4. **What is the one thing worth testing next quarter?**
+1. Which of the 4 tests did each candidate pass?
+2. What did I test last quarter, and what happened?
+3. Which idea am I tempted by for reasons that are not about income?
+4. What is the one thing worth testing next quarter?
 
-One thing. Not four.
+One thing, not 4. A single test gives a clear answer. Four tests give a confusing month.
 
-## The journal
+Write the answer down before you start. A prediction made in advance is the only way to tell a real result from a good week. It also stops you explaining a bad result after the fact.
 
-Keep a note, five lines per quarter:
+A review with no prediction becomes a story about the month, and a story cannot be checked. Write one line of numbers and one line of notes, and the quarter is easy to read later.
+
+## A five-line journal
+
+Keep one note per quarter:
 
 ```text
-Quarter: ______
-Tested: ______
-Result: ______
-Ignored: ______
-Next: ______
+Quarter:
+Tested:
+Result:
+Ignored:
+Next:
 ```
 
-After two years this is the most personalised document you own, because it is the only one written about
-your actual room.
+After 2 years, this note becomes the most personal document you own. It is the only record written about your own room rather than about somebody else's.
 
 ## The honest frame
 
-Most trends are content about trends. The useful ones change a specific behaviour in a specific week,
-and you can tell because you can point at what you did differently.
+Most trends are content about trends. The useful ones change one behaviour in one week. You can tell which kind you are holding because you can name what you did differently.
 
-If a trend cannot produce a sentence starting "I changed ______", it is not a trend you need.
+If an idea cannot produce a sentence that begins "I changed", it is not an idea you need.
 
 ## Checklist
 
-- [ ] Four tests applied to each candidate.
+- [ ] 4 tests applied to each candidate.
 - [ ] Watchlist limited to checkable areas.
-- [ ] Ignore-list respected.
+- [ ] Ignore list respected.
 - [ ] Last quarter's test reviewed honestly.
 - [ ] One thing chosen for next quarter.
 - [ ] Journal updated.
-- [ ] No escalation disguised as a trend.
-- [ ] Documentation checked, not inferred.
+- [ ] No escalation dressed up as a trend.
+- [ ] Documentation checked rather than assumed.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 3 December 2026).
-- Stripchat Help Centre — [How does VR streaming work?](https://support.stripchat.com/hc/en-us/articles/52483317908241-How-does-VR-streaming-work) (checked 3 December 2026).
-- Stripchat Help Centre — [Use of interactive toys](https://support.stripchat.com/hc/en-us/articles/4410734295825-Use-of-interactive-toys) (checked 3 December 2026).
+- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre: [Use of interactive toys](https://support.stripchat.com/hc/en-us/articles/4410734295825-Use-of-interactive-toys) (checked 17 December 2026).
+- Stripchat Help Centre: [How does VR streaming work?](https://support.stripchat.com/hc/en-us/articles/52483317908241-How-does-VR-streaming-work) (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat payment methods and options: frequency and minimum amounts](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (checked 17 December 2026).

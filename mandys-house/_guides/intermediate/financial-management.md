@@ -4,7 +4,7 @@ level: intermediate
 order: 10
 subtitle: "Keep records that show whether the work pays, and put profit back in order."
 description: "Open a separate account, read the Tuesday payout cycle, keep monthly profit records, and set a tax reserve for cam income that arrives unevenly."
-reading_time: 7
+reading_time: 8
 related:
   - money-payouts-burnout
   - legal-tax-compliance
@@ -46,7 +46,7 @@ Two documents make a tax return easier: the Payments history page can send a ful
 - **Expenses:** equipment, software, props, a share of internet, marketing.
 - **Net profit:** gross revenue minus fees minus expenses.
 
-Example: USD 1,200 arrives in a month, the payment provider takes USD 30, and equipment and software cost USD 120. Net profit is USD 1,200 − USD 30 − USD 120 = USD 1,050. Viewers ask about revenue, and profit is the number you keep.
+Example: USD 1,200 arrives in a month, the payment provider takes USD 30, and equipment and software cost USD 120. Net profit is USD 1,200 − USD 30 − USD 120 = USD 1,050. Viewers ask about revenue, and profit is the number you keep. Convert a token total at USD 0.05 with the [token calculator]({{ '/tools/token-calculator/' | relative_url }}) before you enter gross revenue.
 
 ## Plan for uneven months
 
@@ -62,7 +62,7 @@ Example: USD 1,200 arrives in a month, the payment provider takes USD 30, and eq
 - The same categories every month, so next year reads like this year.
 - A monthly check against your payout statements.
 
-Stripchat's tax article says that models are not employees of Stripchat, and that models declare their earnings and file their own returns. Your duties depend on where you live, so keep records good enough that an accountant can work with them.
+Stripchat's tax article says that models are not employees of Stripchat, and that models declare their earnings and file their own returns. Your duties depend on where you live, so keep records good enough that an accountant can work with them. The [records, tax and payouts pack]({{ '/resources/tax-and-records/' | relative_url }}) lays out the ledger columns and a weekly close you can copy.
 
 ## Use the platform records too
 
@@ -100,7 +100,7 @@ Buy the item that is costing you money now, because gear bought to feel producti
 - If a task pays less than that rate, automate it, batch it or stop doing it.
 - Setup, admin and content creation are work, even when the camera is off.
 
-Stripchat's Earnings page shows an average hourly income based on your last 30 hours of streaming. That figure is tokens per hour rather than profit. Use the platform number for your rate per stream, and use your own sheet for the number you keep. If your effective rate is lower than you want, learn how to [price your time and test 1 change]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}).
+Stripchat's Earnings page shows an average hourly income based on your last 30 hours of streaming. That figure is tokens per hour rather than profit. Use the platform number for your rate per stream, and use your own sheet for the number you keep. The [revenue per hour calculator]({{ '/tools/revenue-per-hour/' | relative_url }}) works out a monthly range from your hours, tokens per hour and tax reserve. If your effective rate is lower than you want, learn how to [price your time and test 1 change]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}).
 
 ## Add income sources one at a time
 

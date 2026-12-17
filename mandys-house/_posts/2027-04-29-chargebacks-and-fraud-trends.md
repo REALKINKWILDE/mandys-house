@@ -5,98 +5,80 @@ updated: 2027-04-29
 category: "Industry Updates"
 category_slug: industry-updates
 day: 240
-description: "Fraud in this industry is mostly boring: stolen cards, disputed payments, and people pretending to have paid. Here is how chargebacks work and what to do."
-reading_time: 3
+description: "Stolen cards and disputed payments are ordinary risks in any card business. What Stripchat's payout page says it covers, and the fraud patterns you can spot."
+reading_time: 4
 layout: post
 ---
-Fraud in this industry is mostly boring: stolen cards, disputed payments, and people pretending to have
-paid. What matters to a model is how much of it lands on you, and what you can do about the parts that
-do.
+Fraud in this industry is usually dull. Somebody pays with a card that is not theirs, or disputes a payment later, or claims to have paid when they have not. What matters is how much of that cost reaches you.
 
-## The protection you have
+## The protection Stripchat describes
 
-Stripchat's payout article is unusually direct:
+The [payout percentage article](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 17 December 2026) describes its own position clearly. Stripchat says it handles almost all chargebacks and refunds without taking tokens back from models. Stripchat adds that this happens on most occasions without even notifying the model.
 
-> Stripchat handles **almost all** chargebacks and refunds (fraud transactions) without taking any tokens
-> back from the models, and on most occasions without even notifying the model about it. So even if a
-> payment from a user cannot be collected, models are still paid in full.
+The article explains that this cost is one reason the effective payout figure rises above 75 per cent when platform costs are counted.
 
-And it explains why the effective payout figure rises above 75% when these losses are included: the
-platform is absorbing them.
+Two words in that description matter: almost all, and most occasions. The protection is strong, and it is not a guarantee.
 
-Two qualifiers matter: **almost all**, and **most occasions**. It is strong protection, not a warranty.
+## Patterns you can see in your room
 
-## The patterns you can actually see
+**Fake tipping.** The Community Guidelines list fake tipping as dishonest behaviour. A screenshot of a transfer, a claim that payment is pending, or a request to "check again" does not make money appear. Your balance is the only record that counts.
 
-**Fake tipping.** The Community Guidelines list fake tipping as dishonest behaviour. Screenshots of
-transfers, "payment pending", "check again" — none of it is money. Your balance is the only record that
-counts.
+**A dispute after a show.** A viewer pays for a private show and disputes the card later. The platform covers most of these costs, and the show still took your time. The same viewer may try again.
 
-**Payment reversal after a show.** A private that gets disputed afterwards. The platform absorbs most of
-these, but the *experience* still happened, and the person may try again.
+**Pressure to refund.** A message that threatens a dispute unless you refund. You can refund a transaction within 20 minutes, and you are not obliged to refund something you delivered. If you could not perform a paid item, the Guidelines give 2 options: agree an alternative with the viewer, or refund.
 
-**The "refund me or I'll dispute" request.** Pressure dressed as a customer-service complaint. You can
-refund within 20 minutes from the Earnings page, but you are not obliged to refund something you
-delivered. If you could not perform a tipped item, the Community Guidelines give two options: agree an
-alternative with the viewer, or refund.
+**Attempts on your account.** Some fraud targets the account rather than the payment. Strong unique passwords and two-factor authentication are the basic defence, and Stripchat publishes a help page on [two-factor authentication](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
 
-**Account takeover attempts.** Attacking the account rather than the payment. Covered in Month 7's
-payment-safety article.
+**New accounts after a ban.** Somebody returns with a different account. You cannot detect that yourself. Consistent moderation is the best you can do.
 
-**Second-account fraud.** The same person creating accounts after a ban. Not something you can detect;
-what you can do is keep consistent moderation.
+## What you control
 
-## What you can control
-
-- **Money only in tokens.** Not a preference — a rule, and the only arrangement with any dispute
-  mechanism behind it.
-- **No promises on pending payments.** If it is not in the balance, it is not income.
-- **A paper trail.** Tokens History and payout reports are how you reconcile.
-- **Quick refunds when you cannot deliver.** Twenty minutes is the window; know where the button is.
-- **Pattern notes.** If one account repeatedly has payment problems, note it. Do not accuse; just note.
+- **Tokens only.** The rule forbids payment other than tokens for platform activity. The token rule also means every transaction has a record.
+- **No promises on pending payments.** If the balance does not show it, do not count it.
+- **Your own records.** Tokens History and the Paying Users tab are where you check what happened.
+- **The refund route.** Go to Earnings, find the transaction, click the three dots and choose Refund Tokens to User. The refund route works within 20 minutes.
+- **Short notes.** If one account keeps having payment problems, write it down. Do not accuse anyone.
 
 ## What you cannot control
 
-- Whether a card is stolen.
-- Whether a payment is reversed.
-- Whether the platform absorbs it (it usually does).
-- Whether a fraudster targets you again.
+- Whether a card was stolen.
+- Whether a payment is reversed later.
+- Whether the platform absorbs the cost, though it usually does.
+- Whether a fraudster tries again.
 
-The last one is worth repeating: repeated fraud is not a judgement of your room. It is a criminal
-looking for a target.
+Repeat fraud is not a judgement about your room. It is a person looking for an easier target, and you are not the reason they exist.
 
-## What to do if a tip disappears
+## If a tip looks missing
 
-1. **Check Tokens History** for the transaction and its status.
-2. **Check your balance** rather than a message.
-3. **Note the date and amount.**
-4. **Contact support with specifics** if it looks wrong.
-5. **Do not confront the viewer** unless they raise it themselves.
+1. Open Earnings and check Tokens History for the transaction.
+2. Check your balance rather than a message.
+3. Write down the date and the amount.
+4. Contact support with those details if something looks wrong.
+5. Do not challenge the viewer unless they raise it themselves.
 
-Most of the time, nothing disappeared; a screenshot claimed something that never happened.
+Most of the time nothing is missing. A screenshot claimed something that never happened.
 
-## The honest economics
+## Why the token rule protects you
 
-Fraud is a cost of doing business in an industry that accepts card payments. Here, most of that cost is
-carried by the platform, which is one of the stronger arguments for staying inside the token system.
+Card payments create fraud risk, and a platform that accepts card payments carries most of that risk for you. That is one of the strongest practical reasons to stay inside the token system.
 
-Outside it, the cost is yours, the protection is none, and the dispute mechanism is a conversation with
-someone who already took your money.
+Outside the token system, the cost is yours. There is no dispute process, and the only remedy is a conversation with someone who already has your money. Stripchat's [rules on payment](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026) state that accepting other payment for platform activity is prohibited. The Community Guidelines treat the moment details are shared or accepted as the violation.
 
 ## Checklist
 
-- [ ] Chargeback protection understood, including qualifiers.
-- [ ] Balance treated as the only record.
-- [ ] Refund route known (20 minutes).
-- [ ] No promises on pending payments.
+- [ ] Chargeback protection understood, including the qualifiers.
+- [ ] Balance treated as the only record of payment.
+- [ ] Refund route known, within 20 minutes.
+- [ ] No promises made on pending payments.
 - [ ] Tokens History checked when something looks wrong.
-- [ ] Patterns noted, not accused.
-- [ ] Money only in tokens.
+- [ ] Patterns noted rather than accused.
+- [ ] Two-factor authentication switched on.
 - [ ] Support contacted with specifics if needed.
 
 ## Sources
 
-- Stripchat Help Centre — [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
+- Stripchat Help Centre: [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre: [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
+- Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre: [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).

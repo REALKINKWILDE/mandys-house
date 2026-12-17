@@ -1,6 +1,6 @@
 ---
-title: "Goal Rewards, Scripts and Troubleshooting on Stripchat"
-description: "Choose Goal rewards you can deliver at any hour, write clear Goal text, use short scripts, queue 5 Goals and fix common Goal problems."
+title: "Goal Rewards and Scripts on Stripchat"
+description: "Goal reward ideas, the refund route, 10 chat scripts, a 5-Goal queue plan and fixes for common Goal problems on Stripchat."
 related:
   - goal-progression
   - advanced-pricing
@@ -8,29 +8,19 @@ related:
   - first-broadcast
 date: 2026-12-17
 ---
-# I18. Goal Rewards, Scripts and Troubleshooting
+# I18. Goal Rewards and Scripts on Stripchat
 
 *Level 2 · Promise only what you can perform at 04:00, then say it the same way every time.*
 
-A Goal is a promise with a token amount in front of it. Stripchat's Help Centre says the promised show must start when the Goal is reached. The Community Guidelines add that not performing a completed Goal is a violation.
+A Goal is a promise with a token amount in front of it. [Goal progression]({{ '/guides/intermediate/goal-progression/' | relative_url }}) sets out the rules and builds the ladder. This guide covers the reward list, the wording, the chat scripts, the 5-Goal queue in practice and the problems that come up when a Goal runs.
 
-## What the rules require
+## The rules that decide every script
 
-Stripchat's Community Guidelines list these actions as violations:
+The full rule list sits in [Goal progression]({{ '/guides/intermediate/goal-progression/' | relative_url }}). Three points shape the wording below:
 
-- Not performing a completed Goal.
-- Updating a Goal right before completion on purpose.
-- Not performing items from your public or private Tip Menu.
-
-A Goal that completes inside a ticket show must say "in ticket show" in the Goal text itself. A ticket emoji is not enough, and a spoken announcement is not enough.
-
-Stripchat's Goal and Topic article gives these platform details:
-
-- You can add up to 5 Goals before you start a stream.
-- When one Goal is reached, Stripchat announces the next Goal in your room.
-- You edit the Goal and Topic in My Show Controls before you go live.
-
-The Tip Menu article says you must perform an item once a viewer pays for it. Listing an item means you agree in advance to perform it. The same honesty rule covers Goals. A request outside your menu is your choice. You can refuse it. Once you say yes and the viewer pays, it becomes a commitment.
+- A completed Goal must be performed. The Community Guidelines count a missed Goal as a violation.
+- Do not edit a Goal just before it completes. Change the next queued Goal instead.
+- A Goal inside a ticket show must say "in ticket show" in the Goal text. A spoken reminder or a ticket emoji is not enough.
 
 ## Commitments, refunds and your limits
 
@@ -44,18 +34,11 @@ If you cannot perform a tipped item, the Community Guidelines give 2 options. Ag
 
 Your limits are yours, and you can change them at any time. If a reward crosses a limit you hold today, do not perform it. Tell the room at once, offer an alternative and refund tips still inside the 20-minute window. A token amount does not turn a disliked act into a good promise. Stripchat prohibits begging for personal expenses during a broadcast, but names Epic Goals as an exception. Even so, we recommend that a Goal describes the show, not a bill.
 
-## Choose a reward you can deliver at any hour
+## Reward ideas you can deliver at any hour
 
-Test each reward with these questions:
+Start with the reward test in [Goal progression]({{ '/guides/intermediate/goal-progression/' | relative_url }}): would you perform it at 03:00, alone, with the props in the room now? A reward that needs daylight, dry weather, a new item or a guest who may not answer fails the test. A reward with a second person also needs that person registered on your account. If a reward is also a Tip Menu item, keep the wording the same everywhere; the [Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}) loads worked menus you can adapt.
 
-- Can you start the reward within 5 minutes of the Goal closing?
-- Can you do the reward alone, with the props in the room now?
-- Would you do the reward on a low-energy day for the same tokens?
-- Would you still be glad to perform the reward at 03:00?
-
-If any answer is no, choose a smaller reward or a lower target. Avoid rewards that need daylight, dry weather, a new item to buy or a guest who may not answer. A reward with a second person also needs that person registered on your account.
-
-The tables are labelled examples. The token ranges are examples, not prices you must use.
+These tables are labelled examples. The token ranges are examples, not prices you must use.
 
 | Non-nude example reward | Example target range | Why it works |
 |---|---:|---|
@@ -69,7 +52,7 @@ The tables are labelled examples. The token ranges are examples, not prices you 
 | 10 to 15 minute toy demonstration | 1,200 to 2,500 tokens | Toy charged and within reach |
 | 10-minute nude dance or pose set | 800 to 1,500 tokens | No cleanup after |
 
-Choose the reward first, then set the target. A reward that looks good at 2,000 tokens can feel like a bad promise at 02:00. The [Goal progression guide]({{ '/guides/intermediate/goal-progression/' | relative_url }}) sets Goals inside a longer ladder of offers.
+Choose the reward first, then set the target. A reward that looks good at 2,000 tokens can feel like a bad promise at 02:00. The [Goal progression guide]({{ '/guides/intermediate/goal-progression/' | relative_url }}) shows how to place these rewards on a ladder.
 
 ## Write the Goal text
 
@@ -79,9 +62,7 @@ Example: "Goal: 800 tokens. At 800 tokens, I dance for 10 minutes in an outfit y
 
 Example inside a ticket show: "Goal: 1,000 tokens. At 1,000 tokens, I perform a 15-minute show in ticket show. Entry needs a ticket."
 
-Example Epic Goal: "Epic Goal: 3,000 tokens. At 3,000 tokens, I perform a 20-minute show on my next stream. Only tokens sent from this Epic Goal section count."
-
-Keep the text short and factual. Do not promise a specific time of day or a guest who has not agreed. Do not use emoji as the only ticket-show note. Publish before you go live, and do not edit near completion. A clear text is also the agreement that the Tokens Refund Policy can check.
+Keep the text short and factual. Do not promise a specific time of day or a guest who has not agreed. Publish before you go live, and do not edit near completion. A clear text is also the agreement that the Tokens Refund Policy can check.
 
 ## 10 scripts you can use
 
@@ -100,9 +81,9 @@ Say each line once, in your own voice. Replace the brackets with your numbers, t
 
 Do not say a Goal is about to close when it is not. Say each line once, then return to the show.
 
-## Queue 5 Goals in order
+## Queue 5 Goals in practice
 
-Stripchat lets you add up to 5 Goals before you start. The platform announces each Goal when the one before it closes. Every queued Goal carries the same commitment, so each reward must be deliverable when it closes.
+The queue is where the ladder meets the night. Every queued Goal carries the same commitment, so each reward must be deliverable when it closes.
 
 - Start with the smallest reward, so the first Goal is easy to close.
 - Raise the target and the reward size together.
@@ -119,18 +100,11 @@ Stripchat lets you add up to 5 Goals before you start. The platform announces ea
 
 At Stripchat's stated token value of USD 0.05, 2,500 tokens is USD 125 before tax. That is gross value, not take-home income. Check that the total show time is worth the last reward.
 
-One viewer can send a full Goal amount in a single tip. A second Goal can then close straight after the first. Queue only rewards you would perform twice in one night.
+One viewer can send a full Goal amount in a single tip. A second Goal can then close straight after the first. Queue only rewards you would perform twice in one night. A blank copy of this table is in [Goal progression templates]({{ '/resources/goal-progression-templates/' | relative_url }}).
 
-## Use Epic Goal without overpromising
+## Epic Goal: one scripting point
 
-An Epic Goal stays visible in your profile while you are online and offline. Stripchat says it starts at 2,000 tokens. Enable the switch at My Profile > My Information > Epic Goal, write the Goal, add the amount and click "Publish".
-
-- Only tokens sent directly from the Epic Goal section count.
-- A normal tip or a Tip Menu payment does not move the bar.
-- Stripchat says you receive these tokens immediately.
-- The chat announces each contribution, and the Goal when it is reached.
-
-An Epic Goal can close while you are offline, so its reward needs a time you can keep. Write "on my next stream" or "within 7 days" instead of "tonight". Choose an amount you can work towards for weeks without pressure. A 2,000-token minimum is a floor, not a target for every room. The reward must follow the broadcasting rules and be one you can deliver alone.
+An Epic Goal starts at 2,000 tokens and stays visible while you are offline. [Goal progression]({{ '/guides/intermediate/goal-progression/' | relative_url }}) covers where it fits and how to switch it on. The scripting point: an Epic Goal can close while you are offline, so write "on my next stream" or "within 7 days" instead of "tonight".
 
 ## Troubleshooting
 
@@ -148,7 +122,6 @@ An Epic Goal can close while you are offline, so its reward needs a time you can
 - [ ] Goal text says what, when, how long and what is not included.
 - [ ] Ticket-show Goal text says "in ticket show" in words.
 - [ ] Up to 5 Goals queued in order, and each reward is deliverable.
-- [ ] Epic Goal is 2,000 tokens or more, and the text says only direct Epic Goal tips count.
 - [ ] Limits and consent checked before the stream, not when the Goal closes.
 
 ## Sources

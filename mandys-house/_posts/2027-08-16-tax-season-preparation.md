@@ -5,121 +5,89 @@ updated: 2027-08-16
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 349
-description: "Tax season is a process, not a panic. The difference between a stressful week and a manageable one is almost entirely preparation done months earlier."
+description: "Tax season is a process, not a panic. Gather the records, reconcile the payouts, and ask an adviser your questions months before the filing date."
 reading_time: 3
 layout: post
 ---
-Tax season is a process, not a panic. The difference between a stressful week and a manageable one is
-almost entirely preparation done months earlier. This is general information, not tax advice; the rules,
-deadlines, and deductions that apply to you are local and specific.
+Tax season is a process and not a panic. The difference between a stressful week and a manageable one is mostly preparation done months earlier. This article gives general information and not tax advice, because the rules, deadlines, and deductions that apply to you are local and specific.
 
 ## Gather before you calculate
 
-Collect everything in one place first.
+Collect everything in one place before you calculate anything.
 
-- **Payout reports** from the platform for the full year.
-- **Bank statements** for the receiving account.
-- **Income records** for anything outside the platform.
-- **Expense receipts** — equipment, software, props, editing, marketing.
-- **Prior filings** and any correspondence.
-- **Currency conversion records**, if you were paid in another currency.
+- Payout reports from the platform for the full year.
+- Bank statements for the receiving account.
+- Income records for anything earned outside the platform.
+- Expense receipts for equipment, software, props, editing, and marketing.
+- Previous filings and any correspondence with the tax office.
+- Currency conversion records, if you were paid in another currency.
 
-Do not start with the form. Start with the pile.
+Do not start with the form, but start with the pile. A form filled from memory is a form you will correct twice.
+
+## Download the platform reports
+
+Stripchat's payout report article explains the path: open Payments History from the tokens menu, choose a period or a custom range, and select "Send Payout Report to My Email". The platform sends a PDF to your registered address.
+
+Stripchat's tax article says models are not employees of the platform and are responsible for declaring earnings and filing their own returns. Treat the payout reports as your primary record of platform income, and keep the PDFs rather than trusting that the page stays available.
 
 ## Organise by category
 
-- **Income** — platform payouts, plus any permitted other income.
-- **Platform and payment fees** — provider costs, conversion.
-- **Equipment** — cameras, audio, lighting, computers.
-- **Software and subscriptions.**
-- **Space** — a share of rent or utilities, if applicable where you live.
-- **Professional services** — editing, accounting, design.
-- **Marketing** — advertising and promotion.
-- **Tax already paid** — withholding or foreign tax.
+- Income from platform payouts, plus any other permitted income.
+- Fees, meaning provider costs and currency conversion.
+- Equipment such as cameras, audio, lighting, and computers.
+- Software and subscriptions.
+- Space, meaning a share of rent or utilities where that applies.
+- Professional services such as editing, accounting, and design.
+- Marketing and promotion.
+- Tax already paid, such as withholding or foreign tax.
 
-Categories should match what your local return asks for, not a generic list.
+Use the categories your local return asks for rather than a generic list, because a category that does not match the form creates work later.
 
-## Reconcile
+## Reconcile the totals
 
-- Match each payout report to the amount that arrived.
-- Note the difference — fees and conversion.
-- Investigate anything that does not match.
-- Record the explanation once, so you do not re-investigate it.
+Match each payout report against the amount that arrived in your bank. Note the difference, which is usually fees or conversion, and check anything that does not match. Write the explanation once so you do not investigate the same gap twice.
 
-Unreconciled totals are the most common source of late-season stress.
+Totals that do not match cause most late-season stress, and they cause the worst mistake of all. That mistake is filing a number you cannot explain.
 
-## Prepare the questions
+## Prepare your questions
 
-Bring a short list to your adviser:
+Bring a short list to your adviser.
 
 - What is deductible in my situation?
-- How is cross-border income treated?
-- Do I need to make instalment payments?
-- What deadlines apply, and are there penalties for missing them?
-- How should I record crypto or alternative payouts?
-- What records should I keep, and for how long?
+- How is income from another country treated?
+- Do I need to make payments during the year?
+- Which deadlines apply, and what are the penalties for missing them?
+- How should I record crypto or other payout methods?
+- Which records should I keep, and for how long?
 
-Ask before the deadline, not after.
+Ask before the deadline rather than after it, because an answer after the deadline is usually an apology. A short written list also stops you forgetting the question you most wanted to ask.
 
 ## Watch the common traps
 
-- **Assuming platform withholding covers everything.** It may not.
-- **Treating gross as net.** Fees and conversion change the number.
-- **Missing receipts.** A deduction without evidence may not survive scrutiny.
-- **Filing late.** Penalties compound.
-- **Mixing personal and business spending.** It makes every total a guess.
+Assuming that platform withholding covers everything is a common error. Treating gross income as net income changes the number you owe. Missing receipts can lose a deduction when someone asks for evidence. Filing late costs more each month, and mixing personal and business spending makes every total a guess.
 
 ## Set a deadline before the deadline
 
-Work backwards from the filing date:
+Work backwards from the filing date on your calendar. Gather the records 3 months before, reconcile and categorise 2 months before, and book the adviser review 1 month before. Aim to file 2 weeks early, because the buffer is for the thing you find late.
 
-- **Three months before** — gather records.
-- **Two months before** — reconcile and categorise.
-- **One month before** — adviser review.
-- **Two weeks before** — file, or confirm the filing is ready.
+## Keep the filing pack
 
-The buffer is for the thing you discover late.
-
-## Keep the pack
-
-After filing, archive:
-
-- The return.
-- The supporting records.
-- The payout reports.
-- The reconciliation.
-
-Keep them for as long as your local rules require. You may need them for a loan, a visa, or an audit.
-
-## A note on platform documents
-
-Stripchat says models are responsible for declaring earnings and filing their own tax returns. The
-platform's payout reports are your primary record of platform income. Download them rather than relying on
-the dashboard staying available.
-
-## Common mistakes
-
-- **Starting in the final week.** Errors and omissions.
-- **No reconciliation.** Numbers that do not add up.
-- **No adviser.** Expensive questions answered by guesswork.
-- **Missing records.** Deductions lost.
-- **Filing and forgetting.** No archive for next year.
+After you file, archive the return, the supporting records, the payout reports, and your own notes. Keep the pack for as long as your local rules say, because you may need it for a loan, a visa, or an audit.
 
 ## Checklist
 
-- [ ] Payout reports downloaded.
-- [ ] Bank statements gathered.
-- [ ] Expenses sorted by category.
-- [ ] Payouts reconciled.
-- [ ] Discrepancies explained.
-- [ ] Questions written for the adviser.
-- [ ] Deadlines diarised with buffer.
-- [ ] Filing pack archived.
-- [ ] Local rules confirmed.
+- [ ] Payout reports downloaded for the full year.
+- [ ] Bank statements gathered for the receiving account.
+- [ ] Expenses sorted into the categories your return uses.
+- [ ] Payouts reconciled against the bank, with differences explained.
+- [ ] Questions written for the adviser before the appointment.
+- [ ] Deadlines diarised with a 2-week buffer.
+- [ ] Filing pack archived after submission.
+- [ ] Local rules confirmed with official guidance or an adviser.
 
 ## Sources
 
-- Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 3 December 2026).
-- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat payment methods and options: frequency and minimum amounts](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
+- Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).
+- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat payment methods and options: frequency and minimum amounts](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).

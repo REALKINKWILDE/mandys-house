@@ -24,12 +24,15 @@ reader's. This page explains how the writing is made and how to challenge it.
 ## Who writes this
 
 The site is written and edited by [Stephen “KINK” Wilde]({{ '/about/stephen/' | relative_url }}).
-Stephen is the founder, a former cam model of two years, and from England. He writes most of
-the guides and edits all of them.
+Stephen is the founder, a former cam model of two years, and a writer from England. He writes
+most of the guides and edits all of them.
 
-Working Stripchat models also check the guides. They tell us when a dashboard, fee or rule has
-changed, and where advice does not match what happens in a real room. They stay anonymous. We
-do not publish their names or stage names, because their safety comes before our marketing.
+Working Stripchat models also read the guides where they can. They tell us when a dashboard,
+fee or rule has changed, and where advice does not match what happens in a real room. They
+stay anonymous: we do not publish their names or stage names, because their safety comes
+before our marketing. We do not claim that every guide has had a model read-through. The
+founder checks every fact against the platform's own pages, and the Sources list on each
+guide shows what was checked and when.
 
 Mandy's House is a publication. It is not a studio, an agency or a management company, and it
 does not represent models or take a share of anyone's earnings.
@@ -89,8 +92,11 @@ and no influence on what gets written. The [support page]({{ '/support/' | relat
 lists the free ways to help. Any change to funding will be disclosed on the page where it
 appears, in plain language.
 
-We do not publish invented quotes, ratings or reader counts, or testimonials from people we
-cannot verify. Where there is no evidence, we say so rather than filling the gap.
+We do not publish invented quotes, ratings or reader counts. The reader quotes shown on this
+site were supplied by Stephen on 17 December 2026 and are shown with the first name, age and
+city he supplied. Earlier placeholder quotes were removed on the same day; the
+[corrections log]({{ '/corrections/' | relative_url }}) records the change. Where there is no
+evidence, we say so rather than filling the gap.
 
 ## Corrections
 

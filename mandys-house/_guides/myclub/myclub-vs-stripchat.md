@@ -1,5 +1,5 @@
 ---
-title: "My.Club and Stripchat: Two Platforms, One Connection"
+title: "My.Club vs Stripchat: What Is Different"
 track: myclub
 pathway: myclub
 order: 15

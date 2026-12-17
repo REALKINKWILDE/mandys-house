@@ -5,126 +5,82 @@ updated: 2027-01-28
 category: "Retention"
 category_slug: retention
 day: 149
-description: "Noticing that someone stopped coming is an anecdote, not a measurement. Real churn is a rate, and a rate needs a denominator. How to work it out."
+description: "Noticing that one viewer stopped coming is a story, not a measurement. Churn is a rate, and a rate needs a bottom number. Here is how to find it."
 reading_time: 3
 layout: post
 ---
-Most models who say "my churn is bad" are not measuring churn. They are noticing that someone
-stopped coming, which is an anecdote. Actual churn is a rate, and a rate requires a denominator.
+Most people who say their churn is bad are not measuring churn. They noticed that one person stopped coming. That is a story about one person, and a rate is a number with 2 parts. You need the people who left and the people who were there before.
 
-## Define the behaviour first
+## Decide what you are counting
 
-"Churn" is meaningless until you say what is churning:
+Churn means nothing until you name the group. Visitor churn counts people who watched once and did not watch again. Payer churn counts people who tipped and stopped tipping. Subscriber churn counts Fan Club members who did not renew. Regular churn counts people who came every week and stopped.
 
-**Visitor churn** — people who watched and stopped watching.
-**Payer churn** — people who tipped and stopped tipping.
-**Subscriber churn** — Fan Club members who did not renew.
-**Regular churn** — people who came weekly and stopped.
+Each one needs a different fix. If you mix them, you get a general worry instead of a task. For most models, payer churn is the useful number, because it connects to income.
 
-Each has a different fix. Mixing them produces a general anxiety, which is not actionable.
+## The formula
 
-For most models, **payer churn** is the one worth measuring, because it is the one attached to
-income.
+Churn rate = people who did not return ÷ people who were active last period.
 
-## The formula, plainly
+Here is a worked example. Last month you had 20 payers. This month, 8 of those 20 tipped again, so 12 did not. 12 ÷ 20 = 0.6, or 60%.
 
-> **Churn rate = people who did not return ÷ people who were active last period**
+That number looks high. In a first year it is also common, because a small audience has many one-time buyers. Watch the trend rather than the single figure, and give the trend at least 3 months of data.
 
-Simple version, monthly:
+## Where the numbers are
 
-- **Last month's payers:** 20.
-- **Of those, how many tipped again this month?** 8.
-- **Churn rate:** 12 ÷ 20 = 60%.
+The Earnings page has 2 tabs: Tokens History and Paying Users. The Paying Users tab lists each user, with the source of their tips, the date of their last tip and their total. You can sort that list by the date of the last tip. You can also filter the stats by the current month, the previous 4 months or all time. Stripchat says the statistics update every 24 hours.
 
-That is high, and for most accounts in their first year it is normal. The number matters for
-the **trend**, not the absolute value.
+## Three mistakes
 
-## Where the data is
+- Counting visitors. A room with 200 visitors and 6 tippers is not 97% churn, because that is a normal funnel. Measure payers.
+- Leaving out the bottom number. "I lost 5 regulars" means nothing until you know you had 7 or 50.
+- Comparing seasons. December and January do not match, so a holiday week is not a normal week.
 
-Stripchat's earnings page gives you what you need:
+## Track 3 months
 
-- **Paying Users** — each person, broken down by source, with the date of their last tip and
-  their total.
-- **Tokens History** — every transaction.
-- Period filters for the current month, any of the previous four, or lifetime.
+Write 3 rows in a notebook: the month, the payer count, the number who returned, and the rate. For example, 18 payers with 9 returning is 50%. The next month 22 payers with 11 returning is also 50%. The month after, 16 payers with 6 returning is 37%.
 
-Sort Paying Users by last-tip date and you have a crude but honest cohort list.
+3 rows tell you whether the pattern is steady. A steady 50% is a working room, and a falling rate is a signal to check something.
 
-## The three mistakes
+## Decide what "returned" means
 
-**1. Counting visitors as churn.** A room with 200 passers-by and 6 tippers is not 97% churn;
-it is a normal funnel. Measure payers.
+Choose one definition and keep it. "Tipped at all in the next month" is generous. "Tipped at least half of the previous amount" is stricter. "Visited at all" is loose and hard to measure reliably.
 
-**2. Forgetting the denominator.** "I lost five regulars" means nothing without knowing you had
-seven or fifty.
-
-**3. Comparing across seasons.** January and December are not comparable. Compare this month
-with the same month's trend, not with a holiday spike.
-
-## Cohorts, lightly
-
-You do not need a spreadsheet. A simple version:
-
-| Month | Payers | Returned next month | Rate |
-|---|---|---|---|
-| Nov | 18 | 9 | 50% |
-| Dec | 22 | 11 | 50% |
-| Jan | 16 | 6 | 37% |
-
-Three rows, and you can see whether the pattern is stable. A stable 50% is a functioning room; a
-falling rate is a signal.
-
-## What counts as "returned"
-
-Decide, then be consistent:
-
-- **Tipped at all** in the following month? (Generous.)
-- **Tipped at least 50% of the previous amount?** (Stricter.)
-- **Visited at all?** (Loosest — but you cannot measure it reliably.)
-
-Pick one and stick with it. Changing the definition mid-year makes the trend meaningless.
+Pick one. If you change the definition mid-year, the trend stops meaning anything.
 
 ## The recovery rate
 
-The metric most people miss: **of the people who lapsed last month, how many came back this
-month?**
+The number most people miss is the recovery rate. Of the people who left last month, how many came back this month?
 
-That number tells you whether your room has gravity. A high churn rate with a high recovery rate
-is a revolving door that works. A low churn rate with no recovery is a room that is slowly
-ageing out.
+That number shows whether your room still pulls people back. High churn with high recovery is a door that turns. Low churn with no recovery is a room that is slowly emptying.
 
-## What churn actually tells you
+## Reading the pattern
 
-| Pattern | Meaning |
-|---|---|
-| High churn, high recovery | Healthy flow, normal turnover |
-| Low churn, low recovery | Stable core, slow decline |
-| High churn, low recovery | Something structural is wrong |
-| Falling churn over months | Retention is improving |
+- High churn and high recovery. Healthy flow, with normal turnover.
+- Low churn and low recovery. A stable core, with a slow decline.
+- High churn and low recovery. Something in the room needs fixing.
+- Falling churn over 3 months. Retention is improving.
 
-Only the third row is an emergency.
+Only the third pattern is urgent.
 
-## The honest expectation
+## What to expect in year one
 
-In the first year, most accounts lose more than half of their payers each month. That is not
-failure; it is a small audience with a long tail of one-time buyers.
+A high churn rate in a first year is common. A small audience has many one-time buyers, and one quiet month can change the rate a lot.
 
-What you are looking for is not a low number. It is a number that is **getting better**, and a
-recovery rate that proves people can come back.
+Look for a number that is getting better. Look also for a recovery rate that shows people can come back.
 
 ## Checklist
 
-- [ ] Churn type defined (payer, subscriber, visitor).
-- [ ] Formula applied with a denominator.
-- [ ] Three months of data collated.
-- [ ] "Returned" definition fixed.
-- [ ] Recovery rate calculated.
-- [ ] Pattern identified from the table.
+- [ ] Churn type chosen: payer, subscriber or visitor.
+- [ ] Formula used with the bottom number.
+- [ ] 3 months of data collected.
+- [ ] "Returned" defined and fixed.
+- [ ] Recovery rate worked out.
+- [ ] Pattern named from the list.
 - [ ] No comparison across seasons.
-- [ ] Trend reviewed quarterly, not nightly.
+- [ ] Trend checked each quarter, not every night.
 
 ## Sources
 
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

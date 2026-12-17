@@ -4,108 +4,89 @@ date: "2027-01-23"
 updated: "2027-01-23"
 category: "SEO & Marketing"
 title: "Cross-promotion etiquette with other models"
-description: "Cross-promotion is the cheapest marketing there is: two models mention each other and both audiences grow. Here is how to do it without annoying anyone."
+description: "Cross-promotion works when two models mention each other on purpose. Learn how to ask, what to trade, and which rules apply to shared streams."
 status: "published"
 ---
 
 # Cross-promotion etiquette with other models
 
-Cross-promotion is the cheapest marketing there is: two people mention each other and both
-audiences grow. It is also the fastest way to lose goodwill in a small industry, because
-most people do it badly — as a transaction, at strangers, repeatedly.
+Cross-promotion means two models mention each other to their own audiences. It costs nothing, and it can bring new viewers to both rooms. It also damages goodwill fast when one side treats it as a transaction between strangers.
 
-## The etiquette in one line
+## Ask with a specific offer
 
-**Treat it as a favour between colleagues, not a growth hack between accounts.**
+The default message, "collab? check my profile", reaches popular models many times a month. It reads as a demand because it makes no offer. A better message has four parts:
 
-## Ask properly
+- **What you liked.** One specific detail about their work.
+- **The ask.** One sentence: "Would you swap one mention this week?"
+- **What you offer.** Your niche, your usual stream times, where you would post.
+- **A clear way to say no.** End with "no pressure either way".
 
-The default message — "collab? check my profile" — is sent to popular models hundreds of
-times a month. It reads as a demand with no offer. Instead:
+Then accept the answer. Silence is also a no, and a second message does not change it.
 
-- **Lead with something specific.** What you liked, what you make, what you had in mind.
-- **Name the ask.** "Would you be up for swapping one story mention this week?"
-- **Name what you offer.** Your audience size, your niche, what you would post and when.
-- **Make it easy to decline.** No follow-up guilt if the answer is no.
+## Four fair trades
 
-And then accept the no. Silence is also a no.
+1. **Mutual mention.** Each model posts about the other once, at an agreed time.
+2. **Guest spot.** You join their stream, or they join yours. Agree the length and the activity first.
+3. **Content swap.** Each model contributes a photo to the other's gallery or Feed. Both need written permission for publishing and for credit.
+4. **Signal boost.** They share your clip this week. You share theirs next week.
 
-## The four fair trades
+All four are small. That is the point. A favour you can return within a week builds a working relationship.
 
-**1. Mutual mention.** Each posts the other once, at an agreed time. Simple, symmetrical,
-and easy to verify.
+## What breaks trust
 
-**2. Guest spot.** You join their stream, or they join yours. Time is the currency, so
-agree it in advance.
-
-**3. Content swap.** Each contributes a photo to the other's gallery or Feed. Requires
-explicit permission for both publishing and credit.
-
-**4. Signal boost.** They share your clip; you share theirs later. Not simultaneous, and
-not scored — that is the point.
-
-## What is not etiquette
-
-- **Reposting someone's content without permission**, even with credit. Credit is not a
-  licence.
-- **Tagging people in unrelated posts** to farm their audience.
+- **Reposting content without permission**, even with credit. Credit is not permission.
+- **Tagging a model** in posts that have nothing to do with her.
 - **Following and unfollowing** to trigger notifications.
-- **Promising exposure you cannot deliver.** "I'll shout you out to my 50k" when the reach
-  is 200 people is a lie.
-- **Using someone else's name in your tags or Topic** to intercept their search traffic.
-- **Asking for a boost, receiving it, and never reciprocating.**
+- **Promising reach you cannot show.** If your last clip reached 200 people, do not say 50,000.
+- **Asking for a boost** and never returning one.
 
-## Consent and content
+## Rules for shared streams
 
-If another person appears in anything you publish:
+Stripchat's [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) say that only people who are registered and verified on the specific account may appear in that account's broadcasts and content. Verification on another account does not carry over. A guest must complete verification on your account before appearing on your stream. The article on [adding a second model to the account](https://support.stripchat.com/hc/en-us/articles/4410740218257-How-to-add-a-second-Model-to-the-account) sets out the group account rules.
 
-- Get explicit agreement about **what** will be published and **where**.
-- Agree whether it can be **reposted by third parties**.
-- Agree **how long** it stays up, and what happens if either of you wants it removed.
-- Remember that anyone appearing on camera on Stripchat must meet the platform's participant
-  requirements: only people registered and verified on the broadcasting account may appear,
-  and verification does not carry over from another account. Check the current Community
-  Guidelines rather than relying on a verbal arrangement.
+The same guidelines list **advertising your room in other models' rooms** as a violation. Keep promotion of your own room on your own profile and social accounts.
 
-The same applies if you are the one appearing in someone else's content. Ask, in writing,
-before it goes out.
+Stripchat allows you to share your own social accounts, messaging platforms and link-in-bio page. Cross-promotion on those channels is fine. Advertising another cam platform, a payment service or a subscription site is not.
 
-## Keep score loosely, but keep it
+## Get consent in writing
 
-A running imbalance is how resentment starts. Two habits prevent it:
+If another person appears in anything you publish, agree four things before it goes out.
 
-- **Reciprocate within a fortnight.** If they boosted you, boost them.
-- **Do not keep a ledger.** If you find yourself counting, the relationship is already
-  transactional and probably over.
+- What will be published, and where.
+- Whether other people may repost it.
+- How long it stays up.
+- How either of you asks for removal.
+
+The same applies when you appear in someone else's content. Ask in writing and keep the reply. A saved message settles most disagreements later.
+
+## Keep the balance
+
+Return a boost within 2 weeks. After that, the favour is easy to forget and harder to ask for again. Do not keep a strict ledger. If you find yourself counting mentions, the working relationship has probably run its course.
 
 ## When to say no
 
-You can decline anything: the niche, the person, the timing, the content. A polite no costs
-nothing:
+You can decline a person, a niche, a date or a format. A short refusal costs nothing:
 
-> "Thanks for thinking of me — that's not something I do, but I'd be glad to share your
-> next clip."
+> "Thanks for thinking of me. That is not something I do, but I would be glad to share your next clip."
 
-Declining is not rudeness. Agreeing to something you are uncomfortable with, then
-resenting it, is worse for everyone.
+Declining is not rude. Agreeing to something you dislike, then avoiding the person, is worse for both of you.
 
-## What good looks like over a year
+## What a good year looks like
 
-Not one viral collaboration. A handful of colleagues who mention you without being asked,
-because you were easy to work with and you delivered what you said you would. That is a
-network, and it is worth more than any single boost.
+Not one viral collaboration. A handful of colleagues who mention you without being asked, because your messages were clear and you delivered what you promised. That network is worth more than a single boost.
 
 ## Checklist
 
 - [ ] Approach messages name the ask and the offer.
-- [ ] Decline gracefully; accept declines gracefully.
+- [ ] Each message includes a clear way to decline.
 - [ ] Written agreement before publishing anyone else's content.
-- [ ] Participant requirements checked before any shared stream.
-- [ ] Reciprocal boosts within two weeks.
-- [ ] No unauthorised reposts, no tag-farming.
-- [ ] Never use another model's name for search traffic.
+- [ ] Every guest is registered and verified on your account.
+- [ ] No advertising of your room in another model's room.
+- [ ] Reciprocal boosts returned within 2 weeks.
+- [ ] No unauthorised reposts and no tag-farming.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How to add a second Model to the account](https://support.stripchat.com/hc/en-us/articles/4410740218257-How-to-add-a-second-Model-to-the-account) (checked 17 December 2026).
+- Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 17 December 2026).

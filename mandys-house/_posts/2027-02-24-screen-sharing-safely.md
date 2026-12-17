@@ -5,99 +5,99 @@ updated: 2027-02-24
 category: "Tech & Production"
 category_slug: tech-and-production
 day: 176
-description: "Sharing your screen is a great format: games, music production, browsing, reacting to things. Here is how to do it safely without leaking private details."
+description: "A shared screen can show notifications, file names or an unverified person. Close what you do not need and share one window, not the whole desktop."
 reading_time: 3
 layout: post
 ---
-Sharing your screen is a great format: games, music production, browsing, reacting to things. It
-is also the fastest way to leak something you did not intend, because a screen contains everything
-you have ever forgotten to close.
+A screen share shows everything on the display, including the things you forgot to close. Stripchat's rules also treat a screen as part of your broadcast.
 
-## The rule that surprises people
+## What the rules cover
 
-Stripchat's Community Guidelines contain a line worth reading twice:
+Stripchat's Community Guidelines say that screens count as appearing. An unregistered person on a video call falls under the same rule as a person standing beside you. Personal footage playing on a display in your frame also counts. The guidelines add that this covers films, shows and other published media.
 
-> **Screens count as appearing.** An unregistered person on a video call, or personal footage
-  playing on a display in your frame, falls under the same rule as a person standing next to you.
+Only people who are registered and verified on your specific account may appear in that account's broadcasts and content. A screen share does not change that rule. The guidelines also prohibit unauthorised exposure of personal private information.
 
-So a screen share is not a neutral window. If something appears on it — a video, a call, another
-person — the same participant rules apply. Only individuals registered and verified on your account
-may appear in your broadcasts and content.
+## The pre-share check
 
-And the guidelines separately prohibit **unauthorised exposure of personal private information**.
+Have you done all of these?
 
-Both of those are prevented the same way: by controlling what is on the screen before you start.
+- Notifications off, for the whole system and not only the shared app.
+- Email, messages, banking and cloud drives closed.
+- No personal browser tabs open, because a shared window shows tab titles.
+- Desktop icons hidden, if you share a full screen.
+- File names out of view. A file called "CV final" is a privacy leak.
+- No videos, calls or photos of other people.
+- Nothing watermarked or borrowed, if the clip will be recorded.
+- A neutral wallpaper, which is not a personal photo.
 
-## The pre-share checklist
+That is 8 items, and it takes about 90 seconds.
 
-Before you share a single window:
+## Use a separate desktop
 
-- [ ] **Notifications off.** System-wide, not just the app you are sharing.
-- [ ] **Everything else closed.** Email, messages, banking, cloud drives.
-- [ ] **No personal tabs.** A shared browser window shows tab titles.
-- [ ] **Desktop icons hidden** if you share a full screen.
-- [ ] **File names not visible.** "CV 2026 final final" is a privacy leak.
-- [ ] **No other people's content.** No videos, no calls, no photos of friends.
-- [ ] **Nothing watermarked or borrowed** if it will end up in a recording.
-- [ ] **Wallpaper is neutral.** Yours might be a personal photo.
+Willpower is a poor control. Separation works better.
 
-That is eight items and it takes ninety seconds.
+- A separate user account for streaming, with nothing personal in it.
+- Or a second desktop, which most operating systems support, used only for the show.
+- Or a separate browser profile with no logged-in accounts.
 
-## The clean-desktop approach
+Then "close everything" becomes "switch to the stream desktop". You cannot forget to do that. Name the account or desktop clearly, so you do not open a personal app on it by mistake.
 
-The most reliable method is not discipline. It is separation.
+## Share one window
 
-- **A separate user account** for streaming, with nothing personal in it.
-- **Or a second desktop** (Windows and macOS both support multiple desktops), used only for the
-  stream.
-- **Or a dedicated browser profile**, with no logged-in accounts.
+Window sharing shows one application instead of the whole display.
 
-Then "close everything" becomes "switch to the stream desktop", which you cannot forget.
+- Share the window, not the entire screen.
+- Read the window title bar. It often shows a file name or an address.
+- Watch for pop-ups that appear over the window.
+- Know the key or button that stops sharing at once.
 
-## Sharing a window rather than a screen
+## Check the recording like a viewer
 
-Window sharing is safer because it shows one application rather than everything:
+Watch the segment back at full screen, not in the corner of your eye. Pause on any frame where a window changed.
 
-- **Share the specific window**, not the whole display.
-- **Check what the window's title bar says.** It often contains a file name or a URL.
-- **Watch for pop-ups** appearing over the shared window.
-- **Know how to stop sharing instantly.**
+Look for a browser bar that shows a search term. Check the title bar for a file name. A message preview that arrived during the share also stays in the recording.
 
-## The formats that work
+If you plan to publish the clip, cut those frames or choose a different segment.
 
-- **Games.** Share the game window. Keep chat overlays off if they contain viewer names you have
-  not cleared for broadcast.
-- **Music production.** Share the DAW. Make sure no personal file paths are visible.
-- **Browsing together.** Use a clean profile. Do not type personal details on screen.
-- **Reactions.** Share the video player, not the whole desktop.
+## Formats that work
+
+- Games: share the game window. Turn off chat overlays that show viewer names you have not cleared.
+- Music production: share the audio software. Keep personal file paths off the screen.
+- Browsing together: use the clean profile, and do not type personal details on screen.
+- Reactions: share the video player, not the desktop.
 
 ## What not to do
 
-- **Share a full screen "just quickly".** That is where leaks happen.
-- **Assume a blurred area is safe.** Blur can fail, and viewers can pause frames.
-- **Read messages on screen.** They contain other people's names by definition.
-- **Have a second monitor visible.** It is in the frame even if you are not sharing it.
-- **Forget the camera is on.** A screen share with your camera in the corner still shows your room.
+- Do not share a full screen "just quickly". That is where leaks start.
+- Do not trust a blurred area. Blur can fail, and viewers can pause a frame.
+- Do not read private messages on screen. They hold other people's names.
+- Do not forget a second monitor. It sits in the frame even when you are not sharing it.
+- Do not forget that the camera is on. A share with your camera in the corner still shows your room.
+
+A short break is a good moment to close a share and reset the desktop.
 
 ## After the share
 
-- **Stop sharing immediately** when the segment ends.
-- **Check your recording** if you are publishing clips.
-- **Note anything that appeared** that you would not want in a clip.
+- Stop sharing as soon as the segment ends.
+- Check the recording before you publish a clip.
+- Note anything that appeared and that you would not want in a clip.
+
+Stopping the share before you open anything else keeps the recording clean.
+
+Stripchat pre-moderates uploaded content before it appears on the site. Moderation checks rules; it does not edit your clip for privacy, so the check above stays yours.
 
 ## Checklist
 
-- [ ] Notifications disabled system-wide.
-- [ ] Stream-only desktop or user account.
+- [ ] Notifications off for the whole system.
+- [ ] Stream-only desktop or user account ready.
 - [ ] Specific window shared, not the full screen.
 - [ ] Window title checked.
 - [ ] No personal tabs, files or wallpaper visible.
 - [ ] No unregistered people or personal footage on screen.
-- [ ] Instant stop available.
+- [ ] Instant stop key known.
 - [ ] Recording reviewed before publishing.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Privacy and in-person meetings](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 17 December 2026).

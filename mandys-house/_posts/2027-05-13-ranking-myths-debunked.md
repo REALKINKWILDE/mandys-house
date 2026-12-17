@@ -5,122 +5,123 @@ updated: 2027-05-13
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 254
-description: "StripScore collects folklore because it is partly opaque. Each myth here is checked against what the platform publishes, then replaced with something usable."
+description: "StripScore has collected a lot of folklore. Here are eight common claims, checked against what Stripchat publishes, with a practical version to act on."
 reading_time: 4
 layout: post
 ---
-StripScore attracts folklore because it is partly opaque. Each myth below is checked against what the
-platform actually publishes, and replaced with the version you can act on.
+StripScore attracts folklore because Stripchat does not publish a full formula. The platform does
+publish a list of factors and a rough split. Each claim below is checked against that page, then
+replaced with a version you can act on.
 
-## Myth 1: "Your score decays if you take days off"
+## Days off
 
-**What the platform says:** there are **no penalties for taking days off**, and your StripScore **will
-not go down**.
+The claim: your score drops if you take a break.
 
-**The real effect:** your audience's habit weakens. Your income may fall for a fortnight after a break,
-and it is easy to blame the score.
+Stripchat says the opposite. The StripScore article states that there are no penalties for taking
+days off, and that your StripScore will not go down.
 
-**Act on:** publish a schedule and keep it. Do not stream while ill to protect a number that is not
-moving.
+What changes after a break is your audience's habit. Regulars may drift, and income may be lower
+for a week or two. That is a change in demand, not a penalty in the score. Publish your schedule
+and take the break you need.
 
-## Myth 2: "Tags and hashtags boost your StripScore"
+## Hours
 
-**What the article lists:** Tip Menu, stream quality, microphone on, background, public albums, Goal and
-Topic, complete profile, private show rating.
+The claim: streaming more hours raises your ranking.
 
-Custom Tags are not on the list. They matter for **discovery** — helping the right viewers find you — not
-for the score itself.
+Revenue is the largest documented input to StripScore. Stripchat says revenue makes up roughly 50
+to 80% of the score, and describes hourly income as the most important element over the long run.
 
-**Act on:** use tags accurately because they work for search. Do not expect them to move a ranking
-factor.
+Adding a quiet hour puts more hours in the average without adding much income. That can lower the
+hourly figure. We recommend cutting your weakest slot before you add a new one.
 
-## Myth 3: "Streaming more hours improves your ranking"
+## Custom Tags
 
-The largest component is revenue, and the earnings page describes hourly income as the most important
-element over the long run. Adding low-yield hours lowers the hourly figure.
+The claim: tags and hashtags boost your StripScore.
 
-**Act on:** cut your weakest slot before adding a new one.
+Stripchat's StripScore page lists Tip Menu, stream quality, microphone on, background, public
+albums, Goal and Topic, a complete profile and private show rating. Custom Tags are not on that
+list.
 
-## Myth 4: "You can see your exact score"
+Stripchat describes Custom Tags as a way to help viewers find your show. Use them for that. Do not
+expect them to move a named score factor.
 
-The earnings page shows **My Rating** — a StripScore panel with a progress bar toward an ideal value.
-That is an indicator, not a complete formula, and the article gives a range (revenue 50–80%) rather than
-weights.
+## Private show rating
 
-**Act on:** track your inputs. The composite will follow.
+The claim: private ratings are separate from ranking.
 
-## Myth 5: "The new model boost guarantees viewers"
+Private show rating is on the published factor list. Stripchat also says a rating between 4 and 5
+can place you in the Best for Privates category. That category uses votes over the past 6 months.
 
-It is described as a promo period of **up to 30 days and 80 streaming hours, whichever comes first**. It
-is visibility, not an audience, and it ends.
+A rating only counts once a viewer has spent at least 2 minutes in the private show. Your rating
+becomes visible after at least 10 people have rated you. Our advice: plan the first two minutes of
+a private show, because that is the part most viewers see before they rate.
 
-**Act on:** use it to build the profile and the habit, not to chase hours.
+## The formula
 
-## Myth 6: "You need to be in the top 5,000 to earn anything"
+The claim: you can see your exact score and work out the formula.
 
-The 3-Hour Contest awards StripPoints to the **top 5,000 by token income** every three hours — in a
-specific contest. Ordinary earnings are unrelated to contest placement.
+The earnings page shows "My Rating", which includes your StripScore and a progress bar toward an
+ideal value. Stripchat describes the score as depending on many factors and gives a range for
+revenue rather than exact weights.
 
-**Act on:** treat contests as a bonus, not a gate.
+The practical response is to track your inputs: profile, menu, albums, microphone, stream quality,
+Goal and Topic, private rating. The composite number follows those inputs.
 
-## Myth 7: "Changing your tags nightly 'tests the algorithm'"
+## The new model badge
 
-With a small room you cannot distinguish signal from noise, and the change may cost you the accuracy that
-makes the tags useful.
+The claim: the New Model Promotion guarantees viewers.
 
-**Act on:** change one thing, give it a fortnight, measure clicks.
+Stripchat describes a promotion of up to 30 days and 80 streaming hours, ending when either limit
+is reached. The promotion adds a "NEW" badge and a place in the New Models category.
 
-## Myth 8: "Talking about the algorithm in chat helps"
+That is visibility. It is not an audience, and it ends. Use the window to finish the profile, find
+a rhythm and start one regular segment.
 
-Nobody in your room can see the ranking, including you. Discussion produces anxiety and occasionally
-conspiracy.
+## Contests
 
-**Act on:** talk about the schedule instead.
+The claim: you must reach the top 5,000 to earn anything on Stripchat.
 
-## Myth 9: "A private rating doesn't matter to ranking"
+The top 5,000 places in the 3-Hour Contest receive StripPoints. That is a contest rule. Ordinary
+earnings from tips, private shows and sales do not depend on contest placement.
 
-It is on the published list of factors. It also affects the **Best for Privates** category, and the
-rating is based on votes over the past six months.
+Treat contests as a bonus. Your income does not wait for a leaderboard position.
 
-**Act on:** protect the first two minutes of a private. That is where ratings are formed.
+## Nightly tag changes
 
-## Myth 10: "The score is a leaderboard of one number"
+The claim: changing your tags every night tests the algorithm.
 
-It is a weighted blend the platform does not fully disclose, described as depending on many factors.
+With a small audience you cannot separate a real effect from a normal week. Constant changes also
+cost you the accuracy that makes tags useful.
 
-**Act on:** work the documented factors, and stop trying to reverse-engineer a formula you cannot see.
+We recommend one change at a time, held for a fortnight, measured on a rate such as profile views
+that turn into room entries.
 
-## Why myths spread
-
-- **They are satisfying.** A single trick explains a complicated outcome.
-- **They are unverifiable**, so they cannot be disproved by the person repeating them.
-- **They come from visible accounts**, whose results have invisible causes.
-- **They promise control** over something that is partly outside your control.
-
-## The test for any future claim
+## A test for the next claim you hear
 
 Ask three questions:
 
-1. **Is it in the published list?**
-2. **Can I test it in a fortnight?**
-3. **Would I still do it if it did not affect rank?**
+1. Is the claim on the published factor list?
+2. Can I test it in a fortnight with my own numbers?
+3. Would I still do it if it had no effect on rank?
 
-If the answer to the first is no and the second is no, it is folklore.
+If the first answer is no and the second is no, the claim is folklore. Keep the habit only if the
+third answer is yes.
 
 ## Checklist
 
-- [ ] Ten myths checked against the article.
-- [ ] Days-off myth corrected.
-- [ ] Tags understood as discovery, not score.
-- [ ] Hours strategy reviewed.
-- [ ] Rating treated as a factor.
-- [ ] No nightly tag churn.
-- [ ] Three-question test applied to new claims.
-- [ ] Ranking treated as partly opaque.
+- [ ] Days-off claim checked against the StripScore article.
+- [ ] Hours plan reviewed against my hourly figure.
+- [ ] Custom Tags used for discovery, not as a score lever.
+- [ ] Private rating treated as a factor.
+- [ ] No search for a formula Stripchat does not publish.
+- [ ] New Model Promotion treated as time-limited visibility.
+- [ ] Contest placement not treated as a gate on income.
+- [ ] One change at a time, measured over a fortnight.
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 3 December 2026).
-- Stripchat Help Centre — [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 3 December 2026).
-- Stripchat Help Centre — [What is a promo period for new models?](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 3 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 17 December 2026).
+- Stripchat Help Centre — [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What is a promo period for new models?](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 17 December 2026).
+- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 17 December 2026).

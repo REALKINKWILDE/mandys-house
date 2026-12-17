@@ -61,7 +61,8 @@ appear next to your stage name one day.
 ## Rules
 
 These rules apply in both spaces. They exist because the people here are often using a stage
-name to keep a real life separate.
+name to keep a real life separate. The reader quotes on the main site follow the same rule:
+a first name only, with no age and no town.
 
 1. **No identifying details.** Do not post legal names, addresses, towns, workplaces, phone
    numbers, payment handles or anything that links a stage name to a real person. That includes

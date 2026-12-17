@@ -5,119 +5,73 @@ updated: 2027-08-31
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 364
-description: "The first weeks of a year are usually ruined by ambition: ten goals, a new schedule, a rebrand, and a promise to work harder, all arriving at once."
-reading_time: 3
+description: "New years fail from too much ambition. Open the plan you already wrote, rebuild the routine, protect the buffer, and start with one move."
+reading_time: 4
 layout: post
 ---
-The first weeks of a year are usually ruined by ambition. A plan with ten goals, a new schedule, a rebrand,
-and a promise to work harder arrives at the same time as post-holiday fatigue and a quiet market. Starting
-strong means starting small, on purpose.
+The first weeks of a year are usually ruined by ambition. A plan with 10 goals, a new schedule, and a rebrand all arrive at once. So does a promise to work harder, in a month with post-holiday tiredness and a quiet market. Starting strong means starting small on purpose.
 
-## Start from the plan you already wrote
+## Open the plan you already wrote
 
-You do not need a new plan on 1 January. You need to open the one you wrote in December.
+You do not need a new plan on 1 January. Open the one you wrote in December: the theme for the year, the 3 first-quarter moves, the hours ceiling, the days off, and the floor and the average.
 
-- The theme for the year.
-- The three first-quarter moves.
-- The hours ceiling.
-- The days off.
-- The floor and the average.
+If you did not write one, write 3 lines now. Three lines are enough to start, and they are better than a plan you will finish in March. The plan does not need to be good, but it does need to be yours and short enough to check.
 
-If you did not write one, write three lines now. That is enough to start.
+## The first week is a reset
 
-## The first week is a reset, not a launch
-
-- Rebuild the routine.
-- Check the equipment.
-- Reconnect with regulars.
-- Publish from the content bank.
-- Do not launch anything new.
-
-A launch in week one adds pressure to a week that is already adjusting.
+Rebuild the routine, check the equipment, reconnect with regulars, and publish from the content bank. Do not launch anything new, because a launch in week 1 adds pressure to a week that is already adjusting.
 
 ## Set the rhythm before the targets
 
-- Fixed streaming days.
-- Fixed production blocks.
-- Fixed review time.
-- Fixed days off.
-
-Targets without a rhythm are wishes. Rhythm with modest targets compounds.
+Fix your streaming days, your production blocks, your review time, and your days off. Targets without a rhythm are wishes, while a rhythm with modest targets builds over a year. Stripchat's Broadcast Schedule widget lets you publish the days you stream, which also makes the rhythm visible to your audience.
 
 ## Do one thing at a time
 
-The first quarter has three moves. Week one has one.
+The first quarter has 3 moves, and week 1 has one. Week 1 is the routine, week 2 is the first move, and week 3 is the second move only if the first is running. Week 4 is the review.
 
-- Week one: the routine.
-- Week two: the first move.
-- Week three: the second move, only if the first is running.
-- Week four: review.
-
-Adding moves faster than you can run them is how the plan dies.
+Adding moves faster than you can run them is how the plan dies in February.
 
 ## Protect the buffer
 
-- Do not spend the year-end buffer on a January purchase.
-- Do not assume January income will match December.
-- Budget on the floor.
-- Keep the tax set-aside current.
+Do not spend the year-end buffer on a January buy. Do not assume January income will match December, and budget on the floor. Keep the tax set-aside current.
 
-Financial calm is the foundation of a good start.
+Financial calm is the foundation of a good start, and a buffer bought in December is the thing that lets you say no in January.
 
 ## Keep the body in the plan
 
-- Sleep.
-- Days off.
-- Voice rest.
-- Movement.
-- One thing outside work.
-
-The first week is when these are easiest to drop and most needed.
+Sleep, days off, voice rest, movement, and one thing outside work. The first week is when these are easiest to drop and most needed, so write them into the calendar before you write your stream hours.
 
 ## Expect the dip
 
-- January is quieter for most people.
-- Compare with last January, not with December.
-- Do not change strategy in week one.
-- Keep the routine and make one deliberate change.
+January is quieter for most people. Compare with last January rather than with December, and do not change strategy in week 1 because of week 1. Keep the routine and make one deliberate change. If January is quiet, check last January's numbers before drawing a conclusion, because one week is a data point and not a pattern.
 
 ## Say no early
 
-The first week is when requests arrive: a collaboration, a new platform, a discount, an extra day. Say no
-to anything that does not serve the theme. You can add later; subtracting later is harder.
+The first week brings requests: a collaboration, a new platform, a discount, an extra day. Say no to anything that does not serve the theme. You can add things later, and subtracting later is harder than refusing now.
 
 ## Mark the start
 
-- Write one line about how the first week went.
-- Note what you want to keep.
-- Note what you want to change.
-- Put the next review in the calendar.
+Write one line about how the first week went. Note what you want to keep and what you want to change, then put the next review in the calendar. Use 3 lines: what ran, what slipped, and what you will change next week. Read those lines at the end of the quarter, because they show the difference between a slow week and a slow quarter.
 
-A small record makes the year legible.
+## Mistakes to avoid
 
-## Common mistakes
-
-- **A new plan instead of the old one.** The work of December is wasted.
-- **Launching in week one.** Pressure on a tired week.
-- **Too many moves.** None get enough attention.
-- **Spending the buffer.** The quiet month becomes a crisis.
-- **Ignoring the dip.** Strategy changes based on noise.
+Writing a new plan instead of reopening the old one wastes the work of December. Launching in week 1 puts pressure on a tired week, and too many moves means none of them get enough attention. Spending the buffer turns a quiet month into a crisis, and changing strategy because of one quiet night treats noise as data.
 
 ## Checklist
 
-- [ ] Theme and three moves reopened.
+- [ ] Theme and 3 moves reopened from the December plan.
 - [ ] Hours ceiling and days off restated.
-- [ ] Routine rebuilt before targets.
-- [ ] One move for week one chosen.
-- [ ] Content bank used, not emptied.
-- [ ] Buffer protected.
-- [ ] Health basics scheduled.
-- [ ] One line written about the week.
+- [ ] Routine rebuilt before any target is set.
+- [ ] One move chosen for week 1.
+- [ ] Content bank used rather than emptied.
+- [ ] Buffer protected and tax set-aside current.
+- [ ] Health basics scheduled in the calendar.
+- [ ] One line written about how the week went.
 - [ ] Next review diarised.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
+- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 17 December 2026).

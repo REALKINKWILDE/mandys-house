@@ -60,7 +60,7 @@
         <h2>Journal</h2>
         <ul>
           <li><a href="{{ '/news/' | relative_url }}">Latest articles</a></li>
-          <li><a href="{{ '/news/categories/' | relative_url }}">By topic</a></li>
+          <li><a href="{{ '/news/categories/' | relative_url }}">By thread</a></li>
           <li><a href="{{ '/roundups/' | relative_url }}">Monthly roundups</a></li>
           <li><a href="{{ '/news/archive/' | relative_url }}">Full archive</a></li>
           <li><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
@@ -75,7 +75,9 @@
           <li><a href="{{ '/community/' | relative_url }}">Community</a></li>
           <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
           <li><a href="{{ '/support/' | relative_url }}">Ways to help</a></li>
-          <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
+          {%- unless page.url == '/offline/' %}
+            <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
+          {%- endunless %}
           <li><a href="{{ '/sitemap/' | relative_url }}">Sitemap</a></li>
         </ul>
       </nav>
@@ -105,7 +107,8 @@
     <div class="site-footer__bottom">
       <p>
         &copy; {{ site.time | date: '%Y' }}
-        {{ site.title }}. Written by KINKWILDE with working Stripchat models.
+        {{ site.title }}. Written by KINKWILDE. Platform facts checked against official
+        documentation.
       </p>
       <p>
         Educational content only — not legal, financial or medical advice. Platform rules change;

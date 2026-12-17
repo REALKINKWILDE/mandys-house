@@ -6,7 +6,7 @@ stage: intermediate
 order: 2
 subtitle: "What to do in the hours after the thing you hoped would not happen."
 description: "What to do in the first 48 hours after a leak, a doxxing attempt or harassment: who to tell, what to remove, and how to keep records."
-reading_time: 8
+reading_time: 9
 layout: guide-safety
 related:
   - legal-privacy-safety
@@ -66,6 +66,7 @@ Close the cheapest doors first.
 - **Check the email address on each account.** Someone may have changed it.
 - **Lock the personal accounts** the person is trying to connect. Set them to private, remove location tags, untag photos and hide your friends list. Do not delete the account. You lose the ability to monitor it.
 - **Pause scheduled posts.** A queued "going live at 8" tells someone when to watch.
+- **Check the recording settings.** If the leak came from a live show, the [recordings and consent pack]({{ '/resources/recordings-and-consent/' | relative_url }}) explains the Record Show switch and who can record.
 - **Turn off location history and photo location** on your phone.
 - **Tell one person you trust.** One person, not the internet. Isolation makes bad decisions feel reasonable.
 
@@ -100,7 +101,7 @@ Other routes people forget:
 - **Direct contact with the site** where the content is posted, if a real company runs the site.
 - **Your own record.** Keep a folder with URLs, dates, what you filed and what came back. If the matter escalates, that folder is your case.
 
-Be very careful with anyone who offers to remove content for a fee, especially if they contacted you first. Cold approaches from strangers often come from the same people who leaked the content.
+Be very careful with anyone who offers to remove content for a fee, especially if they contacted you first. Cold approaches from strangers often come from the same people who leaked the content. The [takedown and leak response pack]({{ '/resources/takedown-and-leaks/' | relative_url }}) has the evidence log fields, the takedown request fields and a message for regulars.
 
 ## Extortion and sextortion
 
@@ -115,6 +116,8 @@ The pattern: someone claims to hold content, demands money or more content, and 
 A threat can be a bluff. Even if the threat is real, payment does not remove the material. The demand often grows after the first payment.
 
 The legal side starts with [your legal and privacy foundations]({{ '/guides/starter/legal-privacy-safety/' | relative_url }}).
+
+The [privacy and safety topic hub]({{ '/topics/privacy-safety/' | relative_url }}) collects this guide with the rest of the privacy pathway.
 
 If the material is an intimate image shared without consent, many countries have a specific legal route and specialist helplines. Search for the national service in your country. The mechanics differ widely.
 

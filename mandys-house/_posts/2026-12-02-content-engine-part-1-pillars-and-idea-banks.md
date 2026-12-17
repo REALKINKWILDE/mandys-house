@@ -5,117 +5,75 @@ updated: 2026-12-02
 category: "Content"
 category_slug: content
 day: 92
-description: "Most content plans fail at the same point: the blank page. You sit down to post something, nothing comes, you post a photo with no caption, and the habit dies."
+description: "Content plans often fail at the blank page. An idea bank fixes the blank page and content pillars fix the idea bank, so every post starts from a list."
 reading_time: 3
 layout: post
 ---
-Most content plans fail at the same point: the blank page. You sit down to post something,
-nothing comes, you post a photo with no caption, and the habit dies. An idea bank fixes the
-blank page. Content pillars fix the idea bank.
+Most content plans fail at the same point: the blank page. You sit down to post something, nothing comes, you post a photo with no caption, and the habit dies. An idea bank fixes the blank page, and content pillars fix the idea bank.
 
-## What a pillar is
+## What a content pillar is
 
-A pillar is a subject you can talk about repeatedly without repeating yourself. Not a format
-("photos") and not a platform ("X") — a **theme**.
+A pillar is a subject you can talk about repeatedly without repeating yourself. It is not a format such as photos, and it is not a platform, because it is a theme.
 
-Four is plenty. Five is the maximum before they blur.
+Four pillars are plenty, and five is the maximum before they blur into each other. Examples include the craft, which covers how you prepare, light and edit your work. Another is the person, which covers your life outside the stream within whatever privacy you have chosen. The niche covers the specific thing your audience came for, and the room covers regulars, shared jokes, milestones and community.
 
-Examples, from different kinds of accounts:
+The test is simple. Can you name ten ideas inside each pillar right now? If not, it is a hope rather than a pillar.
 
-- **The craft.** How you set up, light, edit, prepare.
-- **The person.** Your life outside the stream, within whatever privacy you have chosen.
-- **The niche.** The specific thing your audience came for.
-- **The room.** Regulars, in-jokes, milestones, community.
+## Why pillars make posting easier
 
-Yours will be different. The test is simple: can you name ten ideas inside each pillar right
-now? If not, it is not a pillar — it is a wish.
+Pillars make decisions cheap, because "what do I post" becomes "which pillar is thin this week".
 
-## Why pillars work
+They prevent monotony, because a feed of one theme gets boring within two weeks while four themes stay varied. They also survive a bad week, because on a tired day you can choose the easiest pillar and post something small.
 
-**They make decisions cheap.** "What do I post?" becomes "which pillar is thin this week?"
+Over months, pillars build recognition, because a viewer can often tell that a post is yours without seeing your name.
 
-**They prevent monotony.** A feed of one theme gets boring in a fortnight. Four themes
-interleaved stay varied.
+## Building an idea bank that works
 
-**They survive a bad week.** If you are tired, you pick the easiest pillar and post something
-small.
+An idea bank is a single note on your phone with a heading for each pillar. Every time something occurs to you, in the shower, in chat or in a shop, it goes into the note without polishing.
 
-**They build recognition.** Over months, a viewer can tell it is you without seeing your name.
-
-## The idea bank
-
-A single note, on your phone, with headings for each pillar. Every time something occurs to
-you — in the shower, in chat, in a shop — it goes in the note. Not polished. Just captured.
-
-Rules for the bank:
-
-- **Capture first, judge later.** An idea you delete at capture time is gone.
-- **Write the hook, not the idea.** "Why my mic is under the desk" is a post. "Audio" is a
-  note to yourself.
-- **Add the pillar as a tag** so you can find it when that pillar is thin.
-- **Refill it weekly**, not when it runs dry. Ten minutes on a Sunday.
+Four rules keep the bank useful. Capture first and judge later, because an idea you delete at capture time is gone. Write the hook rather than the topic, so why my mic is under the desk is a post while audio is only a reminder. Tag each idea with its pillar, and refill the bank weekly rather than when it runs dry.
 
 ## The three-question filter
 
-Before an idea becomes content, ask:
+Before an idea becomes content, ask three questions. Would a stranger care, rather than only your regulars? Can you make it in under an hour, or does it need a batch session? Does it fit a pillar?
 
-1. **Would a stranger care?** Not "would my regulars care" — a stranger.
-2. **Can I make it in under an hour?** If not, it needs a batch session.
-3. **Does it fit a pillar?** If not, either it is a new pillar or it is a distraction.
+Ideas that fail all three are how accounts become a collection of unrelated posts.
 
-Ideas that fail all three are how accounts become a scrapbook of unrelated posts.
+## Content surfaces inside Stripchat
 
-## What counts as content on Stripchat specifically
+Your content is not only social media. The platform has its own surfaces:
 
-Worth remembering that your content is not only social media. The platform has its own
-surfaces:
+- Custom panels on your profile, which can hold schedules, announcements and short written pieces with images and links.
+- Feed, where Stripchat posts your activity automatically and where you can add your own posts.
+- Galleries and albums, which can be public or paid.
+- Your Topic, rewritten for each stream, and mass messages, which reach Fan Club subscribers and Friends once per day.
 
-- **Custom panels** on your profile, which can hold schedules, announcements and short
-  written pieces with images and links.
-- **Feed**, where Stripchat posts your activity automatically and where you can add your own
-  posts.
-- **Galleries and albums**, public and paid.
-- **Your Topic**, rewritten each stream.
-- **Mass messages**, to Fan Club subscribers and Friends, one per day.
+A pillar can feed those surfaces too. A craft pillar might become a profile panel, a room pillar might become a Feed post, and a niche pillar might become an album theme.
 
-A pillar can feed those too. A "the craft" pillar might become a profile panel; a "the room"
-pillar might become a Feed post; a "the niche" pillar might become an album theme.
+## The weekly rhythm in twenty minutes
 
-## The weekly rhythm
+On Sunday, spend ten minutes adding ten ideas to the bank, then five minutes choosing three ideas from three different pillars. During the week, capture anything that occurs to you. On Friday, spend five minutes noting which of the three performed.
 
-- **Sunday, 10 minutes.** Add ten ideas to the bank.
-- **Sunday, 5 minutes.** Pick three for the week, one from three different pillars.
-- **During the week.** Capture anything that occurs to you.
-- **Friday, 5 minutes.** Note which of the three performed.
+That is the whole system. It costs twenty minutes a week and removes the blank page.
 
-That is the entire system. It costs twenty minutes a week and removes the blank page
-permanently.
+## Two traps to check for
 
-## The trap: pillars that are secretly one pillar
+If all four pillars are angles on the same subject, you have one pillar with three disguises. Check by writing one idea from each and reading them as a stranger.
 
-If all four of your pillars are angles on the same subject, you have one pillar and three
-disguises. Check by writing one idea from each and reading them as a stranger: do they feel
-different?
+The second trap is a pillar that needs something you do not have. Travel is a fine pillar if you travel, and otherwise it is four posts and an apology.
 
-Another trap: a pillar that requires something you do not have. "Travel" is a great pillar
-if you travel. Otherwise it is four posts and an apology.
-
-## What's next
-
-Part 2 turns the bank into a batch session: one focused hour that produces a week of assets.
+Part 2 turns the idea bank into a batch session: one focused hour that produces a week of assets.
 
 ## Checklist
 
-- [ ] Four pillars named.
-- [ ] Ten ideas written inside each.
-- [ ] Idea bank created with pillar headings.
-- [ ] Weekly refill scheduled.
+- [ ] Four pillars named, with ten ideas inside each.
+- [ ] Idea bank created with pillar headings and a weekly refill.
 - [ ] Three-question filter applied to existing ideas.
 - [ ] Pillars checked for overlap.
 - [ ] One pillar mapped to a profile panel or album theme.
 
 ## Sources
 
-- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 3 December 2026).
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
-- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 3 December 2026).
+- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).

@@ -5,116 +5,92 @@ updated: 2027-02-10
 category: "Tech & Production"
 category_slug: tech-and-production
 day: 162
-description: "An overlay is anything drawn on top of your camera feed: a name, a schedule, a border, an alert box. Used well, it makes a stream feel intentional."
+description: "An overlay is anything drawn on top of your camera picture. A few small ones help viewers. More than that turns a room into a screen of text."
 reading_time: 3
 layout: post
 ---
-An overlay is anything drawn on top of your camera feed: a name, a schedule, a border, an alert
-box. Used well, it makes a stream feel intentional. Used badly, it makes the room look like a
-spreadsheet with a person behind it.
+An overlay is anything drawn on top of your camera picture. It can be a name, a schedule, a border or an alert box. Used well, an overlay makes a stream feel deliberate. Used badly, it makes the room look like a form with a person behind it.
 
-## The test for any overlay
+## One test for every overlay
 
-**Does it give the viewer something they need, or does it give you something to look at?**
+Does it give the viewer something they need, or does it give you something to look at?
 
-That question removes about 80% of the overlays people add. A countdown to your next stream is
-information. A decorative border is a preference. Six decorative borders are a problem.
+That question removes most of the overlays people add. A countdown to your next stream is information. A decorative border is a preference, and 6 decorative borders are a problem.
 
-## What actually earns its space
+## What earns its space
 
-**Your name or handle.** Small, consistent, ideally matched to the visual identity you already
-use. Useful for a screenshot that travels.
+Your name or handle, kept small and consistent, is useful for a screenshot that travels. One schedule line in the corner answers the most common question before anyone asks it.
 
-**One schedule line.** "Tue / Thu / Sat, 8pm UK" in the corner. This answers the most common
-question before it is asked.
+If you run goals, add one goal bar or counter and no more. A break label belongs on the break scene, where it also has a rules purpose.
 
-**One goal or status element**, if you run goals. Keep it to a single bar or counter.
+That is 4 possible elements, and most streams need 2.
 
-**A break indicator** on the break scene, which Part 2 covers, and which has a rules dimension.
+## Placement
 
-That is four. Most streams need two.
+- Avoid the bottom edge, where player controls and chat can sit.
+- Avoid the top edge, where headers and notifications can appear.
+- Keep everything inside a safe margin on all 4 sides.
+- Never cover your face.
+- Put the important element at the top left or bottom left, where reading often starts.
 
-## Placement rules
+## Legibility
 
-- **Avoid the bottom edge.** Platform UI lives there: the chat input, controls, and the parts
-  people actually use.
-- **Avoid the top edge.** Notifications and headers sit there on many layouts.
-- **Keep it inside a safe margin** on all four sides.
-- **Do not cover your face.** Ever.
-- **Put the important thing top-left or bottom-left**, where reading starts in most languages.
+- Use high contrast, such as white text with a dark outline or a solid bar behind it.
+- Use one font, and use the same font on your thumbnails.
+- Make the text large enough to read on a phone at arm's length.
+- Keep each element to 6 words or fewer.
+- Avoid thin letter weights, which disappear when the video is compressed.
 
-## Legibility rules
+That last point catches people. Text that looks crisp in OBS turns grey after encoding. Judge overlays on the stream, not in the preview.
 
-- **High contrast.** White text with a dark outline, or a solid bar behind.
-- **One font**, the same one you use on thumbnails.
-- **Large enough to read on a phone** at arm's length.
-- **Six words maximum** per element.
-- **No thin weights.** They disappear when the video is compressed — and your stream is
-  compressed.
+Text tucked into a corner is also easier to ignore than text across the middle of the frame, where it competes with your face.
 
-That last point catches people: text that looks crisp in OBS turns into grey mush after encoding.
-Always judge overlays on the *stream*, not in the preview.
+## The cost of each source
 
-## The cost
+Every source in a scene uses a little computer power. Browser sources cost most, because they render a web page inside OBS. Image and text sources cost little. Animated overlays are small in file size and large in attention.
 
-Every source in your scene costs a little:
+If your processor is already busy, overlays are the first thing to remove rather than the last.
 
-- **Browser sources** are the expensive ones — they render a web page inside OBS.
-- **Image sources** are cheap.
-- **Text sources** are cheap.
-- **Animated overlays** are cheap in file size and expensive in attention.
+## A small, deliberate set
 
-If your CPU is already near capacity, overlays are the first thing to cut, not the last.
+- Handle, small, top left, for recognition.
+- Schedule, small, bottom left, to answer the common question.
+- Goal bar, one line, top centre, only if you run goals.
+- Break text, large, centre, only on the break scene.
 
-## A minimal, deliberate set
-
-| Element | Size | Position | Why |
-|---|---|---|---|
-| Handle | Small | Top-left | Recognition |
-| Schedule | Small | Bottom-left | Answers the common question |
-| Goal bar | One line | Top-centre | Only if you run goals |
-| Break text | Large | Centre | Only on the break scene |
-
-Four elements, and one of them only appears when you are on a break.
+4 elements, and one of them appears only while you are on a break. If you cannot decide, keep the handle and the schedule and remove the rest.
 
 ## What to remove
 
-- **Social handles for platforms you do not maintain.**
-- **"18+" badges.** The platform already establishes that; yours is noise.
-- **Follower counters.** They invite comparison and add nothing.
-- **Scrolling text.** Unreadable and unread.
-- **Animated mascots.** Charming for one stream; then it is just a thing moving.
-- **Anything covering the chat area.**
+- Social handles for accounts you do not maintain.
+- An 18+ badge, since the platform already states that.
+- Follower counters, which invite comparison and add nothing.
+- Scrolling text, which nobody reads.
+- Animated mascots, which charm for one stream and then simply move.
+- Anything that covers chat.
 
-## The consistency rule
+## Keep it the same
 
-Whatever you choose, keep it the same for at least a quarter. Overlays are recognition tools;
-changing them weekly resets the recognition.
+Overlays are recognition tools, so changing them every week resets the recognition. Keep the same set for at least a quarter. If you change something, change one thing. A full redesign is a new identity, and identities should not change monthly.
 
-If you change one, change one. A full redesign is a new identity, and identities should not churn
-monthly.
+## A quarterly review
 
-## The review
+Once a quarter, hide every overlay and look at the plain picture. What do you miss? Keep that. What do you not notice? Remove it.
 
-Once a quarter, hide every overlay and look at the plain feed.
-
-- **What do you miss?** Keep that.
-- **What do you not notice?** Remove it.
-
-That is the whole audit. Three minutes.
+That is the whole review, and it takes 3 minutes.
 
 ## Checklist
 
 - [ ] Every overlay answers a viewer need.
-- [ ] Nothing covers the face or the platform UI.
+- [ ] Nothing covers the face or the platform controls.
 - [ ] Text judged on the compressed stream, not the preview.
-- [ ] One font, consistent with thumbnails.
+- [ ] One font, matching the thumbnails.
 - [ ] Six words maximum per element.
 - [ ] Browser sources minimised.
-- [ ] Removed anything that is decoration only.
+- [ ] Decoration removed.
 - [ ] Quarterly hide-everything review scheduled.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat hacks: camera & room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat hacks: camera & room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (checked 17 December 2026).

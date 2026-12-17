@@ -5,97 +5,66 @@ updated: 2026-12-05
 category: "Content"
 category_slug: content
 day: 95
-description: "A calendar built for your best week will fail. Build one for the tired Tuesday version of you, and it will still work in three months."
-reading_time: 3
+description: "A calendar built for your best week will fail. Build one for the tired Tuesday version of you, and it will still work three months from now."
+reading_time: 4
 layout: post
 ---
-A calendar that assumes your best week is not a calendar. It is a plan for the version of you
-that exists in January and disappears by March. Build for the tired Tuesday version instead.
+A calendar that assumes your best week is not a calendar. It is a plan for the version of you that exists in January and disappears by March, so build for the tired Tuesday version instead.
 
-## Start from the floor
+## Start from your minimum week
 
-Before writing a single post, write the number you can hit on your worst week:
+Before writing a single post, write the numbers you can hit on your worst week. Start with streams per week, meaning the number you would keep even with a cold. Next comes posts per week, meaning the number you could produce with no planning. The third number is one block of content hours that you will actually protect.
 
-- **Streams per week:** the number you would keep even if you had a cold.
-- **Posts per week:** the number you could produce with no planning.
-- **Content hours:** the one block you will actually protect.
+Everything else is optional, and a calendar built on that minimum never fails because the minimum is the plan.
 
-Everything else is optional. A calendar built on the floor never fails, because the floor is
-the plan.
+Then add a ceiling for a good week and mark it clearly as optional. If you treat the ceiling as the baseline, you will feel like you are failing every quiet week.
 
-Then add a ceiling — what you do in a good week — and mark it clearly as optional. If you
-treat the ceiling as the baseline, you will feel like you are failing every quiet week.
-
-## The weekly shape
+## A weekly shape that works
 
 | Day | Stream | Content | Effort |
 |---|---|---|---|
-| Mon | — | One post from the bank | 10 min |
-| Tue | 8–10pm | Teaser 2 hours before | 15 min |
-| Wed | — | One repurposed asset | 10 min |
-| Thu | 8–10pm | Teasers + Feed post | 20 min |
-| Fri | — | Nothing | 0 |
-| Sat | 9–11pm | Teaser + post-show clip | 20 min |
-| Sun | — | Batch session + schedule week | 90 min |
+| Monday | None | One post from the bank | 10 minutes |
+| Tuesday | 20:00 to 22:00 | Teaser 2 hours before | 15 minutes |
+| Wednesday | None | One repurposed asset | 10 minutes |
+| Thursday | 20:00 to 22:00 | Teasers and a Feed post | 20 minutes |
+| Friday | None | Nothing | 0 |
+| Saturday | 21:00 to 23:00 | Teaser and post-show clip | 20 minutes |
+| Sunday | None | Batch session and schedule the week | 90 minutes |
 
-Three streams, five posts, one empty day. That is a working calendar for most people starting
-out. Yours will differ — the shape is what matters.
+Three streams, five posts and one empty day is a working calendar for most people starting out. Yours will differ, and the shape is what matters.
 
-## Batch, then coast
+## Batch, then rest during the week
 
-Do all creation in one block:
+Do all creation in one block on Sunday. Use 45 minutes for the batch shoot, 20 minutes for the repurposing grid and 10 minutes to schedule the week. Then during the week, only go live as planned.
 
-- **Sunday, 45 minutes:** batch shoot (Part 2).
-- **Sunday, 20 minutes:** fill the repurposing grid (Part 3).
-- **Sunday, 10 minutes:** schedule the week.
-- **Weekdays:** show up and stream. Nothing else.
+The midweek tasks in the table are optional refinements rather than requirements.
 
-The midweek tasks in the table above are optional refinements, not requirements.
+## What you can prepare inside Stripchat
 
-## Scheduling inside Stripchat
+Gallery uploads and albums can be prepared in advance, because they are pre-moderated and hidden until approved. Feed posts, profile panels and a schedule panel can all be prepared too. Mass messages can be prepared for Fan Club subscribers and Friends. You can send only one per day, and you cannot send two paid messages in a row.
 
-Some things can be prepared, and some cannot:
+Other things cannot be prepared: your Topic and Custom Tags, which you set at the point you go live, and anything about the stream itself. The live surface is not schedulable, so the calendar's job is to make the live hours as easy as possible rather than to replace them.
 
-**Can be prepared:**
+## Keep three posts in reserve
 
-- Gallery uploads and albums, which are pre-moderated and hidden until approved.
-- Feed posts.
-- Profile panels, including a schedule panel.
-- Mass messages, to Fan Club subscribers and Friends — but only **one per day**, and no two
-  paid messages in a row.
+Keep three finished posts that could go out on any day: a strong still, a good clip and a useful tip. They are not for planned weeks but for the week you are ill or busy.
 
-**Cannot be prepared:**
+A reserve of three posts is the difference between a missed week and a bad week.
 
-- Your Topic and Custom Tags, which are set at the point you go live.
-- Anything about the stream itself.
+## Announce the rhythm publicly
 
-That last point matters: the live surface is not schedulable, so the calendar's job is to make
-the live hours as easy as possible, not to replace them.
+Post your schedule in your profile, because a custom panel is designed for exactly this. A published schedule is a promise, and it is also permission not to be available at other times.
 
-## The buffer
-
-Keep **three finished posts** that could go out any day: a strong still, a good clip, a useful
-tip. They are not for planned weeks. They are for the week your boiler breaks.
-
-A buffer is the difference between a missed week and a bad week.
-
-## Announce the rhythm
-
-Post your schedule in your profile — a custom panel is designed for exactly this. A published
-rhythm is a promise, and it is also permission not to be available the rest of the time.
-
-Then keep it. If it changes, change it publicly, a week ahead.
+Then keep it, and if it changes, change it publicly a week ahead.
 
 ## When the calendar breaks
 
-It will. Diagnose rather than abandon:
+The calendar will break, so diagnose rather than abandon it:
 
-- **Missed two weeks?** Do not restart at full volume. Restart at the floor.
-- **Posting but nothing lands?** You may be posting promotion only. Check the 80/20 (Part 5).
-- **Dreading the batch session?** It is too long. Cut it to 30 minutes and accept fewer
-  assets.
-- **Streams feel like a chore?** Cut one. Stripchat states there is no penalty for taking days
-  off; the honest cost is familiarity, not ranking.
+- If you missed two weeks, restart at your minimum week rather than at full volume.
+- If you post and nothing lands, you may be posting promotion only, so check the 80/20 rule in Part 5.
+- If you dread the batch session, it is too long, so cut it to 30 minutes and accept fewer assets.
+- If streams feel like a chore, cut one. Stripchat says there are no penalties for taking days off, although fans tend to stay with models who stream regularly.
 
 ## The one-page calendar
 
@@ -103,31 +72,23 @@ Keep it where you can see it:
 
 | | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |---|---|---|---|---|---|---|---|
-| Stream | | ✓ | | ✓ | | ✓ | |
-| Post | ✓ | ✓ | ✓ | ✓ | | ✓ | batch |
-| Notes | | | | | off | | 90 min |
+| Stream | | Yes | | Yes | | Yes | |
+| Post | Yes | Yes | Yes | Yes | | Yes | Batch |
+| Notes | | | | | Off | | 90 min |
 
-If it needs more than one page, it is a project plan, and project plans get abandoned by
-week three.
-
-## What's next
-
-Part 5 is the mix that keeps the calendar worth reading: promotion versus value.
+If the calendar needs more than one page, it is a project plan, and project plans get abandoned by week three.
 
 ## Checklist
 
-- [ ] Floor numbers written down.
-- [ ] Weekly shape drawn.
-- [ ] One empty day protected.
-- [ ] Batch block booked.
-- [ ] Three buffer posts ready.
-- [ ] Schedule panel published.
+- [ ] Minimum numbers recorded, with a weekly shape and one empty day protected.
+- [ ] Batch block booked, three reserve posts ready and the schedule panel published.
 - [ ] Stripchat uploads made early enough for pre-moderation.
 - [ ] Mass message cadence within the one-per-day limit.
 
 ## Sources
 
-- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 3 December 2026).
-- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 3 December 2026).
-- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
+- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 17 December 2026).
+- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
+- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [Custom Tags: How to use them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 17 December 2026).

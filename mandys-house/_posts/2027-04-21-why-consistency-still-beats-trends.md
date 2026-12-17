@@ -5,111 +5,91 @@ updated: 2027-04-21
 category: "Industry Updates"
 category_slug: industry-updates
 day: 232
-description: "Trends are visible and consistency is not, which is why people chase the first and neglect the second. The accounts that last rarely look busy."
+description: "A trend reaches you late and leaves quickly. A schedule you can keep builds recognition, habit and skill. Four questions to ask before you copy anything."
 reading_time: 3
 layout: post
 ---
-Trends are visible and consistency is not. That asymmetry is why people chase the first and neglect the
-second, and why the accounts that last rarely look like they are doing anything clever.
+A trend is easy to see. Consistency is invisible, because it looks like nothing happening. The difference is why people chase the first and neglect the second.
 
-## The lifecycle of a trend
+## How a trend reaches you
 
-**Week 0 — a rumour.** Someone says a format is working.
-**Week 1 — adoption.** A handful of visible accounts try it.
-**Week 2 — saturation.** Everyone is doing it, badly.
-**Week 3 — fatigue.** The audience has seen it forty times.
-**Week 4 — the post-mortem.** Someone writes about why it stopped working.
+A trend usually follows a short path. Somebody says a format works. A few visible accounts try it. Then everybody tries it, and the audience tires of it.
 
-By the time a trend reaches you as advice, you are adopting at week 2 or 3, which is the worst time to
-adopt anything.
+By the time the advice reaches you, the format is often in its third or fourth week. You arrive when the audience has already seen it many times.
+
+A trend also has no memory. When the format stops working, the viewers who came for it do not stay for you. They follow the next one, and the account that built its week around it starts again from nothing.
 
 ## Why consistency wins
 
-- **Recognition compounds.** A viewer who sees you often knows you faster.
-- **Habit needs a cue.** The same night is the cue.
-- **Skill compounds.** The hundredth stream is better than the third.
-- **The audience builds.** Regulars arrive slowly and stay.
-- **Nothing to abandon.** A schedule does not become unfashionable.
+**Recognition builds.** A viewer who sees you often learns your name faster. Faces become familiar before names do.
 
-None of that depends on a platform's ranking. It is human behaviour.
+**Habit needs a cue.** The same night each week is a cue. A viewer does not need to remember to check; they know when you are on.
 
-## The evaluation test
+**Skill builds.** Your twentieth stream is better than your third, because you have solved the same small problems many times.
 
-When a trend reaches you, ask four questions:
+**The audience arrives slowly.** Regulars appear one at a time, and they stay longer than viewers who arrive from a trend.
 
-**1. Is it documented?** If it involves a platform feature, is there an article? If not, it may be a
-rumour about how something behaves.
+None of that depends on how a platform ranks rooms. That is how people behave.
 
-**2. Does it fit my show?** A format that requires a personality you do not have is not a format for
-you.
+Stripchat's own StripScore page makes the same point from a different direction. It says there are no penalties for taking days off, and it adds that fans tend to stick with models who stream often and regularly. The score ignores your holiday. Your audience notices it.
 
-**3. Does it fit the rules?** Some trends are variations on things the Guidelines prohibit — off-platform
-arrangements, misleading claims, fake devices. Enthusiasm is not an exemption.
+## Four questions before you copy a trend
 
-**4. Can I test it cheaply?** One stream, one variable, one number. If adopting it requires new
-equipment or a rebrand, it is not a test.
+**Is it documented?** If the trend involves a platform feature, is there a help article? If there is no article, you may be relying on somebody's guess about how the feature works.
 
-Four yeses, and it is worth a fortnight. Anything less, and it is content for a group chat.
+**Does it fit your show?** A format that needs a personality you do not have will feel wrong to your regulars and to you.
+
+**Does it fit the rules?** Some popular ideas are versions of things the Guidelines prohibit, such as payment outside the platform or advertising another site. Interest is not an exemption.
+
+**Can you test it cheaply?** One stream, one change, one number. If trying it needs new equipment or a new name, it is not a test.
+
+If all 4 answers are yes, a trend may be worth 2 weeks. If any answer is no, leave it.
 
 ## What trends are good for
 
-Not nothing. They are useful as **raw material**:
+Trends are useful as material. A format can be adapted rather than copied. A segment can become your weekly feature. A new idea can give you one question to answer about your own audience.
 
-- **A format idea** you adapt rather than copy.
-- **A segment** that becomes a recurring feature.
-- **A test** that tells you something about your audience.
+The difference between copying and adapting is simple. Copying ends when the trend ends. Adapting survives into week five.
 
-The difference between adoption and adaptation is whether it survives into week five.
+## The baseline you need first
 
-## The consistency baseline
+Before any trend, you need 4 things:
 
-Before any trend, you need:
+- A schedule you keep.
+- A profile that explains your offer.
+- One recurring segment.
+- A small store of content for a bad week.
 
-- **A schedule you keep.**
-- **A profile that converts.**
-- **One recurring segment.**
-- **A bank of content** for bad weeks.
+Without those, a trend distracts you from the real bottleneck. With them, a trend is a small test on top of something stable.
 
-Without those, a trend is a distraction from the actual bottleneck. With them, a trend is a small
-experiment on top of something stable.
+## Why novelty is a weak strategy
 
-## The trap of novelty as strategy
+Novelty fades by definition. The second time is less new than the first. Novelty also attracts viewers who came for the format rather than for you, and they leave with it.
 
-- **Novelty decays by definition.** The second time is always less novel.
-- **Novelty attracts the wrong audience.** People who came for the format leave with it.
-- **Novelty hides a weak profile.** You cannot tell whether people stayed for you.
-
-An account built on novelty has to reinvent itself monthly. An account built on consistency has to keep
-showing up.
+An account built on novelty has to reinvent itself every month. An account built on consistency has to appear on the same night.
 
 ## How to tell you are chasing
 
-- **You changed your whole show** in the last month.
-- **You cannot describe your format** in one sentence.
-- **Your regulars asked where the old thing went.**
-- **You are avoiding your own schedule** to prepare something new.
+- You changed your whole show in the last month.
+- You cannot describe your format in one sentence.
+- Your regulars asked where the old thing went.
+- You move your own stream to prepare something new.
 
-Three of four is a signal to stop and return to the baseline for a month.
-
-## The honest summary
-
-Consistency is not a moral virtue. It is a compounding mechanism, and it is the only one available to
-you without knowing anything about how a platform ranks. Trends are material to adapt, not strategies
-to adopt.
+If 3 of those 4 are true, return to your baseline for a month.
 
 ## Checklist
 
-- [ ] Schedule held this month.
-- [ ] Profile converting.
+- [ ] Schedule kept this month.
+- [ ] Profile explaining the offer.
 - [ ] One recurring segment running.
-- [ ] Content bank stocked.
-- [ ] Trend evaluated on four questions.
-- [ ] Test scoped to one stream, one variable.
-- [ ] No rebrand in the last quarter.
-- [ ] Format describable in one sentence.
+- [ ] Small content store ready.
+- [ ] Trend checked against 4 questions.
+- [ ] Test limited to one stream and one change.
+- [ ] No renaming in the last quarter.
+- [ ] Format described in one sentence.
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre: [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre: [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 17 December 2026).

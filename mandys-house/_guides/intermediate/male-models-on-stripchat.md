@@ -1,5 +1,5 @@
 ---
-title: "Male Models on Stripchat: Category, Pricing and Positioning"
+title: "Male Models on Stripchat: Category and Pricing"
 level: intermediate
 order: 14
 subtitle: "The section is set for you. The show is yours to define."
@@ -59,7 +59,7 @@ Setting a minimum duration is the other half of a price. Stripchat says the mini
 
 ## Shape a menu you can deliver
 
-The Tip Menu holds up to 50 activities with a price in tokens for each. It is interactive, so a viewer can select an item and pay for it in one action. Stripchat's rules say that a paid Tip Menu item must be performed.
+The Tip Menu article says up to 50 activities, with a price in tokens for each, and the Broadcasting overview says the counter holds up to 30. Check the counter in My Show Controls before you build a longer list. The menu is interactive, so a viewer can select an item and pay for it in one action. Stripchat's rules say that a paid Tip Menu item must be performed.
 
 That rule sets the standard for every line. List only activities you would happily perform on a tired day. A menu of things you dread is a set of debts. The [offer ladder guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) covers the rule and the refund route.
 
@@ -122,7 +122,8 @@ There is no honest way to promise a viewer count. Treat any claim about a best h
 - Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (rankings, StripPoints, opt-out; checked 17 December 2026).
 - Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices), [What is minimum duration?](https://support.stripchat.com/hc/en-us/articles/4410734303377-What-is-minimum-duration) and [How much is a Stripchat token price](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (the Pricing panel, price multiplied by minutes, USD 0.05 model token value; checked 17 December 2026).
 - Stripchat Help Centre — [What is Stripchat Private show?](https://support.stripchat.com/hc/en-us/articles/4410740312721-What-is-Stripchat-Private-show), [What is Stripchat c2c (Cam2Cam) show?](https://support.stripchat.com/hc/en-us/articles/4410727983121-What-is-Stripchat-c2c-Cam2Cam-show), [What is Stripchat Spy mode and how to use it?](https://support.stripchat.com/hc/en-us/articles/4410734311441-What-is-Stripchat-Spy-mode-and-how-to-use-it) and [How to start a Ticket show?](https://support.stripchat.com/hc/en-us/articles/4410727725457-How-to-start-a-Ticket-show) (the stated ranges; checked 17 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) and [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (50 activities, paid requests performed, the Private menu; checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) and [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (50 activities; the Broadcasting overview gives 30; paid requests performed, the Private menu; checked 17 December 2026).
+- Stripchat Help Centre — [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (the Tip Menu counter shows up to 30 custom options; checked 17 December 2026).
 - Stripchat Help Centre — [Categories and how to appear in them](https://support.stripchat.com/hc/en-us/articles/5757641018513-Categories-and-how-to-appear-in-them), [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) and [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (category groups, tag limits; checked 17 December 2026).
 - Stripchat Help Centre — [What is a promo period for new models?](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) and [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (30 days, 80 hours, NEW badge, schedule widget; checked 17 December 2026).
 - Stripchat Help Centre — [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) and [Restricting the chat to specific users](https://support.stripchat.com/hc/en-us/articles/4410727792657-Restricting-the-chat-to-specific-users) (300 phrases, who can chat; checked 17 December 2026).

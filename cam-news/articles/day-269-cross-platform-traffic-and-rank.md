@@ -5,108 +5,118 @@ updated: "2027-08-29"
 category: "StripScore & Discovery"
 status: "published"
 title: "Cross-platform traffic and rank"
-description: "External traffic does not move your ranking directly. It moves it the only way that matters: by producing income from people who would not otherwise have arrived."
+description: "Traffic from outside Stripchat does not change your rank directly. It works through income, from people who would not otherwise have found your room."
 ---
 
 # Cross-platform traffic and rank
 
-External traffic does not move your ranking directly. It moves it the only way that matters: by producing
-income from people who would not otherwise have arrived.
+Traffic from outside Stripchat does not move your ranking directly. It moves income, and income is
+the largest part of StripScore. Two mistakes follow from missing that path: expecting an instant
+effect, and giving up on traffic that did not pay on the first night.
 
 ## The chain
 
-Understanding the path prevents two common mistakes — expecting a direct effect, and giving up on traffic
-that "did not help".
+Every visitor from outside follows the same path:
 
+```text
+post > link in bio > profile > room > tip
 ```
-social post → link-in-bio → profile → room → tip
-```
 
-Every step loses people. The ranking sees the last step only, through revenue.
+Each step loses people. The ranking sees the last step only, through revenue. A thousand views that
+produce 3 clicks and no tips adds nothing to your score. Thirty clicks that produce 2 regulars is a
+small, real contribution.
 
-So a thousand views that produce three clicks and no tips is, for ranking purposes, nothing. Thirty clicks
-that produce two regulars is a small but real contribution.
+## What the guidelines allow
 
-## What the rules permit
+Stripchat's Community Guidelines are specific about links and promotion.
 
-From the Community Guidelines:
+Allowed: sharing your own social media accounts, your messaging platforms, and your link-in-bio
+page.
 
-- **Allowed:** sharing your own social media accounts, messaging platforms, and your link-in-bio page.
-- **Not allowed:** advertising other live-streaming platforms, payment services or content subscription
-  sites; offering or arranging shows outside the platform; sharing malicious links; or running an account
-  whose primary purpose is to lead users elsewhere.
-- **Repetition matters:** posting the same contact details again and again in a short window is treated as
-  spam.
+Not allowed: advertising other live-streaming platforms or content subscription services. Also not
+allowed: offering or arranging shows outside the platform, sharing malicious links, or running an
+account whose main purpose is to lead users elsewhere. Pushing the same contact details again and
+again in a short window counts as spam.
 
-That is the boundary. Your own presence is fine; other businesses are not.
+Your own presence is fine. Other businesses are not.
 
-## Where external traffic actually helps
+## Where outside traffic helps
 
-- **New viewers**, who become followers, who become regulars.
-- **Time-zone coverage**, for hours your existing audience does not cover.
-- **A different demographic**, if your social audience differs from your room.
-- **Recovery**, when the room has gone quiet for reasons you cannot control.
+- New viewers, who may become followers and then regulars.
+- Hours your current audience does not cover, because those viewers are awake at a different time.
+- A different audience, if your social followers differ from your room.
+- A quiet period, when regulars are away.
 
-What it rarely does: produce immediate income. Most external arrivals watch before they spend, if they
-spend at all.
+What it rarely does is produce income on the first visit. Most arrivals from outside watch before
+they spend, if they spend at all.
 
-## Making it measurable
+## Measuring it
 
-- **Add a source parameter** to every link, per channel.
-- **Compare clicks per post**, not views.
-- **Check whether arrivals return** — a follower who never comes back was not traffic, they were a
-  statistic.
+- Use a different link for each channel, so you can see where a click came from.
+- Count clicks, not views. A view is not a visit to your profile.
+- Check whether arrivals return. A follower who never comes back was a statistic, not a viewer.
 
-Without the parameter, every channel looks average, and you cannot tell which one is worth an hour a week.
+Without a separate link per channel, every channel looks the same, and you cannot tell which one
+deserves an hour a week. Write the figures down each week. One week of clicks tells you very little;
+4 weeks of clicks shows a direction.
 
-## The conversion problem
+## The profile is the bottleneck
 
-External traffic exposes your profile's weaknesses more efficiently than anything else. If a thousand
-people click and nobody enters the room, you have learned something valuable and unpleasant: the profile
-is the bottleneck, not the reach.
+Outside traffic shows up your profile's weak points faster than anything else. If a thousand
+people click and almost nobody enters the room, you have learned something. The profile is the
+problem, not the reach.
 
-Fix that before scaling the traffic. Extra arrivals against a weak profile just bounce, and a bounce is not
-a lesson unless you look at why.
+Fix the profile before you send more traffic. Extra arrivals against a weak profile leave again, and
+a visitor who leaves is not a lesson unless you check why.
 
 ## What not to do
 
-- **Do not advertise another cam platform.** Prohibited, and commercially self-defeating.
-- **Do not move transactions off-platform.** Non-token payment for platform activity is prohibited, and it
-  removes every protection.
-- **Do not spam links.** Repetition is what turns permitted sharing into a violation.
-- **Do not buy followers.** It corrupts the only measurement you have.
-- **Do not expect rank movement from reach alone.**
+- Advertise another cam platform. Stripchat prohibits it, and it sends your audience to a competitor.
+- Move payments off the platform. Stripchat prohibits accepting any payment other than tokens for
+  platform activity, and the help page says models who do this can be banned.
+- Post links repeatedly. Repetition is what turns permitted sharing into a violation.
+- Buy followers. It corrupts the one measure you have.
+- Expect a ranking change from reach alone.
 
-## The honest contribution
+## Working backwards
 
-If you want to estimate what external traffic does for your ranking, work backwards:
+If you want a realistic picture of what outside traffic does for your ranking, work backwards:
 
-1. **How many arrivals per month** from external channels?
-2. **What share became payers?**
-3. **What did they spend?**
+1. How many arrivals a month come from outside channels?
+2. What share became payers?
+3. What did they spend?
 
-That final figure is income, which is roughly 50–80% of the score. Everything before it is plumbing.
+That last figure is income. Revenue is roughly 50 to 80% of StripScore, as Stripchat describes it.
+Everything before that figure is plumbing.
 
-## The strategic version
+## Where it fits
 
-Cross-platform traffic is best understood as **audience acquisition**, not ranking strategy. It buys you
-people. Whether those people become regulars is a retention question, and retention is what makes the
-income — and therefore the score — move.
+Outside traffic is audience acquisition. It is not a ranking strategy. It brings people. Whether
+those people become regulars is a retention question. Retention is what makes income move, and the
+score follows income.
+
+## Common mistakes
+
+- Sending traffic to a profile with no album, no menu and no Topic.
+- Counting views instead of clicks.
+- Adding another platform before the first one works.
+- Using the same link everywhere and guessing which channel helps.
+- Promising a show on another site, which breaks the rules.
 
 ## Checklist
 
-- [ ] Chain mapped and understood.
-- [ ] Source parameters on every link.
-- [ ] Clicks measured, not views.
+- [ ] The chain mapped and understood.
+- [ ] A separate link for each channel.
+- [ ] Clicks counted, not views.
 - [ ] Return rate of arrivals checked.
-- [ ] No other platforms advertised.
-- [ ] No off-platform transactions.
-- [ ] No link spam.
-- [ ] Profile conversion fixed before scaling traffic.
+- [ ] No other platform advertised.
+- [ ] No off-platform payments.
+- [ ] No repeated link posting.
+- [ ] Profile fixed before traffic is increased.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).

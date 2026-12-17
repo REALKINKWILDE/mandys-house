@@ -5,101 +5,87 @@ updated: 2027-05-05
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 246
-description: "StripScore is the most discussed and least understood number on the platform. Part one starts with exactly what Stripchat publishes, and nothing else."
+description: "StripScore is discussed more than it is read. Part 1 sets out what Stripchat publishes, the eight listed factors, and what the platform does not say."
 reading_time: 3
 layout: post
 ---
-StripScore is the most discussed and least understood number on the platform. This month takes it
-seriously — starting with exactly what Stripchat says, because almost everything else written about it
-is inference.
+StripScore gets more attention than any other number on the platform. Most of what models say about it is guesswork. This series starts with the published page, because that is the only part anybody can check.
 
-## What the platform says
+## What Stripchat says
 
-From the Help Centre article on StripScore:
+Stripchat describes StripScore as an indicator that helps a model rank higher. A higher score can improve your chances of appearing in better positions, and better placement may make your room more visible.
 
-- **StripScore is an indicator that helps you rank higher.** A higher score can improve your chances of
-  appearing in better positions, and better placement may make your room more visible.
-- It is **based on many factors**, including how much you earn and how complete your profile and
-  broadcast settings are.
-- **Revenue roughly accounts for 50–80%** of the score. The other factors account for **20–50%**.
-- You can improve it over time, and it will rise if you follow the guidelines and perform consistently.
+The platform says the score is based on many factors, including how much you earn and how complete your profile and broadcast settings are. Stripchat also says you can improve the score over time, and that it rises if you follow the guidance and perform consistently.
 
-The article then lists the factors explicitly:
+The score appears in your Earnings page under the My Rating panel, with a progress bar toward what Stripchat calls the ideal value.
 
-- A **well-described Tip Menu**.
-- **Stream quality** — good internet connection and higher video resolution.
-- A **microphone turned on** during broadcast.
-- An **uploaded background** photo or video.
-- **Public photo albums and videos**.
-- A **detailed Goal and Topic** for your broadcasts.
-- A **complete profile**.
-- **Private show rating**.
+## The eight listed factors
 
-And one thing the article says that is widely misreported: **there are no penalties for taking days
-off**, and your StripScore will not go down for them. It adds the honest caveat that fans tend to stick
-with models who stream often and regularly.
+The Help Centre names its factors explicitly:
 
-## What that means in plain terms
+1. A well-described Tip Menu.
+2. Stream quality, meaning a good connection and higher resolution.
+3. A microphone that is on during the broadcast.
+4. An uploaded background photo or video.
+5. Public photo albums and videos.
+6. A detailed Goal and Topic.
+7. A complete profile.
+8. Your private show rating.
 
-Three conclusions follow directly:
+On the mix, the platform says revenue accounts for roughly 50 to 80 per cent of the score. Other factors account for 20 to 50 per cent.
 
-**1. Most of the score is money.** Not hours, not tags, not aesthetics. Revenue — and specifically
-revenue per hour, per the earnings page description — is the dominant input.
+One more sentence on that page is often misquoted. Stripchat says there are no penalties for taking days off, and that your score will not go down. Stripchat adds an honest note: fans tend to stick with models who stream often and regularly.
 
-**2. The rest is completeness.** Six of the eight listed factors are things you either have or do not
-have. There is no craft in them, only attention.
+## What the platform does not publish
 
-**3. Consistency is a familiarity effect, not a scoring effect.** The article separates them. Your score
-does not decay from a day off; your audience's habit does.
+- The exact weight of each factor.
+- How quickly a change shows up in the score.
+- Whether placement works per region, per category or across the site.
+- Exactly which earnings figure is used, though the Earnings page says money made per hour over the long run is the most important element.
 
-## What is not stated
+Anybody who states those details with confidence is inferring from one account. Treat that as a hypothesis, not a fact.
 
-- **The exact weighting** of each factor.
-- **How quickly changes register.**
-- **Whether placement is per-region, per-category, or global.**
-- **What "revenue" means precisely** — though the earnings page describes hourly income as the most
-  important element over the long run.
+## Reading the 50 to 80 per cent range
 
-Anyone who tells you these with confidence is inferring from their own account. Treat it as a
-hypothesis, not a fact.
+A range is more useful than a single figure. The range tells you the score is a blend rather than a single number. It also tells you where effort pays.
 
-## Why the 50–80% range matters
+If you have 4 hours this week:
 
-It is a range, not a formula. That tells you something useful: the score is not a leaderboard of one
-number, it is a weighted blend the platform does not fully disclose. It also tells you where to spend
-your time.
-
-If you have four hours this week:
-
-| Task | Estimated effect |
+| Task | Expected effect |
 |---|---|
 | Repricing a menu that undervalues your time | Large |
-| Adding a background image and an album | Small but certain |
-| Turning the microphone on (it was off) | Small but certain |
-| Debating tag strategy on a forum | Zero |
+| Adding a background image and a public album | Small and certain |
+| Turning the microphone on, if it was off | Small and certain |
+| Reading opinion threads about tags | None |
 
-## The trap
+The first row moves the largest part of the score. The middle rows move the cheaper part of the score, and they cost an afternoon in total. The last row costs an evening and changes nothing.
 
-Reading about StripScore becomes a substitute for the work. The article is 237 words long. It lists
-eight factors. You can check your own account against all eight in twenty minutes.
+## What the earnings page adds
 
-If you have not done that, nothing else in this month will help.
+The Earnings page describes the My Rating panel and then names the same factors in shorter form. It also says the most important element over the long run is the amount of money you make per hour.
 
-## What's next
+Your My Performance panel shows average hourly income based on the tokens you earned in your last 30 hours of broadcasts. That is a rolling figure, not a lifetime average.
 
-Part 2 takes the largest factor — revenue per hour — and looks at what it actually means in practice.
+## Where to spend the first hour
+
+Read the page yourself rather than a summary. Then open your account and check all 8 factors one at a time. Most accounts can fix 2 or 3 of them in an evening.
+
+If you do only that this month, the rest of this series will make more sense. Part 2 looks at the largest factor: revenue per hour.
+
+The whole check takes about 20 minutes. Open the factors page, then your own account, and mark each item as done or missing. A microphone that is off, a missing background and a thin public album are common finds, and all 3 are fixable in one sitting. Part 3 covers each of those fixes in detail, and it lists the sizes and formats the platform asks for.
 
 ## Checklist
 
-- [ ] Article read in full, not summarised.
-- [ ] Eight factors checked against your account.
+- [ ] Official page read in full.
+- [ ] All 8 factors checked against your account.
 - [ ] Revenue share understood as a range.
-- [ ] Days-off statement noted.
-- [ ] No unverified weighting assumed.
-- [ ] One factor to fix this week chosen.
-- [ ] The forum-advice trap avoided.
+- [ ] The days-off statement noted.
+- [ ] My Rating panel found on the Earnings page.
+- [ ] My Performance figure found.
+- [ ] One factor chosen to fix this week.
+- [ ] No unpublished weighting assumed.
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
+- Stripchat Help Centre: [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).

@@ -4,21 +4,18 @@ date: "2027-10-07"
 updated: "2027-10-07"
 category: "Business & Scaling"
 title: "Writing SOPs for your channel"
-description: "A standard operating procedure is a short written answer to \"how do we do this here?\". It is not corporate theatre."
+description: "A standard operating procedure is a short written answer to how this task is done here. Which six to write first, and how to keep them usable."
 status: "published"
 ---
 
 # Writing SOPs for your channel
 
-A standard operating procedure is a short written answer to "how do we do this here?". It is not
-corporate theatre. It is the difference between a channel that survives a sick week and one that stops
-the moment you do. The goal is not to document everything. It is to document the handful of tasks that
-must happen the same way every time.
+A standard operating procedure is a short written answer to "how do we do this here?". An SOP is not corporate theatre. An SOP is the difference between a channel that survives a sick week and one that stops when you do. The aim is not to document everything. The aim is to document the handful of tasks that must happen the same way every time.
 
-## Why bother
+## Why write them
 
 - **Consistency.** Quality stops depending on your mood.
-- **Delegation.** You cannot hand over a task that only exists in your head.
+- **Delegation.** You cannot hand over a task that exists only in your head.
 - **Recovery.** After a break, you restart from a document instead of from memory.
 - **Training.** A new collaborator or moderator learns faster.
 - **Protection.** The rules you will not break are written down, not remembered under pressure.
@@ -29,16 +26,16 @@ Start small. These cover most of the risk.
 
 ### 1. Go-live
 
-- Pre-stream checklist: camera, audio, light, connection, room, menu.
+- The pre-stream checklist: camera, audio, light, connection, room, menu.
 - The order things are switched on.
-- What to do if the camera or connection fails.
+- What to do if the camera or the connection fails.
 
 ### 2. Close-down
 
 - Ending the stream.
 - Saving or discarding recordings.
 - Logging the shift in one line.
-- Shutting down equipment.
+- Shutting down the equipment.
 
 ### 3. Technical check
 
@@ -54,7 +51,7 @@ Start small. These cover most of the risk.
 ### 5. Content publishing
 
 - Naming convention, formats, captions, and where each asset goes.
-- Approval step before anything publishes.
+- The approval step before anything publishes.
 
 ### 6. Money
 
@@ -64,26 +61,24 @@ Start small. These cover most of the risk.
 
 ## How to write one
 
-1. **Name it after the task**, not the department. "Go-live checklist" beats "Operations".
-2. **Start with the trigger.** "When you are about to go live…"
-3. **Number the steps.** One action per step.
-4. **Include the exception.** What to do when step three fails.
-5. **Say who owns it.** A procedure with no owner decays.
-6. **Keep it to one page.** If it is longer, split it.
+1. Name it after the task, not the department. "Go-live checklist" beats "Operations".
+2. Start with the trigger: "When you are about to go live...".
+3. Number the steps, with one action per step.
+4. Include the exception, which is what to do when step 3 fails.
+5. Name the owner. A procedure with no owner decays.
+6. Keep it to 1 page. If it is longer, split it.
 
-Write it in the second person and the present tense. "Open OBS, select the scene, check the audio meter."
-Not "the operator should ensure that audio is configured appropriately."
+Write in the second person and the present tense: "Open OBS, select the scene, check the audio meter." Do not write "the operator should confirm that audio is configured appropriately".
 
 ## Test it on someone else
 
-The real test of an SOP is whether a competent person who has never done the task can follow it. Give it
-to a collaborator and watch where they get stuck. Every point of confusion is a missing sentence.
+The real test of an SOP is whether a competent person who has never done the task can follow it. Give it to a collaborator and watch where they get stuck. Every point of confusion is a missing sentence.
 
 ## Store it where it is used
 
 - Next to the task, not in a folder nobody opens.
 - One canonical copy, versioned with a date.
-- Accessible when the tools are down — a printed checklist is not a failure.
+- Available when the tools are down. A printed checklist is not a failure.
 
 ## Keep it alive
 
@@ -93,11 +88,11 @@ to a collaborator and watch where they get stuck. Every point of confusion is a 
 
 ## Common mistakes
 
-- **Documenting everything.** Nobody reads a 40-page manual.
-- **Vague steps.** "Make it look good" is not a step.
-- **No owner.** Unowned documents rot.
-- **Never testing.** A procedure nobody has followed is a guess.
-- **Writing for an audience.** Write for the person doing the task at 11pm.
+- Documenting everything, because nobody reads a 40-page manual.
+- Vague steps. "Make it look good" is not a step.
+- No owner, because unowned documents rot.
+- Never testing. A procedure nobody has followed is a guess.
+- Writing for an audience. Write for the person doing the task at 11pm.
 
 ## Checklist
 
@@ -112,7 +107,7 @@ to a collaborator and watch where they get stuck. Every point of confusion is a 
 
 ## Sources
 
-- Stripchat Help Centre — [How to go live on Stripchat: start your stream and broadcast](https://support.stripchat.com/hc/en-us/articles/4410740328593-How-to-go-live-on-Stripchat-start-your-stream-and-broadcast) (checked 3 December 2026).
-- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 3 December 2026).
-- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 3 December 2026).
+- Stripchat Help Centre — [How to go live on Stripchat: start your stream and broadcast](https://support.stripchat.com/hc/en-us/articles/4410740328593-How-to-go-live-on-Stripchat-start-your-stream-and-broadcast) (checked 17 December 2026).
+- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 17 December 2026).
+- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).

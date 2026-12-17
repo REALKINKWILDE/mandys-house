@@ -4,102 +4,112 @@ date: "2027-08-20"
 updated: "2027-08-20"
 category: "StripScore & Discovery"
 title: "When to change your schedule"
-description: "The schedule is the largest variable you control, and most changes are made for the wrong reasons: one bad night, one comment, one mood."
+description: "A schedule change should follow a pattern in your own numbers, not one quiet night. Here are the signals that justify a change and how to make it."
 status: "published"
 ---
 
 # When to change your schedule
 
-The schedule is the largest single variable you control, and most models change it for the wrong reasons:
-a bad night, a comment, a mood. Here is what a justified change looks like.
+Your schedule is the largest thing you control each week. Most changes happen for a weak reason:
+one quiet night, one comment, one mood. A change based on 4 weeks of your own numbers is a
+different decision.
 
-## The four signals
+## Four signals that justify a change
 
-**1. A slot consistently underperforms.** Four weeks, below half your average, no obvious cause.
+- A slot consistently underperforms. It runs below half your average for 4 weeks, with no obvious
+  cause.
+- A slot is not sustainable. You dread it, or you cannot keep it reliably.
+- Your life changed. A new job, new caring duties, a move.
+- Your audience moved. The regulars who came at 20:00 now arrive at 22:00, and you can see their
+  names in a different hour.
 
-**2. A slot is unsustainable.** You dread it, or you cannot keep it reliably.
+One quiet Tuesday is not on the list.
 
-**3. Your life changed.** New job, new caring responsibilities, a move.
+## What Stripchat says about days off
 
-**4. Your audience moved.** The people who used to come at 8pm now come at 10pm, and you can see it in
-the names.
+This matters because fear of losing rank is the most common reason for bad schedule decisions.
+Stripchat states that there are no penalties for taking days off, and that your StripScore will not
+go down.
 
-Note that "I had a quiet Tuesday" is not on the list.
+Stripchat also notes that fans tend to stay with models who stream often and regularly. So a break
+costs you familiarity, not score. That means you can drop a night without punishing your StripScore.
+You only need to tell people.
 
-## What the platform says about rest
+## How to make the change
 
-Worth repeating here, because it removes the most common reason for bad scheduling decisions: Stripchat
-states **there are no penalties for taking days off**, and your StripScore will not go down. The honest
-caveat is that fans tend to stick with models who stream often and regularly.
+A schedule change is easier for viewers when it looks planned:
 
-So the trade is familiarity, not ranking. That means you can cut a night without punishing your score —
-you just have to tell people.
+- Move one slot at a time. Going from 4 nights to 2 is easier in two steps than in one.
+- Announce it a week ahead, in your profile panel and in the room.
+- Give a short reason if you want to. "Work has changed" is enough. No detail is required.
+- Set an end date if the change is temporary. "Tuesdays only until March" reads as a plan.
+- Keep one ritual, even in a reduced form. It is the part people return for.
 
-## How to change it
+## The numbers you need first
 
-**One slot at a time.** If you move from four nights to two, do it in stages, with notice.
+Before you cut or move a slot, know what it produces:
 
-**Announce a week ahead**, in the profile panel and in the room.
+- Hours in the slot.
+- Tokens in the slot.
+- Tokens per hour for the slot.
+- Payers, and how many of them are regulars.
 
-**Give a reason, briefly.** "Work has changed" is a reason. No detail required.
-
-**Set an end date** if it is temporary. "Tuesdays only until March" reads as a plan.
-
-**Keep the ritual**, even in reduced form. It is the thing people return for.
-
-## The data you need
-
-Before you cut or move a slot, you need to know what it produces:
-
-- **Hours** in the slot.
-- **Tokens** in the slot.
-- **Tokens per hour**, which is the figure that matters.
-- **Payers**, and how many of them are regulars.
-
-Four weeks of that, and the decision makes itself. Without it, you are guessing — and the slot you cut is
-often the one where your quietest, most loyal regular appears.
+With 4 weeks of those figures, the decision is usually obvious. Without them, you may cut the slot
+where your quietest and most loyal regular appears.
 
 ## The trap of adding hours
 
-The instinct when numbers are low is to add a night. That works only if the new night produces above your
-average hourly figure. Otherwise it lowers the average and exhausts you.
+When the numbers are low, the instinct is to add a night. That helps only if the new night produces
+more than your average hourly figure. Otherwise it lowers the average and tires you out.
 
-Test it: add one night for four weeks and compare your overall tokens per hour before and after. If the
+Test it: add one night for 4 weeks and compare your overall tokens per hour before and after. If the
 figure falls, the night is not earning its place.
 
-## The trap of the perfect schedule
+## The search for a perfect schedule
 
-There is no optimal schedule, because you cannot see the platform's demand curve and your audience is not
-the average. There is only the best schedule you can actually keep.
+There is no best schedule in the abstract. You cannot see the platform's demand across all viewers,
+and your audience is not the average viewer. There is only the best schedule you can keep.
 
-A slightly suboptimal schedule that runs for a year beats an optimised one that lasts a month.
+A slightly uneven schedule that runs for a year serves you better than an ideal one that lasts a
+month. The same logic applies to streams: a shorter, regular show is easier for viewers to follow
+than a long one you cannot repeat.
 
-## The seasonal move
+## A seasonal plan
 
-If your life is seasonal — study, work, family — plan the reduction rather than discovering it:
+If your life has seasons, such as study, work or family duties, write the reduction down before it
+happens:
 
 | Season | Schedule |
-|---|---|
-| Busy term | Two nights, one ritual |
-| Break | Four nights, experiments |
-| Recovery | One night, bank content |
+| --- | --- |
+| Busy term | 2 nights, 1 ritual |
+| Break | 4 nights, time for experiments |
+| Recovery | 1 night, new content when there is energy |
 
-Written down, a seasonal schedule is a plan. Improvised, it is a series of apologies.
+A seasonal schedule written in advance is a plan. The same schedule invented week by week sounds
+like a series of apologies.
+
+## Common mistakes
+
+- Changing a schedule after one bad night.
+- Cutting a night without telling anyone.
+- Adding hours instead of fixing a price or a Topic.
+- Dropping the ritual along with the night.
+- Cancelling without an end date, then feeling you must explain.
 
 ## Checklist
 
-- [ ] Four weeks of slot data collected.
-- [ ] Tokens per hour computed per slot.
+- [ ] 4 weeks of slot data collected.
+- [ ] Tokens per hour worked out for each slot.
 - [ ] Underperformance confirmed, not assumed.
 - [ ] Change made one slot at a time.
-- [ ] Announced a week ahead.
-- [ ] End date set if temporary.
-- [ ] Ritual preserved.
-- [ ] Overall hourly figure compared after four weeks.
+- [ ] Announcement made a week ahead.
+- [ ] End date set if the change is temporary.
+- [ ] Ritual kept.
+- [ ] Overall hourly figure compared after 4 weeks.
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
+- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).

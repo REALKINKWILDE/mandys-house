@@ -13,7 +13,7 @@ noindex: true
   | first
 -%}
 {%- assign r_approved = site.guides
-  | where_exp: 'g', 'g.url contains "signup-verification-security"'
+  | where_exp: 'g', 'g.url contains "build-your-profile"'
   | first
 -%}
 {%- assign r_first_stream = site.guides
@@ -34,7 +34,10 @@ noindex: true
 {%- endfor -%}
 {%- assign safety_h = safety_min | divided_by: 60 -%}
 {%- assign safety_m = safety_min | modulo: 60 -%}
-<link rel="stylesheet" href="{{ '/assets/css/hubs.css' | relative_url }}">
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/hubs.css?v=' | append: site.asset_version | relative_url }}"
+>
 <main id="main" class="error-page">
   <section class="field field--lime error-hero">
     <p class="error-hero__code" aria-hidden="true">404</p>
@@ -96,7 +99,7 @@ noindex: true
             <h3 class="router__ask">I just got approved</h3>
             <p class="router__go">
               <a class="router__link" href="{{ r_approved.url | relative_url }}">
-                <span class="router__step">Start with guide 02</span>
+                <span class="router__step">Start with guide 06</span>
                 <span class="router__name">{{ r_approved.title }}</span>
                 <span class="router__meta">{{ r_approved.reading_time }} min read · Starter</span>
               </a>

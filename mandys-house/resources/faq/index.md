@@ -58,9 +58,10 @@ next_steps:
 <details class="faq__item">
   <summary>When do I get paid?</summary>
   <div class="faq__body">
-    <p>Stripchat's current payment article describes payouts as typically weekly, usually
-    sent on Tuesdays, with some methods paid every other week. Frequency, minimums, fees
-    and delivery time all vary by method and region, so check the
+    <p>Stripchat pays every Tuesday, and International Wire Transfer pays every other
+    Tuesday. A payout covers Monday 00:00 to Sunday 23:59 UTC. If you change your payment
+    settings on a Monday or Tuesday, that week's payout is cancelled. Minimums, fees and
+    delivery time vary by method and region, so check the
     <a href="https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts">payment-methods
     article</a> and your own Payment Settings rather than a forum post. The
     <a href="{{ '/guides/starter/money-payouts-burnout/' | relative_url }}">payout guide</a>
@@ -106,8 +107,9 @@ next_steps:
   <summary>How many hours a week does this take?</summary>
   <div class="faq__body">
     <p>Enough to build a habit, not so many that you burn out. Two or three shorter
-    sessions a week beats one marathon. Because revenue per hour drives your ranking,
-    being tired and empty for six hours is worse than being sharp for two. The
+    sessions a week beats one marathon. Because revenue is the largest StripScore input
+    (roughly 50–80% on Stripchat's page), being tired and empty for six hours is worse than
+    being sharp for two. The
     <a href="{{ '/guides/starter/money-payouts-burnout/' | relative_url }}">money, payouts
     and burnout guide</a> covers pacing in more detail.</p>
   </div>
@@ -216,8 +218,9 @@ next_steps:
   <summary>Do I need to be on other platforms too?</summary>
   <div class="faq__body">
     <p>Not to start. Multistreaming sounds efficient and usually costs you quality and
-    chat attention. Get one platform working before you split your focus — everything on
-    this site assumes Stripchat only. Read
+    chat attention. Get one platform working before you split your focus. The guides here
+    treat Stripchat as the live platform and My.Club as a separate subscription platform;
+    no other camsite is covered. Read
     <a href="{{ '/guides/starter/how-stripchat-works/' | relative_url }}">how Stripchat works</a>
     before you add another platform.</p>
   </div>

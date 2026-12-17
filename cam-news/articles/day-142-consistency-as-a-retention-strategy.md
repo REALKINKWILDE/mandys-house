@@ -4,108 +4,101 @@ date: "2027-04-24"
 updated: "2027-04-24"
 category: "Retention"
 title: "Consistency as a retention strategy"
-description: "Consistency is usually sold as an algorithm strategy. It is better understood as a social one: people return to things they can predict."
+description: "Consistency is often described as a ranking trick. It works better as a social habit: people return to a schedule they can predict."
 status: "published"
 ---
 
 # Consistency as a retention strategy
 
-Consistency is usually sold as an algorithm strategy. It is better understood as a social one:
-people return to things they can predict. This article is about the social version, because the
-algorithmic one is not knowable.
+Consistency is often described as a ranking trick. It works better as a social habit. People return to things they can predict. This guide covers the social side, because the ranking side is not fully known.
 
-## What consistency actually does
+## What a steady schedule does
 
-- **It makes you findable.** A viewer who thinks "Tuesday" does not need a notification.
-- **It reduces risk.** "Will she be on?" has an answer.
-- **It builds the habit loop.** Habit needs a cue; the day is the cue.
-- **It makes absence meaningful.** If you are usually there, a missed night is noticed.
+- It makes you easy to find. A viewer who thinks "Tuesday" does not need a reminder.
+- It reduces doubt. "Will she be live?" has an answer.
+- It builds a habit. The day becomes the cue.
+- It makes a missed night mean something. If you are usually there, people notice when you are not.
 
-The fourth one is subtle and important. An account that streams randomly cannot signal
-anything by being present, because presence is normal.
+The last point is easy to miss. A model who streams at random cannot show anything by being present. Presence is normal only when it happens on a schedule.
 
-## What the platform says
+## What Stripchat says
 
-Stripchat's StripScore article is explicit and slightly surprising: **there are no penalties for
-taking days off**, and your StripScore will not go down. It adds the honest caveat: fans tend to
-stick with models who stream often and regularly.
+Stripchat's StripScore page is clear: there are no penalties for taking days off, and your StripScore will not go down. The page also says that fans tend to stick with models who stream often and regularly.
 
-So the ranking does not punish rest. Familiarity is the thing you protect, and familiarity is a
-human mechanism rather than a scoring one.
+So the ranking system does not punish rest. What you protect is familiarity, and familiarity is a human habit.
 
-That distinction matters, because it means the right question is not "how many hours can I
-sustain" but "what rhythm can I keep for a year".
+The useful question is not "how many hours can I work". It is "what rhythm can I keep for a year".
 
-## The minimum viable rhythm
+## Design the smallest rhythm
 
-Design from the floor, not the ceiling:
+Start with the smallest plan you can keep:
 
-- **Two nights a week**, same days, same times, most weeks.
-- **One ritual** that happens on one of them.
-- **A published schedule** in a profile panel.
-- **A Feed post** in any week you miss.
+- Two nights a week, on the same days and at the same times, most weeks.
+- One ritual that happens on one of those nights.
+- A published schedule in a profile panel.
+- A Feed post in any week you miss.
 
-That is enough. Three nights is better if you can genuinely hold it; five is a fantasy that
-becomes a series of apologies.
+That is enough to start. Three nights a week is fine if you can keep it. Five nights is often a plan that ends in apologies.
 
-## Publishing the rhythm
+## Publish the rhythm
 
-- **Put it in a custom panel**, which is designed for schedules and announcements.
-- **Say the timezone.** "8pm UK" saves an international audience the arithmetic.
-- **Update it when it changes**, rather than leaving a stale promise on the profile.
-- **Mention it once per stream**, not every ten minutes.
+- Put it in a custom panel. Custom panels can hold schedules and announcements.
+- Use the Broadcast Schedule widget in My Profile. Enable it, select your days and time slots, then choose "Save and Publish".
+- State your timezone. "20:00 UK time" saves your international viewers the work.
+- Update the schedule when it changes. Do not leave an old promise on the profile.
+- Mention it once per stream. Not every 10 minutes.
 
-## When consistency breaks
+## When the rhythm breaks
 
-The season approach:
+Use a short season instead of a series of absences.
 
-- **Announce a reduced season** rather than a series of absences. "Tuesdays only until March."
-- **Keep one thing fixed.** Even in a reduced season, keep the ritual.
-- **Return to the floor, not the ceiling**, when you come back.
+- Announce a reduced season. Example: "Tuesdays only until March."
+- Keep one thing fixed. Even in a reduced season, keep the ritual.
+- Return at the smallest level, not the largest.
 
-A published reduction reads as a plan. An unexplained gap reads as a disappearance.
+A published reduction looks like a plan. An unexplained gap looks like you have gone.
 
-## The trap of "always on"
+Tell people before the change. A schedule that changes without notice feels like a broken promise.
 
-Models who stream long hours often mistake volume for consistency. They are different:
+## Long hours are not consistency
 
-- **Volume** is more hours in a week.
-- **Consistency** is the same hours every week.
+- Volume is more hours in a week.
+- Consistency is the same hours each week.
 
-Volume exhausts; consistency compounds. A viewer can plan around a rhythm; they cannot plan
-around unpredictability, however many hours it contains.
+Long hours use up your energy. A steady rhythm is easier to plan around. A viewer can plan around a rhythm. A viewer cannot plan around an unpredictable week, even a long one.
 
-## The measurement
+## Measure two things
 
-Two numbers, no analytics needed:
+You do not need analytics. Ask:
 
-- **Did I stream on the days I published?**
-- **Did the same names appear?**
+- Did I stream on the days I published?
+- Did the same names appear?
 
-If the first is yes and the second is no, the schedule is not the problem — the room is. If the
-first is no, nothing else matters yet.
+If the first is yes and the second is no, the schedule is fine and the room needs work. If the first is no, fix that before anything else.
 
-## The honest limit
+If both answers are no, change one thing at a time. Start with the day and time, because those are the easiest to control.
 
-Consistency is not a personality trait, and "I'm just not consistent" is usually a schedule
-design failure. If you keep missing your own plan, the plan is too big. Cut it until it is small
-enough to keep on your worst week, then keep it for three months.
+## A realistic limit
 
-That is the whole strategy. It is not exciting, and it works.
+Consistency is a choice about the plan, not a personality trait. If you keep missing your own schedule, the plan is too big. Cut it until it is small enough to keep on your worst week. Then keep it for 3 months.
+
+That is the whole strategy. It is not exciting, and it works more often than a large plan that collapses.
 
 ## Checklist
 
-- [ ] Floor rhythm chosen.
+- [ ] Smallest keepable rhythm chosen.
 - [ ] Same days and times each week.
-- [ ] Schedule published in a profile panel.
+- [ ] Schedule published in a panel.
+- [ ] Broadcast Schedule widget enabled.
 - [ ] Timezone stated.
 - [ ] One fixed ritual.
 - [ ] Feed post in any missed week.
-- [ ] Reductions announced as seasons, not apologies.
-- [ ] Return at the floor, not the ceiling.
+- [ ] Reductions announced as seasons.
+- [ ] Return at the smallest level.
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 3 December 2026).
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).

@@ -4,105 +4,114 @@ date: "2027-10-14"
 updated: "2027-10-14"
 category: "Business & Scaling"
 title: "Delegating moderation"
-description: "Moderation is the job most often done badly while you are performing. You cannot hold a conversation, watch a room and police a chat at once."
+description: "Moderation goes badly while you are performing. Hand the role to someone you trust, and keep the account, the passwords and the boundaries."
 status: "published"
 ---
 
 # Delegating moderation
 
-Moderation is the task that most often gets done badly while you are mid-performance. You cannot hold a
-conversation, watch a room, and police a chat at the same time. Delegating it is one of the highest-value
-moves a growing channel can make, provided you delegate the role without giving away the account.
+Moderation is the job that often goes badly while you are mid-performance. You cannot hold a
+conversation, watch the room and read the chat at the same time. Handing the role to someone else helps a
+growing channel. Hand over the role itself, never the account.
 
-## What moderation actually covers
+## What moderation covers
 
-- Welcome and orientation for newcomers.
-- Removing spam and rule-breaking messages.
-- Enforcing the rules you have set for your room.
-- Flagging harassment or attempts to extract personal information.
-- Escalating anything that needs your decision or platform support.
+- Welcome new viewers and answer simple questions.
+- Remove spam and messages that break the rules.
+- Apply the room rules you set.
+- Flag harassment or attempts to get personal information.
+- Pass anything that needs your decision to you.
 
-Moderation is not a licence to speak for you on boundaries. It is a role with a defined scope.
+A moderator does not speak for you on boundaries. The role has a clear scope.
 
-## Who can moderate
+## What Stripchat provides
 
-Stripchat has its own moderator and administrator roles within a room, and the help centre explains how
-to find the administrator in the chat. Use the platform's roles where they fit rather than inventing a
-workaround. For anything beyond chat, such as account settings or payments, moderation does not apply:
-those stay with the account holder.
+Stripchat gives you tools for this work. You can mute or ban a user for 24 hours, 30 days or forever.
+Stripchat's administrators also monitor rooms, and the help centre says an administrator will never ask
+for your password.
 
-Check the current articles for exactly what a moderator can do, because platform roles change.
+You can also make trusted viewers Knights. Stripchat says only Ultimate members can become Knights, and
+you can have up to 25. Knights can mute any user in public chat for 24 hours, but they cannot mute other
+Knights or level 100 users. The help page asks you to get the user's consent before you give the role.
+
+Check the current articles before you rely on a role, because the rules can change.
 
 ## Delegate the role, not the account
 
-This is the rule that matters most.
+- Never share your password with anyone.
+- Never give payout access to a moderator.
+- Keep two-factor authentication on, with a recovery email you control.
+- Keep your personal contact details out of the arrangement where you can.
 
-- **Never share your password.** Not with a moderator, not with an editor, not with a friend.
-- **Never give payment or payout access** to someone whose role is moderation.
-- **Keep two-factor authentication on** and your recovery email under your control.
-- **Separate a moderator's platform role from your personal contact details** where possible.
+A moderator who reads your chat does not need to see your bank.
 
-A moderator who can read your chat does not need to be able to read your bank.
+## Write a one-page brief
 
-## Write the moderation brief
+A moderator without a brief will do too little or too much. Give the person 5 things:
 
-A moderator without a brief will either do too little or too much. Give them:
+- The room rules, in plain words, including what is not allowed.
+- The order of responses: warn, mute, ban or call you.
+- The tone you want for newcomers.
+- The limits: no promises about your time, no personal details, no price deals.
+- Where to record an incident.
 
-- **The room rules** in plain language, including what is not allowed.
-- **The escalation path** — when to warn, when to mute, when to ban, when to call you.
-- **The tone** — how you want newcomers greeted and rudeness handled.
-- **The limits** — no promises about your time, no personal details, no negotiation on prices.
-- **The record** — where incidents are logged.
+One page is enough. Test the brief on a quiet shift before a busy one.
 
-One page is enough. Test it with a quiet shift before a busy one.
+## Agree the hours
+
+Set the shifts in advance, because a moderator cannot watch a room for free. Example: 3 evenings a week
+for 2 hours, plus a written note when something happens outside those shifts.
 
 ## Choose carefully
 
-- **Start with someone you have observed**, not a stranger from a message.
-- **Run a trial shift** during a low-stakes stream.
-- **Check judgement, not just availability.** The right call in an ambiguous moment matters more than
-  speed.
-- **Agree terms in writing** — scope, hours, payment, confidentiality.
-- **Have an exit.** Either side should be able to end it cleanly.
+- Start with someone you have watched for a while, not a stranger from a message.
+- Run a trial shift on a quiet stream.
+- Check judgement, because the right call in an unclear moment matters more than speed.
+- Agree the terms in writing: scope, hours, payment and confidentiality.
+- Build an exit, so either side can end the arrangement cleanly.
 
 ## Keep accountability
 
-- Review incidents weekly at first.
-- Ask what was hard, not only what went wrong.
-- Adjust the brief as the room changes.
-- Do not outsource the decisions that define your boundaries.
+- Review incidents every week at first.
+- Ask what was difficult, and ask what went wrong.
+- Update the brief when the room changes.
+- Keep the decisions that define your boundaries.
 
 ## The privacy layer
 
-A moderator sees the chat, which contains personal information about viewers and about you. That is a
-privacy relationship.
+A moderator reads the chat, and chat holds personal details about viewers and about you. Treat that
+work as a privacy duty.
 
-- Use a confidentiality agreement appropriate to your jurisdiction.
-- Explain what may not be repeated or screenshotted.
-- Limit access to what the role requires.
-- Remove access promptly when the arrangement ends.
+- Use a confidentiality agreement that fits your country and legal system.
+- Say what may not be repeated or screenshotted.
+- Give access only to what the role needs.
+- Remove access on the day the arrangement ends.
+- Ask the moderator to delete any copies of chat logs or screenshots.
 
-This is general guidance, not legal advice.
+This page gives general guidance, not legal advice.
 
-## When delegation goes wrong
+## When it goes wrong
 
-- **Over-moderation** — the room feels policed. Loosen the brief and review.
-- **Under-moderation** — harassment persists. Tighten the escalation path.
-- **Boundary drift** — the moderator answers for you. Restate the limits.
-- **Access creep** — they ask for logins. Refuse and explain why.
+- Over-moderation: the room feels policed. Loosen the brief and review.
+- Under-moderation: harassment continues. Tighten the escalation path.
+- Boundary drift: the moderator answers for you. Restate the limits.
+- Access creep: the moderator asks for a login. Refuse and explain why.
+
+If a viewer threatens you or shares your personal details, report the account through the platform's
+report form and tell support. Do not handle threats alone.
 
 ## Common mistakes
 
-- **Sharing the password.** The most common and most serious.
-- **No brief.** The moderator guesses your rules.
-- **No trial.** A bad fit is discovered at the worst moment.
-- **No written terms.** Disagreements become personal.
-- **Delegating boundary decisions.** Those stay with you.
+- Sharing the password, which is the most serious error here.
+- No brief, so the moderator guesses your rules.
+- No trial, so a poor fit appears at the worst moment.
+- No written terms, so disagreements become personal.
+- Delegating boundary decisions, which stay with you.
 
 ## Checklist
 
 - [ ] Moderation scope defined.
-- [ ] Platform roles checked and used.
+- [ ] Platform roles and Knights checked.
 - [ ] Password and payout access kept private.
 - [ ] Two-factor authentication on.
 - [ ] One-page brief written.
@@ -112,7 +121,7 @@ This is general guidance, not legal advice.
 
 ## Sources
 
-- Stripchat Help Centre — [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 3 December 2026).
-- Stripchat Help Centre — [How to find the administrator in the chat](https://support.stripchat.com/hc/en-us/articles/4410734277265-How-to-find-the-administrator-in-the-chat) (checked 3 December 2026).
-- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 3 December 2026).
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 3 December 2026).
+- Stripchat Help Centre — [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 17 December 2026).
+- Stripchat Help Centre — [How to find the administrator in the chat](https://support.stripchat.com/hc/en-us/articles/4410734277265-How-to-find-the-administrator-in-the-chat) (checked 17 December 2026).
+- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 17 December 2026).
+- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).

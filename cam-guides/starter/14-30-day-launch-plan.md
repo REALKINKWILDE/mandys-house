@@ -12,7 +12,7 @@ date: 2026-12-17
 
 *Phase: END · Guides 1–13, arranged into four weeks.*
 
-Follow the weeks in order, because each one assumes the work before it is finished. The goal for month one is a working system. You want a profile that explains your room, a schedule you can keep and numbers you understand. Income is not the measure yet.
+Follow the weeks in order, because each one assumes the work before it is finished. The goal for month one is a working system. You want a profile that explains your room, a schedule you can keep and numbers you understand. Income is not the measure yet. The [first 30 days topic hub]({{ '/topics/first-30-days/' | relative_url }}) collects this plan with the setup guides it builds on, and the other [topic hubs]({{ '/topics/' | relative_url }}) cover getting seen, pricing and safety.
 
 ## What month one looks like
 
@@ -120,7 +120,7 @@ Fill in this table each week, because 4 rows of honest numbers tell you more tha
 
 - Use Stripchat only. Do not make off-platform arrangements, and do not accept payment other than tokens.
 - Perform every Tip Menu item a viewer pays for. If you cannot, agree a different item or refund within 20 minutes ([the Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
-- Perform a completed Goal, and never edit a Goal just before it completes ([Goal rewards and scripts]({{ '/guides/intermediate/goal-rewards-and-scripts/' | relative_url }})).
+- Perform a completed Goal, and never edit a Goal just before it completes ([Goal progression]({{ '/guides/intermediate/goal-progression/' | relative_url }})).
 - Do not promote other adult streaming sites, payment services or subscription sites.
 - Everyone on camera must be 18 or older, verified, and consenting, every time.
 - Do not put personal information on your profile or social accounts.

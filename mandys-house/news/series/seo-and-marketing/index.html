@@ -1,0 +1,218 @@
+---
+layout: default
+title: "Stripchat SEO & Marketing series: 12 parts"
+description: "The SEO & Marketing series for Stripchat models in 12 parts: discovery, keywords, bios, tags, link in bio, social playbooks, measurement and a 90-day plan."
+permalink: /news/series/seo-and-marketing/
+series_name: "SEO & Marketing"
+part_urls:
+  - /news/seo-marketing-part-1-how-discovery-works-on-stripchat/
+  - /news/seo-marketing-part-2-choosing-keywords-viewers-actually-sear/
+  - /news/seo-marketing-part-3-writing-a-bio-that-ranks-and-converts/
+  - /news/seo-marketing-part-4-tags-topics-and-categories-done-right/
+  - /news/seo-marketing-part-5-building-a-link-in-bio-that-clicks/
+  - /news/seo-marketing-part-6-social-platform-playbooks/
+  - /news/seo-marketing-part-7-repurposing-one-shoot-into-ten-posts/
+  - /news/seo-marketing-part-8-content-calendars-that-don-t-burn-you-o/
+  - /news/seo-marketing-part-9-measuring-what-marketing-actually-works/
+  - /news/seo-marketing-part-10-collaborations-as-a-discovery-channel/
+  - /news/seo-marketing-part-11-avoiding-shadowban-and-spam-traps/
+  - /news/seo-marketing-part-12-the-90-day-seo-action-plan/
+---
+{%- assign part_count = 0 -%}
+{%- for u in page.part_urls -%}
+  {%- assign p = site.posts | where: 'url', u | first -%}
+  {%- if p -%}
+    {%- assign part_count = part_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign first_part = site.posts | where: 'url', page.part_urls[0] | first -%}
+{%- assign last_url = page.part_urls | last -%}
+{%- assign last_part = site.posts | where: 'url', last_url | first -%}
+{%- assign first_month = first_part.date | date: '%B %Y' -%}
+{%- assign last_month = last_part.date | date: '%B %Y' -%}
+
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/topics.css' | relative_url }}?v={{ site.asset_version }}"
+>
+<main id="main" class="page topic-hub">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
+            <li><a href="{{ '/news/series/' | relative_url }}">Series</a></li>
+            <li aria-current="page">SEO &amp; Marketing</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Series · SEO &amp; Marketing</p>
+        <h1 class="opener__title">Stripchat SEO &amp; Marketing series: 12 parts</h1>
+        <p class="opener__lede">
+          Twelve articles on how viewers find a Stripchat room and what to have ready when they do:
+          the two routes that bring traffic, the profile and tags that convert it, the social posts
+          that feed it, and a 90-day plan that ties the work together.
+        </p>
+        <p class="opener__meta">
+          <span>{{ part_count }} parts</span>
+          <span aria-hidden="true">·</span>
+          {%- if first_part and last_part -%}
+            <span>
+              {%- if first_month == last_month -%}
+                Published {{ first_part.date | date: '%-d' }} to
+                {{ last_part.date | date: '%-d %B %Y' }}
+              {%- else -%}
+                Published {{ first_part.date | date: '%-d %B' }} to
+                {{ last_part.date | date: '%-d %B %Y' }}
+              {%- endif -%}
+            </span>
+            <span aria-hidden="true">·</span>
+          {%- endif -%}
+          <span>Read in order or by part</span>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap page__body">
+    <p class="topic-intro">
+      Discovery has two halves. Inside Stripchat, a viewer finds you through the model list, search,
+      categories, tags and your profile. Outside, they arrive from a social post, a clip or someone
+      else's audience. This series takes both halves in order. Part 1 is the map. Parts 2 to 5 work
+      on the profile and the menu of words that describe it. Parts 6 to 8 cover the outside work,
+      and parts 9 and 10 measure it and multiply it through other people. Part 11 covers the ways
+      marketing goes wrong. Part 12 turns the whole thing into a plan you can run for a quarter.
+      Each part stands alone if you only need one.
+    </p>
+
+    <section class="section" aria-labelledby="series-parts-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">The parts</p>
+          <h2 class="chapter__title" id="series-parts-title">
+            All {{ part_count }} parts, in order
+          </h2>
+        </div>
+      </header>
+
+      <ol class="ix">
+        {%- for u in page.part_urls -%}
+          {%- assign p = site.posts | where: 'url', u | first -%}
+          {%- if p %}
+            <li class="ix__row">
+              <a class="ix__link" href="{{ p.url | relative_url }}">
+                <span class="ix__num" aria-hidden="true">
+                  {{- forloop.index | prepend: '0' | slice: -2, 2 -}}
+                </span>
+                <span class="ix__body">
+                  <span class="ix__title">{{ p.title }}</span>
+                  <span class="ix__desc">{{ p.description }}</span>
+                  <span class="ix__meta">
+                    <span>{{ p.reading_time }} min read</span>
+                    <span aria-hidden="true">·</span>
+                    <time datetime="{{ p.date | date_to_xmlschema }}">
+                      {{- p.date | date: '%-d %b %Y' -}}
+                    </time>
+                  </span>
+                </span>
+                <span class="ix__go" aria-hidden="true">
+                  <svg class="icon" focusable="false">
+                    <use href="#i-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="series-next-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Go deeper</p>
+          <h2 class="chapter__title" id="series-next-title">Guides and hubs behind the series</h2>
+        </div>
+      </header>
+
+      <ul class="related__list">
+        <li>
+          <a href="{{ '/topics/getting-seen/' | relative_url }}">
+            <span class="related__name">Getting seen: the topic hub for discovery</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/guides/starter/getting-discovered/' | relative_url }}">
+            <span class="related__name">Get Seen on Stripchat: the starter guide</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/guides/intermediate/content-social-funnel/' | relative_url }}">
+            <span class="related__name">Content and the social funnel: the intermediate guide</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/news/series/content-engine/' | relative_url }}">
+            <span class="related__name">Content Engine series: four parts on making the posts</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/news/category/seo-and-marketing/' | relative_url }}">
+            <span class="related__name"
+              >SEO &amp; Marketing archive: every article in the thread</span
+            >
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <nav class="topic-more" aria-label="Journal series">
+      <span class="topic-more__label">Journal series</span>
+      <ul class="topic-more__list">
+        <li>
+          <a href="{{ '/news/series/pricing-psychology/' | relative_url }}">Pricing Psychology</a>
+        </li>
+        <li><a href="{{ '/news/series/content-engine/' | relative_url }}">Content Engine</a></li>
+        <li><a href="{{ '/news/series/' | relative_url }}">All series</a></li>
+      </ul>
+    </nav>
+    <p class="topic-back">
+      <a href="{{ '/news/' | relative_url }}">The journal, latest first</a>
+    </p>
+  </div>
+
+  {%- capture series_items -%}
+    {%- assign pos = 0 -%}
+    {%- for u in page.part_urls -%}
+      {%- assign p = site.posts | where: 'url', u | first -%}
+      {%- if p -%}
+        {%- assign pos = pos | plus: 1 -%}
+        {%- if pos > 1 -%},{%- endif -%}
+        {"@type": "ListItem", "position": {{ pos }}, "name": {{ p.title | jsonify }}, "url": {{ p.url | absolute_url | jsonify }}}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": {{ page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "numberOfItems": {{ pos | jsonify }},
+      "itemListElement": [{{ series_items }}]
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": "Journal", "item": {{ '/news/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 3, "name": "Series", "item": {{ '/news/series/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 4, "name": "SEO & Marketing", "item": {{ page.url | absolute_url | jsonify }}}
+      ]
+    }
+  </script>
+</main>

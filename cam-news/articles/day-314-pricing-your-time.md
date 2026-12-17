@@ -4,117 +4,130 @@ date: "2027-10-13"
 updated: "2027-10-13"
 category: "Business & Scaling"
 title: "Pricing your time"
-description: "Pricing is not a personality trait. It is a calculation, a boundary and a message. Most people copy a number or guess, then wonder why it feels wrong."
+description: "Pricing is a sum, a limit and a message. Start with your costs, add the time a task really takes, and finish with a floor you will not go below."
 status: "published"
 ---
 
 # Pricing your time
 
-Pricing is not a personality trait. It is a calculation, a boundary, and a message. Most performers price
-by copying someone else or by guessing, then wonder why the number feels wrong. A better approach starts
-with your costs, adds the time a thing actually takes, and then applies a floor you will not go below.
+Pricing is not a personality trait. It is a sum, a limit and a message. Most performers price by copying
+someone else or by guessing, then wonder why the number feels wrong.
 
-## Start with the real hourly figure
+A better approach starts with your costs, adds the time a task really takes, and finishes with a floor
+you will not go below.
 
-You cannot price a private show until you know what an hour of your working life costs to produce.
+## Start with the hourly figure
 
-1. **Add up monthly business costs** — equipment amortised, software, internet, space, editing, fees.
-2. **Add the income you need** to cover essentials and a modest buffer.
-3. **Divide by the hours you can sustainably work**, not the hours you wish you could.
-4. **Check it against your actual earnings data**, not the plan.
+You cannot price a private show until you know what an hour of your working life costs.
 
-That gives a rough break-even hourly figure. Every price should clear it after platform and payment costs.
+1. Add up your monthly costs: equipment, software, internet, space, editing and fees.
+2. Add the income you need for essentials and a small buffer.
+3. Divide by the hours you can work without hurting yourself.
+4. Check the result against your own earnings data.
 
-## Price the activity, not just the clock
+That gives a rough break-even hourly figure. Every price should clear it after platform and payment
+costs.
 
-Different activities carry different effort and different value:
+Example: costs of GBP 400 a month plus needed income of GBP 600 a month make GBP 1,000. At 100 working
+hours a month, the break-even figure is GBP 10 an hour.
 
-- **Public show** — time live, attention, and the ambient tips that come with it.
-- **Private show** — one-to-one attention, usually higher intensity, plus the opportunity cost of leaving
-  the public room.
-- **Tip Menu items** — discrete acts with defined duration.
-- **Custom content** — production time, editing, and delivery.
-- **Subscriptions** — recurring access, priced for retention rather than per interaction.
+## Price the activity, not the clock
 
-Stripchat lets you set your own prices, and its Community Guidelines are clear about what a listing means.
-By listing an item, you agree in advance to perform it whenever a viewer pays for it. Not performing a
-listed item is a violation. If you cannot perform it, the Guidelines give two options: agree an alternative
-with the viewer, or refund.
+Different activities carry different effort and value.
 
-That makes pricing and boundaries the same decision. We recommend listing only activities you would be glad
-to perform on a good day and could still deliver on a bad one. If you dread an item at the current price,
-raise it or remove it. Never list something you would only do for more money.
+- A public show: time live, attention and the tips that arrive with it.
+- A private show: 1-to-1 attention, plus the cost of leaving the public room.
+- Tip Menu items: set acts with a set length.
+- Custom content: production time, editing and delivery.
+- Subscriptions: recurring access, priced to keep people.
 
-## Three pricing errors
+## What a listing means
+
+Stripchat lets you set your own prices. The rules are also clear about what a listing means. Stripchat
+says you must perform an activity once a viewer pays for it through the Tip Menu. Not performing a listed
+item is a violation of the Community Guidelines.
+
+That makes pricing and limits the same decision. We recommend listing only activities you would be glad
+to perform on a good day and could still deliver on a bad one.
+
+If you dread an item at the current price, raise the price or remove the item. Never list something you
+would only do for more money.
+
+Check each price against USD 0.05 per token, the value Stripchat states for models. An item at 30 tokens
+pays USD 1.50 before any deductions.
+
+## 3 pricing errors
+
+Most poor prices come from 1 of 3 mistakes. Each one is easy to spot once you name it.
 
 ### 1. Pricing on the peak
 
-A great month makes a high price feel safe. The average month is the honest test. Price so that a normal
+A great month makes a high price feel safe. The average month is the honest test. Set prices so a normal
 week still works.
 
 ### 2. Pricing to be liked
 
-Low prices can feel like generosity. They usually buy resentment, not loyalty, and they attract viewers
-who leave when you raise them.
+Low prices can feel generous. They often buy resentment instead of loyalty, and they attract viewers who
+leave when you raise the price.
 
 ### 3. Pricing without a floor
 
-A floor is the number below which you decline, even on a quiet night. Write it down before you need it.
+A floor is the number below which you say no, even on a quiet night. Write it down before you need it.
 
 ## Raising prices
 
-- **Raise one thing at a time.** A single menu item or the private-show minimum.
-- **Tell regulars before, not after.** A short, friendly notice is enough.
-- **Expect some churn.** It is normal and often healthy.
-- **Watch the average, not the volume.** Fewer, better-paid sessions can be the better outcome.
+- Change 1 thing at a time: 1 menu item or the private show minimum.
+- Tell regulars before the change, not after.
+- Expect some viewers to leave. That is normal.
+- Watch average income, not the number of bookings.
 
-## Discounts and promotions
+Fewer, better-paid sessions can be the better result.
 
-Discounts are legitimate tools when they are deliberate.
+## Discounts
 
-- Use them to fill specific quiet slots, not as a permanent baseline.
-- Check the platform's current tools for any temporary discount feature before using one.
+A discount can be a useful tool when you use it on purpose.
+
+- Use discounts for quiet slots, not as a permanent price.
+- Check the platform's current discount tools before you use one.
 - Never discount below your floor.
 
-## What price communicates
-
-Price is a signal. It tells viewers what you think your time is worth, and it filters for people who
-agree. A coherent price is easier to hold than a bargain that you resent.
+A discount that lasts all month is simply your new price. Read the current help page before you use a
+discount tool, because the terms can change.
 
 ## Keep records
 
-Track, per activity:
+Track each activity:
 
-- The price set.
-- The time it actually took, including setup and admin.
-- Whether it was repeated.
+- The price you set.
+- The time it took, including setup and admin.
+- Whether the viewer came back.
 
-After a quarter you will know which prices work, which activities drain you, and where a small increase is
+After a quarter you will know which prices work, which activities drain you, and where a small rise is
 safe.
 
 ## Common mistakes
 
-- **Copying a top room's prices.** Their costs and audience are not yours.
-- **Ignoring setup and admin time.** The show is not the whole job.
-- **No floor.** Quiet nights erode the boundary first.
-- **Raising everything at once.** It is hard to read the result.
-- **Pricing acts you do not want to do.** The menu is a promise.
+- Copying a top room's prices. Their costs and audience are not yours.
+- Ignoring setup and admin time. The show is not the whole job.
+- No floor, so quiet nights wear down the limit first.
+- Raising everything at once, which makes the result hard to read.
+- Pricing acts you do not want to do. The Tip Menu is a promise.
 
 ## Checklist
 
-- [ ] Monthly business costs totalled.
+- [ ] Monthly costs totalled.
 - [ ] Sustainable hours defined.
-- [ ] Break-even hourly figure calculated.
+- [ ] Break-even hourly figure worked out.
 - [ ] Prices set per activity, not just per hour.
 - [ ] Floor written down.
-- [ ] Menu checked against willingness.
-- [ ] One-at-a-time raise planned.
+- [ ] Tip Menu checked against what you will perform.
+- [ ] One change at a time planned.
 - [ ] Records kept for a quarter.
 
 ## Sources
 
-- Stripchat Help Centre — [How can I set my prices](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 3 December 2026).
+- Stripchat Help Centre — [How can I set my prices](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).

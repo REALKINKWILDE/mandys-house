@@ -118,7 +118,7 @@ If viewers report buffering, lower the bitrate or the resolution. A plain stream
 
 ## Troubleshooting decision tree
 
-Start with the symptom, work through the checks in order, and stop when the stream works. Each branch comes from Stripchat's technical articles.
+Start with the symptom, work through the checks in order, and stop when the stream works. Each branch comes from Stripchat's technical articles. The [streaming troubleshooting pack]({{ '/resources/stream-troubleshooting/' | relative_url }}) puts the same checks on one page and flags where the official articles disagree on numbers.
 
 ### No picture, or the camera is blocked
 

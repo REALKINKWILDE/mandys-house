@@ -10,107 +10,87 @@ status: "published"
 
 # Clips vs stills: what converts
 
-The argument about clips versus photos is usually conducted as if one is better. They do
-different jobs, in different places, and the practical answer is almost always both — but not
-at the same volume.
+People often argue that clips beat photos, or that photos beat clips. In practice the two do different jobs in different places, and most accounts need both, though not at the same volume.
 
 ## What each one does
 
-**Stills** answer "do I like how this looks?" They are read in a fraction of a second, they
-survive small sizes, and they cost almost nothing to produce. They are the currency of
-profiles and thumbnails.
+A still answers one question: do I like how this looks? A viewer reads a still in a fraction of a second, and a still still works at a small size. Because a still costs very little to make, stills fill profiles and thumbnails.
 
-**Clips** answer "do I like how this person is?" Motion, voice, timing and humour cannot be
-conveyed in a still. Clips are the currency of discovery feeds.
+A clip answers a different question: do I like how this person is? Motion, voice and timing do not fit inside a still, so clips do the work of discovery.
 
-That split explains most of the confusion: a clip that gets thousands of views and no
-profile clicks was doing discovery work with nowhere to send people. A still that gets
-ignored on a video feed was in the wrong room.
+That split explains most of the confusion. A clip with thousands of views and no profile clicks did discovery work and gave people nowhere to go next. A still that gets ignored on a video feed was simply in the wrong place.
 
 ## What the platform expects
 
-If the asset is going on Stripchat:
+Stripchat publishes limits for each type of upload in its Help Centre article on technical requirements. Check that article before you export, because the limits shape your production more than any creative advice.
 
-- **Video:** MP4, MOV or MPEG, H.264, up to 5 GB.
-- **Teaser length:** Stripchat's technical requirements describe a video teaser as **15 to 60
-  seconds**.
-- **Photos:** JPG or PNG, under 10 MB; album images from 100×100 up to 3840×3840.
-- **Avatar:** 200×200 to 800×800, square-cropped into a circle.
-- **Cover:** 400×400 to 2000×2000.
+- **Video:** MP4, MOV or MPEG format, H.264 codec, and up to 5 GB in size.
+- **Video teaser:** 15 to 60 seconds, in MP4, MOV, MPEG, MPG or MKV format.
+- **Album photos:** JPG or PNG, under 10 MB, from 100 by 100 up to 3840 by 3840 pixels.
+- **Avatar:** 200 by 200 to 800 by 800 pixels, and the site crops it into a circle.
+- **Cover image:** 400 by 400 to 2000 by 2000 pixels, JPG or PNG, under 10 MB.
+- **Profile background:** a photo or a video, and Stripchat advises a horizontal image rather than a portrait one.
 
-Those numbers shape production more than any creative advice. A three-minute clip is not a
-teaser; a 5000-pixel still will not upload.
+Example: a three-minute clip is not a teaser, because it is three times the stated maximum. A 5000-pixel photo will not upload either, so resize your images before you plan the post.
 
 ## The cost difference
 
-Rough effort per usable asset:
+Example: a rough estimate of the effort that one usable asset takes.
 
 | Asset | Setup | Capture | Edit | Total |
 |---|---|---|---|---|
-| Still | Shared | 1 min | 2 min | ~3 min |
-| Vertical clip | Shared | 2 min | 8 min | ~10 min |
-| Talking head | Shared | 5 min | 15 min | ~20 min |
+| Still | Shared | 1 minute | 2 minutes | about 3 minutes |
+| Vertical clip | Shared | 2 minutes | 8 minutes | about 10 minutes |
+| Talking head | Shared | 5 minutes | 15 minutes | about 20 minutes |
 
-From one 45-minute session you might get fifteen stills or six clips. That asymmetry is why
-stills should carry the volume and clips should carry the reach.
+From one 45-minute session you might get 15 stills or 6 clips. That difference is the reason to let stills carry the volume and clips carry the reach.
 
 ## A ratio that works
 
-For a new account:
+For a new account, we recommend this split:
 
-- **Stills: the backbone.** Profile, cover, gallery, Feed posts.
-- **Clips: the spearhead.** Discovery platforms, teasers, the pinned post.
-- **One talking head per month.** It is the most reusable asset you own and the least
-  produced.
+- **Stills as the base.** Your profile, cover, gallery and Feed posts all need them.
+- **Clips as the opening move.** Use clips on discovery surfaces and as teasers.
+- **One talking-head clip a month.** It is the asset you can reuse most, and most people never make one.
 
-If you had to choose one to start with, choose stills — your profile cannot function without
-them. If you had to choose one to grow with, choose clips.
+If you can only start with one type, start with stills, because your profile does not work without them. If you can only grow with one type, grow with clips.
 
 ## What makes a clip work
 
-- **The first second.** Motion or a face, immediately. No logos, no fade-ins.
-- **Text on screen.** Most people watch muted.
-- **One idea.** A clip that does three things does none of them.
-- **A loop.** If the last frame matches the first, replays feel natural.
-- **Vertical.** Assume a phone.
+- **The first second.** Show motion or a face straight away, and skip logos and fade-ins.
+- **Text on screen.** Many viewers watch with the sound off, so text carries the message.
+- **One idea.** A clip that tries to do three things usually does none of them well.
+- **A loop.** If the last frame matches the first, replays feel natural and intentional.
+- **Vertical framing.** Assume the viewer holds a phone and shoot for that shape.
 
 ## What makes a still work
 
-- **Contrast.** At thumbnail size, contrast is the whole image.
-- **One subject.** Not a room with a person in it.
-- **A face, or a clear shape.** Recognition beats composition.
-- **Space for crops.** Assume three different aspect ratios will be taken from it.
+- **Contrast.** At thumbnail size, contrast carries the whole image and the eye finds it first.
+- **One subject.** A room with a person somewhere in it is not a subject.
+- **A face or a clear shape.** Recognition matters more than composition on a small screen.
 
 ## The mistake to avoid
 
-Making clips because they are fashionable, then having no stills for the profile. Or making
-stills because they are easy, then wondering why nobody new arrives.
+Some models make clips because clips are fashionable, and then have no stills left for the profile. Others make stills because stills are easy, and then wonder why nobody new arrives. Clips bring people in, and stills hold them when they arrive, so an account needs both jobs covered.
 
-The engine needs both: clips bring people in, stills convert them once they arrive.
+## Measuring which one works
 
-## Measuring which works
+Do not compare views, because a view says little about what happens next. Compare the profile clicks that each asset produces instead.
 
-Do not compare views. Compare **profile clicks per asset**:
-
-- A still with 300 views and 20 profile clicks is outperforming a clip with 30,000 views and
-  25.
-- If clips get reach but no clicks, your profile is the problem, not the clip.
-- If stills get clicks but no reach, your distribution is the problem, not the still.
-
-Both numbers, one decision.
+Example: a still with 300 views and 20 profile clicks is doing better than a clip with 30,000 views and 25 clicks. If clips bring reach but no clicks, check your profile before you blame the clip. If stills bring clicks but no reach, check where you post them.
 
 ## Checklist
 
-- [ ] Stills produced in volume from each session.
-- [ ] At least one clip per session.
-- [ ] One talking head per month.
-- [ ] Clips exported to the platform's format and length.
-- [ ] Stills exported within size and resolution limits.
-- [ ] Profile clicks tracked per asset, not views.
-- [ ] Ratio reviewed monthly.
+- [ ] Produce stills in volume from each session, not just one or two.
+- [ ] Make at least 1 clip from each session, cut for the vertical shape.
+- [ ] Make 1 talking-head clip a month and keep it for reuse.
+- [ ] Export each clip within the stated format, length and size limits.
+- [ ] Resize each still to the stated pixel limits before uploading.
+- [ ] Count profile clicks for each asset instead of counting views.
+- [ ] Review the still-to-clip ratio once a month and adjust it.
 
 ## Sources
 
-- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 3 December 2026).
-- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 3 December 2026).
-- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 3 December 2026).
+- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 17 December 2026).
+- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).

@@ -6,132 +6,118 @@ category: "Content"
 category_slug: content
 day: 120
 description: "Hiring an editor is not a status symbol. It is a trade: money for hours. It makes sense in a narrow set of situations and is a waste of money in most."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-Hiring an editor is not a status symbol. It is a trade: money for hours. It makes sense in a
-narrow set of situations and is a waste of money in most.
+Hiring an editor is not a status symbol. It is a trade of money for hours, and it makes sense in a narrow set of situations. In most situations it wastes money.
 
 ## The test
 
-Ask one question: **does editing take more hours than it earns?**
+Ask one question: does editing take more hours than it earns?
 
-If editing consumes six hours a month and the edited output produces a handful of profile
-clicks, you are paying yourself badly to do it. If it consumes six hours and produces a steady
-stream of content that converts, it is working and you should keep it.
+If editing takes 6 hours a month and the edited output produces a handful of profile clicks, you are paying yourself badly. If the same 6 hours produce steady content that brings people to your profile, editing works and you should keep it.
 
 Hire when:
 
-- **Editing is the bottleneck**, not shooting.
-- **You have clips sitting unedited** for more than a month.
-- **You consistently skip posting** because of the edit queue.
-- **You can afford it without it affecting your income goals.**
+- **Editing is the bottleneck** rather than shooting.
+- **Clips sit unedited** for more than a month at a time.
+- **You keep skipping posts** because the edit queue is too long.
+- **You can pay without touching** the income you need for living costs.
 
 Do not hire when:
 
-- **You do not have enough material to justify it.**
-- **You have not yet nailed your own style** — an editor cannot guess it.
-- **The problem is actually shooting or ideas**, not editing.
+- **You do not have enough material** to justify the cost of an editor.
+- **You have not settled your own style,** because an editor cannot guess a style you have not chosen.
+- **The real problem is shooting or ideas,** since an editor cannot fix material that does not exist.
 
 ## What to delegate, and what not to
 
-**Good to delegate:**
+Some jobs pass to an editor easily.
 
-- Trimming and cutting.
-- Captioning to your style guide.
-- Exporting at platform-specific settings.
-- Cutting one shoot into multiple assets.
+- Trimming and cutting clips to length.
+- Adding captions that follow your style guide.
+- Exporting files at the settings each site needs.
+- Cutting one shoot into several separate assets.
 
-**Not good to delegate:**
+Some jobs should stay with you.
 
-- Choosing what to publish.
-- Anything involving account access.
-- Anything involving an unregistered person appearing in content.
-- Replies, messages, or anything that should sound like you.
+- Choosing what gets published.
+- Anything that needs account access.
+- Anything showing a person who is not registered on the account.
+- Replies and messages, because they have to sound like you.
 
 ## The security rules
 
-These are non-negotiable, and most people get them wrong.
+These rules are not negotiable, and people get them wrong most often.
 
-**1. Never give an editor your Stripchat login.** The platform's guidelines are clear that
-each registered user accesses only their own account. The Account Holder cannot be changed, and
-payouts go only to them.
+**1. Never give an editor your Stripchat login.** The Community Guidelines state that every registered user may access only their own account and that nobody should share their credentials. The Account Holder cannot be changed, and payouts go only to the Account Holder.
 
-**2. Share files, not accounts.** Send a link to a folder, not credentials.
+**2. Share files rather than accounts,** by sending a link to a folder instead of sending a password.
 
-**3. Strip metadata before sending.** Location and device data should not leave your device.
+**3. Strip metadata before sending,** because location and device data should stay on your device.
 
-**4. Send only what is needed.** If a clip is thirteen seconds, do not send the two-hour
-recording.
+**4. Send only what the job needs,** so if the finished clip is 13 seconds long, do not send the 2-hour recording.
 
-**5. Agree deletion.** When the job is done, the raw files are deleted, and it is in writing.
+**5. Agree deletion in writing,** so that the raw files go when the job ends and the agreement says so.
 
-**6. Check who else is in the footage.** If another person appears, they must be registered and
-verified on the account — and you should think carefully before sending their footage to a
-third party at all.
+**6. Check who else appears in the footage,** since anyone on camera must be registered and verified on the account. Think carefully before you send footage of another person to anybody.
 
 ## The brief
 
-An editor without a brief will invent a style you then have to undo. One page:
+An editor without a brief will invent a style that you then have to undo. Keep the brief to one page.
 
-- **Three examples you like**, with what you like about each.
-- **Captions:** burned in, font, size, position.
-- **Aspect ratios** per destination.
-- **Export settings:** MP4, H.264, and the platform's size limits.
-- **Do not:** add music you do not have rights to, change the colour grade beyond mild
-  correction, or use effects.
-- **Turnaround:** a named day.
+- **Three examples you like,** with a note on what you like in each one.
+- **Caption style:** burned in, with the font, size and position you want.
+- **Aspect ratios** for each destination you use.
+- **Export settings:** MP4 with H.264, within the platform's size limits.
+- **Do not:** add music you have no rights to, change the colour grade beyond mild correction, or add effects.
+- **Turnaround:** a named day for delivery.
 
 ## What it costs
 
-Rates vary wildly by market and by whether the person is a professional or a peer. Two
-sensible models:
+Rates vary widely by market and by whether the editor is a professional or a peer. Two payment models make sense.
 
-**Per asset.** A fixed price per finished clip. Simplest, and it caps your exposure.
+**Per asset** means you agree a fixed price for each finished clip, which is simple and caps what you can lose.
 
-**Hourly.** Better for a big batch with unpredictable complexity. Requires trust.
+**Hourly** suits a large batch with unpredictable complexity, and it needs trust between both people.
 
-Avoid revenue share for editing. It turns a straightforward trade into a permanent
-relationship with an accountant attached.
+Avoid revenue share for editing. It turns a simple trade into a long relationship with an accountant attached.
 
 ## The trial
 
-Before committing to a month:
+Before you commit to a month of work, run a paid trial.
 
-1. **Send three clips.**
-2. **Pay for them**, properly, even if it does not work out.
-3. **Compare against your own versions.**
-4. **Decide.**
+1. **Send 3 clips** that represent the work you usually post.
+2. **Pay for them properly,** even if the result does not work out.
+3. **Compare the results** with your own versions of the same clips.
+4. **Decide** whether to continue, and say so plainly.
 
-If the trial clips need re-doing, the brief was unclear, not the editor. Fix the brief and try
-once more.
+If the trial clips need redoing, the brief was unclear rather than the editor being wrong. Fix the brief and try once more.
 
 ## When to stop
 
-- **Quality drifts** and you are redoing the work.
-- **Turnaround slips** and you are posting late.
-- **You are spending more time briefing than editing would have taken.**
-- **The files make you uneasy.** Trust that feeling.
+- **Quality drifts** and you find yourself redoing the editor's work.
+- **Turnaround slips** and you start posting late because of it.
+- **Briefing takes longer** than editing the clips yourself would have taken.
+- **The files make you uneasy,** because that feeling usually has a reason behind it.
 
 ## The honest alternative
 
-Editing is faster to learn than most people think. Trimming, captioning and exporting are four
-operations, and they take an afternoon to learn properly. For many models, one afternoon of
-learning beats any monthly fee — and it means the skill stays with you if the arrangement ends.
+Editing is faster to learn than most people expect. Trimming, captioning and exporting are 4 operations, and they take an afternoon to learn properly. For many models one afternoon of learning beats any monthly fee, and the skill stays with you if the arrangement ends.
 
 ## Checklist
 
-- [ ] Editing bottleneck confirmed.
-- [ ] Nothing delegated that requires account access.
-- [ ] Files shared by link only.
-- [ ] Metadata stripped before sending.
-- [ ] Deletion agreed in writing.
-- [ ] One-page brief written with examples.
-- [ ] Paid trial of three clips.
-- [ ] Review after one month.
+- [ ] The editing bottleneck is confirmed rather than assumed.
+- [ ] Nothing is delegated that needs account access.
+- [ ] Files are shared by link only.
+- [ ] Metadata is stripped before anything is sent.
+- [ ] Deletion is agreed in writing.
+- [ ] A one-page brief exists with examples attached.
+- [ ] A paid trial of 3 clips has been completed.
+- [ ] A review is scheduled after one month.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 3 December 2026).
-- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
+- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 17 December 2026).

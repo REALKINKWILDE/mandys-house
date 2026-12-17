@@ -25,6 +25,8 @@ Every person on camera must be 18 or older, verified on the account and consenti
 - **Pictures and videos of a person** cannot be uploaded without that person's consent and verification on the account. The same rule covers a gallery upload or an image you send in a message.
 - **Private and Exclusive Private shows** can be recorded when the model enables the option. Check the current help article before you rely on the setting.
 
+The [recordings and consent pack]({{ '/resources/recordings-and-consent/' | relative_url }}) collects the Record Show switch, the 40-minute daily limit and the consent rule for video calls in one place.
+
 Stripchat's Community Guidelines are the authority on permitted content, participant registration and recording. Read the current page at the source, because a summary, including this guide, cannot replace it.
 
 ## Separate your stage identity from your legal identity
@@ -51,11 +53,11 @@ Country blocking, an anonymous username and takedown tools reduce risk. None of 
 - **Clips and thumbnails travel**, because a short clip reposted elsewhere starts a new copy that you have to find separately.
 - **Old accounts remain**, because a deleted post or a dormant profile can still appear in a search index.
 
-Treat a block as a visibility setting. Plan for everything outside it: the room, your uploads, your handles and your payment details.
+Treat a block as a visibility setting. Plan for everything outside it: the room, your uploads, your handles and your payment details. The [privacy and safety topic hub]({{ '/topics/privacy-safety/' | relative_url }}) collects this guide with the online safety pathway and the journal posts on privacy.
 
 ## If someone records or leaks your content
 
-**Do not pay anyone who threatens to share your content.** Payment invites a second demand, and payment does not buy deletion. If you know where the content is, use the DMCA Protection field in Settings and Privacy, and write down the link and date. [What to do in the first 48 hours]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}) sets out the order, from what to capture to when to involve the police.
+**Do not pay anyone who threatens to share your content.** Payment invites a second demand, and payment does not buy deletion. If you know where the content is, use the DMCA Protection field in Settings and Privacy, and write down the link and date. [What to do in the first 48 hours]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}) sets out the order, from what to capture to when to involve the police. The [takedown and leak response pack]({{ '/resources/takedown-and-leaks/' | relative_url }}) has the first-hour checklist, the evidence log fields and a message for regulars.
 
 ## Money, tax and records
 
@@ -67,7 +69,7 @@ Camming income is income, and most countries expect you to declare it. Stripchat
 - **Local rules** on tax rates, registration and deadlines differ by country. Use official guidance or an accountant who knows creator income.
 - **Platform reports** arrive with each payout, and you can match the payout report against your own record.
 
-Read [how to get paid and keep records]({{ '/guides/starter/money-payouts-burnout/' | relative_url }}) before the first payout. Read [legal and tax compliance for a business]({{ '/guides/advanced/legal-tax-compliance/' | relative_url }}) when you need a structure, contracts or a routine.
+Read [how to get paid and keep records]({{ '/guides/starter/money-payouts-burnout/' | relative_url }}) before the first payout. Read [legal and tax compliance for a business]({{ '/guides/advanced/legal-tax-compliance/' | relative_url }}) when you need a structure, contracts or a routine. The [records, tax and payouts pack]({{ '/resources/tax-and-records/' | relative_url }}) has a ledger, a weekly close and the fields to keep.
 
 ## Boundaries in the room
 
@@ -108,6 +110,8 @@ Stripchat sends an email when it takes certain negative actions on an account. T
 - **Rejected documents** show the reason in the Documents menu. Correct the problem, re-upload the documents, and Stripchat reviews the account again within 24 hours.
 - **A new account does not replace a blocked one.** Stripchat rejects an active model account automatically when a new account is verified, and a permanent block can stop approval on any new account.
 - **Read the current article before you send an appeal**, because the list of eligible actions can change.
+
+The [warnings, blocks and appeals pack]({{ '/resources/account-appeals/' | relative_url }}) puts each action beside its appeal route and explains what the notification email means.
 
 ## Checklist
 

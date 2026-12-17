@@ -4,112 +4,92 @@ date: "2027-04-14"
 updated: "2027-04-14"
 category: "Retention"
 title: "Handling a regular who oversteps"
-description: "It is harder than handling a stranger, because there is a relationship to protect and money attached to it. Here is how to hold a boundary with a regular."
+description: "A boundary is harder to hold with a regular because there is a relationship and money involved. Here is how to hold it clearly and fairly."
 status: "published"
 ---
 
 # Handling a regular who oversteps
 
-It is harder than handling a stranger, because there is a relationship to protect and money
-attached to it. That is precisely why the boundary has to be clear: a regular who is allowed
-to overstep is not a regular, they are a problem with a loyalty discount.
+A regular who oversteps is harder to handle than a stranger. There is a relationship to protect, and money is involved. That is why the boundary must be clear.
 
-## What "oversteps" looks like
+## What an overstep looks like
 
-- **Personal information.** Asking where you live, what your real name is, where you work.
-- **Off-platform pressure.** Asking for your number, a private chat elsewhere, a meeting.
-- **Entitlement.** "I've spent a lot on you" as an argument.
-- **Possessiveness.** Resentment of other viewers, comments about your schedule.
-- **Escalating requests.** Each ask slightly beyond the last.
-- **Boundary testing framed as a joke.** Repeated "jokes" that are actually requests.
+- Personal questions. Asking where you live, your real name or where you work.
+- Pressure to move off the platform. Asking for your number, a private chat elsewhere or a meeting.
+- A claim on your time. "I have spent a lot on you" used as an argument.
+- Possessiveness. Resentment of other viewers, or comments about your schedule.
+- Requests that grow larger each time.
+- Boundary tests framed as jokes. Repeated jokes that are really requests.
 
-None of these is ambiguous, and none becomes acceptable because of the amount spent.
+None of this is unclear. None of it becomes acceptable because of the amount spent.
 
-## The first response
+## The first answer
 
-One sentence, plain, no apology and no lecture:
+Use one sentence. It should be plain, calm and final:
 
-> "That's not something I do — but I'm glad you're here."
+> "That is not something I do. I am glad you are here."
 
-Or, for a personal question:
+For a personal question:
 
-> "I don't talk about that, sorry. Ask me about literally anything else."
+> "I do not talk about that, sorry. Ask me about anything else."
 
-The tone matters more than the words: warm, unembarrassed, final. A boundary delivered
-apologetically invites negotiation.
+The tone matters more than the words. A warm, calm answer closes the subject. An apologetic answer invites a debate.
 
-## Why not to over-explain
+## Do not over-explain
 
-The instinct is to justify: why you do not share details, why the rule exists. It feels
-kinder and it is worse, because:
+You may want to justify the boundary: why you do not share details, or why the rule exists. It feels kinder. It usually makes things worse, because:
 
-- It invites a counter-argument.
-- It suggests the boundary is negotiable if the argument is good enough.
-- It turns your privacy into a debate you have to win.
+- It invites an argument.
+- It suggests the boundary can change if the argument is strong enough.
+- It turns your privacy into a debate you must win.
 
-One sentence. Then move the conversation on. If they return to it, repeat the same sentence
-word for word — repetition signals that there is no version of this where the answer changes.
+Say one sentence. Then change the subject. If the person returns to it, repeat the same sentence. Repetition shows that the answer will not change.
 
-## When it continues
+## If it continues
 
-Escalate in order:
+Move through these steps in order:
 
-1. **Restate once.** Same sentence.
-2. **Name it.** "You've asked three times. The answer isn't going to change."
-3. **Mute.** 24 hours is usually enough to reset a room.
-4. **Ban.** 24 hours, 30 days, or forever, with a reason from the list. Note that banning
-   deletes their previous tips and comments from the chat.
-5. **Report** if the behaviour is harassment or breaches the guidelines.
+1. Restate once. Use the same sentence.
+2. Name the pattern. "You have asked 3 times. The answer will not change."
+3. Mute the user. A 24-hour mute is usually enough to reset a room.
+4. Ban the user. You can ban for 24 hours, 30 days or forever. Choose a reason from the list. Stripchat deletes the user's previous tips and comments from the chat.
+5. Report the behaviour if it is harassment or breaks the guidelines.
 
-You can unban or unmute later from **Banned & Muted Users**. That is useful if the person
-genuinely recalibrates.
+You can unban or unmute later from Banned & Muted Users. That helps if the person changes their behaviour.
 
 ## The money argument
 
-"I've spent a lot on you" is the most common form of pressure, and the answer is the same as
-for everything else:
+"I have spent a lot on you" is a common form of pressure. The answer is the same as for any other request:
 
-- **Spending buys what the menu says it buys.** It does not buy your time, your information,
-  or your consent.
-- **Off-platform payment for platform activity is prohibited.** Stripchat's guidelines list
-  asking for, suggesting or accepting other payment methods as dishonest behaviour — and note
-  the violation is complete the moment the details are shared, whether or not money moves.
-- **A refund exists, for when you cannot perform.** If someone paid for something you cannot
-  perform, the Community Guidelines give you two routes: agree an alternative with the user,
-  or refund. If the user does not accept the alternative, refund tokens to the viewer within
-  20 minutes from the Earnings page. That button defuses most entitlement conversations. It
-  is not an exit from a menu item you simply no longer feel like doing.
-- **The menu is where a boundary is set.** A line you would be glad to perform on a bad night
-  cannot be used against you later.
+- Spending buys what the Tip Menu says it buys. It does not buy your time, your information or your consent.
+- Payment for platform activity must use tokens. Stripchat's guidelines list asking for, suggesting or accepting other payment methods as dishonest behaviour. The violation is complete when the details are shared, whether or not money moves.
+- A refund exists for a paid item you cannot perform. Stripchat's guidelines give you 2 routes: agree an alternative with the user, or refund. If the user does not accept the alternative, refund. You can refund tokens from the last 20 minutes on the Earnings page. Open the transaction, click the three dots, then choose "Refund Tokens to User". After 20 minutes, a refund is not possible.
+- The Tip Menu is where you set a boundary. Only list items you would be glad to perform on a bad night. Stripchat says you must perform an item once a user pays for it.
+
+A refund is not a way to avoid an item you agreed to perform. It is for the case where you cannot perform it.
 
 ## The quiet version
 
-Not every overstep is dramatic. Some regulars simply drift into treating you as a friend with
-obligations — expecting replies, resenting absences, commenting on your other viewers.
+Not every overstep is dramatic. Some regulars slowly start to act like a friend with duties. They expect quick replies, dislike your absences, or comment on your other viewers.
 
-Handle it early, before it hardens:
+Handle this early:
 
-> "I like having you here, and I want to keep it that way, so I'm going to be clear: I don't
-> do messages outside the platform, and I'm not always around."
+> "I like having you here, and I want to keep it that way. So I will be clear: I do not send messages outside the platform, and I am not always around."
 
-Naming the value of the relationship makes the boundary easier to hear.
+It helps to name the value of the relationship before the boundary.
 
-## Protecting yourself afterwards
+## Protect yourself afterwards
 
-- **Do not discuss them with other viewers.**
-- **Do not check their profile** repeatedly. That is a loop, not information.
-- **Tell someone** if it was frightening rather than annoying.
-- **Keep records** — screenshots with dates — if it may escalate.
+- Do not discuss the person with other viewers.
+- Do not check their profile again and again. That gives you no useful information.
+- Tell someone you trust if the behaviour was frightening, not just annoying.
+- Keep records with dates if the behaviour may escalate.
 
-## The retention question
+## What you may lose
 
-You will lose some regulars this way, and that is the correct outcome. A regular who requires
-you to abandon a boundary is not a retained customer; they are a slow cost. Losing them frees
-the room for people who can be there without conditions.
+You may lose a regular this way. That is the correct result. A person who needs you to drop a boundary is not a safe regular. Losing them makes room for people who can be there without conditions.
 
-That is not a comforting fiction. It is what actually happens: the room gets calmer, other
-regulars speak more, and the person you were afraid to lose is replaced by three who are
-easier.
+In practice, the room often gets calmer. Other regulars speak more. People who are easier to host for take the place of the person you feared losing.
 
 ## Checklist
 
@@ -117,16 +97,16 @@ easier.
 - [ ] No over-explaining.
 - [ ] Escalation order known: restate, name, mute, ban, report.
 - [ ] Refund and alternative route known.
-- [ ] Menu is a list of things I would perform on a bad night.
-- [ ] No off-platform payment, ever.
-- [ ] Records kept if it escalates.
-- [ ] Room told nothing about the individual.
-- [ ] Lost regular accepted as the correct outcome.
+- [ ] Tip Menu lists only items I would perform on a bad night.
+- [ ] No payment outside tokens, ever.
+- [ ] Records kept if the behaviour escalates.
+- [ ] The room told nothing about the person.
+- [ ] Losing the regular accepted as the right result.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), sections "Tip Menus, Goals, and Shows" and "Spam, Scams, and Advertising" (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
-- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 3 December 2026).
+- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 17 December 2026).
 - Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
-- Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 3 December 2026).
+- Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 17 December 2026).

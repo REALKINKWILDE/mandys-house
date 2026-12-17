@@ -10,13 +10,11 @@ status: "published"
 
 # Measuring content ROI
 
-Return on investment for content is usually either ignored or measured into meaninglessness.
-There is a middle version: cost in hours, return in a small number of clicks, compared across
-formats. It does not need a dashboard.
+Return on investment, usually shortened to ROI, is either ignored completely or measured into meaninglessness. There is a middle version that works: count the cost in hours and the return in a small number of clicks, then compare formats. You do not need a dashboard to do it.
 
 ## Cost is hours, not money
 
-You almost certainly spend nothing on content. You spend time.
+You almost certainly spend nothing on content apart from your time, so hours are the real cost.
 
 | Activity | Hours |
 |---|---|
@@ -24,25 +22,23 @@ You almost certainly spend nothing on content. You spend time.
 | Editing | 0.5 |
 | Caption writing | 0.25 |
 | Scheduling | 0.1 |
-| **Per week** | **~1.6** |
+| **Per week** | **about 1.6** |
 
-Multiply by four and you have roughly six and a half hours a month. That is the budget you
-are measuring against, and it is the number most people never calculate.
+Example: multiply 1.6 hours by 4 weeks and you have about 6.5 hours a month. That figure is the budget you measure against, and it is the number most people never calculate.
 
 ## Return has three layers
 
-**1. Clicks.** Profile clicks per asset. The closest thing to a direct measure.
+**1. Clicks.** Profile clicks for each asset come closest to a direct measure of interest.
 
-**2. Follows.** Clicks that turned into someone wanting to be told when you are live.
+**2. Follows.** These are clicks that turned into someone who wants to know when you are live.
 
-**3. Income.** The hardest to attribute, and the one people over-claim.
+**3. Income.** Income is the hardest layer to attribute, and the one people over-claim most often.
 
-Do not skip to layer three. Clicks are measurable within forty-eight hours; income is
-influenced by too many other things to attribute to a single post.
+Do not skip straight to layer three. Clicks are measurable within 48 hours, while income is influenced by too many other things to credit to a single post.
 
 ## A table that works
 
-One row per format, one month at a time:
+Use one row per format and one month at a time. Example: the numbers below are illustrative rather than typical.
 
 | Format | Hours | Posts | Profile clicks | Clicks per hour |
 |---|---|---|---|---|
@@ -51,74 +47,64 @@ One row per format, one month at a time:
 | Talking head | 1.0 | 1 | 22 | 22 |
 | Text posts | 0.25 | 4 | 18 | 72 |
 
-(The numbers are illustrative. Yours will be different, and that is the point.)
-
-Two things you can learn from this table:
-
-- **Which format earns its hours.** Sometimes the boring one wins.
-- **Which format you are doing for love.** That is allowed — just know that is what it is.
+Two lessons come out of a table like this one. You learn which format earns its hours, and sometimes the boring format wins. You also learn which format you make for love, which is allowed as long as you know that is the reason.
 
 ## Attribution, honestly
 
-You cannot prove that a specific post caused a specific tip. Anyone who claims otherwise is
-selling something.
+You cannot prove that one specific post caused one specific tip. Anyone who claims otherwise is usually selling something.
 
-What you can do:
+What you can do instead:
 
-- **Use a source parameter** on every link so you know which channel sent the click.
-- **Compare weeks**, not posts, when asking about income.
-- **Ask new regulars** how they found you. Anecdote is not data, but it is a signal.
-- **Accept the fuzziness.** Direction is enough; precision is a fantasy.
+- **Use a tracking parameter** on every link so you know which site sent the click.
+- **Compare weeks rather than posts** when you ask a question about income.
+- **Ask new regulars** how they found you, because one answer is a signal even when it is not data.
+- **Accept the fuzziness.** Direction helps you decide, while false precision only helps you argue.
 
-## The three questions
+## Three questions each month
 
-Monthly, with the table in front of you:
+Sit down once a month with the table in front of you and answer three questions.
 
-1. **Which format produced the most clicks per hour?**
-2. **Which format did I avoid, and why?**
-3. **Which single change would improve the worst row?**
+1. **Which format produced the most clicks per hour,** and does that match what you enjoy making?
+2. **Which format did you avoid,** and what was the reason for avoiding it?
+3. **Which single change would improve the weakest row** in the table?
 
-One change. Then next month's table tells you something.
+Choose one change, because one change is what next month's table can actually measure.
 
 ## What to stop measuring
 
-- **Impressions.** A platform decision, not your output.
-- **Likes.** Applause, not intent.
-- **Follower counts in isolation.** They grow for reasons unrelated to content quality.
-- **Any number you cannot act on.** If it never changes a decision, it is decoration.
+- **Impressions,** because they reflect a platform decision rather than your output.
+- **Likes,** because a like shows approval rather than intent to click.
+- **Follower counts in isolation,** because followers grow for reasons unrelated to content quality.
+- **Any number you cannot act on,** since a number that never changes a decision is decoration.
 
 ## The trap of optimising the metric
 
-If you chase clicks per hour, you will stop making the slow things — the talking head that
-takes an hour and produces twenty-two clicks — and you will slowly lose the depth that makes
-people stay.
+If you chase clicks per hour, you will slowly stop making the slow things. The talking-head clip that takes an hour and produces 22 clicks is the first casualty, and you then lose the depth that makes people stay.
 
-The purpose of the table is not to eliminate everything with a low number. It is to make sure
-you know what you are choosing.
+The purpose of the table is not to cut everything with a low number. It is to make sure you know what you are choosing and why.
 
 ## The annual version
 
-Once a year, do the same table across twelve months. You will see:
+Once a year, build the same table across twelve months. Patterns appear that a single month cannot show.
 
-- **Which format was a phase.**
-- **Which format quietly became your signature.**
-- **How much time you actually spent.**
+- **Which format was a phase** you have now left behind.
+- **Which format quietly became** your signature.
+- **How much time you really spent** on content over the year.
 
-That is more useful than any analytics dashboard, because it answers the only question that
-matters: was this worth the hours it cost?
+That table answers the only question that matters at the end: was this work worth the hours it cost?
 
 ## Checklist
 
-- [ ] Hours per activity estimated.
-- [ ] Monthly hours total calculated.
-- [ ] Table built: format, hours, posts, clicks.
-- [ ] Clicks per hour computed.
-- [ ] Source parameters on every link.
-- [ ] One change chosen for the worst row.
-- [ ] Nothing measured that cannot change a decision.
+- [ ] Hours per activity are estimated honestly.
+- [ ] The monthly hours total is calculated.
+- [ ] A table is built with format, hours, posts and clicks.
+- [ ] Clicks per hour is worked out for each row.
+- [ ] Tracking parameters are used on every link.
+- [ ] One change is chosen for the weakest row.
+- [ ] Nothing is measured that cannot change a decision.
 
 ## Sources
 
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

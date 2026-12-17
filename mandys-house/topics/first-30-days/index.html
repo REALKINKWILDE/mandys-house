@@ -43,7 +43,10 @@ journal_urls:
 {%- endfor -%}
 {%- assign start_guide = site.guides | where: 'url', page.guide_urls[0] | first -%}
 
-<link rel="stylesheet" href="{{ '/assets/css/topics.css' | relative_url }}">
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/topics.css' | relative_url }}?v={{ site.asset_version }}"
+>
 <main id="main" class="page topic-hub">
   <header class="opener opener--solo">
     <div class="wrap opener__inner">
@@ -302,10 +305,11 @@ journal_urls:
         <li><a href="{{ '/topics/getting-seen/' | relative_url }}">Getting seen</a></li>
         <li><a href="{{ '/topics/pricing-money/' | relative_url }}">Pricing and money</a></li>
         <li><a href="{{ '/topics/privacy-safety/' | relative_url }}">Privacy and safety</a></li>
+        <li><a href="{{ '/topics/identity/' | relative_url }}">Identity and access</a></li>
       </ul>
     </nav>
     <p class="topic-back">
-      <a href="{{ '/topics/' | relative_url }}">All four topics</a>
+      <a href="{{ '/topics/' | relative_url }}">All five topics</a>
     </p>
   </div>
 

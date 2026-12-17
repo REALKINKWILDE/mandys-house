@@ -5,112 +5,83 @@ updated: 2027-02-06
 category: "Tech & Production"
 category_slug: tech-and-production
 day: 158
-description: "Webcams are built for a still photo, not a three-hour video. Left alone they hunt, drift and re-expose mid-sentence. The settings worth fixing."
+description: "A webcam is built to take a good still photo. Left alone, it drifts and re-exposes while you talk. Four settings are worth locking."
 reading_time: 3
 layout: post
 ---
-Webcams are designed to make a good-looking still photo, not a consistent three-hour video. Left
-to their own devices they will hunt, drift and re-expose mid-sentence. Locking four settings fixes
-almost all of it.
+A webcam is designed to take a good still photo. It is not designed for a 3-hour video. Left alone, a webcam searches for focus and changes exposure in the middle of a sentence. Locking 4 settings fixes most of this.
 
-## What "auto" is doing to you
+## What automatic settings do
 
-- **Auto exposure** brightens when you move closer, darkens when you move back.
-- **Auto white balance** shifts colour whenever the frame changes.
-- **Auto focus** hunts, especially in low light, and especially on a moving subject.
-- **Auto contrast or HDR** adds latency and makes skin look plastic.
+- Auto exposure brightens when you move closer and darkens when you move away.
+- Auto white balance changes colour when the frame changes.
+- Auto focus searches, mainly in low light.
+- Auto contrast or HDR adds delay and can make skin look plastic.
 
-Every one of those is a small visual jolt. Over an evening, they are the difference between a
-stream that feels professional and one that feels wobbly.
+Each one causes a small jump in the picture. Over an evening, those jumps separate a stream that feels steady from one that feels unstable.
 
-## The four settings to lock
+## The 4 settings to lock
 
-**1. Exposure.** Set it once, in the light you will actually use, then disable auto. If your
-software does not expose a manual control, look for a "low light compensation" or "anti-flicker"
-setting and turn off anything that says "auto".
+Exposure. Set it once in the light you will use, then switch automatic exposure off. If your camera software has no manual control, look for a low light or anti-flicker setting and switch off anything marked auto.
 
-**2. White balance.** 5600K is a safe default for daylight-balanced lighting; 3200K for warm
-bulbs. Then leave it alone.
+White balance. Daylight-balanced light is a safe starting point, and warm bulbs need a warmer setting. Then leave it alone.
 
-**3. Focus.** Fixed focus is better than hunting focus. If your camera only offers auto, keep the
-subject distance constant and give it enough light.
+Focus. A fixed focus is steadier than an auto focus that keeps searching. If your camera offers only auto, keep the same distance from the camera and give it enough light.
 
-**4. Frame rate.** Pick 30fps and stay there. Stripchat's OBS guidance lists 24–30 fps; changing
-it mid-stream causes more problems than it solves.
+Frame rate. Choose 30 frames per second and stay there. Stripchat's OBS guide lists 24 to 30, and changing the frame rate during a stream causes more problems than it solves.
 
-## Resolution, in the platform's terms
+## Resolution on the platform
 
-Stripchat offers in-browser resolution options — the Help Centre lists **864×480, 640×480 and
-320×240**, all at 30fps — and notes that OBS enables higher quality, up to 1080p.
+Stripchat's in-browser options are 864×480, 640×480 and 320×240, all at 30 frames per second. The Help Centre says OBS allows higher quality, up to 1080p.
 
-Two practical consequences:
+If you stream from a browser without OBS, choose the highest option your connection can hold. If you use OBS, set the camera capture resolution to match your canvas, so the picture is not scaled twice.
 
-- **If you stream from a browser without OBS**, pick the highest option your connection holds.
-  Do not fight it.
-- **If you use OBS**, set the camera's capture resolution to match your base canvas, so you are
-  not scaling twice.
+## Where the settings are
 
-## Where the settings live
+It depends on the camera, which is the annoying part. In OBS, right-click the video capture source, open Properties, and click Configure Video. Many webcams show exposure, gain, white balance and focus there. Some cameras expose manual controls only in their own software, and your operating system may offer a limited set.
 
-It depends on the camera, and that is the annoying part:
+If your camera has no manual control, control the light instead. A steady light source makes automatic exposure behave better.
 
-- **OBS**: right-click the Video Capture Device → **Properties** → **Configure Video**. Many
-  webcams expose exposure, gain, white balance and focus here.
-- **Vendor utility**: some cameras only expose manual controls through the manufacturer's app.
-- **Operating system**: both Windows and macOS have camera settings panels, with limited control.
-- **No manual control at all**: then control the *lighting* instead. A consistent light source
-  makes auto-exposure behave.
+## The lighting trick
 
-## The lighting-first trick
+Remove the reasons for the picture to change. Keep the light constant, and avoid window light that moves with the sun. Keep your distance constant, in the same chair at the same position. Keep the background plain, because a busy background gives the meter more to think about.
 
-If you cannot lock exposure, remove the reasons for it to change:
+Stable input gives stable output. It is a workaround, and it works.
 
-- **Keep the light constant.** No window light that moves with the sun.
-- **Keep your distance constant.** Same chair, same position.
-- **Keep the background plain.** A busy background gives the meter more to think about.
+## A 5-minute lock-in
 
-Stable input, stable output. It is a workaround, and it works.
-
-## The five-minute lock-in
-
-1. **Set the light.**
-2. **Sit where you will sit.**
-3. **Open the camera properties.**
-4. **Set exposure, white balance, focus, frame rate.**
-5. **Turn off every "auto" you can find.**
-6. **Record one minute, walk to the edge of frame and back.**
-7. **Watch it.** If brightness jumped, an auto setting is still on.
+1. Set the light.
+2. Sit where you will sit.
+3. Open the camera properties.
+4. Set exposure, white balance, focus and frame rate.
+5. Switch off every automatic setting you can find.
+6. Record 1 minute, and walk to the edge of the frame and back.
+7. Watch the recording. If the brightness jumped, an automatic setting is still on.
 
 ## What not to do
 
-- **Do not use digital zoom.** Crop in software instead; digital zoom is upscaling with extra
-  steps.
-- **Do not use a beauty mode.** It resamples your face and makes skin texture disappear.
-- **Do not chase 4K from a webcam.** You are sending a compressed stream, not a still.
-- **Do not change settings mid-stream** to fix one moment. Write it down and change it after.
+- Do not use digital zoom, which enlarges the picture and softens it. Crop in software instead.
+- Do not use a beauty mode, which smooths your skin until the texture disappears.
+- Do not chase 4K from a webcam. You are sending a compressed stream, not a still photo.
+- Do not change settings during a stream to fix one moment. Write the change down and make it afterwards.
 
 ## When to redo the settings
 
-- **New lighting.**
-- **New room.**
-- **New camera.**
-- **Season change**, if you rely on window light.
-
-Otherwise, leave them. Settings you never touch are settings that never surprise you.
+Redo them after a new light, a new room or a new camera. Do it also when the season changes and you rely on window light. Otherwise leave them alone, because settings you never touch never surprise you.
 
 ## Checklist
 
 - [ ] Exposure locked.
 - [ ] White balance locked.
 - [ ] Focus fixed, or distance kept constant.
-- [ ] 30fps chosen and left.
-- [ ] Capture resolution matches base canvas.
-- [ ] Every "auto" disabled.
+- [ ] 30 frames per second chosen and kept.
+- [ ] Capture resolution matches the canvas.
+- [ ] Every automatic setting switched off.
 - [ ] One-minute walk test recorded.
-- [ ] Settings written down for the next setup change.
+- [ ] Settings written down for the next change.
 
 ## Sources
 
-- Stripchat Help Centre — [Broadcast Resolution options](https://support.stripchat.com/hc/en-us/articles/4410740211729-Broadcast-Resolution-options) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat hacks: camera & room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (checked 3 December 2026).
+- Stripchat Help Centre — [Broadcast Resolution options](https://support.stripchat.com/hc/en-us/articles/4410740211729-Broadcast-Resolution-options) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat hacks: camera & room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (checked 17 December 2026).

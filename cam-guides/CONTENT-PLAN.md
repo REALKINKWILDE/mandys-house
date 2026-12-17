@@ -37,9 +37,14 @@ whole arc and how the levels depend on each other.
 8. Fan Club & Recurring Revenue
 9. Collaborations & Cross-Promotion
 10. Financial Management & Reinvestment
-14. Male Models on Stripchat: Category, Pricing and Positioning
+11. Interactive Toys and Extensions on Stripchat
+12. Seasonal and Special Categories on Stripchat
+13. Non-Nude Shows and Flirting Mode on Stripchat
+14. Male Models on Stripchat: Category and Pricing
 15. Couples as a Business on Stripchat
-16. Disabled and Chronically Ill Models: Setup, Pacing and Boundaries
+16. Disabled and Chronically Ill Models on Stripchat
+17. Goal Progression: Build Goals That Fill
+18. Goal Rewards and Scripts on Stripchat
 
 → `intermediate/README.md`, `intermediate/CONTENT-PLAN.md`
 
@@ -70,6 +75,11 @@ whole arc and how the levels depend on each other.
 8. Promoting Your My.Club: Stripchat Links, Trial Links, Referrals and Socials
 9. Rules, Consent, Privacy and Keeping Your My.Club Account Safe
 10. Studio and Agency Path: Managing My.Club Accounts
+11. Your First 30 Days on My.Club
+12. My.Club Fan Retention and Messaging
+13. My.Club Pricing: Membership, Bundles and Tests
+14. My.Club Video Calls: Pricing and Scripts
+15. My.Club vs Stripchat: What Is Different
 
 → `myclub/README.md`, `myclub/CONTENT-PLAN.md`
 

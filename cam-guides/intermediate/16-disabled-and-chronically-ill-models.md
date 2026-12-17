@@ -1,5 +1,5 @@
 ---
-title: "Disabled and Chronically Ill Models: Setup, Pacing and Boundaries"
+title: "Disabled and Chronically Ill Models on Stripchat"
 description: "Stream on Stripchat with a disability or chronic illness: official features that cut effort, a pace you can repeat, chat limits, minimum duration and disclosure."
 related:
   - longevity-sustainability
@@ -8,7 +8,7 @@ related:
   - chat-moderation
 date: 2026-12-17
 ---
-# I16. Disabled and Chronically Ill Models: Setup, Pacing and Boundaries
+# I16. Disabled and Chronically Ill Models on Stripchat
 
 *Level 2 · A room built around your body, not the other way round.*
 

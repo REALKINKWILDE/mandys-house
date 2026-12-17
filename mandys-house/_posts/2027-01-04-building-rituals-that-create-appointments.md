@@ -5,100 +5,82 @@ updated: 2027-01-04
 category: "Retention"
 category_slug: retention
 day: 125
-description: "A schedule tells people when you are on. A ritual gives them a reason to care about a particular night. Here is how to build appointments viewers keep."
-reading_time: 3
+description: "A schedule tells people when you are live. A ritual gives them a reason to care about one night. Here is how to build a weekly appointment."
+reading_time: 4
 layout: post
 ---
-A schedule tells people when you are on. A ritual gives them a reason to care about a
-particular night. Most accounts have the first and none of the second, which is why Tuesday
-and Thursday blur into one long "sometime".
+A schedule tells people when you are live. A ritual gives them a reason to care about a particular night. Many accounts have the first and none of the second. That is why Tuesday and Thursday feel the same.
 
 ## What a ritual is
 
-A repeated, named, predictable thing that happens at a stated time. Not a theme week. Not a
-special event. A small, recurring appointment.
+A ritual has 3 parts:
 
-Three components:
+- A name. Example: "Biscuit Rankings", "Sunday Reset" or "Bad Film Hour".
+- A slot. The same day and time, most weeks.
+- A shape. You know what happens, in what order, and how it ends.
 
-- **A name.** "Biscuit Rankings", "Sunday Reset", "Bad Movie Hour".
-- **A slot.** Same day, same time, most weeks.
-- **A shape.** What happens, in what order, ending the same way.
+The content does not need to be complex. The repetition does the work. A small thing that happens every week is stronger than a big thing that happens once.
 
-That is it. The content does not have to be elaborate. The repetition is the product.
+## Why a ritual helps
 
-## Why it works
+- It removes a decision. "Should I watch tonight?" becomes "It is Thursday, so yes."
+- It creates anticipation. People can think about a known thing in advance.
+- It gives you a structure to follow. On a low-energy night, you know what happens first.
+- It gives newcomers something to join. Regulars mention the running joke, and a newcomer can learn it.
 
-**It reduces the decision.** "Should I watch tonight?" becomes "it's Thursday, so yes".
+## Where to announce it
 
-**It creates anticipation.** People think about a known thing in advance. A stream with no
-ritual is only discovered by accident.
+Stripchat gives you several places to publish a ritual. Use them together:
 
-**It gives you a structure to fill.** On a low-energy night, the ritual does the work — you
-know what happens at 8:05 because it happens every week.
+- A custom panel on your profile. Custom panels can hold schedules and announcements. This is the permanent home.
+- Your Topic. Stripchat's Topic field describes your room and can carry announcements. Set it before you go live.
+- The Feed. Your posts reach users who have you in their Favorites.
+- The Broadcast Schedule widget. You can enable it in My Profile, select your days and time slots, then choose "Save and Publish". Your schedule appears on your profile.
+- Follower notifications. Stripchat says followers can enable "Notify when online" for email and push messages.
 
-**It creates belonging.** Regulars reference the running joke. Newcomers notice there is
-something to belong to.
+The same ritual can appear in 4 places for free. Each place reaches a slightly different person.
 
-## Where to publish it
+## Five ritual ideas
 
-Stripchat gives you several surfaces, and they work together:
+1. A ranking. Rank something small and treat it as serious. Example: a ranking of snacks.
+2. A question session. Collect questions during the week and answer them in the same slot.
+3. A quiet hour. Do a simple task while people keep you company.
+4. A request show. Take a fixed number of requests, in the order they arrive.
+5. A weekly review. Share last week's best moment and this week's plan.
 
-- **A custom panel** on your profile, which is designed for schedules and announcements. This
-  is the permanent home.
-- **Your Topic** each stream, which is set when you go live and should name the ritual.
-- **The Feed**, where your posts reach users who have you in their Favorites.
-- **Followers' notifications.** Stripchat states your profile appears on a follower's index
-  page when you go online, and followers can enable "Notify when online" for push and email.
-
-So the ritual is announced in three places for free, every week, to the people most likely to
-come.
-
-## Five rituals that work in almost any niche
-
-1. **The ranking.** Rank something trivial and take it far too seriously.
-2. **The Q&A.** Questions in, answers out, same slot.
-3. **The co-working hour.** Quiet company while you do a task.
-4. **The request show.** A fixed number of requests, in order received.
-5. **The review.** Last week's highlights, this week's plans.
-
-All five are cheap, repeatable, and resistant to low energy.
+All 5 are cheap and repeatable. Choose one you can run when you are tired.
 
 ## Protect the ritual
 
-The ritual only works if it happens. Which means:
+A ritual works only if it happens. That means:
 
-- **Do not move it casually.** A moved ritual is a cancelled appointment for anyone who
-  planned around it.
-- **Announce changes a week ahead**, on the profile panel.
-- **Run a short version when you are tired.** Fifteen minutes of the ritual beats cancelling
-  it entirely.
-- **Do not run two rituals on one night.** They compete.
+- Do not move it without a good reason. Anyone who planned around it loses their appointment.
+- Announce a change 1 week ahead in your profile panel.
+- Run a shorter version when you are tired. Fifteen minutes still counts.
+- Do not run 2 rituals on the same night. They compete for attention.
 
-## What kills a ritual
+## What stops a ritual working
 
-- **Renaming it every month.** Then it is not a ritual, it is a phase.
-- **Making it enormous.** A three-hour production cannot be sustained; a forty-minute format
-  can.
-- **Making it dependent on guests.** Guests cancel.
-- **Promising escalation.** The ritual should be the same size every week, not bigger.
+- Renaming it every month. Then it is a phase, not a ritual.
+- Making it too big. A 3-hour production is hard to repeat. A 40-minute format is easier.
+- Depending on guests. Guests cancel.
+- Promising that it will grow each week. Keep it the same size.
 
-## The measurement
+## How to check it is working
 
-You do not need analytics for this. Ask:
+You do not need analytics for this. Ask 3 questions:
 
-- **Do people mention it in chat before it starts?**
-- **Do the same names appear?**
-- **Do they say "same time next week" when it ends?**
+- Do people mention the ritual in chat before it starts?
+- Do the same names appear each week?
+- Do people say "same time next week" when it ends?
 
-Two yeses means the ritual is working. None means it is just a slot with a name.
+Two yes answers mean the ritual is working. No yes answers mean you have a time slot with a name.
 
-## The first one
+## Start with one
 
-Pick the easiest format you can do while tired. Give it a name that is slightly silly. Put it
-in a profile panel. Say it in your Topic. Do it four weeks in a row before you judge it.
+Pick the easiest format you can run while tired. Give it a name that is a little silly. Put it in a profile panel. Say it in your Topic. Run it for 4 weeks before you judge it.
 
-Four weeks is the minimum, because the first one is a novelty, the second is a coincidence,
-and the third is when people start planning around it.
+Four weeks is the minimum. The first week is new. The second week is a coincidence. By the third week, people start to plan around it.
 
 ## Checklist
 
@@ -106,13 +88,15 @@ and the third is when people start planning around it.
 - [ ] Name, slot and shape defined.
 - [ ] Profile panel created for it.
 - [ ] Topic mentions it each stream.
+- [ ] Schedule widget enabled.
 - [ ] Feed post announcing it.
 - [ ] Four-week commitment made.
 - [ ] Short version prepared for low-energy nights.
 
 ## Sources
 
-- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 3 December 2026).
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
-- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 3 December 2026).
+- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [What does the "Notify when online" button do?](https://support.stripchat.com/hc/en-us/articles/4410727963025-What-does-the-Notify-when-online-button-do) (checked 17 December 2026).

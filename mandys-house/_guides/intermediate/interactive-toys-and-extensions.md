@@ -1,5 +1,5 @@
 ---
-title: "Interactive Toys, Extensions and Games on Stripchat"
+title: "Interactive Toys and Extensions on Stripchat"
 level: intermediate
 order: 11
 subtitle: "Add tools that give a quiet room something to do, and check each one against the rules."

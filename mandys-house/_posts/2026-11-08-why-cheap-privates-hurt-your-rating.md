@@ -5,128 +5,97 @@ updated: 2026-11-08
 category: "Monetisation"
 category_slug: monetisation
 day: 68
-description: "Cheap private shows feel like a sensible growth strategy: lower the barrier, get more sessions, build reviews."
+description: "A low Private show rate can attract short sessions and rushed delivery. See how the rating works and why your own floor protects it."
 reading_time: 4
 layout: post
 ---
-Cheap private shows feel like a sensible growth strategy: lower the barrier, get more
-sessions, build reviews. In practice they tend to damage the one asset that compounds —
-your rating — and ratings are not easily repaired.
+Cheap Private shows look like a sensible growth plan: lower the barrier, get more sessions, collect reviews. In practice a low rate can damage the one asset that compounds, which is your rating.
 
-## How the rating actually works
+## How the rating works
 
-Stripchat's article on Private show rating is brief and precise:
+Stripchat's [Private show rating](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) article is short and precise:
 
-- Your Private rating becomes **visible once at least 10 people** have rated your shows.
-- To have a rating counted, a viewer must spend **at least 2 minutes** in a Private show
-  with you.
-- A rating **between 4 and 5** can place you in the **Best for Privates** category.
-- That category is calculated from votes **over the past six months**.
+- The rating becomes visible when at least 10 people have rated your Private shows.
+- A viewer must spend at least 2 minutes in a Private show for their rating to count.
+- A rating between 4 and 5 can place you in the Best for Privates category.
+- That category uses votes from the past 6 months.
 
-Stripchat also lists Private show rating among the factors contributing to StripScore,
-alongside revenue, profile completeness, stream quality, Tip Menu, goals and topics, and
-public albums.
+Stripchat also lists Private show rating among the factors behind [StripScore](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it), with revenue, profile completeness, stream quality, Tip Menu, goals and topics, and public albums.
 
-So the rating is not a vanity metric. It feeds both a discovery category and your ranking.
+The rating is not a vanity number. It feeds a category and your ranking.
 
-## Why a cheap private produces a worse rating
+## Why a cheap private can produce a worse rating
 
-Not because cheap viewers are worse people. Because cheap pricing changes the shape of the
-session:
+Not because cheap viewers are worse people. Because a low price changes the shape of a session.
 
-**Shorter sessions.** A low per-minute rate attracts buyers who want a taste, not an hour.
-They arrive, they get a few minutes, they leave. Two minutes is the threshold for a vote, so
-short sessions produce votes on the thinnest possible sample.
+**Shorter sessions.** A low per-minute rate attracts buyers who want a sample, not an hour. Two minutes is the threshold for a vote, so short sessions produce votes on the smallest possible sample.
 
-**Higher spy ratio.** Spies can enter a Private show. A low price makes spying attractive,
-so more of your session is audience and less is conversation. That changes what the
-experience feels like for the person who paid.
+**More spies.** Spies can enter a Private show. A low price makes spying attractive, so more of the session is audience and less is conversation.
 
-**Rushed delivery.** When the rate is low, the economic pressure is to move faster. Rushed
-sessions are neither memorable nor well rated.
+**Rushed delivery.** When the rate is low, the pressure is to move faster. Rushed sessions are rarely memorable.
 
-**Mismatched expectations.** A very low price signals "this is a bargain bin". Buyers arrive
-expecting less, and disappointed expectations are recorded in stars.
+**Mismatched expectations.** A very low price signals a bargain. Buyers arrive expecting less, and disappointment shows in stars.
 
 ## The compounding problem
 
-A rating is an average over six months. That means:
+A rating is an average over 6 months. That means:
 
-- **Bad sessions in month one drag the number for six months.**
-- **Good sessions take just as long to lift it.**
-- **You cannot reset it** by having a great week.
+- Bad sessions in month 1 pull the number down for 6 months.
+- Good sessions take as long to lift it.
+- You cannot reset it with one great week.
 
-This asymmetry is the whole argument for pricing carefully at the start, when your sample
-size is small and each vote carries weight.
+That asymmetry is the argument for pricing carefully at the start, when your sample is small and each vote carries weight.
 
-## What "cheap" actually costs
+## What cheap costs
 
-Run the arithmetic at $0.05 per token:
+Run the arithmetic at USD 0.05 per token:
 
 | Rate | Per minute | Per hour (gross) |
 |---|---|---|
-| 4 tk | $0.20 | $12 |
-| 8 tk | $0.40 | $24 |
-| 12 tk | $0.60 | $36 |
-| 24 tk | $1.20 | $72 |
+| 4 tokens | USD 0.20 | USD 12 |
+| 8 tokens | USD 0.40 | USD 24 |
+| 12 tokens | USD 0.60 | USD 36 |
+| 24 tokens | USD 1.20 | USD 72 |
 
-A 4-token rate is $12 an hour gross before tax. If that rate also produces a 3.6-star
-average, you have paid for the volume twice.
+A 4-token rate is USD 12 an hour gross before tax. If that rate also produced a 3.6 average, as an example, you would have paid for the volume twice.
 
-## The exception worth knowing
+## The one exception
 
-Cheap can be right in exactly one scenario: **a deliberate, time-boxed promotion** to a
-specific audience, announced as such, with a defined end.
+A cheap rate can be right in one situation: a deliberate, time-boxed promotion to a specific audience, announced as a promotion, with a defined end.
 
-That is different from a permanently low rate, because:
+That differs from a permanently low rate in 3 ways. It has a reason, it has an end, and it does not become the price people expect.
 
-- it has a reason,
-- it has an end,
-- and it does not become the price people expect.
+Use the [temporary discount](https://support.stripchat.com/hc/en-us/articles/11750390801553-How-to-set-a-temporary-discount-on-Private-shows) rather than repricing. It comes with limits. You can set one discount per 24 hours. You cannot cancel it while it is active. Anyone who starts during the window keeps the discounted rate.
 
-Use the temporary discount feature for this rather than repricing. Remember its constraints:
-one discount per 24 hours, it cannot be cancelled while active, and anyone who starts during
-the window keeps the discounted rate.
+## What to do instead
 
-## What to do instead of underpricing
-
-- **Fix the welcome, not the price.** The first thirty seconds of a private session is where
-  ratings are won. Ask what they want, confirm the time, start well.
-- **Set a minimum session length** in your head, and say it kindly if someone wants two
-  minutes.
-- **Price at your floor** — the number you would not resent — and let volume find you.
-- **Watch the sample.** Until you have ten ratings, treat each one as significant.
-- **Ask, afterwards, in public chat.** "If you enjoyed that, the rating helps me a lot."
-  Once, not repeatedly.
+- **Fix the welcome, not the price.** The first 30 seconds of a Private show is where ratings are won. Ask what they want and confirm the time.
+- **Set a minimum length** in your head, and say it kindly if someone wants 2 minutes.
+- **Price at your floor**, the number you would not resent, and let volume find you.
+- **Watch the sample.** Until you have 10 ratings, treat each one as significant.
+- **Ask once, afterwards.** "If you enjoyed that, the rating helps me." Once, not repeatedly.
 
 ## Reading your own number
 
-The earnings page shows your Private Show Rating and the number of votes. Two things to
-watch:
+The Earnings page shows your Private Show Rating and the number of votes. Watch 2 things:
 
 - **Direction over months**, not week to week.
-- **The vote count.** A 5.0 average from four votes means very little; a 4.4 from eighty
-  means a great deal.
-
-## The honest framing
-
-Your rating is feedback on the experience, and the experience is mostly set by how you run
-the first five minutes. Price is a signal that shapes who arrives and what they expect. Get
-the signal wrong and you spend six months living with the average.
+- **The vote count.** A 5.0 average from 4 votes means little. A 4.4 from 80 votes means a lot.
 
 ## Checklist
 
 - [ ] Rate set at or above your own floor.
-- [ ] Minimum session length decided.
-- [ ] First two minutes of a private planned, not improvised.
+- [ ] A minimum session length decided.
+- [ ] The first 2 minutes of a Private show planned, not improvised.
 - [ ] Discounts used as promotions, not as permanent pricing.
-- [ ] Vote count checked alongside the average.
+- [ ] Vote count checked beside the average.
 - [ ] Rating reviewed monthly, not nightly.
 - [ ] One polite rating request per session at most.
 
 ## Sources
 
-- Stripchat Help Centre — [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
+- Stripchat Help Centre — [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [How to set a temporary discount on Private shows?](https://support.stripchat.com/hc/en-us/articles/11750390801553-How-to-set-a-temporary-discount-on-Private-shows) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

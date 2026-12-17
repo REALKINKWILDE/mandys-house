@@ -4,145 +4,103 @@ date: "2027-02-23"
 updated: "2027-02-23"
 category: "Monetisation"
 title: "Token-to-cash: pricing with real money"
-description: "Tokens make small amounts feel abstract and hide the number that matters: what you earn. Price in real money first, then convert."
+description: "Tokens make small amounts feel abstract and hide the figure that matters: what you earn. Price in real money first, then convert to tokens."
 status: "published"
 ---
+
 # Token-to-cash: pricing with real money
 
-Tokens are a clever design decision and a terrible pricing tool. They make small amounts feel
-abstract, they grow in satisfying round numbers, and they hide the only figure that matters:
-what you actually earn.
+Tokens are a useful part of the platform and a poor pricing tool. They make small amounts feel abstract, they grow in satisfying round numbers, and they hide the only figure that matters: what you actually earn.
 
-## The one fixed number
+## The one number you can trust
 
-Stripchat's Help Centre states a model token value of **$0.05**. That is the anchor for every
-calculation in this article.
+Stripchat's Help Centre states a model token value of USD 0.05. That is the anchor for every calculation in this article.
 
 | Tokens | Gross |
 |---|---|
-| 10 | $0.50 |
-| 25 | $1.25 |
-| 50 | $2.50 |
-| 100 | $5 |
-| 250 | $12.50 |
-| 500 | $25 |
-| 1,000 | $50 |
+| 10 | USD 0.50 |
+| 25 | USD 1.25 |
+| 50 | USD 2.50 |
+| 100 | USD 5 |
+| 250 | USD 12.50 |
+| 500 | USD 25 |
+| 1,000 | USD 50 |
 
-"Gross" is doing real work in that sentence. This is before tax, and it is not take-home pay.
-It is also not what the viewer spent — more on that below.
+The word "gross" matters here, because the figure is before tax and is not take-home pay. It is also not the amount that the viewer spent.
 
-## What the viewer paid, and why it differs
+## What the viewer paid and why it differs
 
-Stripchat's payout-percentage article explains the mechanism precisely:
+Stripchat's payout percentage article explains how this works in four steps:
 
-- Users buy tokens in **packages** at set prices.
-- The **larger the package, the lower the price per token**.
-- Models are **always paid the same $0.05** per token.
-- So the percentage paid to the model depends on which package the viewer bought.
-- Stripchat says the average across the platform is **above 55%** of user spending.
+- Viewers buy tokens in packages at set prices, and a larger package costs less per token.
+- Models are always paid USD 0.05 per token.
+- The percentage paid to the model therefore depends on the package that the viewer bought.
+- Stripchat says the average across the platform is above 55% of user spending.
 
-The article also notes that free tokens from giveaways, contests and promotions change
-this figure. Once you count them, the effective share moves closer to 60%. Stripchat
-also covers payment processing, payout transaction fees, chargebacks, VAT, taxes and
-advertising. Once you count those costs, the percentage exceeds 70%. Including fraud
-losses, it passes 75%.
+The article also says that free tokens from giveaways, contests and promotions change the figure, and that those tokens bring the average closer to 60%. Stripchat then adds payment processing, payout fees, chargebacks, VAT and taxes, which raises the figure to 70%. With fraud losses included, the article says the figure passes 75%.
 
-The key sentence for you is the one buried in the middle: **your earnings stay the same, $0.05
-for every token you receive.** The percentage is a description of the platform's economics,
-not a variable in yours.
+The key sentence for you sits in the middle: your earnings stay at USD 0.05 for every token you receive. The percentage describes the platform's economics rather than your own.
 
-## Why that matters for pricing
+## How to price in hours and convert
 
-Two practical consequences:
+Price in hours and then convert. A 30-token item that takes 12 minutes pays USD 1.50, which is a clearer way to judge it than a menu number. Example: at 30 tokens per 12 minutes, one hour pays USD 7.50, so decide whether that rate is worth your time.
 
-**1. Do not price in tokens. Price in hours, then convert.**
-A 30-token item that takes twelve minutes is $1.50 for twelve minutes. Written as "30 tk" it
-looks like a number on a menu. Written as "$1.50 for twelve minutes" it looks like a
-decision. Make the decision with the second version.
+Do not assume that the viewer's budget equals your gross either. A 1,000-token tip pays you USD 50, and it costs the viewer more than USD 50. That does not change your price, but it explains why a goal can feel expensive to a room that likes you.
 
-**2. Do not assume the viewer's budget equals your gross.**
-A 1,000-token tip is $50 to you and more than $50 to them. That does not change your price,
-but it does explain why a goal can feel expensive to a room that likes you.
+## Building a real hourly figure from records
 
-## Building a real hourly figure
+Ignore your best night and use a full month instead:
 
-Ignore your best night. Instead:
+1. Add up your total tokens over the month.
+2. Multiply by USD 0.05 to get a gross figure.
+3. Add up your hours live, including the quiet start and the slow end.
+4. Divide the gross figure by the hours.
 
-1. **Total tokens over a month**, converted at $0.05.
-2. **Total hours live**, including the quiet start and the slow end.
-3. Divide.
+That is your gross hourly rate, and it will be lower than the number you tell yourself.
 
-That is your gross hourly rate. It will be lower than the number you quote to yourself, and it
-is the only number that tells you whether your prices make sense.
+Compare the figure with your minimum rate, the rate below which you resent the work. Also compare it with your costs, such as equipment, software and space, and with what else you could do in those hours.
 
-Then compare it with:
+## What to do with the gap
 
-- **Your floor** — the rate below which you resent the work.
-- **Your costs** — equipment, software, space, the hours you are not doing something else.
-- **Your alternatives** — what else you could do with those hours.
+If your gross hourly is below your minimum, the answer is not to work more hours. Choose one of these actions instead:
 
-## The tax part, briefly and carefully
-
-Stripchat's Help Centre says models are responsible for declaring their earnings and filing
-their tax returns. Rules vary enormously by country, and this article cannot and should not
-give you a figure.
-
-What you can do now:
-
-- **Keep records.** The payout report download exists; use it monthly.
-- **Keep the gross figure separate from the net.** They are different numbers.
-- **Ask a local professional** once, early. It is cheaper than fixing it later.
-
-## The token inflation trap
-
-Tokens feel cheaper than money. That is the point of them. Watch for these:
-
-- **"It's only 200 tokens"** — that is $10.
-- **"Just 50 more to the goal"** — that is $2.50, which is fine, but say it as money.
-- **"A 2,000-token goal"** — that is $100.
-- **"A 9,999-token album"** — that is nearly $500, the top of the gallery range.
-
-None of these are wrong. They are all easier to evaluate when converted.
-
-## A pricing worksheet
-
-Fill this in once a quarter:
-
-| Line | Your number |
-|---|---|
-| Monthly tokens | |
-| Gross monthly ($0.05 × tokens) | |
-| Hours live | |
-| Gross hourly | |
-| Your floor per hour | |
-| Gap | |
-
-If the gap is negative, the answer is not "work more hours". It is one of:
-
-- Raise a price that is below your floor.
+- Raise a price that sits below your minimum.
 - Cut an item that takes too long for its price.
-- Add one thing that pays better per minute (a group show, a bundle, an album).
+- Add one thing that pays better per minute, such as a Group show, a bundle or an album.
 - Reduce the hours that produce nothing.
 
-## The honest summary
+Complete this worksheet once a quarter: monthly tokens, gross monthly income, hours live, gross hourly, your minimum hourly rate and the gap between them.
 
-Tokens are a shopfront. Money is the stockroom. Price from the stockroom, then present it in
-the shopfront. Models who do it the other way round spend years wondering why a busy month
-did not turn into a paid one.
+## The tax part in one paragraph
+
+Stripchat's Help Centre says that models are responsible for declaring their earnings and filing their own tax returns. Rules vary by country, so this article cannot give you a figure. Open Payments history and send the payout report to your email, then keep the PDF. Keep the gross figure separate from the net, and ask a local professional once rather than fixing a problem later.
+
+## The token trap in four numbers
+
+Tokens feel cheaper than money, which is the point of them, so convert before you judge:
+
+- 200 tokens is USD 10.
+- 50 more tokens is USD 2.50.
+- A 2,000-token goal is USD 100.
+- A 9,999-token album is almost USD 500, at the top of the gallery range.
+
+None of these figures is wrong, and all of them are easier to judge when you say them as money.
+
+Tokens are how the menu appears to a viewer, while money is what you keep. Price from the money, then present the price in tokens. A busy month becomes a paid month when the two figures match.
 
 ## Checklist
 
-- [ ] Menu converted to dollars at $0.05.
+- [ ] Menu converted to dollars at USD 0.05 per token.
 - [ ] Monthly gross hourly calculated.
-- [ ] Your floor written down.
+- [ ] Your minimum hourly rate recorded.
 - [ ] Gap identified and one action chosen.
 - [ ] Payout reports downloaded monthly.
 - [ ] Tax question asked locally, once.
-- [ ] Token figures converted aloud in your own head, habitually.
+- [ ] Token figures converted in your head, as a habit.
 
 ## Sources
 
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
-- Stripchat Help Centre — [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 3 December 2026).
-- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 3 December 2026).
-- Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 3 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
+- Stripchat Help Centre — [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 17 December 2026).
+- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).
+- Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).

@@ -4,151 +4,108 @@ date: "2027-03-03"
 updated: "2027-03-03"
 category: "Monetisation"
 title: "Your revenue mix target for month three"
-description: "By month three you should know where your money actually comes from. Most models do not — they know the total and guess the rest."
+description: "By month three you can know where your income actually comes from. A one-page revenue mix turns a single total into a set of clear decisions."
 status: "published"
 ---
 
 # Your revenue mix target for month three
 
-By month three you should know where your money actually comes from. Most models do not —
-they know the total and guess the rest. A revenue mix target is a one-page plan that turns
-guessing into a set of decisions.
+By month three you can know where your money actually comes from. It is easy to know the total and guess the rest, so a revenue mix target is a one-page plan that turns guessing into decisions.
 
-## Why mix matters more than total
+## Why the mix matters more than the total
 
-A single-source income is fragile in a specific way: when that source dips, everything dips
-at once.
+A single-source income is fragile in a specific way: when that source drops, everything drops at once.
 
-- **All tips** — a quiet room is a zero week.
-- **All privates** — one regular disappearing removes half your income.
-- **All Fan Club** — churn compounds silently.
-- **All albums** — you are always behind on shooting.
+- All tips: a quiet room becomes a zero week.
+- All Private shows: one regular leaving removes half your income.
+- All Fan Club: subscribers leave slowly and quietly.
+- All albums: you are always behind on shooting.
 
-Mix does not raise your ceiling. It lowers your floor, which is what lets you keep going long
-enough to reach the ceiling.
+A mix does not raise your ceiling, but it raises your floor, which is what lets you keep working long enough to reach the ceiling.
 
-## The streams available to you
+## The income sources available to you
 
-Stripchat's own list of earning methods covers:
+Stripchat's list of earning methods includes online tips, Tip Menu requests and offline tips. The list also covers Goal and Topic, Epic goal, Private shows with Spy mode viewers, and Private show recordings. Other options are Group and Ticket shows, 3-hour and monthly contests, paid albums, Fan Club, Feed tips, the referral programme and interactive toys.
 
-- **Online tips** — including Tip Menu requests.
-- **Offline tips.**
-- **Goal and Topic**, and **Epic goal.**
-- **Private shows**, including Spy mode viewers.
-- **Private show recordings**, if you record and publish them.
-- **Group shows** and **Ticket shows.**
-- **Contests** — 3-hour and monthly, with StripPoints and cash prizes.
-- **Paid albums and galleries.**
-- **Fan Club** subscriptions.
-- **Feed** tips and posts.
-- **Referral programme.**
-- **Interactive toys**, if you use them.
+You do not need all of them, only a deliberate two or three plus one small backup source.
 
-You do not need all of them. You need a deliberate two or three, plus one small hedge.
+## A worked example, not a benchmark
 
-## A worked example (not a benchmark)
+The figures below are illustrative examples that show the shape of a plan. They are not typical results, not targets and not advice about what you should earn.
 
-The numbers below are illustrative, to show the shape of a plan. They are not typical, not
-targets, and not advice about what you should earn.
-
-| Stream | Share of tokens | Why this share |
+| Source | Share of tokens | Why this share |
 |---|---|---|
-| Tip Menu | 40% | Core, controllable, repeatable |
+| Tip Menu | 40% | Core, controllable and repeatable |
 | Private shows | 25% | High value per minute |
-| Group / ticket shows | 15% | Fills quiet hours |
-| Paid albums | 10% | Earns offline |
+| Group and Ticket shows | 15% | Fills quiet hours |
+| Paid albums | 10% | Earns while you are offline |
 | Fan Club | 10% | Predictable base |
 
-The point is not the percentages. The point is that **no single stream is doing everything**,
-and that each one has a job.
+The point is not the percentages but that no single source does everything, and each source has a job.
 
-One condition on the first row. The Tip Menu is the stream where every line is a promise. If
-you grow it, add only items you would be glad to perform on a bad night. By listing an item
-you agree in advance to perform it whenever it is paid, and the Community Guidelines list not
-performing it as a violation.
+One condition applies to the first row, because the Tip Menu is the source where every line is a promise. If you grow it, add only items you would be glad to perform on a bad night. The Community Guidelines list not performing a paid menu item as a violation.
 
 ## How to find your own mix
 
-1. **Open the earnings page** and use the period filters.
-2. **Look at Paying Users**, which breaks each person's tips down by source.
-3. **Add up by source** over a month.
-4. **Convert to dollars** at $0.05 to see it in real terms.
-5. **Note the share each stream contributes.**
+1. Open the earnings page and use the period filters.
+2. Open Paying Users, which breaks each viewer's spending down by source.
+3. Add up the totals by source over one month.
+4. Convert the total to dollars at USD 0.05 to see it in real terms.
+5. Note the share that each source contributes.
 
-Do this for two consecutive months before setting a target. One month is a mood; two months
-is a pattern.
+Do this for two consecutive months before you set a target, because one month can be unusual while two months show a pattern.
 
-## Setting the target
+## Setting a target for each source
 
-Write three numbers:
+Write three numbers for each source: today's share, the share you want in three months and the single action that would move it.
 
-- **Today's share** per stream.
-- **The share you want in three months.**
-- **The single action** that would move it.
-
-Example:
-
-| Stream | Now | In 3 months | Action |
+| Source | Now | In 3 months | Action |
 |---|---|---|---|
-| Tip Menu | 70% | 50% | Add one impulse band, audit dead items |
+| Tip Menu | 70% | 50% | Add an impulse band and audit dead items |
 | Albums | 0% | 15% | Publish one set per month |
-| Fan Club | 5% | 15% | Launch a single tier with two perks |
+| Fan Club | 5% | 15% | Launch one tier with two perks |
 
-One action per stream. Not a wish list.
+One action per source is enough, because a list of wishes will not move a share.
 
-## The concentration rule
+## The concentration test
 
-A simple risk test: **if your biggest single viewer stopped tomorrow, what percentage of
-income goes with them?**
+Here is a simple risk test: if your biggest single viewer stopped tomorrow, what percentage of your income would go with them?
 
-If it is more than a quarter, you have a concentration problem, and the fix is not "find
-another big tipper". It is to widen the base: more small buyers, more recurring income, more
-offline products.
+If the answer is more than a quarter, you have a concentration problem. The fix is not to find another big tipper, but to widen the base with more small buyers, more recurring income and more offline products.
 
-## What not to do
+## What not to do with your mix
 
-- **Do not chase every stream at once.** Adding Fan Club, albums, group shows and a referral
-  campaign in one month produces four half-built things.
-- **Do not compare your mix with anyone else's.** Different niches, hours and audiences.
-- **Do not count contests as income.** They are a lottery with a skill component; a good
-  month is a bonus, not a plan.
-- **Do not treat referral income as a stream** unless you already have an outside audience.
+- Do not chase every source at once. Adding Fan Club, albums, Group shows and a referral campaign in one month produces four half-built things.
+- Do not compare your mix with anyone else's, because niches, hours and audiences differ.
+- Do not count contests as income, because they are a bonus rather than a plan.
+- Do not treat referral income as a source unless you already have an audience outside the platform.
 
-## Reviewing monthly
+## Reviewing the mix each month
 
-Ten minutes:
+Review the mix in ten minutes each month:
 
-1. Total tokens, converted.
-2. Share by stream.
-3. Which stream grew, which shrank.
-4. Whether the concentration rule is still satisfied.
-5. One change for next month.
+1. Total tokens, converted to dollars, and the share by source.
+2. Which source grew and which shrank.
+3. Whether the concentration test still passes.
+4. One change for next month.
 
-That is it. Five lines, once a month, and you will know more about your business than most
-people know about theirs.
-
-## The honest expectation
-
-In month three, most of your income will still come from live tips and privates. That is
-normal. The mix target is not about getting to a sophisticated portfolio; it is about making
-sure that by month twelve, you are not entirely dependent on one room, on one night, on one
-person.
+In month three, most of your income will still come from live tips and Private shows, which is normal. The mix target is not about building a complex portfolio. It is about making sure that by month twelve you are not entirely dependent on one room, one night or one person.
 
 ## Checklist
 
-- [ ] Income by stream calculated for two months.
-- [ ] Shares written down, converted to dollars.
-- [ ] Target shares set for three months out.
-- [ ] One action per stream chosen.
-- [ ] Concentration rule checked.
-- [ ] No more than one new stream added per month.
+- [ ] Income by source calculated for two months.
+- [ ] Shares recorded and converted to dollars.
+- [ ] Target shares set for three months ahead.
+- [ ] One action per source chosen.
+- [ ] Concentration test checked.
+- [ ] No more than one new source added per month.
 - [ ] Monthly review scheduled.
 
 ## Sources
 
-- Stripchat Help Centre — [How to make money on Stripchat: ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 3 December 2026).
+- Stripchat Help Centre — [How to make money on Stripchat: ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
-- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 3 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
+- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 17 December 2026).

@@ -5,105 +5,87 @@ updated: 2027-04-16
 category: "Industry Updates"
 category_slug: industry-updates
 day: 227
-description: "Mobile is no longer the backup rig. For many models it is the main one, and the platform has built for it, with caveats that matter more than the camera."
-reading_time: 3
+description: "A phone is a supported way to broadcast on Stripchat. What the Help Centre says about the web app, the streaming app and the setup habits that prevent failures."
+reading_time: 4
 layout: post
 ---
-Mobile is no longer the fallback rig. For a meaningful number of models it is the primary one, and the
-platform has built for that — with specific caveats that matter more than the marketing.
+A phone is a supported way to broadcast on Stripchat. For some models it is the only equipment they own. The Help Centre documents how to do it well, and those details matter more than the camera.
 
-## What exists, exactly
+## What exists now
 
-From the Help Centre:
+**A web app, not a store app.** Stripchat's mobile site works as a Progressive Web App for iOS and Android. You install it from the official site, using the banner above the header. The Help Centre states that Stripchat does not offer a standalone app through any app store or as an APK file. The Help Centre warns that apps claiming to be Stripchat may be fraudulent.
 
-- **The mobile version is a Progressive Web App** for iOS and Android. You install it from the
-  official site via the banner that appears above the header.
-- **There is no standalone app.** Stripchat states it does not offer one through the App Store, Google
-  Play, or as an APK, and warns that apps claiming to be it may be fraudulent and unsafe.
-- **Mobile browsers need WebRTC support**, and not all devices are supported because of the
-  broadcasting technology used.
-- **Plasma Streaming** is a separate mobile streaming app that works like external streaming software:
-  adjustable quality from 480p to 1080p, up to 60fps, background streaming, and a built-in browser.
+**A separate streaming app.** Plasma Streaming is a mobile app for broadcasting, and it works like external streaming software. You can set quality from 480p to 1080p at up to 60 frames per second. The app also supports background streaming, picture-in-picture and a built-in browser.
 
-The first two are the ones to remember, because the third-party "Stripchat app" search results are
-almost all either useless or hostile.
+To connect it, open the Broadcast Center on your phone, find the app panel at the bottom and follow the prompts. The Help Centre page on [Plasma Streaming](https://support.stripchat.com/hc/en-us/articles/37851042194833-How-to-set-up-Plasma-Streaming) (checked 17 December 2026) lists the steps.
 
-## The guidance that prevents most problems
+**Browser broadcasting.** You can also go live in a mobile browser. Your device must support WebRTC, and the Help Centre notes that some devices do not. Check the supported device list before you plan around a new phone.
 
-The platform's mobile setup article is specific, and every item is there because it happens constantly:
+## The setup advice that prevents most failures
 
-- **Stay close to the router** if streaming on Wi-Fi.
-- **Strong signal** if on mobile data.
-- **Battery above 50%**, and monitor it during the stream.
-- **Run a speed test** before starting.
-- **Close background apps**, on both iOS and Android.
-- **Restart the stream after one to two hours**, and check connection, battery and device temperature.
-- **Clear cache and cookies** regularly.
-- **Keep the broadcast page in the foreground** — browsers may freeze or close backgrounded pages.
+The mobile broadcasting article is specific, and each point comes from a common failure:
 
-The foreground point catches people: a phone that locks or switches apps can end a stream silently.
+- Stay near the Wi-Fi router when you stream from home.
+- Use a strong mobile signal, 4G or better, when you stream on data.
+- Keep the battery above 50 per cent and watch it during the show.
+- Run a speed test before you start. Stripchat publishes one at [speedtest.stripchat.com](https://speedtest.stripchat.com/).
+- Close background apps. They interfere with streaming on both mobile systems.
+- Restart the stream after 1 to 2 hours. Check connection, battery and device temperature at the same time.
+- Clear the browser cache and cookies regularly.
+- Keep the broadcast page in the foreground.
 
-## The real limitations
+The last point catches people out. A phone that locks, or a browser that switches to another tab, can end a stream without warning.
 
-- **No scenes or overlays.** You get the camera, not a production.
-- **One camera.** No switching.
-- **Audio is the phone's mic.** Good enough, not great.
-- **Heat.** Long sessions throttle, and throttling looks like a bad connection.
-- **Battery is part of the show.** Plan charging.
-- **Small screen for chat**, which affects how responsive you can be.
+On connection speed, the Help Centre recommends at least 4 Mbps upload for 720p. For 1080p it recommends at least 4 Mbps upload and 7 Mbps download.
 
-## Where mobile genuinely wins
+## Two limits that surprise people
+
+**You cannot rotate the screen once a stream starts.** For a widescreen stream, hold the phone horizontally before you press start broadcasting.
+
+**Heat is part of the day.** A long session warms the phone, and a hot phone slows down or drops frames. A restart every hour gives it a chance to cool.
+
+## Where mobile wins
 
 - **Starting.** The barrier is a phone you already own.
-- **Location shows.** A different room, a garden, a hotel.
-- **Variety.** Novelty is content, and mobile is the cheapest novelty.
-- **Backup.** When the computer dies, the phone is the plan.
+- **Location shows.** A garden, a different room, a hotel.
+- **Backup.** When a computer fails, the phone keeps the schedule.
+- **Variety.** A new place is cheap content.
 
-## The mobile-first workflow
+## A mobile setup that works
 
-If mobile is your primary rig:
+Put stability first. A stand or tripod is the single biggest improvement you can make, because a steady frame looks professional.
 
-- **Invest in a stand or tripod first.** Stability is the biggest single improvement.
-- **One light, positioned deliberately.** A window or a lamp.
-- **A cheap lavalier or a USB mic** if your phone supports one — audio is still the priority.
-- **Charge while streaming**, with the cable out of frame.
-- **Plan a restart** at the hour mark as routine, not a failure.
-- **Keep the app installed and logged in**, so a switch takes a minute.
+Then add one light. A window or a lamp that faces you is enough. Audio matters next, so use a lavalier or a small microphone if your phone supports one.
 
-## What to watch
+Charge while you stream, with the cable out of frame. Keep the streaming app installed and logged in, so a switch takes a minute rather than ten.
 
-- **Speed test at streaming time**, not at setup.
-- **Dropped frames**, if the app reports them.
-- **Device temperature** after forty minutes.
-- **Chat responsiveness** — if you cannot read it, the room feels ignored.
+## Streaming away from home
+
+The Community Guidelines apply wherever you are. You must take reasonable steps to keep unregistered people out of the frame. If the risk is high and you cannot control it, stop the stream.
+
+A public place also brings background noise and changing light. Both are cheaper to check with a 2-minute test than to discover at minute 30.
 
 ## The upgrade path
 
-Mobile → mobile plus light and mic → laptop with OBS → desktop with scenes and a second camera.
+A common path runs from phone, to phone with light and microphone, to a laptop, to a desktop with scenes and a second camera.
 
-Each step adds capability and complexity. Move when the show asks for something the current step cannot
-do, not because a newer thing exists.
-
-## The honest summary
-
-Mobile-first is a legitimate, supported way to work, and the platform's own guidance tells you how to
-do it without the usual failures. What it cannot give you is production. If your show has become a
-production, that is the signal to add a computer — not a signal that mobile failed.
+Each step adds capability and complexity. Move when your show needs something the current step cannot do. A newer device is not a reason by itself.
 
 ## Checklist
 
-- [ ] PWA installed from the official site.
-- [ ] No third-party "Stripchat app" installed.
-- [ ] Device support checked.
-- [ ] Speed test run before streaming.
-- [ ] Battery above 50% and charging available.
+- [ ] Web app installed from the official site.
+- [ ] No unofficial app installed from an app store or file.
+- [ ] Device support checked for browser broadcasting.
+- [ ] Speed test run just before going live.
+- [ ] Battery above 50 per cent, with a charger ready.
 - [ ] Background apps closed.
-- [ ] Broadcast kept in the foreground.
-- [ ] Restart planned hourly.
+- [ ] Broadcast page kept in the foreground.
+- [ ] Restart planned every 1 to 2 hours.
 
 ## Sources
 
-- Stripchat Help Centre — [Does Stripchat have a mobile app?](https://support.stripchat.com/hc/en-us/articles/48746852616721-Does-Stripchat-have-a-mobile-app) (checked 3 December 2026).
-- Stripchat Help Centre — [How to properly set up your mobile broadcasting](https://support.stripchat.com/hc/en-us/articles/33602991770129-How-to-properly-set-up-your-mobile-broadcasting) (checked 3 December 2026).
-- Stripchat Help Centre — [Can I use my mobile device to broadcast?](https://support.stripchat.com/hc/en-us/articles/4410727737745-Can-I-use-my-mobile-device-to-broadcast) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat hacks: camera & room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (checked 3 December 2026).
+- Stripchat Help Centre: [Does Stripchat have a mobile app?](https://support.stripchat.com/hc/en-us/articles/48746807829905-Does-Stripchat-have-a-mobile-app) (checked 17 December 2026).
+- Stripchat Help Centre: [How to properly set up your mobile broadcasting](https://support.stripchat.com/hc/en-us/articles/33602991770129-How-to-properly-set-up-your-mobile-broadcasting) (checked 17 December 2026).
+- Stripchat Help Centre: [Can I use my mobile device to broadcast?](https://support.stripchat.com/hc/en-us/articles/4410727737745-Can-I-use-my-mobile-device-to-broadcast) (checked 17 December 2026).
+- Stripchat Help Centre: [How to set up Plasma Streaming](https://support.stripchat.com/hc/en-us/articles/37851042194833-How-to-set-up-Plasma-Streaming) (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

@@ -5,120 +5,135 @@ updated: 2027-07-19
 category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 321
-description: "Quality control is what stops growth from becoming sloppiness. When you are the only person doing the work, quality is a matter of care."
-reading_time: 3
+description: "A written standard, a sample you check and a loop that fixes the cause. Here is how quality control works when more than one person helps."
+reading_time: 4
 layout: post
 ---
-Quality control is what stops growth from becoming sloppiness. When you are the only person doing the
-work, quality is a matter of care. When two or three people are involved, it becomes a system: a standard
-written down, a sample checked, and a loop for correcting drift. Without that, output rises and standards
-quietly fall.
+Quality control stops growth from becoming sloppiness. When you work alone, quality depends on care.
+When 2 or 3 people are involved, quality depends on a system.
+
+That system has 3 parts: a written standard, a sample you check, and a loop that corrects drift. Without
+it, output rises and standards fall quietly.
 
 ## Define what quality means
 
-You cannot check a standard you have not described. For a stream or an asset, quality usually includes:
+You cannot check a standard you have not described. For a stream or an asset, quality usually has 5
+parts:
 
-- **Technical** — audio audible, video in focus, lighting even, connection stable.
-- **Presentation** — framing, background, overlays that do not clutter.
-- **Consistency** — same intro, same tone, same menu, same branding.
-- **Compliance** — content and promotion within the platform's rules.
-- **Timeliness** — delivered and published when promised.
+- Technical: audio is audible, video is in focus, light is even, connection is stable.
+- Presentation: framing, background and overlays that do not clutter the picture.
+- Consistency: the same intro, tone, Tip Menu and branding each time.
+- Compliance: content and promotion stay inside the platform's rules.
+- Timing: you deliver and publish when you promised.
 
-Write one sentence for each, with a pass condition.
+Write one sentence for each part, with a pass condition. Example: "The microphone is clear at normal
+speech volume in a 30-second test recording."
 
-## Build a checklist per output
+## Build a checklist for each output
 
-Checklists beat memory, especially under time pressure.
+Checklists beat memory, especially when you are short of time.
 
-### Pre-stream
+### Before a stream
 
-- Camera positioned and in focus.
-- Audio checked with a recording, not a guess.
-- Lighting even on the face.
-- Connection and bitrate stable.
-- Menu and goals current.
+- Camera in position and in focus.
+- Audio checked with a test recording, not a guess.
+- Light even on the face.
+- Connection stable, checked with the platform's speed test.
+- Tip Menu and Goals current.
 - Room free of identifying details.
 
-### Post-stream
+### After a stream
 
-- Recording saved or discarded as planned.
-- Shift logged.
-- Incidents noted.
-- Equipment shut down.
+- Recording saved or deleted as planned.
+- Shift noted in one line.
+- Incidents written down.
+- Equipment switched off.
 
-### Asset delivery
+### When an asset goes out
 
-- Correct format and dimensions.
+- Correct format and size.
 - Captions present.
-- Branding applied consistently.
+- Branding applied the same way each time.
 - Approved before publishing.
 
-## Sample, do not inspect everything
+## Sample, do not check everything
 
-At small scale you can check every asset. As volume grows, sample.
+At small scale you can check every asset. As volume grows, sample instead.
 
-- Check the first batch of any new type in full.
-- Then check a fixed percentage, chosen in advance.
+- Check the first batch of a new type in full.
+- Then check a fixed share, chosen in advance.
 - Always check anything that touches privacy or compliance.
 - Always check a new contributor's first month.
 
-Sampling is not laziness; it is how you keep attention on the things that matter.
+Sampling keeps your attention on the work that carries risk.
 
 ## Close the loop
 
-A check that produces no action is theatre.
+A check that leads to no action is theatre.
 
-1. **Record the defect** — what failed, and against which standard.
-2. **Fix the output** if it has not published.
-3. **Fix the process** if the same defect recurs.
-4. **Update the brief or checklist** so it does not happen again.
+1. Record the defect: what failed, and which standard it failed.
+2. Fix the output, if it has not published yet.
+3. Fix the process if the same defect comes back.
+4. Update the brief or the checklist.
 
-Recurring defects are almost always brief problems, not people problems.
+A defect that keeps returning is usually a brief problem, not a people problem.
 
 ## Watch for drift
 
 Quality drifts slowly, then suddenly.
 
 - The intro gets shorter.
-- The captions get skipped on busy weeks.
-- The menu stops being updated.
-- The background accumulates clutter.
-- The audio gets "good enough".
+- Captions get skipped in busy weeks.
+- The Tip Menu stops being updated.
+- The background fills with clutter.
+- The audio becomes "good enough".
 
-Review a sample monthly against the written standard. Drift is easiest to correct early.
+Review a sample every month against the written standard. Drift is cheap to fix early.
 
-## Technical quality is measurable
+## Measure the technical part
 
-Some of quality control is objective:
+Some of quality control is a number:
 
 - Stream stability and resolution settings.
-- Audio level consistency.
-- Delivery times.
-- Correction rates on assets.
+- Audio level, checked on a test recording.
+- Delivery dates met.
+- Correction rate on finished assets.
 
-Use the platform's stream-quality guidance and your own error log rather than impressions.
+Use the platform's stream quality guidance and your own error log, not your memory.
 
-## Compliance belongs in QC
+## Put compliance inside quality control
 
 - Check content and promotion against the current Community Guidelines.
-- Check that menu items are ones you would be glad to perform on any night. A tipped item must be
-  performed; not performing a listed item is a violation.
-- Check that no off-platform payment is being requested or implied.
-- Check privacy: no identifying details in frame, files, or metadata.
+- Check that every Tip Menu item is one you would perform on any night. Stripchat says you must
+  perform an activity once a viewer pays for it.
+- Check that nobody offers payment outside tokens. Stripchat says other payment methods for platform
+  activity are prohibited.
+- Check privacy: no identifying details in the frame, the files or the metadata.
 
-A quality process that ignores compliance is not quality control.
+A quality process that skips compliance is not quality control.
+
+## Where the standards live
+
+Keep one copy of each checklist where the work happens. A card beside the camera works for the pre-stream
+list, and a shared document works for delivery checks. If a standard lives only in your head, nobody else
+can follow it.
+
+## When to review the standard
+
+Read the standard again after a defect, after a new person joins and after a platform rule changes. A
+standard nobody reads is a museum piece.
 
 ## Common mistakes
 
-- **No written standard.** Everyone guesses.
-- **Checking everything forever.** Attention runs out.
-- **Checking nothing after onboarding.** Drift goes unnoticed.
-- **Recording defects without fixing the process.** The same error returns.
-- **Treating compliance as someone else's job.** It is yours.
+- No written standard, so everyone guesses.
+- Checking everything forever, until attention runs out.
+- Checking nothing after onboarding, so drift goes unnoticed.
+- Logging defects without fixing the process, so the same error returns.
+- Treating compliance as someone else's job. It is yours.
 
 ## Checklist
 
-- [ ] Quality defined in five categories with pass conditions.
+- [ ] Quality defined in 5 areas with pass conditions.
 - [ ] Pre-stream checklist in use.
 - [ ] Post-stream checklist in use.
 - [ ] Asset delivery checklist in use.
@@ -130,8 +145,8 @@ A quality process that ignores compliance is not quality control.
 
 ## Sources
 
-- Stripchat Help Centre — [How can I get the best stream quality](https://support.stripchat.com/hc/en-us/articles/4410740124561-How-can-I-get-the-best-stream-quality) (checked 3 December 2026).
-- Stripchat Help Centre — [Broadcast resolution options](https://support.stripchat.com/hc/en-us/articles/4410740211729-Broadcast-Resolution-options) (checked 3 December 2026).
-- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 3 December 2026).
+- Stripchat Help Centre — [How can I get the best stream quality](https://support.stripchat.com/hc/en-us/articles/4410740124561-How-can-I-get-the-best-stream-quality) (checked 17 December 2026).
+- Stripchat Help Centre — [Broadcast resolution options](https://support.stripchat.com/hc/en-us/articles/4410740211729-Broadcast-Resolution-options) (checked 17 December 2026).
+- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).

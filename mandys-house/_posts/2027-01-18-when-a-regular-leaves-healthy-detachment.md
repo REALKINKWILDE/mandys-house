@@ -5,121 +5,97 @@ updated: 2027-01-18
 category: "Retention"
 category_slug: retention
 day: 139
-description: "A regular stops coming. There is no message, no explanation. For a week you notice the gap, and for a month you keep half-expecting them."
+description: "A regular can stop visiting with no message and no reason. Here is how to handle the gap without chasing them or blaming yourself."
 reading_time: 4
 layout: post
 ---
-A regular stops coming. There is no message, no explanation. For a week you notice the gap, and
-for a month you keep half-expecting them. This is one of the most under-discussed parts of the
-job, and the way you handle it determines whether it costs you an evening or a season.
+A regular stops coming. There is no message and no explanation. For a week you notice the gap. For a month you still expect them. This part of the work gets little discussion, and it can affect your mood for a long time.
 
-## Why it stings more than it should
+## Why it hurts
 
 Three reasons, all normal:
 
-**The relationship was real.** Not romantic, not fake — a genuine, repeated, friendly
-interaction. Losing it is a small bereavement, and treating it as "just business" is a lie that
-makes it hurt more.
+- The relationship was real. Not romantic and not fake. It was a friendly contact that happened many times. Losing it feels like a small grief. Calling it "just business" does not help.
+- You cannot see the reason. In a friendship, a slow end often has signs. Here, someone simply stops appearing. Your mind fills the gap with the worst idea it can find.
+- Money is involved. A regular may be a large part of your income. The emotional loss and the money loss arrive together, so both feel larger.
 
-**You cannot see the reason.** In a normal friendship, a fade has signals. Here, someone simply
-stops appearing, and your brain fills the gap with the worst explanation available.
+## Five things not to do
 
-**It maps onto money.** A regular is often a meaningful share of income, so the emotional loss
-and the financial loss arrive together, which makes both feel bigger.
+1. Do not message them to ask why. That puts your worry on a person who may be dealing with something large.
+2. Do not check their profile for the "last seen" time. Watching for them is a habit that gives you nothing.
+3. Do not talk about them in the room. "Has anyone seen Sam?" turns a private absence into public pressure.
+4. Do not try to replace them with a discount. Panic discounts to cover one person's spending can damage your prices.
+5. Do not decide you did something wrong. Sometimes you did. Most times you did not.
 
-## The five things not to do
+## One thing you can do
 
-**1. Do not message them asking why.** It puts your anxiety on someone who may be dealing with
-something enormous.
+If the person was a true regular, weekly and present, one short message is reasonable. Send it 4 to 6 weeks later:
 
-**2. Do not check their profile.** Watching for them to come online is a loop, not information.
-
-**3. Do not talk about them in the room.** "Has anyone seen Sam?" turns a private absence into
-public pressure.
-
-**4. Do not replace them with a discount campaign.** Panic-discounting to cover one viewer's
-spend is how a price structure collapses.
-
-**5. Do not conclude you did something wrong.** Sometimes you did. Usually you did not.
-
-## The one thing you may do
-
-If they were a genuine regular — weekly, present, real — one short message is within bounds,
-four to six weeks later:
-
-> "Haven't seen you in a while, hope you're all right. I'm on Tuesdays and Saturdays as usual.
-> No need to reply."
+> "Hello. I have not seen you for a while, and I hope you are well. I am on Tuesdays and Saturdays as usual. No need to reply."
 
 Then stop. One attempt. If there is no answer, that is the answer.
 
-## The honest possibilities
+Check first that the person can receive your message. Stripchat says users can set private messages to Friends and Favorites only, and mass messages go only to Fan Club subscribers and Friends.
 
-When someone leaves, it is usually one of these:
+## Possible reasons
 
-- **Life.** A new job, a move, a relationship, money, health.
-- **Shame.** They spent more than they meant to and are avoiding the room.
-- **Drift.** Nothing happened; the habit faded.
-- **A boundary.** You said no to something, and they did not like it.
-- **Someone else.** They found another room.
+When someone leaves, it is often one of these:
 
-Four of those five have nothing to do with your quality. The fourth one is a success, not a
-failure.
+- Life. A new job, a move, a relationship, money or health.
+- Shame. They spent more than they planned, and they avoid the room.
+- Drift. Nothing happened. The habit faded.
+- A boundary. You said no to something, and they did not like it.
+- Another room. They found a different stream.
 
-## The reframe that helps
+Four of those 5 have nothing to do with your quality. The boundary case is a success, not a failure.
 
-You are not losing a friend. You are losing a **habit**, in someone whose life has many.
+## A useful way to see it
 
-Habits are fragile. They break when schedules shift, when circumstances change, when a
-different routine takes over. A viewer who was there every Tuesday for a year is not making a
-statement by stopping; something in their week changed.
+You are not losing a friend. You are losing a habit, in a life that has many habits.
 
-That reframing is not comfort. It is accuracy, and accuracy makes it easier to be kind to
-yourself.
+Habits are fragile. They break when a schedule changes or a new routine takes over. A viewer who came every Tuesday for a year is not making a statement. Something in their week changed.
 
-## What to do with the feeling
+This view is not only comfort. It is often accurate, and accuracy makes it easier to be kind to yourself.
 
-- **Name it.** "I'm sad about that" is a complete sentence.
-- **Tell someone who understands.** A peer, a friend, a group. Isolation magnifies it.
-- **Give it a day.** Then go back to the schedule.
-- **Do not make a decision about your work on that day.** Quitting decisions made after a
-  quiet night are almost always wrong.
+## Handle the feeling
 
-## The structural protection
+- Name it. "I feel sad about that" is a full sentence.
+- Tell someone who understands. A friend or a peer. Being alone with it makes it larger.
+- Give it a day. Then return to your schedule.
+- Do not make a decision about your work that day. Decisions to quit after a quiet night are often wrong.
 
-The best defence against one person leaving is having many:
+## Protect yourself with structure
 
-- **A wide base** of small supporters, not one large one.
-- **A recurring structure** — Fan Club, albums — so income is not one relationship.
-- **A room**, not a client list. Rooms survive individuals.
+The best defence against one person leaving is to have many people:
 
-This is also why chasing a single "whale" is a fragile strategy: it makes every departure
-existential.
+- A wide base of small supporters, not one large one.
+- A repeating structure, such as a Fan Club or albums, so your income is not one relationship.
+- A room, not a client list. A room can survive one person leaving.
 
-## When it is a pattern
+This is also why chasing one big spender is fragile. It makes every departure feel like a crisis.
 
-If several regulars leave in a short period, that is information rather than heartbreak. Check
-the causes in Part 6: schedule changes, value drift, room climate. Fix what is fixable, and
-accept what is not.
+## When several leave
+
+If several regulars leave in a short time, that is information. Check for schedule changes, value drift and room climate. Fix what you can fix, and accept what you cannot.
 
 ## The long view
 
-Over a year, you will lose people you liked, and gain people you could not have predicted. That
-is the actual shape of the work. The models who last are not the ones who never lose anyone;
-they are the ones who keep the door open and do not take the door personally.
+Over a year, you will lose people you liked and gain people you could not predict. That is the normal shape of the work. Models who last are not the ones who never lose anyone. They are the ones whose profile stays open and who do not take a departure as a personal attack.
 
 ## Checklist
 
-- [ ] No chase message immediately.
-- [ ] No checking their profile.
-- [ ] No public discussion of the absence.
-- [ ] One optional check-in after four to six weeks.
+- [ ] No chasing message sent straight away.
+- [ ] No repeated profile checks.
+- [ ] No public talk about the absence.
+- [ ] One optional check-in after 4 to 6 weeks.
 - [ ] Feeling named and shared with someone.
 - [ ] No work decisions made on a bad night.
-- [ ] Base widened so no single viewer is existential.
-- [ ] Fixable causes checked if several leave.
+- [ ] Base widened, so no single viewer is vital.
+- [ ] Fixable causes checked if several people leave.
 
 ## Sources
 
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 3 December 2026).
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
+- Stripchat Help Centre — [My Friends](https://support.stripchat.com/hc/en-us/articles/4410727860625-My-Friends) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).

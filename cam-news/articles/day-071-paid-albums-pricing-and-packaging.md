@@ -4,133 +4,109 @@ date: "2027-02-12"
 updated: "2027-02-12"
 category: "Monetisation"
 title: "Paid albums: pricing and packaging"
-description: "A paid album sells while you are asleep, so packaging matters more than price. How to group, price and describe an album people buy."
+description: "A paid album sells while you are asleep, so packaging matters more than price. Group, price and describe an album that people buy."
 status: "published"
 ---
 
 # Paid albums: pricing and packaging
 
-A paid album is the only product you sell that does not require you to be awake. That makes
-the packaging more important than the price: a badly organised album is a refund request, and
-a well-organised one sells again to the next person.
+A paid album is the only product you sell that does not need you to be awake. That makes packaging more important than price. A badly organised album produces complaints, and a well-organised one sells again to the next person.
 
-## What you can actually sell
+## What you can sell
 
-Stripchat's gallery article sets the parameters:
+Stripchat's [gallery article](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) sets the parameters:
 
-- **Photo albums** priced from **1 to 9,999 tokens**.
-- **Video galleries** priced from **1 to 9,999 tokens**.
-- **Audience options**: free for all, registered users, your friends list, or anyone who
-  pays the price you set.
-- **Fan Club albums** are also possible, accessible only to subscribers.
-- Gallery sales earnings are credited the same way as other tokens.
+- **Photo albums** priced from 1 to 9,999 tokens.
+- **Video galleries** priced from 1 to 9,999 tokens.
+- **Audience options**: free for all, registered users, your friends list, or anyone who pays the price you set.
+- **Fan Club albums**, available only to subscribers.
+- Gallery sales earnings are credited in the same way as other tokens.
 
-And one detail with a ranking consequence: you need **at least one public album with five
-photos** to gain a good StripScore.
+One detail has a ranking effect: you need at least 1 public album with 5 photos to gain a good StripScore.
 
-That last line should shape your whole gallery strategy. Your public album is not marketing
-decoration; it is a StripScore input.
+That line should shape your gallery plan. The public album is not decoration. It is a StripScore input.
 
-## The four-audience structure
-
-The most useful arrangement is not "free vs paid" but four tiers with different jobs:
+## Four audiences, four jobs
 
 | Audience | Job | What goes in it |
 |---|---|---|
-| Free for all | Prove you are real, feed StripScore | Five or more good, non-explicit images |
-| Registered users | Reward signing up | Slightly more, still safe |
-| Paid album | The actual product | Complete sets, best work |
+| Free for all | Prove you are real, feed StripScore | 5 or more good non-explicit images |
+| Registered users | Reward signing up | A little more, still safe |
+| Paid album | The product | Complete sets, best work |
 | Fan Club | Retention, not acquisition | Exclusive ongoing material |
 
-This structure means nobody hits a wall with nothing behind it. A visitor sees the free
-album, registers for a little more, and has an obvious next step that costs tokens rather
-than a decision.
+This structure means nobody hits a wall with nothing behind it. A visitor sees the free album, registers for a little more, and then finds an obvious next step that costs tokens.
 
 ## Pricing a paid album
 
-At $0.05 per token, 200 tokens is $10 gross. That is the frame to work in, not the token
-number.
+At USD 0.05 per token, 200 tokens is USD 10 gross. Work in that frame, not in the token number.
 
-Three approaches, all defensible:
+3 approaches, all reasonable:
 
-**Per-album, modest.** A low price (100–300 tokens) for a set of 15–30 images. Works if you
-publish often, because the volume does the earning.
+**Modest per album.** 100 to 300 tokens for a set of 15 to 30 images. Works if you publish often, because volume does the earning.
 
-**Per-album, premium.** A higher price for a genuinely finite, high-effort set — a themed
-shoot, a location, a costume. Works if the set is visibly different from the free material.
+**Premium per album.** A higher price for a finite, high-effort set such as a themed shoot, a location or a costume. Works if the set looks different from the free material.
 
-**Bundled series.** Several related sets as one purchase. Works if you have back catalogue
-and want to monetise it without new shooting.
+**A bundled series.** Several related sets in one payment. Works if you have a back catalogue and want to sell it without new shooting.
 
-What does not work: a high price for a small set that looks like the free album with two
-more photos. The complaint rate — and the refunds — will tell you.
+What does not work: a high price for a small set that looks like the free album with 2 more photos. Complaints and refund requests will tell you.
 
-## Packaging rules that reduce complaints
+## Packaging that reduces complaints
 
-- **Say how many images and what the theme is.** In the album description, not in chat.
-- **Do not reuse the free photos.** Duplicates read as a bait-and-switch.
+- **Say how many images there are and what the theme is.** Put it in the album description, not in chat.
+- **Do not reuse free photos.** Duplicates look like a bait-and-switch.
 - **Keep video and stills separate.** A mixed album is harder to price.
-- **Check the upload requirements** before you build a 60-image set that fails on
-  dimensions or file size.
-- **Publish dates.** "Set from March" tells a buyer what they are getting.
+- **Check the upload requirements** before you build a 60-image set that fails on dimensions or file size.
+- **Add the date.** "Set from March" tells a buyer what they are getting.
 
 ## What belongs in the free album
 
-This is where models under-invest. The free album is doing three jobs: proving you exist,
-satisfying the StripScore requirement, and giving a reason to buy.
+The free album does 3 jobs: it proves you exist, it meets the StripScore requirement and it gives a reason to buy.
 
 Include:
 
-- **A clear face or full-body image** — recognition.
-- **Variety of setting** — not five crops of the same photo.
-- **One recent image** so the album does not look abandoned.
+- **A clear face or full-body image**, for recognition.
+- **Variety of setting**, not 5 crops of one photo.
+- **One recent image**, so the album does not look abandoned.
 - **Nothing that gives away the paid set.**
 
-Five good photos beat thirty indifferent ones. The requirement is five; the standard is
-"would this make someone want more".
+5 good photos beat 30 indifferent ones. The requirement is 5. The standard is whether the album makes someone want more.
 
 ## Maintenance
 
-Paid albums decay:
+Paid albums age:
 
 - **Old sets lose value** as your look and quality change. Retire them or reprice them.
-- **Dead albums should be delisted**, not left at a price nobody pays.
-- **Seasonal sets** can be republished annually at the same price, which is free money if
-  the set was good.
-- **Fan Club albums need a cadence** — a new set monthly, or the subscription stops making
-  sense.
+- **Delist dead albums** rather than leaving them at a price nobody pays.
+- **Seasonal sets** can return each year at the same price if the set was good.
+- **Fan Club albums need a rhythm**, such as one new set a month, or the subscription stops making sense.
+
+One more detail from Stripchat: an album that a user has bought cannot be deleted, but you can hide it with the Unpublished status. Plan the set before you publish it.
 
 ## The ethical baseline
 
 Everything you sell must be:
 
-- **Yours** — representing you, not stock or someone else's work.
-- **As described** — count, theme, and content honest.
-- **Within the rules** — platform content rules apply to paid material exactly as they do to
-  public.
-- **With the right participants** — anyone appearing must meet the platform's requirements.
-
-## The realistic expectation
-
-Paid albums are not passive income in the sense of "publish once, earn forever". They are
-passive in the sense that they sell while you sleep, provided you keep publishing and keep
-the free album current. A gallery that has not changed in six months is a shop with the
-lights off.
+- **Yours**, representing you and not stock or someone else's work.
+- **As described**, with the count, theme and content honest.
+- **Within the rules.** Platform content rules apply to paid material as they do to public shows.
+- **With the right participants.** Anyone appearing must meet the platform's requirements.
 
 ## Checklist
 
-- [ ] Public album with five or more strong images.
-- [ ] Registered and paid tiers separated deliberately.
-- [ ] Prices framed in dollars at $0.05.
+- [ ] Public album with 5 or more strong images.
+- [ ] Registered and paid tiers separated on purpose.
+- [ ] Prices framed in dollars at USD 0.05.
 - [ ] Descriptions state count and theme.
 - [ ] No duplication between free and paid.
 - [ ] Upload requirements checked before a big shoot.
-- [ ] Fan Club album cadence defined.
+- [ ] Fan Club album rhythm defined.
 - [ ] Quarterly cull of dead sets.
 
 ## Sources
 
-- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 3 December 2026).
-- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 3 December 2026).
-- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
+- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [If you wish to remove any content or album from your gallery](https://support.stripchat.com/hc/en-us/articles/4410734453649-How-can-I-delete-an-album-photo-video-from-my-Gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

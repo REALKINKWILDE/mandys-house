@@ -5,107 +5,119 @@ updated: 2027-05-27
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 268
-description: "Discovery varies with the calendar — holidays, paydays, term times, weather. None of that is published, which means the only reliable seasonality data is your own."
-reading_time: 3
+description: "Peak times and seasonal traffic are not published, so the only seasonality data you can trust is your own. Here is how to collect it without guessing."
+reading_time: 4
 layout: post
 ---
-Discovery varies with the calendar — holidays, paydays, term times, weather. None of that is published,
-which means the only reliable seasonality data is your own.
+Traffic changes with the calendar. Holidays, paydays, term times and weather all move people in and
+out of rooms. Stripchat does not publish those patterns, so the only seasonality data you can rely
+on is your own.
 
 ## What is not published
 
-- **Peak times.** No platform publishes a demand curve.
-- **Seasonal traffic patterns** by country or category.
-- **Whether any particular week is "good".**
+Stripchat does not publish:
 
-Anyone offering these as fact is generalising from their own room, their own timezone and their own
-audience. That may be useful as a hypothesis; it is not data about you.
+- Peak times for a country or a category.
+- Seasonal traffic figures.
+- Whether a particular week is good or bad.
 
-## What you can observe
+Any model, studio or article that offers those as fact is generalising from one room, one timezone
+and one audience. That can be a useful hypothesis to test. It is not data about your room.
 
-Four weeks of your own record, per slot, gives you something no article can:
+## What you can record
 
-| Week | Slot | Hours | Tokens | Tokens/hr |
-|---|---|---|---|---|
-| 1 | Tue 8pm | | | |
-| 2 | Tue 8pm | | | |
+4 weeks of your own record, per slot, gives you something no article can:
 
-Twelve to sixteen rows is enough to see whether a slot is consistently better or just occasionally lucky.
+| Week | Slot | Hours | Tokens | Tokens per hour |
+| --- | --- | --- | --- | --- |
+| 1 | Tuesday 20:00 | | | |
+| 2 | Tuesday 20:00 | | | |
 
-## The patterns that tend to exist
+12 to 16 rows is enough to see whether a slot is consistently better or only occasionally lucky.
 
-Stated as hypotheses to test, not facts:
+## Patterns worth testing
 
-**Weekday vs weekend.** Weekends are often busier but more diffuse; weekdays often quieter but more
-loyal.
+Treat each of these as a hypothesis, not a fact:
 
-**Payday cycles.** Spending often clusters after paydays, which vary by country.
+- Weekday and weekend. Weekends may be busier and less focused. Weekdays may be quieter with more
+  regulars.
+- Payday cycles. Spending may cluster after paydays, and paydays differ by country.
+- Holidays. Some holidays bring more visitors. Others bring fewer, because people travel.
+- Term times. If your audience includes students, university calendars may matter.
+- Weather. Poor weather may keep people indoors. Good weather may do the opposite.
+- Platform events. Contests and seasonal categories change how busy a slot feels.
 
-**Holidays.** Some holidays produce more traffic; others produce less, because people are away.
+## How to test one pattern
 
-**Term times.** Where you have a student audience, university calendars matter.
+1. Hold your schedule constant for 8 weeks.
+2. Record tokens per hour for each slot.
+3. Mark anomalies: a holiday, a heatwave, a contest week.
+4. Compare like with like. Compare a holiday Tuesday with a normal Tuesday, not with last December's
+   total.
+5. Adjust one slot if a pattern holds for 8 weeks.
 
-**Weather.** Bad weather keeps people indoors; good weather does the opposite. This is real and it is
-invisible until you look.
+## Why seasonal thinking goes wrong
 
-**Platform events.** Contests and promotions change how crowded a slot feels.
+Three common errors:
 
-## How to test it
-
-**1. Hold your schedule constant for eight weeks.** No changes.
-
-**2. Log tokens per hour per slot.**
-
-**3. Mark the anomalies** — a holiday, a heatwave, a contest week.
-
-**4. Compare like with like.** A holiday Tuesday against a normal Tuesday, not against last December's
-total.
-
-**5. Adjust one slot** if a pattern holds for eight weeks.
-
-## Why seasonality is dangerous
-
-Three failure modes:
-
-**Blaming the season for a structural problem.** Two quiet weeks in January is not proof of a January
+Blaming the season for a structural problem. Two quiet weeks in January do not prove a January
 slump.
 
-**Using the season as an excuse to stop.** "Nobody's around in August" becomes a month off, which becomes
-a habit.
+Using the season as a reason to stop. "Nobody is around in August" becomes a month off, and the
+month off becomes a habit.
 
-**Over-fitting.** Changing your schedule every fortnight because a different week looked good.
+Overfitting. Changing your schedule every fortnight because a different week looked good.
 
-The guard against all three is the same: eight weeks, one metric, one change.
+The guard against all three is the same: 8 weeks, one measure, one change.
 
-## The annual view
+## The yearly view
 
-After a year you have something genuinely valuable: a calendar of your own room. You will know which
-months are strong and which are thin, and you can plan:
+After a year, you have a calendar of your own room. You will know which months are strong and
+which are thin. Then you can plan around them:
 
-- **Shoot in the thin months**, when there is no pressure to be live.
-- **Rest in the thin months**, deliberately.
-- **Go harder in the strong months**, without guilt about the rest.
+- Shoot content in the thin months, when there is less pressure to be live.
+- Rest in the thin months, on purpose.
+- Work more in the strong months, without guilt about the rest.
 
-That is a plan built on your data, not a guess about the market.
+One example of how this pays off. Suppose your records show that late August is always thin for
+your room. You can plan a two-week break for late August in June, tell regulars in July, and come
+back in September with new photos. The break costs you less because you chose it.
 
-## The honest summary
+## Why 8 weeks
 
-Seasonality is real and unmeasurable from outside. Log your own, for long enough to see it, and use it to
-plan the year rather than to explain a bad week.
+A single bad night can come from a late start, a slow connection or a busy evening elsewhere. 4
+weeks can still be a run of unusual weeks. 8 weeks gives you enough ordinary nights to see a
+pattern.
+
+The same period also protects you from the opposite error. Two strong weeks can make a schedule
+look better than it is. A 2-month record is boring, and boring is what makes it useful.
+
+That is a plan built on your own numbers rather than a guess about the market.
+
+## Seasonal categories
+
+Stripchat does run seasonal categories, and they are official events rather than rumours. The
+Christmas category and the Halloween category both appear on the main page during their event
+period. Stripchat announces the dates and application windows in Model News each year.
+
+The application process is documented. Go to the broadcasting page, then My Details, then Stream
+Specifics. Choose the category and upload a sample video. Check the current category article for the
+outfit and prop requirements, because a background decoration alone is not enough.
 
 ## Checklist
 
-- [ ] Eight weeks of constant schedule logged.
-- [ ] Tokens per hour recorded per slot.
+- [ ] 8 weeks of a constant schedule logged.
+- [ ] Tokens per hour recorded for each slot.
 - [ ] Anomalies marked.
 - [ ] Like-for-like comparisons used.
-- [ ] One adjustment only after eight weeks.
+- [ ] One adjustment made only after 8 weeks.
 - [ ] No season used as an excuse to stop.
-- [ ] Annual calendar started.
-- [ ] No external peak-time claims treated as data.
+- [ ] A yearly calendar started.
+- [ ] No outside peak-time claim treated as data.
 
 ## Sources
 
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 3 December 2026).
-- Stripchat Help Centre — [How to properly set up your mobile broadcasting](https://support.stripchat.com/hc/en-us/articles/33602991770129-How-to-properly-set-up-your-mobile-broadcasting) (checked 3 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 17 December 2026).
+- Stripchat Help Centre — [Christmas category](https://support.stripchat.com/hc/en-us/articles/15268563091345-Christmas-category) (checked 17 December 2026).
+- Stripchat Help Centre — [Halloween category](https://support.stripchat.com/hc/en-us/articles/15028068465809-Halloween-category) (checked 17 December 2026).

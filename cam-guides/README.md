@@ -57,7 +57,9 @@ fundamentals of ranking, discovery, conversion and retention.
 ### Level 2 — [Intermediate](intermediate/)
 The "advanced basics" the starter series doesn't cover: positioning and brand, offer
 architecture, advanced pricing and testing, production craft, chat and moderation,
-content systems, analytics, Fan Club, collaborations, and financial management.
+content systems, analytics, Fan Club, collaborations and financial management, plus
+feature, identity and Goal guides (toys, seasonal categories, non-nude, male models,
+couples, disability, Goals).
 → [Index](intermediate/README.md) · [Plan](intermediate/CONTENT-PLAN.md) · 18 guides
 
 ### Level 3 — [Advanced](advanced/)
@@ -71,7 +73,8 @@ operations, legal/tax for scale, and long-term sustainability.
 ### My.Club — [myclub](myclub/)
 A parallel pathway for the My.Club platform, which connects to a Stripchat account.
 Fifteen guides cover connecting accounts, verification, importing content, earning features,
-payouts, the Digital Twin, promotion, rules and studio accounts.
+payouts, the Digital Twin, promotion, rules and studio accounts, then playbooks for a first
+month, retention, pricing, video calls and a comparison with Stripchat.
 → [Index](myclub/README.md) · 15 guides
 
 ## Roadmap

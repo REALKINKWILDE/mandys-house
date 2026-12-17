@@ -5,104 +5,122 @@ updated: "2027-08-30"
 category: "StripScore & Discovery"
 status: "published"
 title: "The ethics of chasing rank"
-description: "Ranking pressure produces shortcuts, and nearly all of them are forbidden. Where the line sits, and why crossing it is also poor strategy."
+description: "Pressure to raise a ranking produces shortcuts, and most of them are prohibited. Here is where the line sits, and why crossing it is also poor strategy."
 ---
 
 # The ethics of chasing rank
 
-Ranking pressure produces shortcuts, and the shortcuts are almost all forbidden. This is a short list of
-where the line sits, and why crossing it is also bad strategy.
+Ranking pressure produces shortcuts. Almost all of the shortcuts are listed as violations in
+Stripchat's Community Guidelines. This is where the line sits, and why crossing it also costs you
+more than it gains.
 
-## Optimisation versus manipulation
+## Making the show better or faking the numbers
 
-**Optimisation** makes the thing you offer better: a clearer menu, a better album, a schedule people can
-plan around.
+Two kinds of change look similar from outside.
 
-**Manipulation** makes the measurement better without the thing being better: fake engagement, misleading
-claims, manufactured urgency that resets.
+Improving the offer means a clearer Tip Menu, a better gallery, a schedule people can plan around,
+a Topic that describes the show. The show is better, and any change in the numbers follows from
+that.
 
-The first is unambiguously fine. The second is where the platform rules live.
+Gaming the measure means fake engagement, misleading claims and urgency that resets every night.
+Nothing about the show is better. Only the number looks different.
 
-## What is explicitly prohibited
+The first is fine. The second is where the rules apply.
 
-From the Community Guidelines, several of the "growth" tactics people discuss are listed as violations:
+## What the guidelines prohibit
 
-- **Fake tipping.**
-- **Using fake interactive toys**, or passing them off as real.
-- **Advertising a toy as interactive when it is disconnected or not working.**
-- **Pre-recorded content presented as live** — though BRB screens and intro loops are fine if clearly not
-  live.
-- **Misleading titles for ticket or group shows.**
-- **Asking for or accepting payment methods other than those offered by the platform.**
-- **Advertising other live-streaming platforms or content subscription services.**
-- **Repeatedly sharing contact details** in a way that constitutes spam.
+Stripchat's Community Guidelines list these as violations:
 
-Notice the shape: every one of those inflates a metric — tips, engagement, attendance — without the
-underlying experience being real.
+- Fake tipping.
+- Using fake interactive toys, or advertising an interactive toy when it is disconnected or not
+  working. The interactive toys article says this can lead to a temporary suspension.
+- Pre-recorded content passed off as live. Stripchat says BRB screens and intro loops are fine as
+  long as it is completely clear they are not live.
+- Misleading titles for ticket or group shows.
+- Begging for tips to cover personal expenses such as rent or bills. Epic Goals are an exception to
+  that rule.
+- Asking for or accepting payment methods other than those the platform offers. The help page says
+  the violation is complete as soon as you share or accept the details.
+- Advertising other live-streaming platforms or content subscription services.
+- Advertising your room in other models' rooms.
+- Repeatedly sharing contact details in a short window, which Stripchat treats as spam.
+- Broadcasting from two or more accounts at the same time.
 
-## What is not prohibited but is corrosive
+Each one inflates tips, attendance or engagement without the experience behind it being real.
 
-- **Buying followers.** It corrupts the only measurement you have.
-- **"Only tonight" every night.** It works once and costs credibility permanently.
-- **Chasing milestones with countdowns.** It turns a relationship into a pledge drive.
-- **Comparing publicly.** It invites a race nobody wins.
-- **Following and unfollowing** to farm notifications.
+## Legal but corrosive
 
-## Why the ethics is also strategy
+Some habits break no rule and still cost you:
 
-Three reasons, all practical:
+- Buying followers. It spoils the only audience measure you have.
+- "Only tonight" every night. It works once and then costs credibility.
+- Countdowns to a milestone that resets. It turns a relationship into a pledge drive.
+- Public comparison with another model's visible numbers.
+- Following and unfollowing people to farm notifications.
 
-**1. The audience notices.** The people who spend the most are the ones most attuned to being played. They
-leave quietly, and they do not come back.
+These are not rule breaches. They are the slow version of the same mistake: looking after the
+number instead of the room.
 
-**2. Enforcement is asymmetric.** A violation can cost the account; the benefit was a fortnight of
-inflated numbers.
+## Why honesty is also strategy
 
-**3. Manipulation does not compound.** Trust does. A room built on real relationships keeps working after
-a quiet month; a room built on gimmicks needs a new gimmick.
+Three practical reasons, beyond the rules.
 
-## The specific pressure points
+The people who spend most are often the ones who notice being played. They leave quietly, and they
+do not come back.
 
-**The plateau.** When the number stops moving, the temptation to fake engagement arrives. That is the
-moment to re-read this list.
+Enforcement is uneven. A violation can cost the account, while the benefit was one inflated
+fortnight. The trade is bad even when it works.
 
-**The milestone.** When you are close to a number, countdowns appear. They are not worth it.
+Trust accumulates. A room built on real relationships keeps working through a quiet month. A room
+built on a gimmick needs a new gimmick every week.
 
-**The quiet night.** When nobody is tipping, "I'll tip myself" occurs to people. It is a defined violation
-and it is detectable.
+## The pressure points
 
-**The new feature.** When something new appears, someone will suggest a way to game it. Check the rules
-before adopting.
+Knowing when the temptation arrives helps you refuse it.
 
-## The test
+A plateau. When the number stops moving for a month, faking a little engagement starts to look
+reasonable. That is the moment to reread the list above.
 
-Before any growth tactic, ask:
+A milestone. When you are close to a round number, countdowns appear. They rarely help and they
+date quickly.
 
-1. **Is it true?** Does the claim match reality?
-2. **Is it in the guidelines?** Checked, not assumed.
-3. **Would I explain it to a regular?** If not, do not do it.
-4. **Would it still work if everyone knew?** If not, it is manipulation.
+A quiet night. With no tips arriving, tipping yourself crosses some people's minds. Stripchat lists
+fake tipping as a violation in the Community Guidelines.
 
-Four questions, thirty seconds.
+A new feature. Someone will always suggest a way to game a new tool. Read the rule before you try.
 
-## The honest summary
+## A test for any tactic
 
-You cannot control the ranking. You can control whether the thing being measured is real. Build the real
-thing; the number follows slowly, which is the only way it lasts.
+Before you try a growth idea, ask 4 questions:
+
+1. Is the claim true?
+2. Does the Community Guidelines page allow it? Check, do not assume.
+3. Would I explain this to a regular viewer?
+4. Would it still work if everyone could see how it was done?
+
+If the answer to question 4 is no, the tactic depends on being hidden. That is manipulation.
+
+## Common mistakes
+
+- Assuming a rule applies only to other people.
+- Copying a tactic from a room whose results you cannot see.
+- Treating a warning as a cost of doing business.
+- Using urgency that is not true.
+- Asking a viewer for a payment outside the platform, even as a favour.
 
 ## Checklist
 
-- [ ] Optimisation vs manipulation distinguished.
-- [ ] Prohibited list read.
-- [ ] No fake tips, fake toys, misleading titles.
-- [ ] No pre-recorded content as live.
-- [ ] No off-platform payments.
-- [ ] No purchased followers.
-- [ ] Countdowns and urgency kept true.
-- [ ] Four-question test applied to new tactics.
+- [ ] The difference between improving the show and faking the number is clear to me.
+- [ ] I have read the prohibited list.
+- [ ] No fake tips, fake toys or misleading titles.
+- [ ] No pre-recorded content presented as live.
+- [ ] No payments outside those the platform offers.
+- [ ] No bought followers.
+- [ ] Urgency and countdowns are true.
+- [ ] The 4-question test applied before any new tactic.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Use of interactive toys](https://support.stripchat.com/hc/en-us/articles/4410734295825-Use-of-interactive-toys) (checked 3 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Use of interactive toys](https://support.stripchat.com/hc/en-us/articles/4410734295825-Use-of-interactive-toys) (checked 17 December 2026).
+- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).

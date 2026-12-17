@@ -16,7 +16,7 @@ Stripchat describes revenue as roughly 50 to 80% of StripScore ([how StripScore 
 
 ## Start from unit economics
 
-Convert tokens to dollars before you judge any price, because Stripchat states that 1 token is USD 0.05 for the model.
+Convert tokens to dollars before you judge any price, because Stripchat states that 1 token is USD 0.05 for the model. The [token calculator]({{ '/tools/token-calculator/' | relative_url }}) does the conversion for any figure.
 
 | Tokens | USD value | Example use |
 |---|---:|---|
@@ -49,7 +49,7 @@ The Tip Menu article sets no price range, so the menu is where your own judgemen
 | Anchor | extended request, custom set | 120 to 300 |
 | Premium | long private show, bundle | 400 to 1,000 |
 
-If nothing sits between 100 and 1,000 tokens, that gap is where an interested viewer has no step to take. The offer ladder guide places these bands in order, from free chat to recurring income.
+If nothing sits between 100 and 1,000 tokens, that gap is where an interested viewer has no step to take. The offer ladder guide places these bands in order, from free chat to recurring income. The [pricing and money topic hub]({{ '/topics/pricing-money/' | relative_url }}) gathers this guide with the other money guides.
 
 A price band does not change the Tip Menu rule. Stripchat requires you to perform an item once a viewer pays for it. An anchor or premium band must hold an activity you are happy to perform, not one you would only accept for the money. The [offer ladder guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) sets out the rule and the refund route.
 
@@ -75,7 +75,7 @@ Minimum duration deserves attention, because it decides who takes the risk. A vi
 
 Stripchat also gives you 2 discount tools. A temporary discount on private shows runs once in 24 hours and cannot be cancelled while it is active. The discount applies to any viewer who starts during the discount window. Personal Offers target grey viewers who have not bought tokens and who visited on 2 consecutive days. The offer gives 30% off a first private or exclusive private show, and it stays available for 7 days from activation. Once shown to a viewer, the offer gives 10 minutes to accept. The [offer ladder guide sets out the full Personal Offers rules]({{ '/guides/intermediate/offer-architecture/' | relative_url }}).
 
-A short private show delivered well protects your private show rating, and viewers can see that rating after 10 ratings. A cheap, rushed show damages the factor that later buyers depend on.
+A short private show delivered well protects your private show rating, and viewers can see that rating after 10 ratings. A cheap, rushed show damages the factor that later buyers depend on. The [private shows and Cam2Cam pack]({{ '/resources/private-shows-and-cam2cam/' | relative_url }}) sets out what each format allows, including who can watch and who can record.
 
 ## Use Goals as a price with a deadline
 

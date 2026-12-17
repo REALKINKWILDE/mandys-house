@@ -1,7 +1,7 @@
 ---
 day: 8
 date: "2026-12-11"
-updated: "2026-12-11"
+updated: "2026-12-17"
 category: "Tips & Tricks"
 title: "Setting your first Stripchat Goal"
 description: "A Goal gives viewers a clear reason to tip and gives you a reward to deliver. Pick an amount you can finish, and write the show before the number."
@@ -64,7 +64,7 @@ Goal.
 ## Use it honestly
 
 - Mention the Goal at natural moments, not every ninety seconds.
-- Update the description as the reward gets closer, without changing the promise.
+- Write the Goal text before you go live, and do not edit it while the Goal is live. Change the next queued Goal instead.
 - When the Goal completes, deliver it and thank the room.
 
 You can queue up to five Goals before you start a broadcast. Stripchat says the next Goal

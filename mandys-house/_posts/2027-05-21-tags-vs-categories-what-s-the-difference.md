@@ -5,100 +5,112 @@ updated: 2027-05-21
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 262
-description: "Three different systems get called \"categories\" in casual conversation, and mixing them up produces bad decisions: tags, broadcaster category, and user leagues."
-reading_time: 3
+description: "Custom Tags, your broadcaster category and viewer leagues all get called categories. They are three different systems, and mixing them up leads to wasted work."
+reading_time: 4
 layout: post
 ---
-Three different systems get called "categories" in casual conversation, and mixing them up produces bad
-decisions: tags, broadcaster category, and user leagues. They do completely different things.
+Three separate systems get called "categories" in casual conversation: Custom Tags, your broadcaster
+category and viewer leagues. They are controlled by different people and they do different jobs.
 
-## 1. Custom Tags — your keywords
+## Custom Tags
 
-Stripchat's article is precise:
+Stripchat's article gives the rules for Custom Tags:
 
-- Added **before going live**, in the pop-up when you click Start Show.
-- Up to **seven per stream**.
-- Up to **25 characters** each.
-- **Letters, numbers and spaces only** — no special characters, no emoji.
-- You can create your own or choose from suggestions.
-- **Must not contain prohibited words or match existing categories.**
-- **Optional**, but recommended so more users can find you.
-- **Not translated** — they appear exactly as typed, in any language.
+- You add them before going live, in the pop-up when you click Start Show.
+- You can add up to 7 tags per stream.
+- Each tag can be up to 25 characters long.
+- Tags may contain only letters, numbers and spaces. Special characters and emoji are not allowed.
+- You can create your own tag or select one from the suggestions.
+- Tags must not contain prohibited words or match existing categories.
+- Custom Tags are optional, but Stripchat recommends them so more users can find you.
+- Tags are not translated. They appear exactly as you type them, in any language you choose.
 
-Tags are a **discovery** tool. They help the right viewer find you. They are not on the published
-StripScore factor list.
+Custom Tags are a discovery tool. Stripchat says accurate tags help viewers who are looking for
+specific content find your stream. Tags are not on the published StripScore factor list.
 
-## 2. Broadcaster category — where your points land
+## Your broadcaster category
 
-Separately, the platform runs its competitions by category: **Girls, Couples, Guys and Trans**, with the
-Girls' monthly contest split into regions.
+Stripchat runs the contests by category: Girls, Couples, Guys and Trans, with the Girls' monthly
+contest split into regions.
 
-The contests article says to **select the correct broadcaster gender before going live**, so your points
-are counted and stored in the right category.
+The Model Contests article asks models to select the correct broadcaster gender before going live.
+That setting decides where your StripPoints are stored. If the setting is wrong, your points land in
+a category where you are not competing.
 
-This is a structural setting, not a marketing one. Get it wrong and you are competing in a category that
-is not yours — which is worse than not competing.
+This is a structural setting rather than a marketing choice. Check it during your first month, then
+check it again after any profile change.
 
-## 3. User leagues — not yours at all
+## Viewer leagues
 
-A third thing entirely: viewers have leagues. Stripchat describes **Guests**, **Ultimate members**, and
-**seven leagues** covering 100 levels, from Grey upward. Users progress by earning XP, and from the second
-league upward the only way to earn XP is by spending tokens.
+Viewers have leagues of their own. Stripchat describes Guests, Ultimate members and 7 leagues that
+cover 100 levels in total, starting with Grey at level 1. Users earn experience points to move up,
+and from the second league upward the only way to earn experience points is by spending tokens.
 
-Useful for two reasons:
+Two parts of that matter to you:
 
-- **Grey users** have not yet purchased tokens, which is why "hide Grey users' messages" and "restrict
-  chat to token-buyers" exist.
-- **Ultimate members** are identifiable by an orange badge, and are the only users who can become
-  **Knights**.
+- Grey users have not yet purchased tokens. Stripchat offers a switch to hide Grey users' messages.
+  There is also a "Who can chat" panel where you choose who may type. The options are users who
+  have bought tokens or a subscription, or registered users with verified emails. Stripchat marks
+  the verified-email option as recommended.
+- Ultimate members have an orange badge, and only Ultimate users can become Knights. Stripchat says
+  you can have up to 25 Knights, and asks you to get the user's consent before you appoint one.
 
-None of that is something you set. It is information about who is in your room.
+None of the league system is yours to set. It tells you who is in the room.
 
 ## The comparison
 
-| System | Who controls it | What it does |
-|---|---|---|
-| Custom Tags | You, per stream | Discovery |
-| Broadcaster category | You, once | Contest placement |
-| User leagues | The platform | Tells you who is watching |
+| System | Who sets it | What it does |
+| --- | --- | --- |
+| Custom Tags | You, for each stream | Helps viewers find your show |
+| Broadcaster category | You, once | Places your contest points |
+| Viewer leagues | The platform | Shows who is watching |
 
-## The practical rules
+## Practical rules
 
-**Set the category once, correctly, before you go live.** Check it during your first month of streams.
+- Set your broadcaster category once, correctly, and check it after any profile change.
+- Use all 7 tags when you have 7 useful ones, and make them match the show you are about to do.
+- Do not use a tag that duplicates an existing category. Stripchat's rules prohibit it, and the
+  audience is already browsing that category.
+- Do not use tags to promise something you are not doing. A tag describes the next few hours.
+- Use the chat restrictions when the room needs them. Stripchat warns that limits on who can chat
+  can reduce traffic and chat activity. Banning or muting one rude viewer is often a better first
+  step.
 
-**Use all seven tags, every stream**, and change them to match what you are actually doing.
+## Why the confusion costs time
 
-**Do not tag around a category you are not in.** The rules prohibit tags that duplicate existing
-categories, and the audience mismatch is worse than the rule.
+- People try to fix a contest category problem with tags. No tag changes where your points are
+  stored.
+- People change their broadcaster category to fix a discovery problem. That only moves their points.
+- People hide Grey users to fix a spending problem. Stripchat notes that hiding Grey messages may
+  reduce chat activity, and it does not raise spend.
 
-**Do not use tags to signal something you are not doing.** A tag is a promise about the next two hours.
+Each system solves one problem. Using one for another explains a lot of weeks that feel like
+nothing is working.
 
-**Do not use Grey-user filtering reflexively.** The Help Centre notes hiding Grey messages may reduce chat
-activity. Use it when the room needs it, not as a default.
+## Common mistakes
 
-## Why the confusion costs money
-
-- **People use tags to fix a category problem.** No tag will put you in the right contest category.
-- **People change category to fix a discovery problem.** That just misplaces your points.
-- **People hide Grey users to fix a conversion problem.** It reduces the room's life without raising
-  spend.
-
-Each system fixes one thing. Using one for another is the pattern behind most "nothing works" weeks.
+- Using a comma or emoji in a tag, which the rules do not allow.
+- Repeating a category name as a tag.
+- Tagging for a show you are not doing.
+- Setting chat to token buyers only, then wondering why the room is quiet.
+- Making someone a Knight without asking them first.
 
 ## Checklist
 
 - [ ] Broadcaster category correct before going live.
-- [ ] Seven tags used each stream.
-- [ ] Tags within 25 characters, letters/numbers/spaces.
-- [ ] No tag duplicating a category.
-- [ ] Tags match the actual show.
-- [ ] One recurring tag for regulars.
-- [ ] Grey-user settings chosen deliberately.
-- [ ] Ultimate badge recognised in chat.
+- [ ] Up to 7 tags entered before the stream.
+- [ ] Tags within 25 characters, using letters, numbers and spaces.
+- [ ] No tag duplicating an existing category.
+- [ ] Tags match the show.
+- [ ] One recurring tag kept for regulars.
+- [ ] Chat restriction chosen on purpose.
+- [ ] Any Knight appointed with consent.
 
 ## Sources
 
-- Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 3 December 2026).
-- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat user-level system](https://support.stripchat.com/hc/en-us/articles/4410734472593-Stripchat-user-level-system) (checked 3 December 2026).
-- Stripchat Help Centre — [Hiding Grey users' messages](https://support.stripchat.com/hc/en-us/articles/4410727797777-Hiding-Grey-users-messages) (checked 3 December 2026).
+- Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 17 December 2026).
+- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat user-level system](https://support.stripchat.com/hc/en-us/articles/4410734472593-Stripchat-user-level-system) (checked 17 December 2026).
+- Stripchat Help Centre — [Hiding Grey users' messages](https://support.stripchat.com/hc/en-us/articles/4410727797777-Hiding-Grey-users-messages) (checked 17 December 2026).
+- Stripchat Help Centre — [Restricting the chat to specific users](https://support.stripchat.com/hc/en-us/articles/4410727792657-Restricting-the-chat-to-specific-users) (checked 17 December 2026).
+- Stripchat Help Centre — [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 17 December 2026).

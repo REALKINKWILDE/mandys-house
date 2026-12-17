@@ -72,7 +72,10 @@ layout: default
   {%- if th > 0 -%}{{ th }} h{% if tm > 0 %} {{ tm }} min{% endif %}{%- else -%}{{ tm }} min{%- endif -%}
 {%- endcapture -%}
 
-<link rel="stylesheet" href="{{ '/assets/css/hubs.css' | relative_url }}">
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/hubs.css' | relative_url }}?v={{ site.asset_version }}"
+>
 <main id="main">
   <section class="cover" data-cat="starter">
     <div class="cover__copy">

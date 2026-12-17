@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Stripchat glossary for models"
-subtitle: "Every term on this site, in plain English."
+subtitle: "The platform terms used on this site, in plain English."
 description: "Stripchat terminology explained in plain English: tokens, StripScore, StripPoints, private shows, Fan Club, chargebacks and more."
 permalink: /resources/glossary/
 eyebrow: "Reference"
@@ -63,7 +63,7 @@ Stripchat's own help centre is always the final word.
 
 <dl class="glossary">
   <dt id="token">Token</dt>
-  <dd>The virtual currency viewers spend. Stripchat states that <strong>1 token = $0.05 to
+  <dd>The virtual currency viewers spend. Stripchat states that <strong>1 token = USD 0.05 to
   the model</strong>. Every price you set is really a token price, so convert before you
   decide whether a number sounds worth it. The
   <a href="{{ '/guides/starter/how-stripchat-works/' | relative_url }}">how Stripchat works guide</a> walks through what that means for earnings.</dd>
@@ -80,8 +80,9 @@ Stripchat's own help centre is always the final word.
   <em>not</em> your StripScore and it doesn't directly buy placement.</dd>
 
   <dt id="revenue-per-hour">Revenue per hour</dt>
-  <dd>Exactly what it sounds like: tokens earned divided by hours broadcast. Because it's
-  the dominant StripScore input, a shorter, better hour usually beats a long, empty one.</dd>
+  <dd>Exactly what it sounds like: tokens earned divided by hours broadcast. It is the
+  StripScore input you can change most directly, so we recommend measuring it: a shorter,
+  better hour usually beats a long, empty one.</dd>
 
   <dt id="payout-threshold">Payout threshold</dt>
   <dd>The minimum balance you must reach before you can withdraw. Thresholds and schedules
@@ -101,7 +102,7 @@ Stripchat's own help centre is always the final word.
 
   <dt id="referral">Referral</dt>
   <dd>A programme where you earn 20% when a referred fan buys tokens, plus a one-time
-  reward when a referred non-studio model earns at least $200 and gets a payout (you must
+  reward when a referred non-studio model earns at least USD 200 and gets a payout (you must
   also be a non-studio model). Referral links may not be posted in your room chat or on
   your profile.</dd>
 </dl>
@@ -122,16 +123,62 @@ Stripchat's own help centre is always the final word.
 
   <dt id="goal">Goal</dt>
   <dd>A visible target viewers can tip toward. It gives a room a shared purpose and makes
-  small tips feel like progress.</dd>
+  small tips feel like progress. Up to 5 Goals can be queued before a stream. A completed
+  Goal you do not perform is a violation, and editing a Goal just before it completes counts
+  as misleading.</dd>
 
-  <dt id="epic-goal">Epic goal</dt>
-  <dd>A longer-running goal that can keep accumulating, including while you're offline.</dd>
+  <dt id="epic-goal">Epic Goal</dt>
+  <dd>A longer-running goal that can keep accumulating, including while you're offline.
+  Stripchat says an Epic Goal starts at 2,000 tokens, stays visible while you are offline,
+  and counts only tokens sent from the Epic Goal section. The begging rule exempts Epic
+  Goals, so a named project is allowed there.</dd>
 
   <dt id="private-show">Private show</dt>
   <dd>One-to-one paid time at your per-minute rate. Your private-show rating is a factor
   in your score, so a rushed cheap private can cost more than it earns.</dd>
 
-  <dt id="spy-show">Spy show</dt>
+  <dt id="exclusive-private">Exclusive Private</dt>
+  <dd>One-to-one paid time at 8 to 150 tokens per minute. It can include extra activities
+  you define and a Cam2Cam option, and no one can spy on it. The
+  <a href="{{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}">pricing guide</a>
+  lists the limits.</dd>
+
+  <dt id="cam2cam">Cam2Cam</dt>
+  <dd>A private show where the viewer turns on a camera and microphone so you see and hear
+  each other. Stripchat's range is 8 to 250 tokens per minute, and no one can spy on it.
+  Recording a Cam2Cam show needs the consent of every participant.</dd>
+
+  <dt id="minimum-duration">Minimum duration</dt>
+  <dd>A floor you set in the Pricing panel for a Private or Exclusive Private show. If the
+  viewer leaves early, they still pay for the agreed minutes; if you stop early, they pay
+  only for the minutes used. It does not apply when there is a technical problem.</dd>
+
+  <dt id="personal-offers">Personal Offers</dt>
+  <dd>A Stripchat feature that offers a discount to viewers who have visited on 2
+  consecutive days and have never bought tokens. It gives one 30% discount on a first
+  Private or Exclusive Private show. Switch it on in My Details; the viewer sees it for 7
+  days and has 10 minutes to accept once it is opened. The
+  <a href="{{ '/guides/advanced/lifecycle-conversion/' | relative_url }}">viewer stages guide</a>
+  covers when it appears.</dd>
+
+  <dt id="record-show">Record Show</dt>
+  <dd>The switch in My Show Controls that lets viewers record your public show at a price
+  per minute you set. A camera icon marks who is recording, the recording stops for everyone
+  when a Private starts, and the top quality is 720p.</dd>
+
+  <dt id="extensions">Extensions</dt>
+  <dd>Installable room tools in the Extensions Library on the broadcasting page. They include
+  the Welcome Bot, Tip Reaction Bot, Announcement Bot, Wheel of Fortune, Polls, Reactions and
+  the Battleship game. Stripchat describes them as engagement tools, not a guarantee of
+  higher earnings. The
+  <a href="{{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}">extensions guide</a>
+  covers the settings.</dd>
+
+  <dt id="tip-menu-preset">Tip Menu preset</dt>
+  <dd>A saved Tip Menu kept in your Tip Menu panel. Stripchat lets you save up to 5 presets
+  and edit them at any time, so one menu can be used again without rebuilding the list.</dd>
+
+  <dt id="spy-show">Spy show <span id="spy-mode">(also called spy mode)</span></dt>
   <dd>Other viewers watching a private show without chatting, if you allow it. Stripchat
   lets users spy free for the first 15 seconds, then decide whether to pay to continue;
   spying users cannot write to you. You set a per-minute spy price, and using spy mode
@@ -168,6 +215,33 @@ Stripchat's own help centre is always the final word.
   <dd>A keyword attached to your profile or broadcast that helps viewers find you. Use the
   ones that accurately describe your show; misleading tags hurt retention.</dd>
 
+  <dt id="interests">Interests</dt>
+  <dd>Profile categories a viewer can search by, set at My Profile &gt; My Information &gt;
+  Interests. Choose the ones that describe you and the show you run, because a viewer who
+  searches by a tag expects to find it.</dd>
+
+  <dt id="custom-tags">Custom Tags</dt>
+  <dd>Short labels you enter before a stream to describe that night's show. Stripchat allows
+  up to 7 tags of up to 25 characters each, using letters, numbers and spaces. They are not
+  translated. The
+  <a href="{{ '/guides/starter/build-your-profile/' | relative_url }}">profile guide</a>
+  covers the rules.</dd>
+
+  <dt id="stream-specifics">Stream Specifics</dt>
+  <dd>The panel on the broadcasting page, under My Details, where you apply for a special
+  category and select an approved one before a stream. Most applications need a short sample
+  video of the real show. The
+  <a href="{{ '/guides/intermediate/seasonal-and-special-categories/' | relative_url }}">special categories guide</a>
+  walks through the application.</dd>
+
+  <dt id="flirting-mode">Flirting Mode</dt>
+  <dd>Stripchat's non-nude mode for public shows, switched on at My Profile &gt; Flirting
+  Mode. Nudity and sexual activity move to the paid and private parts of your profile. Your
+  room is placed in the Flirting category, and Stripchat says stream quality should be at
+  least 720p. The
+  <a href="{{ '/guides/intermediate/non-nude-and-flirting-mode/' | relative_url }}">non-nude guide</a>
+  lists the public show rules.</dd>
+
   <dt id="new-model-window">New Model window</dt>
   <dd>Stripchat's promotion for new models: up to 30 days and 80 streaming hours, ending
   when either limit is reached. It gives a “NEW” badge and placement in the New Models
@@ -178,6 +252,26 @@ Stripchat's own help centre is always the final word.
   <dd>Short competitions, including a 3-Hour Contest every three hours and a Monthly
   Contest based on StripPoints. The 3-Hour ranking uses tokens earned and unique paying
   viewers in that window; offline tips and tokens from monetized content do not count.</dd>
+
+  <dt id="boost-time">Boost Time</dt>
+  <dd>A Stripchat event that doubles StripPoints. Stripchat publishes separate links for
+  girls, men, couples and trans performers. It changes the numbers, so note it when you
+  review a test or a contest window.</dd>
+
+  <dt id="king">King</dt>
+  <dd>Stripchat's label for the highest tipper in 12 hours of broadcasting in your room. You
+  set the minimum tokens it takes to become King, from 0 to 500 tokens or a custom amount,
+  and you can change that setting only while you are offline. The Tip Reaction Bot can thank
+  each new King.</dd>
+
+  <dt id="knights">Knights</dt>
+  <dd>Trusted Ultimate users you appoint to mute another user for 24 hours. Stripchat limits
+  you to 25 and asks you to get consent first. You appoint them from the chat user card.</dd>
+
+  <dt id="blocked-words">Blocked Words and Phrases</dt>
+  <dd>A filter of up to 300 words or phrases, in any language, that hides those messages from
+  you and from the rest of the room. The sender still sees their own text. Set it in Settings
+  and Privacy.</dd>
 
   <dt id="lurker">Lurker</dt>
   <dd>A viewer who watches without chatting or spending. Most of your audience, most of the
@@ -217,8 +311,56 @@ Stripchat's own help centre is always the final word.
 
   <dt id="model-release">Model release</dt>
   <dd>A signed consent form from anyone else who appears on camera. No release, no
-  broadcast — this is the rule that ends careers when it's ignored. The
+  broadcast: ignoring it can break the platform rules and leave you without a consent record.
+  The
   <a href="{{ '/guides/starter/streaming-with-other-people/' | relative_url }}">streaming with other people guide</a> covers releases and guest limits.</dd>
+
+  <dt id="account-holder">Account Holder</dt>
+  <dd>The first approved person on a Stripchat account. Stripchat sets the role
+  automatically and does not change it later. On a group account the Account Holder must be
+  on camera during every stream; on an independent account, Stripchat pays only the Account
+  Holder. The
+  <a href="{{ '/guides/starter/streaming-with-other-people/' | relative_url }}">accounts guide</a>
+  covers the rules.</dd>
+
+  <dt id="current-show-persons">Current Show Persons</dt>
+  <dd>The panel on the My Details tab in the broadcast preview where you list who is
+  streaming with you. You select the same people in the confirmation panel after you click
+  START SHOW. On a group account, a missing Account Holder is a rule breach.</dd>
+
+  <dt id="studio-account">Studio account</dt>
+  <dd>A Stripchat account attached to a studio. An account created by a studio belongs to the
+  studio, and only the studio can detach it. Stripchat pays the studio, and the studio pays
+  the models. The
+  <a href="{{ '/guides/advanced/studio-agency-operations/' | relative_url }}">studio guide</a>
+  lists what to check before you join one.</dd>
+</dl>
+
+## My.Club
+
+<dl class="glossary">
+  <dt id="membership">Membership</dt>
+  <dd>The paid subscription that lets a fan join a My.Club creator's club. Creators keep 80%
+  of membership fees, tips and content sold through messages; check the current terms for
+  other features.</dd>
+
+  <dt id="request-menu">Request Menu</dt>
+  <dd>My.Club's menu of made-to-order items, such as a custom photo set or video, each with a
+  scope, a price and a delivery period. A purchased request is refunded automatically if you
+  miss the period. It is not a Stripchat Tip Menu. The
+  <a href="{{ '/guides/myclub/myclub-earning-features/' | relative_url }}">My.Club earning features guide</a>
+  covers the settings.</dd>
+
+  <dt id="dream-goal">Dream Goal</dt>
+  <dd>A My.Club goal feature. My.Club's rules ban asking users to cover personal expenses and
+  name the Dream Goal as the exception, for a project such as a car, a house or a trip.</dd>
+
+  <dt id="digital-twin">Digital Twin</dt>
+  <dd>My.Club's AI copy of a creator's profile. It answers fan messages and offers media for
+  sale, using the notes, voice recording and photos the creator supplies. The creator can
+  switch it off. The
+  <a href="{{ '/guides/myclub/myclub-digital-twin/' | relative_url }}">Digital Twin guide</a>
+  covers setup.</dd>
 </dl>
 
 ## Tech
@@ -245,6 +387,13 @@ Stripchat's own help centre is always the final word.
   <dt id="latency">Latency</dt>
   <dd>The delay between an action and viewers seeing it. Lower latency makes tips feel
   responsive, which matters for interactive shows.</dd>
+
+  <dt id="plasma-streaming">Phone streaming (Plasma Streaming)</dt>
+  <dd>Stripchat's mobile app for broadcasting, which Stripchat describes as external
+  streaming software like OBS. Stripchat recommends an iPhone 12 or newer on iOS 18 or later,
+  or an Android device on Android 10 or above. The
+  <a href="{{ '/guides/starter/equipment-tech-setup/' | relative_url }}">cam setup guide</a>
+  covers when a phone is enough.</dd>
 </dl>
 
 <p class="callout"><strong>One caveat.</strong> Platform terms, thresholds and feature

@@ -49,7 +49,7 @@ The right choice depends on where you live, your income and your risk. A company
 
 ## Banking and records
 
-Keep work money apart from personal money from the first payment. A separate business account and a ledger (I10) make tax, disputes and partner checks simpler. Read [how to keep monthly records and a tax reserve]({{ '/guides/intermediate/financial-management/' | relative_url }}) for the routine.
+Keep work money apart from personal money from the first payment. A separate business account and a ledger (I10) make tax, disputes and partner checks simpler. Read [how to keep monthly records and a tax reserve]({{ '/guides/intermediate/financial-management/' | relative_url }}) for the routine, and the [records, tax and payouts pack]({{ '/resources/tax-and-records/' | relative_url }}) for a ledger layout and monthly close.
 
 Stripchat sends payouts every Tuesday, and every other Tuesday for international wire transfer. A change to your payment settings on Monday or Tuesday cancels that week's payout. Check the minimum amount and the delivery time for your method on the current payment help page, because both differ by method.
 
@@ -80,7 +80,7 @@ Put the split in writing before the work, not after the first payment. If a cont
 - Consider registering your **stage name or brand** as a trademark where the name has value.
 - Keep **consent records** for everyone who appears in content you distribute.
 
-When someone reposts your content without permission, use the platform's takedown route as well as the host's own reporting process. Stripchat offers a DMCA protection request under Settings and Privacy, where you list the addresses that copy your content. Stripchat says removal can take a few months, and the service is run by a third party that Stripchat does not control. **Takedown is a process, not a guarantee.** Copies can multiply faster than they are removed.
+When someone reposts your content without permission, use the platform's takedown route as well as the host's own reporting process. Stripchat offers a DMCA protection request under Settings and Privacy, where you list the addresses that copy your content. Stripchat says removal can take a few months, and the service is run by a third party that Stripchat does not control. **Takedown is a process, not a guarantee.** Copies can multiply faster than they are removed. The [takedown and leak response pack]({{ '/resources/takedown-and-leaks/' | relative_url }}) holds the evidence log and the wording for a request.
 
 ## Privacy and data
 
@@ -111,7 +111,7 @@ Your payments history is the source document for the return. A bookkeeper or acc
 - Keep records of consent for recording and distribution. The Guidelines say recording a video call show needs the consent of every participant.
 - The platform bans arranging in-person meetings through Stripchat. Local law on meetings, advertising and content applies separately.
 
-A platform violation here can risk a ban and create legal exposure. Read the verification steps in the [sign-up and security guide]({{ '/guides/starter/signup-verification-security/' | relative_url }}) if a new person joins the account.
+A platform violation here can risk a ban and create legal exposure. Read the verification steps in the [sign-up and security guide]({{ '/guides/starter/signup-verification-security/' | relative_url }}) if a new person joins the account. The [recordings and consent pack]({{ '/resources/recordings-and-consent/' | relative_url }}) gathers the recording rules and the consent fields to keep.
 
 ## Keep a compliance file
 

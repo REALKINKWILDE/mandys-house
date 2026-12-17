@@ -4,99 +4,93 @@ date: "2027-07-30"
 updated: "2027-07-30"
 category: "Industry Updates"
 title: "VR and immersive cams"
-description: "VR is the one future-of-camming claim that comes with documentation instead of speculation. It exists, it has requirements, and it has costs."
+description: "Virtual reality streaming exists on Stripchat, with its own equipment, fees and audience limits. What the Help Centre says before you spend money."
 status: "published"
 ---
 
 # VR and immersive cams
 
-VR is the one "future of camming" claim that comes with documentation instead of speculation. It exists,
-it has requirements, and it has a cost structure most people do not know about.
+Virtual reality is one of the few future-of-camming ideas with a help article behind it. VR streaming exists, it has requirements, and it comes with a fee that most people do not expect.
 
-## What the platform says
+## What Stripchat documents
 
-From the Help Centre:
+- **VR streaming is available from a model account.** You need the right setup.
+- **The platform recommends a specific VR camera**, and points to that provider's setup instructions. Stripchat says it cannot guarantee stream quality with other devices, though another VR camera can be used.
+- **Stereo streaming uses more bandwidth** than a normal stream, because it sends 2 camera feeds. A stable connection is required.
+- **You can preview the stream** from the viewer's perspective before you go live.
+- **A Private VR show can have its own price**, separate from a regular Private show.
+- **VR earnings appear on your Earnings page.**
 
-- **VR streaming is available from your model account.** You need the right setup.
-- **A Dreamcam VR camera is recommended**, with Dreamcam's setup instructions. The platform notes it
-  cannot guarantee stream quality with other devices, though another VR camera can be used.
-- **Stereo streaming uses more bandwidth** than a regular 2D stream, because it sends two camera feeds.
-  A stable connection is essential.
-- **Viewers do not need an app or a PC.** They watch through the headset's built-in browser.
-- **You can preview the stream from the viewer's perspective.**
-- **A Private VR show can be priced differently** from a regular Private show.
-- **The VR provider charges a fee** on tokens earned from VR streams. It appears in a **VR fee** column,
-  is deducted **every Monday** for the previous week, and is deducted before tokens reach a studio.
-- **VR earnings are visible on the Earnings page.**
+The [VR streaming article](https://support.stripchat.com/hc/en-us/articles/52483317908241-How-does-VR-streaming-work) (checked 17 December 2026) is short, and worth reading before you buy equipment.
 
-That last cluster is the part people miss: VR is not simply a better camera. It is a different revenue
-arrangement with a provider fee.
+## The fee that changes the maths
 
-## The hardware side
+A VR provider charges a fee on tokens earned from VR streams. Stripchat shows the amount in a VR fee column, and deducts it every Monday for the previous week.
 
-Viewing devices are listed by the platform, which is useful because it tells you who can actually watch
-you:
+For a studio account, the fee is taken before tokens reach the studio, and it is not charged twice.
 
-- **Recommended:** Meta Quest, Quest 2, Quest 3, Quest 3S, Quest Pro; Meta Rift and Rift S; Apple Vision
-  Pro.
-- **Supported with possible limitations:** Valve Index, HP Reverb, HTC Vive Pro and Vive Pro 2, Pico 4,
-  and newer Android devices with Cardboard support.
+The fee detail matters. A VR stream is not simply a better camera. VR is a different payment arrangement, so compare your VR earnings after the fee with your normal hourly rate.
 
-An audience without headsets cannot watch. That is the single biggest constraint on a VR show.
+## Who can watch
 
-## The economics, honestly
+A viewer needs a headset. Stripchat says viewers do not need to install an app or connect a headset to a computer, because they watch through the headset's built-in browser.
 
-- **Higher bandwidth** means a better connection than a 2D stream needs.
-- **A provider fee** reduces the effective return per token.
-- **A smaller addressable audience**, because headsets are not universal.
-- **A differentiated offer**, which can command a different private price.
+The Help Centre lists recommended headsets and other devices that work with some limits. The list is useful because it shows the size of the audience. A viewer without a headset cannot watch your VR stream at all.
 
-Whether that is worth it depends on your audience. If your regulars are excited by the format, it is a
-differentiator. If they are on phones, it is a novelty you will run twice.
+## Bandwidth and setup
 
-## What to test before committing
+The platform gives general guidance for ordinary streams: at least 4 Mbps upload for standard definition and 10 Mbps for high definition. VR needs more than that, because stereo doubles the video.
 
-1. **Ask the room.** "Would you watch in VR?" A handful of enthusiastic yeses is a signal; silence is
-   also a signal.
-2. **Check the connection.** Stereo doubles the feed. Run the speed test.
-3. **Do a short VR stream** before scheduling a themed night.
-4. **Watch the fee line.** Understand what it takes before you decide it is worth repeating.
-5. **Compare per-hour yield** with a normal stream, not with a fantasy number.
+Test your connection before a scheduled VR night. A dropped frame in a headset is harder to ignore than a small stutter on a laptop screen.
 
-## The safety framing
+## Questions to ask your room first
 
-VR does not change the basics:
+1. Does anybody here own a headset?
+2. Would you watch a VR show if I scheduled one?
+3. Which evenings would work for a shorter, experimental stream?
 
-- **Everyone appearing must be verified on the account.** Two camera feeds do not change that.
-- **Your limits are unchanged.** A private show is a private show.
-- **The room is still the room.** Set expectations about what a VR show is before you run one.
+A handful of enthusiastic answers is a signal. Silence is also a signal, and it costs nothing to hear.
+
+## Test before you invest
+
+1. **Ask the room.**
+2. **Check the connection and run a speed test.**
+3. **Try one short VR stream** rather than a themed event.
+4. **Read the VR fee line** on your earnings page afterwards.
+5. **Compare earnings per hour** with a normal stream.
+
+If the result is close to your usual rate, VR is a feature you can offer occasionally. If the audience is not there, a second camera will not create one.
 
 ## What VR does not fix
 
-- **An empty room.** Novelty does not buy an audience.
-- **A weak profile.** The funnel is the same.
-- **Bad audio.** Stereo video with poor sound is a worse experience than good 2D.
+- **An empty room.** New equipment does not bring viewers.
+- **A weak profile.** The path from clip to profile to room stays the same.
+- **Poor audio.** Stereo video with bad sound is a worse experience than good ordinary video.
 
-## The honest summary
+## Safety and rules
 
-VR is real, documented, and narrow. It is a genuine differentiator for an audience that owns headsets,
-sold through a provider with a fee, requiring more bandwidth than anything else on the platform. Try it
-once before you build a strategy on it.
+VR changes the camera, not the rules. Everyone who appears must be verified on the account, and only registered people may appear. Your limits stay yours, and a private show is still a private show.
+
+Set expectations before you run a VR stream. Tell viewers what the show includes and how long it lasts, so nobody arrives expecting something else.
+
+## What to expect
+
+VR is real, documented and narrow. It suits a room with viewers who already own headsets. It costs more bandwidth, it carries a provider fee and it needs equipment that most models do not own. Try it once before you build a plan around it.
 
 ## Checklist
 
-- [ ] Audience asked before investing.
+- [ ] Room asked before any spending.
 - [ ] Compatible camera and setup confirmed.
 - [ ] Connection tested for stereo.
-- [ ] Preview used from the viewer's perspective.
+- [ ] Viewer perspective preview checked.
 - [ ] VR fee understood before pricing.
-- [ ] Private VR price set deliberately.
-- [ ] Short test stream completed.
-- [ ] Per-hour comparison done afterwards.
+- [ ] Private VR price set on purpose.
+- [ ] One short test stream completed.
+- [ ] Hourly comparison done afterwards.
 
 ## Sources
 
-- Stripchat Help Centre — [How does VR streaming work?](https://support.stripchat.com/hc/en-us/articles/52483317908241-How-does-VR-streaming-work) (checked 3 December 2026).
-- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre: [How does VR streaming work?](https://support.stripchat.com/hc/en-us/articles/52483317908241-How-does-VR-streaming-work) (checked 17 December 2026).
+- Stripchat Help Centre: [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 17 December 2026).
+- Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

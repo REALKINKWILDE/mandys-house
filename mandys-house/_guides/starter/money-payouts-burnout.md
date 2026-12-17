@@ -22,7 +22,7 @@ Stripchat's Help Centre states that 1 token is USD 0.05 for the model. Convert a
 - 100 tokens is USD 5.00.
 - 1,000 tokens is USD 50.00.
 
-Those numbers are gross, before tax, currency conversion and fees. Stripchat's payout article describes the model's share as averaging above 55% of what users spend. The article also explains that the share changes with the size of the token package. The token value for the model stays at USD 0.05. Your token count is the figure you control. For menu prices, read [what a token is worth]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}).
+Those numbers are gross, before tax, currency conversion and fees. Stripchat's payout article describes the model's share as averaging above 55% of what users spend. The article also explains that the share changes with the size of the token package. The token value for the model stays at USD 0.05. Your token count is the figure you control. For menu prices, read [what a token is worth]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}). The [token calculator]({{ '/tools/token-calculator/' | relative_url }}) converts any token count in either direction.
 
 ## Slow months and quiet days are normal
 
@@ -53,11 +53,11 @@ Do not plan a rent payment around the morning a payout may arrive, and budget fr
 
 A spreadsheet with 1 row per stream answers most money questions later. Use columns for the date, hours live, tokens earned, the USD value and a short note.
 
-- Revenue per hour is the USD value divided by the hours live.
+- Revenue per hour is the USD value divided by the hours live, and the [revenue per hour calculator]({{ '/tools/revenue-per-hour/' | relative_url }}) turns that into a monthly range.
 - Keep receipts for anything you buy for the work: lighting, a microphone, props, a share of your internet.
 - Save the statement each time a payout arrives.
 
-Check the totals once a week, because 10 minutes on a Sunday saves an afternoon with your tax forms.
+Check the totals once a week, because 10 minutes on a Sunday saves an afternoon with your tax forms. The [records, tax and payouts pack]({{ '/resources/tax-and-records/' | relative_url }}) has a ledger layout and a monthly close you can copy.
 
 ## Tax
 

@@ -5,130 +5,97 @@ updated: "2027-02-05"
 category: "Monetisation"
 series: "Pricing Psychology — Part 4"
 title: "Pricing Psychology 4: private pricing"
-description: "Private show pricing is the least forgiving number on your account. It shapes your rating, your StripScore, and how long each session lasts."
+description: "Private show pricing shapes your rating, your StripScore and how long each session lasts. Set a per-minute rate from your own floor."
 status: "published"
 ---
 
 # Pricing Psychology Part 4: Private show pricing per minute
 
-Private pricing is the least forgiving number on your account, because it is the one that
-compounds — into your rating, your StripScore, and how long each session actually lasts.
+Private show pricing is the number on your account that compounds. It affects your Private show rating, your StripScore and how long each session lasts.
 
 ## The mechanics
 
-Stripchat's **Pricing** panel, under My Details on the broadcasting page, holds your rates
-for Private shows, Exclusive Private shows, Group shows, Ticket shows, Spy mode and VR
-privates. Private rates are per minute.
+Stripchat's **Pricing** panel sits under My Details on the broadcasting page. It holds your rates for Spying, VR Privates, Group shows, Ticket shows, Private shows and Exclusive Private shows. Private rates are per minute.
 
-Three things models frequently miss:
+Three details that models often miss:
 
-- **Spies can enter a Private show.** A private show is not necessarily two people.
-- **Spy mode has its own price**, set separately, and Stripchat's article describes a range
-  of 4–60 tokens per minute. Viewers get 15 seconds free before deciding to pay.
-- **A temporary discount exists**, but it is constrained: you can set one once in 24 hours,
-  it cannot be cancelled mid-period, and a viewer who starts during the discount continues
-  paying the discounted per-minute rate even after the period ends.
+- **Spies can enter a Private show.** A Private show is not always 2 people. Stripchat says a viewer can watch the first 15 seconds free, once per show, and then pays the spying rate.
+- **Spying has its own price.** The [Spy mode](https://support.stripchat.com/hc/en-us/articles/4410734311441-What-is-Stripchat-Spy-mode-and-how-to-use-it) article says the price can range from 4 to 60 tokens per minute, or you can choose not to offer it.
+- **A temporary discount exists, with limits.** You can set one once in 24 hours. You cannot cancel it while it is active. A viewer who starts a Private show during the discount pays the discounted per-minute rate even after the discount period ends.
 
-That last one is the most expensive detail in this article. A discount set for ten minutes
-can sell an hour at the lower rate.
+That last point is the most expensive detail in this article. A discount set for 10 minutes can sell an hour at the lower rate.
 
 ## Price the minute, not the show
 
-At $0.05 per token, a 6-token-per-minute rate is $0.30 per minute, or $18 an hour, gross.
-A 12-token rate is $36 an hour. A 30-token rate is $90 an hour.
+At USD 0.05 per token, a 6-token rate is USD 0.30 per minute, or USD 18 an hour gross. A 12-token rate is USD 36 an hour. A 30-token rate is USD 90 an hour.
 
-Those figures are the platform's stated token value applied arithmetic, not earnings
-promises, and they are before tax. But they let you answer a question most models avoid:
-**what is my time worth to me?**
+Those figures apply the platform's stated token value. They are not earnings promises, and they are before tax. They still answer a question many models avoid: what is my time worth?
 
-Write down three numbers before you open the panel:
+Write 3 numbers before you open the panel:
 
 1. The lowest per-minute rate you would not resent.
 2. The rate you would be pleased with.
-3. The rate you would feel is ambitious but fair.
+3. The rate you would call ambitious but fair.
 
-Your price belongs between (1) and (3). Never below (1) — resentment shows up on camera
-long before it shows up in a spreadsheet.
+Your price belongs between the first number and the third. Do not go below the first. Resentment shows on camera before it shows in a spreadsheet.
 
-## Why cheap privates hurt
+## What a viewer is buying
 
-The temptation is to price low to get volume. The arithmetic usually fails:
+Not minutes. A viewer is buying:
 
-- **Time is fixed.** Two cheap sessions do not equal one good one; they equal two blocks of
-  your evening.
-- **Spies multiply the cost.** A low rate is multiplied by however many people are watching
-  and whatever the session length becomes.
-- **The rating is at stake.** Stripchat describes the Private show rating as visible once at
-  least ten people have rated you, and says a rating between 4 and 5 can put you in the
-  Best for Privates category, based on votes over the past six months. A cheap, rushed
-  session is not usually a well-rated one.
-- **It anchors you.** Regulars learn the low price, and every future increase becomes a
-  negotiation.
+- **Attention with a smaller audience**, because spies may be present.
+- **Specific activities** from your Private menu, which lists what you will perform.
+- **A rating opportunity.** Session quality matters more than length.
 
-None of that argues for a high price. It argues for a **considered** one.
+Stripchat's [Private menu](https://support.stripchat.com/hc/en-us/articles/4410727717265-What-is-the-Private-menu) article says custom activities also make your profile discoverable in search. The menu is doing marketing as well as pricing.
 
-## The discount, used properly
+## The rating is part of the price
 
-The temporary discount is a real tool, but treat it as a scheduled promotion, not a panic
-button:
+Stripchat describes the [Private show rating](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) in specific terms. It becomes visible when at least 10 people have rated you, and a voter must spend at least 2 minutes in a Private show. A rating between 4 and 5 can place you in the Best for Privates category, which uses votes from the past 6 months.
 
-- **Set it once a week, not once a day.** You only get one per 24 hours.
-- **Make the window long enough to be seen, short enough to matter.** Ten minutes at a
-  quiet hour is wasted; a two-hour happy hour is legible.
-- **Accept the lock-in.** Anyone who starts during it keeps the rate. If that is
-  unacceptable at your numbers, do not discount.
-- **Announce it in the Topic**, so it is a published offer rather than a secret.
+The [StripScore](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) article lists Private show rating among the factors. A rushed session is rarely a well-rated one.
 
-## What the viewer is buying
+## Use the discount on purpose
 
-Not minutes. They are buying:
+The temporary discount is a tool. Treat it as a scheduled promotion rather than a rescue.
 
-- **Attention without an audience** — or with a smaller one, since spies exist.
-- **Specific activities** — from your Private menu, which lists what you will actually do.
-- **A rating opportunity**, which is why the session quality matters more than the length.
+- **Set it once a week, not once a day.** You get one per 24 hours.
+- **Choose a window that can be seen.** A 10-minute window at a quiet hour is wasted. A 2-hour window is visible.
+- **Accept the lock-in.** Anyone who starts during the window keeps that rate.
+- **Announce it in your Topic**, so it is a published offer.
 
-Stripchat's Private menu article notes that custom activities in the menu also make your
-profile discoverable in search. So the menu is doing marketing as well as pricing.
-
-## Reviewing your rate
-
-Do this monthly, not weekly:
+## Review the rate monthly
 
 | Question | If the answer is no |
 |---|---|
 | Do I finish sessions feeling okay about the rate? | Raise it |
-| Are sessions filled at a length I can sustain? | Raise or shorten |
-| Is my private rating stable? | Look at session quality, not price |
-| Do regulars still book? | A rise was too fast, or unexplained |
+| Are sessions filling at a length I can sustain? | Raise it or shorten the session |
+| Is my Private show rating stable? | Look at session quality, not price |
+| Do regulars still book? | The rise was too fast or unexplained |
 
 ## How to raise it
 
 Once, with notice, and with a reason:
 
-> "From the 1st, privates are 12 tokens a minute instead of 8. Same me, slightly better
-> lighting. No hard feelings if that's not for you."
+> "From the 1st, Privates are 12 tokens a minute instead of 8. Same me, better lighting. No hard feelings if that is not for you."
 
-Then hold it. A raise you reverse in a week teaches everyone that your prices are
-suggestions.
+Then hold it. A rise you reverse in a week teaches everyone that your prices are suggestions.
 
 ## Checklist
 
 - [ ] Per-minute rate set from your own floor, not someone else's.
-- [ ] Spy mode price set deliberately (or turned off).
-- [ ] Discount timing decided in advance, not reactively.
+- [ ] Spying price set on purpose, or turned off.
+- [ ] Discount timing decided in advance.
 - [ ] Private menu lists only what you will perform.
-- [ ] Private menu items are ones I would be glad to perform on a bad night. A tipped
-      private menu item must be performed, and not performing it is a violation in the
-      Community Guidelines.
+- [ ] Every Private menu item is one you would be glad to perform on a bad night. A tipped item must be performed.
 - [ ] Rating watched monthly.
-- [ ] Rate reviewed monthly, changed rarely.
-- [ ] Any raise announced in advance.
+- [ ] Any rate rise announced in advance.
 
 ## Sources
 
-- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 3 December 2026).
-- Stripchat Help Centre — [What is Stripchat Spy mode and how to use it?](https://support.stripchat.com/hc/en-us/articles/4410734311441-What-is-Stripchat-Spy-mode-and-how-to-use-it) (checked 3 December 2026).
-- Stripchat Help Centre — [How to set a temporary discount on Private shows?](https://support.stripchat.com/hc/en-us/articles/11750390801553-How-to-set-a-temporary-discount-on-Private-shows) (checked 3 December 2026).
-- Stripchat Help Centre — [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Private menu?](https://support.stripchat.com/hc/en-us/articles/4410727717265-What-is-the-Private-menu) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
+- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Stripchat Spy mode and how to use it?](https://support.stripchat.com/hc/en-us/articles/4410734311441-What-is-Stripchat-Spy-mode-and-how-to-use-it) (checked 17 December 2026).
+- Stripchat Help Centre — [How to set a temporary discount on Private shows?](https://support.stripchat.com/hc/en-us/articles/11750390801553-How-to-set-a-temporary-discount-on-Private-shows) (checked 17 December 2026).
+- Stripchat Help Centre — [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Private menu?](https://support.stripchat.com/hc/en-us/articles/4410727717265-What-is-the-Private-menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

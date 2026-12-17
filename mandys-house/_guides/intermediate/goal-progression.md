@@ -14,7 +14,7 @@ date: 2026-12-17
 ---
 A Goal is a visible target that viewers can tip toward. In the Goal you announce a public performance that you will put on when the token amount is reached. Stripchat's article on Goal and Topic gives the reason: users then have a reason to tip. The same article adds a condition that decides everything else on this page. "When the goal is reached, the promised show must start."
 
-Treat a Goal as a promise with a price on it. One badly chosen rung can end in a missed show, and Stripchat's Community Guidelines treat a completed Goal that is not performed as a violation. This guide builds a ladder you can deliver on any shift.
+Treat a Goal as a promise with a price on it. One badly chosen rung can end in a missed show, and Stripchat's Community Guidelines treat a completed Goal that is not performed as a violation. This guide builds a ladder you can deliver on any shift. The [Goal rewards and scripts guide]({{ '/guides/intermediate/goal-rewards-and-scripts/' | relative_url }}) covers the wording, the chat lines and the fixes when a Goal stalls.
 
 ## The rules that shape the ladder
 
@@ -58,19 +58,13 @@ A reward can be simple. A song, a pose set, a chat topic or a costume change is 
 
 Write the token price, then the cash value, then the minutes of work. A reward that needs 30 minutes should not sit at USD 3.00 while a 3-minute reward sits at USD 30.00.
 
-Use the formula `tokens × USD 0.05` to compare rungs. The figure is Stripchat's stated token value for models. It is not take-home income, and it is not a forecast of what a room will pay. The [menu guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) shows how the same token prices sit on the Tip Menu.
+Use the formula `tokens × USD 0.05` to compare rungs. The figure is Stripchat's stated token value for models. It is not take-home income, and it is not a forecast of what a room will pay. The [token calculator]({{ '/tools/token-calculator/' | relative_url }}) does the arithmetic, and the [menu guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) shows how the same token prices sit on the Tip Menu.
 
 A target that is too high feels unreachable. A target that is too low gives viewers no reason to tip. The rung that works is the one a viewer believes the room can reach tonight.
 
 ## Write the Goal text in one line
 
-The Goal text holds the whole promise, so it names the reward, the token amount and the time. A viewer should be able to read it once and know what happens next.
-
-- "Chat picks my outfit: 100 tokens. I change into the outfit with the most votes and stay in it for 20 minutes."
-- "Topless pose set: 80 tokens. I start 3 minutes of poses and dress again when the timer ends."
-- "Theme hour: 800 tokens. I run a 30-minute non-nude theme show with music and chat."
-
-When the Goal belongs to a ticket show, say so in the same line. For example: "Theme hour: 800 tokens. This Goal runs inside tonight's ticket show." A completed Goal without that condition counts as misleading.
+A Goal text names the reward, the token amount and the time. The [Goal rewards and scripts guide]({{ '/guides/intermediate/goal-rewards-and-scripts/' | relative_url }}) has the 4-part checklist, a ticket show example and the scripts you can say aloud.
 
 ## Example ladder: non-nude show
 
@@ -98,11 +92,11 @@ This ladder is for verified adult performers, on their own account, inside the c
 | 5 | Nude show | 800 | 40.00 | A 15-minute nude show with music | Long enough to feel like a show, short enough to deliver |
 | 6 | Theme show | 1,200 | 60.00 | A 20-minute nude theme show, named in the Goal text | Top rung, with the longest time block on the ladder |
 
-These amounts are examples too, not standard rates or an earnings promise. If you stream in Flirting Mode, use the non-nude ladder, because public nudity is not allowed there.
+These amounts are examples too, not standard rates or an earnings promise. If you stream in Flirting Mode, use the non-nude ladder, because public nudity is not allowed there. A printable version of both ladders, with blank rows and a 5-Goal queue planner, is in [Goal progression templates]({{ '/resources/goal-progression-templates/' | relative_url }}).
 
 ## Where an Epic Goal fits
 
-An Epic Goal is the long rung above the ladder. It starts at 2,000 tokens, which is USD 100.00 at USD 0.05 per token. It stays visible in your profile while you are offline. Only tokens sent from the Epic Goal section count toward it, and the article says you receive those tokens immediately.
+An Epic Goal is the long rung above the ladder. It starts at 2,000 tokens, which is USD 100.00 at USD 0.05 per token. It stays visible in your profile while you are offline. Only tokens sent from the Epic Goal section count toward it, and the article says you receive those tokens immediately. Switch it on at My Profile > My Information > Epic Goal, write the Goal, add the amount and click "Publish".
 
 Use it for a project that takes weeks, such as a new camera, a lighting stand or a costume build. The guidelines exempt Epic Goals from the begging rule, so a named project is allowed there. The project must still obey the broadcasting rules, and the reward must still be one you will perform.
 
@@ -126,7 +120,7 @@ The 2 totals stay separate. The Epic Goal article says that only tokens sent fro
 - Keep a 1-line log for each stream: date, rung, tokens, closed or stalled, minutes.
 - Remove a rung that stalls twice after a change. A new reward is cheaper than a promise you resent.
 
-The [pricing tests guide]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) covers a controlled price test. The [conversion guide]({{ '/guides/starter/converting-viewers/' | relative_url }}) covers the first tip from a new viewer.
+The [pricing tests guide]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) covers a controlled price test. The [conversion guide]({{ '/guides/starter/converting-viewers/' | relative_url }}) covers the first tip from a new viewer, and the [pricing and money topic hub]({{ '/topics/pricing-money/' | relative_url }}) collects this guide with the rest of the money material.
 
 ## What not to do
 

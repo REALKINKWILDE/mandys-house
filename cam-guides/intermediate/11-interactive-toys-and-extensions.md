@@ -1,5 +1,5 @@
 ---
-title: "Interactive Toys, Extensions and Games on Stripchat"
+title: "Interactive Toys and Extensions on Stripchat"
 description: "Connect a Lovense or Kiiroo toy, install bots, a wheel, polls and reactions, and keep every game inside the Tip Menu rule and platform limits."
 related:
   - seasonal-and-special-categories
@@ -8,7 +8,7 @@ related:
   - tokens-pricing-tip-menu
 date: 2026-12-17
 ---
-# I11. Interactive Toys, Extensions and Games on Stripchat
+# I11. Interactive Toys and Extensions on Stripchat
 
 *Level 2 · Add tools that give a quiet room something to do, and check each one against the rules.*
 

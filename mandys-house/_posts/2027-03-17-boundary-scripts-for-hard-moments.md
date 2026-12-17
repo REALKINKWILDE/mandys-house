@@ -9,149 +9,140 @@ description: "The script you improvise under pressure will be worse than the one
 reading_time: 4
 layout: post
 ---
-The script you improvise under pressure will be worse than the one you wrote in advance. These are
-short, repeatable lines for the moments that reliably appear — and the reasoning behind each one.
+A line you write in advance works better than one you invent under pressure. The scripts below are short and repeatable. Each one covers a moment that comes up again and again.
 
-## Why scripts
+## Why a script works
 
-- **They are shorter.** Under stress, people over-explain; scripts do not.
-- **They are consistent.** The same line, every time, signals that the answer is not negotiable.
-- **They protect you from debating.** A boundary is not a position in an argument.
-- **They are kinder.** A clear no is easier to receive than a hesitant maybe.
+- A script is short. Under stress, people explain too much.
+- A script is consistent. The same words every time show that the answer will not change.
+- A script stops a debate. A boundary is not a position to argue.
+- A script is kind. A clear no is easier to hear than a slow maybe.
 
-## The four hard moments
+## The 4 main moments
 
 ### 1. The personal question
 
-> "I don't talk about that. Ask me anything else."
+> "I do not talk about that. Ask me anything else."
 
-Not: "I'd rather not because…" — the "because" invites a counter-argument.
+Do not add a reason. A "because" invites a counter-argument.
 
-If they repeat it:
+If the person asks again:
 
 > "Same answer as before. Change the subject."
 
 ### 2. The off-platform request
 
-> "Everything happens here, in tokens. That's not going to change."
+> "Everything happens here, in tokens. That will not change."
 
-This is also a rule, not just a preference: the Community Guidelines list asking for or accepting
-other payment methods as dishonest behaviour, and the violation is complete the moment details are
-shared.
+This is a platform rule, not only a preference. Stripchat's [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) list asking for, suggesting or accepting other payment methods as dishonest behaviour. The violation is complete as soon as you share the details. The [Help Centre article on other payment methods](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) says the same thing more plainly.
 
 ### 3. The meeting request
 
-> "I don't meet people from here. Not a thing I do."
+> "I do not meet people from here. That is not something I do."
 
-Stripchat's guidelines also prohibit arranging in-person meetings through the platform. You can
-state it as a personal boundary and it is true either way.
+The Community Guidelines prohibit arranging private in-person meetings through the platform. An agreed meeting needs details swapped: an address, a time or contact information. You can still announce that you will be at an industry event.
 
-### 4. The "I've spent a lot on you" argument
+### 4. The "I have spent a lot on you" argument
 
-> "I appreciate it, and it doesn't change what I do. The menu is the list."
+> "I appreciate it, and it does not change what I do. The Tip Menu is the list."
 
-Do not defend your spending decisions. Do not apologise. Do not itemise.
+You do not need to defend how you spend your money. You do not need to apologise or itemise.
 
 ## The harder moments
 
-### "Just this once"
+**"Just this once."**
 
-> "There isn't a version of this that's just once."
+> "There is no version of this that happens once."
 
-### "I'll tip you after"
+**"I will tip you after."**
 
-> "Tips come first, then the thing. That's how the menu works."
+> "Tips come first, then the activity. That is how the Tip Menu works."
 
-### Emotional dumping
+**Emotional dumping.**
 
-> "That sounds really hard. I'm not the right person to help with it, but I'm glad you told me."
+> "That sounds hard. I am not the right person to help with it, but I am glad you told me."
 
-Warm, clear, and it does not make you a therapist.
+Warm and clear. It does not make you a therapist.
 
-### Pressure to continue
+**Pressure to keep going.**
 
-> "I'm stopping there. Same time next week."
+> "I am stopping there. Same time next week."
 
-You do not need a reason. "I'm done" is complete.
+You do not need a reason. "I am done" is a complete sentence.
 
-### A request you already refused
+**A request you already refused.**
 
 > "Asked and answered."
 
 Short, not hostile, and it closes the loop.
 
-### Someone testing after a ban
+**Someone testing a ban.**
 
-> "You're muted for the reason I gave. That's the end of it."
+> "You are muted for the reason I gave. That is the end of it."
 
-Then do not respond again.
+Then do not reply again.
 
-### A regular who is drifting into entitlement
+**A regular who starts to feel entitled.**
 
-> "I like having you here and I want to keep it that way, so I'm going to be clear: [boundary]."
+> "I like having you here and I want to keep it that way. So I will be clear: [boundary]."
 
-Naming the value of the relationship makes the boundary easier to hear.
+Naming what the person means to you makes the boundary easier to hear.
 
 ## The rules behind the scripts
 
-**One sentence.** Two at most.
+Keep each script to 1 or 2 sentences.
 
-**No justification.** Justification is an invitation to negotiate.
+Give no justification. A justification invites a negotiation.
 
-**No apology for the boundary itself.** "Sorry, but" weakens the sentence. You can be warm without
-being sorry.
+Do not apologise for the boundary itself. "Sorry, but" weakens the sentence. You can be warm without apologising.
 
-**Repeat exactly.** The same words, unchanged, signals finality better than new phrasing.
+Repeat the same words. New wording sounds like a new offer.
 
-**Then change the subject or act.** Talk about something else, or use mute. A boundary that is only
-words and never action is a suggestion.
+Then act. Change the subject, or use mute. A boundary with no action behind it is a suggestion.
 
-## What to do when the script does not work
+## When the script does not work
 
 Escalate in this order:
 
-1. **Restate**, word for word.
-2. **Name it**: "You've asked three times. The answer isn't changing."
-3. **Mute** for 24 hours.
-4. **Ban** — 24 hours, 30 days, or forever.
-5. **Report** if it is harassment.
+1. **Repeat** the same words.
+2. **Name the pattern**: "You have asked 3 times. The answer is not changing."
+3. **Mute** the user for 24 hours.
+4. **Ban** the user for 24 hours, 30 days or forever.
+5. **Report** the user if the behaviour is harassment.
 
-You can undo a mute or ban later from **Banned & Muted Users**.
+You can undo a mute or ban later from Banned & Muted Users.
 
-## If you cannot perform a tipped item
+## If you cannot perform a tipped activity
 
-The Community Guidelines are firm here. By listing an item on your Tip Menu, you agree in advance to
-perform it whenever a viewer pays. Not performing a listed item is a violation. If you cannot perform
-it, the Guidelines give two options: agree an alternative with the viewer, or refund. If the viewer does
-not accept the alternative, refund.
+The Community Guidelines are strict here. When you list an activity on your Tip Menu, you agree to perform it when a viewer pays for it. Not performing a listed activity is a violation.
 
-To refund: from **Earnings**, find the transaction, use the three dots, and refund tokens to the user.
-The refund window is **20 minutes**.
+If you cannot perform it, the Guidelines give 2 options. Agree an alternative with the viewer, or refund the tokens. If the viewer refuses the alternative, refund the tokens.
 
-> "I can't do that one right now. I can do [alternative] instead, or I can refund you."
+To refund, open Earnings, find the transaction and use the three dots. The refund option works on any tip from the last 20 minutes.
 
-The refund is a backstop for the day you cannot deliver. It is not a way to take a request you never
-planned to perform. Keep the menu to items you would be glad to do.
+> "I cannot do that one right now. I can do [alternative] instead, or I can refund you."
 
-## Practice them out loud
+A refund is a backstop for the day you cannot deliver. It is not a way to accept a request you never planned to perform. Keep the Tip Menu to activities you are glad to do.
 
-Reading a script is not the same as saying it. Say the four main lines out loud, once, alone. It
-feels ridiculous and it works — the words are already in your mouth when you need them.
+## Practise out loud
+
+Reading a script is not the same as saying it. Say the 4 main lines out loud, alone, once. It feels strange and it works. The words are ready when you need them.
 
 ## Checklist
 
-- [ ] Four main scripts written down.
+- [ ] 4 main scripts written down.
 - [ ] Escalation order known.
 - [ ] Refund route known and quick.
 - [ ] No justification or apology in the scripts.
 - [ ] Scripts practised out loud.
 - [ ] Mute and ban used when words stop working.
 - [ ] No debate in public chat.
-- [ ] Room not informed of individuals.
+- [ ] Room not told about one person's behaviour.
 
 ## Sources
 
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 3 December 2026).
+- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 17 December 2026).
 - Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
-- Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 3 December 2026).
+- Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 17 December 2026).
+- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).

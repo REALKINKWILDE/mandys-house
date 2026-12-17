@@ -1,5 +1,5 @@
 ---
-title: "Disabled and Chronically Ill Models: Setup, Pacing and Boundaries"
+title: "Disabled and Chronically Ill Models on Stripchat"
 level: intermediate
 order: 16
 subtitle: "A room built around your body, not the other way round."

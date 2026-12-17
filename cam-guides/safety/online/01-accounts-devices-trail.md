@@ -131,7 +131,7 @@ Support message you can copy: "My model account shows activity I do not recognis
 
 If the account is already compromised, read [what to do after a leak or harassment]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}).
 
-If the account is blocked for reasons you do not recognise, read the notification email. Stripchat's Help Centre says blocks and content rejections can be appealed through the link in that email.
+If the account is blocked for reasons you do not recognise, read the notification email. Stripchat's Help Centre says blocks and content rejections can be appealed through the link in that email. The [warnings, blocks and appeals pack]({{ '/resources/account-appeals/' | relative_url }}) sets out what each action means and where the appeal goes.
 
 ## What this layer cannot do
 

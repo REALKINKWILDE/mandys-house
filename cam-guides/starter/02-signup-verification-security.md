@@ -107,6 +107,8 @@ The [accounts and devices guide]({{ '/guides/staying-safe/online/accounts-device
 | The 2FA code is refused | The phone clock; the key typed correctly | Wait 30 minutes, then try again with a fresh code |
 | A login is blocked after a new location | Your verified email inbox | Follow the link if you started the login; change the password if you did not |
 
+If documents are rejected twice or a block lands on the account, the [warnings, blocks and appeals pack]({{ '/resources/account-appeals/' | relative_url }}) sets out what each email means and where the appeal goes.
+
 ## Checklist
 
 - [ ] I am 18 or older, and my documents prove it.

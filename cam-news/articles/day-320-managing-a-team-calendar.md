@@ -4,109 +4,133 @@ date: "2027-10-19"
 updated: "2027-10-19"
 category: "Business & Scaling"
 title: "Managing a team calendar"
-description: "Once more than one person contributes, the calendar becomes the operating system. It decides when you stream, when an editor delivers, and who covers chat."
+description: "When more than one person helps, the calendar runs the operation. Set one source of truth, add buffers, and plan for the week someone is ill."
 status: "published"
 ---
 
 # Managing a team calendar
 
-Once more than one person contributes, the calendar becomes the operating system. It decides when you
-stream, when an editor delivers, when moderation is covered, and when nobody is available. A team
-calendar is not bureaucracy; it is how a small operation avoids the two failure modes that kill momentum:
-duplicated work and empty slots.
+Once more than one person helps, the calendar runs the operation. It decides when you stream, when an
+editor delivers, who covers chat and when nobody is free.
+
+A team calendar is not paperwork. It is how a small team avoids 2 problems: the same job done twice, and
+slots that nobody filled.
 
 ## The layers of a calendar
 
-Keep them separate but visible together.
+Keep the layers separate, but visible in one place.
 
-- **Live schedule** — when you broadcast. Stripchat has a broadcast schedule feature, and viewers respond
-  to predictability.
-- **Production schedule** — recording, editing, design, and publishing deadlines.
-- **Coverage schedule** — who is moderating or assisting, and when.
-- **Admin schedule** — payouts, bookkeeping, and reviews.
-- **Personal schedule** — days off, appointments, and the things that protect the rest.
+- Live schedule: when you broadcast. Stripchat has a Broadcast Schedule widget in My Profile, so viewers
+  can see your usual days and times.
+- Production schedule: recording, editing, design and publishing dates.
+- Coverage schedule: who moderates or helps, and when.
+- Admin schedule: payouts, bookkeeping and reviews.
+- Personal schedule: days off, appointments and rest.
 
-If personal time is not on the calendar, it will be consumed by the other four.
+If your rest is not on the calendar, the other 4 layers will use it.
+
+## Setting it up in 30 minutes
+
+1. Create one shared calendar and invite only the people who need it.
+2. Add your stream slots for the next 4 weeks, with time zones.
+3. Add one buffer before each stream and one after it.
+4. Add the editor's delivery dates and the moderation rota.
+5. Block your days off before you add anything else.
+
+Then share the link and keep it in one pinned place. Review the calendar every Friday.
+
+## When a plan changes
+
+Say when something changes, and do not wait until the date passes. A message at once protects the person
+who is waiting for the file. Update the calendar in the same minute, so the old date cannot mislead
+anyone.
 
 ## One source of truth
 
-Pick one calendar and make everything live there. A shared calendar with colour-coded layers beats three
-apps and a group chat.
+Pick one calendar and put everything there. A shared calendar with colour-coded layers works better than
+3 apps and a group chat.
 
-- Everyone can see the same version.
-- Changes are visible immediately.
-- Time zones are handled in one place.
-- History is preserved.
+- Everyone sees the same version.
+- Changes show at once.
+- Time zones sit in one place.
+- History stays.
 
-## Time zones without pain
+## Time zones
 
-If your team spans time zones:
+If your team lives in different time zones:
 
-- Store every event with an explicit time zone, not "evening".
-- Convert once, in the calendar, and trust the calendar.
-- Publish deadlines in the recipient's local time as well as yours.
-- Avoid scheduling handovers with less than an hour of overlap.
+- Store every event with a time zone, never "evening".
+- Convert once, then trust the calendar.
+- Show each deadline in the other person's local time as well as yours.
+- Leave at least 1 hour of overlap for a handover.
 
-Most missed deadlines are time-zone arithmetic, not laziness.
+Most missed deadlines come from time zone sums, not laziness.
 
-## Buffers are part of the plan
+## Build in buffers
 
-- **Setup buffer** before a stream.
-- **Delivery buffer** before a publish deadline.
-- **Handover buffer** between shifts.
-- **Recovery buffer** after a late night.
+- A setup buffer before a stream.
+- A delivery buffer before a publish date.
+- A handover buffer between shifts.
+- A recovery buffer after a late night.
 
-A calendar with no buffers is a schedule that fails the first time anything runs long.
+A calendar with no buffers fails the first time a task runs long. Add the buffer to the calendar, not to
+your hopes.
 
-## Weekly rhythm
+## A weekly rhythm
 
-A simple pattern works for most small teams:
+- Monday: confirm the week and assign the work.
+- Midweek: a short check-in for blockers.
+- Friday: review what shipped and what slipped.
+- Sunday: queue next week's posts.
 
-- **Monday:** week plan confirmed, deliverables assigned.
-- **Midweek:** check-in, blockers surfaced.
-- **Friday:** review what shipped, what slipped, and why.
-- **Sunday:** queue next week's publishing.
+Keep the check-in short, and write it down where you can.
 
-Keep the check-in short and written where possible.
+## Plan for absence
 
-## Absence planning
+- Name a deputy for each critical task.
+- Write the handover, so absence is not a crisis.
+- Keep a rota for moderation if the channel runs long hours.
+- Treat illness as normal, not as an exception.
 
-- **Name a deputy** for each critical task.
-- **Document the handover** so absence is not a crisis.
-- **Keep a coverage rota** for moderation if the channel runs long hours.
-- **Plan for illness** as normal, not exceptional.
+Ask each person for 3 lines before a day off: what is finished, what is waiting, and who holds the
+files.
 
-If the calendar only works when everyone is healthy, it does not work.
+A calendar that only works when everyone is healthy does not work.
 
 ## Boundaries in a shared calendar
 
-- **Block personal time first.** It is not available by default.
-- **Mark hard stops** clearly.
-- **Do not schedule yourself into every gap.** Gaps are load-bearing.
-- **Agree response times.** Not everything is urgent.
+- Block personal time first. It is not free by default.
+- Mark hard stops clearly.
+- Do not fill every gap with your own tasks, because gaps protect you.
+- Agree how fast people must reply. Not everything is urgent.
 
 ## What to measure
 
-- Deliverables on time versus late.
-- Streams started on schedule.
+- Work delivered on time and work delivered late.
+- Streams that started on schedule.
 - Coverage gaps.
 - Overtime and missed breaks.
 
-If lateness is chronic, the calendar is over-committed, not the team.
+If lateness is long-term, the calendar asks for too much. The team is usually not the problem.
+
+## Review it weekly
+
+Ten minutes on Friday is enough. Read next week, move anything that cannot happen, and confirm who covers
+each slot. A calendar you never open is a document, not a plan.
 
 ## Common mistakes
 
-- **Multiple calendars.** Versions diverge.
-- **No buffers.** One delay cascades.
-- **Personal time unblocked.** It disappears.
-- **Vague deadlines.** "Friday" means different things to different people.
-- **No deputy.** One illness stops everything.
+- Several calendars, so versions drift apart.
+- No buffers, so one delay spreads to everything.
+- Personal time left unblocked, so it disappears.
+- Vague deadlines. "Friday" can mean 2 different things.
+- No deputy, so one illness stops the work.
 
 ## Checklist
 
-- [ ] Five layers identified.
+- [ ] 5 layers identified.
 - [ ] One shared calendar chosen.
-- [ ] Events stored with explicit time zones.
+- [ ] Events stored with a time zone.
 - [ ] Buffers added before and after key events.
 - [ ] Weekly rhythm agreed.
 - [ ] Deputy named for critical tasks.
@@ -115,7 +139,7 @@ If lateness is chronic, the calendar is over-committed, not the team.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 3 December 2026).
-- Stripchat Help Centre — [How to go live on Stripchat: start your stream and broadcast](https://support.stripchat.com/hc/en-us/articles/4410740328593-How-to-go-live-on-Stripchat-start-your-stream-and-broadcast) (checked 3 December 2026).
-- Stripchat Help Centre — [How to find the administrator in the chat](https://support.stripchat.com/hc/en-us/articles/4410734277265-How-to-find-the-administrator-in-the-chat) (checked 3 December 2026).
-- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
+- Stripchat Help Centre — [How to go live on Stripchat: start your stream and broadcast](https://support.stripchat.com/hc/en-us/articles/4410740328593-How-to-go-live-on-Stripchat-start-your-stream-and-broadcast) (checked 17 December 2026).
+- Stripchat Help Centre — [How to find the administrator in the chat](https://support.stripchat.com/hc/en-us/articles/4410734277265-How-to-find-the-administrator-in-the-chat) (checked 17 December 2026).
+- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).

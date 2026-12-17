@@ -10,6 +10,8 @@ guide_urls:
   - /guides/intermediate/stream-production/
   - /guides/intermediate/persona-brand-positioning/
   - /guides/intermediate/content-social-funnel/
+  - /guides/intermediate/seasonal-and-special-categories/
+  - /guides/intermediate/interactive-toys-and-extensions/
 series_urls:
   - /news/seo-marketing-part-1-how-discovery-works-on-stripchat/
   - /news/seo-marketing-part-2-choosing-keywords-viewers-actually-sear/
@@ -54,7 +56,10 @@ journal_urls:
 {%- endfor -%}
 {%- assign start_guide = site.guides | where: 'url', page.guide_urls[0] | first -%}
 
-<link rel="stylesheet" href="{{ '/assets/css/topics.css' | relative_url }}">
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/topics.css' | relative_url }}?v={{ site.asset_version }}"
+>
 <main id="main" class="page topic-hub">
   <header class="opener opener--solo">
     <div class="wrap opener__inner">
@@ -105,7 +110,10 @@ journal_urls:
       Topics and the profile fields decide whether you are findable; stream quality and a steady
       schedule decide whether a viewer stays; and Favorites, the Feed and social posts bring people
       back. The guides below cover those levers in the order they matter for a new room, and the
-      journal series at the bottom is the week-by-week version.
+      journal series at the bottom is the week-by-week version. Two of the guides cover the levers
+      that are easy to miss. A special category, such as a seasonal or themed one, puts the room in
+      front of viewers who are already looking for it. An interactive toy or game gives a quiet room
+      something to do.
     </p>
 
     <section class="section" aria-labelledby="seen-guides-title">
@@ -114,8 +122,8 @@ journal_urls:
           <p class="chapter__kicker">The guides</p>
           <h2 class="chapter__title" id="seen-guides-title">Discovery, then what supports it</h2>
           <p class="chapter__lede">
-            Six guides, in the order that builds on the last. Each one stands alone if you only need
-            the part you are missing.
+            {{ guide_count }} guides, in the order that builds on the last. Each one stands alone if
+            you only need the part you are missing.
           </p>
         </div>
       </header>
@@ -159,7 +167,9 @@ journal_urls:
           <h2 class="chapter__title" id="seen-series-title">The SEO &amp; Marketing series</h2>
           <p class="chapter__lede">
             Twelve short articles that walk through discovery, keywords, tags, social playbooks,
-            measurement and a 90-day plan, in order.
+            measurement and a 90-day plan, in order. The
+            <a href="{{ '/news/series/seo-and-marketing/' | relative_url }}">series index</a> lists
+            all twelve parts with a summary of each.
           </p>
         </div>
       </header>
@@ -192,7 +202,9 @@ journal_urls:
             full
             <a href="{{ '/news/category/seo-and-marketing/' | relative_url }}"
               >SEO &amp; Marketing archive</a
-            >.
+            >. For the production side, the four-part
+            <a href="{{ '/news/series/content-engine/' | relative_url }}">Content Engine series</a>
+            covers pillars, batch shooting, repurposing and a posting calendar.
           </p>
         </div>
       </header>
@@ -323,11 +335,12 @@ journal_urls:
       <ul class="topic-more__list">
         <li><a href="{{ '/topics/pricing-money/' | relative_url }}">Pricing and money</a></li>
         <li><a href="{{ '/topics/privacy-safety/' | relative_url }}">Privacy and safety</a></li>
+        <li><a href="{{ '/topics/identity/' | relative_url }}">Identity and access</a></li>
         <li><a href="{{ '/topics/first-30-days/' | relative_url }}">Your first 30 days</a></li>
       </ul>
     </nav>
     <p class="topic-back">
-      <a href="{{ '/topics/' | relative_url }}">All four topics</a>
+      <a href="{{ '/topics/' | relative_url }}">All five topics</a>
     </p>
   </div>
 

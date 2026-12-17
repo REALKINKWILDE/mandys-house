@@ -3,7 +3,10 @@ layout: default
 ---
 {%- assign guide_anchor = site.data.article_guides[page.category_slug] | first -%}
 {%- if guide_anchor %}
-  <link rel="stylesheet" href="{{ '/assets/css/topics.css' | relative_url }}">
+  <link
+    rel="stylesheet"
+    href="{{ '/assets/css/topics.css' | relative_url }}?v={{ site.asset_version }}"
+  >
 {%- endif %}
 <div class="progress" aria-hidden="true"><span class="progress__bar" data-progress></span></div>
 

@@ -28,8 +28,8 @@ the pathway sits outside the three-level Stripchat curriculum.
 | 11 | Your First 30 Days on My.Club | What to do in weeks 1 to 4, with a scoreboard of inputs |
 | 12 | My.Club Fan Retention and Messaging | Five audiences, welcome messages, 6 scripts and a weekly cadence |
 | 13 | My.Club Pricing: Membership, Bundles and Tests | Price method, plan ladder, bundles and a 2-cycle test |
-| 14 | My.Club Video Calls: Price, Packs, Schedule and Scripts | Enable calls, price a minute, prepare and hold boundaries |
-| 15 | My.Club vs Stripchat: Two Platforms, One Connection | Mapping table, shared words, what syncs and when to run both |
+| 14 | My.Club Video Calls: Pricing and Scripts | Enable calls, price a minute, prepare and hold boundaries |
+| 15 | My.Club vs Stripchat: What Is Different | Mapping table, shared words, what syncs and when to run both |
 
 ## Evidence base
 

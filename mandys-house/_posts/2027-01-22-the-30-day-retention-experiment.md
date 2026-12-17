@@ -5,112 +5,107 @@ updated: 2027-01-22
 category: "Retention"
 category_slug: retention
 day: 143
-description: "You can read about retention forever. At some point you have to run one change for thirty days and see what happens. This is how to do that without fooling yourself."
-reading_time: 3
+description: "Choose one change, run it for 30 days and compare the result. Here is how to test a retention idea without bending the numbers to fit."
+reading_time: 4
 layout: post
 ---
-You can read about retention forever. At some point you have to run one change for thirty days
-and see what happens. This is how to do that without fooling yourself.
+You can read about retention for a long time. At some point you must try one change for 30 days and look at what happened. This guide shows how to do that without bending the result.
 
-## Pick one lever
+## Pick one change
 
-Five options, all cheap:
+Five cheap options:
 
-**1. Greeting by name.** Every arrival, for thirty days.
-**2. A weekly ritual.** Same slot, same name, four weeks running.
-**3. A Fan Club perk delivered on a fixed date.**
-**4. One welcome-back message** to everyone who lapsed last month.
-**5. A published schedule,** kept exactly.
+1. Greet every arrival by name.
+2. Run a weekly ritual: same slot and same name for 4 weeks.
+3. Deliver one Fan Club perk on a fixed date.
+4. Send one welcome-back message to people who lapsed last month.
+5. Publish a schedule and keep it exactly.
 
-Choosing one means you can attribute the result. Choosing three means you have a new mood, not
-a finding.
+One change lets you link the result to that change. Three changes give you a new mood, not a finding.
 
-## Choose the metric before you start
+## Choose the measure first
 
-The only metric that matters here is **returning payers**: of the people who tipped in the
-baseline month, how many tipped again in the test month?
+The main measure is returning payers. Of the people who tipped in the baseline month, how many tipped again in the test month?
 
-You can get this from the earnings page's **Paying Users** tab, which lists each person, their
-total, and the date of their last tip. Sort by date and you have the answer.
+You can find this on the earnings page. Open the Paying Users tab. It lists each user, the source of their tip, the date of their last tip and the total tokens.
 
-Secondary metrics, if you want them:
+Use the period filter to view the month you need. Stripchat lets you choose the current month, any of the previous 4 months, or lifetime. The page updates every 24 hours.
 
-- **Followers gained.**
-- **Average session length** (if you can estimate it).
-- **Repeat visitors** among non-payers.
+Do not count only the total tokens. Tokens can rise because one person spent more, not because more people returned.
 
-Write all of them down now. Not later, when you know the result.
+Other measures, if you want them:
 
-## Establish a baseline
+- Followers gained. The Followers panel counts users who have you in Favorites.
+- Repeat visitors who do not pay.
+- Average visit length, if you can estimate it.
 
-You need a month of "before". Two options:
+Write the measures down before you start. Do not choose them after you see the result.
 
-- **Use last month's numbers**, if they exist.
-- **Spend the first month measuring only**, changing nothing.
+## Set a baseline
 
-The second is slower and more honest. If your schedule changed recently, the baseline is not
-comparable and the experiment will be noise.
+You need a month of "before". You have 2 options:
 
-## Run it for thirty days
+- Use last month's numbers, if they exist.
+- Measure for one month and change nothing.
 
-- **Do the thing every time.** Not most times. The intervention is the consistency.
-- **Change nothing else.** No price changes, no new format, no rebrand.
-- **Keep your hours stable.** If you streamed 40 hours in the baseline and 20 in the test, you
-  measured hours.
-- **Note disruptions** — illness, holidays, a viral post — so you can discount them later.
+The second option is slower and more reliable. If your schedule changed recently, the baseline is not similar and the test will be unclear.
 
-## Read the result carefully
+## Run the 30 days
+
+- Do the change every time. Not most times. The repeated action is the test.
+- Change nothing else. No price changes, no new format and no new name.
+- Keep your hours stable. If you worked 40 hours in the baseline and 20 in the test, you measured hours.
+- Note disruptions. Illness, holidays or a busy week can change the result. Write them down when they happen.
+
+## Read the result
 
 | Result | Likely meaning |
 |---|---|
-| Returning payers up clearly | The lever worked; keep it |
-| Flat | Either the lever does nothing, or it was applied inconsistently |
-| Down | Check confounds first: hours, season, disruption |
+| More returning payers | The change helped. Keep it |
+| No clear change | The change did little, or you did not apply it each time |
+| Fewer returning payers | Check hours, season and disruptions first |
 
-"Clearly" is doing work there. With a small audience, a difference of one or two people is
-noise. Look for a change in **rate**, not in count — if twenty people tipped last month and
-eight returned, that is 40%.
+Use a rate, not only a count. Example: if 20 people tipped last month and 8 returned, that is 40%.
 
-## The three common errors
+With a small audience, a difference of 1 or 2 people is noise. Rates are easier to compare than counts.
 
-**Changing two things.** The most common, and it makes the month worthless as evidence.
+## Three common errors
 
-**Judging on day five.** Retention is a slow signal. Thirty days is the minimum.
+- Changing two things. This is the most common error. It makes the month useless as evidence.
+- Judging on day 5. Retention is slow. Thirty days is the minimum.
+- Ignoring the base. Twelve returning payers from 20 is strong. Twelve from 200 is a problem.
 
-**Ignoring the denominator.** Twelve returning payers from a base of twenty is excellent; from
-a base of two hundred it is a problem.
+## If there is no clear change
 
-## What to do with a null result
+Write it down and move to the next change. A result with no change is useful. It shows that this action is not your main problem. You can stop doing it from guilt.
 
-Write it down and move to the next lever. A null result is genuinely useful: it tells you that
-this particular thing is not your bottleneck, which saves you doing it forever out of guilt.
+## If the change helps
 
-## What to do with a positive result
+Do not add 3 more changes at the same time. Instead:
 
-Do not immediately add three more levers. Instead:
+1. Repeat the change for another 30 days. Check that the result was not seasonal.
+2. Then make it permanent and choose the next change.
+3. Keep the measure, so you can see whether the result holds.
 
-1. **Repeat it** for another thirty days, to check it was not a season.
-2. **Then** make it permanent and pick the next lever.
-3. **Keep the metric**, so you can see it hold.
+## One test a quarter
 
-## One experiment a quarter
+Four tests a year is enough. After 2 years you have 8 findings about your own audience. That is more than most guides can give you, including this one.
 
-Four experiments a year is plenty. After two years you have eight findings about your own
-audience, which is more than any guide can give you — including this series.
+Keep a simple log. Use one page for the test. Write the change, the dates, the baseline rate and the test rate. Add a line for anything unusual. At the end, you have a record you can compare with next quarter.
 
 ## Checklist
 
-- [ ] One lever chosen.
-- [ ] Returning-payer metric defined.
-- [ ] Baseline month established.
-- [ ] Thirty days run without other changes.
+- [ ] One change chosen.
+- [ ] Returning-payer measure defined.
+- [ ] Baseline month set.
+- [ ] Thirty days run with no other changes.
 - [ ] Hours held stable.
 - [ ] Disruptions noted.
-- [ ] Result expressed as a rate.
-- [ ] Null result recorded, not hidden.
+- [ ] Result written as a rate.
+- [ ] A result with no change recorded, not hidden.
 
 ## Sources
 
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 3 December 2026).
-- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 3 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
+- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).

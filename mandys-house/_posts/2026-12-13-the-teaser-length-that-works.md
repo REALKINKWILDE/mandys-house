@@ -6,119 +6,100 @@ category: "Content"
 category_slug: content
 day: 103
 description: "Teasers fail in two directions: too short to say anything, too long to be watched. Here is how to find the length that actually converts viewers."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-Teasers fail in two directions: too short to say anything, too long to be watched. The useful
-range is narrower than most people assume, and one platform has already published its own
-number.
+Teasers fail in two directions: too short to say anything, or too long to be watched. The useful range is narrower than most people expect, and Stripchat has already published its own number.
 
 ## The platform's number
 
-Stripchat's technical requirements describe a **video teaser** as **15 to 60 seconds long**,
-in MP4, MOV, MPEG, MPG or MKV format.
+Stripchat's article on technical requirements describes a **video teaser** as **15 to 60 seconds long**, in MP4, MOV, MPEG, MPG or MKV format.
 
-That is a spec, not a strategy. But it is a good starting frame: the platform expects a
-teaser to be a minute or less, which means the viewer's patience is being calibrated to that.
+That limit is a specification rather than a strategy, but it gives you a sensible frame. The platform expects a teaser to run for a minute or less, so design the first version inside that range.
 
 ## The four lengths, and what they do
 
-**6 seconds.** Enough for one image and one word. Works as a loop, a logo sting, or a
-"something is happening" signal. Not enough to convey a personality.
+**6 seconds.** This length fits one image and one word. It works as a loop or as a signal that something is happening, but it cannot carry a personality.
 
-**15 seconds.** The workhorse. One idea, one hook, one payoff. This is the length most
-discovery feeds reward, and it sits at the bottom of Stripchat's teaser range.
+**15 seconds.** This is the workhorse length: one idea, one hook and one payoff. It also sits at the bottom of Stripchat's stated range, which makes it the safest length to test first.
 
-**30 seconds.** Room for a small story: setup, turn, laugh. Good for posts aimed at people
-who already know you.
+**30 seconds.** There is room here for a small story with a setup, a turn and a laugh. It suits posts aimed at people who already know you.
 
-**60 seconds.** The top of the range. Enough for a talking head with a beginning and an end.
-Best used when the content is the message, not a trailer for something else.
+**60 seconds.** This is the top of the stated range. It fits a talking-head clip with a beginning and an end, and it works best when the content is the message rather than a trailer.
 
 ## The rule of one
 
-Whatever the length, a teaser contains **one** of these:
+Whatever length you choose, a teaser contains **one** of these things:
 
-- One moment.
-- One question.
-- One promise.
+- One moment from a show, shown clearly.
+- One question that the viewer wants answered.
+- One promise that the full set or the stream will keep.
 
-Two of anything is a trailer for a trailer. Three is a film nobody asked for.
+Two of anything turns a teaser into a trailer for a trailer. Three of anything gives the viewer no single reason to stay.
 
 ## The first second
 
-Almost all of the loss happens here. If the first frame is a title card, a fade, or a logo,
-you have spent your most valuable second on nothing.
+Almost all of the loss happens here. If the first frame is a title card, a fade or a logo, you have spent your most valuable second on nothing.
 
-What belongs in frame one:
+- **Motion,** such as you moving or something happening in frame.
+- **A face,** close enough that the viewer can read it.
+- **Text** that states the premise, for viewers who have the sound off.
 
-- **Motion** — you moving, something happening.
-- **A face**, close enough to read.
-- **Text** that states the premise, if the audio is off.
+What does not belong in frame one:
 
-What does not:
-
-- **Intros.** No brand animation.
-- **Empty rooms.**
-- **Slow pans.**
-- **A caption that repeats the title.**
+- **Intros** and brand animations, because nobody came for those.
+- **Empty rooms** and slow pans across furniture.
+- **A caption that repeats the title,** because it wastes the frame.
 
 ## Editing for the length
 
-- **Cut the first second.** Your actual start is usually a second in.
-- **Cut the last second.** The end is where you hesitated.
-- **Cut the middle if it is a pause.** Dead air is what makes 15 seconds feel like 40.
-- **Add text, not voiceover.** Most people watch muted, and voiceover needs recording.
-- **Loop it.** If the last frame resembles the first, replays feel deliberate.
+- **Cut the first second,** because your real start is usually a second in.
+- **Cut the last second,** because that is where you hesitated before stopping.
+- **Cut the middle pause,** because dead air is what makes 15 seconds feel like 40.
+- **Add text rather than voiceover,** because many viewers watch with the sound off.
+- **Loop the clip,** so the last frame resembles the first and replays feel deliberate.
 
-## Platform differences
+## Length by surface
 
-The same clip will need trimming per destination:
+The same clip needs different trimming for different places, so plan two exports from the start.
 
 | Destination | Practical length |
 |---|---|
-| Stripchat teaser | 15–60 seconds (stated requirement) |
-| Short-video feeds | Often shorter; check current limits |
-| Text-first platforms | 10–20 seconds, or it is ignored |
-| Profile background video | Loops, so shorter is safer |
+| Stripchat video teaser | 15 to 60 seconds, as stated in the Help Centre |
+| Stripchat profile background video | Short and loopable, because it plays repeatedly |
+| Other sites and feeds | Check the current limit on each site you use |
 
-Do not assume one export works everywhere. Cut a 15-second version and a 30-second version
-from the same source, and keep both.
+Do not assume one export works everywhere. Cut a 15-second version and a 30-second version from the same source, and keep both files.
 
 ## What to test
 
-If you want a real answer for your own audience, test two lengths of the same clip:
+If you want a real answer for your own audience, test two lengths of the same clip.
 
-1. Export a 15-second and a 30-second cut.
-2. Post them a week apart, same time of day.
-3. Compare **profile clicks**, not views.
-4. Keep the winner, and stop testing for a month.
+1. **Export a 15-second cut and a 30-second cut** of the same moment.
+2. **Post them a week apart,** at the same time of day, with similar captions.
+3. **Compare profile clicks,** not views, because clicks show interest in you.
+4. **Keep the winner** and stop testing for a month.
 
-Two data points is not science, but it is more than most accounts have.
+Two data points are not research, but they are more than most accounts ever collect.
 
 ## What a bad teaser looks like
 
-- **A montage of everything.** No single idea.
-- **Text explaining what you are about to show.** Show it.
-- **Music with no visual hook.** Fine for a brand; useless for discovery.
-- **A promise of content you do not have.** The click has to land somewhere.
-
-## The honest summary
-
-Fifteen seconds, one idea, motion in frame one, text on screen, cut hard at both ends. If you
-get that right, length stops being the variable that matters.
+- **A montage of everything,** which leaves the viewer with no single idea.
+- **Text explaining what you are about to show,** when showing it would be shorter.
+- **Music with no visual hook,** which gives a viewer nothing to watch.
+- **A promise of content you do not have,** because the click has to land somewhere.
 
 ## Checklist
 
-- [ ] Teaser within the platform's stated 15–60 second range.
-- [ ] One idea only.
-- [ ] Motion or face in the first frame.
-- [ ] First and last second trimmed.
-- [ ] Text on screen for muted viewing.
-- [ ] A 15-second and 30-second cut kept for testing.
-- [ ] Profile clicks measured, not views.
+- [ ] The teaser sits inside Stripchat's stated 15 to 60 second range.
+- [ ] The clip carries one idea rather than a summary of the whole show.
+- [ ] Motion or a face appears in the very first frame.
+- [ ] The first and last seconds are trimmed before export.
+- [ ] Text on screen makes the clip work with the sound off.
+- [ ] A 15-second and a 30-second cut are kept for testing.
+- [ ] Profile clicks are measured instead of views.
 
 ## Sources
 
-- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 3 December 2026).
-- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 3 December 2026).
+- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 17 December 2026).
+- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).

@@ -5,79 +5,68 @@ updated: 2027-03-05
 category: "Safety & Legal"
 category_slug: safety-and-legal
 day: 185
-description: "Two different problems get called blocking. One is you choosing who cannot see you. The other is a country blocking the site. They need different answers."
+description: "Geo-blocking hides your profile from countries and regions you choose. A country-level block on the site is a separate problem with its own route."
 reading_time: 3
 layout: post
 ---
-Two different problems get called "blocking", and confusing them wastes time. One is you choosing
-who cannot see you. The other is a country choosing that the site cannot be reached. They have
-different controls and different limits.
+Two different problems get called blocking. One is your choice about who can see your profile. The other is a country-level block on the site itself. Each has its own tool, its own cost and its own limits.
 
-## Problem one: your own visibility
+## Hiding your profile from a place
 
-Stripchat's **GEO blocking** feature lets you hide your profile from specific countries. From
-**Settings and Privacy**, you choose the countries, and hit save. You can also block **regions** of
-most countries — select a country and you will see the option to choose specific regions.
+Stripchat's geo-blocking feature is in Settings and Privacy. Choose the countries where your profile should not appear, then select Save. You can also block regions within most countries: select a country and the option to choose regions appears.
 
-That is genuinely useful:
+This helps when you want to hide from:
 
-- Hiding from the country you live in.
-- Hiding from a country where you have family or a day job.
-- Hiding from a region you have a specific reason to avoid.
+- The country where you live.
+- A country where you have family or another job.
+- One region that worries you for a specific reason.
 
-And it has a cost the Help Centre states plainly: **enabling it may negatively impact traffic in
-your room.** Every blocked country is an audience removed.
+The help page states a cost: enabling geo-blocking may have a negative effect on traffic in your room. Each blocked country is an audience you remove.
 
 ## What geo-blocking does not do
 
-This is the part that matters, and it is where people make dangerous assumptions.
+This is the part people get wrong.
 
-- **It does not prevent VPNs.** A determined viewer can appear to be anywhere.
-- **It does not prevent screenshots or recordings.**
-- **It does not prevent redistribution** on other sites.
-- **It is not anonymity.** It is a filter.
+- A VPN can make a viewer appear to be in another country.
+- Screenshots and recordings are not blocked.
+- A repost elsewhere is not blocked.
+- Geo-blocking is not anonymity. It is a filter.
 
-So treat geo-blocking as a **reduction in exposure**, not a guarantee. If your safety depends on
-nobody in a particular country ever seeing you, geo-blocking alone is not a sufficient plan — you
-need the privacy work in Part 1 of this month as well.
+If your safety depends on nobody in one country ever seeing you, geo-blocking alone is not enough. Use a full privacy setup as well, with separate accounts and a clean frame.
 
-## Deciding what to block
+## Choosing what to block
 
-A short decision process:
+1. List the places you really need to block. Not everywhere; that is not possible.
+2. Think about the traffic cost. Your audience may be concentrated in a place you were about to block.
+3. Block the smallest set that solves the problem.
+4. Review the list every quarter.
 
-1. **List the places you genuinely need to hide from.** Not "everywhere"; that is not possible.
-2. **Estimate the traffic cost.** Your audience may be concentrated somewhere you were about to
-   block.
-3. **Block the smallest set that solves the problem.**
-4. **Review quarterly.** Circumstances change; so should the list.
+## When the site is blocked in your country
 
-Do not block reflexively on day one and then wonder why the room is quiet.
+Some countries block access to the site. Stripchat's help article "Broadcast from blocked countries" covers this case. It links a model-only alternative site where you log in with the same model credentials.
 
-## Problem two: the site itself is blocked
+Stripchat notes that the alternative site is for broadcasting only. You cannot see other models there, but users can see you.
 
-Separately, some countries block access to the site. If you are in one of those and cannot load
-Stripchat, the Help Centre publishes a **model-only alternative address** for broadcasting, where
-you log in with the same model credentials. It is models-only: you cannot see other models, but you
-are visible to users.
+Two points to check first:
 
-Two cautions before you rely on that:
+- A country-level block may follow local law or regulation. Following the law where you live is your responsibility.
+- Ask for local advice if you are unsure whether broadcasting is allowed for you.
 
-- **A country-level block may reflect local law or regulation.** Complying with the law where you
-  live is your responsibility, not the platform's.
-- **Get local advice** if you are unsure whether broadcasting is permitted in your jurisdiction.
+This article gives general information, not legal advice. The platform provides a route for models in blocked countries. Whether you may use it depends on where you are.
 
-This article is general information, not legal advice. The point is that the platform publishes a
-route for models in blocked countries; whether using it is lawful for you is a separate question
-that depends on where you are.
+## If you are unsure
 
-## The regional setting people miss
+Ask Stripchat support before you change the list. Tell them which country or region you want to block and why. They can explain what the setting does and what it cannot do.
 
-The region control is the more precise tool and it is underused. If your concern is one city rather
-than a whole country, blocking a region costs you far less traffic than blocking the nation.
+If the question is legal rather than technical, ask a local adviser. Whether you may broadcast from your country is a question about local law. Whether the site will hide your profile is a question about a setting. Keep the two separate.
 
-## What to write down
+## The region setting people overlook
 
-Keep a note, because settings get forgotten:
+Region blocking is the more precise tool. If your concern is one city rather than a whole country, blocking a region removes less traffic than blocking the country.
+
+## Keep a note
+
+Settings get forgotten, so write the decision down:
 
 ```text
 Blocked countries: ______
@@ -87,22 +76,31 @@ Last reviewed: ______
 Traffic change: ______
 ```
 
-Four lines, once a quarter. It stops you re-litigating the decision and lets you spot when a
-block is costing more than it is worth.
+Review it once a quarter. It stops you repeating the same decision, and it shows when a block costs more than it is worth.
+
+## Keep the reason private
+
+You do not owe anyone a reason for a block. Do not announce which countries or regions you blocked. A viewer who asks can be told that the setting is private.
+
+If a viewer in a blocked country finds you another way, do not argue. Use the block and report tools, and keep the record.
+
+## If you travel
+
+Check the list before you stream from a new place. A country you blocked for one reason may be where you are staying next month. A quick review takes 2 minutes.
 
 ## Checklist
 
-- [ ] Blocked countries chosen deliberately, not reflexively.
-- [ ] Regions considered instead of whole countries.
-- [ ] Traffic impact noted.
+- [ ] Blocked countries chosen on purpose.
+- [ ] Regions considered before whole countries.
+- [ ] Traffic effect noted after 2 weeks.
 - [ ] Limits understood: no VPN protection, no anonymity.
-- [ ] Privacy work in place beyond geo-blocking.
-- [ ] Alternative model address known, if relevant.
-- [ ] Local law considered.
-- [ ] Quarterly review scheduled.
+- [ ] Privacy setup in place beyond geo-blocking.
+- [ ] Alternative site route known, if relevant.
+- [ ] Local law checked.
+- [ ] Quarterly review booked.
 
 ## Sources
 
-- Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 3 December 2026).
-- Stripchat Help Centre — [Broadcast from blocked countries](https://support.stripchat.com/hc/en-us/articles/4410740205073-Broadcast-from-blocked-countries) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 17 December 2026).
+- Stripchat Help Centre — [Broadcast from blocked countries](https://support.stripchat.com/hc/en-us/articles/4410740205073-Broadcast-from-blocked-countries) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

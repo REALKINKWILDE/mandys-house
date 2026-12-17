@@ -247,6 +247,25 @@
     item.addEventListener("focusout", function (event) {
       if (!item.contains(event.relatedTarget)) closeMenu();
     });
+
+    /* Hybrid and touch devices: a first tap on the label opens the panel,
+       a second tap follows the link. Mouse clicks and keyboard activation
+       (detail === 0) still navigate immediately. */
+    var pointerWasTouch = false;
+    item.addEventListener("pointerdown", function (event) {
+      pointerWasTouch = event.pointerType === "touch" || event.pointerType === "pen";
+    });
+    trigger.addEventListener("click", function (event) {
+      if (event.detail === 0 || !pointerWasTouch) return;
+      if (item.classList.contains("mega-dismissed")) {
+        item.classList.remove("mega-dismissed");
+        return;
+      }
+      if (!item.classList.contains("is-open")) {
+        event.preventDefault();
+        openMenu();
+      }
+    });
   });
 
   /* ── 2b. Dismiss mega menus with Escape ───────────────────
@@ -1450,11 +1469,10 @@
             if (doc.visibilityState === "visible") reg.update().catch(function () {});
           });
 
-          /* Ask the worker to cache the rest of the site in the background, so
-             a single visit is enough to read everything offline. Skipped on
-             metered, slow (2g/3g) or low-memory devices: a phone on a weak
-             connection has better uses for several megabytes than warming
-             every guide. Pages the reader actually opens are still cached by
+          /* Ask the worker to cache the offline set in the background: the
+             guides, reference pages, tools, topic hubs and newest journal
+             posts. Skipped on metered, slow (2g/3g) or low-memory devices.
+             Pages and images the reader actually opens are still cached by
              the fetch handler. */
           var connection = navigator.connection || {};
           var slow = /(^|-)(2g|3g)$/.test(connection.effectiveType || "");

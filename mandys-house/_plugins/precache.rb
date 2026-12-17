@@ -23,14 +23,45 @@ module MandysHouse
     #     the same posts are already in the cache under their own URLs;
     #   * the search page (140 KB of HTML, useless without JS and its index);
     #   * the 404, thank-you and offline shells. `/offline/` is the fallback
-    #     the worker itself serves, and `sw.js` has it in its core list.
+    #     the worker itself serves, and `sw.js` has it in its core list;
+    #   * the paused content-ideas notice.
     SKIP_PAGE_FILES = ["404.html", "search/index.html", "thanks/index.html",
                        "offline/index.html"].freeze
-    SKIP_PAGE_PREFIXES = ["search/", "thanks/", "offline/"].freeze
+    SKIP_PAGE_PREFIXES = ["search/", "thanks/", "offline/", "resources/content-ideas/"].freeze
     PAGINATION = %r{(?:\A|/)page/\d+/\z}.freeze
 
-    ASSET_EXTENSIONS = %w[.css .js .webmanifest .svg .png .ico .woff2].freeze
-    ASSET_PREFIXES = ["assets/images/", "assets/icons/", "assets/img/"].freeze
+    # Warm only what is useful offline: the guide curriculum, the reference
+    # pages and tools, the topic hubs, a little of the site chrome and the
+    # newest journal posts. The rest of the journal is cached on first read by
+    # the fetch handler, so a single visit no longer pulls every image and
+    # article (which used to be ~21 MB decoded).
+    NEWEST_POSTS = 20
+    KEEP_PAGE_FILES = ["index.html", "guidebook/index.html",
+                       "news/index.html", "news/categories/index.html"].freeze
+    KEEP_PAGE_PREFIXES = ["guides/", "resources/", "tools/", "topics/",
+                          "roundups/", "about/", "accessibility/",
+                          "community/", "contact/", "corrections/",
+                          "editorial/", "privacy/", "support/", "terms/",
+                          "updates/"].freeze
+
+    # Scripts, styles, fonts and the manifest/icons are small and needed by
+    # every offline page. Photography is not: the fetch handler caches the
+    # image a reader actually sees when that page is opened.
+    ASSET_EXTENSIONS = %w[.css .js .woff2 .webmanifest .svg .png .ico].freeze
+    ASSET_PREFIXES = ["assets/css/", "assets/js/", "assets/fonts/"].freeze
+    ASSET_FILES = %w[
+      favicon.ico
+      manifest.webmanifest
+      assets/img/favicon.svg
+      assets/img/favicon-dark.svg
+      assets/img/safari-pinned-tab.svg
+      assets/icons/apple-touch-icon.png
+      assets/icons/icon-192.png
+      assets/icons/icon-512.png
+      assets/icons/icon-maskable-192.png
+      assets/icons/icon-maskable-512.png
+      assets/icons/icon-monochrome-512.png
+    ].freeze
 
     def self.url_for(relative)
       return "" if relative == "index.html"
@@ -40,7 +71,9 @@ module MandysHouse
     end
 
     def self.asset?(relative)
-      ASSET_EXTENSIONS.include?(File.extname(relative).downcase) ||
+      return false unless ASSET_EXTENSIONS.include?(File.extname(relative).downcase)
+
+      ASSET_FILES.include?(relative) ||
         ASSET_PREFIXES.any? { |prefix| relative.start_with?(prefix) }
     end
 
@@ -51,9 +84,31 @@ module MandysHouse
       PAGINATION.match?(url_for(relative))
     end
 
-    def self.collect(destination)
+    def self.newest_posts(site)
+      return [] unless site && site.posts
+
+      posts = site.posts.respond_to?(:docs) ? site.posts.docs : site.posts
+      posts
+        .sort_by { |post| post.date || Time.at(0) }
+        .reverse
+        .first(NEWEST_POSTS)
+        .map { |post| post.url.delete_prefix("/") }
+    rescue StandardError
+      []
+    end
+
+    def self.keep_page?(relative, newest_posts)
+      url = url_for(relative)
+      return true if KEEP_PAGE_FILES.include?(relative)
+      return true if KEEP_PAGE_PREFIXES.any? { |prefix| url.start_with?(prefix) }
+
+      newest_posts.include?(url)
+    end
+
+    def self.collect(destination, site = nil)
       pages = []
       assets = []
+      newest = newest_posts(site)
 
       Dir.glob(File.join(destination, "**", "*")).sort.each do |path|
         next unless File.file?(path)
@@ -64,6 +119,7 @@ module MandysHouse
 
         if relative.end_with?(".html")
           next if skip_page?(relative)
+          next unless keep_page?(relative, newest)
 
           pages << url_for(relative)
         elsif asset?(relative)
@@ -77,7 +133,7 @@ module MandysHouse
 end
 
 Jekyll::Hooks.register :site, :post_write do |site|
-  pages, assets = MandysHouse::Precache.collect(site.dest)
+  pages, assets = MandysHouse::Precache.collect(site.dest, site)
 
   File.write(
     File.join(site.dest, "precache.json"),

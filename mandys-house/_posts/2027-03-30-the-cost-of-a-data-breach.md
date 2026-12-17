@@ -9,112 +9,100 @@ description: "You will probably be in a data breach at some point. What decides 
 reading_time: 3
 layout: post
 ---
-You will probably be in a data breach at some point, because almost everyone is. What determines the
-damage is not the breach itself but whether your accounts were reusable elsewhere.
+You will probably be in a data breach at some point. Almost everyone is. The damage depends less on the breach itself than on whether your accounts could be opened with the same details elsewhere.
 
-## What actually leaks
+## What leaks
 
-Breaches expose different things, with different consequences:
+Breaches expose different things, and each carries a different risk.
 
-**Email addresses.** The most common. Enables phishing and account enumeration.
+**Email addresses.** The most common item. Leaked addresses make phishing easier.
 
-**Passwords.** Often hashed, sometimes not. A leaked hash from an old site can be cracked and reused.
+**Passwords.** Often stored scrambled, sometimes not. A stolen password from an old site can be cracked and reused.
 
-**Personal details.** Names, addresses, phone numbers — the material for doxxing.
+**Personal details.** Names, addresses and phone numbers. This is the raw material for doxxing.
 
-**Payment information.** Usually tokenised, sometimes not.
+**Payment information.** Usually replaced by a token, sometimes stored in full.
 
 **Message history.** The most damaging, and the least discussed.
 
-For this work, the third and fifth are the ones that matter most, because they are the ones that
-connect a stage identity to a real one.
+For this work, personal details and message history matter most. Both can connect a stage identity to a real one.
 
-## The multiplier: password reuse
+## The multiplier: reused passwords
 
-If you use the same password on a forum, a shop, and your platform email, a breach at the smallest of
-those three is a breach of all three. Attackers do not need to target you; they try leaked
-credentials across services automatically.
+Suppose you use the same password on a forum, in a shop and on your platform email. A breach at the smallest of those 3 is a breach of all 3. Attackers do not need to target you. They try leaked details across many services automatically.
 
-That is why every security guide says unique passwords. It is not fussiness; it is the entire
-mechanism.
+That is why every security guide asks for unique passwords. It is not fussiness. It is the whole mechanism.
 
 ## The second multiplier: linked identities
 
-- **The same email** on personal and work accounts.
-- **"Sign in with"** buttons that tie accounts together.
-- **Saved payment methods** that reveal a name.
-- **A phone number** used as a recovery method everywhere.
+- The same email address on personal and work accounts.
+- "Sign in with" buttons that tie accounts together.
+- Saved payment methods that show a name.
+- One phone number used for recovery everywhere.
 
-Each link means one breach propagates further.
+Each link carries one breach further.
 
 ## What to do now, in order
 
-**1. A password manager.** Generates and stores unique passwords. Fixes the multiplier permanently.
+**1. Set up a password manager.** It creates and stores unique passwords. This fixes the first multiplier for good.
 
-**2. Two-factor everywhere.** Especially email. Stripchat's 2FA uses an authenticator app; the Help
-Centre notes it works on a single device and locks the account for 30 minutes after ten wrong codes.
+**2. Turn on two-factor authentication (2FA) everywhere**, starting with email. Stripchat's 2FA uses an authenticator app. The Help Centre says the app issues codes on one device, and more than 10 wrong codes lock the account for 30 minutes.
 
-**3. One email per purpose.** Work, personal, shopping. Three addresses limit the blast radius.
+**3. Use one email address per purpose.** Work, personal, shopping. Three addresses limit the damage.
 
-**4. A breach-check habit.** Search your email addresses in a breach notification service quarterly,
-and change passwords on anything flagged.
+**4. Check for breaches every 3 months.** Search your email addresses in a breach notification service, then change the password on anything flagged.
 
-**5. Recovery codes stored offline.** Not in the same place as the device.
+**5. Store recovery codes offline.** Do not keep them on the same device.
 
-## The phishing that follows a breach
+## The phishing that follows
 
 After a breach, expect targeted messages:
 
-- **"Your account was compromised, click here to secure it."**
-- **"We noticed a login from a new device."**
-- Personalised greetings using your real name — because they have it.
+- "Your account was compromised. Click here to secure it."
+- "We noticed a login from a new device."
+- Friendly greetings that use your real name, because the sender has it.
 
-The rule: **navigate to the service yourself.** Never follow a security link from an email, even a
-convincing one.
+The rule is simple: open the service yourself. Never follow a security link from an email, however convincing it looks.
 
-For this platform specifically: an administrator will never ask for your password, and payment details
-are never re-confirmed by message.
+For Stripchat, remember that the platform sends security changes through its own pages and your verified email address. Treat any message that asks for your password as a scam. A real member of staff will never need your password.
 
 ## If it happens to you
 
-1. **Change the password** on the affected service, and anywhere it was reused.
-2. **Enable or re-check 2FA.**
-3. **Check connected apps** and revoke anything unfamiliar.
-4. **Check forwarding rules** in your email — attackers often add one.
-5. **Check payment settings** if the breached service had any.
+1. **Change the password** on the affected service, and anywhere you reused it.
+2. **Switch on 2FA, or check that it is still on.**
+3. **Review connected apps** and remove anything unfamiliar.
+4. **Check forwarding rules** in your email. Attackers often add one.
+5. **Check payment settings** if the breached service held any.
 6. **Tell the people who need to know**, if personal data is involved.
 7. **Watch for phishing** in the following weeks.
 
-## The slow-burn risk
+## The slow risk
 
-Some breaches are not used immediately. Data is sold, resold, and used years later. That means a
-breach today can produce a targeted message in three years — which is another argument for unique
-passwords and separated identities rather than a one-off clean-up.
+Some stolen data is not used at once. It is sold, resold and used years later. A breach today can produce a targeted message in 3 years. That is one more reason to use unique passwords and keep identities apart, rather than doing a one-off clean-up.
 
 ## What you cannot control
 
-- **Whether a service you use gets breached.**
-- **Whether it stored your data properly.**
-- **Whether it tells you.**
+- Whether a service you use gets breached.
+- Whether it stored your data properly.
+- Whether it tells you at all.
 
-What you can control is whether the leaked thing is **useful** — whether that password opens anything
-else, and whether that email connects to your real name.
+What you can control is whether the leaked data is useful. Does that password open anything else? Does that email address lead to your real name?
 
-That is the whole strategy: assume breach, and make each one small.
+That is the whole strategy. Assume a breach, and make each one small.
 
 ## Checklist
 
 - [ ] Password manager installed and used.
-- [ ] Unique password on the platform email.
-- [ ] 2FA on email, platform and socials.
+- [ ] Unique password on the platform email address.
+- [ ] 2FA on email, platform and social accounts.
 - [ ] Three separate email addresses.
 - [ ] Recovery codes stored offline.
-- [ ] Quarterly breach check scheduled.
+- [ ] Breach check booked every 3 months.
 - [ ] Payment details never confirmed by message.
 - [ ] Response steps written down.
 
 ## Sources
 
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 3 December 2026).
-- Stripchat Help Centre — [What can I do, in case the password recovery link was not received?](https://support.stripchat.com/hc/en-us/articles/4410734266385-What-can-I-do-in-case-the-password-recovery-link-was-not-received) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
+- Stripchat Help Centre — [What can I do, in case the password recovery link was not received?](https://support.stripchat.com/hc/en-us/articles/4410734266385-What-can-I-do-in-case-the-password-recovery-link-was-not-received) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

@@ -56,7 +56,7 @@ Stripchat publishes separate help pages on the Account Holder and on detaching o
 
 ## Who sets the Tip Menu
 
-A studio can run the account, but the Tip Menu rule still falls on the model. Stripchat's Tip Menu article says a model must perform an activity after a viewer pays for it through the Tip Menu. A studio that lists an item the model dreads creates a paid obligation she must meet or break. We recommend the model writes the list of activities she is happy to perform, and the studio builds the menu only from that list. A monthly revenue target is not consent. If a studio insists on an item you would avoid, treat that as a boundary issue and a contract issue. The [offer architecture guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) sets out the rule and the refund route.
+A studio can run the account, but the Tip Menu rule still falls on the model. Stripchat's Tip Menu article says a model must perform an activity after a viewer pays for it through the Tip Menu. A studio that lists an item the model dreads creates a paid obligation they must meet or break. We recommend the model writes the list of activities they are happy to perform, and the studio builds the menu only from that list. A monthly revenue target is not consent. If a studio insists on an item you would avoid, treat that as a boundary issue and a contract issue. The [offer architecture guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) sets out the rule and the refund route.
 
 ## Get 5 answers in writing
 

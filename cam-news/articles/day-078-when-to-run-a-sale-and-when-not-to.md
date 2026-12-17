@@ -4,127 +4,108 @@ date: "2027-02-19"
 updated: "2027-02-19"
 category: "Monetisation"
 title: "When to run a sale (and when not to)"
-description: "A sale is a tool with a narrow useful range. Used at the right moment it fills a quiet hour; used as a default it quietly resets your price."
+description: "A sale has a narrow useful range. At the right moment it fills a quiet hour, and as a default it slowly resets what viewers expect to pay you."
 status: "published"
 ---
 
 # When to run a sale (and when not to)
 
-A sale is a tool with a narrow useful range. Used at the right moment it fills a quiet hour;
-used as a default it quietly resets your price. The trick is deciding in advance which
-situations qualify.
+A sale is a tool with a narrow useful range. Used at the right moment it fills a quiet hour, while used as a default it slowly resets your price.
 
-## The four situations that justify a sale
+## Four situations that justify a sale
 
-**1. You have capacity you would otherwise waste.**
-A Tuesday evening that is reliably quiet is not losing you full-price sales — there are
-none to lose. Discounting there costs nothing and may create a habit.
+Capacity that would otherwise go unused: a Tuesday evening that is always quiet is not losing full-price sales, because there are none to lose. A lower price there costs you nothing and may create a habit.
 
-Do **not** do this on your best night. That is selling at a discount what would have sold at
-full price.
+Do not do this on your best night, because you would sell at a discount something that would have sold at full price.
 
-**2. You have a new thing to launch.**
-A new album, a new show format, a new Fan Club tier. A launch price gives people a reason to
-try it this week instead of eventually.
+A new launch: a new album, a new show format or a new Fan Club tier gives you a reason to offer a launch price. The launch price gives viewers a reason to buy this week instead of later.
 
-**3. You are returning from a break.**
-A short welcome-back offer tells people the room is active again. It also gives them a
-specific reason to be there, which is more useful than "I'm back".
+Returning from a break: a short welcome-back offer tells viewers that the room is active again and gives them a specific reason to arrive.
 
-**4. There is a genuine calendar reason.**
-A holiday, an anniversary, a milestone. The reason does not have to be profound — it has to
-be **true and dated**. "Birthday week" works because it ends.
+A true calendar reason: a holiday, an anniversary or a milestone works if it is true and dated. A "birthday week" offer works because it ends.
 
-That is the list. Everything else is a bad reason dressed up.
+That is the whole list, and every other reason is a bad reason with a price tag.
 
-## The five situations that do not
+## Five situations that do not justify one
 
-**Quiet room anxiety.** Discounting because nobody is tipping teaches the room that waiting
-is rewarded. It is the most common and most expensive mistake in this article.
+Quiet room anxiety: discounting because nobody is tipping teaches the room that waiting is rewarded, and the next quiet night is quieter. This is the most common and most expensive mistake in this article.
 
-**A slow month.** A sale cannot fix a demand problem. It can only reprice one.
+A slow month: a sale cannot fix a demand problem, because it only changes a price.
 
-**Competition.** Someone else's price is not information about your value. There is always
-someone cheaper, and matching them is a race to the bottom with your time as the prize.
+Competition: another model's price tells you nothing about your value. There is always someone cheaper, and matching them lowers your income without winning anything.
 
-**Guilt.** If you feel bad charging, the issue is your floor, not your promotion calendar.
+Guilt: if you feel bad charging, the problem is your minimum price rather than your promotion calendar.
 
-**Habit.** "I always do a Friday sale" is not a reason; it is a default that has stopped being
-examined.
+"I always do a Friday sale" is not a reason, but a default that nobody has checked for a long time.
 
-## The mechanics available to you
+## The sale tools you actually have
 
-You are not running a shop with a red tag system. Your levers are specific:
+You do not have a single button that reduces the whole menu, so your levers are specific.
 
-- **Temporary Private show discount** — one per 24 hours, cannot be cancelled while active,
-  and anyone starting during the window keeps the discounted rate.
-- **Album and video pricing** — 1 to 9,999 tokens, so a "sale" can be a reprice of one specific
-  album.
-- **Bundles** — a discount expressed as more for the same money.
-- **Fan Club perks** — subscriber-only discounts, which are a sale that rewards commitment.
+- A temporary Private show discount, which you can set once in 24 hours. It cannot be cancelled while active, and anyone who starts during the window keeps the discounted rate.
+- Album and video prices between 1 and 9,999 tokens, so a sale can be a new price for one album.
+- Bundles, which express a discount as more for the same money.
+- Fan Club perks, which give subscribers a discount and reward commitment.
 
-Note what is *not* on the list: there is no platform-wide "everything is 50% off" button. A
-sale is a set of individual decisions, which is good — it forces you to be specific.
+A sale is a set of individual decisions, which is useful because it forces you to name exactly what you reduce.
 
-## The pre-sale checklist
+## The questions to answer first
 
-Before you set anything:
+Complete these six points before you set anything:
 
-- [ ] **What problem does this solve?** Write it in one sentence.
-- [ ] **Which hours does it cover?** Name them.
-- [ ] **What is the end date?** Not "until it picks up".
-- [ ] **What stays full price?** At least one thing.
-- [ ] **What is the cost?** Rate difference × expected volume, at $0.05 per token.
-- [ ] **How will I know if it worked?** One number, decided now.
+- Name the problem this sale solves, in one sentence.
+- Name the hours it covers.
+- Set an end date, because "until it picks up" is not one.
+- Choose at least one thing that stays at full price.
+- Calculate the cost at USD 0.05 per token, using the rate difference and expected volume.
+- Choose one number that will show whether it worked.
 
-If you cannot fill all six, you are not running a sale. You are discounting.
+If you cannot answer all six, you are not running a sale but only lowering a price.
 
-## Running it well
+## How to run a sale well
 
-- **Announce before, not during.** A sale nobody knew about is just a lower price.
-- **Give it a name.** "Thursday hour" is memorable; "a discount" is not.
-- **Keep it short.** Two hours is a sale. Two months is a price.
-- **End it on time.** The ending is what makes it a sale.
-- **Say thank you at the end**, and say what the next full-price thing is.
+- Announce it before the window opens, because a sale nobody knew about is only a lower price.
+- Give it a name, because "Thursday hour" is easier to remember than "a discount".
+- Keep it short, because two hours is a sale and two months is a new price.
+- End it on time, because the ending is what makes it a sale.
+- Thank viewers at the end, and say what returns to full price next.
 
-## Reading the result
+## How to read the result
 
-Wait a week after it ends before judging. Three patterns:
+Wait a week after the sale ends before you judge it, because three patterns are common.
 
 | Pattern | Meaning |
 |---|---|
-| Busy during, normal after | It worked: you filled capacity |
-| Busy during, dead after | You trained the room to wait |
-| Normal during, normal after | The discount was invisible |
+| Busy during, normal after | It worked: you filled unused time |
+| Busy during, dead after | You taught the room to wait |
+| Normal during, normal after | Viewers did not notice the sale |
 
-The middle row is the one to watch. If bookings collapse after a sale, your next sale should
-be smaller, shorter, or aimed at a different audience.
+If bookings fall after a sale, make your next sale smaller, shorter or aimed at a different audience.
 
-## The alternative to a sale
+## A better offer as the alternative
 
-If you want more income from a quiet night, the better lever is usually **a better offer**,
-not a cheaper one:
+If you want more income from a quiet night, a better offer usually works better than a cheaper one:
 
 - A themed evening with a name.
 - A goal with a specific reward.
 - A new menu item priced for the moment.
-- A group show at a modest per-minute rate.
+- A Group show at a modest per-minute rate.
 
-All four increase the reason to be there. A discount only decreases the reason to wait.
+All four give viewers a reason to arrive, while a discount only gives them a reason to wait.
 
 ## Checklist
 
 - [ ] Sale matches one of the four justified situations.
-- [ ] Start and end times written down.
-- [ ] At least one thing still full price.
-- [ ] Announcement before the window opens.
-- [ ] Cost calculated at $0.05 per token.
+- [ ] Start and end times are recorded.
+- [ ] At least one thing stays at full price.
+- [ ] Announcement made before the window opens.
+- [ ] Cost calculated at USD 0.05 per token.
 - [ ] Result reviewed a week later.
-- [ ] Better offer considered first.
+- [ ] A better offer considered first.
 
 ## Sources
 
-- Stripchat Help Centre — [How to set a temporary discount on Private shows?](https://support.stripchat.com/hc/en-us/articles/11750390801553-How-to-set-a-temporary-discount-on-Private-shows) (checked 3 December 2026).
-- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 3 December 2026).
-- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
+- Stripchat Help Centre — [How to set a temporary discount on Private shows?](https://support.stripchat.com/hc/en-us/articles/11750390801553-How-to-set-a-temporary-discount-on-Private-shows) (checked 17 December 2026).
+- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

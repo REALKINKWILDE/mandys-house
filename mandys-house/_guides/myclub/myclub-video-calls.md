@@ -1,5 +1,5 @@
 ---
-title: "My.Club Video Calls: Price, Packs, Schedule and Scripts"
+title: "My.Club Video Calls: Pricing and Scripts"
 track: myclub
 pathway: myclub
 order: 14

@@ -4,127 +4,86 @@ date: "2027-11-08"
 updated: "2027-11-08"
 category: "Review & Planning"
 title: "Rebuilding your profile for the new year"
-description: "Profiles drift. A photo stays up two years after the haircut, the bio still describes a schedule you abandoned, and the menu lists an item you would rather not do."
+description: "Profiles drift all year. Audit the photo, bio, gallery, and Tip Menu item by item, fix what viewers see first, then measure for two weeks."
 status: "published"
 ---
 
 # Rebuilding your profile for the new year
 
-Profiles drift. A photo stays up two years after the haircut, the bio still describes a schedule you
-abandoned, and the menu lists an item you would rather not do. A yearly rebuild is not a cosmetic
-exercise; it is the difference between a profile that converts and one that merely exists.
+Profiles drift: a photo stays up two years after the haircut, and the bio still describes a schedule you dropped. The Tip Menu also lists an item you would rather not perform. A yearly rebuild is not a cosmetic exercise, because the profile is what a viewer reads before deciding to stay.
 
-## Audit before you change
+## Audit before you edit
 
-Do not rebuild everything at once. Start by looking at what is there.
+Do not rebuild everything at once. Look at what is there and write "keep", "update", or "remove" beside each item.
 
-- **Photo** — current, clear, representative?
-- **Cover image** — within the platform's upload guidelines?
-- **Bio** — does it say who you are and what a viewer gets?
-- **Gallery** — recent, varied, and does it show the room?
-- **Menu** — every item something you will actually perform?
-- **Goal and Topic** — current and relevant?
-- **Tags and category** — accurate to what you offer?
-- **Schedule** — the one you actually keep?
-- **Links** — working, and permitted by the rules?
+- Photo: is it current, clear, and representative of your room?
+- Cover image: does it follow the platform's image rules?
+- Bio: does it say who you are and what a viewer gets?
+- Gallery: does it show recent work and the room itself?
+- Tip Menu: is every item something you will perform?
+- Goal and Topic: are both current and relevant?
+- Tags and category: do they match what you offer?
+- Schedule: is it the one you actually keep?
+- Links and panels: do they work, and are they allowed?
 
-Write one line per item: keep, update, or remove.
+## Check what the platform requires
 
-## The bio
+Stripchat's image rules say your avatar photo must not contain nudity, and all intimate body parts must be covered. The cover image should not contain explicit nudity either, and neither image may carry a watermark or logo. The profile article also says you need a cover picture before you can start a broadcast. Photos and videos are reviewed, and the background content article says to expect a review within 12 hours of submitting.
 
-A profile bio does three jobs:
+## Rewrite the bio in three parts
 
-1. **Say who you are** in a way that is memorable.
-2. **Say what the room is like** — tone, pace, what to expect.
-3. **Say what to do next** — follow, join the Fan Club, check the menu.
+A profile bio does three jobs. It says who you are, what the room is like, and what to do next. "Welcome to my room" does none of the three. One line about your style and one clear next step work better than a paragraph of adjectives.
 
-Keep it specific. "Welcome to my room" is not a bio. A short line about your style and a clear next step
-beats a paragraph of adjectives.
+The text sits in custom panels, which you can add under My Profile, then My Information. Each panel holds a title, a description, an image, and a link, and you can drag panels into the order you want. Images must be PNG, JPG, or GIF, and no larger than 5 megapixels.
 
-## The gallery
+## Treat the gallery as a living asset
 
-Stripchat's help centre describes a photo gallery as important for the profile. Treat it as a living
-asset, not a one-time upload.
+Stripchat describes public albums as one factor in your StripScore, and as something a visitor reads while you are offline. Its gallery article says you need at least 1 public album with 5 photos to gain a good StripScore. Photo albums and video galleries can be priced from 1 to 9,999 tokens, and you can choose who sees them: everyone, registered users, people on your friend list, or anyone who pays.
 
-- Recent photos, not a museum.
-- Variety — face, room, mood, not ten versions of the same shot.
-- Consistent with the brand you are building.
-- Within the platform's content guidelines.
-- Refreshed at least quarterly.
+Keep the photos recent and varied: a face, a room, a mood. Check each image against the current content rules.
 
-## The menu
+## Rebuild the Tip Menu
 
-This is the part most worth rebuilding.
+The Tip Menu is the part most worth rebuilding. Stripchat's Tip Menu article says you must perform an item once a viewer has paid for it. Listing an item is a promise. Remove anything you would dread on a tired night, and keep only what you are willing and able to perform.
 
-- Remove anything you would not be glad to perform. By listing an item, you agree in advance to perform
-  it whenever a viewer pays. Not performing it is a violation. An item you dread on a bad day is a
-  liability, not an offer.
-- If you cannot perform a tipped item, agree an alternative with the viewer or refund.
-- Update prices to match what you charge now.
-- Rewrite descriptions so a newcomer understands what they are buying.
-- Check that the ordering makes sense — entry items first, premium later.
+You can list up to 50 activities and save up to 5 presets. Check each price against what you charge now, rewrite descriptions so a newcomer understands what they buy, and put the cheaper items first. If a tipped item cannot be performed, check the platform's current refund or support process.
 
-## Tags, category, and discovery
+## Tags, category, interests, and schedule
 
-- Use tags that accurately describe what you offer.
-- Check the categories article if you are unsure where you belong.
-- Do not tag for reach you cannot serve; it produces disappointed viewers.
-- Keep the language consistent with the rest of the profile.
+Stripchat builds your categories from several sources: your documents, your profile fields, and the activities and settings you select. You can choose up to 3 languages, and the platform asks you to choose only the languages you speak well. Interests sit in My Profile under My Information, and viewers can search by them. Your country flag comes from your identity documents, so you cannot change it. You can hide it in Settings and Privacy.
 
-## Custom panels
-
-If you use custom panels, check that the links, text, and images are current and permitted. A stale panel
-is worse than no panel.
+The Broadcast Schedule widget in My Profile publishes the days and times you really stream, so use it for the schedule you keep.
 
 ## The StripScore question
 
-Stripchat describes StripScore as depending on several factors, including revenue, profile, stream
-quality, settings, and ratings. A complete, accurate profile is consistent with that description, but the
-platform does not publish a checklist that guarantees a score. Refresh the profile because it is better
-for viewers, not because it is a lever you can pull.
+Stripchat describes StripScore as depending on several factors. These include revenue, Tip Menu detail, stream quality, microphone use, a background image, public albums, Goal and Topic, profile completeness, and Private show ratings. Its page says revenue accounts for roughly 50 to 80% of the score and other factors for 20 to 50%. That is the platform's description, not a checklist that guarantees a score, so refresh the profile because it serves viewers better.
 
-## Test the rebuild
+## Test the rebuild for two weeks
 
-After the changes, watch for two weeks:
-
-- Profile views.
-- Follows.
-- Conversion to a first tip or subscription.
-- Messages asking questions the profile should have answered.
-
-If nothing changes, the problem may be traffic, not the profile.
+Watch profile views, follows, first tips or subscriptions, and messages that ask questions the profile should have answered. A question in chat is a gap in the profile. If nothing changes after 2 weeks, the limit may be traffic rather than the profile itself.
 
 ## Keep what works
 
-A rebuild is not a reset. If a photo or a line has been performing, keep it and change around it. Change
-deliberately, not for the sake of novelty.
-
-## Common mistakes
-
-- **Rebuilding everything blindly.** You lose what worked.
-- **Stale photos.** The most visible drift.
-- **A menu you will not perform.** A promise you cannot keep.
-- **Broken links.** Small errors that read as neglect.
-- **No measurement.** You cannot tell whether it helped.
+A rebuild is not a reset, so keep a photo or a line that has been working and change around it. Change one item at a time, because that is how you learn which item made the difference.
 
 ## Checklist
 
-- [ ] Profile audited item by item.
-- [ ] Photo and cover checked against guidelines.
-- [ ] Bio rewritten with a clear next step.
-- [ ] Gallery refreshed and current.
-- [ ] Menu audited for willingness and price.
-- [ ] Tags and category accurate.
-- [ ] Schedule updated to the real one.
-- [ ] Links and panels checked.
+- [ ] Profile audited item by item, with keep, update, or remove beside each.
+- [ ] Avatar and cover image checked against the current image rules.
+- [ ] Bio rewritten with one clear next step for the viewer.
+- [ ] Gallery refreshed, with recent and varied images.
+- [ ] Tip Menu audited for willingness, price, and description.
+- [ ] Tags, category, and interests accurate to what you offer.
+- [ ] Schedule updated to the days and times you really stream.
+- [ ] Links and custom panels checked.
 - [ ] Two-week measurement planned.
 
 ## Sources
 
-- Stripchat Help Centre — [How can I set up my profile](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 3 December 2026).
+- Stripchat Help Centre — [How can I set up my profile](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 3 December 2026).
-- Stripchat Help Centre — [Profile and cover image upload guidelines](https://support.stripchat.com/hc/en-us/articles/4410734448401-Profile-and-Cover-image-upload-guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Categories and how to appear in them](https://support.stripchat.com/hc/en-us/articles/5757641018513-Categories-and-how-to-appear-in-them) (checked 3 December 2026).
-- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 3 December 2026).
+- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [Profile and cover image upload guidelines](https://support.stripchat.com/hc/en-us/articles/4410734448401-Profile-and-Cover-image-upload-guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Categories and how to appear in them](https://support.stripchat.com/hc/en-us/articles/5757641018513-Categories-and-how-to-appear-in-them) (checked 17 December 2026).
+- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).

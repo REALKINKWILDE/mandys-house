@@ -4,142 +4,161 @@ date: "2027-11-02"
 updated: "2027-11-02"
 category: "Business & Scaling"
 title: "Risk management"
-description: "Risk management is the unglamorous work that keeps a good year from being undone by one bad event. It is not about eliminating risk, which is impossible."
+description: "Risk management names what could undo a good year, then adds a cheap fix before you need it. Start a short list and rank it honestly."
 status: "published"
 ---
 
 # Risk management
 
-Risk management is the unglamorous work that keeps a good year from being undone by one bad event. It is
-not about eliminating risk, which is impossible. It is about naming the risks you face, deciding which
-ones matter, and putting a cheap mitigation in place before you need it.
+Risk management is the dull work that keeps a good year from being undone by 1 bad event. It is not
+about removing risk, which is impossible.
 
-## Build a simple risk register
+It is about naming the risks you face, choosing the ones that matter, and putting a cheap fix in place
+before you need it.
 
-For each risk, write four things:
+## Build a simple risk list
 
-1. **What could happen.**
-2. **How likely it is** — low, medium, high.
-3. **How bad it would be** — low, medium, high.
-4. **What you will do about it.**
+For each risk, write 4 things.
 
-Anything high-likelihood and high-impact gets attention now. Everything else gets reviewed quarterly.
+1. What could happen.
+2. How likely it is: low, medium or high.
+3. How bad it would be: low, medium or high.
+4. What you will do about it.
+
+Any risk that is high on both counts gets attention now. The rest wait for a review every 3 months.
 
 ## The risks worth naming
 
+Start with the risks other people in this work have already met. Then add your own.
+
 ### Technical
 
-- Camera, audio, or computer failure.
+- Camera, audio or computer failure.
 - Internet outage.
 - Power cut.
 - Corrupted recordings.
 
-Mitigations: a tested backup device, a spare cable, a phone hotspot, automatic uploads, a pre-stream
+Fixes: a tested backup device, a spare cable, a phone hotspot, automatic uploads and a pre-stream
 checklist.
 
-### Financial
+### Money
 
 - A slow month.
 - A payout problem.
-- A chargeback or dispute.
-- Tax bill larger than expected.
+- A chargeback or a dispute.
+- A tax bill larger than expected.
 - Fees eating the margin.
 
-Mitigations: buffer, payout records, current payment settings, tax set-aside, fee awareness.
+Fixes: a buffer, payout records, current payment settings, a tax set-aside and awareness of fees.
 
 ### Compliance
 
 - Content or promotion outside the current rules.
 - A menu item you cannot or will not perform.
-- Off-platform payment requests.
-- Unverified participants.
+- A request for payment outside tokens.
+- A participant who is not verified.
 
-Mitigations: read the current Community Guidelines, keep the menu honest, use tokens only, verify before
-collaborating.
+Fixes: read the current Community Guidelines, keep the Tip Menu honest, use tokens only, and verify
+every person before you work with them.
 
 ### Privacy
 
 - A leak of material or identity.
 - A metadata disclosure.
-- A collaborator with too much access.
+- A helper with too much access.
 - Harassment or doxxing.
 
-Mitigations: minimal data, scoped access, metadata stripping, geo-blocking as a limited control, reporting
-routes, an incident plan.
+Fixes: keep data to a minimum, limit access, strip metadata, use geo-blocking as a limited control, and
+learn the reporting routes.
 
 ### Health
 
 - Burnout.
 - Voice or strain injury.
-- Sleep disruption.
+- Sleep loss.
 - Isolation.
 
-Mitigations: hours ceiling, days off, voice care, support circle, professional help when needed. This is
-general guidance, not medical advice.
+Fixes: an hours ceiling, days off, voice care, a support circle and professional help when you need it.
+This is general guidance, not medical advice.
 
 ### Platform
 
-- Account restriction.
+- An account restriction.
 - A change to a feature you rely on.
 - A policy change.
 - Losing access to followers.
 
-Mitigations: read official announcements, keep records, diversify within the rules, build a consented
-audience, keep support routes handy.
+Fixes: read official announcements, keep records, diversify inside the rules, build a consented audience
+and save the support links.
+
+Stripchat says a model cannot transfer followers from one account to another. Keep that in mind when you
+plan.
 
 ### Reputation
 
 - A public dispute.
 - A false accusation.
-- A collaborator behaving badly.
+- A helper behaving badly.
 
-Mitigations: written terms, professional exits, evidence retention, no public retaliation.
+Fixes: written terms, clean exits, evidence and no public replies in anger.
 
-## Rank and act
+## Rank, then act
 
-You cannot fix everything. Pick the top three and write one mitigation each. A cheap mitigation now is
-worth more than a perfect plan later.
+You cannot fix everything. Pick the top 3 and write 1 fix for each. A cheap fix now beats a perfect plan
+later.
 
-Example: the highest-impact technical risk is usually a failed stream. A tested backup camera and a phone
+Example: the most costly technical risk is usually a failed stream. A tested backup camera and a phone
 hotspot cost little and remove most of the damage.
 
-## Rehearse the important ones
+## Practise the important ones
 
 - Where are your backups?
 - Who do you call if the account is restricted?
 - What is the first step if material leaks?
 - Who covers moderation if you are ill?
 
-If you cannot answer in ten seconds, the mitigation is not real.
+If you cannot answer in 10 seconds, the fix is not real. Test a backup once a year, so you know it works
+before you need it.
 
-## Insurance and professional advice
+## Chargebacks and disputes
 
-Depending on where you live, insurance products or professional advice may be relevant. This is general
-information, not financial or legal advice; ask a local professional what applies to your situation.
+Stripchat's chargeback article says models are protected against chargebacks in general. It also says the
+platform reserves the right to deduct tokens in 2 cases.
+
+One case is fraud, which includes viewers who tip suspicious amounts and models who work with fraudulent
+viewers. The other is a complaint about a show the model promised and did not deliver.
+
+Write down what you promised and what you did. That record is your defence.
+
+## Insurance and advice
+
+Depending on where you live, insurance or professional advice may help. This page gives general
+information, not financial or legal advice. Ask a local professional what applies to you.
 
 ## Common mistakes
 
-- **No register.** Risks stay vague until they happen.
-- **Planning for everything.** Nothing gets done.
-- **Mitigations that are never tested.** A backup you have not used is a hope.
-- **Ignoring compliance risk.** It can remove the business overnight.
-- **Treating health as a personal matter.** It is a business risk too.
+- No list, so risks stay vague until they happen.
+- Planning for everything, so nothing gets done.
+- Fixes that are never tested. A backup you have not used is a hope.
+- Ignoring compliance risk, which can remove the business overnight.
+- Treating health as a private matter. It is a business risk too.
 
 ## Checklist
 
-- [ ] Risks listed across technical, financial, compliance, privacy, health, platform, reputation.
+- [ ] Risks listed under technical, money, compliance, privacy, health, platform and reputation.
 - [ ] Likelihood and impact rated.
-- [ ] Top three selected.
-- [ ] One mitigation each, written and dated.
+- [ ] Top 3 selected.
+- [ ] One fix each, written and dated.
 - [ ] Backups tested.
-- [ ] Support and reporting routes saved.
+- [ ] Support and reporting links saved.
 - [ ] Incident plan written.
-- [ ] Quarterly review scheduled.
+- [ ] Review every 3 months scheduled.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Chargeback protection](https://support.stripchat.com/hc/en-us/articles/4410727783569-Chargeback-protection) (checked 3 December 2026).
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 3 December 2026).
-- Stripchat Help Centre — [GEO-blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 3 December 2026).
-- Stripchat Help Centre — [How to submit an appeal](https://support.stripchat.com/hc/en-us/articles/15413983450769-How-to-submit-an-appeal) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Chargeback protection](https://support.stripchat.com/hc/en-us/articles/4410727783569-Chargeback-protection) (checked 17 December 2026).
+- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
+- Stripchat Help Centre — [GEO-blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 17 December 2026).
+- Stripchat Help Centre — [How to submit an appeal](https://support.stripchat.com/hc/en-us/articles/15413983450769-How-to-submit-an-appeal) (checked 17 December 2026).
+- Stripchat Help Centre — [Can I transfer followers from one account to another](https://support.stripchat.com/hc/en-us/articles/4410734158225-Can-I-transfer-followers-from-one-account-to-another) (checked 17 December 2026).

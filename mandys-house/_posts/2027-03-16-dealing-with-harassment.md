@@ -9,106 +9,84 @@ description: "Harassment in this work is common, and it is not a sign that you a
 reading_time: 4
 layout: post
 ---
-Harassment in this work is common, and it is not a sign that you are doing something wrong. What
-varies is how quickly it is stopped — and that is a set of tools and decisions rather than a
-personality trait.
+Harassment in this work is common. It is not a sign that you did something wrong. What changes is how fast it stops, and that depends on tools and decisions, not on personality.
 
-## Name it early
+## Name the pattern early
 
-The most useful skill is recognising the pattern before it becomes a campaign:
+The most useful skill is to spot the pattern before it grows:
 
-- **Repeated boundary testing** after a clear no.
-- **Insults framed as jokes**, then as opinions, then as facts.
-- **Coordinated behaviour** — several accounts, same message.
-- **Attention that follows you** to other platforms, or to people around you.
-- **Threats**, explicit or implied, including self-harm used as leverage.
+- Someone tests the same boundary again after a clear no.
+- Insults start as jokes, then become opinions, then become claims.
+- Several accounts send the same message at the same time.
+- Attention follows you to other sites, or to people around you.
+- Threats arrive, open or implied. Self-harm used as pressure counts.
 
-You do not need to decide whether it "counts" as harassment to act. You need to decide whether you
-want it in your room, and that is your call alone.
+You do not have to decide whether the behaviour "counts" as harassment. Ask one question: do you want this person in your room? That decision is yours.
 
-## The four tools, in order
+## The 4 tools, in order
 
-**1. Words, once.** "That's not okay here. Stop." One sentence, no debate. Most behaviour stops
-here, because most of it is testing.
+**1. Say it once.** Use one sentence: "That is not okay here. Stop." Do not debate. Most testing stops at this point, because most of it is a test.
 
-**2. Mute or ban.** From chat, from the user list, from Messages, or from the Earnings page. Durations
-are **24 hours, 30 days, or forever**, with a reason selected from a list. Banning removes that
-user's previous tips and comments from the chat. You can undo it later from **Banned & Muted
-Users**.
+**2. Mute or ban.** You can mute or ban from chat, from the user list, from Messages, or from the Earnings page. The durations are 24 hours, 30 days or forever. You pick a reason from a list. A ban removes that user's earlier tips and comments from the chat. You can undo a ban later from Banned & Muted Users.
 
-**3. Filters, for the general noise.** Stripchat's **Blocked Words & Phrases** filter hides messages
-containing up to **300** words or phrases, in any language, from you and everyone else — and the
-sender is not told. Use it for slurs, and for your real name, address and city.
+**3. Filter the noise.** Stripchat's [Blocked Words & Phrases filter](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) hides messages that contain words you choose. You can add up to 300 words or phrases, in any language. The sender is not told. Use the filter for slurs, your real name, your address and your city.
 
-**4. Report.** For messages, broadcasts, content and profiles. The Help Centre lists approximate
-action times: **5–15 minutes for a message**, **1–2 hours for a model profile or uploaded content**,
-**24 hours for the report form**. Reports are reviewed manually.
+**4. Report.** You can report messages, broadcasts, photos, videos and profiles. The Help Centre gives rough action times. A message takes 5 to 15 minutes. A profile or uploaded content takes 1 to 2 hours. The report form takes 24 hours. A person reviews each report.
 
-Two cautions from the same article: **overreporting can lead to penalties**, and you can report a
-maximum of **10 models per day**. Also note that reporting a model who is in your Favorites removes
-them from it.
+The same Help Centre article adds two warnings. Sending many reports in a short time can lead to penalties, and you can report a maximum of 10 models per day. Reporting a model who is in your Favorites also removes that model from your Favorites.
 
-## The room-level measures
+## Settings for the whole room
 
-Sometimes the problem is not one person but the temperature:
+Sometimes the problem is not one person. The room itself is too hot.
 
-- **Who can chat** — restrict to users who have bought tokens, or to registered users with verified
-  emails, which the Help Centre recommends.
-- **Hide Grey users' messages** — quieter, at the cost of chat activity.
-- **Clear chat** — when the room has become unusable.
-- **End the stream.** Genuinely available, and you owe nobody an explanation.
+- **Who can chat.** You can limit chat to users who bought tokens, or to registered users with a confirmed email address. The Help Centre recommends the second option.
+- **Hide Grey users' messages.** This quiets the room, but it may reduce chat activity.
+- **Clear chat.** Use this when the room has become unusable.
+- **End the stream.** This is always allowed. You owe nobody an explanation.
 
-## When it goes beyond the platform
+## When it leaves the platform
 
-If the harassment involves threats, doxxing, or contact in real life, treat it as a safety matter:
+If harassment involves threats, doxxing or contact in real life, treat it as a safety matter.
 
-- **Document everything** — screenshots, usernames, dates, message text.
-- **Tell someone** who can help practically.
-- **Consider local advice** — harassment, stalking and privacy laws vary by country, and in many
-  places the police are the correct route for threats.
-- **Secure your accounts** — passwords, two-factor, connected apps.
-- **Reduce public information** while it is happening.
+- Keep records: screenshots, usernames, dates and the exact words.
+- Tell someone who can help you in practice.
+- Get local advice. Harassment, stalking and privacy laws differ by country, and in many places the police are the right route for a threat.
+- Secure your accounts: change passwords, check two-factor authentication, review connected apps.
+- Publish less while it is happening.
 
-Platform reporting and legal routes are different things. Use both when the situation warrants it,
-and do not assume a platform action resolves a criminal matter.
+A platform report and a legal report are different things. You can use both. Do not assume that a platform action settles a criminal matter.
 
 ## What not to do
 
-- **Do not argue publicly.** It gives the harasser an audience and a transcript.
-- **Do not quote-post or screenshot-shame.** It spreads the content and invites a pile-on.
-- **Do not engage the person "to understand".** Understanding is not required.
-- **Do not delete your evidence** in a effort to feel better.
-- **Do not let one person's behaviour redefine your room.** The block button exists so it does not
-  have to.
+- Do not argue in public. An argument gives the person an audience and a record.
+- Do not quote-post or shame with screenshots. It spreads the content and invites more people.
+- Do not engage "to understand". You do not need to understand.
+- Do not delete your evidence to feel better.
+- Do not let one person's behaviour reshape your room. The block button exists for this reason.
 
-## The aftermath
+## After it stops
 
-Harassment leaves a residue even after it stops. Practical steps:
+Harassment leaves a mark even when it ends.
 
-- **Change one thing** that makes you feel safer — a setting, a schedule, a filter.
-- **Tell a peer.** People who do this work understand it without an explanation.
-- **Take a night off if you need one.** Stripchat states there is no penalty for days off.
-- **If it is affecting sleep or mood for weeks, get support.** That is not overreacting.
-
-## The one-line summary
-
-Act early, act briefly, act consistently, and use the tools in order. The goal is not to win an
-argument with a stranger; it is to keep a room that is yours.
+- Change one thing that makes you feel safer: a setting, a schedule or a filter.
+- Tell a peer. Other people who do this work understand without a long explanation.
+- Take a night off if you need one. Stripchat states there is no penalty for days off.
+- If sleep or mood is affected for more than 2 weeks, get support. That is not an overreaction.
 
 ## Checklist
 
 - [ ] Boundary stated once, plainly.
-- [ ] Mute and ban used without hesitation.
+- [ ] Mute and ban used without waiting.
 - [ ] Blocked words updated with personal details.
-- [ ] Report route used for rule breaches.
+- [ ] Report sent for a rule breach.
 - [ ] Overreporting avoided.
-- [ ] Evidence kept if it escalates.
+- [ ] Evidence kept if the situation grows.
 - [ ] Local advice considered for threats.
 - [ ] Peer and support networks used.
 
 ## Sources
 
-- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 3 December 2026).
-- Stripchat Help Centre — [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) (checked 3 December 2026).
-- Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 17 December 2026).
+- Stripchat Help Centre — [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

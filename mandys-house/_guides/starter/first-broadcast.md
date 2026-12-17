@@ -4,7 +4,7 @@ level: starter
 order: 8
 subtitle: "The first stream is for learning, not earning."
 description: "What your first stream is really like, an opening script, a 10-minute routine for a quiet room, and what to do when nobody comes in."
-reading_time: 13
+reading_time: 14
 related:
   - getting-discovered
   - converting-viewers
@@ -14,7 +14,7 @@ date: 2026-12-17
 ---
 You may feel awkward during your first broadcast, and viewers usually notice less than you expect. The aim is to finish the stream, learn the controls, and find a routine you can repeat. Treat the first few streams as practice with an audience, not as a performance review, because you are allowed to be new at this.
 
-A new room often starts quiet, and it gets easier when you return long enough to learn what the room needs. A first stream with almost nobody watching is common, and regulars take months to build. This guide covers what to expect, what to say, and what to do when the counter stays low.
+A new room often starts quiet, and it gets easier when you return long enough to learn what the room needs. A first stream with almost nobody watching is common, and regulars take months to build. This guide covers what to expect, what to say, and what to do when the counter stays low. The [first 30 days topic hub]({{ '/topics/first-30-days/' | relative_url }}) puts this stream in the order of the first month.
 
 ## The night before
 
@@ -36,7 +36,7 @@ A new room often starts quiet, and it gets easier when you return long enough to
 - [ ] Background loaded.
 - [ ] Phone silenced and out of reach; notifications off.
 
-If any check fails, [set up sound, light and camera]({{ '/guides/intermediate/stream-production/' | relative_url }}) before you go live.
+If any check fails, [set up sound, light and camera]({{ '/guides/intermediate/stream-production/' | relative_url }}) before you go live. If the stream drops mid-show, the [streaming troubleshooting pack]({{ '/resources/stream-troubleshooting/' | relative_url }}) has fixes by symptom.
 
 {% include figures/frame.html caption="Example: eye-level framing. Keep a strip of headroom above the head, put the eyes in the upper third, and let the shoulders fill the bottom." %}
 
@@ -63,7 +63,7 @@ One hour is a short test, and regulars take months to build. Every body type has
 
 ## The phone, the muted mic and the off-camera problem
 
-A viewer sees the picture and hears the sound before reading chat, so a model who scrolls her phone looks like she is waiting. A model talking to someone else with a muted microphone looks like a private conversation. A model who stares at her screen looks like a camera that happens to be on.
+A viewer sees the picture and hears the sound before reading chat, so a model who scrolls a phone looks like they are waiting. A model talking to someone else with a muted microphone looks like a private conversation. A model who stares at the screen looks like a camera that happens to be on.
 
 None of this is a character flaw, because a viewer cannot see nerves, only a room with no host.
 
@@ -91,7 +91,7 @@ A viewer who arrives mid-sentence hears a person with a plan, and a viewer who a
 Say this out loud, in your own voice, and change the words to match how you speak.
 
 - **Greeting:** "Hello, I am [name]. Welcome in." Say this before you check anything else.
-- **The plan:** "I am live until [time]. Tonight I am [activity], and I am working toward [Goal]." Change the Goal number when the session changes.
+- **The plan:** "I am live until [time]. Tonight I am [activity], and I am working toward [Goal]." Set the Goal number before the session, and leave the Goal alone while it is live.
 - **The Tip Menu:** "The Tip Menu is on my profile if you want to choose something. Chatting is free." Mention the menu once, without pressure.
 - **The question:** "Tell me one thing about your day, and I will tell you about mine." This gives a viewer an easy way to reply.
 - **The return:** "If you are new, add me to your Favorites and press notify." Ask for this once, after a good moment.
@@ -160,7 +160,7 @@ A viewer can ask for a paid show at any point, and the formats differ in price, 
 - **Cam2Cam.** The viewer turns on a camera and microphone so you see and hear each other, at 8 to 250 tokens per minute. No one can spy.
 - **Spy.** A viewer with tokens watches a Private for 15 seconds free, then pays 4 to 60 tokens per minute to continue. Spies cannot chat.
 
-A minimum duration, set on the Pricing panel, applies to a Private or an Exclusive Private show. Either person can stop the show, and it stops when the viewer's tokens run out. The [pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) lists the limits, and the [upsell ladder]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows where paid time sits above the Tip Menu. If you want a public room with no nudity, Flirting Mode sets the rules for what you may show and list. The [non-nude guide]({{ '/guides/intermediate/non-nude-and-flirting-mode/' | relative_url }}) covers it.
+A minimum duration, set on the Pricing panel, applies to a Private or an Exclusive Private show. Either person can stop the show, and it stops when the viewer's tokens run out. The [pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) lists the limits, and the [upsell ladder]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows where paid time sits above the Tip Menu. If you want a public room with no nudity, Flirting Mode sets the rules for what you may show and list. The [non-nude guide]({{ '/guides/intermediate/non-nude-and-flirting-mode/' | relative_url }}) covers it. The [private shows and Cam2Cam pack]({{ '/resources/private-shows-and-cam2cam/' | relative_url }}) sets the four formats beside their recording rules.
 
 ## Recordings and consent
 
@@ -172,7 +172,7 @@ Recording is a setting you control, and it has 2 sides: viewers who record you, 
 - **A Private or Exclusive Private recording** needs the Record Show switch on. In an Exclusive Private show, only the viewer can keep a copy, and the viewer can record even when you keep none.
 - **Consent comes first.** Every person on camera must be 18 or older, verified and consenting. Stripchat requires the consent of every participant in a video call before recording.
 
-Stripchat's Community Guidelines remain the authority on recording. The [safety guide]({{ '/guides/starter/legal-privacy-safety/' | relative_url }}) covers consent, leaks and takedown, and the [upsell ladder]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) covers selling your own recordings.
+Stripchat's Community Guidelines remain the authority on recording. The [safety guide]({{ '/guides/starter/legal-privacy-safety/' | relative_url }}) covers consent, leaks and takedown, and the [upsell ladder]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) covers selling your own recordings. The [recordings and consent pack]({{ '/resources/recordings-and-consent/' | relative_url }}) gathers the Record Show switch, the 40-minute limit and the consent rule into one reference.
 
 ## When a viewer asks for something you will not do
 
