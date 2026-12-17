@@ -10,69 +10,75 @@ status: "published"
 
 # Followers, friends and fans: the difference
 
-Stripchat has several kinds of audience relationship, and new models often treat them as
-one thing. They're not, and using each one properly is part of running a room.
+Stripchat gives you several kinds of audience relationship. New models often treat them as one thing. Each relationship works in a different way, and each one asks something different from you.
 
 ## Followers
 
-People who follow you. They can be told when you go online, and your profile is easier for
-them to find again.
+A follower is a user who added you to Favorites. They do this with the heart icon in your room. Stripchat counts these users in the Followers panel on your earnings page.
 
-**Use it:** ask for the follow every stream. It's the cheapest commitment a viewer can make
-and the backbone of return visits.
+Followers see you at the top of their home page when you go live. Your posts appear in their Feed. They can also switch on "Notify when online", which sends them an email and a push notification.
+
+**How to use it:** ask for the Favorites add at the end of each stream. It is the smallest commitment a viewer can make. Tell them what they get: a place at the top of their page, and a message when you start.
+
+**What it costs you:** nothing. A follow is not a promise of a private message or a private show.
 
 ## Friends
 
-People you've accepted as friends, who can message you more freely, depending on your
-settings.
+A friend is a user whose request you accepted, or who accepted yours. Stripchat puts no limit on the number of Friends you can have. Friends can send you private messages. They can see photos and videos you set to Friends only. They can also receive mass messages.
 
-**Use it:** friendship is a loyalty signal, but it's also your attention and your time. Be
-selective. Accepting everyone indiscriminately turns your inbox into a second job.
+**How to use it:** treat the Friends list as a guest list, not a queue. Accept people who talk to you and who you would be glad to see again. You cannot cancel a friend request after you send it. If someone rejects your request, you cannot send another one. A little care at the start saves trouble later.
+
+**What it costs you:** attention. Every accepted friend can message you. That is easy at 10 people and heavy at 200.
+
+Users can set their own messages to arrive from Friends and Favorites only. Adding someone as a Friend can let you reach them when their settings allow it.
 
 ## Regulars
 
-The people who come back and spend. They aren't necessarily a formal tier — they're just
-the audience you've earned.
+Regulars are the people who come back. Stripchat has no "regular" tier and no badge for it. A regular is an audience member you earned.
 
-**Use it:** recognise them by name, thank them specifically, and give them a reason to keep
-returning. They're the economic core of the room, whether or not you ever label them.
+**How to use it:** use their name. Thank them for something specific. Remember what they told you last week. None of this needs a discount.
 
-## Moderators, if you appoint them
+## Knights
 
-Many rooms are helped by trusted regulars who can mute abusive users. What moderation tools
-your account offers, and how they're appointed, depends on your account and the current
-platform settings.
+Stripchat calls its room moderators Knights. A Knight must have an Ultimate subscription. Knights can mute another user in your public chat for 24 hours, and they can unmute that user before the time ends. They cannot mute other Knights or level 100 users. Stripchat sets a maximum of 25 Knights.
 
-**Use it:** if you can appoint help, choose people you'd trust with your inbox, not just
-your biggest tipper. Check the current Help Centre for how it works rather than relying on
-a guide's description of menus.
+**How to use it:** choose people who are calm and fair, not only the biggest tipper. Stripchat says to ask for consent before you give someone the role. Settings and tools change, so check the current Help Centre before you rely on an old description of a menu.
+
+## An example of the four
+
+Example: a viewer finds you through search, watches for 10 minutes, and adds you to Favorites. She is a follower now. Next week she sends a friend request. You accept, because she chatted both times. She is a friend. She returns every Tuesday and tips, so she is a regular. Later she offers to help with the room. You say yes, because she stays calm when a troll arrives. She is a Knight.
+
+Each step asked for a different answer. The follow needed only an ask. The friend request needed a decision. The regular needed your attention. The Knight needed trust and consent.
 
 ## Why the distinctions matter
 
-- **Followers** drive return visits.
-- **Friends** deepen loyalty but cost attention.
-- **Regulars** drive revenue.
-- **Moderators** protect the room while you perform.
+- Followers bring people back when you go live.
+- Friends can hear from you, and you can hear from them.
+- Regulars pay for the room to keep running.
+- Knights protect the room while you work.
 
-Treating everyone the same wastes the leverage each relationship offers — and treating
-everyone like a potential customer is how a room starts to feel transactional.
+When you treat every viewer the same, you miss what each relationship can do. When you treat every viewer as a customer, the room starts to feel like a shop.
 
 ## Common mistakes
 
-- Never asking for follows.
-- Accepting every friend request, then drowning.
-- Ignoring regulars while chasing new viewers.
-- Appointing the loudest person as a moderator instead of the most sensible one.
-- Assuming a follower is a fan, or a fan is a friend.
+- Never asking anyone to add you to Favorites.
+- Accepting every friend request, then feeling buried.
+- Ignoring regulars while you chase new viewers.
+- Making the loudest person a Knight.
+- Sending mass messages too often. Stripchat allows one mass message per day.
 
 ## Checklist
 
-- [ ] A follow ask is part of every stream.
-- [ ] A friend policy decided.
-- [ ] Regulars recognised by name.
-- [ ] Moderation help considered.
-- [ ] Each relationship used for what it's actually for.
+- [ ] You ask for the Favorites add at the end of each stream.
+- [ ] You know your own rule for accepting Friends.
+- [ ] You use regulars' names when they arrive.
+- [ ] You asked each Knight for consent before you named them.
+- [ ] You checked the current Help Centre for moderation tools.
 
 ## Sources
 
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
+- Stripchat Help Centre — [What are Favorites, and how to become someone's Favorite?](https://support.stripchat.com/hc/en-us/articles/5789950376721-What-are-Favorites-and-how-to-become-someone-s-Favorite) (checked 17 December 2026).
+- Stripchat Help Centre — [My Friends](https://support.stripchat.com/hc/en-us/articles/4410727860625-My-Friends) (checked 17 December 2026).
+- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
+- Stripchat Help Centre — [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 17 December 2026).
+- Stripchat Help Centre — [What does the "Notify when online" button do?](https://support.stripchat.com/hc/en-us/articles/4410727963025-What-does-the-Notify-when-online-button-do) (checked 17 December 2026).

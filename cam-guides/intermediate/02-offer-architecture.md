@@ -59,7 +59,7 @@ The Fan Club turns a regular viewer into monthly income from tiers you set. The 
 
 ## Interactive toys, extensions and Flirting Mode
 
-These 3 tools change what a rung can offer, and each has a rule that limits how you present it.
+These 3 tools change what a rung can offer, and each has a rule that limits how you present it. The [toys and extensions guide]({{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}) and the [non-nude guide]({{ '/guides/intermediate/non-nude-and-flirting-mode/' | relative_url }}) cover each tool and rule in detail. This section shows where each one fits on the ladder.
 
 ### Interactive toys
 

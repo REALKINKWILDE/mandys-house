@@ -88,6 +88,8 @@ Some performers work with a chronic condition, a disability, limited energy, car
 - **Keep the surroundings predictable.** The same light, sound and background each stream lowers the effort of starting. Batch photos, messages and admin into one block on another day.
 - **Plan around the hours you control.** Carer rotas, treatment days and transport decide some weeks. Publish hours through the Broadcast Schedule that you can keep in a bad week.
 
+The [disabled and chronically ill models guide]({{ '/guides/intermediate/disabled-and-chronically-ill-models/' | relative_url }}) puts these settings into a working routine.
+
 ## Boundaries as infrastructure
 
 - Set clear limits with viewers and enforce them consistently (I5).

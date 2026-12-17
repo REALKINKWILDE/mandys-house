@@ -32,7 +32,7 @@ Each field is easier to write after the ones above it, so complete the list befo
 
 1. **Write the bio** with what the show is, in viewer words.
 2. **Build the Tip Menu** with described activities and prices ([how to price the Tip Menu]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
-3. **Set the Goal and Topic** for each broadcast, not once for all time.
+3. **Set the Goal and Topic** for each broadcast, not once for all time. A completed Goal must be performed, so write a reward you are happy to perform at any hour ([Goal and Topic](#goal-and-topic)).
 4. **Upload a background** that fits the show and has little clutter.
 5. **Fill the gallery** with public photos, and add video if you have it.
 6. **Publish the schedule** with the hours you will actually keep.
@@ -159,8 +159,13 @@ Good photos do not need a studio or an expensive camera. Viewers are drawn to a 
 
 Both are listed StripScore factors, and both help a viewer decide.
 
-- **Goal:** a visible target viewers can tip toward. A Goal you can reach in one session is easier to understand than an aspirational number.
+- **Goal:** a visible target viewers can tip toward. A completed Goal must be performed, so promise only a reward you can deliver at any hour and are happy to perform. A Goal you can reach in one session is easier to understand than an aspirational number.
+- **Queue up to 5 Goals** before you start a stream. Stripchat announces the next Goal when one is reached.
+- **Do not edit a Goal just before it completes.** Stripchat's Community Guidelines treat that as misleading behaviour.
+- **Epic Goal:** starts at 2,000 tokens and stays visible on your profile while you are offline. Only tokens sent from the Epic Goal section count.
 - **Topic:** what the show is about, in the words a viewer would search: niche, language, and show type.
+
+The [goal progression guide]({{ '/guides/intermediate/goal-progression/' | relative_url }}) covers example ladders and the [goal rewards guide]({{ '/guides/intermediate/goal-rewards-and-scripts/' | relative_url }}) covers scripts. [Goal progression templates]({{ '/resources/goal-progression-templates/' | relative_url }}) is a printable planner.
 
 ## Schedule
 
@@ -194,7 +199,7 @@ When the profile is ready, [run your first broadcast]({{ '/guides/starter/first-
 - [ ] Bio: opening line, niche, show, schedule, one call to action.
 - [ ] Tip Menu fully described and priced.
 - [ ] Every item on my Tip Menu is one I would happily perform.
-- [ ] Goal and Topic set.
+- [ ] Goal and Topic set, with a reward I can perform at any hour.
 - [ ] Background uploaded.
 - [ ] Avatar and cover uploaded, within the rules and size limits.
 - [ ] Live picture checked in the grid while logged out.
@@ -216,6 +221,7 @@ When the profile is ready, [run your first broadcast]({{ '/guides/starter/first-
 - Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) and [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (up to five goals; checked 17 December 2026) and [What is Epic goal](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (from 2,000 tokens; visible offline; checked 17 December 2026).
 - Stripchat Help Centre — [Categories and how to appear in them](https://support.stripchat.com/hc/en-us/articles/5757641018513-Categories-and-how-to-appear-in-them) (fixed and custom categories, languages and the age category; checked 17 December 2026).
 - Stripchat Help Centre — [How can I change my gender?](https://support.stripchat.com/hc/en-us/articles/53145958257937-How-can-I-change-my-gender) and [How do I get listed in the Trans category?](https://support.stripchat.com/hc/en-us/articles/50620417187473-How-do-I-get-listed-in-the-Trans-category) (checked 17 December 2026).
 - Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).

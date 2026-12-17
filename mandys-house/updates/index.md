@@ -14,7 +14,7 @@ next_steps:
     note: "How the guides are researched, labelled and funded."
   - label: "All guides"
     url: "/guides/"
-    note: "The 53 guides, in reading order."
+    note: "The 61 guides, in reading order."
 ---
 
 This is the dated log of changes to Mandy's House and the platform facts we re-check. Every

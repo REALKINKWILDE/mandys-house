@@ -198,8 +198,14 @@
   type="font/woff2"
   crossorigin
 >
-<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/reader.css' | relative_url }}">
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.asset_version }}"
+>
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/reader.css' | relative_url }}?v={{ site.asset_version }}"
+>
 {%- comment -%}
   Reader layer data. Pages that show reading progress (home, guides, level and
   pathway hubs, the guidebook, the guides index) get a compact index of every
@@ -217,7 +223,7 @@
     {%- endfor -%}]}
   </script>
 {%- endif -%}
-<script src="{{ '/assets/js/reader.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/reader.js' | relative_url }}?v={{ site.asset_version }}" defer></script>
 <link
   rel="alternate"
   type="application/atom+xml"

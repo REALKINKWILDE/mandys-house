@@ -9,115 +9,86 @@ description: "Social bios give you one clickable field. A link-in-bio page is wh
 reading_time: 4
 layout: post
 ---
-Social bios give you one clickable field. A link-in-bio page is where you decide what that
-click is worth. Most models point it at a list of eight links and lose the visitor in the
-decision. This is how to build one that sends people to your Stripchat profile.
+A social bio gives you one clickable field. A link-in-bio page decides what that click is worth. Many models point it at a list of 8 links, and the visitor leaves without choosing any. This guide builds a page that sends people to your Stripchat profile.
 
-## The only job that matters
+## The one job that matters
 
-Every element on the page competes with every other element. If your page has one obvious
-primary action, most people take it. If it has six equal options, they take none.
+Every item on the page competes with every other item. If the page has one obvious main action, most people take it. If it has 6 equal options, many people take none.
 
-So the rule is: **one primary link, everything else secondary and visually quieter.**
+So the rule is simple: one main link, and everything else smaller and quieter.
 
-## A structure that converts
+## A structure that works
 
-1. **Who you are** — one line and a photo that matches your Stripchat avatar. Recognition
-   is the whole point; a different name and a different photo breaks the thread.
-2. **The primary button** — "Watch me live on Stripchat", linking to your profile. Full
-   width, high contrast, above the fold on a 390px screen.
-3. **A status line** — "Usually live Tue/Thu/Sat, 8pm UK". Time expectations prevent the
-   "I clicked and you weren't there" bounce.
-4. **Two or three secondary links**, at most: your Fan Club or gallery, one social account
-   you actually post to, and contact or business enquiries if you accept any.
-5. **Nothing else.** No affiliate wall, no crypto, no third-party shopping links.
+1. **Who you are.** One line, and a photo that matches your Stripchat avatar. Recognition is the point. A different name and a different photo break the link in the viewer's mind.
+2. **The main button.** "Watch me live on Stripchat", linking to your profile. Full width, strong contrast, visible without scrolling on a phone.
+3. **A status line.** "Usually live Tuesday, Thursday and Saturday, 20:00 UK time." A time signal prevents the disappointment of a click that finds you offline.
+4. **At most 2 or 3 secondary links.** Your Fan Club or gallery, one social account you really use, and a contact route if you accept business enquiries.
+5. **Nothing else.** No affiliate links, no crypto links, no shopping links.
 
-## Where this page lives, and the compliance line
+## The compliance line
 
-The link-in-bio page lives **off** the platform — in your social bios. Stripchat's Help
-Centre is unambiguous that promoting other companies or brands *on Stripchat* is strictly
-prohibited, and that models are expected to focus on the platform's own members while
-performing.
+The link-in-bio page lives in your social bios, outside Stripchat. Stripchat's Help Centre says promoting other companies or brands on Stripchat is strictly prohibited. It also says models should focus on Stripchat's members while performing.
 
-The Community Guidelines draw the boundary more precisely, and it is more permissive than
-most models assume:
+The Community Guidelines are more specific. They allow more than many models expect.
 
-- **Allowed:** sharing your own social media accounts, messaging platforms, and your
-  link-in-bio page.
-- **Not allowed:** advertising other live-streaming platforms, payment services or content
-  subscription sites; offering or arranging shows outside the platform; sharing malicious
-  links; or an account whose primary purpose is to lead users elsewhere.
-- **Repetition is the trigger.** Posting the same contact details again and again in a short
-  window is treated as spam.
+- **Allowed:** sharing your own social media accounts, your messaging platforms and your link-in-bio page.
+- **Not allowed:** advertising other live-streaming platforms, payment services or subscription sites. Also not allowed: offering or arranging shows outside the platform, sharing malicious links, or running an account that exists mainly to move viewers elsewhere.
+- **Repetition is the trigger.** Posting the same contact details again and again in a short time counts as spam.
 
-Practical consequences:
+What this means in practice:
 
-- Do not use your room, Topic, tags, or profile panels to advertise third-party products
-  or services.
-- Do not sell access to anything off-platform, and do not accept payment outside tokens
-  for platform activity — that is listed as a violation.
-- Your link-in-bio should funnel attention *toward* your Stripchat profile, not away from
-  it.
+- Do not use your room, Topic, tags or profile panels to advertise another company's product.
+- Do not sell anything off-platform, and do not accept payment outside tokens for platform activity. Stripchat lists that as a violation.
+- Your link-in-bio page should send attention toward your Stripchat profile, not away from it.
 
-Check the current guidelines before adding any sponsored link.
+Read the current guidelines before you add a sponsored link.
 
-## Design rules that actually matter
+## Design rules that matter
 
-- **Mobile first.** Assume 390px wide, one thumb, bad signal.
-- **Load fast.** No heavy hero video, no web fonts blocking the headline, no cookie wall
-  for a page with three links.
-- **Works without JavaScript.** Buttons are anchor tags. If your link page needs scripts
-  to render, some visitors see a blank screen.
-- **Contrast.** Buttons need real contrast; grey-on-grey looks tasteful and gets ignored.
-- **Big tap targets.** 44×44px minimum, with space between them.
+- **Start with a phone.** Assume a 390px screen, one thumb and a weak signal.
+- **Load fast.** No background video, no slow font, no cookie banner on a page with 3 links.
+- **Work without JavaScript.** Use ordinary links. If the page needs scripts to show a button, some visitors see nothing.
+- **Enough contrast.** A pale button on a pale background gets ignored.
+- **Large tap targets.** At least 44 by 44 pixels, with space between them.
 - **Alt text on the photo.** It costs nothing and helps anyone using a screen reader.
 
-## Naming and consistency
+## Names and consistency
 
-Use the same handle, the same display name and the same profile photo across every
-platform. Searchability is mostly consistency: when someone half-remembers your name,
-matching handles are how they find you.
+Use the same handle, display name and photo on every platform. When someone half-remembers your name, matching handles are how they find you.
 
-If your stage name is already taken on one platform, resist adding underscores and numbers
-in random places. Pick one variant and use it everywhere so the pattern is guessable.
+If your stage name is taken on one platform, do not scatter underscores and numbers at random. Pick one variant and use it everywhere, so the pattern is easy to guess.
 
-## Track the one number that matters
+## Track which platform sent the click
 
-Add a query string to the primary link so your analytics can tell you which platform sent
-the click:
+Add a campaign tag to the end of the main link, such as `?utm_source=reddit`. These tags are a common convention, and some analytics tools read them. Use a different value for each platform.
 
-```text
-https://stripchat.com/yourname?utm_source=twitter&utm_medium=social&utm_campaign=linkinbio
-```
-
-Same link, different `utm_source` per platform. Now "which social channel is worth my
-time" stops being a feeling and becomes a column in a spreadsheet.
+Now the question "which social channel is worth my time" becomes a column in a spreadsheet.
 
 ## Common mistakes
 
-- **Six buttons of equal weight.** The visitor freezes.
-- **Linking to a homepage instead of your profile.** Every extra click loses people.
-- **A different photo.** The brain does not connect the two identities.
-- **No time signal.** People assume you are live now, are not, and do not come back.
-- **Buried contact details.** If brands or collaborators cannot reach you, they move on.
-- **Third-party promotions.** A rule risk for no real gain.
+- **6 buttons of equal weight.** The visitor hesitates, then leaves.
+- **Linking to a home page instead of your profile.** Every extra click loses people.
+- **A different photo.** The viewer cannot connect the two accounts.
+- **No time signal.** Visitors assume you are live now, find you are not, and do not return.
+- **Buried contact details.** Brands and collaborators give up.
+- **Another company's promotion.** A rule risk with no real gain.
 
-## Build it in half an hour
+## Build it in 30 minutes
 
 - [ ] Photo matches your avatar.
-- [ ] One-line description with your main keyword phrase.
-- [ ] Primary button to your Stripchat profile, with UTM parameters.
+- [ ] One-line description with your main phrase.
+- [ ] Main button to your Stripchat profile.
 - [ ] Status line with usual days and times.
-- [ ] Maximum three secondary links.
-- [ ] Tested on a phone on mobile data.
-- [ ] Checked with JavaScript disabled.
+- [ ] No more than 3 secondary links.
+- [ ] Tested on a phone using mobile data.
+- [ ] Tested with JavaScript turned off.
 
-## What's next
+## What comes next
 
-Part 6 works through the social platforms themselves — what each one is actually good for.
+Part 6 works through the social platforms themselves, and what each one is good for.
 
 ## Sources
 
-- Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 3 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 17 December 2026).
+- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

@@ -89,6 +89,8 @@ Our recommendations for a man building a position:
 
 Income varies by hours, niche and audience, so treat any earnings figure as an example or range, not a promise.
 
+The [male models guide]({{ '/guides/intermediate/male-models-on-stripchat/' | relative_url }}) takes the next step: pricing in the Guys section, menu shape and audience building.
+
 ### Trans and non-binary creators
 
 Stripchat's Help Centre gives trans performers a plain route. If you select Trans as your gender during verification, you appear in the Trans category automatically. If you chose another gender at registration, Support can change it to Trans. Stripchat says a move to the Trans category needs no additional documents. Trans also has its own rankings in both contests.
@@ -142,6 +144,8 @@ Our recommendations:
 - **Avatar option.** The VTubers category accepts an animated 2D or 3D avatar with facial and motion tracking. The application needs a short video that shows you before you turn the character on.
 
 Disclosure is your choice. Check the current Community Guidelines and Rules & Penalties before you rely on that, because rules change.
+
+The [disabled and chronically ill models guide]({{ '/guides/intermediate/disabled-and-chronically-ill-models/' | relative_url }}) covers the setup, the pace and the boundary scripts in more depth.
 
 ### Neurodivergent-friendly pacing
 

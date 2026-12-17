@@ -5,81 +5,104 @@ updated: 2026-09-24
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 23
-description: "A chargeback — or the threat of one — rattles new models. Here's what to understand so you don't panic, and don't get talked into something worse."
-reading_time: 2
+description: "Stripchat says models are protected from chargebacks, with two exceptions. Know the exceptions, keep clear records, and never settle a dispute off-platform."
+reading_time: 3
 layout: post
 ---
-A chargeback — or the threat of one — rattles new models. Here's what to understand so you
-don't panic, and don't get talked into something worse.
+A chargeback, or the threat of one, worries new models. The useful response is to read
+the platform's own article, keep your records tidy, and stay inside the rules.
 
 ## What a chargeback is
 
-A viewer disputes a payment with their bank and asks for the money back. The platform
-handles the mechanics, but the outcome can affect you.
+A viewer disputes a payment with their bank and asks for the money back. The bank and the
+platform handle the process. The result can still reach your earnings.
 
-## What to assume, and not assume
+## What Stripchat says
 
-Do **not** assume you're automatically protected, and don't take a confident forum post as
-policy. Payment disputes are handled under the platform's current rules, and the specifics
-matter.
+Stripchat's chargeback article states that models are 100% protected when a chargeback
+happens. The same article lists two cases where Stripchat reserves the right to deduct
+tokens from your earnings. Read both parts together.
 
-What you can rely on:
+The two cases are:
 
-- Stripchat publishes how it handles payments and disputes. Read that, not a summary.
-- Tokens can be adjusted in cases involving fraud or a genuinely unsatisfactory show after
-  investigation.
-- Collusion with fraudulent users is treated as fraud, not as a victimless shortcut.
+- **Fraudulent activity.** This covers viewers who tip unusual amounts with bad intent,
+  and models found to be working with fraudulent users. Stripchat says models are expected
+  to report suspicious activity in their room.
+- **A complaint about an unsatisfactory show**, where the problem was not technical.
+  Stripchat describes this as a model's refusal or inability to deliver despite earlier
+  promises or claims.
 
-## What this means for you
+So the protection is real, and it depends on how you behave. A clear menu and honest
+descriptions are the practical safeguard.
 
-- **Never accept off-platform payment** for platform activity. It's prohibited, it voids
-  any protection you might have had, and it's the exact pattern fraud relies on.
-- **Deliver what your menu says.** A paid Tip Menu item must be performed; the Community
-  Guidelines list not performing one as a violation. Clear descriptions are your evidence.
-- **Use the official route if you cannot perform.** Agree an alternative with the user, or
-  refund. If the user does not accept the alternative, refund. That keeps a broken promise
-  from becoming a dispute.
-- **Report suspicious approaches** — someone offering to "help" with payments, or asking
-  you to refund privately.
+## What this means for your room
+
+- **Never accept payment outside tokens** for platform activity. Stripchat prohibits it,
+  and it removes any protection the platform offers.
+- **Deliver what the menu says.** Stripchat says a paid Tip Menu item must be performed,
+  and the Community Guidelines list a missed item as a violation. A clear description is
+  your evidence of what you agreed.
+- **Use the refund tool if you cannot perform.** You can refund tokens received in the
+  last 20 minutes from the Earnings page. The Guidelines also allow an agreed alternative.
+  If the user does not accept the alternative, refund.
+- **Report unusual approaches.** Someone offering to help with payments, or asking for a
+  private refund, is a warning sign.
 
 ## If a viewer threatens a chargeback
 
-- Don't panic and don't negotiate off-platform.
-- Keep the interaction professional. Write down the username and what happened.
-- Let the platform handle the dispute through its own channels.
-- Don't refund privately "to avoid trouble" — that's both a rule breach and usually a scam.
+- Do not panic, and do not negotiate outside the platform.
+- Stay polite. Write down the username, the time and what was said.
+- Let the platform handle the dispute through its own process.
+- Do not refund privately to avoid trouble. Stripchat offers no protection for payments
+  made outside the site, and the request is often a scam.
 
-## Protect yourself
+## A calm reply for the chat
 
-- Menu descriptions that say exactly what happens.
-- Expectations set before a private starts.
-- Records of what was delivered, when.
-- A clean record of following the rules.
+>
+> I am sorry this did not meet what you expected. Please ask for a refund through the platform, and I will work with support on it.
+>
+> I cannot take payment or send money outside the site. That is against the rules for both of us.
+
+Say one of these once, then stop typing. A long argument in public chat makes the room feel
+unsafe and gives you nothing. Keep a screenshot of the conversation in case support asks
+for details.
+
+## Protect yourself in advance
+
+- Descriptions that say exactly what happens and how long it takes.
+- Expectations agreed before a private show begins.
+- Records of what you delivered and when.
+- A history of following the rules, including the menu rule.
+- A refund through Earnings if a paid item cannot be performed within 20 minutes.
+- Notes kept in one place, so a question weeks later has an answer.
 
 ## Common mistakes
 
-- Refunding privately to make a problem go away.
-- Accepting off-platform payment.
-- Over-promising in a private and hoping it lands.
+- Refunding privately to make a problem disappear.
+- Accepting payment on another app or by bank transfer.
+- Promising something in a private show that you cannot deliver.
 - Arguing with the viewer instead of using the proper process.
+- Ignoring a request for help from the platform.
 
-## The big picture
+## The bigger picture
 
-Disputes are rare for models who describe clearly and deliver consistently. Your best
-defence isn't a trick — it's clarity, consistency, and staying on-platform.
+Disputes are uncommon for models who describe clearly and deliver consistently. The best
+protection is not a trick, and it does not depend on knowing the bank's process. It is a
+menu you can perform and a private show you can finish. It is also every payment kept
+inside the platform, where both the rules and the records exist.
 
 ## Checklist
 
-- [ ] I've read the current payment and dispute articles.
+- [ ] I have read the current chargeback and refund articles.
 - [ ] Menu descriptions are explicit.
-- [ ] Private expectations set before starting.
+- [ ] Private show expectations are agreed before starting.
 - [ ] No off-platform deals, ever.
-- [ ] Reporting path known.
+- [ ] Reporting route known.
 
 ## Sources
 
-- Stripchat Help Centre — [Non-token payments](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [Chargeback protection](https://support.stripchat.com/hc/en-us/articles/4410727783569-Chargeback-protection) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
-- Stripchat Help Centre — [Payment methods and options](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (checked 3 December 2026).
+- Stripchat Help Centre — [Non-token payments](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat payment methods and options: frequency and minimum amounts](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (checked 17 December 2026).

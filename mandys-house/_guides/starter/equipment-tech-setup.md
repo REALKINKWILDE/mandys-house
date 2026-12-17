@@ -56,7 +56,7 @@ That list is enough for a first stream, and a better camera will not fix a weak 
 - **Start with what you have**, because a recent phone or webcam is enough for a first stream.
 - **Put the camera at eye level**, because a laptop on a desk makes you look down at the viewer. A stack of books under the laptop fixes the angle.
 - **Frame the shot on purpose**, including your head and shoulders, or the part of the room your show needs.
-- **Target 720p where you can**, because Stripchat's setup guidance says 720p is a must for some special categories.
+- **Target 720p where you can**, because Stripchat's setup guidance says 720p is a must for some special categories. Flirting Mode asks for at least 720p, which the [non-nude guide]({{ '/guides/intermediate/non-nude-and-flirting-mode/' | relative_url }}) covers.
 
 ## Audio
 
@@ -115,7 +115,7 @@ Plasma Streaming is Stripchat's mobile app for broadcasting, and Stripchat descr
 - **Choose Full HD only on a fast, stable connection**, because Stripchat says the higher preset needs more bandwidth.
 - **Use the Live tab** to start and stop, mute the microphone, or switch cameras. The Browse tab holds a built-in browser, and the Profile tab stores your streaming profiles.
 - **Keep the stream in view** with picture-in-picture, which moves the broadcast into a floating window when you change tabs or leave the app.
-- **Connect a Lovense toy in the built-in browser**, after you pair the toy in the Lovense Connect app.
+- **Connect a Lovense toy in the built-in browser**, after you pair the toy in the Lovense Connect app. The [toys and extensions guide]({{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}) covers the full toy setup.
 
 The app is an option, not a requirement, and browser streaming from a phone works without it.
 

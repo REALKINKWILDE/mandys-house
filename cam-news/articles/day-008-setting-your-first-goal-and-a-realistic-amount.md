@@ -4,80 +4,109 @@ date: "2026-12-11"
 updated: "2026-12-11"
 category: "Tips & Tricks"
 title: "Setting your first Stripchat Goal"
-description: "A Stripchat Goal gives viewers something concrete to tip toward. How to pick a realistic amount, write it clearly, and use it in your room."
+description: "A Goal gives viewers a clear reason to tip and gives you a reward to deliver. Pick an amount you can finish, and write the show before the number."
 status: "published"
 ---
 
 # Setting your first Goal (and a realistic amount)
 
 A Goal gives viewers something concrete to tip toward. Stripchat lists a detailed Goal and
-Topic among its StripScore factors, and the practical effect is simpler: it turns "tip me
-please" into "help us reach something".
+Topic among its StripScore factors, and the practical effect is simpler. A Goal turns
+"tip me" into "help us reach something".
 
-The hard part for a new model is picking an amount that motivates rather than deflates.
+## What a Goal does
 
-## What a Goal actually does
+Stripchat describes a Goal as a public performance that you will do if viewers reach a
+set number of tokens. Viewers see the description and the amount, and they can send the
+whole amount in one tip if they choose.
 
-- Gives spending a **purpose** and a visible finish line.
-- Creates **momentum** as it nears completion.
-- Turns tips into a **shared activity** instead of a transaction.
-- Gives you something to talk about when the room is quiet.
+The Goal creates four things:
 
-## Choosing the amount
+- A purpose for spending, with a visible finish line.
+- Momentum as the number gets close.
+- A shared activity instead of a single transaction.
+- Something to talk about when the room is quiet.
 
-There's no universal number. It depends entirely on the size of your audience. Use this
-logic instead of copying someone else's target:
+## Choose an amount you can finish
 
-- **Small enough to be reachable** in a session or two by the people who actually show up.
-- **Big enough to feel worth celebrating** when it completes.
-- **Tied to a reward you can deliver** — a show, a reveal, a milestone.
+There is no universal number. The amount depends on how many people actually arrive. Use
+this test instead of copying another model's target:
 
-For a brand-new room with a handful of regulars, a goal that assumes dozens of spenders
-will never fill, and a goal that never moves is worse than no goal at all. Start small and
-rotate.
+- Small enough that the people who show up can reach it in a session or two.
+- Large enough that finishing it feels worth celebrating.
+- Tied to a reward you can deliver on the same day.
 
-## Frame the reward, not the number
+Example: a room with a few regulars might set 300 tokens, which is USD 15 at the stated
+token value of USD 0.05. A room that fills faster might set 1,000 tokens, which is USD 50.
+These figures are illustrations, not a forecast.
 
-"We unlock X at 500 tokens" beats "Goal: 500 tokens", because it answers the question the
-viewer actually has: what do I get?
+A Goal that never moves is worse than no Goal at all. Start small, and raise the amount
+when the room reaches the first one with time to spare.
 
-If the reward is vague, the goal is just a progress bar.
+## Write the reward, not only the number
+
+"At 500 tokens I wear the outfit in the photo and do a 10-minute show" tells a viewer
+what happens. "Goal: 500 tokens" tells them nothing. The description answers the question
+a viewer actually has, which is what do I get.
+
+If the reward is vague, the Goal is only a progress bar.
+
+## The obligation
+
+Stripchat is clear about the end of the process. When the Goal is reached, the promised
+show must start. The Community Guidelines also list two violations: not performing a
+completed Goal, and changing a Goal just before it completes.
+
+That is why the description should promise something you can do today, in the room you
+have now. A reward that needs preparation, a guest or a prop should wait for a later
+Goal.
 
 ## Use it honestly
 
-- Mention it at natural moments, not every ninety seconds.
-- Update it as it progresses.
-- Complete it, and **deliver what you promised** — that's the whole mechanism.
+- Mention the Goal at natural moments, not every ninety seconds.
+- Update the description as the reward gets closer, without changing the promise.
+- When the Goal completes, deliver it and thank the room.
+
+You can queue up to five Goals before you start a broadcast. Stripchat says the next Goal
+is announced in the room when one is reached.
 
 ## Epic Goals
 
-Stripchat also supports longer-running Epic Goals, which can keep accumulating and be
-funded while you're offline. They're useful for bigger objectives, but they shouldn't
-replace a short-term goal your current audience can actually finish.
+Stripchat also offers an Epic Goal. This is a longer project that stays visible on your
+profile, so viewers can contribute while you are offline. Only tokens sent from the Epic
+Goal section count toward it, and Stripchat says you receive those tokens immediately.
+The article states that the amount starts at 2,000 tokens.
+
+An Epic Goal suits a larger aim, such as new equipment or a specific show. It should not
+replace a short Goal that your current audience can finish this week.
 
 ## Rotate
 
-A stale goal stops converting. When one completes, celebrate it, set the next, and keep a
-short list of ideas ready so you're never improvising at the start of a stream.
+A stale Goal stops moving. When one completes, celebrate it, set the next one, and keep a
+short list of ideas ready. That way you are not writing a description at the start of a
+stream when you would rather be greeting people.
 
 ## Common mistakes
 
 - Amounts that never move.
-- No reward attached.
-- Forgetting to update or deliver.
-- Nagging about the goal every minute.
-- Never rotating.
+- No reward attached to the number.
+- A reward you cannot deliver in the current room.
+- Forgetting to update the description or deliver the show.
+- Talking about the Goal every minute.
+- Using the Epic Goal as the only Goal.
 
 ## Checklist
 
-- [ ] Goal amount realistic for my audience.
-- [ ] Reward defined and deliverable.
-- [ ] Mentioned naturally in the room.
+- [ ] Goal amount is realistic for my room.
+- [ ] Reward defined and deliverable today.
+- [ ] Description written in plain words.
 - [ ] Completion plan ready.
-- [ ] Next goal idea prepared.
-- [ ] Epic Goal considered for offline funding.
+- [ ] Next Goal idea prepared.
+- [ ] Epic Goal considered for a larger aim.
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 3 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Epic goal?](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).

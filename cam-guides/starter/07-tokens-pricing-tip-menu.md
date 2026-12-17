@@ -67,11 +67,22 @@ An anchor is a real activity at a real price, so list one you would actually per
 - **Name each activity plainly.** An ambiguous item gets a question, not a payment.
 - **Keep the list to 12 to 18 items.** Stripchat's Tip Menu article says up to 50 activities, and you can save up to 5 presets. The Broadcasting overview says up to 30. Check the counter in My Show Controls before you build a longer list.
 - **Bundle on purpose.** Offer 3 of an activity for a small saving, or use a Goal for a set of photos.
-- **Use a Goal** to give spending a target. An Epic Goal can keep collecting while you are offline, and Stripchat starts one at 2,000 tokens, which is USD 100.00.
+- **Use a Goal** to give spending a target ([how Goals work](#goals-set-a-target)).
 
 {% include figures/menu-ladder.html caption="Example: the shape of a menu. The middle tier does most of the selling, and the anchor above it makes the middle look reasonable." %}
 
 Later you can [test prices and structure the Tip Menu in bands]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}).
+
+## Goals set a target
+
+A Goal announces a public performance, and Stripchat says the promised show must start when the Goal is reached. Set a Goal for a show you are happy to perform at any hour it could fill.
+
+- **Promise only what you can deliver.** Stripchat's Community Guidelines treat a completed Goal that is not performed as a violation, so keep the reward small enough to perform on a bad day.
+- **Do not edit a Goal just before it completes.** The guidelines list that as misleading behaviour.
+- **Queue up to 5 Goals** before you start a stream. Stripchat announces the next Goal when one is reached.
+- **An Epic Goal starts at 2,000 tokens** (USD 100.00), and it stays visible on your profile while you are offline. Only tokens sent from the Epic Goal section count.
+
+[Goal progression]({{ '/guides/intermediate/goal-progression/' | relative_url }}) covers example ladders, and [Goal rewards and scripts]({{ '/guides/intermediate/goal-rewards-and-scripts/' | relative_url }}) gives chat wording. The [Goal progression templates]({{ '/resources/goal-progression-templates/' | relative_url }}) page is a printable planner.
 
 ## Example menu (adapt the items and prices)
 
@@ -156,7 +167,7 @@ Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewe
 - [ ] I would happily perform every item on my Tip Menu.
 - [ ] I know that a paid menu item must be performed, and how to agree a different item or refund.
 - [ ] I have 1 anchor item above the mid tier.
-- [ ] I have set a Goal, with an Epic Goal as an option.
+- [ ] I have set a Goal with a reward I can perform at any hour, and up to 5 Goals queued.
 - [ ] I have priced 1 private-style offer per minute.
 - [ ] I have defined my Fan Club tiers and their benefits.
 
@@ -166,7 +177,8 @@ Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewe
 - Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) and [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).
 - Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
-- Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) and [What is Epic goal](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (checked 17 December 2026).
+- Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (promised show must start; up to five goals; checked 17 December 2026) and [What is Epic goal](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (from 2,000 tokens; visible offline; checked 17 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Stripchat Private show](https://support.stripchat.com/hc/en-us/articles/4410740312721-What-is-Stripchat-Private-show) and [What is an Exclusive Private show](https://support.stripchat.com/hc/en-us/articles/4410740151057-What-is-an-Exclusive-Private-show) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Stripchat c2c (Cam2Cam) show](https://support.stripchat.com/hc/en-us/articles/4410727983121-What-is-Stripchat-c2c-Cam2Cam-show) and [What is Stripchat Spy mode and how to use it](https://support.stripchat.com/hc/en-us/articles/4410734311441-What-is-Stripchat-Spy-mode-and-how-to-use-it) (checked 17 December 2026).

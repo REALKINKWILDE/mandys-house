@@ -4,7 +4,7 @@ level: starter
 order: 11
 subtitle: "Make the next step easy for viewers who want to spend."
 description: "Many viewers watch without spending, and a zero-token stream is normal. Make the first tip easy: low prices, scripts without pressure, and one call to action."
-reading_time: 7
+reading_time: 8
 related:
   - tokens-pricing-tip-menu
   - offer-architecture
@@ -52,6 +52,8 @@ Use one line at a time, and only when someone is in the room. Change the words u
 - **Offering the next step:** "Want me to start that? It is 50 tokens."
 - **Handling a no:** "No problem at all. Enjoy the chat."
 - **Saying thanks:** "Thank you, Marco. That starts the next part."
+
+For Goal wording that stays honest, see [Goal rewards and scripts]({{ '/guides/intermediate/goal-rewards-and-scripts/' | relative_url }}). When a Goal completes, Stripchat says the promised show must start, so write one you can perform at any hour.
 
 Say the price when you invite, then stop talking. Quiet after a question is not rude, and it gives the viewer room to answer.
 
@@ -120,7 +122,7 @@ Your private show rating is a StripScore factor that Stripchat lists. The rating
 
 - **Use 3 price levels**: a clear low, middle, and high option makes the middle price easy to judge.
 - **Say the price when you invite**: a clear price avoids a later question in chat.
-- **Bundle honestly**: offer 3 of an activity for a small saving, or tie a Goal to a set of photos or clips.
+- **Bundle honestly**: offer 3 of an activity for a small saving, or tie a Goal to a set of photos or clips you can deliver at any hour.
 - **Use a limited offer only when it is true**: a "tonight only" offer that appears every night loses meaning.
 - **Raise prices in small steps** as demand grows, and announce a new price in the Tip Menu, not in an argument in chat.
 
@@ -146,7 +148,7 @@ If you change 4 things at once, you learn nothing and you may blame the wrong ch
 - [ ] Every Tip Menu item described and priced.
 - [ ] Every item on my Tip Menu is one I would happily perform.
 - [ ] One low-priced item a new viewer can try.
-- [ ] Goal visible and relevant to the show.
+- [ ] Goal visible, with a reward I can perform at any hour, and up to 5 Goals queued.
 - [ ] Private show flow and rate set.
 - [ ] Fan Club benefits defined.
 - [ ] A script ready for greetings, invitations and a no.
@@ -158,5 +160,5 @@ If you change 4 things at once, you learn nothing and you may blame the wrong ch
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).
-- Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (promised show must start; up to five goals; checked 17 December 2026).
 - Stripchat Help Centre — [What is a private show rating and how to get it](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 17 December 2026).

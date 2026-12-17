@@ -10,76 +10,78 @@ status: "published"
 
 # Your first collaboration: how to prepare
 
-A collaboration can introduce you to a new audience quickly. It can also go badly wrong if
-you skip the preparation — and the preparation is almost entirely about consent and
-clarity, not logistics.
+A collaboration can introduce you to a new audience quickly. It can also go badly wrong if you skip the preparation. Most of that preparation is about consent and clear terms, not about cameras.
 
 ## Choose the right partner
 
-- **Aligned audience**, not an identical persona.
-- **Similar values and limits.**
-- **Established and rule-compliant.**
-- Someone whose work you've actually watched.
+- An audience that fits yours, not a copy of your persona.
+- Limits and values that are close to your own.
+- A record of following the platform rules.
+- Someone whose work you have actually watched.
 
-## Vet before committing
+## Check the account before you commit
 
-- Confirm **everyone appearing is 18+ and verified** under the platform's participant
-  requirements. Not a promise — a check.
-- Discuss **limits** in advance, explicitly.
-- Agree what happens to any **recording**, and who can post it.
-- Check they follow the rules: no off-platform arrangements, no promotion of other adult
-  streaming sites.
+Stripchat's rules are specific here. Only people registered and verified on an account may appear in that account's broadcasts. Verification on another account does not carry over. A group account holds 2 to 6 approved people.
 
-## Agree the terms
+So the question is not whether your partner is verified somewhere. The question is whether you will both be verified on the account you stream from.
 
-Even informally, in writing:
+- Decide whose account you will use, or whether you need a group account.
+- Upload the documents for every person who will appear. Stripchat approves each person before they can broadcast.
+- Remember the Account Holder. On a group account, Stripchat requires the Account Holder to be on camera during every stream.
+- Read the current [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) for rules on recording, in-person meetings and contact outside the platform.
 
-- **Format:** joint show, guest spot, cross-promotion.
-- **Schedule:** when, and for how long.
-- **Promotion:** who posts what, and when.
-- **Revenue split**, if there is one — and that it's paid through the platform.
-- **Content rights**, if you're recording.
-- **Exit:** how either of you stops if it isn't working.
+## Agree the terms in writing
 
-## Prepare technically
+A short message or document is enough. Cover:
 
-- Test audio and video together beforehand if you can.
-- Agree a setup that works for both rooms.
-- Have a **stop signal** that ends anything live immediately, no discussion.
+- **Format:** a joint show, a guest spot, or cross-promotion.
+- **Schedule:** the date, the start time and the length.
+- **Limits:** what each of you will and will not do. Say it plainly.
+- **Promotion:** who posts what, where, and when.
+- **Money:** any split, and how the platform pays it. Stripchat pays the Account Holder, so agree how a share reaches the other person without moving payments off the platform.
+- **Recording:** who may record, and where a recording may be posted.
+- **Exit:** how either of you ends the stream if something feels wrong.
 
-## Promote it
+## Set the show up correctly
 
-- Announce it to your audience in advance.
-- Cross-promote to each other's followers.
-- Post a teaser or two, so there's something to look forward to.
+Stripchat asks you to tell viewers who is on camera. In the broadcast preview, open "My Details" and use the "Current Show Persons" panel. You can also choose the person or people who are streaming when you press "START SHOW".
+
+Stripchat states that not telling viewers may affect where your stream is placed, and may lead to the account being blocked. This is a platform rule, not a style choice.
+
+## Test the technical side
+
+- Test audio and video together before the day, if you can.
+- Agree one setup that works in both rooms.
+- Agree a stop signal. One word or one gesture ends anything live, with no discussion.
 
 ## Stay safe
 
-- Keep everything on-platform.
-- Protect personal information — a collaborator you've known for a week doesn't need your
-  real name.
-- Trust your gut. If a partner pressures your limits, end it, and don't work with them
-  again.
+- Keep payments on the platform. Stripchat prohibits payment in any form other than tokens.
+- Do not arrange in-person meetings through the platform.
+- Do not ask for personal details you do not need. A collaborator you met last week does not need your home address.
+- If a partner pushes your limits, end the stream. You do not have to work with them again.
 
 ## Common mistakes
 
-- No agreement, then a dispute about who can post what.
-- Limits discussed vaguely and tested live.
-- Off-platform contact that breaks the rules.
-- Not promoting the collab to your own audience, which wastes half the point.
+- No written terms, then a dispute about who may post a clip.
+- Limits discussed in vague terms and tested live.
+- Assuming a partner's verification covers your account.
+- Forgetting the "Current Show Persons" panel.
+- Not promoting the collab to your own audience, which wastes half of it.
 
 ## Checklist
 
-- [ ] Partner vetted, including verification.
+- [ ] Partner checked, and both of you verified on the account you will use.
 - [ ] Limits agreed in advance.
-- [ ] Terms written down.
-- [ ] Tech tested.
+- [ ] Terms written down, including money and recordings.
+- [ ] Current Show Persons set before you go live.
+- [ ] Audio and video tested.
 - [ ] Stop signal agreed.
 - [ ] Promotion plan ready.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [How to add a second Model to the account](https://support.stripchat.com/hc/en-us/articles/4410740218257-How-to-add-a-second-Model-to-the-account) (checked 3 December 2026).
-- Stripchat Help Centre — [Model Agreement information](https://support.stripchat.com/hc/en-us/articles/4410727759761-Model-Agreement-information) (checked 3 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How to add a second Model to the account](https://support.stripchat.com/hc/en-us/articles/4410740218257-How-to-add-a-second-Model-to-the-account) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
+- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).

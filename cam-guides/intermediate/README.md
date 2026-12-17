@@ -20,6 +20,14 @@ Start with [CONTENT-PLAN.md](CONTENT-PLAN.md). New here? Begin at
 8. [Fan Club & Recurring Revenue](08-fanclub-recurring-revenue.md)
 9. [Collaborations & Cross-Promotion](09-collaborations-cross-promo.md)
 10. [Financial Management & Reinvestment](10-financial-management.md)
+11. [Interactive Toys, Extensions and Games on Stripchat](11-interactive-toys-and-extensions.md)
+12. [Seasonal and Special Categories on Stripchat](12-seasonal-and-special-categories.md)
+13. [Non-Nude Shows and Flirting Mode on Stripchat](13-non-nude-and-flirting-mode.md)
+14. [Male Models on Stripchat: Category, Pricing and Positioning](14-male-models-on-stripchat.md)
+15. [Couples as a Business on Stripchat](15-couples-as-a-business.md)
+16. [Disabled and Chronically Ill Models: Setup, Pacing and Boundaries](16-disabled-and-chronically-ill-models.md)
+17. [Goal Progression: Build Goals That Fill](17-goal-progression.md)
+18. [Goal Rewards, Scripts and Troubleshooting](18-goal-rewards-and-scripts.md)
 
 ## How this level fits
 

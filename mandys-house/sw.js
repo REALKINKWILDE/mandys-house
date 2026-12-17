@@ -29,6 +29,12 @@ const CORE = [
 
 const abs = (path) => new URL(path, self.registration.scope).href;
 
+/* Asset URLs carry a `?v=<build>` query so a new deploy busts the HTTP cache.
+   The cache name already changes with every build, so the query is noise for
+   the cache key: match with `ignoreSearch` and store assets under the bare
+   path, the same key the install step precaches. */
+const bare = (url) => url.origin + url.pathname;
+
 /* Written once the warm-up finishes, so a returning visitor does not re-walk
    the whole manifest on every page view. */
 const WARMED = abs("__precached__");
@@ -82,7 +88,7 @@ async function fill(cache, paths, batch) {
       const path = paths[index++];
       const url = abs(path);
       try {
-        if (await cache.match(url)) continue;
+        if (await cache.match(url, { ignoreSearch: true })) continue;
         const response = await fetch(url, { cache: "no-store" });
         if (response && response.ok) await cache.put(url, response);
       } catch (error) {
@@ -181,13 +187,13 @@ self.addEventListener("fetch", (event) => {
   event.respondWith(
     (async () => {
       const cache = await caches.open(VERSION);
-      const cached = await cache.match(request);
+      const cached = await cache.match(request, { ignoreSearch: true });
 
       const network = fetch(request, { cache: "no-cache" })
         .then((response) => {
           if (response && response.ok && response.type === "basic") {
             const copy = response.clone();
-            cache.put(request, copy).catch(() => {});
+            cache.put(bare(url), copy).catch(() => {});
           }
           return response;
         })

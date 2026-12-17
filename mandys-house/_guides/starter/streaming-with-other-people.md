@@ -127,6 +127,8 @@ Our recommendations:
 
 We recommend a written agreement for anything that ties you together financially, such as a shared home or a joint account. That is general information, not legal advice.
 
+This section covers the account rules and the basics of a duo price and a split. The [couples as a business guide]({{ '/guides/intermediate/couples-as-a-business/' | relative_url }}) goes further on Group and Ticket mechanics, the payout route and a written agreement.
+
 ## Guests, screens and the room
 
 Before the camera turns on, walk the frame and check what a viewer would see.

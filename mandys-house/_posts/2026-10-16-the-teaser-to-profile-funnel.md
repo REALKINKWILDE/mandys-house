@@ -6,112 +6,93 @@ category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 45
 description: "A teaser has one job: earn a click to your Stripchat profile. A profile has one job: earn a click into your room. Most people improve neither."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-A teaser has one job: get a click to your profile. A profile has one job: get a click into
-your room. Most people optimise neither, then wonder why a viral clip produced no income.
+A teaser has one job: earn a click to your profile. A profile has one job: earn a click into your room. Many models improve neither, then wonder why a popular clip brought no income.
 
-## The funnel, honestly
+## The funnel
 
-```text
-teaser → profile → room → conversation → tip
-```
-
-Each arrow loses people. That is not a flaw; it is arithmetic. Your job is to make each
-loss as small as possible, and to know which arrow is currently the weakest.
+A viewer moves through 5 steps: teaser, profile, room, conversation, tip. Each step loses people. That is not a flaw. It is arithmetic. Your job is to make each loss small, and to know which step is weakest right now.
 
 ## Stage 1: the teaser earns the click
 
-A teaser is not a trailer for your personality. It is evidence that something specific is
-happening.
+A teaser is not a trailer for your personality. It is evidence that something specific is happening.
 
 What works:
 
 - **A moment, not a montage.** One thing happening, in the first second.
-- **Text on screen.** Most people watch muted.
+- **Text on screen.** Many people watch with sound off.
 - **A face or a detail.** Recognition beats production value.
-- **A promise that is true.** If the clip shows a game, the stream should have the game.
+- **A promise you keep.** If the clip shows a game, the stream should have the game.
 
-What does not:
+What fails:
 
 - **Long intro cards.** Nobody waits.
-- **Generic "come see me"**. No information.
-- **Anything you would not want a family member to see in a screenshot.** Once posted,
-  assume it is permanent and public.
+- **A generic "come and see me".** It says nothing.
+- **Anything you would hate to see in a screenshot.** Once it is posted, assume it stays public.
 
 ## Stage 2: the profile earns the stay
 
-The click lands on your profile, and you have roughly four seconds. This is where most
-funnels die, because the teaser promised one thing and the profile describes another.
+The click lands on your profile, and you have about 4 seconds. This is where many funnels break. The teaser promised one thing and the profile describes another.
 
-Check:
+Check these:
 
-- **Same name, same face, same vibe.** A mismatch reads as a bait-and-switch.
-- **An avatar that meets the image guidelines** — non-nude, actual performer, no
-  watermarks.
+- **Same name, same face, same mood.** A mismatch feels like a trick.
+- **An avatar that follows the image rules.** Non-nude, the real performer, no watermarks.
 - **A first panel that answers "what is this".** Not a wall of emoji.
-- **Something to browse.** Stripchat describes public galleries as what entertains visitors
-  while you are offline or in a private show. A profile with no photos is a closed shop.
-- **A sign of life.** A recent Feed post. Stripchat surfaces your activity and posts on the
-  profile in a combined Fan Club and Feed tab; an empty one looks abandoned.
-- **A visible schedule.** When will the promise be kept?
+- **Something to browse.** Stripchat describes public galleries as what entertains visitors while you are offline or in a Private show. A profile with no photos is a closed shop.
+- **A sign of life.** A recent Feed post. Stripchat shows your posts and Fan Club updates in one tab on your profile. An empty tab looks abandoned.
+- **A visible schedule.** When will you keep the promise?
 
 ## Stage 3: the room earns the conversation
 
-They click into the room. Now:
+The viewer clicks into the room. Now:
 
-- **The Topic tells them what is happening.** Not a menu, not a countdown, just what this
-  is.
-- **You acknowledge them.** A greeting within the first thirty seconds is the highest-yield
-  action in the entire funnel.
-- **There is something to do.** Chat, a game, a question, a goal. Silence in a room is
-  expensive.
+- **The Topic says what is happening.** Not a price list, not a countdown. Just what this is.
+- **You acknowledge them.** A greeting within the first 30 seconds is worth more than any other action in the funnel.
+- **There is something to do.** Chat, a game, a question, a Goal. Silence in a room costs you viewers.
 
 ## Stage 4: the conversation earns the tip
 
-Not a pitch. A reason:
+Not a sales pitch. A reason:
 
-- Something specific is being offered, and it is in the Tip Menu so the price is not a
-  negotiation.
-- The menu item is one you would gladly perform. Stripchat's Community Guidelines say that by
-  listing an item you agree in advance to perform it whenever it is paid, and that not
-  performing it is a violation.
-- The viewer can see other people getting a response. Public proof beats private promises.
+- Something specific is on offer, and it sits in the Tip Menu so the price is not a negotiation. Stripchat lets you list up to 50 activities and save up to 5 presets.
+- The item is one you would gladly perform. Stripchat's Community Guidelines say that by listing an item you agree in advance to perform it whenever it is paid. Not performing it is a violation.
+- A completed Goal must be performed too. Stripchat says the promised show must start when the Goal is reached, so set a Goal you are happy to deliver.
+- Other viewers can see that you respond to people. Public proof beats a private promise.
 
-## Where the funnel usually leaks
+## Where the funnel leaks
 
 | Leak | Symptom | Fix |
 |---|---|---|
-| Teaser → profile | Lots of views on social, no profile traffic | Stronger, more specific hook |
-| Profile → room | Traffic arrives, nobody enters | Rewrite first panel, add photos |
-| Room → conversation | People watch, nobody types | Greet by name, ask one question |
-| Conversation → tip | Chatty but no spenders | Put offers in the menu, not the chat |
+| Teaser to profile | Many views on social, little profile traffic | A clearer, more specific hook |
+| Profile to room | Visitors arrive, nobody enters | Rewrite the first panel, add photos |
+| Room to conversation | People watch, nobody types | Greet by name, ask one question |
+| Conversation to tip | Friendly chat, no paying viewers | Put offers in the Tip Menu, not in chat |
 
-Fix one arrow at a time, or you will never know which one moved.
+Fix one step at a time, or you will not know which change worked.
 
 ## The compound effect
 
-Each stage makes the next stage cheaper. A profile that converts makes every future teaser
-worth more. A room that retains makes every profile visit worth more. That is why the
-boring work — complete profile, real gallery, clear Topic — outperforms another round of
-posting.
+Each stage makes the next one easier. A profile that holds visitors makes every future teaser worth more. A room that keeps people makes every profile visit worth more. That is why the plain work, such as a complete profile, a real gallery and a clear Topic, beats another round of posting.
 
 ## Checklist
 
-- [ ] Teaser shows one specific moment.
+- [ ] The teaser shows one specific moment.
 - [ ] Text on screen in the first second.
-- [ ] Name and photo consistent across every platform.
-- [ ] Public album with at least six images.
-- [ ] Feed post within the last week.
+- [ ] Name and photo consistent on every platform.
+- [ ] Public album with at least 6 images.
+- [ ] A Feed post from the last week.
 - [ ] Schedule visible on the profile.
-- [ ] Greeting within thirty seconds of arrival.
+- [ ] A greeting within 30 seconds of arrival.
+- [ ] Every Tip Menu item is one you will perform.
 
 ## Sources
 
-- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 3 December 2026).
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
-- Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 3 December 2026).
+- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
-- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).

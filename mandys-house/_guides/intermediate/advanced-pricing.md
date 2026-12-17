@@ -79,7 +79,7 @@ A short private show delivered well protects your private show rating, and viewe
 
 ## Use Goals as a price with a deadline
 
-A Goal announces a public performance at a token amount, and Stripchat says the promised show must start when the Goal is reached. That rule sets your limit, because you must promise only a reward you can deliver at any hour the Goal could close.
+A Goal announces a public performance at a token amount, and Stripchat says the promised show must start when the Goal is reached. That rule sets your limit, because you must promise only a reward you can deliver at any hour the Goal could close and are happy to perform.
 
 - You can add up to 5 Goals before you start a stream, and the next Goal is announced when one is reached.
 - Stripchat's Community Guidelines treat a completed Goal that is not performed as a violation.
@@ -89,6 +89,8 @@ A Goal announces a public performance at a token amount, and Stripchat says the 
 - A target that is too high feels unreachable, and a target that is too low gives viewers no reason to tip. Rotate a Goal that has sat at 90% for 3 weeks.
 
 Example: a 3,000-token Goal that promises a 30-minute show carries USD 150 of token value at USD 0.05. Check that the reward fits the amount before you publish the Goal.
+
+Non-nude and nude Goal ladders in [the goal progression guide]({{ '/guides/intermediate/goal-progression/' | relative_url }}) are examples to adapt, not guarantees or standard rates. [Goal rewards and scripts]({{ '/guides/intermediate/goal-rewards-and-scripts/' | relative_url }}) covers the wording, and [Goal progression templates]({{ '/resources/goal-progression-templates/' | relative_url }}) is a printable planner.
 
 ## Set Fan Club tier prices
 
@@ -128,7 +130,7 @@ We recommend reviewing these 4 numbers weekly in your own record, because the pl
 - [ ] Every menu item is one I would happily perform on a bad day.
 - [ ] Middle tier designed as the best value.
 - [ ] Minimum duration decided for private shows.
-- [ ] Goals tied to rewards I can deliver, and rotated.
+- [ ] Goals tied to rewards I can perform at any hour, and rotated.
 - [ ] One pricing test running, with a log.
 
 ## Sources
@@ -141,6 +143,6 @@ We recommend reviewing these 4 numbers weekly in your own record, because the pl
 - Stripchat Help Centre — [How to use Personal Offers](https://support.stripchat.com/hc/en-us/articles/32545004774289-How-to-use-Personal-Offers) (checked 17 December 2026).
 - Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Epic goal?](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (checked 17 December 2026).
-- Stripchat Help Centre — [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (not performing a completed goal, or editing goals right before completion, counts as a violation; checked 17 December 2026).
 - Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Stripchat Spy mode and how to use it](https://support.stripchat.com/hc/en-us/articles/4410734311441-What-is-Stripchat-Spy-mode-and-how-to-use-it) (checked 17 December 2026).

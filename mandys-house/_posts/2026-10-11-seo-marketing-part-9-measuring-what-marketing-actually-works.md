@@ -6,119 +6,98 @@ category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 40
 description: "Marketing without measurement becomes a hobby you feel guilty about. Measurement without the right numbers becomes a spreadsheet that tells you nothing."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-Marketing without measurement becomes a hobby you feel guilty about. Measurement without
-the right numbers becomes a spreadsheet that tells you nothing. This is the short list of
-figures that actually change decisions — and the ones that are just noise.
+Marketing without measurement turns into a chore you feel guilty about. Measurement with the wrong numbers turns into a spreadsheet that tells you nothing. Here are the figures that change decisions, and the ones that are only noise.
 
-## What Stripchat already gives you
+## What Stripchat already shows you
 
-Open your token balance and choose **Earnings**. The page has four panels and two tabs,
-and Stripchat says the stats update every 24 hours. You can filter by period: current
-month, any of the previous four, or lifetime.
+Open your token balance and choose Earnings. The page has 4 panels and 2 tabs. Stripchat says the statistics update every 24 hours. You can filter by period: the current month, any of the previous 4 months, or your lifetime total.
 
 The panels:
 
-- **My Rating** — your StripScore, with a progress bar.
-- **Followers** — the number of users who have you in their Favorites.
-- **Private Show Rating** — 1 to 5, based on viewer votes.
-- **My Performance** — average hourly income, calculated from your **last 30 broadcast
-  hours**.
+- **My Rating:** your StripScore, with a progress bar.
+- **Followers:** the number of users who have you in Favorites.
+- **Private Show Rating:** 1 to 5, based on viewer votes.
+- **My Performance:** average hourly income, calculated from your last 30 broadcast hours.
 
 The tabs:
 
-- **Tokens History** — every transaction.
-- **Paying Users** — earnings per user, broken down by source (public tip, Private show,
-  and so on), with the date of their last tip and their total.
+- **Tokens History:** every transaction.
+- **Paying Users:** what each user has sent, by source (public tip, Private show, and so on). It also shows the date of their last tip and their total.
 
-"Paying Users" is the single most underused page on the platform. It is a customer list
-with dates on it.
+The Paying Users tab is the most underused page on the platform. It is a list of your customers, with dates.
 
-## The five numbers worth tracking
+## Five numbers worth tracking
 
-Track these weekly, in one place, for eight weeks before drawing conclusions.
+Track these weekly, in one place, for 8 weeks before you draw conclusions.
 
-**1. Profile views per stream night.**
-How many people looked at the shop window. Rising means discovery is working.
+**1. New Favorites per week.** Stripchat does not publish a profile view count, so use the Followers panel. A rising number means new people found you.
 
-**2. Viewers who sent at least one tip.**
-Not the amount — the count. This is conversion, and it responds to the room, the Topic and
-the menu.
+**2. Viewers who sent at least one tip.** Count the people, not the amount. This responds to your Tip Menu, your Topic and how the room runs.
 
-**3. Returning tippers.**
-From "Paying Users": how many people who tipped last week tipped again. If this is zero,
-your marketing is buying strangers and losing them.
+**3. Returning tippers.** From the Paying Users tab: how many people who tipped last week tipped again. If the answer is zero, your marketing brings strangers who do not return.
 
-**4. Hours live.**
-The denominator for everything. A great week at four hours is not comparable to a bad week
-at twenty.
+**4. Hours live.** This is the base for every other figure. A good week at 4 hours cannot be compared with a bad week at 20.
 
-**5. Average hourly income.**
-Stripchat's own calculation uses your last 30 broadcast hours, so it reacts faster than a
-monthly total. Use it as a trend, not a verdict.
+**5. Average hourly income.** Stripchat's figure uses your last 30 broadcast hours, so it reacts faster than a monthly total. Read it as a trend, not a verdict.
 
-## The diagnostic table
+## A symptom table
 
-| Symptom | Likely cause | Test |
+| Symptom | Likely cause | What to test |
 |---|---|---|
-| Views flat, tips flat | Discovery | Change tags, Topic, post times |
-| Views up, tips flat | Offer or room | Rewrite Tip Menu tiers, greet differently |
-| Tips fine, returns poor | Retention | Feed posts, Fan Club, ask regulars why |
-| Everything fine, exhausted | Hours | Cut a stream; watch hourly rate |
+| Favorites flat and tips flat | Discovery | New tags, a new Topic, different stream times |
+| Favorites rising, tips flat | The offer or the room | Rewrite the Tip Menu, change how you greet people |
+| Tips fine, few return | Retention | Feed posts, a Fan Club tier, ask regulars why they came back |
+| Numbers fine, you are exhausted | Hours | Cut one stream and watch your hourly figure |
 
-One row at a time. If you change three things and the number moves, you have learned
-nothing.
+Change one row at a time. If you change 3 things and a number moves, you have learned nothing.
 
-## Attribute with a query string
+## Track each channel separately
 
-If you post the same link everywhere, every channel looks average. Add a source parameter
-per platform (Part 5 covers this) and compare **clicks per post**, not raw clicks. A channel
-with 400 followers sending thirty clicks is outperforming one with 40,000 sending fifteen.
+If you post the same link everywhere, every channel looks average. Add a campaign tag to the link for each platform, as Part 5 describes, then compare clicks per post, not total clicks.
+
+Example: a channel with 400 followers sending 30 clicks is doing better than a channel with 40,000 followers sending 15 clicks.
 
 ## What to ignore
 
-- **Follower counts as a goal.** They matter — Stripchat uses Favorites for its follower
-  panel and has a Milestone Awards programme — but a large inert following pays nothing.
-- **Single-night spikes.** One generous viewer is a data point, not a trend.
+- **Follower count as a goal.** Followers matter. Stripchat uses Favorites for its Followers panel. Its Milestone Awards start at 50,000 followers for solo male and trans models, and at 100,000 for Girls, Couples and Groups. A large silent following still pays nothing.
+- **One night's spike.** One generous viewer is a data point, not a trend.
 - **Other models' numbers.** You cannot see their hours, their costs or their history.
 - **Any dashboard that is not yours.**
 
-## The monthly review, in twenty minutes
+## The monthly review in 20 minutes
 
 1. Total hours live.
-2. Total tokens, converted at the stated $0.05 model token value for a gross figure — not
-   take-home pay.
-3. Average hourly income, and direction versus last month.
+2. Total tokens. Convert at the stated model token value of USD 0.05 for a gross figure. This is not take-home pay.
+3. Average hourly income, and whether it is up or down on last month.
 4. Number of paying users, and how many were new.
-5. One channel that over-performed, one that under-performed.
+5. One channel that did better than expected, and one that did worse.
 6. One change to test next month.
 
-That is the whole review. Anything longer becomes avoidance.
+That is the whole review. A longer one becomes a way to avoid starting.
 
 ## The trap
 
-Optimising a number you do not control. You control hours, content, pricing and
-consistency. You do not control the algorithm, the season, or who happens to click. Track
-inputs and let the outputs follow.
+Trying to control a number you cannot control. You control hours, content, prices and consistency. You do not control the algorithm, the season, or who happens to click. Track what you control, and let the results follow.
 
-## What's next
+## What comes next
 
 Part 10 covers the cheapest way to borrow an audience: working with other models.
 
 ## Checklist
 
-- [ ] Weekly tracker created with the five numbers.
-- [ ] Paying Users tab reviewed.
-- [ ] UTM parameters on every promoted link.
-- [ ] Diagnostic row identified for this month.
-- [ ] Token totals converted honestly, not framed as take-home.
+- [ ] A weekly tracker with the 5 numbers.
+- [ ] The Paying Users tab reviewed this week.
+- [ ] A campaign tag on every promoted link.
+- [ ] One row of the symptom table identified for this month.
+- [ ] Token totals labelled as gross, not take-home.
 - [ ] One test chosen for next month.
 
 ## Sources
 
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [What are Milestone Awards?](https://support.stripchat.com/hc/en-us/articles/51131799792273-What-are-Milestone-Awards) (checked 3 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token price: value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Milestone Awards?](https://support.stripchat.com/hc/en-us/articles/51131799792273-What-are-Milestone-Awards) (checked 17 December 2026).
