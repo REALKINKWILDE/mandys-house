@@ -179,6 +179,13 @@ over 25 words, contractions, Latin abbreviations and a reading grade per file.
 
 ## Guide structure
 
+### On this page (contents band)
+
+- Every guide must have at least three descriptive `##` sections so its "On this page" contents list is useful. Most guides use eight or more, including Checklist and Sources where those apply.
+- Each H2 becomes a contents entry. Use specific, scannable headings; never ship placeholder headings such as "Introduction", "More tips" or "Final thoughts", and never ship a guide with an empty contents list.
+- Keep the contents band open on desktop. It may start folded only below 48rem so the first paragraph stays near the phone fold. Never fold it unconditionally in JavaScript.
+- `npm run check` includes a guide contents check (`check_guide_tocs`) that fails if any guide page is missing the contents band, has fewer than three entries, or ships closed by default. Run it and fix every reported guide before publishing.
+
 A guide either has an order or it does not. Only the first gets numbered steps. Full
 rules, markup and caption examples: `references/guide-structure.md`.
 

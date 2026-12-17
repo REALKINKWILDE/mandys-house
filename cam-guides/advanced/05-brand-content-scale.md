@@ -41,7 +41,7 @@ Start from [how to pick content pillars]({{ '/guides/intermediate/content-social
 
 A slot tells you what to make: 4 pillars with 3 outputs each gives 12 assets.
 
-## The content engine
+## The content cycle in 5 steps
 
 Run the same 5 steps each cycle.
 
@@ -133,7 +133,7 @@ Document 3 items before anyone starts:
 
 Never share your password: give access through a tool you can revoke. Anyone who sees your accounts or messages needs a confidentiality agreement ([hiring, access and contracts for a team]({{ '/guides/advanced/studio-agency-operations/' | relative_url }})).
 
-## Measure 4 things
+## Measure 4 content numbers
 
 - Profile clicks per platform.
 - Followers gained per asset type, counted from the Followers total on Stripchat's earning statistics page.

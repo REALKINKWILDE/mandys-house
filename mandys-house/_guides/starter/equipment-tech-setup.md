@@ -35,7 +35,7 @@ Work through the list before your first broadcast, because each step is easier a
 
 1. **Connect the microphone** to the computer or the phone ([audio](#audio)).
 2. **Record 30 seconds** and listen back to hear what a viewer hears ([audio](#audio)).
-3. **Light your face** from the front, then check the result on camera ([light](#light)).
+3. **Light your face** from the front, then check the result on camera ([lighting](#lighting)).
 4. **Position the camera** at eye level, with the framing you want ([camera](#camera)).
 5. **Prepare the background**, by uploading a file or clearing the room ([background](#background)).
 6. **Check the connection and the computer**, with a cable, a speed test and closed apps ([connection and computer](#connection-and-computer)).
@@ -68,7 +68,7 @@ A viewer forgives a soft image more easily than bad sound, and the fix is usuall
 - **Record 30 seconds and listen back** before every stream, because a microphone hears a different room from the one you hear.
 - **Keep the microphone on and unmuted** during the broadcast, because Stripchat lists a turned-on microphone among its StripScore factors.
 
-## Light
+## Lighting
 
 - **Put the light in front of you**, because a window behind you turns your face into a silhouette.
 - **A ring light or soft lamp at face height** is enough to start.

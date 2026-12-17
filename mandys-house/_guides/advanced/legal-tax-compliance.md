@@ -18,7 +18,7 @@ When income grows, informal arrangements become liabilities: an unwritten revenu
 
 This guide is **general information, not legal or tax advice**. Your obligations depend on where you live, and no website can tell you what they are. Use this page to ask better questions, then take the answers to a local adviser.
 
-## The order most people tackle this in
+## The order to set things up
 
 Local rules decide the detail. This sequence keeps one step from blocking the next.
 

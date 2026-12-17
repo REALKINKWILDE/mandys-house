@@ -114,7 +114,7 @@ A 12-minute private show at 14 tokens per minute adds 168 tokens, or USD 8.40. T
 
 Together the evening is 413 tokens, or USD 20.65 before tax, payout fees and currency conversion. These numbers are an example rather than a forecast, because a slow evening can end at 0 tokens.
 
-## Private, group, and ticket shows
+## Private, group and ticket shows
 
 - **Private show.** One-to-one paid time at your per-minute rate, and other viewers may watch without chatting depending on your settings.
 - **Group show.** Several paying viewers at once, billed per minute.

@@ -108,7 +108,7 @@ One viewer can send a full Goal amount in a single tip. A second Goal can then c
 
 An Epic Goal starts at 2,000 tokens and stays visible while you are offline. [Goal progression]({{ '/guides/intermediate/goal-progression/' | relative_url }}) covers where it fits and how to switch it on. The scripting point: an Epic Goal can close while you are offline, so write "on my next stream" or "within 7 days" instead of "tonight".
 
-## Troubleshooting
+## Troubleshooting Goal problems
 
 | What you see | What to check | What to do |
 |---|---|---|

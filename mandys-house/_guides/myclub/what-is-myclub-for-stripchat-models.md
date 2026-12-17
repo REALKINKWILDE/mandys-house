@@ -79,7 +79,7 @@ A link in My.Club's Social Links field is a separate setting. The field displays
 
 Both platforms have promotion rules. My.Club's rules prohibit advertising other content subscription sites. The same rules prohibit promoting your club inside another creator's club. Check the current rules on both platforms before you cross-promote.
 
-## Realistic expectations
+## What a new club can expect
 
 A My.Club connection does not bring followers. The connection links accounts and can copy content, but it does not move your Stripchat audience or guarantee members.
 
@@ -122,7 +122,7 @@ A teaser post brings a visitor to the club page, and the page offers a membershi
 - **"I must post every day."** No My.Club rule requires a daily post. My.Club's own blog recommends 1 or more teasers a day and 1 to 3 stories a day for visibility. Treat that as advice, not a rule.
 - **"My.Club is owned by Stripchat."** My.Club's Terms name Warmtech Ltd as the operator.
 
-## Decide before you start
+## Decide if a club fits your week
 
 If most of these lines are true for you, a small test club is reasonable. If most are false, wait.
 

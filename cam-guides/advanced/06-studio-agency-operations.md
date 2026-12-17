@@ -144,7 +144,7 @@ Pay belongs on that list too. Read [how to separate the money and set pay]({{ '/
 
 The Studio Rules set duties for a studio too. A studio must verify the age of every model and keep the workplace safe and lawful. The rules also cover breaks, facilities, and a model's control over their own content. A studio must pay the agreed commission and give Stripchat valid identity information about the business. The rules set a reporting route for abuse or harassment, and a studio must tell Stripchat when such a complaint exists. Stripchat reserves the right to detach a model from a studio without further notice after an abuse or coercion report.
 
-## Risks to watch
+## Risks to watch as you grow
 
 - Quality drift as you delegate.
 - A confidentiality breach.

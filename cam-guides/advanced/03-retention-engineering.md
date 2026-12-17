@@ -69,7 +69,7 @@ Stripchat's mass message tool sends one message to a group of Fan Club subscribe
 
 For the wider set of stages, learn how to [write messages for each viewer stage]({{ '/guides/advanced/lifecycle-conversion/' | relative_url }}).
 
-## When something goes wrong
+## When a stream or perk goes wrong
 
 Things go wrong: you miss a stream, a perk arrives late, the connection fails mid-show.
 

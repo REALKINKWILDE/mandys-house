@@ -112,7 +112,7 @@ Stripchat's Chargeback protection article also lists a model's refusal or inabil
 
 A short menu you can always honour is worth more than a long menu you dread.
 
-## Recommend one next step
+## Recommend the next rung in chat
 
 An upsell is a recommendation for the next step, made to a viewer who is already engaged. These lines are examples you can adapt.
 

@@ -100,7 +100,7 @@ Use one request in your bio, your room, and your social posts at a time, because
 
 The difference between this flow and pressure is the answer to a no. When a viewer says no, the conversation ends there.
 
-## Remove friction
+## Make buying easy
 
 - Show prices that are current and correct.
 - Describe Tip Menu items by what happens, not only by name.

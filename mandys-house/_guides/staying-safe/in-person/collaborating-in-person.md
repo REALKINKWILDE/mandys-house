@@ -110,7 +110,7 @@ If the shoot is part of a trip, [plan travel and check-ins for a tour]({{ '/guid
 
 Stripchat's Help Centre says uploaded content is pre-moderated before it appears. Moderation checks platform rules, not whether a collaborator kept a promise. The agreement covers that part.
 
-## Money, cleanly
+## Money: agree the split and the timing
 
 - **Agree the split before the shoot**, in numbers, not as a percentage of a vague total.
 - **Agree when payment happens:** on the day, on publish or on the first payout.
@@ -160,7 +160,7 @@ Script: "We agreed two people. I am not filming with anyone else. We stop now."
 
 Script: "Thank you for the shoot. I am not planning another one."
 
-## Aftercare is not only for scenes
+## Debrief and aftercare
 
 - **Debrief**, even briefly: what worked, what did not, and whether you would do it again.
 - **Check the content when it is published:** tagging, thumbnail, title and where it is posted.

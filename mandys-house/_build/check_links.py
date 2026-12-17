@@ -188,6 +188,27 @@ def check_external():
     return findings
 
 
+def check_guide_tocs():
+    """Every guide page must have a populated, open-on-desktop On this page band."""
+    missing, empty, closed = [], [], []
+    for path in glob.glob(os.path.join(SITE, "guides", "**", "index.html"), recursive=True):
+        src = open(path, encoding="utf-8", errors="ignore").read()
+        if 'class="guide-hero"' not in src:
+            continue
+        rel = os.path.relpath(path, SITE)
+        match = re.search(
+            r'<details[^>]*data-toc-band[^>]*>(.*?)</details>', src, re.S
+        )
+        if not match:
+            missing.append(rel)
+            continue
+        links = re.findall(r'<a[^>]*href="#[^"]+"', match.group(1))
+        if len(links) < 3:
+            empty.append((rel, len(links)))
+        if not re.search(r'<details[^>]*data-toc-band[^>]*\sopen(?:\s|>)', src):
+            closed.append(rel)
+    return missing, empty, closed
+
 def main():
     if not os.path.isdir(SITE):
         print("! _site/ not found — run `npm run build` first")
@@ -226,6 +247,7 @@ def main():
 
     sm_problems, sm_stats = check_sitemaps()
     external = check_external()
+    toc_missing, toc_empty, toc_closed = check_guide_tocs()
 
     print(f"pages checked      {len(pages)}")
     print(f"broken links       {len(broken)}")
@@ -237,6 +259,11 @@ def main():
     for name, count in sm_stats:
         print(f"sitemap            {name}: {count} urls")
     print(f"sitemap problems   {len(sm_problems)}")
+    print(
+        "guide toc problems "
+        f"{len(toc_missing) + len(toc_empty) + len(toc_closed)}"
+        f" (missing {len(toc_missing)}, empty {len(toc_empty)}, closed {len(toc_closed)})"
+    )
 
     for label, rows in (
         ("BROKEN", broken),
@@ -244,12 +271,13 @@ def main():
         ("LIQUID", liquid),
         ("FUTURE", future),
         ("SITEMAP", sm_problems),
+        ("TOC", [(r, "missing On this page") for r in toc_missing] + [(r, f"only {n} entries") for r, n in toc_empty] + [(r, "closed by default") for r in toc_closed]),
         ("EXTERNAL", external),
     ):
         for row in rows[:10]:
             print(f"  {label}: {row}")
 
-    problems = len(broken) + len(dup_ids) + len(liquid) + len(future) + len(sm_problems) + len(external)
+    problems = len(broken) + len(dup_ids) + len(liquid) + len(future) + len(sm_problems) + len(external) + len(toc_missing) + len(toc_empty) + len(toc_closed)
     if problems:
         print(f"\n{problems} problem(s) found")
         return 1

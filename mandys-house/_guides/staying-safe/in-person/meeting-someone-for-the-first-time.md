@@ -133,7 +133,7 @@ You do not need proof to leave. Discomfort is a reason.
 - Pressure to keep the meeting secret from your friends or family.
 - A rush to a hotel or a private flat on the first meeting.
 
-## Leaving well
+## Leaving the meeting
 
 - **Arrange your own way home** before you sit down.
 - **Say goodbye at the venue**, not in a car park.

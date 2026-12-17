@@ -111,7 +111,7 @@ The terms and the DMCA page describe repeat infringement in different words. The
 
 My.Club says it is not subject to United States law and still follows 18 U.S.C. § 2257 voluntarily. Every person who appears in a visual depiction of sexually explicit conduct was over 18 when the image was produced. Warmtech Ltd in Limassol, Cyprus keeps the records as custodian. The terms put a record duty on you as well, and you must keep copies of the evidence. For a claim against you, ask a qualified lawyer in your country.
 
-## Privacy and cookies in short
+## Privacy policy, cookies and your content licence
 
 Warmtech Ltd, registered in Cyprus (HE 418620), operates My.Club. Its privacy policy sets out the following.
 

@@ -85,14 +85,6 @@ layout: default
   {%- endcomment -%}
   <div class="wrap">
     {% include toc.html content=content id="guide-toc" class="toc--band" %}
-    <script>
-      /* Fold the contents band before first paint so the first paragraph starts
-         in the first viewport. Without JavaScript the band stays open. */
-      (function () {
-        var band = document.querySelector('[data-toc-band]');
-        if (band) band.removeAttribute('open');
-      })();
-    </script>
   </div>
 
   <div class="wrap docs__layout" data-level="safety-{{ page.pathway }}">

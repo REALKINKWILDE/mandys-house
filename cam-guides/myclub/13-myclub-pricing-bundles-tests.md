@@ -71,7 +71,7 @@ My.Club's public homepage shows 4 example requests with prices and rough deliver
 
 The pattern shows how a menu can work. A small item brings a first order, a photo set sits in the middle, and a custom video sits above it. Copy the shape rather than the figures, because your time, your limits and your share are different. The 80% share covers membership fees, tips and message sales. Ask help@my.club about the share for Request Menu sales before you plan around those prices.
 
-## Trials, read honestly
+## Trials: read a claim honestly
 
 A trial link gives a fan free access for a limited period. My.Club caps the trial at 7 days, and the form asks for a number of people, a link expiry date and the trial period. The [guide to trial links]({{ '/guides/myclub/myclub-promotion-referrals/' | relative_url }}) covers the form.
 

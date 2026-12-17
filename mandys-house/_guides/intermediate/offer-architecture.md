@@ -4,7 +4,7 @@ level: intermediate
 order: 2
 subtitle: "Design how money moves through your room, instead of hoping for tips."
 description: "Build an offer ladder from free chat to private shows, albums and Fan Club tiers, with a price, a description and one clear next step at each rung."
-reading_time: 12
+reading_time: 13
 related:
   - tokens-pricing-tip-menu
   - advanced-pricing
@@ -112,7 +112,7 @@ Stripchat's Chargeback protection article also lists a model's refusal or inabil
 
 A short menu you can always honour is worth more than a long menu you dread.
 
-## Recommend one next step
+## Recommend the next rung in chat
 
 An upsell is a recommendation for the next step, made to a viewer who is already engaged. These lines are examples you can adapt.
 

@@ -43,7 +43,7 @@ Text explaining what this sequence is for.
 
 1. **Position the camera** at eye level ([camera](#camera)).
 2. **Add the microphone** and record thirty seconds ([audio](#audio)).
-3. **Light your face** from the front, then check it on camera ([light](#light)).
+3. **Light your face** from the front, then check it on camera ([lighting](#lighting)).
 ```
 
 Rules:

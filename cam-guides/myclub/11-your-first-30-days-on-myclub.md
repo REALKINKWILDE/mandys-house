@@ -87,7 +87,7 @@ The last week is a review rather than a push, so change 1 thing and then plan th
 5. **Plan next month in Content Planner.** Content Planner holds scheduled posts, stories and mass messages on 1 calendar.
 6. **Decide on a 3-month test.** Continue, change 1 thing, or pause, because you can stop without apologising to anyone.
 
-## The scoreboard
+## The scoreboard: 6 inputs to count
 
 Count inputs, because inputs are the part you control. Outcomes follow them on a delay, and often by more than a week.
 

@@ -196,7 +196,7 @@ If a viewer keeps pushing:
 
 If an image of your face is published somewhere else, do not arrange a payment for its removal. Use the DMCA Protection field in Settings and Privacy, and follow [the first 48 hours]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}).
 
-## When to stop
+## When to stop the stream
 
 Stop the stream, or end the private show, when one of these happens.
 

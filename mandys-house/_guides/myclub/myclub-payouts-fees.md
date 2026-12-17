@@ -66,7 +66,7 @@ Choose the method that matches your balance size and your patience. The minimum 
 
 Example: a USD 50 fee on a USD 500 payout takes 10% of the minimum. On a USD 1,000 payout the same fee takes 5%. A larger balance makes the wire cheaper in proportion. Check the current fee before you plan around it.
 
-## A worked example
+## A worked payout example
 
 Example: you choose ACH or Direct Payments, with a USD 100 minimum and a USD 3 fee. On Monday your balance is USD 80. No payout is generated, because USD 80 is below the minimum. The USD 80 stays in the balance and joins next week.
 
@@ -74,7 +74,7 @@ Next Monday your balance is USD 112. My.Club generates a payout. The fee listed 
 
 The example shows why the method matters more than the send date. A wallet method would have paid the USD 80 in the first week. On that route, Paxum lists a USD 1 fee and Cosmo Payment or Yoursafe have no listed fee. Both routes are valid. Pick one and learn its rhythm.
 
-## When the list looks different
+## When the payout list looks different
 
 My.Club's public [Monetization Guide](https://my.club/guide) still describes a different, longer list of payout methods, including checks. The Help Centre article updated in December 2026 lists 8 options and no checks. Treat the public page as advertising text. Trust the payout page in your account and the list in Statistics → Payouts.
 

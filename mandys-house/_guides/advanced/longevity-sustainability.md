@@ -159,7 +159,7 @@ Careers change shape. Keep the exits open:
 - Think through what a pause or a sideways move would involve.
 - Decide in advance what you would do if you had to stop quickly, for health or privacy.
 
-## Money, generally
+## Money habits and lifestyle costs
 
 - Spend less than you earn and keep a reserve.
 - Invest for the long term with guidance that fits your country and situation.

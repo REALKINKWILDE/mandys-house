@@ -16,7 +16,7 @@ next_review: 2027-04-17
 ---
 Chat is where a viewer decides to stay, and where boundaries get tested. The same habits work in a quiet room and a busy one: talk to the room, use names, and apply one set of rules.
 
-## Host the room
+## Greet viewers and hold your limits
 
 - Greet each arrival by name, and ask 1 open question.
 - You can be quiet, thoughtful or low-key. Hosting does not mean loud.
@@ -149,7 +149,7 @@ The safety guide explains [what to do if someone leaks or harasses you]({{ '/gui
 
 For any meeting you arrange yourself, read [how to prepare before meeting someone in person]({{ '/guides/staying-safe/in-person/meeting-someone-for-the-first-time/' | relative_url }}).
 
-## Build a culture
+## Build a welcoming culture
 
 - Thank kindness, not only spending.
 - Stop disrespect early. It sets the tone faster than any rule you post.

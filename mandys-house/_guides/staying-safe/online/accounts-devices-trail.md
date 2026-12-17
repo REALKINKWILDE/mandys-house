@@ -139,7 +139,7 @@ If the account is already compromised, read [what to do after a leak or harassme
 
 If the account is blocked for reasons you do not recognise, read the notification email. Stripchat's Help Centre says blocks and content rejections can be appealed through the link in that email. The [warnings, blocks and appeals pack]({{ '/resources/account-appeals/' | relative_url }}) sets out what each action means and where the appeal goes.
 
-## What this layer cannot do
+## What these steps cannot do
 
 The steps on this page reduce risk. They do not make you invisible. A country block is a visibility control, not anonymity. A virtual private network (VPN) can bypass it and any viewer can take a screenshot. The [limits of privacy controls]({{ '/guides/starter/legal-privacy-safety/' | relative_url }}) guide covers the other limits.
 
