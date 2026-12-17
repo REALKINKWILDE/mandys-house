@@ -348,13 +348,18 @@
 .handoff__actions {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-s);
+  gap: var(--space-s) var(--space-m);
   align-items: center;
   margin: var(--space-m) 0 0;
 }
 
 .handoff__actions .btn {
+  flex: none;
   max-width: 100%;
+}
+
+.handoff__start {
+  max-width: 50ch;
 }
 
 .handoff__tracks {

@@ -240,20 +240,24 @@ layout: default
             <span aria-hidden="true">·</span>
             <span>about {{ next_time }} of reading</span>
           </p>
-          <p class="handoff__actions">
+          <div class="handoff__actions">
             <a class="btn btn--accent" href="{{ next_first.url | relative_url }}">
-              Start {{ next_lvl.name | downcase }} guide 01: {{ next_first.title }}
+              Start {{ next_lvl.name | downcase }} guide 01
               <svg class="icon icon--xs" aria-hidden="true">
                 <use href="#i-arrow"></use>
               </svg>
             </a>
+            <p class="level-start handoff__start">
+              <span class="level-start__label">First guide</span>
+              <span class="level-start__title">{{ next_first.title }}</span>
+            </p>
             <a
               class="btn btn--ghost"
               href="{{ '/guides/' | append: next_key | append: '/' | relative_url }}"
             >
               See the {{ next_lvl.name | downcase }} hub
             </a>
-          </p>
+          </div>
         </aside>
 
         <aside class="callout mt-xl">
