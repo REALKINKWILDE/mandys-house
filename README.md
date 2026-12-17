@@ -147,9 +147,9 @@ and sits well after the 06:17 rebuild schedule so GitHub's queued Pages build (r
 finish times 07:50–08:45 UTC) has already deployed. The 19:07 slot is a retry for a failed
 main post (14:07 Bogotá, 21:07 Riga, 22:07 Moscow) and catches anything that went live
 later. Both runs read the Atom feed, post newly live articles to the channel and are
-idempotent; each post has a button to the article and a second button to the discussion
-group (@mandyshousegroup). Change its URL and label with `TELEGRAM_EXTRA_BUTTON_URL` and
-`TELEGRAM_EXTRA_BUTTON_TEXT` in the workflow; set the URL empty to hide the button.
+idempotent; each post has a button to the article. An optional second button is off by
+default. To enable one, set the repository Actions variables
+`TELEGRAM_EXTRA_BUTTON_URL` and `TELEGRAM_EXTRA_BUTTON_TEXT`; leave the URL empty to hide it.
 Telegram accepts an http(s) or `tg://` URL on an inline button, not a relative path or
 `mailto:`. For native per-post comment threads, link @mandyshousegroup as the channel's
 Discussion Group in Telegram's channel settings; Telegram then adds its own comment button

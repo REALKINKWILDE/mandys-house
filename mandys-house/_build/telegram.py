@@ -10,10 +10,10 @@ Standard library only: no pip step in CI, nothing to keep patched.
 Environment
   TELEGRAM_BOT_TOKEN  BotFather token (repository secret)
   TELEGRAM_CHAT_ID    channel id, usually -100… (repository secret)
-  TELEGRAM_EXTRA_BUTTON_URL   optional second button URL; default
-                      https://t.me/mandyshousegroup, set empty to hide
+  TELEGRAM_EXTRA_BUTTON_URL   optional second button URL; empty by default
+                      (no second button), set a URL to show one
   TELEGRAM_EXTRA_BUTTON_TEXT  optional second button label; default
-                      "Join the group discussion"
+                      "Join the group discussion" when a URL is set
   FEED_URL            default https://mandys.house/feed.xml
   STATE_FILE          default telegram-seen.json, restored from the
                       telegram-state branch and saved back after each run
@@ -38,9 +38,7 @@ TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 # Kept for older workflow copies; the generic names below take precedence.
 GROUP_URL = os.environ.get("TELEGRAM_GROUP_URL", "").strip()
-EXTRA_URL = os.environ.get(
-    "TELEGRAM_EXTRA_BUTTON_URL", GROUP_URL or "https://t.me/mandyshousegroup"
-).strip()
+EXTRA_URL = os.environ.get("TELEGRAM_EXTRA_BUTTON_URL", GROUP_URL).strip()
 EXTRA_TEXT = (
     os.environ.get("TELEGRAM_EXTRA_BUTTON_TEXT", "Join the group discussion").strip()
     or "Join the group discussion"
