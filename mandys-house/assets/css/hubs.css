@@ -1,0 +1,451 @@
+/* Hub upgrades: the "Find your starting point" router, the level-hub actions
+   and next-level handoff, and the guidebook "map, not a route" note.
+
+   Loaded only by guides/index.html, 404.html, _layouts/level.html and
+   _layouts/guidebook.html, after main.css. Everything here is additive and
+   uses the existing tokens, square corners and the design-system buttons. */
+
+/* ── Find your starting point ─────────────────────────────────────────── */
+
+.router {
+  margin-block: 0 var(--space-2xl);
+}
+
+.router[id] {
+  scroll-margin-block-start: calc(var(--header-h) + 1rem);
+}
+
+.router__head {
+  max-width: 58ch;
+  margin-block-end: var(--space-m);
+}
+
+.router__kicker {
+  margin: 0;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.router__title {
+  margin: 0.25rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.35rem + 1.6vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+}
+
+.router__lede {
+  margin: 0.45rem 0 0;
+  color: var(--ink-2);
+  font-size: var(--step-0);
+  line-height: 1.55;
+}
+
+.router__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.router__card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+  padding: var(--space-m);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-block-start: 4px solid var(--cat, var(--ink));
+  border-radius: 0;
+  transition: background-color 0.16s ease;
+}
+
+.router__card:hover,
+.router__card:focus-within {
+  background: var(--surface-2);
+}
+
+.router__ask {
+  margin: 0;
+  color: var(--cat-ink, var(--ink));
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.router__go {
+  margin: 0;
+}
+
+.router__link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-height: 2.75rem;
+  padding-block: 0.25rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.router__step {
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.router__name {
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  line-height: 1.25;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.14em;
+}
+
+.router__link:hover .router__name,
+.router__link:focus-visible .router__name {
+  color: var(--accent);
+  text-decoration-thickness: 2px;
+}
+
+.router__meta {
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.router__then {
+  margin: auto 0 0;
+  padding-block-start: 0.5rem;
+  border-block-start: 1px solid var(--line);
+  color: var(--ink-2);
+  font-size: var(--step--1);
+  line-height: 1.45;
+}
+
+.router__then-meta {
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.router__more-label {
+  margin: var(--space-m) 0 0.5rem;
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.router__more {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.router__more > li {
+  display: flex;
+  min-width: 0;
+}
+
+.router__alt {
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  align-items: baseline;
+  justify-content: space-between;
+  min-height: 2.75rem;
+  padding: var(--space-s) var(--space-m);
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-block-start: 3px solid var(--cat, var(--ink));
+  border-radius: 0;
+  text-decoration: none;
+  transition: background-color 0.16s ease;
+}
+
+.router__alt:hover,
+.router__alt:focus-visible {
+  background: var(--surface-2);
+}
+
+.router__alt-ask {
+  color: var(--cat-ink, var(--ink));
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  line-height: 1.2;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.14em;
+}
+
+.router__alt:hover .router__alt-ask,
+.router__alt:focus-visible .router__alt-ask {
+  text-decoration-thickness: 2px;
+}
+
+.router__alt-go {
+  font-size: var(--step--1);
+  line-height: 1.4;
+}
+
+@media (max-width: 56rem) {
+  .router__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 40rem) {
+  .router__more {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Level hub: outcome, actions and next-level handoff ───────────────── */
+
+.level-outcome {
+  max-width: 62ch;
+  margin: var(--space-s) 0 0;
+  padding-inline-start: var(--space-s);
+  border-inline-start: 4px solid var(--level-tone, var(--accent));
+  color: var(--ink-2);
+  font-size: var(--step-0);
+  line-height: 1.55;
+}
+
+.level-outcome__label {
+  display: block;
+  margin-block-end: 0.15rem;
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.level-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+  align-items: center;
+  margin: var(--space-m) 0 0;
+}
+
+.level-actions .btn {
+  max-width: 100%;
+}
+
+.handoff {
+  margin-block-start: var(--space-2xl);
+  padding: var(--space-l);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-block-start: 4px solid var(--ink);
+  border-radius: 0;
+}
+
+.handoff > .pin {
+  margin: 0 0 var(--space-2xs);
+}
+
+.handoff__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.2rem + 1.1vw, 2rem);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.012em;
+}
+
+.handoff__lede {
+  max-width: 62ch;
+  margin: 0.45rem 0 0;
+  color: var(--ink-2);
+  font-size: var(--step-0);
+  line-height: 1.55;
+}
+
+.handoff__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.7rem;
+  align-items: center;
+  margin: 0.55rem 0 0;
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.handoff__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+  align-items: center;
+  margin: var(--space-m) 0 0;
+}
+
+.handoff__actions .btn {
+  max-width: 100%;
+}
+
+.handoff__tracks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-l);
+  margin: var(--space-m) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.handoff__track {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+  padding-block-start: var(--space-s);
+  border-block-start: 1px solid var(--line-strong);
+}
+
+.handoff__track-name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  line-height: 1.15;
+}
+
+.handoff__track .handoff__meta {
+  margin: 0;
+}
+
+.handoff__track-note {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: var(--step--1);
+  line-height: 1.5;
+}
+
+.handoff__track-actions {
+  margin: auto 0 0;
+  padding-block-start: var(--space-s);
+}
+
+@media (max-width: 48rem) {
+  .handoff__meta > [aria-hidden="true"] {
+    display: none;
+  }
+}
+
+@media (max-width: 46rem) {
+  .handoff {
+    padding: var(--space-m);
+  }
+
+  .handoff__tracks {
+    grid-template-columns: 1fr;
+    gap: var(--space-m);
+  }
+}
+
+/* ── Guidebook: the map, not the route ────────────────────────────────── */
+
+.map-note {
+  background: var(--bg-sunken);
+  border-block-end: 2px solid var(--ink);
+}
+
+.map-note__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: var(--space-l);
+  align-items: start;
+  padding-block: var(--space-l);
+}
+
+.map-note__kicker {
+  margin: 0;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.map-note__title {
+  margin: 0.3rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.2rem + 1.1vw, 2.1rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.012em;
+}
+
+.map-note__body {
+  display: grid;
+  gap: var(--space-2xs);
+  color: var(--ink-2);
+  font-size: var(--step-0);
+  line-height: 1.55;
+}
+
+.map-note__body p {
+  margin: 0;
+}
+
+/* Jump cells carry the count and the time on separate lines so a separator
+   never dangles at the end of a wrapped line. On a phone the grid becomes one
+   column so the time stays whole. */
+.book-jump__count {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.book-jump__count > span {
+  white-space: nowrap;
+}
+
+@media (max-width: 34rem) {
+  .book-jump {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 52rem) {
+  .map-note__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-s);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .router__card,
+  .router__alt {
+    transition: none;
+  }
+}

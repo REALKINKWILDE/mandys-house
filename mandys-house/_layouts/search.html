@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+<link rel="stylesheet" href="{{ '/assets/css/search.css' | relative_url }}">
 <main id="main">
   <header class="opener opener--solo">
     <div class="wrap opener__inner opener--solo">
@@ -12,13 +13,13 @@ layout: default
     </div>
   </header>
 
-  <div class="wrap page__body search">
+  <div class="wrap page__body search" data-search-page>
     <noscript>
       <p class="search__note">
-        Search needs JavaScript. Below is the full list of every guide, article and roundup. You can
-        also browse
-        <a href="{{ '/news/categories/' | relative_url }}">by topic</a>
-        or use the
+        Search needs JavaScript. Below is the full list of every guide, article, roundup and
+        resource page. You can also browse
+        <a href="{{ '/news/categories/' | relative_url }}">by topic</a>, open the
+        <a href="{{ '/resources/glossary/' | relative_url }}">glossary</a>, or use the
         <a href="{{ '/news/archive/' | relative_url }}">full archive</a>.
       </p>
     </noscript>
@@ -41,6 +42,8 @@ layout: default
           type="search"
           placeholder="Try “tip menu”, “StripScore”, “chargeback”…"
           autocomplete="off"
+          aria-describedby="search-hint"
+          aria-controls="search-results"
           data-search-input
         >
       </div>
@@ -49,88 +52,430 @@ layout: default
       </button>
     </form>
 
-    <div class="search__filters" role="group" aria-label="Filter by type" data-search-filters>
-      <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">
-        All results
-      </button>
-      <button type="button" class="chip" data-filter="guide" aria-pressed="false">Guides</button>
-      <button type="button" class="chip" data-filter="post" aria-pressed="false">Journal</button>
-      <button type="button" class="chip" data-filter="roundup" aria-pressed="false">
-        Roundups
-      </button>
+    <p class="search__hint" id="search-hint">
+      Search every guide, article, roundup and resource page. Every word you type must match, so
+      fewer words widen a search.
+    </p>
+
+    <div class="search__filterbar">
+      <div class="search__filters" role="group" aria-label="Filter by type" data-search-filters>
+        <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">
+          All results
+        </button>
+        <button type="button" class="chip" data-filter="guide" aria-pressed="false">Guides</button>
+        <button type="button" class="chip" data-filter="resource" aria-pressed="false">
+          Resources
+        </button>
+        <button type="button" class="chip" data-filter="post" aria-pressed="false">Journal</button>
+        <button type="button" class="chip" data-filter="roundup" aria-pressed="false">
+          Roundups
+        </button>
+      </div>
+
+      <div
+        class="search__filters search__filters--level"
+        role="group"
+        aria-label="Filter by level or platform"
+        data-search-levels
+      >
+        <button
+          type="button"
+          class="chip is-active"
+          data-level-filter="all"
+          aria-pressed="true"
+        >
+          All levels
+        </button>
+        <button type="button" class="chip" data-level-filter="starter" aria-pressed="false">
+          Starter
+        </button>
+        <button type="button" class="chip" data-level-filter="intermediate" aria-pressed="false">
+          Intermediate
+        </button>
+        <button type="button" class="chip" data-level-filter="advanced" aria-pressed="false">
+          Advanced
+        </button>
+        <button type="button" class="chip" data-level-filter="myclub" aria-pressed="false">
+          My.Club
+        </button>
+        <button type="button" class="chip" data-level-filter="safety" aria-pressed="false">
+          Staying safe
+        </button>
+      </div>
     </div>
 
     <p class="search__status" role="status" aria-live="polite" data-search-status></p>
 
-    <ul class="search__list" data-search-list>
-      {%- for lvl in site.data.levels %}
-        {%- assign gs = site.guides | where: 'level', lvl.key | sort: 'order' %}
-        {%- for g in gs %}
+    {%- assign first_guide = site.guides
+      | where: 'url', '/guides/starter/how-stripchat-works/'
+      | first
+    -%}
+    <div class="search__start" data-search-start>
+      <h2 class="search__start-title">Start with one of these</h2>
+      <ul class="search__start-grid">
+        <li>
+          <a
+            class="search__start-card"
+            href="{{ '/guides/starter/how-stripchat-works/' | relative_url }}"
+          >
+            <span class="search__start-kicker">
+              Guide 01 · Starter
+              {%- if first_guide.reading_time %} · {{ first_guide.reading_time }} min{% endif %}
+            </span>
+            <span class="search__start-name">How Stripchat Works (and What It Really Takes)</span>
+          </a>
+        </li>
+        <li>
+          <a class="search__start-card" href="{{ '/resources/first-week/' | relative_url }}">
+            <span class="search__start-kicker">Checklist · printable</span>
+            <span class="search__start-name">First-week checklist</span>
+          </a>
+        </li>
+        <li>
+          <a
+            class="search__start-card"
+            href="{{ '/resources/tip-menu-templates/' | relative_url }}"
+          >
+            <span class="search__start-kicker">Templates · four menus</span>
+            <span class="search__start-name">Tip menu templates</span>
+          </a>
+        </li>
+        <li>
+          <a class="search__start-card" href="{{ '/guidebook/' | relative_url }}">
+            <span class="search__start-kicker">All {{ site.guides.size }} guides at a glance</span>
+            <span class="search__start-name">The guidebook</span>
+          </a>
+        </li>
+      </ul>
+
+      <p class="search__popular-label" id="search-popular-label">Popular searches</p>
+      <ul class="search__terms" aria-labelledby="search-popular-label">
+        <li>
+          <button type="button" class="chip search__term" data-search-term="tip menu">
+            tip menu
+          </button>
+        </li>
+        <li>
+          <button type="button" class="chip search__term" data-search-term="StripScore">
+            StripScore
+          </button>
+        </li>
+        <li>
+          <button type="button" class="chip search__term" data-search-term="chargeback">
+            chargeback
+          </button>
+        </li>
+        <li>
+          <button type="button" class="chip search__term" data-search-term="geoblock">
+            geoblock
+          </button>
+        </li>
+        <li>
+          <button type="button" class="chip search__term" data-search-term="DMCA">DMCA</button>
+        </li>
+        <li>
+          <button type="button" class="chip search__term" data-search-term="payout">payout</button>
+        </li>
+      </ul>
+
+      <p class="search__browse">
+        Prefer to browse?
+        <a href="{{ '/guides/' | relative_url }}">All {{ site.guides.size }} guides</a> ·
+        <a href="{{ '/guidebook/' | relative_url }}">The guidebook</a> ·
+        <a href="{{ '/resources/' | relative_url }}">Resources</a> ·
+        <a href="{{ '/news/categories/' | relative_url }}">Journal topics</a>
+      </p>
+    </div>
+
+    <div class="search__empty" hidden data-search-empty>
+      <p class="search__empty-title">
+        <strong data-search-empty-title>Nothing matched.</strong>
+      </p>
+      <p class="search__empty-lede">
+        Try a shorter phrase or check the spelling. Or start with one of these instead:
+      </p>
+      <ul class="search__recover">
+        <li>
+          <a href="{{ '/resources/glossary/' | relative_url }}">Glossary</a>
+          <span
+            >Every platform term in plain English, including geoblock, DMCA and chargebacks.</span
+          >
+        </li>
+        <li>
+          <a href="{{ '/resources/first-week/' | relative_url }}">First-week checklist</a>
+          <span>Seven days from approved to actually streaming.</span>
+        </li>
+        <li>
+          <a href="{{ '/resources/tip-menu-templates/' | relative_url }}">Tip Menu templates</a>
+          <span>Four complete menus you can copy, cut down and price as your own.</span>
+        </li>
+        <li>
+          <a href="{{ '/resources/faq/' | relative_url }}">FAQ</a>
+          <span>Short answers to the questions new models ask first.</span>
+        </li>
+        <li>
+          <a href="{{ '/guides/starter/how-stripchat-works/' | relative_url }}">
+            Start at guide 01: How Stripchat Works
+          </a>
+          <span>The beginning of the Starter series.</span>
+        </li>
+        <li>
+          <a href="{{ '/contact/' | relative_url }}">Ask Mandy</a>
+          <span>Still missing? Tell me what you were looking for.</span>
+        </li>
+      </ul>
+      <p class="search__popular-label" id="search-empty-popular-label">Or try a popular search</p>
+      <ul class="search__terms" aria-labelledby="search-empty-popular-label">
+        <li>
+          <button type="button" class="chip search__term" data-search-term="tip menu">
+            tip menu
+          </button>
+        </li>
+        <li>
+          <button type="button" class="chip search__term" data-search-term="StripScore">
+            StripScore
+          </button>
+        </li>
+        <li>
+          <button type="button" class="chip search__term" data-search-term="payout">payout</button>
+        </li>
+      </ul>
+    </div>
+
+    <ul class="search__list" id="search-results" data-search-list>
+      {%- for lvl in site.data.levels -%}
+        {%- assign gs = site.guides | where: 'level', lvl.key | sort: 'order' -%}
+        {%- for g in gs -%}
+          {%- capture ghead -%}
+            {%- assign parts = g.content | split: '<h2' -%}
+            {%- for chunk in parts offset: 1 limit: 10 -%}
+              {%- assign head = chunk | split: '</h2>' | first -%}
+
+              {%- assign htext = head | split: '>' | slice: 1, 100 | join: '>' | strip_html | strip -%}
+              {%- if htext != '' -%}{{ htext | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}␞{%- endif -%}
+            {%- endfor -%}
+          {%- endcapture -%}
           <li
+            class="search__item"
             data-type="guide"
             data-level="{{ g.level }}"
-            data-search="{{ g.title | escape }} {{ g.description | escape }} {{ g.level }} {{ g.subtitle | escape }}"
+            data-sub="{{ g.subtitle | escape }}"
+            data-terms="{{ lvl.name | escape }} {{ lvl.kicker | escape }} {{ lvl.hint | escape }} guide"
+            data-headings="{{ ghead | strip }}"
+            data-body="{{ g.content | strip_html | normalize_whitespace | truncatewords: 80 | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}"
           >
-            <a href="{{ g.url | relative_url }}">
+            <a class="search__hit" href="{{ g.url | relative_url }}">
               <span class="search__title">{{ g.title }}</span>
-              <span class="search__meta">
-                {{- g.level | capitalize }} guide · {{ g.reading_time }} min</span
-              >
+              <span class="search__meta">{{ lvl.name }} guide · {{ g.reading_time }} min</span>
               <span class="search__desc">{{ g.description | truncatewords: 20 }}</span>
+              <span class="search__snippet" data-search-snippet hidden></span>
             </a>
+            <a class="search__section" data-search-section hidden></a>
           </li>
-        {%- endfor %}
-      {%- endfor %}
-      {%- assign safety = site.guides | where: 'track', 'safety' | sort: 'pathway' %}
-      {%- for g in safety %}
-        {%- assign path = site.data.safety.paths | where: 'key', g.pathway | first %}
+        {%- endfor -%}
+      {%- endfor -%}
+      {%- assign safety = site.guides | where: 'track', 'safety' | sort: 'pathway' -%}
+      {%- for g in safety -%}
+        {%- assign path = site.data.safety.paths | where: 'key', g.pathway | first -%}
+        {%- capture shead -%}
+          {%- assign parts = g.content | split: '<h2' -%}
+          {%- for chunk in parts offset: 1 limit: 8 -%}
+            {%- assign head = chunk | split: '</h2>' | first -%}
+
+            {%- assign htext = head | split: '>' | slice: 1, 100 | join: '>' | strip_html | strip -%}
+            {%- if htext != '' -%}{{ htext | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}␞{%- endif -%}
+          {%- endfor -%}
+        {%- endcapture -%}
         <li
+          class="search__item"
           data-type="guide"
           data-level="safety"
-          data-search="{{ g.title | escape }} {{ g.description | escape }} safety {{ path.name | escape }} {{ g.stage | escape }} {{ g.subtitle | escape }}"
+          data-sub="{{ g.subtitle | escape }}"
+          data-terms="safety staying safe {{ path.name | escape }} {{ g.stage | escape }} guide"
+          data-headings="{{ shead | strip }}"
+          data-body="{{ g.content | strip_html | normalize_whitespace | truncatewords: 80 | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}"
         >
-          <a href="{{ g.url | relative_url }}">
+          <a class="search__hit" href="{{ g.url | relative_url }}">
             <span class="search__title">{{ g.title }}</span>
             <span class="search__meta"> Safety · {{ path.name }} · {{ g.reading_time }} min</span>
             <span class="search__desc">{{ g.description | truncatewords: 20 }}</span>
+            <span class="search__snippet" data-search-snippet hidden></span>
           </a>
+          <a class="search__section" data-search-section hidden></a>
         </li>
-      {%- endfor %}
-      {%- assign myclub = site.guides | where: 'track', 'myclub' | sort: 'order' %}
-      {%- for g in myclub %}
+      {%- endfor -%}
+      {%- assign myclub = site.guides | where: 'track', 'myclub' | sort: 'order' -%}
+      {%- for g in myclub -%}
+        {%- capture mhead -%}
+          {%- assign parts = g.content | split: '<h2' -%}
+          {%- for chunk in parts offset: 1 limit: 8 -%}
+            {%- assign head = chunk | split: '</h2>' | first -%}
+
+            {%- assign htext = head | split: '>' | slice: 1, 100 | join: '>' | strip_html | strip -%}
+            {%- if htext != '' -%}{{ htext | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}␞{%- endif -%}
+          {%- endfor -%}
+        {%- endcapture -%}
         <li
+          class="search__item"
           data-type="guide"
           data-level="myclub"
-          data-search="{{ g.title | escape }} {{ g.description | escape }} myclub my.club {{ g.subtitle | escape }}"
+          data-sub="{{ g.subtitle | escape }}"
+          data-terms="myclub my.club my club guide"
+          data-headings="{{ mhead | strip }}"
+          data-body="{{ g.content | strip_html | normalize_whitespace | truncatewords: 80 | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}"
         >
-          <a href="{{ g.url | relative_url }}">
+          <a class="search__hit" href="{{ g.url | relative_url }}">
             <span class="search__title">{{ g.title }}</span>
             <span class="search__meta"> My.Club guide · {{ g.reading_time }} min</span>
             <span class="search__desc">{{ g.description | truncatewords: 20 }}</span>
+            <span class="search__snippet" data-search-snippet hidden></span>
           </a>
+          <a class="search__section" data-search-section hidden></a>
         </li>
-      {%- endfor %}
-      {%- for post in site.posts %}
+      {%- endfor -%}
+      {%- for post in site.posts -%}
+        {%- capture phead -%}
+          {%- assign parts = post.content | split: '<h2' -%}
+          {%- for chunk in parts offset: 1 limit: 8 -%}
+            {%- assign head = chunk | split: '</h2>' | first -%}
+
+            {%- assign htext = head | split: '>' | slice: 1, 100 | join: '>' | strip_html | strip -%}
+            {%- if htext != '' -%}{{ htext | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}␞{%- endif -%}
+          {%- endfor -%}
+        {%- endcapture -%}
         <li
+          class="search__item"
           data-type="{% if post.category == 'Roundup' %}roundup{% else %}post{% endif %}"
-          data-search="{{ post.title | escape }} {{ post.description | escape }} {{ post.category | escape }} {{ post.date | date: '%Y' }}"
+          data-sub="{{ post.subtitle | escape }}"
+          data-terms="{{ post.category | escape }} {{ post.date | date: '%Y' }} {{ post.tags | join: ' ' | escape }} journal article"
+          data-headings="{{ phead | strip }}"
+          data-body="{{ post.content | strip_html | normalize_whitespace | truncatewords: 80 | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}"
         >
-          <a href="{{ post.url | relative_url }}">
+          <a class="search__hit" href="{{ post.url | relative_url }}">
             <span class="search__title">{{ post.title }}</span>
             <span class="search__meta">
               {{- post.category }} · {{ post.date | date: '%-d %b %Y' }} ·
               {{ post.reading_time }} min</span
             >
             <span class="search__desc">{{ post.description | truncatewords: 20 }}</span>
+            <span class="search__snippet" data-search-snippet hidden></span>
           </a>
+          <a class="search__section" data-search-section hidden></a>
         </li>
-      {%- endfor %}
+      {%- endfor -%}
+      {%- assign resource_urls = '/resources/glossary/,/resources/first-week/,/resources/tip-menu-templates/,/resources/faq/'
+        | split: ','
+      -%}
+      {%- for rurl in resource_urls -%}
+        {%- assign r = site.pages | where: 'url', rurl | first -%}
+        {%- if r -%}
+          {%- comment -%}
+            Resource pages are rendered after this layout in a build, so their
+            Liquid-generated bodies are not available as HTML here. The search
+            entries below are curated from each resource instead: the same key
+            terms, section headings and a short excerpt from the page.
+          {%- endcomment -%}
+          {%- capture rterms -%}
+            {%- if rurl == '/resources/glossary/' -%}
+              resource reference Reference glossary terms definitions vocabulary token stripscore
+              strippoints revenue per hour payout threshold chargeback offline tips referral tip menu
+              goal epic goal private show spy show group show ticket show fan club content album
+              upsell ladder topic tag new model window contest lurker regular age verification kyc
+              geoblock doxxing dmca model release bitrate upload bandwidth obs stream key latency
+            {%- elsif rurl == '/resources/first-week/' -%}
+              resource reference Checklist first week checklist printable day by day verification
+              privacy profile pricing test stream first broadcast review plan geoblocking age
+              verification two factor
+            {%- elsif rurl == '/resources/tip-menu-templates/' -%}
+              resource reference Templates tip menu templates token prices non-nude soft sensual nude
+              kink roleplay teasing pricing ladder copy csv menu
+            {%- else -%}
+              resource reference FAQ questions answers how much can I expect to earn hours a week show
+              my face find out who I am stripscore when do I get paid special equipment payout tax
+              safety
+            {%- endif -%}
+          {%- endcapture -%}
+          {%- capture rbody -%}
+            {%- if rurl == '/resources/glossary/' -%}
+              Platform vocabulary is half the barrier when you're new. This is the working definition
+              I use throughout the guides. Token: the virtual currency viewers spend, where 1 token
+              = $0.05 to the model. StripScore: your ongoing ranking score from revenue, profile and
+              broadcast quality. Chargeback: a payment reversed by the viewer's bank. Geoblock:
+              blocking your stream in specific countries or regions. DMCA: the copyright takedown
+              process. Tip menu: your price list of what a viewer can pay for. KYC: identity checks,
+              so your payout name must match your ID.
+            {%- elsif rurl == '/resources/first-week/' -%}
+              This is the short version of the starter guides: what to do, in what order, in the week
+              after you're approved. Before day one: decide what you will never do on camera, pick a
+              work email you have never used anywhere else, and set up a password manager and
+              two-factor app. Day 1: complete ID and age verification, enable two-factor
+              authentication, review geoblocking for the places you don't want to be seen, and read
+              the content rules before you broadcast. Day 2 profile, Day 3 pricing, Day 4 test
+              stream, Day 5 first broadcast, Day 6 review, Day 7 plan.
+            {%- elsif rurl == '/resources/tip-menu-templates/' -%}
+              A menu is a price list, not a performance. These are four shapes that work, priced in
+              tokens, so you can see how the entry point, the middle and the anchor relate to each
+              other. Take one, delete half of it, and replace the rest with what you will actually
+              do. Tokens is what the viewer spends; you receive is tokens × $0.05, the value
+              Stripchat publishes for models. Templates: non-nude playful, soft and sensual slow
+              ladder, teasing then nude, and kink and roleplay, plus the pricing ladder.
+            {%- else -%}
+              Short answers to the things that come up first. How much can I expect to earn? Month
+              one is usually quiet and revenue per hour matters more than hours broadcast. How many
+              hours a week does this take? Two or three shorter sessions beat one marathon. Do I have
+              to show my face? That's your call; a misleading profile produces bad reviews and
+              chargebacks. Can people find out who I am? Use geo-blocking for places where being
+              recognised would be dangerous; a block is a visibility control, not anonymity. When do
+              I get paid? Payouts are typically weekly, usually on Tuesdays.
+            {%- endif -%}
+          {%- endcapture -%}
+          <li
+            class="search__item"
+            data-type="resource"
+            data-sub="{{ r.subtitle | escape }}"
+            data-terms="{{ rterms | strip | normalize_whitespace | escape }}"
+            data-headings=""
+            data-body="{{ rbody | strip | normalize_whitespace | escape }}"
+          >
+            <a class="search__hit" href="{{ r.url | relative_url }}">
+              <span class="search__title">{{ r.title }}</span>
+              <span class="search__meta">Resource · {{ r.eyebrow }}</span>
+              <span class="search__desc">{{ r.description | truncatewords: 20 }}</span>
+              <span class="search__snippet" data-search-snippet hidden></span>
+            </a>
+            <a class="search__section" data-search-section hidden></a>
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+      {%- assign hub_urls = '/guides/,/guidebook/' | split: ',' -%}
+      {%- for hurl in hub_urls -%}
+        {%- assign h = site.pages | where: 'url', hurl | first -%}
+        {%- if h -%}
+          <li
+            class="search__item"
+            data-type="hub"
+            data-sub="{{ h.subtitle | escape }}"
+            data-terms="guidebook guide book index all guides hub browse every guide reading order"
+            data-headings=""
+            data-body="{% if hurl == '/guidebook/' %}Every guide at a glance: the three Stripchat levels, the six-guide Staying safe track, the ten-guide My.Club pathway and every monthly journal roundup.{% else %}Every guide in reading order: Starter, Intermediate and Advanced levels, the My.Club pathway and the Staying safe track, with links to each hub.{% endif %}"
+          >
+            <a class="search__hit" href="{{ h.url | relative_url }}">
+              <span class="search__title">{{ h.title }}</span>
+              <span class="search__meta">
+                {%- if hurl == '/guidebook/' -%}
+                  Guidebook · every guide
+                {%- else -%}
+                  Guides hub · reading order
+                {%- endif -%}
+              </span>
+              <span class="search__desc">{{ h.description | truncatewords: 20 }}</span>
+              <span class="search__snippet" data-search-snippet hidden></span>
+            </a>
+            <a class="search__section" data-search-section hidden></a>
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
     </ul>
-
-    <p class="search__empty" hidden data-search-empty>
-      Nothing matched. Try a shorter phrase, or browse
-      <a href="{{ '/news/categories/' | relative_url }}">by topic</a>.
-    </p>
 
     <button
       class="btn btn--ghost search__more"

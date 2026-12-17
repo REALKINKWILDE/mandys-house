@@ -1,5 +1,5 @@
 ---
-description: "How each My.Club earning feature works: memberships, post types, tips, Request Menu, messages, video calls, stories and the Digital Twin."
+description: "How each My.Club earning feature works: memberships, post types, tips, Request Menu, messages, paid fan photos, video calls, stories and the Digital Twin."
 related:
   - what-is-myclub-for-stripchat-models
   - myclub-digital-twin
@@ -13,11 +13,11 @@ date: 2026-12-17
 
 You choose which My.Club earning features to use. You can run a club on a membership fee alone. You can add paid posts, messages, tips, calls or a Request Menu later. Add 1 feature when you have time to operate it well.
 
-My.Club's Help Centre names 8 income sources. The list covers club membership, paid posts, content sold through messages, tips, the Request Menu, Dream goals, video calls and the Digital Twin. Nothing here is an income forecast. A feature earns only when fans want what it sells. If My.Club is new to you, start with [what My.Club is and how it fits your income]({{ '/guides/myclub/what-is-myclub-for-stripchat-models/' | relative_url }}).
+My.Club's Help Centre names 9 income sources. The list covers club membership, paid posts, content sold through messages and paid fan photos. It also covers tips, the Request Menu, Dream goals, video calls and the Digital Twin. Nothing here is an income forecast. A feature earns only when fans want what it sells. If My.Club is new to you, start with [what My.Club is and how it fits your income]({{ '/guides/myclub/what-is-myclub-for-stripchat-models/' | relative_url }}).
 
 ## What My.Club says you keep
 
-Creators keep 80% of membership fees, tips, and income from selling content through Messages. My.Club's article on your share names those 3 sources and no others. My.Club lists 8 income sources, so the other 5 have no published rate. Check the current terms, and ask My.Club support before you plan around another feature.
+Creators keep 80% of membership fees, tips, and income from selling content through Messages. My.Club's article on your share names those 3 sources and no others. The monetization article lists 9 income sources, so the other 6 have no published rate. Check the current terms, and ask My.Club support before you plan around another feature.
 
 The 80% is a share of what a fan pays. The share is not a forecast of what a fan will pay. Tax and payout costs also sit outside the figure. [My.Club payouts, minimums and fees]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) covers what actually arrives.
 
@@ -32,6 +32,7 @@ The 80% is a share of what a fan pays. The share is not a forecast of what a fan
 | Request Menu | A made-to-order item | Delivery in the period you set |
 | Personal message | Content sent to 1 fan | A reply and a delivery |
 | Mass message | Content sent to a group at 1 price | A list, a price, a reason to open it |
+| Paid fan photo | The right to send you a photo | A price and a clear rule |
 | Dream goal | Support for a named goal | A goal you can explain |
 | Video call | Minutes on a live call | Time, quiet, a working camera |
 | Story | A short update, 30 seconds or less | Small posts you can repeat |
@@ -95,9 +96,19 @@ Open the Mass Messages tab after a send. My.Club records how many recipients rea
 
 We recommend you use a list for 1 group instead of sending every offer to everyone. The Lists page holds smart lists such as All fans, Followers and Ex-members. My.Club fixes those smart lists, so you cannot edit or delete them. Click + New List to build your own. A paid mass message that arrives every day gives people a reason to mute you.
 
+## Paid fan photos
+
+My.Club lets you set a price for fans to send you a photo. The feature covers photos only, and a fan can send one only when you have activated it. If you choose to accept only paid photos, the fan sees your price before sending.
+
+The Help Centre article on this feature describes the fan side. It gives no price cap and no share rate for paid fan photos, so check the current terms and your Statistics page. We recommend a short rule about what you accept and what you do not. A paid photo is a private message that can arrive at any hour.
+
 ## Dream goals
 
-My.Club lists a Dream goal as an earning feature that fans can contribute to. The Help Centre articles used for this guide do not give the setup steps. Check the Dream page in your account before you mention it to fans. State what the goal pays for, because a named purpose is easier to support than a bare number.
+My.Club lists a Dream goal as an earning feature that fans can contribute to. The Help Centre articles used for this guide do not give the setup steps. Check the Dream page in your account before you mention it to fans.
+
+My.Club's rules draw the line for you. The rules ban asking users to cover personal expenses such as utility bills, medical treatment or loans. The same rules name the Dream Goal feature as the exception. The rules give a car, a house or a trip as examples of a goal that could give users a positive experience.
+
+State what the goal pays for, and keep to the kind of goal the rules describe. A goal that asks fans to pay a bill is the kind of request the rules ban. If you are unsure about a goal, ask help@my.club before you publish it.
 
 ## Video calls
 
@@ -115,6 +126,8 @@ My.Club calls the shared link a personal video-call landing page that is safe to
 
 A call needs quiet, a working camera and your full attention. Set a per-minute price that covers your time. Check each pack you add, because a large pack commits you to a long call. We recommend you keep your call schedule honest. A slot you do not answer is worse than a short schedule. You do not have to take a call you do not want.
 
+My.Club's blog on video calls, published in October 2023, adds details that the Help Centre article does not list. The blog says fans can send tips during a call. It names call packs of 5, 10, 15, 20 or 30 minutes and a per-minute price of up to USD 6.50. It also lists discounts of 5% to 50% on a pack. Treat those figures as blog-only and check the options in your account before you price a call.
+
 ## Stories
 
 A story is a slideshow or a short video of up to 30 seconds. My.Club offers 2 kinds. A story for club members is visible to members only. A teaser story is visible to anyone on the internet. You can add a story from the Feed page, from the Create button, or from the plus icon on your profile photo.
@@ -127,7 +140,7 @@ You can pin a story to your profile. Open the published story, click More, then 
 
 Content Planner holds scheduled posts, stories and mass messages on 1 calendar. Open it from the calendar icon on desktop, or from Content Planner in the profile menu. Use + Create & Schedule to add an item, and the three-dot menu to edit or delete it.
 
-Scheduling lets a paid offer appear on a day you are resting. Scheduling does not answer chat, and it does not sell anything by itself. We recommend you prepare 1 week at a time, then check that week against your real energy. A sustainable pace is 2 or 3 posts a week with 1 message. Daily posting is not a requirement.
+Scheduling lets a paid offer appear on a day you are resting. Scheduling does not answer chat, and it does not sell anything by itself. We recommend you prepare 1 week at a time, then check that week against your real energy. A sustainable pace is 2 or 3 posts a week with 1 message. No My.Club rule requires a daily post. My.Club's own blog recommends more for visibility. It suggests at least 1 teaser a day and 1 to 3 stories a day. It also suggests 2 or 3 paid and free posts a day for the Hashtags page. Use the blog numbers as a target, and our pace as the floor you can hold.
 
 If the calendar starts to feel like a second shift, read [longevity, burnout and career sustainability]({{ '/guides/advanced/longevity-sustainability/' | relative_url }}) before you add another slot.
 
@@ -154,7 +167,7 @@ Each rung points to the next one. A slow start is normal. For a live room, see [
 - **Write your limits down.** A line in your profile such as "no calls after 22:00" saves a refusal in chat. You can change the line whenever you need to.
 - **You can refuse a request.** You do not have to explain why. My.Club's restrict option stops messages, comments and Request Menu access from 1 user.
 
-Verify your identity first: My.Club locks the Pricing tab and hides your posts until approval, and payouts need approved documents.
+Verify your identity first: My.Club locks the Pricing tab and hides your posts until approval, and payouts need approved documents. My.Club's blog also describes a photo check during a session. The [verification and club setup guide]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}) covers both checks.
 
 ## Common mistakes
 
@@ -172,7 +185,9 @@ Verify your identity first: My.Club locks the Pricing tab and hides your posts u
 - [ ] Only requests I can finish in the delivery period are listed.
 - [ ] Mass message audience, price and attachment count checked before sending.
 - [ ] Mass Messages tab checked after each send.
-- [ ] Video call price, packs and schedule set.
+- [ ] Video call price, packs and schedule set, with the blog-only pack figures checked in my account.
+- [ ] Paid fan photo price set, and a rule about what I accept written down.
+- [ ] Dream goal checked against the My.Club rules before it goes live.
 - [ ] 1 week of posts scheduled in Content Planner.
 - [ ] The 80% figure applied only to membership fees, tips and message sales.
 
@@ -186,4 +201,6 @@ Verify your identity first: My.Club locks the Pricing tab and hides your posts u
 - My.Club Help Centre — [How can creators benefit from followers?](https://help.my.club/hc/en-us/articles/4409296926097-How-can-creators-benefit-from-followers) and [How to tip?](https://help.my.club/hc/en-us/articles/4405391511441-How-to-tip) (checked 17 December 2026).
 - My.Club Help Centre — [What are video calls and how to enable them?](https://help.my.club/hc/en-us/articles/18986547169169-What-are-video-calls-and-how-to-enable-them) and [What is Content Planner?](https://help.my.club/hc/en-us/articles/16992446409873-What-is-Content-Planner-and-how-to-use-it) (checked 17 December 2026).
 - My.Club Help Centre — [What are stories? How to pin a story in profile?](https://help.my.club/hc/en-us/articles/10903824519825-What-are-stories-How-to-pin-a-story-in-profile), [Stories Archive](https://help.my.club/hc/en-us/articles/15027939463441-Where-do-I-find-old-stories-Stories-Archive) and [How do I setup my Digital Twin?](https://help.my.club/hc/en-us/articles/23101783607313-How-do-I-setup-my-Digital-Twin) (checked 17 December 2026).
+- My.Club Help Centre — [How do I share my photos / videos with a creator?](https://help.my.club/hc/en-us/articles/4405385173009-How-do-I-share-my-photos-videos-with-a-creator) (checked 17 December 2026).
+- My.Club Blog — [Making your first posts on My.Club](https://my.club/blog/making-your-first-posts-on-my-club/) and [How to unleash your earning potential with video calls on My.Club](https://my.club/blog/how-to-unleash-your-earning-potential-with-video-calls-on-my-club/) (checked 17 December 2026).
 - My.Club — [Monetization Guide](https://my.club/guide) and [Terms and Conditions](https://my.club/terms) (checked 17 December 2026).

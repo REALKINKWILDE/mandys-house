@@ -1,0 +1,423 @@
+/* ==========================================================================
+   Mandy's House — reader layer
+   Checklist ticks, local reading progress, a compact contents band, a compact
+   mobile level switch, the guide trust footer and the "continue" card.
+   Loaded after main.css. main.css is written in cascade layers, so these
+   unlayered rules win where the two overlap. Every feature here is an
+   enhancement: with JavaScript off the page is the same readable document,
+   and the only rules that apply are the print tidy-ups and compact chrome.
+   ========================================================================== */
+
+[hidden] {
+  display: none !important;
+}
+
+/* ── compact contents band ────────────────────────────────────────────────
+   The band is a <details> that ships open (the no-JS fallback). A tiny inline
+   script in the guide layouts folds it before first paint so the first
+   paragraph moves up by roughly 250px on desktop. The summary keeps a 44px
+   target; the section links are unchanged, so every #anchor still resolves. */
+
+.toc--band {
+  padding-block: var(--space-2xs);
+}
+
+.toc--band > summary.toc__title {
+  min-height: 2.75rem;
+  margin-block-end: 0;
+}
+
+.toc--band[open] {
+  padding-block: var(--space-xs) var(--space-m);
+}
+
+.toc--band[open] > summary.toc__title {
+  margin-block-end: var(--space-2xs);
+  border-block-end: var(--border-w) solid var(--line);
+}
+
+.toc--band .toc__list {
+  margin-block-start: var(--space-2xs);
+}
+
+/* ── compact mobile level switch ──────────────────────────────────────────
+   Three stacked full-width buttons cost about 130px above the article on a
+   phone. One row of three keeps every destination and the current state. */
+
+@media (max-width: 63.99rem) {
+  .docs__sidebar .level-switch {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0.125rem;
+  }
+
+  .docs__sidebar .level-switch__item {
+    display: flex;
+    flex: 1 1 0;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 2.25rem;
+    padding-block: 0.2rem;
+    padding-inline: 0.15rem;
+    line-height: 1.2;
+  }
+
+  .docs__layout {
+    padding-block-start: var(--space-s);
+  }
+}
+
+/* ── small button that reads as a link ─────────────────────────────────── */
+
+.reader-linkbtn {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+  cursor: pointer;
+}
+
+.reader-linkbtn:hover {
+  color: var(--accent-hover);
+}
+
+/* ── reader button (print, reset) ──────────────────────────────────────── */
+
+.reader-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.25rem;
+  padding: 0.35rem 0.75rem;
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--step--2);
+  font-weight: 650;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.reader-btn:hover {
+  border-color: var(--ink);
+  background: var(--surface-2);
+}
+
+/* ── guide trust footer ─────────────────────────────────────────────────── */
+
+.guide-trust {
+  display: grid;
+  gap: 0.4rem;
+  margin-block: var(--space-m) 0;
+  padding: var(--space-s);
+  border: var(--border-w) solid var(--line);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: 0;
+  background: var(--surface);
+  font-size: var(--step--2);
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.guide-trust__byline {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.guide-trust__byline a {
+  color: inherit;
+  text-decoration-color: var(--accent);
+}
+
+.guide-trust .guide-updated {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: inherit;
+  color: var(--ink-2);
+}
+
+.guide-trust__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.6rem;
+  margin: 0;
+}
+
+.guide-trust__actions a {
+  color: var(--accent);
+  text-underline-offset: 0.14em;
+}
+
+/* ── "mark as read and continue" ───────────────────────────────────────── */
+
+.reader-finish {
+  display: grid;
+  gap: var(--space-2xs);
+  margin-block: var(--space-l) 0;
+  padding: var(--space-m) var(--space-s);
+  border: var(--border-w) solid var(--line-strong);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: 0;
+  background: var(--surface);
+}
+
+.reader-finish.is-read {
+  border-inline-start-color: var(--ink-3);
+}
+
+.reader-finish__kicker {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.reader-finish__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2xs) var(--space-s);
+}
+
+.reader-finish__next {
+  font-size: var(--step--2);
+  color: var(--ink-2);
+}
+
+/* ── read ticks in the sidebar, hubs and guidebook ─────────────────────── */
+
+.reader-tick {
+  display: inline-block;
+  margin-inline-start: 0.35rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.docs__list .is-read:not(.is-current) a {
+  color: var(--ink-3);
+}
+
+.docs__list .is-read:not(.is-current) .docs__num {
+  color: var(--ink-3);
+}
+
+.plate.is-read .plate__link {
+  box-shadow: inset 0 3px 0 var(--accent);
+}
+
+.docs__nav-progress {
+  display: block;
+  margin-block-start: 0.15rem;
+  color: var(--accent);
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.docs__nav-progress .reader-linkbtn {
+  margin-inline-start: 0.35rem;
+  font-size: inherit;
+}
+
+/* ── checklist toolbar ─────────────────────────────────────────────────── */
+
+.checklist-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2xs) var(--space-s);
+  margin-block: var(--space-m) var(--space-s);
+  padding: var(--space-s);
+  border: var(--border-w) solid var(--line-strong);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: 0;
+  background: var(--surface);
+}
+
+.checklist-bar__count {
+  margin: 0;
+  font-weight: 650;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.checklist-bar__meter {
+  flex: 1 1 8rem;
+  min-width: 6rem;
+  height: 0.5rem;
+  border: var(--border-w) solid var(--line-strong);
+  background: var(--surface-2);
+}
+
+.checklist-bar__fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.2s ease;
+}
+
+.checklist-bar__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2xs);
+  margin-inline-start: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .checklist-bar__fill {
+    transition: none;
+  }
+}
+
+.prose .task-list-item.is-done {
+  color: var(--ink-3);
+}
+
+.prose .task-list-item input.task-list-item-checkbox:not(:disabled) {
+  cursor: pointer;
+}
+
+.tasklist-count {
+  margin-inline-start: 0.6rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+/* ── home "continue where you left off" card ───────────────────────────── */
+
+.reader-continue {
+  display: grid;
+  gap: 0.35rem;
+  padding-block: var(--space-m);
+  border-block-end: var(--border-w) solid var(--line);
+  background: var(--surface);
+}
+
+.reader-continue__kicker {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.reader-continue__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  line-height: 1.1;
+}
+
+.reader-continue__title a {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.14em;
+}
+
+.reader-continue__meta {
+  margin: 0;
+  font-size: var(--step--2);
+  color: var(--ink-2);
+}
+
+.reader-continue__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2xs) var(--space-s);
+  margin-block-start: var(--space-2xs);
+}
+
+.reader-continue__progress {
+  font-size: var(--step--2);
+  color: var(--ink-2);
+}
+
+/* ── pager: secondary hub link after a level handoff ──────────────────── */
+
+.guide-pager__hub {
+  margin: var(--space-s) 0 0;
+  font-size: var(--step--2);
+}
+
+.guide-pager__link--level .guide-pager__title {
+  font-size: var(--step-1);
+}
+
+/* ── print ─────────────────────────────────────────────────────────────── */
+
+.print-only {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 18mm 16mm;
+  }
+
+  .toc--band,
+  .reader-finish,
+  .checklist-bar,
+  .reader-continue,
+  .guide-pager,
+  .guide-pager__hub,
+  .related,
+  .guide-refs,
+  [data-enhance] {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-head {
+    margin-block-end: 8mm;
+    padding-block-end: 3mm;
+    border-block-end: 1px solid #000;
+    font-size: 10pt;
+  }
+
+  .print-head__title {
+    display: block;
+    font-weight: 700;
+  }
+
+  .print-head__meta {
+    display: block;
+    color: #333;
+  }
+
+  .prose .task-list-item {
+    break-inside: avoid;
+  }
+
+  .prose .task-list-item input.task-list-item-checkbox {
+    appearance: auto;
+    print-color-adjust: exact;
+  }
+
+  .guide-trust {
+    border-color: #000;
+    break-inside: avoid;
+  }
+}

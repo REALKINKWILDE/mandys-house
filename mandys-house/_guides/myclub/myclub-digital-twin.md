@@ -5,7 +5,7 @@ pathway: myclub
 order: 7
 subtitle: "What the AI twin does, how to prepare it, and where to keep control."
 description: "How the My.Club Digital Twin works, the 4 setup steps, welcome message examples, voice messages and how to keep control of your photos."
-reading_time: 12
+reading_time: 13
 layout: guide-myclub
 related:
   - myclub-earning-features
@@ -40,7 +40,7 @@ You can [import content the Twin can use]({{ '/guides/myclub/myclub-import-conte
 
 Open the Twin from your profile icon at the top of the page. Write the Mind answers first, because the other 3 steps draw on them.
 
-You must [prepare your club before you switch on the Twin]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}), with approved documents and an active price. You also need 8 photos for Look. My.Club recommends at least 10 photos in each of the 4 sale folders (about 40 items) to start selling.
+You must [prepare your club before you switch on the Twin]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}), with approved documents and an active price. My.Club's blog adds a photo check during a session, which the verification guide covers. You also need 8 photos for Look. My.Club recommends at least 10 photos in each of the 4 sale folders (about 40 items) to start selling.
 
 {:.steps}
 
@@ -161,7 +161,7 @@ A Twin cannot fill an empty club. Fans still need a reason to click your link, a
 
 Keep requests that need your judgement in your own hands: custom videos, private calls and questions about your limits.
 
-The Help Centre states no rate for Twin sales. The share article lists the Digital Twin as an income source but gives the 80% figure for memberships, tips and sales through Messages only. The [guide on My.Club payouts, fees and records]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) covers the payout schedule.
+The Help Centre states no rate for Twin sales. The share article lists the Digital Twin as an income source but gives the 80% figure for membership fees, tips and sales through Messages only. The monetization article lists 9 income sources in total, so 6 of them have no published rate. The [guide on My.Club payouts, fees and records]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) covers the payout schedule.
 
 Some weeks the Twin will earn nothing. A quiet week is not proof that you failed or that your folders are wrong. Change one folder or one price, then read your numbers again after 2 weeks. You are allowed to be new at this.
 
@@ -220,4 +220,6 @@ An automatic Twin is not a reason to work every hour. If the Twin costs you more
 - My.Club Help Centre — [How to enable or disable voice messages?](https://help.my.club/hc/en-us/articles/24827767744529-How-to-enable-disable-voice-messages) (checked 17 December 2026).
 - My.Club Help Centre — [What is Media Storage and how to use it?](https://help.my.club/hc/en-us/articles/16992135458321-What-is-Media-Storage-and-how-to-use-it) (checked 17 December 2026).
 - My.Club Help Centre — [How much of the money I earn do I get to keep?](https://help.my.club/hc/en-us/articles/4405385899409-How-much-of-the-money-I-earn-do-I-get-to-keep) (checked 17 December 2026).
+- My.Club Help Centre — [How can I monetize my content?](https://help.my.club/hc/en-us/articles/4405385057169-How-can-I-monetize-my-content) (checked 17 December 2026).
 - My.Club Help Centre — [My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) (checked 17 December 2026).
+- My.Club Blog — [How creator's verification works on My.Club](https://my.club/blog/how-creators-verification-works-on-my-club/) (checked 17 December 2026).

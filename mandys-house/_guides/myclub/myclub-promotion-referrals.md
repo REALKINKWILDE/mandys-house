@@ -5,7 +5,7 @@ pathway: myclub
 order: 8
 subtitle: "Share the club without spamming, guessing, or breaking platform rules."
 description: "How to share your My.Club club link, trial links, teaser posts and personal page, announce posts on X, use referrals and grow at a steady pace."
-reading_time: 13
+reading_time: 14
 layout: guide-myclub
 related:
   - myclub-earning-features
@@ -61,6 +61,8 @@ We recommend 2 or 3 teasers before you share the club. Each needs one clear phot
 
 My.Club's Help Centre describes a **Discover** page with three parts: Posts, Hashtags and Special Requests. The same article says featured posts come from publishing content, adding hashtags and enabling your Request Menu. My.Club gives no ranking formula and no promise of placement.
 
+My.Club's blog adds how the 2 tabs work. The New tab updates in real time, and the Top tab updates once a day. The blog also says more teaser posts during the day give a teaser more chances in both tabs. Treat that as My.Club's description of its own page, not a ranking formula.
+
 My.Club's article asks creators to add hashtags, but gives no list of successful tags. We recommend 3 to 5 tags per post, written as words a fan would type. Reuse the same tags each week.
 
 My.Club publishes no traffic figure for Discover. Build your plan on links you share yourself, and treat Discover as extra.
@@ -89,6 +91,8 @@ The page has 4 tabs. **Links & Widgets** holds your links and interactive widget
 
 You can publish the page once your domain is approved. My.Club says a custom domain may make links easier to share. Each platform still sets its own rules for adult links, so check them first.
 
+My.Club's blog calls the same feature a promo page and describes it for creators who have already received a first payout. The Help Centre article, updated in June 2026, describes the 4 tabs and the domain approval and does not mention a payout condition. Check your account before you plan around the feature, because a new creator may not see it yet. If the Personal Page is missing, keep the club link in your link-in-bio page for now.
+
 We recommend 3 to 5 links, one clear club button, and a domain in your creator name. The [guide on accounts, devices and traces]({{ '/guides/staying-safe/online/accounts-devices-trail/' | relative_url }}) covers keeping work and private life apart.
 
 ## Tag and mention other creators
@@ -111,7 +115,7 @@ The blog also asks creators to mention @mydotclub in a post and keep the account
 
 My.Club also runs competitions and announces them on its social accounts. The Help Centre says winners are announced on My.Club social media. Winners then email help@my.club from the address linked to the account. My.Club pays the money within 30 days to your My.Club balance.
 
-The Help Centre article describes no entry fee. If anyone asks you for money or a password to enter a competition, stop and report it to help@my.club.
+The Help Centre article does not mention an entry fee, which is not the same as a promise of free entry. If anyone asks you for money or a password to enter a competition, treat it as a scam and report it to help@my.club.
 
 ## Invite other creators through the Referral Program
 
@@ -172,7 +176,7 @@ A routine you can repeat beats a burst of posting followed by silence. We recomm
 - **Friday:** post once around a stream, pointing to the club.
 - **Weekend:** note where you posted and the member count.
 
-A rest day belongs in the routine. You do not need to post every day, and a quiet week is allowed.
+A rest day belongs in the routine, and a quiet week is allowed. No My.Club rule requires a daily post. My.Club's own blog recommends a faster pace. It suggests at least 1 teaser a day and 1 to 3 stories a day. It also suggests 2 or 3 paid and free posts a day for the Hashtags page. Treat the blog numbers as a visibility target, and this routine as the floor you can hold.
 
 Change one thing each week, not five. A platform that hides your link will show up in your numbers. One teaser a week is easier to sustain if you [build a content pipeline]({{ '/guides/advanced/brand-content-scale/' | relative_url }}) from each shoot.
 
@@ -192,7 +196,7 @@ No single post explains a quiet week. Look at the month, then adjust. Keep notes
 - [ ] Club link copied from Share and opened on a phone.
 - [ ] Trial link has a user cap, an expiry date and a trial of 7 days or less.
 - [ ] Two or more teaser posts published and pinned, and safe for work.
-- [ ] Personal Page has a domain, a few links and one clear club button.
+- [ ] Personal Page has a domain, a few links and one clear club button, or a link-in-bio page if the feature is missing from my account.
 - [ ] Tags and mentions agreed with the other creator first.
 - [ ] Social Links saved, with My.Club's rules checked first.
 - [ ] X announcement enabled only if you want every post announced.
@@ -216,4 +220,5 @@ No single post explains a quiet week. Look at the month, then adjust. Keep notes
 - My.Club Help Centre — [How can I promote my account by mentioning/tagging other creators?](https://help.my.club/hc/en-us/articles/11063559975825-How-can-I-promote-my-account-by-mentioning-tagging-other-creators) (checked 17 December 2026).
 - My.Club Help Centre — [How do I claim my prize if I win a competition?](https://help.my.club/hc/en-us/articles/24007499701265-How-do-I-claim-my-prize-if-I-win-a-competition) (checked 17 December 2026).
 - My.Club Blog — [Ways to be promoted on My.Club socials and get more traffic](https://my.club/blog/ways-to-be-promoted-on-my-club-socials-and-get-more-traffic/) (checked 17 December 2026).
+- My.Club Blog — [How to get and analyze traffic via My.Club dashboard](https://my.club/blog/how-to-drive-and-analyze-traffic-via-my-club-dashboard/) and [Making your first posts on My.Club](https://my.club/blog/making-your-first-posts-on-my-club/) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

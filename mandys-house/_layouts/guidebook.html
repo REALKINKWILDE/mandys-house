@@ -15,14 +15,71 @@ layout: default
 {%- assign palette = 'tone-1,tone-2,tone-3,tone-4,tone-5,tone-6' | split: ',' -%}
 {%- assign pcount = palette.size -%}
 {%- assign total = curriculum_total | plus: safety.size | plus: myclub.size -%}
+{%- assign starter_min = 0 -%}
+{%- for g in starter -%}
+  {%- assign starter_min = starter_min | plus: g.reading_time -%}
+{%- endfor -%}
+{%- assign intermediate_min = 0 -%}
+{%- for g in intermediate -%}
+  {%- assign intermediate_min = intermediate_min | plus: g.reading_time -%}
+{%- endfor -%}
+{%- assign advanced_min = 0 -%}
+{%- for g in advanced -%}
+  {%- assign advanced_min = advanced_min | plus: g.reading_time -%}
+{%- endfor -%}
+{%- assign safety_min = 0 -%}
+{%- for g in safety -%}
+  {%- assign safety_min = safety_min | plus: g.reading_time -%}
+{%- endfor -%}
+{%- assign myclub_min = 0 -%}
+{%- for g in myclub -%}
+  {%- assign myclub_min = myclub_min | plus: g.reading_time -%}
+{%- endfor -%}
+{%- assign total_min = starter_min
+  | plus: intermediate_min
+  | plus: advanced_min
+  | plus: safety_min
+  | plus: myclub_min
+-%}
+{%- capture starter_time -%}
+  {%- assign sh = starter_min | divided_by: 60 -%}
+  {%- assign sm = starter_min | modulo: 60 -%}
+  {%- if sh > 0 -%}{{ sh }} h{% if sm > 0 %} {{ sm }} min{% endif %}{%- else -%}{{ sm }} min{%- endif -%}
+{%- endcapture -%}
+{%- capture intermediate_time -%}
+  {%- assign ih = intermediate_min | divided_by: 60 -%}
+  {%- assign im = intermediate_min | modulo: 60 -%}
+  {%- if ih > 0 -%}{{ ih }} h{% if im > 0 %} {{ im }} min{% endif %}{%- else -%}{{ im }} min{%- endif -%}
+{%- endcapture -%}
+{%- capture advanced_time -%}
+  {%- assign ah = advanced_min | divided_by: 60 -%}
+  {%- assign am = advanced_min | modulo: 60 -%}
+  {%- if ah > 0 -%}{{ ah }} h{% if am > 0 %} {{ am }} min{% endif %}{%- else -%}{{ am }} min{%- endif -%}
+{%- endcapture -%}
+{%- capture safety_time -%}
+  {%- assign fh = safety_min | divided_by: 60 -%}
+  {%- assign fm = safety_min | modulo: 60 -%}
+  {%- if fh > 0 -%}{{ fh }} h{% if fm > 0 %} {{ fm }} min{% endif %}{%- else -%}{{ fm }} min{%- endif -%}
+{%- endcapture -%}
+{%- capture myclub_time -%}
+  {%- assign mh = myclub_min | divided_by: 60 -%}
+  {%- assign mm = myclub_min | modulo: 60 -%}
+  {%- if mh > 0 -%}{{ mh }} h{% if mm > 0 %} {{ mm }} min{% endif %}{%- else -%}{{ mm }} min{%- endif -%}
+{%- endcapture -%}
+{%- capture total_time -%}
+  {%- assign th = total_min | divided_by: 60 -%}
+  {%- assign tm = total_min | modulo: 60 -%}
+  {%- if th > 0 -%}{{ th }} h{% if tm > 0 %} {{ tm }} min{% endif %}{%- else -%}{{ tm }} min{%- endif -%}
+{%- endcapture -%}
 
+<link rel="stylesheet" href="{{ '/assets/css/hubs.css' | relative_url }}">
 <main id="main">
   <section class="cover" data-cat="starter">
     <div class="cover__copy">
       <p class="cover__meta">
         <span>Issue 01</span>
         <span>{{ site.time | date: '%B %Y' }}</span>
-        <span>The guidebook</span>
+        <span>The guidebook · {{ total_time }}</span>
       </p>
       <h1 class="cover__title">
         The whole guidebook,<br>
@@ -30,14 +87,27 @@ layout: default
       </h1>
       <p class="cover__lede">
         Every guide, every roundup, laid out like a magazine so you can see the entire curriculum at
-        once instead of clicking through it a page at a time.
+        once, with the time each track takes, instead of clicking through it a page at a time.
       </p>
       <ul class="cover__lines">
-        <li>Starter — before your first stream ({{ starter.size }} guides)</li>
-        <li>Intermediate — building the machine ({{ intermediate.size }} guides)</li>
-        <li>Advanced — scale, brand and the long game ({{ advanced.size }} guides)</li>
-        <li>Staying safe — online and in person ({{ safety.size }} guides)</li>
-        <li>My.Club — a subscription club beside Stripchat ({{ myclub.size }} guides)</li>
+        <li>
+          Starter — before your first stream ({{ starter.size }} guides, about {{ starter_time }})
+        </li>
+        <li>
+          Intermediate — building the machine ({{ intermediate.size }} guides, about
+          {{ intermediate_time }})
+        </li>
+        <li>
+          Advanced — scale, brand and the long game ({{ advanced.size }} guides, about
+          {{ advanced_time }})
+        </li>
+        <li>
+          Staying safe — online and in person ({{ safety.size }} guides, about {{ safety_time }})
+        </li>
+        <li>
+          My.Club — a subscription club beside Stripchat ({{ myclub.size }} guides, about
+          {{ myclub_time }})
+        </li>
       </ul>
       <div class="hero__actions">
         <a class="btn btn--accent" href="{{ '/guides/starter/' | relative_url }}">
@@ -74,6 +144,33 @@ layout: default
     </div>
   </section>
 
+  {%- comment -%} ── MAP NOTE ─────────────────────────────────────────── {%- endcomment -%}
+  <section class="map-note" aria-labelledby="map-note-title">
+    <div class="wrap map-note__inner">
+      <div class="map-note__lead">
+        <p class="map-note__kicker">Map, not a route</p>
+        <h2 class="map-note__title" id="map-note-title">
+          This page is the map. The curriculum page is the route.
+        </h2>
+      </div>
+      <div class="map-note__body">
+        <p>
+          Here you get every guide and roundup in reading order, with the time each track takes (
+          {{- total }}
+          guides, about {{ total_time }} altogether). Use it to see the shape of the curriculum,
+          check a level's total, or jump straight to a track.
+        </p>
+        <p>
+          Not sure where to begin? The
+          <a href="{{ '/guides/' | relative_url }}#find-your-starting-point"
+            >curriculum page asks three questions</a
+          >
+          and opens the one guide to read first.
+        </p>
+      </div>
+    </div>
+  </section>
+
   {%- comment -%} ── INDEX ─────────────────────────────────────────────── {%- endcomment -%}
   <section class="book-index" aria-labelledby="lb-index">
     <div class="wrap">
@@ -81,6 +178,8 @@ layout: default
         <h2 class="book-index__title" id="lb-index">Contents</h2>
         <p class="ix__meta">
           <span>{{ total }} guides</span>
+          <span aria-hidden="true">·</span>
+          <span>about {{ total_time }} of reading</span>
           <span aria-hidden="true">·</span>
           <span>Starter → advanced</span>
         </p>
@@ -93,21 +192,39 @@ layout: default
       <nav class="book-jump" aria-label="Jump to a level">
         {%- for lvl in site.data.levels %}
           {%- assign items = site.guides | where: 'level', lvl.key -%}
+          {%- assign lmin = 0 -%}
+          {%- for g in items -%}
+            {%- assign lmin = lmin | plus: g.reading_time -%}
+          {%- endfor -%}
+          {%- assign lh = lmin | divided_by: 60 -%}
+          {%- assign lm = lmin | modulo: 60 -%}
+          {%- capture ltime -%}
+            {%- if lh > 0 -%}{{ lh }} h{% if lm > 0 %} {{ lm }} min{% endif %}{%- else -%}{{ lm }} min{%- endif -%}
+          {%- endcapture -%}
           <a class="book-jump__item" href="#lb-{{ lvl.key }}">
             <span class="book-jump__name">{{ lvl.name }}</span>
-            <span class="book-jump__count">{{ items.size }} guides</span>
+            <span class="book-jump__count">
+              <span>{{ items.size }} guides</span>
+              <span>{{ ltime }}</span>
+            </span>
           </a>
         {%- endfor %}
         {%- if safety.size > 0 %}
           <a class="book-jump__item" href="#lb-safety">
             <span class="book-jump__name">Staying safe</span>
-            <span class="book-jump__count">{{ safety.size }} guides</span>
+            <span class="book-jump__count">
+              <span>{{ safety.size }} guides</span>
+              <span>{{ safety_time }}</span>
+            </span>
           </a>
         {%- endif %}
         {%- if myclub.size > 0 %}
           <a class="book-jump__item" href="#lb-myclub">
             <span class="book-jump__name">My.Club</span>
-            <span class="book-jump__count">{{ myclub.size }} guides</span>
+            <span class="book-jump__count">
+              <span>{{ myclub.size }} guides</span>
+              <span>{{ myclub_time }}</span>
+            </span>
           </a>
         {%- endif %}
         {%- if roundups.size > 0 %}
@@ -124,7 +241,9 @@ layout: default
   <section class="section" aria-labelledby="lb-starter">
     <div class="wrap">
       <div class="ed-head">
-        <p class="ed-head__rule">Level one · {{ starter.size }} guides</p>
+        <p class="ed-head__rule">
+          Level one · {{ starter.size }} guides · about {{ starter_time }}
+        </p>
         <h2 class="ed-head__title" id="lb-starter">Starter</h2>
         <p class="ed-head__lede">
           Everything before and during your first month: signing up, staying private, setting
@@ -147,7 +266,9 @@ layout: default
   <section class="section section--alt" aria-labelledby="lb-intermediate">
     <div class="wrap">
       <div class="ed-head">
-        <p class="ed-head__rule">Level two · {{ intermediate.size }} guides</p>
+        <p class="ed-head__rule">
+          Level two · {{ intermediate.size }} guides · about {{ intermediate_time }}
+        </p>
         <h2 class="ed-head__title" id="lb-intermediate">Intermediate</h2>
         <p class="ed-head__lede">
           The middle game: positioning, offer design, retention, production quality and the
@@ -170,7 +291,9 @@ layout: default
   <section class="section" aria-labelledby="lb-advanced">
     <div class="wrap">
       <div class="ed-head">
-        <p class="ed-head__rule">Level three · {{ advanced.size }} guides</p>
+        <p class="ed-head__rule">
+          Level three · {{ advanced.size }} guides · about {{ advanced_time }}
+        </p>
         <h2 class="ed-head__title" id="lb-advanced">Advanced</h2>
         <p class="ed-head__lede">
           Business models, lifecycle conversion, brand building, hiring, compliance and staying in
@@ -194,7 +317,9 @@ layout: default
     <div class="wrap">
       <div class="ed-head ed-head--row">
         <div>
-          <p class="ed-head__rule">Parallel track · {{ safety.size }} guides</p>
+          <p class="ed-head__rule">
+            Parallel track · {{ safety.size }} guides · about {{ safety_time }}
+          </p>
           <h2 class="ed-head__title" id="lb-safety">Staying safe</h2>
           <p class="ed-head__lede">
             Two pathways, three stages each. The curriculum teaches the platform; this keeps the
@@ -232,7 +357,9 @@ layout: default
       <div class="wrap">
         <div class="ed-head ed-head--row">
           <div>
-            <p class="ed-head__rule">Platform pathway · {{ myclub.size }} guides</p>
+            <p class="ed-head__rule">
+              Platform pathway · {{ myclub.size }} guides · about {{ myclub_time }}
+            </p>
             <h2 class="ed-head__title" id="lb-myclub">My.Club</h2>
             <p class="ed-head__lede">
               A separate platform that connects to your Stripchat account. Ten guides cover
@@ -305,7 +432,7 @@ layout: default
           <a class="rooms__link" href="{{ '/guides/' | relative_url }}">
             <span class="rooms__num" aria-hidden="true">01</span>
             <span class="rooms__name">The curriculum</span>
-            <span class="rooms__note">{{ curriculum_total }} guides in three levels</span>
+            <span class="rooms__note">The route: three questions to your first guide</span>
           </a>
         </li>
         <li>

@@ -17,8 +17,8 @@ See [COMPLETED.md](COMPLETED.md) for the dated log of shipped work.
 
 ## Status
 
-Shipped: trust and accessibility quick wins (placeholder testimonials removed, under-construction notice removed, support CTA fixed, mobile table scroller and nested landmark fixed, reference shelf added).
+Shipped: trust and accessibility quick wins; Search 2.0; reader progress and interactive checklists; start-here router, hub upgrades and guidebook reading totals; privacy-first token/revenue/Tip Menu tools; glossary, FAQ and resource upgrades; My.Club factual P0 fixes.
 
-In progress: Search 2.0, reader progress/checklists, start-here router and hub upgrades, calculators/tools, glossary/FAQ/resource upgrades, My.Club factual gaps.
+Next: content-gap guides and feature guides, editorial standards/corrections/changelog, original data survey, community/distribution, and the remaining technical P1s.
 
 Blocked on founder decisions: contributor names and "working models" evidence, real testimonials, tip links/support model, newsletter stance, AI policy, real review dates and photo licences.

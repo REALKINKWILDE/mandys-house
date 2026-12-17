@@ -438,66 +438,358 @@
     });
   }
 
-  /* ── 6. Instant search ─────────────────────────────────── */
+  /* ── 6. Instant search ───────────────────────────────────
+     Every result is a list item already in the page, so search works from a
+     static file with no third-party service. Each item carries its own
+     metadata (title, description, subtitle, headings and a truncated body
+     excerpt) in data attributes; this reads them once into an in-memory
+     index, matches every word of the query (AND), scores title > heading >
+     description > body, and renders a highlighted snippet plus a deep link to
+     the best-matching section. All highlighting is built with DOM text nodes,
+     never innerHTML. */
   var form = doc.querySelector("[data-search-form]");
   if (form) {
     var input = form.querySelector("[data-search-input]");
     var list = doc.querySelector("[data-search-list]");
     var status = doc.querySelector("[data-search-status]");
     var empty = doc.querySelector("[data-search-empty]");
+    var emptyTitle = doc.querySelector("[data-search-empty-title]");
     var filters = doc.querySelector("[data-search-filters]");
+    var levels = doc.querySelector("[data-search-levels]");
     var more = doc.querySelector("[data-search-more]");
+    var start = doc.querySelector("[data-search-start]");
     var items = list ? Array.prototype.slice.call(list.children) : [];
-    items.forEach(function (li) {
-      li._hay = (li.dataset.search || "").toLowerCase();
-    });
-    var lastRevealed = null;
-    var filter = "all";
-    var timer;
+    var HEND = "\u241e";
     var PAGE = 24;
     var limit = PAGE;
+    var displayed = 0;
+    var filter = "all";
+    var levelFilter = "all";
+    var revealFrom = -1;
+    var focusTarget = null;
+    var timer;
 
-    var say = function (total, displayed) {
-      if (!status) return;
-      if (!input.value.trim() && filter === "all" && displayed === total) {
-        status.textContent = "";
-      } else {
-        status.textContent = displayed + " of " + total + " results";
+    var tokenise = function (value) {
+      return value
+        .toLowerCase()
+        .split(/\s+/)
+        .filter(function (t) {
+          return t.length > 0;
+        });
+    };
+
+    /* Section ids come from kramdown's GFM parser, so the deep link can be
+       worked out from the heading text: lowercase, drop characters that are
+       not letters, marks, numbers, underscores, hyphens or spaces, turn
+       spaces into hyphens, and add -1, -2 for repeats (the parser's counter
+       starts at 0 for the first repeat). */
+    var slugify = function (text) {
+      var id = text.toLowerCase().replace(/[^\p{L}\p{M}\p{N}\p{Pc}\- \t]/gu, "");
+      id = id.replace(/[ \t]/g, "-");
+      return id || "section";
+    };
+
+    var buildHeadings = function (raw) {
+      var out = [];
+      var counts = {};
+      (raw || "").split(HEND).forEach(function (text) {
+        if (!text) return;
+        var base = slugify(text);
+        var seen = Object.prototype.hasOwnProperty.call(counts, base);
+        var n = seen ? counts[base] + 1 : 0;
+        counts[base] = n;
+        out.push({ id: n > 0 ? base + "-" + n : base, text: text });
+      });
+      return out;
+    };
+
+    var index = items.map(function (li, order) {
+      var link = li.querySelector(".search__hit");
+      var titleEl = li.querySelector(".search__title");
+      var descEl = li.querySelector(".search__desc");
+      var metaEl = li.querySelector(".search__meta");
+      var title = titleEl ? titleEl.textContent.trim() : "";
+      var desc = descEl ? descEl.textContent.trim() : "";
+      var meta = metaEl ? metaEl.textContent.trim() : "";
+      var sub = li.dataset.sub || "";
+      var terms = li.dataset.terms || "";
+      var body = li.dataset.body || "";
+      var headings = buildHeadings(li.dataset.headings);
+      var headingText = headings
+        .map(function (h) {
+          return h.text;
+        })
+        .join(" ");
+      var metaHay = (title + " " + sub + " " + desc + " " + meta + " " + terms).toLowerCase();
+      var hay = metaHay + " " + headingText.toLowerCase() + " " + body.toLowerCase();
+      return {
+        el: li,
+        order: order,
+        url: link ? link.getAttribute("href") : "",
+        type: li.dataset.type || "",
+        level: li.dataset.level || "",
+        title: title,
+        desc: desc,
+        body: body,
+        terms: terms,
+        headings: headings,
+        titleLc: title.toLowerCase(),
+        headingLc: headingText.toLowerCase(),
+        metaHay: metaHay,
+        bodyLc: body.toLowerCase(),
+        termsLc: terms.toLowerCase(),
+        hay: hay,
+        titleEl: titleEl,
+        descEl: descEl,
+        snippetEl: li.querySelector("[data-search-snippet]"),
+        sectionEl: li.querySelector("[data-search-section]"),
+      };
+    });
+
+    /* Matching is word-start based, not raw substring: "tip" should not match
+       "Stripchat", while "geoblock" still matches "geoblocking" and "menu"
+       matches "menus". The first character of a match must be at the start of
+       a word (a non-letter/digit, or the start of the text). */
+    var tokenForms = function (token) {
+      var forms = [token];
+      if (token.indexOf("-") !== -1) {
+        var flat = token.replace(/-/g, "");
+        if (flat !== token) forms.push(flat);
+      }
+      return forms;
+    };
+
+    var tokenRegex = function (token) {
+      return new RegExp("(^|[^\\p{L}\\p{N}])" + escapeRegExp(token), "iu");
+    };
+
+    var hasToken = function (haystack, token) {
+      var forms = tokenForms(token);
+      for (var i = 0; i < forms.length; i++) {
+        if (tokenRegex(forms[i]).test(haystack)) return true;
+      }
+      return false;
+    };
+
+    var tokenIndex = function (haystack, token) {
+      var best = -1;
+      tokenForms(token).forEach(function (form) {
+        var match = tokenRegex(form).exec(haystack);
+        if (match) {
+          var at = match.index + match[1].length;
+          if (best === -1 || at < best) best = at;
+        }
+      });
+      return best;
+    };
+
+    var scoreItem = function (item, tokens) {
+      var score = 0;
+      for (var i = 0; i < tokens.length; i++) {
+        var t = tokens[i];
+        if (!hasToken(item.hay, t)) return -1;
+        if (hasToken(item.titleLc, t)) score += 10;
+        if (hasToken(item.headingLc, t)) score += 6;
+        if (hasToken(item.metaHay, t)) score += 3;
+        if (hasToken(item.bodyLc, t)) score += 1;
+      }
+      var phrase = tokens.join(" ");
+      if (tokens.length > 1 && hasToken(item.titleLc, phrase)) score += 8;
+      if (tokens.length > 1 && tokenIndex(item.titleLc, phrase) === 0) score += 6;
+      return score;
+    };
+
+    var escapeRegExp = function (value) {
+      return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    };
+
+    var markTokens = function (text, tokens) {
+      var frag = doc.createDocumentFragment();
+      if (!tokens.length) {
+        frag.appendChild(doc.createTextNode(text));
+        return frag;
+      }
+      var forms = [];
+      tokens.forEach(function (token) {
+        tokenForms(token).forEach(function (form) {
+          if (forms.indexOf(form) === -1) forms.push(form);
+        });
+      });
+      forms.sort(function (a, b) {
+        return b.length - a.length;
+      });
+      var re = new RegExp("(^|[^\\p{L}\\p{N}])(" + forms.map(escapeRegExp).join("|") + ")", "giu");
+      var last = 0;
+      var match = re.exec(text);
+      while (match !== null) {
+        var lead = match[1];
+        var tokenStart = match.index + lead.length;
+        if (match.index > last) {
+          frag.appendChild(doc.createTextNode(text.slice(last, match.index)));
+        }
+        if (lead) frag.appendChild(doc.createTextNode(lead));
+        var mark = doc.createElement("mark");
+        mark.className = "search__mark";
+        mark.textContent = match[2];
+        frag.appendChild(mark);
+        last = tokenStart + match[2].length;
+        if (match.index === re.lastIndex) re.lastIndex++;
+        match = re.exec(text);
+      }
+      if (last < text.length) {
+        frag.appendChild(doc.createTextNode(text.slice(last)));
+      }
+      return frag;
+    };
+
+    var findHeading = function (item, tokens) {
+      for (var i = 0; i < item.headings.length; i++) {
+        var text = item.headings[i].text.toLowerCase();
+        for (var j = 0; j < tokens.length; j++) {
+          if (hasToken(text, tokens[j])) return item.headings[i];
+        }
+      }
+      return null;
+    };
+
+    var buildSnippet = function (item, tokens) {
+      var heading = findHeading(item, tokens);
+      var sources = [
+        { text: item.body, lc: item.bodyLc },
+        { text: item.terms, lc: item.termsLc },
+      ];
+      for (var s = 0; s < sources.length; s++) {
+        var body = sources[s].text;
+        if (!body) continue;
+        var bodyLc = sources[s].lc;
+        var best = -1;
+        tokens.forEach(function (token) {
+          var at = tokenIndex(bodyLc, token);
+          if (at !== -1 && (best === -1 || at < best)) best = at;
+        });
+        if (best === -1) continue;
+        var startAt = Math.max(0, best - 70);
+        var endAt = Math.min(body.length, best + 130);
+        if (startAt > 0) {
+          var spaceBefore = body.lastIndexOf(" ", startAt);
+          if (spaceBefore !== -1 && spaceBefore > best - 120) startAt = spaceBefore + 1;
+        }
+        if (endAt < body.length) {
+          var spaceAfter = body.indexOf(" ", endAt);
+          if (spaceAfter !== -1 && spaceAfter < endAt + 30) endAt = spaceAfter;
+        }
+        var text =
+          (startAt > 0 ? "…" : "") +
+          body.slice(startAt, endAt).trim() +
+          (endAt < body.length ? "…" : "");
+        return { text: text, heading: heading };
+      }
+      return { text: item.desc, heading: heading };
+    };
+
+    var paint = function (item, tokens) {
+      if (item.titleEl) {
+        item.titleEl.textContent = "";
+        item.titleEl.appendChild(markTokens(item.title, tokens));
+      }
+      if (item.descEl) {
+        item.descEl.hidden = false;
+        item.descEl.textContent = "";
+        item.descEl.appendChild(markTokens(item.desc, tokens));
+      }
+      if (item.snippetEl) item.snippetEl.hidden = true;
+      if (item.sectionEl) {
+        item.sectionEl.hidden = true;
+        item.sectionEl.removeAttribute("href");
+      }
+      if (!tokens.length) return;
+      var snippet = buildSnippet(item, tokens);
+      if (item.snippetEl && snippet.text && snippet.text !== item.desc) {
+        item.snippetEl.textContent = "";
+        item.snippetEl.appendChild(markTokens(snippet.text, tokens));
+        item.snippetEl.hidden = false;
+        if (item.descEl) item.descEl.hidden = true;
+      }
+      if (item.sectionEl && snippet.heading) {
+        item.sectionEl.textContent = "";
+        item.sectionEl.appendChild(markTokens("§ " + snippet.heading.text, tokens));
+        item.sectionEl.setAttribute("href", item.url + "#" + snippet.heading.id);
+        item.sectionEl.hidden = false;
       }
     };
 
     var run = function (reset) {
       if (reset) limit = PAGE;
       var raw = input.value.trim();
-      var term = raw.toLowerCase();
-      var total = 0;
-      var displayed = 0;
-      lastRevealed = null;
-      items.forEach(function (li) {
-        var typeOk = filter === "all" || li.dataset.type === filter;
-        var match = !term || (li._hay || "").indexOf(term) !== -1;
-        var visible = typeOk && match;
-        var wasHidden = li.hidden;
-        if (visible) {
-          total++;
-          if (total > limit) {
-            li.hidden = true;
-          } else {
-            li.hidden = false;
-            if (wasHidden && !lastRevealed) lastRevealed = li;
-            displayed++;
-          }
-        } else {
-          li.hidden = true;
+      var tokens = tokenise(raw);
+      var active = raw !== "" || filter !== "all" || levelFilter !== "all";
+      var matches = [];
+
+      index.forEach(function (item) {
+        var typeOk =
+          filter === "all" ||
+          (filter === "guide"
+            ? item.type === "guide" || item.type === "hub"
+            : item.type === filter);
+        var levelOk = levelFilter === "all" || item.level === levelFilter;
+        if (!typeOk || !levelOk) return;
+        var score = tokens.length ? scoreItem(item, tokens) : 0;
+        if (score >= 0) matches.push({ item: item, score: score });
+      });
+
+      if (tokens.length) {
+        matches.sort(function (a, b) {
+          return b.score - a.score || a.item.order - b.item.order;
+        });
+      }
+
+      var total = matches.length;
+      index.forEach(function (item) {
+        item.el.hidden = true;
+      });
+      displayed = Math.min(limit, total);
+      focusTarget = null;
+      // Re-append in score order: the DOM order is the result order, and
+      // appendChild moves rather than copies, so this is one operation per row.
+      matches.forEach(function (entry, i) {
+        if (list) list.appendChild(entry.item.el);
+        if (i < displayed) {
+          entry.item.el.hidden = false;
+          paint(entry.item, tokens);
         }
       });
-      say(total, displayed);
-      if (empty) empty.hidden = total !== 0;
+      if (revealFrom >= 0 && revealFrom < displayed) {
+        focusTarget = matches[revealFrom].item;
+      }
+
+      if (start) start.hidden = active;
+      if (list) list.hidden = !active;
       if (more) {
         var remaining = total - displayed;
-        more.hidden = remaining <= 0;
+        more.hidden = !active || remaining <= 0;
         more.textContent = "Show " + Math.min(PAGE, remaining) + " more results";
       }
+      if (empty) empty.hidden = !active || total !== 0;
+
+      if (status) {
+        if (!active) {
+          status.textContent = "";
+        } else if (total === 0) {
+          status.textContent = "No results" + (raw ? " for “" + raw + "”" : "");
+        } else {
+          var summary = displayed < total ? displayed + " of " + total : String(total);
+          summary += total === 1 ? " result" : " results";
+          if (raw) summary += " for “" + raw + "”";
+          status.textContent = summary;
+        }
+      }
+
+      if (empty && emptyTitle && !empty.hidden) {
+        emptyTitle.textContent = raw
+          ? "Nothing on the site uses “" + raw + "” yet."
+          : "No pages match these filters yet.";
+      }
+
       try {
         var url = new URL(window.location.href);
         if (raw) url.searchParams.set("q", raw);
@@ -508,27 +800,39 @@
 
     if (more) {
       more.addEventListener("click", function () {
+        var before = displayed;
+        revealFrom = before;
         limit += PAGE;
         run(false);
-        if (more.hidden && lastRevealed) {
-          var link = lastRevealed.querySelector("a");
-          if (link) link.focus({ preventScroll: false });
+        if (more.hidden && focusTarget) {
+          var next = focusTarget.el.querySelector(".search__hit");
+          if (next) next.focus({ preventScroll: false });
         }
+        revealFrom = -1;
       });
     }
 
-    if (filters) {
-      filters.addEventListener("click", function (event) {
-        var btn = event.target.closest("[data-filter]");
+    var bindGroup = function (group, attr, apply) {
+      if (!group) return;
+      group.addEventListener("click", function (event) {
+        var btn = event.target.closest("[" + attr + "]");
         if (!btn) return;
-        filter = btn.dataset.filter;
-        filters.querySelectorAll("[data-filter]").forEach(function (b) {
-          b.classList.toggle("is-active", b === btn);
-          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+        apply(btn.getAttribute(attr));
+        group.querySelectorAll("[" + attr + "]").forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
         });
         run(true);
       });
-    }
+    };
+
+    bindGroup(filters, "data-filter", function (value) {
+      filter = value;
+    });
+    bindGroup(levels, "data-level-filter", function (value) {
+      levelFilter = value;
+    });
 
     input.addEventListener("input", function () {
       clearTimeout(timer);
@@ -537,10 +841,29 @@
       }, 120);
     });
 
+    input.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && input.value !== "") {
+        input.value = "";
+        clearTimeout(timer);
+        run(true);
+      }
+    });
+
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       clearTimeout(timer);
       run(true);
+    });
+
+    doc.querySelectorAll("[data-search-term]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        input.value = btn.dataset.searchTerm || "";
+        clearTimeout(timer);
+        limit = PAGE;
+        revealFrom = -1;
+        run(true);
+        input.focus();
+      });
     });
 
     // Deep link: /search/?q=tip+menu
@@ -548,7 +871,7 @@
     if (q) {
       input.value = q;
     }
-    if (q || items.length) run(false);
+    run(false);
   }
 
   /* ── 8. Copy-to-clipboard buttons ──────────────────────── */
