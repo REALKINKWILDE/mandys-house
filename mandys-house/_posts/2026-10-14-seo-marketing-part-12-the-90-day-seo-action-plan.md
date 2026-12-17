@@ -5,6 +5,7 @@ updated: 2026-10-14
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 43
+series: "SEO & Marketing — Part 12"
 description: "Twelve parts is a lot of advice. This is the version you can actually run: three blocks of thirty days, each with one job."
 reading_time: 4
 layout: post

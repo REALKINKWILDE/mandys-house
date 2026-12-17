@@ -5,6 +5,7 @@ updated: 2026-11-03
 category: "Monetisation"
 category_slug: monetisation
 day: 63
+series: "Pricing Psychology — Part 3"
 description: "A Goal is a promise with a price on it. Design a reward you can keep, size the number, and check the rules that apply when a goal fills."
 reading_time: 5
 layout: post

@@ -41,6 +41,8 @@ Assume a viewer can screenshot anything you show. Complete anonymity is not real
 - **A handle from an old forum or marketplace** links back to you faster than a face does.
 - **An old username** stays visible in search after a change by default. Use the fresh-start option if a previous name identifies you.
 
+Keeping your face off camera is one more way to separate the two identities. The [guide to streaming without showing your face]({{ '/guides/staying-safe/online/streaming-without-your-face/' | relative_url }}) covers framing, masks, avatars and the details that still identify you.
+
 The [accounts and devices guide]({{ '/guides/staying-safe/online/accounts-devices-trail/' | relative_url }}) shows how to check the trail your devices leave. The [opsec guide]({{ '/guides/staying-safe/online/opsec-as-a-system/' | relative_url }}) explains why separate profiles and separate compartments reduce the risk.
 
 ## Limits of privacy controls

@@ -7,6 +7,8 @@ related:
   - what-is-myclub-for-stripchat-models
   - myclub-video-calls
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 # 7. Digital Twin and AI Tools on My.Club
 

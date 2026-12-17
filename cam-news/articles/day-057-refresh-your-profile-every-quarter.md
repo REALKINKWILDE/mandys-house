@@ -56,37 +56,13 @@ New interests, new tags, a new recurring segment, a new Fan Club tier. Stripchat
 add interests under My Profile, then My Information. Users can also search models by
 interest, so an empty list leaves a search unused.
 
-## The refresh checklist
+## The field-by-field page
 
-### Photos
-
-- [ ] The avatar still looks like you and follows the image guidelines.
-- [ ] The cover image is current and compliant.
-- [ ] A background photo or video is present. Stripchat says a background has a positive
-  effect on StripScore.
-- [ ] The public album has 6 or more recent images.
-
-### Words
-
-- [ ] The first panel answers who, what happens, when and why to stay.
-- [ ] The main search phrase is still accurate.
-- [ ] Interests are updated to match the current show.
-- [ ] The schedule is rewritten for the next quarter.
-
-### Offers
-
-- [ ] Every Tip Menu item is something I will still perform.
-- [ ] Every menu item is one I would be glad to perform on a bad day.
-- [ ] Fan Club tiers and perks match what I deliver.
-- [ ] Goal and Topic templates reflect the current show.
-- [ ] Nothing is priced in a way I resent.
-
-### Housekeeping
-
-- [ ] Every link opens.
-- [ ] The Feed has a post from the last 2 weeks.
-- [ ] Old paid albums are checked for accuracy.
-- [ ] The password and two-factor authentication are current.
+The tick-box version lives in [The profile refresh
+checklist](/news/the-profile-refresh-checklist/). It covers identity, words, schedule,
+content, offers, mechanics and links, and it is built to be copied into a note and reused
+every quarter. This page is the reasoning behind it: the 4 questions above, 1 structural
+change, and 1 line in a log.
 
 ## Change 1 structural thing
 
@@ -94,7 +70,7 @@ Change 1 thing per quarter: a new segment, a new tier or a new photo set. Leave 
 stable so you can tell what moved.
 
 If you change everything at once and the numbers improve, you have learned nothing you can
-repeat.
+repeat. The checklist page has the log table for the result.
 
 ## Write the change down
 
@@ -109,10 +85,10 @@ worth nothing.
 ## Checklist
 
 - [ ] The quarterly date is in my calendar.
-- [ ] The 4 questions are answered.
-- [ ] 1 structural change is chosen.
-- [ ] The change is logged with a prediction.
-- [ ] Everything else is left stable.
+- [ ] All 4 questions have an answer.
+- [ ] 1 structural change is chosen for this quarter.
+- [ ] The prediction and the result are both written in the log.
+- [ ] The [profile refresh checklist](/news/the-profile-refresh-checklist/) is worked through field by field.
 
 ## Sources
 

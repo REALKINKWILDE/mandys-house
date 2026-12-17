@@ -11,6 +11,8 @@ related:
   - getting-discovered
   - doxxing-harassment-and-leaks
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 Chat is where a viewer decides to stay, and where boundaries get tested. The same habits work in a quiet room and a busy one: talk to the room, use names, and apply one set of rules.
 

@@ -15,6 +15,8 @@ You choose which My.Club earning features to use. You can run a club on a member
 
 My.Club's Help Centre names 9 income sources. The list covers club membership, paid posts, content sold through messages and paid fan photos. It also covers tips, the Request Menu, Dream goals, video calls and the Digital Twin. Nothing here is an income forecast. A feature earns only when fans want what it sells. If My.Club is new to you, start with [what My.Club is and how it fits your income]({{ '/guides/myclub/what-is-myclub-for-stripchat-models/' | relative_url }}).
 
+This guide explains each feature and the rule behind it. Four guides carry the day-to-day detail: [your first 30 days]({{ '/guides/myclub/your-first-30-days-on-myclub/' | relative_url }}), [fan retention and messaging]({{ '/guides/myclub/myclub-fan-retention-messaging/' | relative_url }}), [pricing, bundles and tests]({{ '/guides/myclub/myclub-pricing-bundles-tests/' | relative_url }}) and [video calls]({{ '/guides/myclub/myclub-video-calls/' | relative_url }}).
+
 ## What My.Club says you keep
 
 Creators keep 80% of membership fees, tips, and income from selling content through Messages. My.Club's article on your share names those 3 sources. The 80% share applies only where My.Club names it. For any other feature, check the current terms and ask My.Club support before you plan around it.
@@ -40,19 +42,11 @@ The 80% is a share of what a fan pays. The share is not a forecast of what a fan
 
 ## Membership fees
 
-Your membership price sits in Account Settings → Pricing. My.Club locks the pricing tab until your documents are approved. Set the monthly price first and click Save & Activate. The page then offers 3, 6 and 12-month plans. Each plan you add needs its own Save & Activate click.
+Membership is the part of the club that repeats. My.Club's Help Centre says membership plans renew every 1, 3, 6 or 12 months. The 80% share applies to the fee, so the price a member pays is not what lands in your balance.
 
-Membership is the part of the club that repeats. My.Club's Help Centre says membership plans renew every 1, 3, 6 or 12 months.
+We recommend you price from what you will post in a month. A 12-month plan sets a higher expectation than a monthly plan. The [pricing, bundles and tests guide]({{ '/guides/myclub/myclub-pricing-bundles-tests/' | relative_url }}) covers setting the monthly price, adding the 3, 6 and 12-month plans, and testing 1 change at a time. My.Club locks the Pricing tab until your documents are approved.
 
-We recommend you price from what you will post in a month. A 12-month plan sets a higher expectation than a monthly plan.
-
-Members and followers grow slowly on any subscription platform. Someone else's fast first month does not mean you are behind. Your club needs content, a clear reason to join and traffic from outside My.Club.
-
-## Prices and bundles
-
-Write down what a member receives in a month before you pick a number. We recommend a number based on the posts you can keep up in a quiet week, not a busy one.
-
-A mass message can carry up to 15 photos or videos, and every recipient pays the same price for it. So 1 message becomes a natural bundle. Example: 8 photos and 1 short video from one shoot, sent as 1 paid mass message. Keep your best item for a secret post, which stays locked until it is bought.
+Members grow slowly on any subscription platform. Someone else's fast first month does not mean you are behind. Your club needs content, a clear reason to join and traffic from outside My.Club.
 
 ## Posts: members only, secret or teaser
 
@@ -60,9 +54,9 @@ My.Club offers 3 post types, and each one has a different audience. A membership
 
 My.Club's article on followers explains the gap. Followers see teaser posts and cannot message you. Members see the posts you publish for them.
 
-A regular post takes up to 10 photos or videos. An album post takes unlimited photos and no videos.
+A regular post takes up to 10 photos or videos. An album post takes unlimited photos and no videos. A mass message can carry up to 15 photos or videos, so 1 message works as a natural bundle: 8 photos and 1 short video from one shoot, sold at 1 price for every recipient.
 
-We recommend a secret post for 1 clear item, such as a full video. Write what the buyer receives in the caption before you set the price. On a paid post, you can switch on Keep Caption Always Visible, so the words stay public while the file stays locked. You can [import your existing posts]({{ '/guides/myclub/myclub-import-content/' | relative_url }}) to fill the club.
+We recommend a secret post for 1 clear item, such as a full video. Write what the buyer receives in the caption before you set the price. On a paid post, you can switch on Keep Caption Always Visible, so the words stay public while the file stays locked. You can [import your existing posts]({{ '/guides/myclub/myclub-import-content/' | relative_url }}) to fill the club. The [pricing guide]({{ '/guides/myclub/myclub-pricing-bundles-tests/' | relative_url }}) covers what to charge for a secret post or a bundle.
 
 ## Tips
 
@@ -84,19 +78,13 @@ Request Menu sells made-to-order items, such as a custom photo set or a short vi
 
 My.Club refunds a purchased request automatically if you cannot deliver it within the period you set. We recommend you set a period longer than you expect to need. List only a request you can finish on a bad week as well as a good one. A refund costs you the sale and the fan's trust.
 
-Request Menu is not a Stripchat Tip Menu. A Stripchat Tip Menu lists activities for a live show, and Stripchat requires a paid item to be performed. A My.Club Request Menu sells a made-to-order item, and a purchased request is refunded automatically if you miss its delivery period. The [offer ladder guide for a Stripchat room]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) covers the Stripchat rule. In both places, list only work you are genuinely happy to deliver, including on a low-energy day. Do not list a request you dread or resent, because a late delivery costs the sale and the fan's trust.
+Request Menu is not a Stripchat Tip Menu. A Stripchat Tip Menu lists activities for a live show, and Stripchat requires a paid item to be performed. A My.Club Request Menu sells a made-to-order item, and a purchased request is refunded automatically if you miss its delivery period. The [offer ladder guide for a Stripchat room]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) covers the Stripchat rule. In both places, list only work you are genuinely happy to deliver, including on a low-energy day.
 
 ## Personal messages and mass messages
 
-A personal message sells to 1 fan. A mass message sends 1 offer to a group. My.Club lets you choose paid members, followers, paying non-members or a custom list. The message can be free or priced. The price is the same for every recipient. You can attach up to 15 photos or videos.
+A personal message sells to 1 fan. A mass message sends 1 offer to a group. My.Club lets you choose paid members, followers, paying non-members or a custom list. The message can be free or priced. The price is the same for every recipient, and you can attach up to 15 photos or videos.
 
-Followers cannot message you, so a mass message is the main way to reach them.
-
-Example: a free message to followers with 2 photos from a new shoot and 1 sentence about the full video.
-
-Open the Mass Messages tab after a send. My.Club records how many recipients read the message and how many bought it. Those 2 numbers tell you whether the list or the price needs work.
-
-We recommend you use a list for 1 group instead of sending every offer to everyone. The Lists page holds smart lists such as All fans, Followers and Ex-members. My.Club fixes those smart lists, so you cannot edit or delete them. Click + New List to build your own. A paid mass message that arrives every day gives people a reason to mute you.
+Followers cannot message you, so a mass message is the main way to reach them. Open the Mass Messages tab after a send: My.Club records how many recipients read the message and how many bought it. Those 2 numbers tell you whether the list or the price needs work. The [fan retention and messaging guide]({{ '/guides/myclub/myclub-fan-retention-messaging/' | relative_url }}) covers the 5 audiences, the lists worth building, a weekly cadence and 6 scripts. A paid mass message that arrives every day gives people a reason to mute you.
 
 ## Paid fan photos
 
@@ -114,35 +102,19 @@ State what the goal pays for, and keep to the kind of goal the rules describe. A
 
 ## Video calls
 
-Video calls are off by default. Fans buy a pack of minutes before they can call, so they pay before you answer.
+Video calls are off by default. Fans buy a pack of minutes before they can call, so they pay before you answer. You set a per-minute price, the minute packs, a notification method and a call schedule in Account Settings → Video Calls, then share a call link.
 
-{:.steps}
+The [video calls guide]({{ '/guides/myclub/myclub-video-calls/' | relative_url }}) covers the 5 setup steps, My.Club's blog-only pack figures, a pricing worksheet, 5 scripts and privacy on a call. A call needs quiet, a working camera and your full attention. Set a per-minute price that covers your time. You do not have to take a call you do not want.
 
-1. **Set the price for 1 minute** in Account Settings → Video Calls, then click Next.
-2. **Add minute packs and discounts** on the next screen, then click Next.
-3. **Choose how My.Club notifies you** of a call, then click Save & Activate.
-4. **Add your call schedule** so users know when you are available.
-5. **Share your call link** from the Share menu, with Make Video Calls with You.
+## Stories and the Content Planner
 
-My.Club calls the shared link a personal video-call landing page that is safe to share anywhere. Fans can spend their minutes over several calls, so a pack is not 1 long call by default. If you set a schedule, fans can call only at the times you chose.
-
-A call needs quiet, a working camera and your full attention. Set a per-minute price that covers your time. Check each pack you add, because a large pack commits you to a long call. We recommend you keep your call schedule honest. A slot you do not answer is worse than a short schedule. You do not have to take a call you do not want.
-
-My.Club's blog on video calls from October 2023 adds details that the Help Centre article does not list. The blog says fans can send tips during a call. It names call packs of 5, 10, 15, 20 or 30 minutes and a per-minute price of up to USD 6.50. It also lists discounts of 5% to 50% on a pack. Treat those figures as blog-only and check the options in your account before you price a call.
-
-## Stories
-
-A story is a slideshow or a short video of up to 30 seconds. My.Club offers 2 kinds. A story for club members is visible to members only. A teaser story is visible to anyone on the internet. You can add a story from the Feed page, from the Create button, or from the plus icon on your profile photo.
-
-Teaser stories follow the public content rules. Profile and cover photos, teaser posts and stories must not contain nudity.
+A story is a slideshow or a short video of up to 30 seconds. My.Club offers 2 kinds. A story for club members is visible to members only. A teaser story is visible to anyone on the internet. You can add a story from the Feed page, from the Create button, or from the plus icon on your profile photo. Teaser stories follow the public content rules: profile and cover photos, teaser posts and stories must not contain nudity.
 
 You can pin a story to your profile. Open the published story, click More, then click Add to Pinned Stories. Past stories stay in Stories Archive, which you can open from the profile menu.
 
-## Content Planner
-
 Content Planner holds scheduled posts, stories and mass messages on 1 calendar. Open it from the calendar icon on desktop, or from Content Planner in the profile menu. Use + Create & Schedule to add an item, and the three-dot menu to edit or delete it.
 
-Scheduling lets a paid offer appear on a day you are resting. Scheduling does not answer chat, and it does not sell anything by itself. We recommend you prepare 1 week at a time, then check that week against your real energy. A sustainable pace is 2 or 3 posts a week with 1 message. No My.Club rule requires a daily post. My.Club's own blog recommends more for visibility. It suggests at least 1 teaser a day and 1 to 3 stories a day. It also suggests 2 or 3 paid and free posts a day for the Hashtags page. Use the blog numbers as a target, and our pace as the floor you can hold.
+Scheduling lets a paid offer appear on a day you are resting. Scheduling does not answer chat, and it does not sell anything by itself. We recommend you prepare 1 week at a time, then check that week against your real energy. A sustainable pace is 2 or 3 posts a week with 1 message. No My.Club rule requires a daily post. My.Club's own blog suggests at least 1 teaser a day, 1 to 3 stories a day, and 2 or 3 paid and free posts a day for the Hashtags page. Use the blog numbers as a target, and our pace as the floor you can hold.
 
 If the calendar starts to feel like a second shift, read [longevity, burnout and career sustainability]({{ '/guides/advanced/longevity-sustainability/' | relative_url }}) before you add another slot.
 
@@ -167,9 +139,9 @@ Each rung points to the next one. A slow start is normal. For a live room, see [
 - **Only list what you are happy to deliver.** A purchased request, a minute pack and a secret post all create an obligation. My.Club refunds a late request automatically, and a Stripchat Tip Menu item must be performed once paid. List only work you could deliver on a bad day, on either platform.
 - **Switch a feature off when you need to.** The Request Menu has a toggle for the menu and for each item. A paused feature is easier to restart than a feature you resent.
 - **Write your limits down.** A line in your profile such as "no calls after 22:00" saves a refusal in chat. You can change the line whenever you need to.
-- **You can decline a request.** My.Club's blog says you have 24 hours to accept or decline one. A decline with a reason does not lower your completion rate. A request you accept still has its delivery period, and a late delivery is refunded automatically. My.Club's restrict option also stops messages, comments and Request Menu access from 1 user.
+- **You can decline a request.** My.Club's blog says you have 24 hours to accept or decline one. A decline with a reason does not lower your completion rate. My.Club's restrict option also stops messages, comments and Request Menu access from 1 user.
 
-Verify your identity first: My.Club locks the Pricing tab and hides your posts until approval, and payouts need approved documents. My.Club's blog also describes a photo check during a session. The [verification and club setup guide]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}) covers both checks.
+Verify your identity first. My.Club locks the Pricing tab and hides your posts until approval, and payouts need approved documents. The [verification and club setup guide]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}) covers the document check and the in-session photo check.
 
 ## Common mistakes
 
@@ -187,7 +159,7 @@ Verify your identity first: My.Club locks the Pricing tab and hides your posts u
 - [ ] Only requests I am happy to deliver inside the delivery period are listed.
 - [ ] Mass message audience, price and attachment count checked before sending.
 - [ ] Mass Messages tab checked after each send.
-- [ ] Video call price, packs and schedule set, with the blog-only pack figures checked in my account.
+- [ ] Video call price, packs and schedule set before calls go live.
 - [ ] Paid fan photo price set, and a rule about what I accept written down.
 - [ ] Dream goal checked against the My.Club rules before it goes live.
 - [ ] 1 week of posts scheduled in Content Planner.

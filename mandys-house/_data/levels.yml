@@ -16,12 +16,35 @@
   kicker: Build the machine
   hint: You've streamed for a while. Now make it repeatable.
   blurb: >-
-    Positioning, offer design, pricing, production, moderation and the
-    analytics loop that turns a hobby into a predictable income.
-  count_note: 18 guides · pick by problem
+    The ten core systems that turn a hobby into a predictable income —
+    positioning, offers, pricing, production, moderation, content, analytics,
+    Fan Club, collaborations and money — plus eight special situations: toys,
+    seasonal categories, non-nude work, male models, couples, disability and
+    Goals.
+  count_note: 18 guides · 10 core systems, 8 special situations
   icon: growth
   image: /assets/images/lifestyle/model-studio.jpg
   image_alt: "Illustration: a model in a lilac suit seated between potted plants, showing a composed, branded room setup."
+  # Presentational grouping only: the levels stay one sequence 01-18, split
+  # into two named halves in the header menu, the hub and the guidebook.
+  # `start` and `stop` are the guide orders (inclusive).
+  groups:
+    - key: core
+      label: Core systems
+      range: "01–10"
+      blurb: >-
+        Positioning, offers, pricing, production, moderation, content, analytics,
+        Fan Club, collaborations and money — the systems every room needs.
+      start: 1
+      stop: 10
+    - key: situation
+      label: Special situations
+      range: "11–18"
+      blurb: >-
+        Toys and extensions, seasonal categories, non-nude work, male models,
+        couples, disability and chronic illness, and the two Goal guides.
+      start: 11
+      stop: 18
 
 - key: advanced
   name: Advanced

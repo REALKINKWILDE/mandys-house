@@ -2,7 +2,7 @@
 #
 # Safety runs alongside the three-level curriculum rather than inside it: the
 # levels teach the platform, this teaches how to stay in one piece while using
-# it. Two pathways, three stages each, same order in both.
+# it. Two pathways, same stage vocabulary; Online has four guides, In person three.
 paths:
   - key: online
     name: Online

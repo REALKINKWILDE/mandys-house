@@ -13,6 +13,8 @@ related:
   - myclub-promotion-referrals
   - what-is-myclub-for-stripchat-models
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 Until a reviewer approves your identity documents, the Pricing tab stays locked, and your posts stay visible only to you. Submit the documents first, then set the price and the club details.
 

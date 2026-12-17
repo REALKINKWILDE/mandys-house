@@ -11,6 +11,8 @@ related:
   - persona-brand-positioning
   - 30-day-launch-plan
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 Stripchat's StripScore article lists profile factors, including **profile completeness**, a **described Tip Menu**, a **Goal and Topic**, and a **background photo or video**. It also lists **public photo albums and videos**. You can set every factor with the built-in fields, and you do not need custom themes or CSS. This guide covers the fields, the image rules, and the parts of the profile that a viewer sees first.
 

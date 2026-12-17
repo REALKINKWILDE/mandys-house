@@ -14,6 +14,8 @@ related:
   - collaborating-in-person
   - touring-events-and-scale
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 Sooner or later, someone asks. A regular who is in your city. A viewer who wants to take you to dinner. Another creator passing through. Sometimes the plan is a collaboration, sometimes a date, and sometimes a business meeting that has not decided what it is.
 

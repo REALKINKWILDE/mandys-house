@@ -13,6 +13,8 @@ related:
   - legal-privacy-safety
   - accounts-devices-trail
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 My.Club's rules page opens with a short general list: 4 rules about identity and 3 about what you upload. A further clause covers accounts with a 3D or cartoon character. The same page also carries a longer prohibited list, with zero tolerance promised for every item on it. This guide gives general information, not legal advice.
 

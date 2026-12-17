@@ -14,6 +14,8 @@ related:
   - chat-moderation
   - opsec-as-a-system
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 Almost everyone who does this work for long enough has a bad week. Someone finds a personal account. A recording appears somewhere. A viewer decides the word no does not apply to him. The panic is worse than the process, and the process is mostly boring administration.
 

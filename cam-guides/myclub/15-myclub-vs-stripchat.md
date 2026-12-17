@@ -7,6 +7,8 @@ related:
   - how-stripchat-works
   - fanclub-recurring-revenue
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 # 15. My.Club vs Stripchat: What Is Different
 

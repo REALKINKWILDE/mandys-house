@@ -11,6 +11,8 @@ related:
   - lifecycle-conversion
   - converting-viewers
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 A viewer who comes back every week can spend more over a year than a viewer who watches once. That viewer already knows your name, so you pay nothing to find them again. The habits below bring people back, and most of them cost only attention.
 

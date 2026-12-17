@@ -112,6 +112,8 @@ Stripchat runs a VTuber category for streams that use an animated 2D or 3D avata
 - **Facial verification can be requested** at any time.
 - **Streaming without the character** in this category is prohibited.
 
+The [guide to streaming without showing your face]({{ '/guides/staying-safe/online/streaming-without-your-face/' | relative_url }}) covers framing, masks, the VTuber sample video and what an avatar does not hide.
+
 The VTuber category and Flirting Mode are separate. The articles checked here do not describe how the two work together, so read both current pages before you rely on them in one stream. The [seasonal and special categories guide]({{ '/guides/intermediate/seasonal-and-special-categories/' | relative_url }}) covers the Stream Specifics application in detail.
 
 ## Boundaries in a non-nude room

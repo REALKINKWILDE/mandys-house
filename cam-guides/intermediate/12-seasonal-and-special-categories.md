@@ -7,6 +7,8 @@ related:
   - getting-discovered
   - offer-architecture
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 # I12. Seasonal and Special Categories on Stripchat
 

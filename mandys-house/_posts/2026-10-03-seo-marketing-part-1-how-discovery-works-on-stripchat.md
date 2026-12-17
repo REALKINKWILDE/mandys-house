@@ -5,6 +5,7 @@ updated: 2026-10-03
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 32
+series: "SEO & Marketing — Part 1"
 description: "Know where viewers come from before you change anything. Two machines run at once: discovery inside Stripchat and attention from outside."
 reading_time: 4
 layout: post

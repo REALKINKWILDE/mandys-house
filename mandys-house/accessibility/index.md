@@ -30,10 +30,10 @@ full AAA claim is set out under [Non-accessible content](#non-accessible-content
 
 What is in place, and how it was verified:
 
-- **No JavaScript required for reading.** Navigation, the mobile menu, the FAQ accordions
-  and every page of content work with scripting disabled. Search filtering needs JavaScript;
-  the search page lists every page as a fallback. JavaScript adds the theme toggle, the
-  header's hide-on-scroll and the service worker's background caching.
+- **No JavaScript required for reading.** Navigation links, the mobile menu, the FAQ
+  accordions and every page of content stay reachable with scripting disabled. Search
+  filtering needs JavaScript; the search page lists every page as a fallback. JavaScript adds
+  the theme toggle, the header's hide-on-scroll and the service worker's background caching.
 - **Keyboard only.** There is a skip link to the main content, focus is always visible, the
   mobile menu traps focus while open and releases it on Escape, and no component requires a
   pointer.
@@ -46,12 +46,14 @@ What is in place, and how it was verified:
 - **Forced colours work.** Under Windows High Contrast the site keeps its rules, borders and
   text instead of collapsing into flat blocks.
 - **Every image has a description or is marked decorative.** Illustrative photographs in
-  listings are marked decorative because the heading beside them carries the meaning;
-  meaningful photographs have descriptive alt text.
+  listings are marked decorative because the heading beside them carries the meaning. An
+  article's lead photograph has alt text describing the picture.
+- **Tables are labelled and scroll.** Each table sits in its own focusable region with a
+  label, and header cells are marked as column or row headers.
 - **Form controls are labelled.** The contact form uses real `<label>` elements, its hints
   are tied to the fields, and there is no CAPTCHA anywhere on the site.
-- **It works offline.** After one visit the whole site is available with no connection,
-  which matters if you read on the move or on an unreliable connection.
+- **It works offline.** After one visit, the guides, journal articles and reference pages are
+  saved for offline reading. The search page needs a connection.
 - **Plain language.** Long guides are structured with numbered headings, a table of contents
   and short paragraphs rather than dense walls of text.
 
@@ -73,13 +75,12 @@ them than claim a clean sheet.
 
 ### Content outside my control
 
-- **Links to other sites.** Guides cite Stripchat's own help centre and other external
-  sources. Those pages are not mine to fix.
+- **Links to other sites.** Guides link only to official Stripchat and My.Club pages. Those
+  pages are not mine to fix, and their wording can change after I check it.
 - **The contact form hands off to a third party.** It posts to Web3Forms, which processes
   the submission before emailing it to me. The provider's own processing and error pages
   are outside my control; the [privacy policy]({{ '/privacy/' | relative_url }}#contact-form)
   describes what it receives.
-- **Tip links are placeholders** while the site is being finished.
 
 ### Nothing claimed under disproportionate burden
 
@@ -87,8 +88,8 @@ No part of this site is excluded on the grounds of disproportionate burden.
 
 ## Preparation of this statement
 
-This statement was prepared on **4 December 2026** and last reviewed on **15 December
-2026**.
+This statement was prepared on **4 December 2026**. It was last reviewed on **15 December
+2026**, and corrections were applied on **17 December 2026**.
 
 It was prepared by the site owner, not by a third party, using:
 

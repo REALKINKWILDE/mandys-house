@@ -5,6 +5,7 @@ updated: 2026-10-11
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 40
+series: "SEO & Marketing — Part 9"
 description: "Marketing without measurement becomes a hobby you feel guilty about. Measurement without the right numbers becomes a spreadsheet that tells you nothing."
 reading_time: 4
 layout: post

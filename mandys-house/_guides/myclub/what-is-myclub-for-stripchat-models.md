@@ -13,6 +13,8 @@ related:
   - your-first-30-days-on-myclub
   - myclub-promotion-referrals
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 My.Club is a subscription platform where creators run a club and fans pay to join it. Stripchat is a live cam platform, and the two sites have a documented connection but remain separate platforms.
 

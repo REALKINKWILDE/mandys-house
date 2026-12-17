@@ -54,7 +54,12 @@ layout: default
   {%- assign continue_rt = 0 -%}
 {%- endif -%}
 
-{%- assign updated = page.updated | default: page.date -%}
+{%- comment -%}
+  Reviewed date: a real later check (`updated`) wins, then the guide's own
+  `reviewed` date, then the publish date. `updated` stays the variable name the
+  trust include takes as `date`, so the hero line and the footer agree.
+{%- endcomment -%}
+{%- assign updated = page.updated | default: page.reviewed | default: page.date -%}
 
 <main id="main">
   <section class="guide-hero" data-level="{{ page.level }}">

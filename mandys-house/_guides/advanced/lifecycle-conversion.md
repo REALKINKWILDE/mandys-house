@@ -11,6 +11,8 @@ related:
   - fanclub-recurring-revenue
   - analytics-experimentation
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 A viewer on a first visit and a member of two years need different offers. Send both the same message, and each reads it the wrong way: the newcomer sees pressure, and the member sees a stranger who forgot them.
 

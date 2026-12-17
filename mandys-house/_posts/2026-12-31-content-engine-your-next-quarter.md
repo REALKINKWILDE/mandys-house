@@ -5,6 +5,7 @@ updated: 2026-12-31
 category: "Content"
 category_slug: content
 day: 121
+series: "Content Engine — Part 5"
 description: "Four weeks of content work built the system. This review turns that practice into a 90-day plan you can check at the end of each month."
 reading_time: 4
 layout: post

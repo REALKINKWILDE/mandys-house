@@ -5,6 +5,7 @@ updated: 2027-05-06
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 247
+series: "StripScore Deep Dive — Part 2"
 description: "Revenue is roughly 50 to 80% of StripScore by Stripchat's description. What the hourly figure measures, and 4 changes you can test."
 reading_time: 4
 layout: post

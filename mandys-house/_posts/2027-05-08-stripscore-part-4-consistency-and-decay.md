@@ -5,6 +5,7 @@ updated: 2027-05-08
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 249
+series: "StripScore Deep Dive — Part 4"
 description: "Stripchat says days off carry no penalty for StripScore. What still fades is the audience's habit, and how to protect it without working when ill."
 reading_time: 4
 layout: post

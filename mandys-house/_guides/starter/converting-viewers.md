@@ -11,6 +11,8 @@ related:
   - lifecycle-conversion
   - retention-community
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 Many viewers watch without spending a token. A quiet, unpaid room is normal, and it is not a problem to fix. Your job is to make the next step clear for a viewer who already wants to spend. None of this needs pressure, so we recommend asking once and then leaving the choice with the viewer.
 

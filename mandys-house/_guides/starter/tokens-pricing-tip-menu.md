@@ -11,6 +11,8 @@ related:
   - fanclub-recurring-revenue
   - converting-viewers
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 Stripchat states that **1 token is worth USD 0.05 to the model**, and that value sets every price on your Tip Menu. This guide covers the arithmetic, the Tip Menu rule that catches new models, and how to price the main offers. If the platform is new to you, start with [how Stripchat works]({{ '/guides/starter/how-stripchat-works/' | relative_url }}).
 

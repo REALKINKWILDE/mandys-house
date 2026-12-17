@@ -11,6 +11,8 @@ related:
   - brand-content-scale
   - content-social-funnel
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 A viewer sees your picture and your Topic before reading anything else. That viewer asks 3 questions. What is this room? Is it for me? Why choose this person rather than the next room? Positioning is your answer to those questions. You do not need a gimmick, only an answer you can repeat for months.
 

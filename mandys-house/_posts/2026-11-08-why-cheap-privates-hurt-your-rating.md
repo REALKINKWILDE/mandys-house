@@ -22,7 +22,7 @@ Stripchat's [Private show rating](https://support.stripchat.com/hc/en-us/article
 
 Stripchat also lists Private show rating among the factors behind [StripScore](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it). Other factors include revenue, profile completeness, stream quality, Tip Menu, goals, topics and public albums.
 
-The rating is not only a display number. The rating affects a category and your ranking.
+The rating is not only a display number. The rating affects a category and your ranking. The per-minute arithmetic for pricing above that 2-minute floor is in [Pricing Psychology 4: private pricing](/news/pricing-psychology-part-4-private-show-pricing-per-minute/).
 
 ## What a low rate can change
 

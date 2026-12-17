@@ -5,6 +5,7 @@ updated: 2026-10-05
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 34
+series: "SEO & Marketing — Part 3"
 description: "A profile has two jobs. It has to get found — the rankings half — and it has to make a stranger feel something in about four seconds."
 reading_time: 4
 layout: post

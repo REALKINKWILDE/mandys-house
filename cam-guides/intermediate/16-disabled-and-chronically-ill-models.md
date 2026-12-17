@@ -7,6 +7,8 @@ related:
   - equipment-tech-setup
   - chat-moderation
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 # I16. Disabled and Chronically Ill Models on Stripchat
 

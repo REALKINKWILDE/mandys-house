@@ -5,6 +5,7 @@ updated: 2026-10-12
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 41
+series: "SEO & Marketing — Part 10"
 description: "A collab is the only channel where the audience is already warm. Someone else built that trust, and for one evening you share it."
 reading_time: 4
 layout: post

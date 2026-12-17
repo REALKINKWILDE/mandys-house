@@ -1,9 +1,10 @@
-# Stripchat Cam Guides — Starter · Intermediate · Advanced, plus My.Club pathway
+# Stripchat Cam Guides — Starter · Intermediate · Advanced, plus staying safe and My.Club
 
 A complete, three-level Stripchat curriculum from never having streamed to running it
-like a business, plus a dedicated My.Club pathway. All guides are original syntheses of
-the research gathered in this project (`../stripscore-guide`, `../webcam-bio-seo`,
-`../stripchat-academy`, `../stripchat-bio-themes/reference`, `../ynot`, `../myclub`).
+like a business, plus a staying-safe track and a dedicated My.Club pathway. All guides are
+original syntheses of the research gathered in this project (`../stripscore-guide`,
+`../webcam-bio-seo`, `../stripchat-academy`, `../stripchat-bio-themes/reference`, `../ynot`,
+`../myclub`).
 
 The three-level curriculum is Stripchat only. The My.Club pathway covers a separate
 platform that connects to a Stripchat account; it has its own rules, help centre and
@@ -55,11 +56,12 @@ fundamentals of ranking, discovery, conversion and retention.
 → [Index](starter/README.md) · [Plan](starter/CONTENT-PLAN.md) · 14 guides
 
 ### Level 2 — [Intermediate](intermediate/)
-The "advanced basics" the starter series doesn't cover: positioning and brand, offer
-architecture, advanced pricing and testing, production craft, chat and moderation,
-content systems, analytics, Fan Club, collaborations and financial management, plus
-feature, identity and Goal guides (toys, seasonal categories, non-nude, male models,
-couples, disability, Goals).
+The "advanced basics" the starter series doesn't cover, in two halves of 18 guides.
+**Core systems (01–10):** positioning and brand, offer architecture, advanced pricing and
+testing, production craft, chat and moderation, content systems, analytics, Fan Club,
+collaborations and financial management. **Special situations (11–18):** toys and
+extensions, seasonal categories, non-nude and Flirting Mode, male models, couples,
+disability and chronic illness, and the two Goal guides.
 → [Index](intermediate/README.md) · [Plan](intermediate/CONTENT-PLAN.md) · 18 guides
 
 ### Level 3 — [Advanced](advanced/)
@@ -68,7 +70,14 @@ engineering, experimentation at scale, brand/content at scale, studio/agency
 operations, legal/tax for scale, and long-term sustainability.
 → [Index](advanced/README.md) · [Plan](advanced/CONTENT-PLAN.md) · 8 guides
 
-## Dedicated pathways
+## Parallel track and dedicated pathway
+
+### Staying safe — [safety](safety/)
+A parallel track outside the three levels: seven guides in two pathways. **Online (4):**
+accounts, devices and your trail; doxxing, harassment and leaks; OpSec as a system;
+streaming without showing your face. **In person (3):** meeting someone for the first
+time, collaborating in person, and touring, events and scale.
+→ [Index](safety/README.md) · 7 guides
 
 ### My.Club — [myclub](myclub/)
 A parallel pathway for the My.Club platform, which connects to a Stripchat account.
@@ -85,6 +94,8 @@ See [CONTENT-PLAN.md](CONTENT-PLAN.md) for the full curriculum and dependencies.
 
 - The three-level Stripchat curriculum is Stripchat only: no off-platform payments and no
   promoting other adult streaming sites.
+- The staying-safe track sits beside the curriculum: it keeps accounts, devices, privacy
+  and in-person meetings out of the business, and it does not change the guide order.
 - The My.Club pathway is separate: follow My.Club's own rules and the guidance in
   `myclub/`; do not present My.Club as owned by Stripchat.
 - 18+, consent, and privacy first.

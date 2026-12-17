@@ -13,6 +13,8 @@ related:
   - myclub-import-content
   - studio-agency-operations
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 My.Club describes a studio account as a manager for the creators attached to it. The change is larger than the name suggests. Payouts for those creators go to the studio balance, and the studio can sign in as each creator. Decide whether you want that before you send a join request. This guide gives general information, not legal advice.
 

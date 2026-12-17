@@ -13,6 +13,8 @@ related:
   - legal-tax-compliance
   - myclub-verification-setup
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 Two dates set the rhythm on My.Club. Payouts are generated on a Monday and sent on a Friday. The money then moves at the speed of the method you chose. The sections below cover the cycle, the current method terms and the records that answer a question later.
 

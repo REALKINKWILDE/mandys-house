@@ -97,7 +97,7 @@ layout: default
           Starter — before your first stream ({{ starter.size }} guides, about {{ starter_time }})
         </li>
         <li>
-          Intermediate — building the machine ({{ intermediate.size }} guides, about
+          Intermediate — core systems and special situations ({{ intermediate.size }} guides, about
           {{ intermediate_time }})
         </li>
         <li>
@@ -274,19 +274,42 @@ layout: default
         </p>
         <h2 class="ed-head__title" id="lb-intermediate">Intermediate</h2>
         <p class="ed-head__lede">
-          The middle game: positioning, offer design, retention, production quality and the
-          analytics loop that turns a stream into a business.
+          The middle game, in two halves: ten core systems — positioning, offers, pricing,
+          production, moderation, content, analytics, Fan Club, collaborations and money — then
+          eight special situations: toys, seasonal categories, non-nude work, male models, couples,
+          disability and Goals.
         </p>
       </div>
-      <ul class="plates">
-        {%- for g in intermediate %}
-          {%- assign mi = forloop.index0 | plus: 5 | modulo: mcount %}
-          {%- assign mi_motif = motifs[mi] -%}
-          {%- assign pidx = forloop.index0 | plus: 1 | modulo: pcount -%}
-          {%- assign ptone = palette[pidx] -%}
-          {%- include plate.html item=g kicker="Intermediate" motif=mi_motif num=g.order tone=ptone %}
-        {%- endfor %}
-      </ul>
+      {%- comment -%}
+        Intermediate is one sequence split into two named halves for display
+        (`groups` in _data/levels.yml): Core systems 01–10 and Special
+        situations 11–18.
+      {%- endcomment -%}
+      {%- assign ilvl = site.data.levels | where: 'key', 'intermediate' | first -%}
+      {%- if ilvl.groups.size > 0 -%}
+        {%- assign group_list = ilvl.groups -%}
+      {%- else -%}
+        {%- assign group_list = 'all' | split: ',' -%}
+      {%- endif -%}
+      {%- for grp in group_list %}
+        {%- if ilvl.groups.size > 0 %}
+          {%- assign offset = grp.start | minus: 1 %}
+          {%- assign length = grp.stop | minus: grp.start | plus: 1 %}
+          {%- assign group_items = intermediate | slice: offset, length %}
+          <h3 class="plate__kicker" data-cat="intermediate">{{ grp.label }} · {{ grp.range }}</h3>
+        {%- else %}
+          {%- assign group_items = intermediate %}
+        {%- endif %}
+        <ul class="plates{% if ilvl.groups.size > 0 %} plates--tight mt-l{% endif %}">
+          {%- for g in group_items %}
+            {%- assign mi = forloop.index0 | plus: 5 | modulo: mcount %}
+            {%- assign mi_motif = motifs[mi] -%}
+            {%- assign pidx = forloop.index0 | plus: 1 | modulo: pcount -%}
+            {%- assign ptone = palette[pidx] -%}
+            {%- include plate.html item=g kicker="Intermediate" motif=mi_motif num=g.order tone=ptone %}
+          {%- endfor %}
+        </ul>
+      {%- endfor %}
     </div>
   </section>
 
@@ -325,8 +348,9 @@ layout: default
           </p>
           <h2 class="ed-head__title" id="lb-safety">Staying safe</h2>
           <p class="ed-head__lede">
-            Two pathways, three stages each. The curriculum teaches the platform; this keeps the
-            rest of your life out of it.
+            Two pathways: online, and in person. The curriculum teaches the platform; this keeps the
+            rest of your life out of it — accounts and devices, leaks and harassment, streaming
+            without showing your face, meeting people and touring.
           </p>
         </div>
         <a class="link-arrow" href="{{ '/guides/staying-safe/' | relative_url }}">
@@ -365,8 +389,8 @@ layout: default
             </p>
             <h2 class="ed-head__title" id="lb-myclub">My.Club</h2>
             <p class="ed-head__lede">
-              A separate platform that connects to your Stripchat account. Fifteen guides cover
-              verification, importing content, earning features, payouts, the Digital Twin and
+              A separate platform that connects to your Stripchat account. {{ myclub.size }} guides
+              cover verification, importing content, earning features, payouts, the Digital Twin and
               keeping the account safe.
             </p>
           </div>

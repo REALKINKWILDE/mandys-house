@@ -14,6 +14,8 @@ related:
   - meeting-someone-for-the-first-time
   - touring-events-and-scale
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 A collaboration (collab) looks like a shoot. In practice, a collaboration is a small business arrangement between two people. Their bodies are involved, their faces are in the footage, and their expectations are usually described in about four messages.
 

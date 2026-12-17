@@ -14,6 +14,8 @@ related:
   - money-payouts-burnout
   - legal-tax-compliance
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 You can prepare for one meeting. A week of meetings in an unfamiliar city is a different problem. Add a suitcase, a shooting schedule and a hotel room booked by someone else, and dozens of decisions land in a few days. Most of those decisions get made while you are tired.
 

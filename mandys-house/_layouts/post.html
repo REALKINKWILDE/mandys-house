@@ -138,11 +138,38 @@ layout: default
     {%- assign n = site.journal_photos.size -%}
     {%- assign pi = page.day | default: 1 | modulo: n -%}
     {%- assign hero_photo = site.journal_photos[pi] -%}
+    {%- comment -%}
+      The lead photograph is an illustration rather than a picture of anything
+      in the article, so it is described instead of being marked decorative.
+      The wording follows the house pattern used on the home page and /about/.
+    {%- endcomment -%}
+    {%- case hero_photo -%}
+      {%- when 'model-pink' -%}
+        {%- assign hero_alt = 'Illustration: a model in a gingham top and denim shorts holds a straw hat against a pink wall, showing a simple getting-ready routine.' -%}
+      {%- when 'model-bw' -%}
+        {%- assign hero_alt = 'Illustration: a black-and-white portrait of a model in a dark slip dress beside slanted window light, showing one clear on-camera look.' -%}
+      {%- when 'model-red' -%}
+        {%- assign hero_alt = 'Illustration: a model in a red high-necked top against a plain pale wall, showing a strong single-colour look.' -%}
+      {%- when 'model-studio' -%}
+        {%- assign hero_alt = 'Illustration: a model in a lilac outfit seated between potted plants, showing how a plain corner can read as a studio.' -%}
+      {%- when 'model-sparkle' -%}
+        {%- assign hero_alt = 'Illustration: a model in a charcoal top holding a handful of confetti, showing a celebratory look for a milestone post.' -%}
+      {%- when 'heels' -%}
+        {%- assign hero_alt = 'Illustration: white high-heeled shoes on a worn floor against a red paint-splashed wall.' -%}
+      {%- when 'accessories' -%}
+        {%- assign hero_alt = 'Illustration: a flat lay of sunglasses, a bow tie, a watch, glasses and a phone on a grey surface.' -%}
+      {%- when 'coffee' -%}
+        {%- assign hero_alt = 'Illustration: coffee being poured through a pour-over dripper in a cafe.' -%}
+      {%- when 'desk' -%}
+        {%- assign hero_alt = 'Illustration: an overhead view of a desk with a keyboard, mouse, glasses, a notebook and pens.' -%}
+      {%- else -%}
+        {%- assign hero_alt = '' -%}
+    {%- endcase -%}
     <figure class="article__art wrap">
       {%-
         include picture.html
         name=hero_photo
-        alt=""
+        alt=hero_alt
         class="article__art-img"
         width=1400
         height=933

@@ -13,6 +13,8 @@ related:
   - myclub-rules-privacy
   - myclub-fan-retention-messaging
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 A My.Club video call is paid time with your face and your voice on it. The fan buys minutes before the call starts, so the money question is settled first. What remains is your schedule, your price per minute, the packs you offer and the sentences you use when a call goes sideways. The [guide to earning features]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}) shows how calls sit beside the other 8 income sources.
 

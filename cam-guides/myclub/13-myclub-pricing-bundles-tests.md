@@ -7,6 +7,8 @@ related:
   - offer-architecture
   - myclub-payouts-fees
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 # 13. My.Club Pricing: Membership, Bundles and Tests
 

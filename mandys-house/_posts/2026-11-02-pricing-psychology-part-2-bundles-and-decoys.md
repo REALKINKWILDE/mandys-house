@@ -5,6 +5,7 @@ updated: 2026-11-02
 category: "Monetisation"
 category_slug: monetisation
 day: 62
+series: "Pricing Psychology — Part 2"
 description: "Bundles work when they are honest and easy to read. Group 2 or 3 items at a price that suits you, and see why a decoy option costs viewer trust."
 reading_time: 4
 layout: post

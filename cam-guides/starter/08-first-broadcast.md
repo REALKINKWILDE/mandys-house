@@ -7,6 +7,8 @@ related:
   - how-stripchat-works
   - retention-community
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 # 8. Your First Stream on Stripchat: Step by Step
 

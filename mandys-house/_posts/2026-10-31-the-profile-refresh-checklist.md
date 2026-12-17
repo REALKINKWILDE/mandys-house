@@ -13,6 +13,9 @@ Month 2 ends with 1 page you can reuse every quarter. Copy the page into a note 
 through the page in 1 sitting, which takes about 1 hour. The aim is a profile where every
 field either describes you accurately or is deleted.
 
+[Refresh your profile every quarter](/news/refresh-your-profile-every-quarter/) explains
+why the cadence is quarterly and the 4 questions to ask before you open this page.
+
 ## How to use this
 
 Work from top to bottom. Change photos and words freely, but make 1 structural change only:

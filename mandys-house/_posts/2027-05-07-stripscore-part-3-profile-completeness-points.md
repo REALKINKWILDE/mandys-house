@@ -5,6 +5,7 @@ updated: 2027-05-07
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 248
+series: "StripScore Deep Dive — Part 3"
 description: "6 of the 8 StripScore factors cost attention, not money. What Stripchat means by well-described and complete, with the sizes and rules for each item."
 reading_time: 5
 layout: post

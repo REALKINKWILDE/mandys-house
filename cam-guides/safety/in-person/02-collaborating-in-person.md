@@ -7,6 +7,8 @@ related:
   - meeting-someone-for-the-first-time
   - touring-events-and-scale
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 # 2. Collaborating in person: consent, verification and shared space
 

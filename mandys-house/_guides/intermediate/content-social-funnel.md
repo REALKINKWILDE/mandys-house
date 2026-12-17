@@ -11,6 +11,8 @@ related:
   - persona-brand-positioning
   - brand-content-scale
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 Stripchat provides traffic to your room. Some models also bring viewers from social accounts they already have. A social funnel is the path from a stranger's feed to your Stripchat profile. This guide builds that path without breaking platform rules or adding another full-time job.
 

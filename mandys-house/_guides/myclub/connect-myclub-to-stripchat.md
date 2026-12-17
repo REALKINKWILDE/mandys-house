@@ -13,6 +13,8 @@ related:
   - myclub-rules-privacy
   - myclub-payouts-fees
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 Stripchat has a My.Club section inside Settings and Privacy, and the section starts the connection between a Stripchat account and a My.Club account. My.Club's Help Centre documents one path for creator accounts and a different path for studio accounts.
 

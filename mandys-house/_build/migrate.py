@@ -175,13 +175,30 @@ def unquote_yaml(s):
     return s
 
 
+def parse_scalar(value):
+    """Decode a single-line YAML scalar without a YAML library.
+
+    Handles the double-quoted form yaml_str() emits (including escaped quotes
+    and backslashes), single-quoted values and plain unquoted strings. The
+    whole value is parsed rather than stopping at the first inner quote, so a
+    title or series like `"Part 9: of \\"x\\""` survives intact.
+    """
+    value = value.strip()
+    if len(value) >= 2 and value[0] == '"' and value[-1] == '"':
+        return re.sub(r'\\(["\\])', r"\1", value[1:-1])
+    if len(value) >= 2 and value[0] == "'" and value[-1] == "'":
+        return value[1:-1].replace("''", "'")
+    return value
+
+
 def parse_source(path):
     """Read a cam-guides source file, returning (front_matter, body).
 
     Front matter is optional: sources without it keep the old behaviour where
     title and subtitle come from the leading H1 and italic line. Supported
-    keys are title, description, related (list), date and updated. Parsing is
-    kept deliberately small so the build needs no third-party YAML package.
+    keys are title, description, related (list), date, updated, reviewed and
+    next_review. Parsing is kept deliberately small so the build needs no
+    third-party YAML package.
     """
     raw = open(path, encoding="utf-8").read()
     meta = {}
@@ -236,6 +253,10 @@ def meta_tail(meta):
         lines.append("date: %s" % meta["date"])
     if meta.get("updated"):
         lines.append("updated: %s" % meta["updated"])
+    if meta.get("reviewed"):
+        lines.append("reviewed: %s" % meta["reviewed"])
+    if meta.get("next_review"):
+        lines.append("next_review: %s" % meta["next_review"])
     return lines
 
 
@@ -334,7 +355,7 @@ def migrate_guides():
 # with its own two branches, so it must not leak into the three-level
 # curriculum views (which filter on `level`).
 SAFETY_PATHS = ["online", "in-person"]
-SAFETY_STAGES = {1: "starter", 2: "intermediate", 3: "advanced"}
+SAFETY_STAGES = {1: "starter", 2: "intermediate", 3: "advanced", 4: "intermediate"}
 
 
 def migrate_safety():
@@ -464,6 +485,62 @@ def migrate_myclub():
 
 
 # ---------------------------------------------------------------- posts
+def post_optional_meta(meta_raw):
+    """Optional per-article front-matter fields that must reach the post.
+
+    `guide` and `series` are the two journal-to-guide links the post layout
+    reads (page.guide, page.series). They are optional: a missing or empty
+    value emits nothing, and every value is single-line, scalar-parsed and
+    re-quoted with yaml_str so odd spacing or embedded quotes cannot produce
+    invalid YAML or break the layout's matching.
+
+    A guide value is left as a bare slug (matched against guide slugs), or
+    normalised to a site-relative /guides/.../ URL (matched against guide
+    URLs) when it is written as a path.
+    """
+    def scalar(name):
+        # [ \t]* rather than \s*: \s would cross the newline into the next
+        # key when the value is empty, turning `guide:\nseries: "x"` into a
+        # guide named "series: x".
+        m = re.search(r"^%s:[ \t]*(.*)$" % re.escape(name), meta_raw, re.M)
+        if not m:
+            return ""
+        return one_line(parse_scalar(m.group(1)))
+
+    def canonical_guide(value):
+        """Normalise a path-style guide reference to the site URL shape.
+
+        The layout compares page.guide against both guide slugs and guide
+        URLs. Bare slugs are left alone (Jekyll sets `slug` on each guide);
+        path-like values get the leading /guides/ and trailing slash that
+        generated guide URLs use, so the match cannot silently miss.
+        """
+        if re.match(r"^[a-z][a-z0-9+.-]*://", value, re.I):
+            return value
+        rel = value.lstrip("/")
+        if rel.startswith("guides/"):
+            rel = rel[len("guides/"):]
+        if re.match(r"^(starter|intermediate|advanced|myclub|staying-safe)/", rel):
+            url = "/guides/" + rel
+            return url if url.endswith("/") else url + "/"
+        if "/" in value:
+            url = "/" + rel
+            return url if url.endswith("/") else url + "/"
+        return value
+
+    lines = []
+
+    guide = scalar("guide")
+    if guide:
+        lines.append("guide: %s" % yaml_str(canonical_guide(guide)))
+
+    series = scalar("series")
+    if series:
+        lines.append("series: %s" % yaml_str(series))
+
+    return lines
+
+
 def migrate_posts(category_map):
     out_dir = os.path.join(OUT, "_posts")
     os.makedirs(out_dir, exist_ok=True)
@@ -509,6 +586,7 @@ def migrate_posts(category_map):
             "category: %s" % yaml_str(category),
             "category_slug: %s" % cat_slug,
             "day: %d" % day,
+        ] + post_optional_meta(meta_raw) + [
             "description: %s" % yaml_str(quoted_field("description") or description_from(body)),
             "reading_time: %d" % max(1, round(words_in(body) / 220)),
             "layout: post",
@@ -653,7 +731,7 @@ def compare_outputs(staged, current):
     return changed, added, removed
 
 
-GUIDE_META_KEYS = {"title", "description", "related", "date", "updated"}
+GUIDE_META_KEYS = {"title", "description", "related", "date", "updated", "reviewed", "next_review"}
 GUIDE_DESC_MIN = 110
 GUIDE_DESC_MAX = 165
 GUIDE_FILENAME = re.compile(r"^(\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$")
@@ -794,6 +872,33 @@ def validate_guides():
                             errors.append(
                                 "%s: updated date %s predates date %s" % (rel, updated, date)
                             )
+
+            # Review cadence. Both dates are optional (not every source carries
+            # them yet) but when present they must be ISO and next_review must
+            # fall after the date the guide was last checked.
+            for key in ("reviewed", "next_review"):
+                value = meta.get(key)
+                if value is None:
+                    continue
+                if not isinstance(value, str) or not re.match(r"^\d{4}-\d{2}-\d{2}$", value):
+                    errors.append("%s: invalid %s date (use YYYY-MM-DD)" % (rel, key))
+                    continue
+                try:
+                    dt.date.fromisoformat(value)
+                except ValueError:
+                    errors.append("%s: invalid %s date %r" % (rel, key, value))
+                    continue
+                if key == "next_review":
+                    base = meta.get("reviewed") or updated or date
+                    if (
+                        isinstance(base, str)
+                        and re.match(r"^\d{4}-\d{2}-\d{2}$", base)
+                        and value <= base
+                    ):
+                        errors.append(
+                            "%s: next_review %s must fall after the review date %s"
+                            % (rel, value, base)
+                        )
 
             related = meta.get("related")
             if not isinstance(related, list) or not related:

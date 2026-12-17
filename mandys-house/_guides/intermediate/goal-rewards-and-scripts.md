@@ -11,6 +11,8 @@ related:
   - offer-architecture
   - first-broadcast
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 A Goal is a promise with a token amount in front of it. [Goal progression]({{ '/guides/intermediate/goal-progression/' | relative_url }}) sets out the rules and builds the ladder. This guide covers the reward list, the wording, the chat scripts, the 5-Goal queue in practice and the problems that come up when a Goal runs.
 

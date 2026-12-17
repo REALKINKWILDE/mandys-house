@@ -11,6 +11,8 @@ related:
   - tokens-pricing-tip-menu
   - first-broadcast
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 Stripchat is a live cam platform where models broadcast on camera and viewers watch, chat and spend **tokens**. Creating an account is free for a model and for a viewer. You earn money when viewers spend tokens on you.
 

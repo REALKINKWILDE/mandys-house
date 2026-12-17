@@ -24,7 +24,7 @@ layout: default
     {%- assign handoff_title = 'Finished the starter series?' %}
     {%- assign handoff_note = 'The intermediate guides assume you have streamed for at least a month and have some data of your own.' %}
   {%- when 'intermediate' %}
-    {%- assign outcome = 'position your room, design your offers, hold a quiet room, and review your numbers every week.' %}
+    {%- assign outcome = 'position your room, design your offers, hold a quiet room, and review your numbers every week — then adapt it with the special-situation guides.' %}
     {%- assign next_key = 'advanced' %}
     {%- assign handoff_title = 'Running this like a business?' %}
     {%- assign handoff_note = 'The advanced guides cover lifecycle conversion, retention engineering and the compliance side.' %}
@@ -168,39 +168,69 @@ layout: default
 
   <section class="section" aria-label="{{ lvl.name }} guides">
     <div class="wrap">
-      <ol class="ix ix--{{ page.level }}" role="list">
-        {%- for g in items %}
-          <li class="ix__row">
-            <a class="ix__link" href="{{ g.url | relative_url }}">
-              <span class="ix__num" aria-hidden="true">
-                {{- g.order | prepend: '0' | slice: -2, 2 -}}
-              </span>
-              <span class="ix__body">
-                <span class="ix__title">{{ g.title }}</span>
-                <span class="ix__desc">{{ g.description }}</span>
-                <span class="ix__meta">
-                  {%- if g.subtitle -%}
-                    <span>{{ g.subtitle }}</span>
-                    <span aria-hidden="true">·</span>
-                  {%- endif -%}
-                  <span>{{ g.reading_time }} min read</span>
+      {%- comment -%}
+        A level can split its sequence into named halves in _data/levels.yml
+        (`groups`; Intermediate: Core systems 01–10 and Special situations
+        11–18). A level without groups renders as one unlabelled list.
+      {%- endcomment -%}
+      {%- if lvl.groups.size > 0 %}
+        {%- assign group_list = lvl.groups %}
+      {%- else %}
+        {%- assign group_list = 'all' | split: ',' %}
+      {%- endif %}
+      {%- for grp in group_list %}
+        {%- if lvl.groups.size > 0 %}
+          {%- assign offset = grp.start | minus: 1 %}
+          {%- assign length = grp.stop | minus: grp.start | plus: 1 %}
+          {%- assign group_items = items | slice: offset, length %}
+          <header class="ed-head{% unless forloop.first %} mt-xl{% endunless %}">
+            <p class="ed-head__rule">{{ grp.label }} · guides {{ grp.range }}</p>
+            <h2 class="ed-head__title">{{ grp.label }}</h2>
+            <p class="ed-head__lede">{{ grp.blurb }}</p>
+          </header>
+        {%- else %}
+          {%- assign group_items = items %}
+        {%- endif %}
+        <ol
+          class="ix ix--{{ page.level }}"
+          role="list"
+          {% if lvl.groups.size > 0 -%}
+            aria-label="{{ grp.label }}: guides {{ grp.range }}"
+          {%- endif %}
+        >
+          {%- for g in group_items %}
+            <li class="ix__row">
+              <a class="ix__link" href="{{ g.url | relative_url }}">
+                <span class="ix__num" aria-hidden="true">
+                  {{- g.order | prepend: '0' | slice: -2, 2 -}}
                 </span>
-                <span class="ix__cta">
-                  Read guide<span class="sr-only"> : {{ g.title }}</span>
-                  <svg class="icon icon--xs" aria-hidden="true">
+                <span class="ix__body">
+                  <span class="ix__title">{{ g.title }}</span>
+                  <span class="ix__desc">{{ g.description }}</span>
+                  <span class="ix__meta">
+                    {%- if g.subtitle -%}
+                      <span>{{ g.subtitle }}</span>
+                      <span aria-hidden="true">·</span>
+                    {%- endif -%}
+                    <span>{{ g.reading_time }} min read</span>
+                  </span>
+                  <span class="ix__cta">
+                    Read guide<span class="sr-only"> : {{ g.title }}</span>
+                    <svg class="icon icon--xs" aria-hidden="true">
+                      <use href="#i-arrow"></use>
+                    </svg>
+                  </span>
+                </span>
+                <span class="ix__go" aria-hidden="true">
+                  <svg class="icon" focusable="false">
                     <use href="#i-arrow"></use>
                   </svg>
                 </span>
-              </span>
-              <span class="ix__go" aria-hidden="true">
-                <svg class="icon" focusable="false">
-                  <use href="#i-arrow"></use>
-                </svg>
-              </span>
-            </a>
-          </li>
-        {%- endfor %}
-      </ol>
+              </a>
+            </li>
+          {%- endfor %}
+        </ol>
+      {%- endfor %}
 
       {%- if next_key != '' %}
         <aside class="handoff" aria-labelledby="handoff-title">
@@ -232,7 +262,8 @@ layout: default
           <p class="pin">Also in the house</p>
           <strong>Two more pathways sit beside this curriculum.</strong>
           The <a href="{{ '/guides/staying-safe/' | relative_url }}">Staying safe track</a> covers
-          accounts, devices, leaks and meeting people in person, and the
+          accounts, devices, leaks, streaming without showing your face and meeting people in
+          person, and the
           <a href="{{ '/guides/myclub/' | relative_url }}">My.Club pathway</a> covers adding a
           subscription club beside your Stripchat work.
         </aside>
@@ -255,7 +286,8 @@ layout: default
                 <span>about {{ safety_time }} of reading</span>
               </p>
               <p class="handoff__track-note">
-                Accounts, devices, leaks, harassment, meeting people in person and touring.
+                Accounts, devices, leaks, harassment, streaming without showing your face, meeting
+                people in person and touring.
               </p>
               <p class="handoff__track-actions">
                 <a class="btn btn--accent" href="{{ '/guides/staying-safe/' | relative_url }}">

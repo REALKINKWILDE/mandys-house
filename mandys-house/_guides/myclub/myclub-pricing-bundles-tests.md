@@ -13,6 +13,8 @@ related:
   - offer-architecture
   - myclub-payouts-fees
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 On My.Club you price access, not single items. A member pays for a month, a quarter, half a year or a year, and expects something new in each period. That makes a price a promise about the next month, so the work behind the number matters more than the number itself. The [guide to earning features]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}) lists every feature this guide prices.
 

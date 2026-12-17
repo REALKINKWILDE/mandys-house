@@ -27,25 +27,18 @@
     });
   }
 
-  /* Art direction follows the theme. Every <picture data-picture> carries
-     both URL sets; the markup already handles a dark system preference, and
-     this makes the manual toggle do the same thing. */
+  /* Art direction follows the theme. The inline head bootstrap already paints
+     every <picture data-picture> for the effective theme — the saved theme,
+     otherwise the OS — as the parser reaches it, so the browser requests one
+     frame, not two (see _includes/picture.html and _includes/head.html).
+     This keeps the manual toggle and a live OS change (no saved theme) in
+     step, using the same painter. */
   function paintPictures() {
     var dark = currentScheme() === "dark";
+    var paint = window.mhPaintPicture;
+    if (typeof paint !== "function") return;
     doc.querySelectorAll("[data-picture]").forEach(function (picture) {
-      picture.querySelectorAll("source").forEach(function (source) {
-        var next = dark ? source.dataset.dark : source.dataset.light;
-        if (next && source.getAttribute("srcset") !== next) {
-          source.setAttribute("srcset", next);
-        }
-      });
-      var img = picture.querySelector("img");
-      if (img) {
-        var next = dark ? img.dataset.dark : img.dataset.light;
-        if (next && img.getAttribute("src") !== next) {
-          img.setAttribute("src", next);
-        }
-      }
+      paint(picture, dark);
     });
   }
 

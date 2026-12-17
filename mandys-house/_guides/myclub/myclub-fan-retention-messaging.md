@@ -13,6 +13,8 @@ related:
   - retention-community
   - myclub-pricing-bundles-tests
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 A membership renews because the member expects something next month. Posts carry part of that promise, and messages carry the rest. My.Club's blog treats welcome messages, mass messages and a regular posting rhythm as its main retention advice. This guide turns that advice into a weekly habit and 6 scripts you can copy. The [guide to earning features]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}) explains where messages sit beside membership, tips and requests.
 

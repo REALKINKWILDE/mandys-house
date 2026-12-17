@@ -7,6 +7,8 @@ related:
   - getting-discovered
   - 30-day-launch-plan
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 # 5. Cam Setup: Camera, Light and Microphone
 

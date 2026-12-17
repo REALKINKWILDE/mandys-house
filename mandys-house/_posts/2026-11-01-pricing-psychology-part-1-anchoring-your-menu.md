@@ -5,6 +5,7 @@ updated: 2026-11-01
 category: "Monetisation"
 category_slug: monetisation
 day: 61
+series: "Pricing Psychology — Part 1"
 description: "Every price is read beside another price. Your Tip Menu is one document, read top to bottom. Here is how to order it for the viewer."
 reading_time: 4
 layout: post

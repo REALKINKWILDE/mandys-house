@@ -6,6 +6,8 @@ related:
   - persona-brand-positioning
   - brand-content-scale
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 # I6. Content Marketing & the Social Funnel
 

@@ -11,6 +11,8 @@ related:
   - offer-architecture
   - tokens-pricing-tip-menu
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 In the Extensions tab on your broadcasting page, the Extensions Library holds bots, the Wheel of Fortune, polls, reactions and the Battleship game. You install a tool in a few clicks and enable its switch. The tool then appears in your room above the library.
 

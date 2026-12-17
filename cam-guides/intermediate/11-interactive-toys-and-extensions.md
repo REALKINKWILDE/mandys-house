@@ -7,6 +7,8 @@ related:
   - offer-architecture
   - tokens-pricing-tip-menu
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 # I11. Interactive Toys and Extensions on Stripchat
 

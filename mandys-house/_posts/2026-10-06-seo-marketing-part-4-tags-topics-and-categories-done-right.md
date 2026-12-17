@@ -5,6 +5,7 @@ updated: 2026-10-06
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 35
+series: "SEO & Marketing — Part 4"
 description: "Three fields do most of the work in getting the right viewer into your room: your category, your Topic, and your Custom Tags."
 reading_time: 4
 layout: post

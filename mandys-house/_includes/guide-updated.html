@@ -1,23 +1,46 @@
 {%- comment -%}
   Guide trust footer.
 
-  Byline, review date, source count and a corrections address. The byline is
-  the site author from _config.yml; the date is the guide's own `updated` or
-  `date` front matter (never the build date); the source count is the number of
-  list items under the guide's own `## Sources` heading, counted from the
-  rendered content passed in as `content`. Nothing here is invented: guides
-  without a Sources section simply do not show a count.
+  Byline, review date, next review date, source count and a corrections
+  address. The byline is the site author from _config.yml; the date is the
+  guide's own `updated`, `reviewed` or `date` front matter (never the build
+  date); the source count is the number of list items under the guide's own
+  `## Sources` heading, counted from the rendered content passed in as
+  `content`. Nothing here is invented: guides without a Sources section simply
+  do not show a count.
+
+  `next_review` comes from the guide's own front matter. When a guide has no
+  next_review yet (a source owned by another pass) the fallback table in
+  _data/review_cadence.yml is used, but only while the guide still carries the
+  bulk-check date; otherwise the next-review item is left out rather than
+  guessed. A missing next_review never hides the review date or the sources.
 
   Params: date (required), content (optional; supplied by guide.html and
   guide-safety.html so the sources count can be taken), mode (optional:
-  `compact` renders the same byline, review date and source count as one
-  hero line instead of the footer, so the guide shows its provenance before
-  the first paragraph as well as after Sources).
+  `compact` renders the same byline, review date, next review and source count
+  as one hero line instead of the footer, so the guide shows its provenance
+  before the first paragraph as well as after Sources).
 
   Both modes read the same front matter, so the hero line and the footer
   cannot show different dates or counts.
 {%- endcomment -%}
 {%- if include.date -%}
+  {%- comment -%}
+    Next review: the guide's own next_review, else the fallback table in
+    _data/review_cadence.yml while the guide still carries the bulk-check date.
+    Left unset (and not rendered) when neither applies.
+  {%- endcomment -%}
+  {%- assign trust_next = page.next_review -%}
+  {%- if trust_next == null or trust_next == '' -%}
+    {%- assign trust_cadence = site.data.review_cadence -%}
+    {%- if trust_cadence.fallback and trust_cadence.fallback.reviewed -%}
+      {%- assign trust_fallback_from = trust_cadence.fallback.reviewed | date: '%Y-%m-%d' -%}
+      {%- assign trust_reviewed_iso = include.date | date: '%Y-%m-%d' -%}
+      {%- if trust_reviewed_iso == trust_fallback_from -%}
+        {%- assign trust_next = trust_cadence.fallback.next_review[page.slug] -%}
+      {%- endif -%}
+    {%- endif -%}
+  {%- endif -%}
   {%- assign trust_sources = 0 -%}
   {%- if include.content and include.content contains 'id="sources"' -%}
     {%- assign trust_tail = include.content
@@ -48,6 +71,15 @@
           {{- include.date | date: '%-d %B %Y' -}}
         </time>
       </span>
+      {%- if trust_next and trust_next != '' %}
+        <span aria-hidden="true">·</span>
+        <span class="guide-trust__next">
+          <span class="guide-updated__label">Next review</span>
+          <time datetime="{{ trust_next | date_to_xmlschema }}">
+            {{- trust_next | date: '%-d %B %Y' -}}
+          </time>
+        </span>
+      {%- endif %}
       {%- if trust_sources > 0 %}
         <span aria-hidden="true">·</span>
         <span class="guide-trust__sources">
@@ -69,6 +101,15 @@
         <time datetime="{{ include.date | date_to_xmlschema }}">
           {{- include.date | date: '%-d %B %Y' -}}
         </time>
+        {%- if trust_next and trust_next != '' %}
+          <span aria-hidden="true">·</span>
+          <span class="guide-trust__next">
+            <span class="guide-updated__label">Next review</span>
+            <time datetime="{{ trust_next | date_to_xmlschema }}">
+              {{- trust_next | date: '%-d %B %Y' -}}
+            </time>
+          </span>
+        {%- endif %}
         {%- if trust_sources > 0 %}
           <span aria-hidden="true">·</span>
           <span class="guide-trust__sources">

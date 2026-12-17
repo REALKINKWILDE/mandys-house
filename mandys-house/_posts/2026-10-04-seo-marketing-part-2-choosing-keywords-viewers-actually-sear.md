@@ -5,6 +5,7 @@ updated: 2026-10-04
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 33
+series: "SEO & Marketing — Part 2"
 description: "Keywords are not a trick you apply to a bio. They are a description of what you actually do, written in the words a stranger would use."
 reading_time: 4
 layout: post

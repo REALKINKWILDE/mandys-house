@@ -26,6 +26,8 @@
           </a>
           <div class="mega">
             <div class="wrap mega__inner">
+              {%- assign myclub_count = site.guides | where: 'track', 'myclub' | size %}
+              {%- assign safety_count = site.guides | where: 'track', 'safety' | size %}
               <div class="mega__grid">
                 {%- for lvl in site.data.levels %}
                   {%- assign items = site.guides | where: 'level', lvl.key | sort: 'order' %}
@@ -37,13 +39,40 @@
                       </a>
                     </p>
                     <p class="mega__hint">{{ lvl.hint }}</p>
-                    <ul class="mega__list">
-                      {%- for g in items limit: 6 %}
-                        <li>
-                          <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
-                        </li>
+                    {%- if lvl.groups.size > 0 %}
+                      {%- comment -%}
+                        A level with `groups` (Intermediate) lists every guide,
+                        split into named halves with the order ranges so the
+                        grouping is announced, not just implied by position.
+                      {%- endcomment -%}
+                      {%- for grp in lvl.groups %}
+                        {%- assign offset = grp.start | minus: 1 %}
+                        {%- assign length = grp.stop | minus: grp.start | plus: 1 %}
+                        {%- assign group_items = items | slice: offset, length %}
+                        {%- capture group_id %}mega-{{ lvl.key }}-{{ grp.key }}{% endcapture %}
+                        <p
+                          class="mega__kicker{% unless forloop.first %} mt-l{% endunless %}"
+                          id="{{ group_id }}"
+                        >
+                          {{ grp.label }} · {{ grp.range }}
+                        </p>
+                        <ul class="mega__list" aria-labelledby="{{ group_id }}">
+                          {%- for g in group_items %}
+                            <li>
+                              <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                            </li>
+                          {%- endfor %}
+                        </ul>
                       {%- endfor %}
-                    </ul>
+                    {%- else %}
+                      <ul class="mega__list">
+                        {%- for g in items limit: 6 %}
+                          <li>
+                            <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                          </li>
+                        {%- endfor %}
+                      </ul>
+                    {%- endif %}
                     <a
                       class="mega__more"
                       href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}"
@@ -63,7 +92,7 @@
                 >
                   <span class="mega__feature-kicker">Platform pathway</span>
                   <strong>My.Club</strong>
-                  <span>Fifteen guides to connect, verify, earn and get paid.</span>
+                  <span>{{ myclub_count }} guides to connect, verify, earn and get paid.</span>
                 </a>
                 <a
                   class="mega__feature mega__feature--alt"
@@ -71,7 +100,10 @@
                 >
                   <span class="mega__feature-kicker">Parallel track</span>
                   <strong>Staying safe</strong>
-                  <span>Six guides across online and in-person safety.</span>
+                  <span>
+                    {{- safety_count }} guides across online and in-person safety, including
+                    streaming without showing your face.
+                  </span>
                 </a>
                 <a
                   class="mega__feature"

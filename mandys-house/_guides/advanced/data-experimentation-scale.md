@@ -11,6 +11,8 @@ related:
   - business-model-strategy
   - advanced-pricing
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 One strong night is not evidence. A change that repeats across 3 similar nights is.
 

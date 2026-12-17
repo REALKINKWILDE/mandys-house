@@ -5,6 +5,7 @@ updated: 2026-11-05
 category: "Monetisation"
 category_slug: monetisation
 day: 65
+series: "Pricing Psychology — Part 5"
 description: "A Fan Club earns while you are offline, so its maths is different. Price 3 tiers that each answer a different subscriber question."
 reading_time: 4
 layout: post

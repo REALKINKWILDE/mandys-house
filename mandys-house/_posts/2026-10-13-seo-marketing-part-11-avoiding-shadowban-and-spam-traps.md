@@ -5,6 +5,7 @@ updated: 2026-10-13
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 42
+series: "SEO & Marketing — Part 11"
 description: "\"Shadowban\" is a folk word. Platforms rarely publish a policy by that name, which is exactly why it spreads — an unexplained drop in reach invites a myth."
 reading_time: 4
 layout: post

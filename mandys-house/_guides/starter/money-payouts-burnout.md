@@ -11,6 +11,8 @@ related:
   - longevity-sustainability
   - retention-community
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 Tokens are not cash until a payout arrives. This guide converts a token count into a figure you can plan with. After that come payout methods, records, tax, burnout and the emotional side of slow months.
 

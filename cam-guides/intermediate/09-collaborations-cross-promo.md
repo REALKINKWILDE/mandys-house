@@ -7,6 +7,8 @@ related:
   - legal-tax-compliance
   - brand-content-scale
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 # I9. Collaborations & Cross-Promotion
 

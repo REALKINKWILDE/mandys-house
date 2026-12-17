@@ -5,6 +5,7 @@ updated: 2026-10-08
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 37
+series: "SEO & Marketing — Part 6"
 description: "Every social platform rewards a different behaviour. Posting the same thing everywhere is why most models conclude social media does not work."
 reading_time: 3
 layout: post

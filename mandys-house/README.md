@@ -4,7 +4,7 @@ A static site for **Mandy's House** — straight-talking, safety-first guides fo
 starting out on Stripchat. Built with Jekyll 4 and deployed to GitHub Pages with GitHub
 Actions.
 
-- **61 in-depth guides**: 14 starter, 18 intermediate, 8 advanced, 6 safety-track and 15 My.Club pathway guides
+- **62 in-depth guides**: 14 starter, 18 intermediate (10 core systems, 8 special situations), 8 advanced, 7 safety-track and 15 My.Club pathway guides
 - **365 daily articles** plus **12 monthly roundups**
 - **No JavaScript required** — everything readable and navigable without it
 - Light/dark theme that follows the OS and can be overridden
@@ -189,6 +189,13 @@ Permalinks are `/guides/<level>/<slug>/`. Ordering, the sidebar, prev/next, the 
 and the level hubs are all driven by `level` + `order`. Add a file, and it appears
 everywhere automatically.
 
+A level can also split its sequence into named halves for display with `groups:` in
+`_data/levels.yml` (`label`, `range`, `blurb`, `start`, `stop` — the inclusive order
+range). Intermediate uses this for Core systems 01–10 and Special situations 11–18; the
+split shows in the header mega menu (which then lists every guide in the level), the level
+hub and the guidebook. Groups are presentational only: the level stays one sequence of 18
+and no new `level` value is created.
+
 ### Safety track — `_guides/staying-safe/<pathway>/<slug>.md`
 
 A parallel branch, deliberately outside the three levels so it never appears in the
@@ -208,6 +215,10 @@ reading_time: 6
 layout: guide-safety
 ---
 ```
+
+Safety orders run 01–04 online and 01–03 in person (seven guides across the two pathways).
+`_build/migrate.py` maps each order to a stage through `SAFETY_STAGES`, so a new order needs
+an entry there before the source will validate.
 
 Permalinks are `/guides/staying-safe/<pathway>/<slug>/`. The hub is
 `/guides/staying-safe/` (`layout: safety-hub`), each branch has a page at
