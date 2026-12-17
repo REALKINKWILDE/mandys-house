@@ -276,8 +276,10 @@
 .reader-continue {
   display: grid;
   gap: 0.35rem;
-  padding-block: var(--space-m);
-  border-block-end: var(--border-w) solid var(--line);
+  margin-block: var(--space-l);
+  padding: var(--space-m);
+  border: var(--border-w) solid var(--line-strong);
+  border-inline-start: 4px solid var(--accent);
   background: var(--surface);
 }
 

@@ -274,8 +274,9 @@
   }
 
   function renderHomeCard() {
-    /* The home page is the only page whose first block is `.hero`. */
-    var anchor = doc.querySelector("main#main > .hero");
+    /* Place the card under the whole hero band (hero, facts bar and photo strip). */
+    var anchor =
+      doc.querySelector("main#main > .hero__strip") || doc.querySelector("main#main > .hero");
     if (!anchor || !anchor.parentNode) return;
     if (doc.querySelector(".reader-continue")) return;
     var target = continueTarget();
@@ -330,7 +331,7 @@
     card.appendChild(title);
     card.appendChild(meta);
     card.appendChild(row);
-    anchor.parentNode.insertBefore(card, anchor);
+    anchor.parentNode.insertBefore(card, anchor.nextSibling);
   }
 
   /* ── checklists ──────────────────────────────────────────────────────── */
