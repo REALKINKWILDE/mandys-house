@@ -3,54 +3,72 @@ title: "Tokens, Pricing & Your Tip Menu"
 level: starter
 order: 7
 subtitle: "Where the money is actually made."
-description: "Learn what a token is worth, how to build a Tip Menu that viewers can buy from, and how to price private shows, group shows, and the Fan Club."
-reading_time: 5
+description: "Learn what a token is worth, how to build a Tip Menu that viewers can buy from, and how to price private shows, group shows and the Fan Club."
+reading_time: 7
 related:
   - advanced-pricing
   - offer-architecture
   - fanclub-recurring-revenue
-date: 2026-12-15
+  - converting-viewers
+date: 2026-12-17
 ---
-Stripchat states that **1 token is worth USD 0.05 to the model**. That value sets every price on your Tip Menu. This guide covers the token value, the Tip Menu rule that catches new models, and how to price the main offers.
+Stripchat states that **1 token is worth USD 0.05 to the model**, and that value sets every price on your Tip Menu. This guide covers the arithmetic, the Tip Menu rule that catches new models, and how to price the main offers. If the platform is new to you, start with [how Stripchat works]({{ '/guides/starter/how-stripchat-works/' | relative_url }}).
 
 ## Convert tokens to money before you set a price
 
-Every token price has a USD value. Use the value to check the price before you publish it.
+Every token price has a USD value, so convert each price before you publish it. The calculation is tokens × USD 0.05, and the result is a gross platform value rather than take-home pay.
 
-- A 10-token item returns USD 0.50 to you.
-- A 100-token item returns USD 5.00.
-- A 500-token night returns USD 25.00 before tax.
-
-The calculation is tokens × USD 0.05. The result is a gross platform value, not take-home pay and not a forecast. Keep the conversion in mind when you look at a menu of round token numbers.
-
-## Why the Tip Menu matters
-
-Stripchat's StripScore article lists a **well-described Tip Menu** among its factors. A Tip Menu also removes friction. A viewer sees the activity and the price. The viewer pays without asking. You set the price in advance, so no viewer has to negotiate with you.
+- A 10-token item returns USD 0.50 to you, and a 20-token item returns USD 1.00.
+- A 100-token item returns USD 5.00, and a 500-token night returns USD 25.00 before tax.
 
 ## The Tip Menu rule new models miss
 
-Stripchat's Tip Menu article says that the model is obliged to perform an activity after a viewer pays for the activity through the Tip Menu. Two consequences follow.
+Stripchat's Tip Menu article states that you must perform an activity after a viewer pays for it through the Tip Menu.
 
-- **List only activities you are willing and able to perform.** A paid request can arrive on a difficult day, from any viewer. Do not list an activity for the price you would accept only in a good mood.
-- **Use Stripchat's support and refund process if you cannot fulfill a request.** Do not improvise a substitute and do not accept payment outside the platform.
+- **List only activities you will perform on a bad day.** A paid request can arrive on any day, from any viewer, so do not price for your best mood.
+- **Refund within 20 minutes if you cannot deliver.** Stripchat lets you refund tokens received in the last 20 minutes from your Earnings page. Open Earnings, find the transaction, and choose Refund Tokens to User from the three-dot menu.
+- **Do not refund outside the platform.** After 20 minutes a refund is not possible, and payment outside the platform is not an alternative.
 
-A short menu you can always deliver works better than a long menu you resent.
+The full procedure, and why a late refund is not possible, is in [the Tip Menu rule that limits every rung]({{ '/guides/intermediate/offer-architecture/' | relative_url }}). A short menu you can always deliver works better than a long menu you resent.
+
+## What not to list
+
+- **Anything you would refuse at that price.** A high price does not make a disliked task easier to perform, so remove the item instead.
+- **Anything that needs a person who is not approved on your account.** Every person on camera must be verified on that account, so a guest needs their own documents first.
+- **Anything that breaks the Community Guidelines.** In-person meetings, private contact details and payment outside tokens are the common cases in a Tip Menu.
+- **Anything that needs equipment or a skill you do not have yet.** Remove the item from the menu until you can deliver it reliably.
+
+## Build the menu in 5 steps
+
+Build the first version in this order.
+
+{:.steps}
+
+1. **Write the activities you will always perform** on a bad day ([the Tip Menu rule](#the-tip-menu-rule-new-models-miss)).
+2. **Convert each idea to USD** with tokens × USD 0.05 before you pick a token number ([token arithmetic](#convert-tokens-to-money-before-you-set-a-price)).
+3. **Set 2 or 3 impulse items** at the lowest price you will accept for a quick task.
+4. **Set 3 mid-tier items** that you can repeat several times in one stream ([the tier shape](#design-the-menu-in-tiers)).
+5. **Add 1 anchor item** above the mid tier, then write one plain description for every item.
 
 ## Design the menu in tiers
 
-A menu with an easy entry point and a clear top price is easier to buy from.
+Stripchat lists a well-described Tip Menu among the factors behind StripScore ([how StripScore works]({{ '/guides/starter/understanding-stripscore/' | relative_url }})). A clear price also removes a question from the room.
 
 - **2 or 3 impulse items.** Low price, quick to deliver, easy to accept.
-- **A few mid-tier items.** These do most of the selling.
+- **3 mid-tier items.** These do most of the selling.
 - **1 or 2 anchor items.** A higher price makes the mid-tier items look reasonable.
+
+An anchor is a real activity at a real price, so list one you would actually perform. If no activity deserves the top price, leave the anchor out.
 
 - **Describe what happens.** "Spin the wheel and I do what it lands on (30 tokens)" tells a viewer what they buy. "Wheel: 30 tokens" does not.
 - **Name each activity plainly.** An ambiguous item gets a question, not a payment.
-- **Keep the list short.** A menu of 30 options makes the choice harder.
+- **Keep the list to 12 to 18 items.** Stripchat's Tip Menu article says up to 50 activities, and you can save up to 5 presets. The Broadcasting overview says up to 30. Check the counter in My Show Controls before you build a longer list.
 - **Bundle on purpose.** Offer 3 of an activity for a small saving, or use a Goal for a set of photos.
-- **Use a Goal** to give spending a target. An Epic Goal can keep collecting while you are offline.
+- **Use a Goal** to give spending a target. An Epic Goal can keep collecting while you are offline, and Stripchat starts one at 2,000 tokens, which is USD 100.00.
 
 {% include figures/menu-ladder.html caption="Example: the shape of a menu. The middle tier does most of the selling, and the anchor above it makes the middle look reasonable." %}
+
+Later you can [test prices and structure the Tip Menu in bands]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}).
 
 ## Example menu (adapt the items and prices)
 
@@ -64,23 +82,31 @@ A menu with an easy entry point and a clear top price is easier to buy from.
 | Extended request | 100 | USD 5.00 | Anchor |
 | Private show | your rate | your rate | Separate offer |
 
-Treat the table as a shape, not a script. The shape is 2 or 3 cheap items, 3 mid-tier items that do most of the work, and 1 anchor above them. Convert each row to currency before you publish the menu, so you know what a "small" request pays.
+Treat the table as a shape, not a script. Convert each row to currency before you publish the menu, so you know what a "small" request pays.
 
 Four complete menus (non-nude, soft and sensual, teasing to nude, and kink) are in [Tip Menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}). Adapt the items and prices to your comfort, your time, and what viewers buy.
 
-If you are moving from a non-nude menu to nude, do not swap the whole menu at once. Add one rung, keep 12–18 items, and check sales for a week or two. The [non-nude vs nude comparison]({{ '/resources/tip-menu-templates/#non-nude-vs-nude' | relative_url }}) sets out the stages and price bands.
+If you are moving from a non-nude menu to nude, do not swap the whole menu at once. Add one rung, keep 12–18 items, and check sales for a week or two. The non-nude and nude comparison in Tip Menu templates sets out the stages and price bands.
+
+## Worked example: one evening on a small menu
+
+Example: a viewer buys 1 shout-out, 2 small requests, 1 toy control and 1 extended request in one evening. That is 10 + 60 + 75 + 100 = 245 tokens, which returns USD 12.25 before tax.
+
+A 12-minute private show at 14 tokens per minute adds 168 tokens, or USD 8.40. That rate is USD 0.70 per minute.
+
+Together the evening is 413 tokens, or USD 20.65 before tax, payout fees and currency conversion. These numbers are an example rather than a forecast, because a slow evening can end at 0 tokens.
 
 ## Private, group, and ticket shows
 
-- **Private show.** One-to-one paid time at your per-minute rate. Depending on your settings, other viewers may watch without chatting.
+- **Private show.** One-to-one paid time at your per-minute rate, and other viewers may watch without chatting depending on your settings.
 - **Group show.** Several paying viewers at once, billed per minute.
-- **Ticket show.** A fixed entry price instead of a per-minute rate.
+- **Ticket show.** A fixed entry price instead of a per-minute rate, paid in the public chat before the show starts.
 
-Start with one of these. Set the price as a clear step above your menu prices, not as a slightly larger tip.
+Start with one of these, and set the price as a clear step above your menu prices rather than a slightly larger tip. Check the per-minute number in USD before you publish it, because a rate that looks small in tokens adds up over 20 minutes.
 
 ## Fan Club
 
-Stripchat's ways-to-earn article lists the Fan Club as an earning route. A Fan Club is a subscription with tiers you define. A small group of members gives you income that does not depend on every new session. Decide what a member receives before you set the price: your attention, early access, polls, or exclusive content.
+Stripchat's ways-to-earn article lists the Fan Club as an earning route. A Fan Club is a subscription with tiers you define, and it gives you income that does not depend on every new session. [How the Fan Club works]({{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}) covers the tiers, the perks and how renewal works.
 
 ## Pricing habits
 
@@ -89,26 +115,30 @@ Stripchat's ways-to-earn article lists the Fan Club as an earning route. A Fan C
 - **Raise prices in small steps** as demand grows. Underpricing is a common mistake.
 - **Keep any scarcity claim true.** A "tonight only" offer works only when the offer is real.
 
+Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewers/' | relative_url }}) for the scripts that go with these prices.
+
 ## Common mistakes
 
 - Setting prices by the token number instead of the USD value.
 - Listing activities with no description.
-- Adding an activity you dislike because the price looks good.
+- Pricing a private show as a slightly larger tip rather than a per-minute rate.
 - Never checking prices again after month one.
 - Treating private shows and the Fan Club as optional extras rather than higher-value offers.
 
 ## Checklist
 
-- [ ] Tip Menu built in tiers, with every item described.
-- [ ] Prices converted to USD before deciding.
-- [ ] Only activities I will actually perform are listed.
-- [ ] One anchor item.
-- [ ] A Goal set (Epic Goal optional).
-- [ ] One private-style offer priced.
-- [ ] Fan Club tiers and benefits defined.
+- [ ] My Tip Menu is built in tiers, and every item has a plain description.
+- [ ] I converted every price to USD before I decided on it.
+- [ ] I listed only activities I will actually perform.
+- [ ] I have 1 anchor item above the mid tier.
+- [ ] I have set a Goal, with an Epic Goal as an option.
+- [ ] I have priced 1 private-style offer per minute.
+- [ ] I have defined my Fan Club tiers and their benefits.
 
 ## Sources
 
-- Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
-- Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 3 December 2026).
+- Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) and [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (checked 17 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
+- Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) and [What is Epic goal](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).

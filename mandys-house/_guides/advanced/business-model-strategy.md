@@ -1,86 +1,133 @@
 ---
-title: "Business Model & Long-Term Strategy"
+title: "Cam Business Model: Revenue Mix and Strategy"
 level: advanced
 order: 1
 subtitle: "Decide what business you are in, then steer it with numbers."
-description: "Run your channel as a business: choose an audience, choose a revenue mix on purpose, and track a small set of numbers you can act on."
-reading_time: 4
+description: "Run your channel as a business: choose a revenue mix on purpose, plan for uneven months, and steer by a few numbers you can actually act on."
+reading_time: 6
 related:
   - financial-management
   - offer-architecture
   - longevity-sustainability
-date: 2026-12-15
+  - getting-discovered
+date: 2026-12-17
 ---
-A channel that earns from 5 sources by accident is harder to run than one that earns from
-2 on purpose. At this level you are running a channel rather than a single stream.
+A channel that earns from 5 sources by accident is harder to run than one that earns from 2 on purpose. At this level you run a channel rather than a single stream.
 
-Write the plan on one page: who you serve, how money arrives, what the work costs, and
-what is holding you back.
+Write the plan on one page: who you serve, how money arrives, what the work costs, and what is holding you back.
 
 ## The one-page model
 
-Six lines cover the model:
+Eight lines cover the model:
 
 - **Value proposition:** what you offer and to whom (I1).
 - **Audience:** the regular viewer you build for. "Everyone" is not an audience.
 - **Revenue mix:** how money arrives, with proportions.
-- **Cost structure:** fixed costs such as internet, tools and software; variable costs
-  such as props, marketing and help.
+- **Cost structure:** fixed costs such as internet and software; variable costs such as
+  props and help.
 - **Moat:** why a viewer chooses you and stays. Persona, community, format and consistency
   build one.
+- **Visibility:** how a new viewer finds you, and the schedule that helps them find you
+  again.
+- **Trend:** the one number you compare with your own last month, never with the top room.
 - **Constraint:** the single thing limiting growth now.
 
-Example: "I stream 3 evenings a week for viewers who want conversation and slower shows.
-60% of income comes from private shows. My limit is that a viewer who arrives while I am
-offline finds nothing to do."
+Example: "I stream 3 evenings a week for viewers who like slower shows. Most of my income
+is private shows. My limit is the viewer who arrives while I am offline."
 
 If you cannot name the constraint, you have a schedule rather than a strategy.
 
+## Growth stages in real life
+
+Channels grow in 4 loose stages. The calendar is not the judge.
+
+- **Cold start:** a quiet room, a few viewers, a profile still being finished.
+- **First regulars:** a few names return, and income moves, dips and moves again.
+- **Steady:** a schedule you can keep, a mix that pays, weeks that look alike.
+- **Scale:** new formats, higher prices, help, or content that sells while you are offline.
+
+A new channel is thinnest at the start. If month 4 still looks like a cold start, change one
+thing. Some build regulars in weeks, and some need months.
+
+## Luck is real, and uneven
+
+Some models get a generous regular in week 1. Others sit at 4 viewers for a month. A clip
+travels, a viewer arrives with tokens, or nobody comes on your best-prepared night.
+
+Luck is not a measure of beauty or effort. The model who got lucky early and the one still
+waiting are equally worth watching.
+
+You cannot schedule luck. You can be ready, findable, present and back next week. Focus on what you can control.
+
+## Why revenue is uneven
+
+One private show can change a week. So can a payday lull, a holiday or a regular who is
+away. Stripchat's earnings statistics article averages hourly earnings over the last 30
+hours of streaming. Read that number as a recent signal, not a rank.
+
+Judge a month by its total. Keep a buffer for quiet weeks, and do not rewrite the plan
+after one slow night. If money is a real problem, a backup plan is sensible. That is not
+failure.
+
+## Keep visibility in the plan
+
+A channel nobody can find is hard to grow. Keep a schedule you can hold, and publish it.
+Stripchat's traffic article says more hours and a steady schedule can improve a model's
+position. We recommend a schedule you can repeat safely, and stopping when rest is needed.
+
+Stripchat's StripScore article lists profile tools, such as Tip Menu, Topic, Goal and
+gallery, as factors in the score (how StripScore works).
+
+Post outside the platform, so a search for your name finds you
+([getting discovered]({{ '/guides/starter/getting-discovered/' | relative_url }})).
+
+## Measure your own trend
+
+Compare with you, last month. Write 4 numbers weekly: hours, revenue per hour, returning
+viewers and spenders. Then ask if the line is up, flat or down over 4 weeks. When a change
+looks promising, learn how to [run controlled tests and keep a log]({{ '/guides/advanced/data-experimentation-scale/' | relative_url }}).
+
 ## Choose the revenue mix
 
-Stripchat's ways to earn page lists every route. You do not need all of them. Pick 2 or 3
-and write down why each one is in the mix.
+Stripchat's ways to earn page lists every route. Pick 2 or 3 and write down why each is in
+the mix.
 
 | Route | Role | What it asks of you |
 |---|---|---|
 | Tips and Tip Menu | Daily | Volume and habit. Accepted Tip Menu requests must be performed |
 | Private, group and ticket shows | High value per session | Pacing, ratings, time |
 | Fan Club | Recurring | Perks you deliver every month |
-| Albums and recorded content | Semi-passive | Production time. Earns while you are offline |
+| Albums and recorded content | Semi-passive | Production time. Earns offline |
 | Referral | Occasional | Low effort, little control over the result |
 | Contests | Opportunistic | A bonus, not a plan |
+
+Each route asks for a different viewer stage. Learn how to [move viewers through the revenue stages]({{ '/guides/advanced/lifecycle-conversion/' | relative_url }}) before you set proportions.
 
 Set target proportions, for example 40% tips, 30% private shows and 30% recurring income.
 Review the proportions each quarter. Treat them as a design decision, not a forecast.
 
-Example: a quarterly target of 30% recurring income against 400,000 tokens means recurring
-income must reach 400,000 × 0.30 = 120,000 tokens.
-
 ## Plan the year in 4 phases
 
-Run the year as 4 quarters, roughly. You can shorten or repeat a phase. Know which phase
-you are in, because the right decision differs in each.
+Run the year as 4 quarters, roughly. Know which quarter you are in.
 
-- **Stabilise:** a schedule you can keep, a complete profile, an offer ladder that
-  converts, a predictable baseline. Aim for reliability, not growth.
+- **Stabilise:** a schedule you can keep, a complete profile, [an offer ladder that works]({{ '/guides/intermediate/offer-architecture/' | relative_url }}),
+  and a predictable baseline. Aim for reliability, not growth.
 - **Grow:** content, discovery, audience reach.
-- **Scale:** raise a price where your numbers support the rise. Add formats. Add leverage,
-  such as content that keeps selling or a person who helps (A5, A6).
-- **Optimise:** margins, retention, systems. Plan next year with real numbers.
+- **Scale:** raise a price when your numbers support it. Add formats, content that keeps
+  selling, or a person who helps (A5, A6).
+- **Refine:** margins, retention and systems. Plan next year with real numbers.
 
 ## Steer by 6 numbers
 
-- **Revenue per hour.** This is the operating number. Stripchat's description of StripScore
-  says revenue accounts for roughly 50 to 80% of the score. That is the platform's own
-  description, not a promise of placement.
+- **Revenue per hour.** This is the operating number, and the largest input to StripScore. The
+  [StripScore guide]({{ '/guides/starter/understanding-stripscore/' | relative_url }}) sets out the published weighting.
 - **Recurring revenue:** members × tier price in tokens.
 - **Churn:** members who did not renew ÷ members due to renew.
 - **Average transaction value:** tokens ÷ number of paying viewers.
 - **Returning-viewer rate:** viewers who returned ÷ viewers who visited.
 - **Effective hourly profit:** net profit ÷ all hours worked (I10).
 
-Review inputs each week: hours, revenue per hour, conversions. Review the trajectory each
-month: profit, retention, churn.
+Learn how to [track monthly numbers and reserves]({{ '/guides/intermediate/financial-management/' | relative_url }}) in the financial management guide.
 
 ## Fix the bottleneck, not your favourite task
 
@@ -89,16 +136,15 @@ Ask each month: which single limit is holding growth back?
 - **Few viewers** → discovery and content (I6).
 - **Viewers but few spenders** → offers, Tip Menu and pricing (I2, I3).
 - **Spenders who do not return** → retention (A3).
-- **Good numbers, no energy left** → help and leverage (A5, A6, A8).
+- **Good numbers, no energy left** → help and a better system (A5, A6, A8).
 
 The task you enjoy most is usually the part that already works.
 
 ## Risks you can plan for
 
-- **Platform dependency.** Stripchat sets the rules, the features and the ranking. Keep
-  your brand, your skills and your viewer relationships portable, and follow the rules.
-- **Reputation.** Your persona is the asset. How you treat collaborators and viewers stays
-  with you.
+- **Platform dependency.** Stripchat sets the rules and the ranking. Keep your brand, skills
+  and viewer relationships portable.
+- **Reputation.** Your persona is the asset. How you treat people stays with you.
 - **Cash.** Several months of essential costs in reserve (I10).
 - **Compliance.** Structure, tax and records. Read the legal and tax guide (A7) before you
   need it.
@@ -107,9 +153,11 @@ You cannot remove these risks. You can meet them with a plan rather than a surpr
 
 ## Write your plan
 
-> Mission: \_\_\_\_. Audience: \_\_\_\_. Revenue mix targets: \_\_\_\_. Twelve-month goal:
-> \_\_\_\_. This quarter's priority: \_\_\_\_. Weekly KPIs: \_\_\_\_. Biggest risk:
-> \_\_\_\_.
+> Mission: \_\_\_\_. Audience: \_\_\_\_. Revenue mix targets: \_\_\_\_. Visibility route and
+> schedule: \_\_\_\_. Weekly trend number: \_\_\_\_. Twelve-month goal: \_\_\_\_.
+> This quarter's priority: \_\_\_\_. Biggest risk: \_\_\_\_.
+
+If you are still in month 1, [start with the 30-day launch plan]({{ '/guides/starter/30-day-launch-plan/' | relative_url }}) before you write this page.
 
 ## Common mistakes
 
@@ -117,19 +165,22 @@ You cannot remove these risks. You can meet them with a plan rather than a surpr
 - Adding revenue sources before the first one works.
 - Tracking revenue without profit.
 - Depending on one route for all of your income.
-- Adding hours instead of leverage.
+- Adding hours instead of a better system.
+- Comparing a normal week with someone else's best night.
 
 ## Checklist
 
-- [ ] One-page model written.
+- [ ] One-page model written and phases sketched.
 - [ ] Revenue mix targets set.
-- [ ] Four quarterly phases sketched.
+- [ ] Visibility route and consistent schedule written down.
+- [ ] Own 4-week trend recorded each week.
 - [ ] Weekly and monthly reviews scheduled.
 - [ ] Current bottleneck named.
 - [ ] Risk and buffer plan in place.
 
 ## Sources
 
-- Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [How to get more traffic and become a successful Model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).

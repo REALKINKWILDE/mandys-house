@@ -1,26 +1,29 @@
 ---
-description: "Submit My.Club identity documents, clear the review, then set membership prices, club photos, trial links and country blocks."
+description: "Submit My.Club identity documents, clear the review, set membership prices for 1 to 12 months, and add club teasers, trial links and country blocks."
 related:
-  - what-is-myclub-for-stripchat-models
-  - connect-myclub-to-stripchat
-  - myclub-import-content
   - myclub-rules-privacy
-date: 2026-12-16
+  - myclub-earning-features
+  - myclub-promotion-referrals
+  - what-is-myclub-for-stripchat-models
+date: 2026-12-17
 ---
 # 3. Verify Your Identity and Set Up My.Club
 
 *Pathway: My.Club · Verify first, then set the club live with clear prices and limits.*
 
-Until a reviewer approves your identity documents, the Pricing tab stays locked. Your posts stay visible only to you. Submit the documents first, then set the price and the club details.
+Until a reviewer approves your identity documents, the Pricing tab stays locked, and your posts stay visible only to you. Submit the documents first, then set the price and the club details.
+
+Read [what My.Club is for Stripchat models]({{ '/guides/myclub/what-is-myclub-for-stripchat-models/' | relative_url }}) first if you have not decided whether to open a club. This guide starts after that decision.
 
 ## Before you start
 
-- You must be 18 or older. My.Club states this rule for all creators.
+- You must be 18 or older, and My.Club states this rule for all creators.
 - Your identity must match the identity document you upload.
 - My.Club allows one verified creator account per person.
-- An account can hold one verified person. Accounts that use a 3D or cartoon character also need one verified person.
+- An account can hold one verified person, and accounts that use a 3D or cartoon character also need one verified person.
 - Have your identity document ready, and read the photo instructions in the form. Required photos can differ by document type.
 - Have a creator account ready. Guide 2 covers [connecting My.Club to your Stripchat account]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}).
+- Use a unique password and a separate email address for My.Club. Our guide to [account security on Stripchat]({{ '/guides/starter/signup-verification-security/' | relative_url }}) covers the same habits.
 
 ## Verify your identity and activate the club
 
@@ -35,41 +38,96 @@ My.Club keeps document approval and price activation on one path. Follow the ord
 5. **Choose a monthly membership price** in the Pricing tab, then click **Save & Activate**.
 6. **Add plans for 3, 6 and 12 months**, then click **Save & Activate** again. My.Club offers these plans only after the monthly plan is active.
 
+My.Club help gives no review time for documents, so check the review status on the page before you plan a launch date. If the review is slow, email help@my.club.
+
+## The 5-post limit before approval
+
+An account without approved documents can create only 5 posts, and My.Club says these posts are visible only to you. This is a limit on posts, not on drafts or notes.
+
+Use the 5 posts with care.
+
+- **Post 1**: a teaser post, because a visitor can see it after approval.
+- **Posts 2 to 4**: membership posts, so a new member finds a club with content.
+- **Post 5**: your best set, or a secret post to test a price.
+
+My.Club shows the label "invisible" on posts that other people cannot see yet, because the documents are not approved. My.Club's article says your posts become visible to others only after it approves the documents.
+
+Do not open a second account to get more posts. My.Club allows one verified creator account per person. Email help@my.club if the limit blocks you.
+
 ## If your documents are rejected
 
 My.Club sends an email with the rejection reason. Read the reason, fix that specific problem, and upload new photos in the Documents tab. Contact help@my.club if the email does not explain the problem. Never put your password or a login code in a support message.
 
 Do not create a second creator account after a rejection. A rejection can be fixed inside the same account, and My.Club permits one verified creator account per person.
 
+## Common rejection reasons
+
+- **The identity does not match.** The name and date of birth must match your document. My.Club's rules state this requirement.
+- **Photos are missing or unclear.** Read the list beside the upload field.
+- **A second account exists.** My.Club allows one verified creator account per person, and one verified person per account.
+- **The photo set is wrong.** Content can fail review with a short summary in your notifications and the full reason on the post.
+
+If you think a reviewer made a mistake, email help@my.club.
+
 ## What approval changes
 
-Approval is what lets people join your club and see your content. Until then, you can prepare posts, but other people cannot see them.
+Approval is what lets people join your club and see your content, because until then other people cannot see your posts.
 
-A third-party guide from FLASH Model Pay reports a limit of five posts for an unapproved account. The My.Club help articles checked for this guide do not give that number. Ask My.Club support if a post limit blocks you, and do not open a second account to avoid the limit.
-
-After approval you can [import content from Stripchat and other platforms]({{ '/guides/myclub/myclub-import-content/' | relative_url }}) to fill the club.
+After approval you can [import content from Stripchat and other platforms]({{ '/guides/myclub/myclub-import-content/' | relative_url }}) to fill the club. Approval also lets My.Club pay you. Check [where the money is paid]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) before you choose a payout method.
 
 ## Set the membership price
 
-The monthly plan is the first plan you activate. After the monthly plan is active, My.Club shows options to add plans for 3, 6 and 12 months. My.Club asks you to click **Save & Activate** after you change a plan, and both official articles repeat that reminder.
+The monthly plan is the first plan you activate. After the monthly plan is active, My.Club shows options to add plans for 3, 6 and 12 months.
 
-We recommend one clear monthly price at the start. Add longer plans when you have a reason for each one. Guide 5 covers [the other ways to earn on My.Club]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}), so this guide stops at the price itself.
+My.Club's Help Centre says a membership renews every 1, 3, 6 or 12 months, depending on the plan the fan chooses.
+
+- **1 month**: the lowest commitment for a new member.
+- **3 months**: a middle option for a fan who has stayed a month or two.
+- **6 months**: a longer promise. Offer it when you have a plan for half a year.
+- **12 months**: the longest promise. Offer it only if you can deliver for a year.
+
+A longer plan at a low monthly price is a long promise. We recommend starting with the monthly plan alone, then adding a longer plan when your own numbers give you a reason. Click **Save & Activate** after any change.
+
+Guide 5 covers [the other ways to earn on My.Club]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}), so this guide stops at the price itself.
 
 ## Club photos, cover and teasers
 
-Profile photos and cover photos must not contain nudity. The same rule covers teaser posts and stories. Post only content you own, and keep watermarks or logos of other people and companies off your posts. If another person appears in a post, My.Club requires a Connected Creators connection or a release. [Guide 9]({{ '/guides/myclub/myclub-rules-privacy/' | relative_url }}) sets out the full content and consent rules.
+Profile photos and cover photos must not contain nudity. The same rule covers teaser posts and stories. The [My.Club rules, consent and privacy guide]({{ '/guides/myclub/myclub-rules-privacy/' | relative_url }}) sets out the full content and consent rules.
+
+A teaser post is the public face of the club. My.Club shows a teaser to anyone on the internet, including a visitor with no account. You can pin it to the top of your feed, so it is the first thing a visitor sees.
+
+Example: a teaser post with 2 photos from a recent shoot, both suitable for a public page. The caption says what a member receives this month.
+
+Rules to check before you upload:
+
+- Post only content you own. Keep watermarks or logos of other people and companies off your posts.
+- If another person appears in a post, My.Club requires a Connected Creators connection or a release.
+- Keep the best work behind membership or a secret post. A public teaser should not give the set away.
 
 ## Create a free trial link
 
-You can create a trial link from the Pricing tab. Scroll to the **Free Trial Membership** block and click **Create Trial Link**. Fill in 3 fields: how many people can use the link, when the link expires, and the length of the free trial. A free trial can last 7 days at most. Click **Create Link** to confirm, then use the copy icon to share the link and the trash icon to delete it.
+You can create a trial link from the Pricing tab. Scroll to the **Free Trial Membership** block and click **Create Trial Link**. Fill in 3 fields: how many people can use the link, when the link expires, and the length of the free trial. A free trial can last 7 days at most. Click **Create Link** to confirm, then copy the link with the copy icon.
 
-We recommend a people cap and an expiry date on every trial link. Both limit how many people can open your club for free.
+We recommend a people cap and an expiry date on every trial link, because both limit how many people can open your club for free. A trial link is an invitation, not a result. Some people will look and leave. That is normal, and it is not a verdict on your content.
+
+Learn how to [share your free trial link]({{ '/guides/myclub/myclub-promotion-referrals/' | relative_url }}) and where to post it.
 
 ## Hide the profile from selected countries
 
 You can block countries in **Account Settings**. Scroll to **Banned Countries**, start typing the country name, select it from the list, then click **Save**. A visitor in a blocked country sees that the account is unavailable.
 
-Country blocking is a visibility control, not anonymity. A VPN can bypass the block, and a visitor in an allowed country can still record the screen. Review the list again after any post that hints at your location.
+Country blocking is a visibility control, not anonymity: a VPN can bypass it and anyone can record the screen. Review the list again after any post that hints at your location. Our guide to [doxxing, harassment and leaks]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}) covers what to do if a block is not enough.
+
+## Your first week
+
+This order is a recommendation, so move a step when your own week allows it.
+
+- **Day 1**: submit the documents, then check the review status.
+- **Day 2**: write the 5 allowed posts while you wait. Choose 1 teaser and 2 membership posts.
+- **Day 3**: after approval, set the monthly price and click **Save & Activate**. Add the 3, 6 or 12-month plan only if you have a reason, then save again.
+- **Day 4**: check profile photo, cover photo and teaser post for nudity and watermarks.
+- **Day 5**: create a trial link with a people cap, an expiry date and 7 days or less.
+- **Day 6**: review Banned Countries, then open your Statistics page.
 
 ## Checklist
 
@@ -77,18 +135,26 @@ Country blocking is a visibility control, not anonymity. A VPN can bypass the bl
 - [ ] The name on my identity document matches the Owner information I entered.
 - [ ] Photos uploaded as the form requests.
 - [ ] Review status checked; any rejection email handled.
+- [ ] Used the 5 posts for 1 teaser and 2 membership posts.
 - [ ] Monthly price set and saved with **Save & Activate**.
 - [ ] Plans for 3, 6 and 12 months added, or deliberately left off.
-- [ ] Profile photo, cover photo, teaser posts and stories reviewed for nudity.
+- [ ] Profile photo, cover photo, teaser posts and stories reviewed for nudity and watermarks.
 - [ ] Trial link created with a people cap, an expiry date and a trial of 7 days or less.
 - [ ] Banned Countries reviewed.
 
 ## Sources
 
-- My.Club Help Center — [How do I start my own club?](https://help.my.club/hc/en-us/articles/4405384574097-How-do-I-start-my-own-club) (checked 16 December 2026).
-- My.Club Help Center — [How to submit documents for approval?](https://help.my.club/hc/en-us/articles/4405391160081-How-to-submit-documents-for-approval) (checked 16 December 2026).
-- My.Club Help Center — [My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) (checked 16 December 2026).
-- My.Club Help Center — [How to set a monthly membership fee for my club?](https://help.my.club/hc/en-us/articles/4405384773521-How-to-set-a-monthly-membership-fee-for-my-club) (checked 16 December 2026).
-- My.Club Help Center — [How to create free trial links?](https://help.my.club/hc/en-us/articles/10905639728145-How-to-create-free-trial-links) (checked 16 December 2026).
-- My.Club Help Center — [How can I block users by certain countries?](https://help.my.club/hc/en-us/articles/4566901505681-How-can-I-block-users-by-certain-countries) (checked 16 December 2026).
-- FLASH Model Pay — [Verify My.Club creator documents](https://flashmodelpay.com/help-centre/platforms/myclub/myclub-creator-document-verification) (third-party guide, checked 16 December 2026).
+The dates below record when each source was checked for this guide.
+
+- My.Club Help Centre — [How do I start my own club?](https://help.my.club/hc/en-us/articles/4405384574097-How-do-I-start-my-own-club) (checked 17 December 2026).
+- My.Club Help Centre — [How to submit documents for approval?](https://help.my.club/hc/en-us/articles/4405391160081-How-to-submit-documents-for-approval) (checked 17 December 2026).
+- My.Club Help Centre — [I can't make any more posts. Why?](https://help.my.club/hc/en-us/articles/4405384659473-I-can-t-make-any-more-posts-Why) (checked 17 December 2026).
+- My.Club Help Centre — [It says on my posts that they are invisible. Why?](https://help.my.club/hc/en-us/articles/4405384613521-It-says-on-my-posts-that-they-are-invisible-Why) (checked 17 December 2026).
+- My.Club Help Centre — [Why was my content rejected?](https://help.my.club/hc/en-us/articles/10640293847441-Why-was-my-content-rejected) (checked 17 December 2026).
+- My.Club Help Centre — [My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) (checked 17 December 2026).
+- My.Club Help Centre — [How to set a monthly membership fee for my club?](https://help.my.club/hc/en-us/articles/4405384773521-How-to-set-a-monthly-membership-fee-for-my-club) (checked 17 December 2026).
+- My.Club Help Centre — [How do I join a club?](https://help.my.club/hc/en-us/articles/4405390844945-How-do-I-join-a-club) (checked 17 December 2026).
+- My.Club Help Centre — [How to create free trial links?](https://help.my.club/hc/en-us/articles/10905639728145-How-to-create-free-trial-links) (checked 17 December 2026).
+- My.Club Help Centre — [How can I block users by certain countries?](https://help.my.club/hc/en-us/articles/4566901505681-How-can-I-block-users-by-certain-countries) (checked 17 December 2026).
+- My.Club Help Centre — [Content featuring other people](https://help.my.club/hc/en-us/articles/4411562626193-Content-featuring-other-people) (checked 17 December 2026).
+- My.Club Help Centre — [What are Teaser Posts and why do I need them?](https://help.my.club/hc/en-us/articles/16984587015185-What-are-Teaser-Posts-and-why-do-I-need-them) (checked 17 December 2026).

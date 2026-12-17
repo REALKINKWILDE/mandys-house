@@ -74,6 +74,20 @@ layout: default
             {%- endfor %}
           </ul>
         </div>
+
+        {%- assign roundup_guides = site.data.roundup_guides[page.month] -%}
+        {%- if roundup_guides and roundup_guides.size > 0 %}
+          <div class="aside-card">
+            <p class="aside-card__title">Guides for this month</p>
+            <ul class="aside-card__list">
+              {%- for g in roundup_guides %}
+                <li>
+                  <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                </li>
+              {%- endfor %}
+            </ul>
+          </div>
+        {%- endif %}
       </aside>
     </div>
   </article>

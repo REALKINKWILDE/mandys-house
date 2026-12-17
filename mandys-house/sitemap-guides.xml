@@ -7,8 +7,9 @@ sitemap: false
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {%- comment -%}
   The guide library: the three-level curriculum, the staying-safe track and
-  the My.Club pathway, plus their hub pages. Guide dates are the last-updated
-  field emitted by the generator, so they are safe to expose as lastmod.
+  the My.Club pathway, plus their hub pages. A guide's lastmod is its
+  `updated` date when the source sets one, otherwise its publish `date`;
+  the generator only emits `date` unless the guide has been revised.
 {%- endcomment -%}
   <url>
     <loc>{{ '/guides/' | absolute_url }}</loc>
@@ -35,10 +36,12 @@ sitemap: false
   </url>
 {%- assign guides = site.guides | sort: "url" %}
 {%- for g in guides %}
+  {%- if g.sitemap == false or g.noindex %}{% continue %}{% endif %}
   <url>
     <loc>{{ g.url | absolute_url }}</loc>
-    {%- if g.date %}
-    <lastmod>{{ g.date | date_to_xmlschema }}</lastmod>
+    {%- assign g_updated = g.updated | default: g.date %}
+    {%- if g_updated %}
+    <lastmod>{{ g_updated | date_to_xmlschema }}</lastmod>
     {%- endif %}
   </url>
 {%- endfor %}

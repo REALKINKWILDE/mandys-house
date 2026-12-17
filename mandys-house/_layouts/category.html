@@ -77,4 +77,22 @@ layout: default
       </p>
     </div>
   {%- endif %}
+
+  {%- assign article_guides = site.data.article_guides[page.category_slug] -%}
+  {%- if article_guides and article_guides.size > 0 %}
+    <div class="wrap page__body">
+      <section class="related related--guides" aria-labelledby="related-guides-title">
+        <h2 class="related__title" id="related-guides-title">Related guides</h2>
+        <ul class="related__list">
+          {%- for g in article_guides %}
+            <li>
+              <a href="{{ g.url | relative_url }}">
+                <span class="related__name">{{ g.title }}</span>
+              </a>
+            </li>
+          {%- endfor %}
+        </ul>
+      </section>
+    </div>
+  {%- endif %}
 </main>

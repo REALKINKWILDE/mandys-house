@@ -3,16 +3,26 @@ title: "Content Marketing & the Social Funnel"
 level: intermediate
 order: 6
 subtitle: "Build a traffic system that feeds the room, inside the rules."
-description: "Build a social funnel that leads viewers to your Stripchat profile: choose content pillars, batch one shoot, check platform rules and track clicks."
-reading_time: 4
+description: "Honest social traffic for models: the path from post to profile to room, platforms worth the effort, a 30-minute repurpose routine and why clicks stay slow."
+reading_time: 7
 related:
   - getting-discovered
-  - brand-content-scale
-  - analytics-experimentation
+  - retention-community
   - persona-brand-positioning
-date: 2026-12-15
+  - brand-content-scale
+date: 2026-12-17
 ---
 Stripchat provides traffic to your room. Some models also bring viewers from social accounts they already have. A social funnel is the path from a stranger's feed to your Stripchat profile. This guide builds that path without breaking platform rules or adding another full-time job.
+
+## Traffic reality, honestly
+
+A social post rarely fills a room on the night you post it. A post is not a switch. Many people who see a post do not click. Some who click do not arrive while you are live. That is not a failure of your content. It is how a feed works.
+
+Stripchat's help article on traffic says there is no hidden trick for traffic. Social posts work the same way: they add up over weeks, through people who see you several times. Look at a month before you judge the channel.
+
+You see other models' best posts, not their quiet weeks. You are seeing someone's best day, not her whole month. Different niches attract different audiences. Track your own numbers for your own channel.
+
+If your streams are quiet, the first fixes are the room, the schedule and the profile, not more posting. The [getting discovered guide]({{ '/guides/starter/getting-discovered/' | relative_url }}) covers the visibility that lives on the platform itself.
 
 ## The funnel
 
@@ -20,15 +30,17 @@ Stripchat provides traffic to your room. Some models also bring viewers from soc
 Awareness (social content) → Interest (profile, teaser) → Click to Stripchat → Convert
 ```
 
-Each stage has its own job. Most models only do the middle one: posting "I am live" and expecting a result.
+Each stage has its own job. A common mistake is to post "I am live" and expect the rest to happen by itself.
 
 - Awareness needs reach and a reason to look.
-- Interest needs a profile that rewards the click. A visitor should see who you are and when you are live.
+- Interest needs a profile that rewards the click. A visitor needs to see who you are and when you are live.
 - Conversion needs a clear offer and a room worth staying in.
+
+You lose viewers at every step, so fix the step that loses the most. If a post gets seen but no profile visits, the post gives no reason to look further. If the profile gets visits but no clicks to the room, the bio, the schedule or the link is unclear. If clicks arrive and nobody stays, the problem is in the room ([converting viewers]({{ '/guides/starter/converting-viewers/' | relative_url }})).
 
 ## Pick content pillars
 
-Choose 3 to 5 topics and rotate them. A list removes the blank-page problem.
+Choose 3 to 5 topics and rotate them. A list means you never start from nothing.
 
 - Personality: humour, opinions, the way you talk.
 - Niche: your interest, craft or specialism.
@@ -36,17 +48,19 @@ Choose 3 to 5 topics and rotate them. A list removes the blank-page problem.
 - Teasers: clips and stills that create curiosity without giving the show away.
 - Community: milestones, regulars, running jokes.
 
-Most posts should entertain or inform. Promotion is the smaller share. If every post is an advert, followers stop reading.
+We recommend that most posts entertain or inform. Keep promotion as the smaller share. If every post is an advert, followers stop reading. If the list feels hard to build, the [persona and niche guide]({{ '/guides/intermediate/persona-brand-positioning/' | relative_url }}) shows how to choose your niche before you post.
 
 ## Check each platform before you post
 
 Adult content rules differ by platform and change. Read the current policy before you build a routine around an account.
 
-- X: text-friendly, widely used by adult creators, good for personality and short clips. Pin your link-in-bio.
-- Reddit: niche communities with their own rules. Many subreddits ban self-promotion. Read the sidebar before posting. A ban is often permanent.
-- Instagram and TikTok: large reach, strict limits on adult content. Keep posts non-explicit, and treat the account as a door to your profile.
-- YouTube: teasers, process and personality, under the same limits.
-- Email or a newsletter: a channel you control. Keep the list in a form you can export, because a provider can close an account.
+- X: text posts work well there, and the feed suits personality and short clips. Pin your link-in-bio.
+- **Community forums:** niche communities have their own rules. Some ban self-promotion. Read the rules before posting. A ban can be permanent.
+- Instagram and TikTok: large audiences, with strict limits on adult content. Keep posts non-explicit, and use the account to send people to your profile.
+- YouTube: post teasers, process and personality, under the same limits.
+- Email or a newsletter gives you a channel you control. Keep the list in a form you can export, because a provider can close an account.
+
+If your time is short, pick 2 channels and do them well. X is one place to show personality and link out. A newsletter or Discord you already run gives you people who chose to hear from you. A third platform is worth the effort only if you can keep it going for 3 months.
 
 ## Make one shoot feed a week
 
@@ -54,11 +68,22 @@ Adult content rules differ by platform and change. Read the current policy befor
 
 1. **Plan the shoot** around 3 outputs: 1 long clip, 1 photo set and a few talking points.
 2. **Cut the long clip** into short clips, each with its own opening line.
-3. **Choose the stills** for social posts, your gallery and one paid album.
+3. **Choose the stills** for social posts, your gallery and 1 paid album.
 4. **Write 3 posts** from 1 idea: a text post, a clip and a story.
 5. **Schedule the week** in one sitting.
 
-Batching is also what makes a cadence you can keep possible.
+Repeat this workflow every week to [turn one shoot into a content pipeline]({{ '/guides/advanced/brand-content-scale/' | relative_url }}).
+
+## A 30-minute repurpose routine
+
+Set a timer once a week.
+
+1. **Minutes 0 to 5:** choose 1 thing from last week. A stream moment, a photo set, a funny reply.
+2. **Minutes 5 to 15:** cut it into 2 or 3 short clips. Trim the start hard. A slow opening loses the viewer.
+3. **Minutes 15 to 25:** write a caption for each and schedule them across the week.
+4. **Minutes 25 to 30:** check every link works on your phone, then stop.
+
+One input becomes several outputs in half an hour. If you edit for 2 hours, you are making a second job rather than a funnel.
 
 ## Make teasers that convert
 
@@ -66,23 +91,30 @@ Batching is also what makes a cadence you can keep possible.
 - Show personality and niche, not only a body.
 - Always give a route back to your profile or link-in-bio page.
 - Keep your look consistent, so people recognise you on another platform.
-- Do not post the same contact details many times in a short window. Stripchat's Community Guidelines treat repeated contact sharing as spam, and offering shows outside the platform is a violation.
+- Do not post the same contact details again and again in a short window. Stripchat's Community Guidelines treat repeated contact sharing as spam, and offering shows outside the platform is a violation.
 
 ## Link-in-bio
 
-A link-in-bio page sends a visitor to your room, your Fan Club and your social accounts. Put the most important link first. Test the page on a phone. Check it once a month. Stripchat's Community Guidelines allow you to share your own social accounts and link-in-bio page. They do not allow advertising other cam platforms, payment services or subscription sites.
+A link-in-bio page sends a visitor to your room, your Fan Club and your social accounts. Put the most important link first. Test the page on a phone. Check it once a month. Stripchat's Community Guidelines allow you to share your own social accounts and link-in-bio page. They do not allow advertising other cam platforms, payment services or subscription sites. If you run a My.Club club, you can [share a My.Club club link]({{ '/guides/myclub/myclub-promotion-referrals/' | relative_url }}) on the same page.
 
 ## Post at a cadence you can keep
 
-3 to 5 posts a week that you can repeat beats 15 posts followed by 3 quiet weeks. Choose the cadence from the time you have left after streaming and sleep.
+3 to 5 posts a week that you can repeat beat 15 posts followed by 3 quiet weeks. Choose the cadence from the time you have left after streaming and sleep.
 
-## Measure what matters
+A cadence is a promise to yourself, not a platform rule. Same days, same rough times, and a lower bar on a bad week. A quick photo with one good line counts. Missing a day is fine. Stopping for a month makes it harder to start again. If you are in your first month, you can [plan teasers in the 30-day launch plan]({{ '/guides/starter/30-day-launch-plan/' | relative_url }}).
 
-- Which posts bring profile clicks, not only likes.
-- Which platform sends viewers who spend.
-- Which format you can produce without dreading it.
+## What to do if nobody clicks
 
-Do more of the first, and less of the rest.
+- **Does the post stand alone?** A caption that only makes sense if someone knows you will not travel.
+- **Is your link easy to find?** One link in the bio, working on a phone.
+- **Were you live when they looked?** Post shortly before you go live, not days after.
+- **Are you in the right rooms?** A niche community that allows your posts beats a big platform where you are invisible.
+
+Then wait. A month of steady posts with no clicks means change the format. It is not a verdict on your worth. Two months with some profile visits means the post works and the profile or schedule needs attention. Keep a weekly note of which post brought visits, as the [analytics guide]({{ '/guides/intermediate/analytics-experimentation/' | relative_url }}) describes.
+
+A post can bring a first visit. Only the room and its people bring a second, as the [retention and community guide]({{ '/guides/starter/retention-community/' | relative_url }}) sets out.
+
+Do not buy followers or engagement. Bought numbers do not arrive in your room, and they hide the 1 signal you need: which real posts work.
 
 ## Rules that apply to every post
 
@@ -98,12 +130,14 @@ Do more of the first, and less of the rest.
 - Giving away the paid show for free.
 - A different handle and visual style on every platform.
 - Chasing likes instead of clicks and spenders.
+- Comparing your quiet week with another model's best post.
 
 ## Checklist
 
 - [ ] 3 to 5 content pillars defined.
-- [ ] Platforms chosen; current policies read.
-- [ ] Batch workflow for one shoot set up.
+- [ ] 2 channels chosen, with current policies read.
+- [ ] Batch workflow for one shoot ready.
+- [ ] 30-minute weekly repurpose slot booked.
 - [ ] One link-in-bio page, tested on a phone.
 - [ ] A cadence I can hold.
 - [ ] Profile clicks and spenders tracked by platform.
@@ -111,5 +145,6 @@ Do more of the first, and less of the rest.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Non-token payments](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (spam, off-platform advertising and allowed links; checked 17 December 2026).
+- Stripchat Help Centre — [Non-token payments](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
+- Stripchat Help Centre — [How to get more traffic and become a successful model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (traffic advice; schedule and profile tools; checked 17 December 2026).

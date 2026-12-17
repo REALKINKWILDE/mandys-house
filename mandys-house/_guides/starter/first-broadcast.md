@@ -1,26 +1,29 @@
 ---
-title: "Your First Broadcast, Step by Step"
+title: "Your First Stream on Stripchat: Step by Step"
 level: starter
 order: 8
 subtitle: "The first stream is for learning, not earning."
-description: "A plan for your first broadcast: the five-minute check, going live, talking to a quiet room, holding a boundary, and ending the stream well."
-reading_time: 3
+description: "What your first stream is really like, an opening script, a 10-minute routine for a quiet room, and what to do when nobody comes in."
+reading_time: 10
 related:
-  - equipment-tech-setup
+  - getting-discovered
   - converting-viewers
+  - how-stripchat-works
   - retention-community
-date: 2026-12-15
+date: 2026-12-17
 ---
-You may feel awkward during your first broadcast. Viewers usually notice less than you expect. The aim is to finish the stream, learn the controls, and find a routine you can repeat. Treat the first few streams as practice with an audience, not as a performance review.
+You may feel awkward during your first broadcast, and viewers usually notice less than you expect. The aim is to finish the stream, learn the controls, and find a routine you can repeat. Treat the first few streams as practice with an audience, not as a performance review, because you are allowed to be new at this.
+
+A new room often starts quiet, and it gets easier when you return long enough to learn what the room needs. A first stream with almost nobody watching is common, and regulars take months to build. This guide covers what to expect, what to say, and what to do when the counter stays low.
 
 ## The night before
 
 - Finish the profile: bio, Tip Menu, Goal and Topic, gallery, background, and schedule ([profile guide]({{ '/guides/starter/build-your-profile/' | relative_url }})).
 - Test camera, microphone, light, and connection in a private session ([equipment guide]({{ '/guides/starter/equipment-tech-setup/' | relative_url }})).
 - Decide your **limits for this stream** and write them down.
-- Write **room rules** for your room. The rules save you from improvising later.
-- If someone else will be on camera, read [guide 3: Streaming With Other People]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) and set **Current Show Persons** before you start.
-- Put water and food within reach. You will talk more than you expect.
+- Write **room rules** for your room, because the rules save you from improvising later.
+- If someone else will be on camera, read [how streaming with other people works]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) and set **Current Show Persons** before you start.
+- Put water and food within reach, because you will talk more than you expect.
 
 ## The five-minute check
 
@@ -31,9 +34,11 @@ You may feel awkward during your first broadcast. Viewers usually notice less th
 - [ ] Goal and Topic set for this session.
 - [ ] Tip Menu accurate.
 - [ ] Background loaded.
-- [ ] Phone silenced; notifications off.
+- [ ] Phone silenced and out of reach; notifications off.
 
-{% include figures/frame.html caption="Example: eye-level framing. Keep a strip of headroom above the head, put the eyes in the upper part of the frame, and let the shoulders fill the bottom." %}
+If any check fails, [set up sound, light and camera]({{ '/guides/intermediate/stream-production/' | relative_url }}) before you go live.
+
+{% include figures/frame.html caption="Example: eye-level framing. Keep a strip of headroom above the head, put the eyes in the upper third, and let the shoulders fill the bottom." %}
 
 ## Start the broadcast
 
@@ -42,64 +47,152 @@ You may feel awkward during your first broadcast. Viewers usually notice less th
 1. **Start the broadcast.**
 2. **Check the preview** for image and sound.
 3. **Check your chat and moderation settings.**
-4. **Say hello to an empty room.** Viewers arrive quietly, and a room that looks inactive stays empty.
-5. **Introduce yourself briefly.** Say who you are, what you are doing tonight, and the Goal.
+4. **Say hello to an empty room**, because viewers arrive quietly and a greeting starts the show.
+5. **Introduce yourself briefly**, with who you are, what you are doing tonight, and the Goal.
 6. **Mention the Tip Menu once**, in a casual way.
 
-## Talk while the room is quiet
+## What the first streams are really like
 
-- **Describe what you are doing.** Say what you are doing, what you are thinking, and what comes later.
-- **Act as if the room is full.** A viewer is often watching without typing.
-- **Ask easy questions.** If nobody answers, answer the questions yourself.
-- **Greet a viewer by name** when they speak. Viewers notice when you use their name.
+Expect a small room, because many new rooms see few viewers in the first weeks. Some nights you see 1 person, and that person leaves after a minute. This is a usual starting point, not a signal that something is wrong with you.
+
+A low first month is common, and a new account has no history with viewers yet. The room is new, the routine is unfinished, and nobody has you in their Favorites. None of that says anything about your looks, and the same room a month later can look completely different.
+
+Some models get a busy first week, and others do not, but neither group is more beautiful or more worthy. Luck arrives unevenly: a clip travels, a viewer with tokens arrives, or a good time slot opens.
+
+One hour is a short test, and regulars take months to build. Every body type has an audience, and a feature you feel unsure about can be part of your brand. You can have fun while the room is small.
+
+## The phone, the muted mic and the off-camera problem
+
+A viewer sees the picture and hears the sound before reading chat, so a model who scrolls her phone looks like she is waiting. A model talking to someone else with a muted microphone looks like a private conversation. A model who stares at her screen looks like a camera that happens to be on.
+
+None of this is a character flaw, because a viewer cannot see nerves, only a room with no host.
+
+- **Put the phone out of reach:** face down on a shelf, or in a drawer behind you. If you need it for music, set the playlist before you go live.
+- **Turn the microphone on:** Stripchat lists a turned-on microphone among its StripScore factors, and a voice makes the room feel active.
+- **Send other people out of the room** while you are live. If someone must stay, tell viewers who they are and keep the microphone on. Read the rules for guests before anyone else appears on camera.
+
+## Mic on and narrated presence
+
+Presence means the room can tell you are there. You do not need to be loud or constantly cheerful, because you only need to be doing something and describing it.
+
+Narration is a running commentary in your own voice:
+
+- "I am untangling this necklace, which is why I look annoyed."
+- "In 5 minutes I am picking the next thing off the Tip Menu."
+
+A viewer who arrives mid-sentence hears a person with a plan, and a viewer who arrives to silence has nothing to answer.
+
+- **Sound on, always:** music low, voice clear. If a viewer has to turn you up, the room feels distant.
+- **Let routine tasks be the show:** make-up, outfit changes, setting up a prop. These ordinary minutes are most of a stream.
+- **Greet arrivals by name:** "Hello Marco, welcome in." A greeting gives a viewer a reason to stay, and a small room can feel active.
+
+## A concrete opening script
+
+Say this out loud, in your own voice, and change the words to match how you speak.
+
+- **Greeting:** "Hello, I am [name]. Welcome in." Say this before you check anything else.
+- **The plan:** "I am live until [time]. Tonight I am [activity], and I am working toward [Goal]." Change the Goal number when the session changes.
+- **The Tip Menu:** "The Tip Menu is on my profile if you want to choose something. Chatting is free." Mention the menu once, without pressure.
+- **The question:** "Tell me one thing about your day, and I will tell you about mine." This gives a viewer an easy way to reply.
+- **The return:** "If you are new, add me to your Favorites and press notify." Ask for this once, after a good moment.
+
+Then keep going: what you are doing, what is coming, and what you will do if the Goal lands. You will say all of it to nobody the first few times, so say it anyway.
+
+## Your first ten minutes
+
+A repeated routine does most of the work, so use these 10 minutes every time you go live.
+
+{:.steps}
+
+1. **Minute 0: go live and check the preview** for image and sound before anything else starts.
+2. **Minute 1: greet the room** with the script above, in your own voice.
+3. **Minute 2: set the scene** by saying what you are doing for the next hour and what the Goal is for.
+4. **Minute 3: read the chat** and greet anyone there by name. If nobody is there, say hello anyway.
+5. **Minute 5: start something visible**, such as hair, an outfit or a stretch, so you do not sit still.
+6. **Minute 7: invite one small action**, such as "If anyone is around, say hello so I know who is here."
+7. **Minute 10: check the Goal and the room**, then carry on or use the sequence below.
+
+## When nobody comes in
+
+An empty room is common at the start, and it feels personal even when nothing is wrong. Use this sequence when the room is empty.
+
+1. **Check the picture.** Open your room in a browser while logged out. If the preview looks like an empty chair, fix the framing or the light.
+2. **Check the microphone and volume.** Then narrate a minute of what you are doing.
+3. **Change something visible.** Move a light, change a garment, shift position, add a prop.
+4. **Give the room a next thing.** "If the Goal fills, I will do 20 minutes of requests." A viewer needs something to watch for.
+5. **Mention the Tip Menu once.** Casually, without pressure.
+6. **Ask a question out loud.** Answer it yourself if nobody does.
+7. **Look at the clock.** If an hour has passed with nobody at all, end cleanly and return in a different time slot. Do not sit live for 6 empty hours waiting for viewers to arrive.
+
+If the room stays empty, the time slot, the tags, or the live picture are the likely causes, and the [discovery guide]({{ '/guides/starter/getting-discovered/' | relative_url }}) covers all three. An empty room is not a verdict on your beauty. It is a cold start, a new account and a thumbnail nobody has clicked yet. [How StripScore works]({{ '/guides/starter/understanding-stripscore/' | relative_url }}) explains what the score measures and why it moves slowly.
+
+## A short emotional reset
+
+Quiet streams can hurt more than you expect, so it is normal to feel sad, rejected or embarrassed after an hour alone. You sat down, you were brave, and nothing happened. The feeling is real, and it is not evidence about your worth. Try these steps before you decide anything else.
+
+- **Close the laptop and change rooms.** Do not sit where you stream.
+- **Write two lines:** one thing that worked, and one thing to change.
+- **Eat something, drink water, move.** Low mood is physical as well as mental.
+- **Tell another model, not a viewer.** A peer understands a quiet night, and [building a community of regulars]({{ '/guides/starter/retention-community/' | relative_url }}) covers that support.
+- **Take the break if you need it.** Stripchat states that days off carry no penalty on StripScore.
+
+Slow days and good days both happen. A backup plan helps you stay calm, because a slow period is not proof that you failed. If money is a real problem, a backup plan is sensible, and it is okay to stop for tonight and return.
+
+If low mood lasts for days, talk to someone you trust, a doctor, or a support service. The same applies if a bad stream stops you eating, sleeping or working, and [money, payouts, taxes and burnout]({{ '/guides/starter/money-payouts-burnout/' | relative_url }}) covers burnout in more detail. You are allowed to count the parts that worked: the light was good, the microphone was on, and you narrated for 10 minutes.
 
 ## When a viewer tips
 
 - **Thank the viewer by name** and mention the activity or the amount.
-- **Deliver what the Tip Menu says**, promptly.
-- **Treat every viewer as a person.** Thank a bigger tipper without making a smaller tipper feel ignored.
+- **Deliver what the Tip Menu says**, promptly, because Stripchat's Tip Menu article says the model is expected to perform an accepted request.
+- **Treat every viewer as a person**, and thank a bigger tipper without making a smaller tipper feel ignored.
+
+If an item has no price yet, [set prices for a tip or Tip Menu item]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) before your next stream.
 
 ## When a viewer asks for something you will not do
 
-- **"Not tonight" is a complete answer.** You do not owe a reason or an apology.
+- **"Not tonight" is a complete answer**, and you do not owe a reason or an apology.
 - **Offer an alternative** if you have one: "Not that, but here is what I do."
 - **Mute or ban a viewer who keeps asking** after a clear no. A tip does not give a viewer permission to ask again.
 - **Decline a request that breaks the rules** and report the request where the platform provides a report option.
 
-A clear no is easier to manage than a boundary you negotiate every time.
+A clear no is easier than a boundary you negotiate every time, and if chat gets difficult, [chat moderation]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) covers the settings to use.
 
 ## End the stream
 
 - **Give a two-minute warning** so no viewer feels interrupted.
-- **Thank viewers by name** where you can.
-- **Say when you will next be live.**
-- **Stop the broadcast cleanly.** Do not disappear mid-sentence.
+- **Thank viewers by name** where you can, and say when you will next be live.
+- **Stop the broadcast cleanly**, and do not disappear mid-sentence.
 
 ## After the stream
 
-Ten minutes is enough.
-
-- Write 3 notes: what worked, what dragged, and what you will change.
+- Write 3 notes in 10 minutes: what worked, what dragged, and what you will change.
 - Check the numbers: viewers, tips, follows, and how long viewers stayed.
 - Fix one profile detail that did not work.
 - Choose the date of the next stream **before** you close the laptop.
 
+One change per stream is plenty, and your [30-day launch plan]({{ '/guides/starter/30-day-launch-plan/' | relative_url }}) assumes that pace. Income can arrive in waves, so note one thing that worked after each stream.
+
 ## Manage expectations
 
-Stripchat describes successful models as building on skill, effort, and consistency. Your first stream may earn almost nothing. Treat that result as information, not as failure.
+Stripchat's traffic article says more hours and a steady schedule can improve your position. We recommend a schedule you can repeat safely, and rest when you need it. Your first stream may earn almost nothing, so treat that result as information, not as failure.
 
-Models who do well often return, adjust one thing, and repeat. A strong first night predicts little about month three.
+A strong first night predicts little about month 3, and a quiet first night predicts little too. The [converting viewers guide]({{ '/guides/starter/converting-viewers/' | relative_url }}) is where the money side starts to make sense, and you may not be doing anything wrong.
 
 ## Checklist
 
 - [ ] Technology tested before going live.
 - [ ] Pre-stream check completed.
+- [ ] Opening script written and within reach.
+- [ ] Phone out of reach, microphone on.
 - [ ] Room greeted; Goal set.
 - [ ] Tip Menu followed; limits held.
+- [ ] Empty-room sequence used if the room stayed quiet.
 - [ ] Ended with a date for the next stream.
 - [ ] Statistics reviewed; one improvement noted.
 
 ## Sources
 
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [How to get more traffic and become a successful Model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

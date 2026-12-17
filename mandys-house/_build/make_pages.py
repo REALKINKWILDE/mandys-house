@@ -14,7 +14,7 @@ import re
 import shutil
 import sys
 
-from categories import ALIASES, BY_SLUG, CATEGORIES, SUBTITLES
+from categories import ALIASES, BY_SLUG, CATEGORIES, SUBTITLES, TITLES, TITLE_MAX
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -35,10 +35,11 @@ def yaml(s):
 
 
 def page_text(name, slug, subtitle, starts, count):
+    title = TITLES.get(slug, name)
     lines = [
         "---",
         "layout: category",
-        "title: %s" % yaml(name),
+        "title: %s" % yaml(title),
         "category: %s" % yaml(name),
         "category_slug: %s" % slug,
         "subtitle: %s" % yaml(subtitle),
@@ -113,6 +114,13 @@ def validate(entries):
                 errors.append(
                     "%s: name %r does not match canonical name %r"
                     % (label, entry["name"], BY_SLUG[slug])
+                )
+            if slug not in TITLES or not TITLES[slug].strip():
+                errors.append("%s: no display title in _build/categories.py" % label)
+            elif len(TITLES[slug]) > TITLE_MAX:
+                errors.append(
+                    "%s: display title is %d chars (must be <= %d so the built title fits 65)"
+                    % (label, len(TITLES[slug]), TITLE_MAX)
                 )
 
         if entry["starts"]:

@@ -18,13 +18,15 @@ Stripchat's own help centre is always the final word.
   <dt>Token</dt>
   <dd>The virtual currency viewers spend. Stripchat states that <strong>1 token = $0.05 to
   the model</strong>. Every price you set is really a token price, so convert before you
-  decide whether a number sounds worth it.</dd>
+  decide whether a number sounds worth it. The
+  <a href="{{ '/guides/starter/how-stripchat-works/' | relative_url }}">how Stripchat works guide</a> walks through what that means for earnings.</dd>
 
   <dt>StripScore</dt>
   <dd>Your ongoing ranking score. Stripchat describes it as depending on several factors
   and says a higher score improves your chances of better placement. Its article gives
   revenue a rough 50–80% share, with profile and broadcast quality making up the rest.
-  Treat that as the platform's description, not a formula or a promise.</dd>
+  Treat that as the platform's description, not a formula or a promise. The
+  <a href="{{ '/guides/starter/understanding-stripscore/' | relative_url }}">StripScore guide</a> covers what moves it.</dd>
 
   <dt>StripPoints</dt>
   <dd>A separate leaderboard currency tied to contests and standings over time. It is
@@ -41,8 +43,9 @@ Stripchat's own help centre is always the final word.
   <dt>Chargeback</dt>
   <dd>When a viewer's bank reverses a payment. Stripchat says models are fully protected
   from chargebacks, but it reserves the right to deduct tokens in cases of fraud or an
-  unresolved complaint about a show that was promised and not delivered. Clear menu terms,
-  honest descriptions and consistent behaviour are your defence.</dd>
+  unresolved complaint about a show that was promised and not delivered.
+  <a href="{{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}">Clear menu terms</a>, honest descriptions and consistent behaviour are your
+  defence.</dd>
 
   <dt>Offline tips</dt>
   <dd>Tips that arrive while you're not broadcasting. They're real income and they don't
@@ -60,7 +63,9 @@ Stripchat's own help centre is always the final word.
 <dl class="glossary">
   <dt>Tip menu</dt>
   <dd>A priced list of actions. The best ones say what happens, not just what it costs —
-  "spin the wheel (30 tk)" converts better than "wheel — 30 tk".</dd>
+  "spin the wheel (30 tk)" converts better than "wheel — 30 tk". The
+  <a href="{{ '/resources/tip-menu-templates/' | relative_url }}">tip menu templates</a> show
+  four menus priced in tokens.</dd>
 
   <dt>Goal</dt>
   <dd>A visible target viewers can tip toward. It gives a room a shared purpose and makes
@@ -87,14 +92,16 @@ Stripchat's own help centre is always the final word.
 
   <dt>Fan Club</dt>
   <dd>A subscription with up to three tiers you define. It's the closest thing to
-  predictable, recurring revenue on the platform.</dd>
+  predictable, recurring revenue on the platform. The
+  <a href="{{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}">Fan Club guide</a> covers tiers you can deliver every month.</dd>
 
   <dt>Content album</dt>
   <dd>Paid photo or video collections you price yourself and sell as a set.</dd>
 
   <dt>Upsell ladder</dt>
   <dd>A deliberate sequence of offers at rising price points — from a 5-token reaction to
-  a private — each with clear value. The alternative is one price and hope.</dd>
+  a private — each with clear value. The alternative is one price and hope. The
+  <a href="{{ '/guides/intermediate/offer-architecture/' | relative_url }}">upsell ladder guide</a> builds one step at a time.</dd>
 </dl>
 
 ## Discovery
@@ -111,7 +118,8 @@ Stripchat's own help centre is always the final word.
   <dt>New Model window</dt>
   <dd>Stripchat's promotion for new models: up to 30 days and 80 streaming hours, ending
   when either limit is reached. It gives a “NEW” badge and placement in the New Models
-  category. It is not a reason to overwork — the promotion is context, not a target.</dd>
+  category. It is not a reason to overwork — the promotion is context, not a target. The
+  <a href="{{ '/guides/starter/getting-discovered/' | relative_url }}">discovery guide</a> covers how to use it deliberately.</dd>
 
   <dt>Contest</dt>
   <dd>Short competitions, including a 3-Hour Contest every three hours and a Monthly
@@ -124,7 +132,8 @@ Stripchat's own help centre is always the final word.
 
   <dt>Regular</dt>
   <dd>A viewer who returns on a rhythm. Worth far more than a hundred passing viewers,
-  which is why retention work compounds.</dd>
+  which is why retention work compounds. The
+  <a href="{{ '/guides/starter/retention-community/' | relative_url }}">retention guide</a> turns that into a routine.</dd>
 </dl>
 
 ## Safety and legal
@@ -140,11 +149,13 @@ Stripchat's own help centre is always the final word.
 
   <dt>Geoblock</dt>
   <dd>Blocking your stream in specific countries or regions, usually to keep it away from
-  where you live or where your family is.</dd>
+  where you live or where your family is. The
+  <a href="{{ '/guides/starter/legal-privacy-safety/' | relative_url }}">privacy guide</a> covers what a block can and cannot hide.</dd>
 
   <dt>Doxxing</dt>
   <dd>Linking your work identity to your real name, address or family. The main reason to
-  separate emails, phone numbers, payment accounts and photos from your civilian life.</dd>
+  separate emails, phone numbers, payment accounts and photos from your civilian life. The
+  <a href="{{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}">doxxing and leaks guide</a> walks through the first 48 hours.</dd>
 
   <dt>DMCA</dt>
   <dd>The copyright takedown process. It matters to you in two directions: protecting your
@@ -153,7 +164,8 @@ Stripchat's own help centre is always the final word.
 
   <dt>Model release</dt>
   <dd>A signed consent form from anyone else who appears on camera. No release, no
-  broadcast — this is the rule that ends careers when it's ignored.</dd>
+  broadcast — this is the rule that ends careers when it's ignored. The
+  <a href="{{ '/guides/starter/streaming-with-other-people/' | relative_url }}">streaming with other people guide</a> covers releases and guest limits.</dd>
 
   <dt>Chargeback</dt>
   <dd>See above. It's both a money problem and, at scale, a compliance problem.</dd>
@@ -164,7 +176,8 @@ Stripchat's own help centre is always the final word.
 <dl class="glossary">
   <dt>Bitrate</dt>
   <dd>How much data per second your stream uses. Too high for your upload speed causes
-  stuttering; too low looks soft. Stability beats resolution.</dd>
+  stuttering; too low looks soft. Stability beats resolution. The
+  <a href="{{ '/guides/intermediate/stream-production/' | relative_url }}">stream setup guide</a> covers how to set it.</dd>
 
   <dt>Upload bandwidth</dt>
   <dd>The speed you can send data at, which is what streaming actually uses. Wired
@@ -172,7 +185,8 @@ Stripchat's own help centre is always the final word.
 
   <dt>OBS</dt>
   <dd>Open Broadcaster Software — free software for multi-source, scene-based broadcasts.
-  Optional, but it's how you get overlays, scenes and better encoding.</dd>
+  Optional, but it's how you get overlays, scenes and better encoding. The
+  <a href="{{ '/guides/starter/equipment-tech-setup/' | relative_url }}">cam setup guide</a> covers when you actually need it.</dd>
 
   <dt>Stream key</dt>
   <dd>The private token that authorises your encoder to broadcast to your account. Treat it

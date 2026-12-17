@@ -74,6 +74,28 @@ SUBTITLES = {slug: subtitle for slug, _, subtitle in CATEGORIES}
 NAMES = {name: slug for slug, name, _ in CATEGORIES}
 BY_SLUG = {slug: name for slug, name, _ in CATEGORIES}
 
+# Display titles for the generated category index pages. These set the page
+# <title> (the SEO include appends " | Mandy’s House"), so they carry the
+# Stripchat/journal context the bare category name lacks. Keep each title at
+# TITLE_MAX characters or fewer so the built title stays within 65 with the
+# 16-character brand suffix. `category:` on the page and the visible H1 stay
+# the bare name from CATEGORIES.
+TITLE_MAX = 49
+TITLES = {
+    "tips-and-tricks": "Stripchat tips and tricks",
+    "seo-and-marketing": "Stripchat SEO and marketing",
+    "monetisation": "Stripchat monetisation and tokens",
+    "content": "Stripchat content ideas",
+    "retention": "Stripchat viewer retention",
+    "tech-and-production": "Stripchat tech and production",
+    "safety-and-legal": "Stripchat safety and legal",
+    "industry-updates": "Stripchat industry updates",
+    "stripscore-and-discovery": "Stripchat StripScore and discovery",
+    "mindset-and-health": "Stripchat mindset and health",
+    "business-and-scaling": "Stripchat business and scaling",
+    "review-and-planning": "Stripchat review and planning",
+}
+
 # Old category URLs from before the names were normalised. They redirect to
 # the canonical category page instead of 404-ing.
 ALIASES = {

@@ -3,70 +3,81 @@ related:
   - legal-privacy-safety
   - signup-verification-security
   - opsec-as-a-system
-date: 2026-12-15
-description: "Lock down the accounts, devices and uploads behind your stage name: recovery email, two-factor authentication, photo metadata and room checks."
+date: 2026-12-17
+description: "Secure the email, password, two-factor codes and devices behind your stage name. Check your room, uploads and logins for clues."
 ---
 # 1. Your accounts, devices and the trail you leave
 
 *Pathway: Online · The unglamorous work that stops most bad weeks before they start.*
 
-Most safety advice for cam models starts with the dramatic risks: stalkers, leaks and doxxing. Most real harm starts smaller. A reused password, a stage email that forwards to your private inbox, or a phone photo that still holds GPS coordinates does the damage.
+Most safety advice for cam models starts with the dramatic risks: stalkers, leaks and doxxing. Most real harm starts smaller. A reused password, a stage email that forwards to your private inbox or a phone photo that still holds location data does the damage.
 
-Lock the accounts and the devices once, and the rest of the online pathway has far less to do.
+Lock the accounts and the devices once. The rest of this pathway has less to repair.
 
-> **Where this comes from.** Anything marked "Stripchat's documentation says" comes from the platform's Support Center, checked on 3 December 2026. Everything else is general security practice or our recommendation. Neither is a guarantee of anonymity. The last section explains the limits.
+> **Where this comes from.** Anything marked "Stripchat's Help Centre says" comes from official Support Centre pages. We checked those pages on 17 December 2026. Everything else is general security practice or our recommendation. None of these steps guarantees anonymity. The last section explains the limits.
 
 ## Start with the recovery path, not the password
 
-People change passwords and forget the thing that gets them back in: the email address behind the account. If someone controls that inbox, a new password will not protect the account.
+People change a password and forget the way back in: the email address. If someone controls that inbox, a new password does not protect the account.
 
-- **Use a dedicated email address** for work and nothing else. Do not use it for personal mail, shopping or your phone's main account.
+- **Use a dedicated email address** for work only. Do not use it for personal mail, shopping or your phone's main account.
 - **Use a different password for that address** than for any other account. Store it in a password manager.
 - **Control the recovery options.** Check which phone number and backup address are attached. Remove a number you will lose.
-- **Do not forward the address.** Do not send the stage inbox to your personal inbox. The no-forwarding rule undoes the separation you built in an afternoon.
+- **Do not forward the address.** Do not send the stage inbox to your personal inbox. One forwarding rule undoes the separation you built in an afternoon.
 
-Choose an email provider that lets you lock the account down. Treat the inbox as the master key, not an afterthought.
+A password reset message that arrives when you did not ask for one is a warning sign. Change the password and check the recovery options.
 
 ## Turn on two-factor authentication
 
-Stripchat's documentation says the platform supports two-factor authentication (2FA), a second code from an app on your phone after your password. The platform uses an authenticator app such as Google Authenticator and asks for a code when it detects a suspicious login. The article notes that the app issues codes on one device. The article also says that more than 10 wrong codes in a row block the account for 30 minutes.
+Stripchat's Help Centre says the platform supports two-factor authentication (2FA). 2FA asks for a second code from an authenticator app on your phone. Stripchat prompts for a code when it detects a suspicious login attempt.
 
-- **Turn on 2FA in Settings and Privacy**, then **Two-Factor Authentication** under **My Password**, as the help page describes. Check that path in your dashboard if the menu has moved.
-- **Store the setup key or backup codes offline.** A printed page in a drawer is safer than a note inside the account you are protecting.
-- **Turn on 2FA everywhere else that matters:** email, banking, social accounts and cloud storage.
+- **Turn on 2FA in Settings and Privacy.** The Help Centre places the panel under **My Password**.
+- **Use an authenticator app on one phone.** The Help Centre notes that the app issues codes on a single device.
+- **Enter the six-digit code into Stripchat.** The Help Centre says more than 10 wrong codes block the account for 30 minutes.
+- **Store the manual setup key offline.** The setup screen shows a long key beside the QR code. A printed page in a drawer is safer than a note inside the account you protect.
+- **There are no backup or recovery codes.** Stripchat's 2FA article documents none. Keep the authenticator phone safe, and contact Stripchat Support through the Help Centre if you lose it. Plan for a lost phone now.
+- **Turn on 2FA for email, banking, social accounts and cloud storage.** The email account matters most because it can reset everything else.
 
-Two-factor authentication is the highest-value item on this page. If someone learns your password through a fake login page or a breach at another site, 2FA is the barrier.
+Two-factor authentication is the highest-value item on this page. If someone learns your password through a fake login page or a breach at another site, 2FA adds a barrier. The barrier is not perfect, because a code can still be phished. Never share a code.
 
-## Use a password manager, and stop reusing passwords
+If anyone asks for a code, reply: "I never share login codes. Contact Stripchat Support through the Help Centre."
 
-Password reuse turns one forgotten forum breach into a model account takeover. A password manager generates a unique random password for each site and remembers it, so your memory is no longer part of the security model.
+The sign-up guide shows how to [secure your model account]({{ '/guides/starter/signup-verification-security/' | relative_url }}).
 
-- Use one long passphrase to unlock the manager.
-- Use a unique password everywhere else.
-- Never type a password into a link someone sent you. Open the site directly.
-- If you reused a password on Stripchat and on another site, change the Stripchat password now.
+## Use a password manager and stop password reuse
+
+Password reuse turns one forgotten breach into a model account takeover. A password manager creates a unique random password for each site. It stores each password, so memory is no longer part of the security.
+
+- **Use one long passphrase** to open the manager.
+- **Use a unique password** for Stripchat and for its email address.
+- **Never type a password into a link** someone sent you. Open the site by typing its address.
+- **Change the Stripchat password now** if you reused it anywhere else. Stripchat's Help Centre explains how to change the password in Settings and Privacy.
+- **Use the official password recovery page** if you cannot log in. The Help Centre says the recovery email comes from an official Stripchat address. Check your spam folder before you worry.
+
+A message that says "your account will be closed in 24 hours, log in here" is a common trick. Open Stripchat directly and do not tap the link.
 
 ## Separate devices, or at least separate profiles
 
-A second phone is expensive. A second browser profile is not.
+A second phone is expensive, but a second browser profile is not.
 
-- **Use a dedicated device for work** if you can: disk encryption on and no personal accounts signed in.
-- **Use a separate browser profile or operating system user** on your normal computer if a second device is too expensive. Give the profile its own bookmarks, cookies and saved passwords.
-- **Turn on a screen lock and automatic updates.** Avoid a shared family account where someone else can read your mail.
+- **Use a work device** if you can. Turn on disk encryption. Sign out of personal accounts.
+- **Use a separate browser profile or operating system user** on your normal computer. Give the profile its own bookmarks, cookies and saved passwords.
+- **Turn on a screen lock and automatic updates.** Avoid a shared family account where another person can read your mail.
+- **Sign out of personal accounts before you broadcast.** Close personal browser windows on a second monitor. One window switch can show personal details on camera.
 
-Sign out of personal accounts before you broadcast. Do not leave a personal browser window open on a second monitor. Screen shares and accidental window switches can show personal details on stream.
+A personal notification on screen or an open email tab can reveal your legal name. Check the whole desktop before you go live.
 
 ## What your room and your camera give away
 
-Your camera shows more than your face. The camera can show your address, your routine and the people you live with.
+Your camera shows more than your face. The camera shows your address, your routine and the people you live with.
 
-- **Check the frame as a stranger would.** Look for a post with a name, a prescription label or a distinctive door. Check the window for a street view, or the wall for a building number or a pet tag.
+- **Check the frame as a stranger would.** Look for a post with a name, a prescription label, a distinctive door or a parcel with a label.
 - **Check reflective surfaces.** A mirror, a glossy monitor or the glass of a picture frame can show your face or the layout of the room.
-- **Listen to the room.** Sound carries a doorbell, a delivery driver who says a name, or a flatmate calling your real name. A station announcement or a smoke alarm with a local tone also tells a viewer where you are.
-- **Tattoos and birthmarks identify you** as clearly as your face to anyone who knows you.
+- **Listen to the room.** Sound carries a doorbell, a delivery driver who says a name or a flatmate calling your real name. A station announcement or a smoke alarm tone can give a location.
+- **Treat tattoos and birthmarks as identifiers.** They identify you to anyone who knows you, even when your face is out of frame.
 - **Vary the frame.** The same room from the same angle every day is a pattern. Change the frame sometimes, not the whole room.
 
-Stripchat's documentation says background photos and videos are pre-moderated. They must show the actual performer and contain no minors and no prohibited content. Moderation checks platform rules. Moderation is not a privacy review. The privacy review is yours.
+Stripchat's Help Centre says background photos and videos are pre-moderated. They must show the actual performer and contain no minors and no prohibited content. Moderation checks platform rules, not privacy.
 
 ## Photos, metadata and what leaves your phone
 
@@ -75,56 +86,79 @@ Photos taken on a phone can carry the location, device model and timestamp in th
 - **Strip metadata before uploading.** Most gallery apps can export without metadata. A screenshot of an image also removes most metadata, at the cost of quality.
 - **Re-encode instead of sharing the original.** Send the edited copy, not the camera roll file.
 - **Check the image itself** for wristbands, hotel key cards, parcel labels and screens that show an inbox.
-- **Check what is already public:** old profile pictures on other sites, a portfolio from before you started, a tagged photo on a friend's account.
+- **Check what is already public.** Old profile pictures on other sites, a portfolio from before you started and a tagged photo on a friend's account all count.
+- **Search your stage name and your real name.** Ask a friend to search from another device. Record what appears and repeat the search every few months.
 
 ## Login checks you can repeat
 
-- Review active sessions and sign out of anything unfamiliar.
-- Turn on login notifications where the platform or email provider offers them.
-- Log out on shared or borrowed devices, and always on hotel computers.
-- Keep recovery codes offline.
-- If a device is lost or stolen, change the email password first, then everything else.
+- **Review active sessions** in your email account and in any other account that lists them. Sign out of anything unfamiliar.
+- **Turn on login alerts** in your email provider and in any other account that offers them.
+- **Log out on shared or borrowed devices.** Always log out on hotel computers.
+- **Keep the manual setup key offline.** Do not store it in the inbox it protects.
+- **Change the email password first** if a device is lost or stolen. Then change every other password.
+- **Check payout settings and payment history once a week.**
+
+Stripchat emails you when it sees a login from an unusual or new location. The email carries a link you must follow to verify that the login was really you. Click that link only when you started the login and the email goes to your verified address. If you did not start the login, open Stripchat directly instead of using the link, change your password and contact Support.
+
+## Signs someone else has access
+
+- An email about a login from a city you are not in.
+- A password reset message you did not request.
+- An email address or phone number in Settings and Privacy that you did not add.
+- Payout details you did not set.
+- Messages to viewers that you did not send.
+- Gallery items you did not upload.
+- A change to your schedule, goals or Tip Menu.
+
+If any of these appear, treat the account as compromised. Follow the steps below.
 
 ## If you think someone is in your account
 
-Move quickly in this order. Panic is normal. The sequence still works.
+Move quickly in this order. Panic is normal, but the sequence still works.
 
 {:.steps}
 
 1. **Change the email password** and turn on 2FA for the email account if it is off.
 2. **Change the Stripchat password** and check that the email address on the account has not changed.
-3. **Check payout and payment settings** for details you did not set. Report anything wrong to support immediately.
-4. **Sign out of all sessions** on the platform and on the email account.
-5. **Tell support what you found**, with dates and screenshots.
-6. **Warn your audience only if it is useful.** An unexplained absence worries people more than a short message that you are fixing an account issue.
+3. **Check payout and payment settings** for details you did not set. Report anything wrong to support immediately. Stripchat's Help Centre says a change to payment details sends a confirmation link to the verified email address.
+4. **Sign out on every device you can** on the platform and on the email account.
+5. **Tell support what you found,** with dates and screenshots.
+6. **Warn your audience only if it is useful.** A short message that you are fixing an account issue is enough.
 
-If the account is blocked for reasons you do not recognise, read the notification email. Stripchat's documentation says blocks and content rejections can be appealed through the link in that email. Other actions can be appealed through Contact Support.
+Support message you can copy: "My model account shows activity I do not recognise. The time was 14:20 Coordinated Universal Time (UTC) on 12 December 2026. I changed my password and enabled 2FA. Please check for logins I did not make and review my payout settings. Tell me what you find."
+
+If the account is already compromised, read [what to do after a leak or harassment]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}).
+
+If the account is blocked for reasons you do not recognise, read the notification email. Stripchat's Help Centre says blocks and content rejections can be appealed through the link in that email.
 
 ## What this layer cannot do
 
-The steps on this page reduce risk. They do not make you invisible. A virtual private network (VPN) can bypass a regional block. Any viewer can take a screenshot, and content can be uploaded again faster than it comes down. A determined and technically able person can still connect details you want separate.
+The steps on this page reduce risk. They do not make you invisible. A country block is a visibility control, not anonymity. A virtual private network (VPN) can bypass it and any viewer can take a screenshot. The [limits of privacy controls]({{ '/guides/starter/legal-privacy-safety/' | relative_url }}) guide covers the other limits.
 
 The realistic goal is that a casual stranger, a curious colleague or an ex cannot find the link by accident. You can reach that goal. The rest of this pathway builds on it.
+
+The next step is to [turn these habits into an OpSec system]({{ '/guides/staying-safe/online/opsec-as-a-system/' | relative_url }}).
 
 ## Checklist
 
 - [ ] Dedicated stage email, not forwarded anywhere.
 - [ ] Unique password on that email, stored in a password manager.
 - [ ] Two-factor authentication on Stripchat and on email.
-- [ ] Recovery codes printed and stored offline.
+- [ ] Manual setup key printed and stored offline; authenticator phone kept safe.
 - [ ] Separate browser profile or device for work.
 - [ ] Screen lock and automatic updates on.
 - [ ] Room checked for identifiers, reflections and sound.
 - [ ] Photo metadata stripped before uploading.
-- [ ] Active sessions reviewed.
-- [ ] Know where the payout settings live, and what normal looks like there.
+- [ ] Sign-in activity reviewed on email and on accounts that list it.
+- [ ] Payout settings checked, and normal understood.
 
 ## Sources
 
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 3 December 2026).
-- Stripchat Help Centre — [Changing your password](https://support.stripchat.com/hc/en-us/articles/4410734269329-Changing-your-password) (checked 3 December 2026).
-- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 3 December 2026).
-- Stripchat Help Centre — [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [How to submit an appeal](https://support.stripchat.com/hc/en-us/articles/15413983450769-How-to-submit-an-appeal) (checked 3 December 2026).
-
-**Related:** [Legal, Privacy & Safety Foundations]({{ site.baseurl }}/guides/starter/legal-privacy-safety/) covers the wider picture; [Doxxing, harassment and leaks]({{ site.baseurl }}/guides/staying-safe/online/doxxing-harassment-and-leaks/) is what to do when this layer fails.
+- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (menu path, single-device app, manual setup key, no recovery codes, wrong-code block; checked 17 December 2026).
+- Stripchat Help Centre — [What happens if there's a login to my account from an unusual location?](https://support.stripchat.com/hc/en-us/articles/4410740122129-What-happens-if-there-s-a-login-to-my-account-from-an-unusual-location) (verification email and link; checked 17 December 2026).
+- Stripchat Help Centre — [Changing your password](https://support.stripchat.com/hc/en-us/articles/4410734269329-Changing-your-password) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I recover my password?](https://support.stripchat.com/hc/en-us/articles/4410727948433-How-can-I-recover-my-password) (recovery email and spam folder; checked 17 December 2026).
+- Stripchat Help Centre — [Changing your payment settings](https://support.stripchat.com/hc/en-us/articles/4410727779857-Changing-your-payment-settings) (confirmation link to verified email; checked 17 December 2026).
+- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 17 December 2026).
+- Stripchat Help Centre — [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How to submit an appeal](https://support.stripchat.com/hc/en-us/articles/15413983450769-How-to-submit-an-appeal) (checked 17 December 2026).

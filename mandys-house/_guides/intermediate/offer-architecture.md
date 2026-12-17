@@ -1,90 +1,121 @@
 ---
-title: "Offer Architecture & the Upsell Ladder"
+title: "Upsell Ladder: Offers from Chat to Fan Club"
 level: intermediate
 order: 2
 subtitle: "Design how money moves through your room, instead of hoping for tips."
-description: "Map an offer ladder from free chat to private shows, albums and Fan Club tiers, with a clear price and a reason to buy at every rung."
-reading_time: 4
+description: "Build an offer ladder from free chat to private shows, albums and Fan Club tiers, with a price, a description and one clear next step at each rung."
+reading_time: 8
 related:
   - tokens-pricing-tip-menu
   - advanced-pricing
   - converting-viewers
   - fanclub-recurring-revenue
-date: 2026-12-15
+date: 2026-12-17
 ---
-A new account often has one price point and a hope. A working account has a ladder: offers at rising prices, each with a stated reason to exist. Stripchat's StripScore article lists a well-described Tip Menu among the factors in its own score. The shape of your offers matters to conversion, and to the profile Stripchat describes.
+A room with one price gives an interested viewer nowhere to go. A viewer who tips 20 tokens tonight has no way to spend 200 next month. An offer ladder fixes both problems, because each rung offers something different at a different price.
 
-## The ladder
+Stripchat's StripScore article lists a well-described Tip Menu among the factors in its score. This guide arranges your offers into a ladder, from free chat to recurring income.
 
-A viewer sits at one rung and either moves up or leaves.
+## Map the ladder from free to recurring
 
-| Rung | Offer | Price band | Job |
+A viewer sits at one rung and either moves up or leaves. A viewer who has never paid anything needs a free rung that shows what your room is like. The rungs below are a shape, not a price list.
+
+| Rung | Offer | Example price | Job |
 |---|---|---|---|
 | 0 | Free chat, public show, follow | free | Attention and trust |
-| 1 | Small interactive tips | low | First purchase, habit |
-| 2 | Tip Menu items, games, dares | low to mid | Repeat spending |
-| 3 | Private, group or ticket show | mid to high | Larger single payments |
-| 4 | Custom content, paid albums | mid to high | Income while you are offline |
-| 5 | Fan Club | monthly | Predictable income |
+| 1 | Small interactive tips | 10 to 25 tokens | First purchase, habit |
+| 2 | Tip Menu items, games, dares | 30 to 100 tokens | Repeat spending |
+| 3 | Private or exclusive private show | 8 to 150 tokens a minute | Larger single payments |
+| 3 | Group show | per minute, set by you | Several viewers pay at once |
+| 3 | Ticket show | 8 to 1,000 tokens for the whole show | Larger single payments |
+| 4 | Albums, recordings, custom sets | 300 to 500 tokens | Income while you are offline |
+| 5 | Fan Club | monthly tier price | Predictable income |
 
-No viewer buys every rung. Your job is to make each rung obvious, affordable and worth taking for the viewers already interested.
+Those figures are examples, and Stripchat sets the outer limits that your ladder must stay inside. A private or exclusive private show can cost 8 to 150 tokens per minute. A group show is priced per minute at a rate you set. A ticket show costs 8 to 1,000 tokens for the whole show. A paid album can cost 1 to 9,999 tokens. The [pricing guide sets out the official limits]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) for each offer. The gaps between your rungs matter more than the exact figures, because each rung should read as a clear step.
 
-In tokens, the ladder can look like this. These numbers are examples. A tip sits at 10 to 25 tokens, a menu item at 30 to 100, and a private show at several hundred. An album or custom set sits at 300 to 500, and a Fan Club tier at less than 1 private show per month. The gaps matter more than the exact figures. Each rung should be a clear step, not a rounding error.
-
-[Tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) contains 4 complete menus priced rung by rung, from non-nude through soft and nude to kink.
+No viewer buys every rung, so make each rung obvious, affordable and worth taking for the viewers already interested.
 
 ## Design each rung
 
-**Rungs 1 and 2: tips and menu items.** Keep these easy to buy. A price low enough to say yes, with a description clear enough that the viewer knows what happens next. These sales create the habit of spending on you.
+### Rungs 1 and 2: tips and menu items
 
-**Rung 3: private, group and ticket shows.** Set the price clearly above menu items. State what is included before the timer starts. Stripchat lists private show rating as a factor in StripScore, and future buyers can see the rating.
+Keep these easy to buy, with a low price and a description that tells the viewer what happens next. These small sales build the habit of spending on you. The Tip Menu article says you can add up to 50 custom activities, while the Broadcasting overview page says up to 30. Check the counter in My Show Controls before you build a menu longer than 30. A 30-item menu is easy to write and hard to buy from, so we recommend 12 to 18 items.
 
-**Rung 4: content.** Paid albums and custom sets keep earning while you are offline. Keep some public content so a viewer can see the style before buying.
+Once you see where viewers pause, the pricing guide shows how to test prices and set the menu in bands. Change 1 band at a time, then watch the number of purchases and the revenue per hour.
 
-**Rung 5: Fan Club.** Recurring income from tiers you set. The aim is a small base that renews because the perks are real, not the largest possible member count.
+### Rung 3: private, group and ticket shows
 
-## The rule about Tip Menu offers
+Set the price clearly above your menu items. State what is included before the timer starts, because a viewer who pays per minute needs to know what the minute contains. A group show fills the same minutes with several paying viewers, so price for the pacing you can keep. A ticket show asks for 1 payment and promises a stated format.
 
-Stripchat's Tip Menu article says the model is obliged to perform an activity once a viewer has paid for it. That rule has 2 consequences.
+Stripchat lists private show rating among the StripScore factors, and viewers see that rating after 10 ratings. A short private show delivered well protects a score that later buyers will read.
+
+### Rung 4: albums, recordings and custom sets
+
+Paid albums and recordings earn while you are offline, so keep some public content as a preview. Stripchat shows your public photos and videos in Feed, and users can buy content directly from Feed. A new album gets a public shop window as well as a price.
+
+### Rung 5: Fan Club
+
+The Fan Club turns a regular viewer into monthly income from tiers you set. The aim is a small base that renews because the perks are real, not the largest possible member count. The [Fan Club guide covers tiers, perks and renewal]({{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}).
+
+## The Tip Menu rule that limits every rung
+
+The rule and what follows from it are in [the Tip Menu rule new models miss]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}). Three practical points apply to every rung:
 
 - Offer only what you are willing and able to do, including on a bad day.
-- If you cannot deliver an activity, use the platform's current support and refund process. Do not improvise a private arrangement. Accepting payment other than tokens for platform activity is prohibited.
+- If you cannot perform a tipped item, agree an alternative with the viewer or refund the tokens.
+- Use the platform's refund tool, not a private arrangement.
+
+Stripchat lets you refund tokens received in the last 20 minutes from your Earnings page. A transaction older than 20 minutes cannot be refunded, so answer a request you cannot fill while the window is open. Accepting payment other than tokens for platform activity is prohibited, and a missed item settled by transfer breaks that rule too.
 
 A short menu you can always honour is worth more than a long menu you dread.
 
-## Recommend the next step
+## Recommend one next step
 
-An upsell is a recommendation for the next step, made to a viewer who is already engaged.
+An upsell is a recommendation for the next step, made to a viewer who is already engaged. These lines are examples you can adapt.
 
-- Read intent. A viewer who tips the same item 3 times wants more of it. Offer the bundle or the private show.
+- "You have paid for the wheel 3 times tonight. The 3-pack is 120 tokens instead of 150."
+- "That was the preview of the set. The private show includes the rest, and the rate is on the menu."
+
+Four habits make the recommendation land.
+
+- Read intent: a viewer who tips the same item 3 times wants more of it, so offer the bundle.
 - Sequence the ask: greet, connect, give something free, then suggest 1 next step.
-- Ask once. Several offers at the same moment stall a decision.
-- Time the ask after a good moment, not in a silence.
-- Accept a no. The next yes is easier when the last no was respected.
+- Ask once, because several offers at the same moment stall a decision.
+- Accept a no, because the next yes is easier when the last no was respected.
 
-## Bundles
+Each viewer sits at a different stage. The [lifecycle guide shows how to match offers to viewer stages]({{ '/guides/advanced/lifecycle-conversion/' | relative_url }}).
+
+## Bundle 2 offers into 1 decision
 
 - "3 of that for a small saving" raises the average payment.
 - "Private show plus an album" turns 2 small decisions into 1 larger one.
-- A Fan Club tier can bundle content you already hold instead of inventing a new perk.
+- A Fan Club tier can bundle content you already hold instead of a new perk.
 
-## Remove friction
+We recommend a bundle price that a viewer can work out easily. If 1 item costs 50 tokens, 3 for 120 reads as a saving and 3 for 137 reads as homework.
 
-- Show exact prices that match your Tip Menu.
-- Check that the menu reads clearly on a phone.
-- Write 1 line for a viewer who has never bought a token before.
-- Do not write "DM me for prices". Every unanswered question is a sale you nearly made.
+## Remove friction before you ask
+
+- Show exact prices that match your Tip Menu, because a price in chat that differs creates doubt.
+- Check that the menu reads well on a phone, where long item names wrap badly.
+- Write 1 line for a viewer who has never bought a token.
+- Do not write "DM me for prices", because every unanswered question is a sale you nearly made.
+
+Stripchat also runs Personal Offers for you. The platform finds grey viewers: users who have never bought tokens and who visited your room on 2 days in a row. Those viewers see a 30% discount on a first private or exclusive private show. You switch Personal Offers on or off in My Details, and each viewer keeps the offer for 7 days. The viewer then has 10 minutes to accept it.
+
+The starter guide on [turning viewers into paying fans]({{ '/guides/starter/converting-viewers/' | relative_url }}) covers the first ask without pressure.
 
 ## A starter ladder to adapt
 
-1. **Free:** conversation and the public show.
-2. **Tips:** a greeting by name, a song choice, a small request.
-3. **Tip Menu:** wheel, dare, toy control, an extended request.
-4. **Private show:** per minute, described before it starts.
-5. **Album:** one paid set, mentioned in the room.
-6. **Fan Club:** 3 tiers with perks you can keep up every month.
+| Add this | Example offer | Add it when |
+|---|---|---|
+| Free rung | conversation and the public show | you go live |
+| Tips | greeting by name, song choice, a small request | your first week |
+| Tip Menu | wheel, dare, toy control, an extended request | you have descriptions written |
+| Private show | per-minute rate, described before it starts | viewers ask for time alone |
+| Album | one paid set, mentioned in the room | you hold 1 finished set |
+| Fan Club | 3 tiers with perks you can deliver every month | you can deliver monthly perks |
 
-These are options to adapt, not a sequence to finish in one week.
+These are options to adapt, not a sequence to finish in one week. Let the ladder wait until your room asks for the next rung.
 
 ## Common mistakes
 
@@ -93,19 +124,29 @@ These are options to adapt, not a sequence to finish in one week.
 - Recommending an upsell before any conversation.
 - Offers with no description, which create doubt.
 - Leaving out the recurring rung.
+- Settling a missed menu item off the platform, which breaks the rules.
+- Listing an item at a price you would only accept in a good mood.
 
 ## Checklist
 
 - [ ] Ladder mapped from free chat to recurring income.
 - [ ] Each rung has a price and a description.
 - [ ] Every offer is one I will actually perform.
-- [ ] One bundle defined.
+- [ ] Refund route found on my Earnings page.
+- [ ] One bundle defined with a price a viewer can work out.
 - [ ] Private show described, with expectations stated.
 - [ ] Fan Club tiers defined.
 - [ ] In-room upsell flow practised.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
-- Stripchat Help Centre — [Non-token payments](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
-- Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (up to 50 custom activities; checked 17 December 2026).
+- Stripchat Help Centre — [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (Tip Menu counter shows up to 30 custom options; checked 17 December 2026).
+- Stripchat Help Centre — [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
+- Stripchat Help Centre — [How to use Personal Offers](https://support.stripchat.com/hc/en-us/articles/32545004774289-How-to-use-Personal-Offers) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Stripchat Ticket show?](https://support.stripchat.com/hc/en-us/articles/4410734542609-What-is-Stripchat-Ticket-show) (checked 17 December 2026).
+- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Feed?](https://support.stripchat.com/hc/en-us/articles/4410727958801-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 17 December 2026).

@@ -5,7 +5,7 @@ updated: 2026-10-02
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 31
-description: "You've finished your first month on Stripchat. Before diving into month two, pause and decide what to change — using your own numbers, not a stranger's advice."
+description: "You have finished your first month on Stripchat. Before month two, pause and decide what to change using your own numbers, not a stranger's advice."
 reading_time: 2
 layout: post
 ---

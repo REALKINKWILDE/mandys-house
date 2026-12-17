@@ -4,7 +4,7 @@ date: "2027-01-03"
 updated: "2027-01-03"
 category: "Tips & Tricks"
 title: "Month one on Stripchat: what to change next"
-description: "You've finished your first month on Stripchat. Before diving into month two, pause and decide what to change — using your own numbers, not a stranger's advice."
+description: "You have finished your first month on Stripchat. Before month two, pause and decide what to change using your own numbers, not a stranger's advice."
 status: "published"
 ---
 

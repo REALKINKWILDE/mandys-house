@@ -1,118 +1,142 @@
 ---
-title: "Advanced Pricing & Revenue Optimisation"
+title: "Pricing Tests: Tokens, Tip Menu, Private Shows"
 level: intermediate
 order: 3
 subtitle: "Set prices from the numbers, then let testing adjust them."
-description: "Convert tokens to cash, edit your Tip Menu into price bands, price private shows and Fan Club tiers, and test one pricing change at a time."
-reading_time: 4
+description: "Set prices from tokens and cash values, test one change at a time, and check private shows, Goals and Fan Club tiers against clear numbers."
+reading_time: 7
 related:
   - tokens-pricing-tip-menu
   - offer-architecture
   - financial-management
   - analytics-experimentation
-date: 2026-12-15
+date: 2026-12-17
 ---
-Stripchat's StripScore article says revenue roughly accounts for 50 to 80% of the score. Pricing is the decision you repeat most often, so it deserves more than one guess. This guide covers price discovery, menu structure, Goal economics and testing 1 change at a time.
+Stripchat describes revenue as roughly 50 to 80% of StripScore ([how StripScore works]({{ '/guides/starter/understanding-stripscore/' | relative_url }})). Pricing is the decision you repeat most often, and it deserves more than one guess. This guide converts tokens into cash, sets price bands, and tests 1 change at a time. The starter guide covers [how to build the menu these prices sit on]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}).
 
 ## Start from unit economics
 
-Convert tokens to dollars before you judge a price. Stripchat states that 1 token is USD 0.05 for the model.
+Convert tokens to dollars before you judge any price, because Stripchat states that 1 token is USD 0.05 for the model.
 
-- 20 tokens is USD 1.00.
-- 100 tokens is USD 5.00.
-- 1,000 tokens is USD 50.00.
+| Tokens | USD value | Example use |
+|---|---:|---|
+| 20 | USD 1.00 | small tip |
+| 100 | USD 5.00 | menu item |
+| 500 | USD 25.00 | album |
+| 2,400 | USD 120.00 | 1 hour at 40 tokens a minute |
 
-Those figures are gross, before tax. They are still the right numbers for a decision. Pricing by the token figure instead of the cash figure is how people undercharge for an hour of work.
+Those figures are gross, before tax, and they are still the right numbers for a decision. Stripchat's payout article says the model always receives USD 0.05 per token, whatever package the viewer bought. A viewer who buys a large package pays less per token, and that discount does not change your rate. Price the token figure, convert it, and ask whether the cash amount is worth the time.
 
-## Find your price by testing
+Example: a private show at 40 tokens a minute returns USD 2.00 a minute. A 15-minute show returns 600 × USD 0.05 = USD 30.00 before tax. Compare USD 30.00 with the hour of preparation behind the show.
 
-No formula gives the right price in advance. You find it by moving and watching.
+## Find price bands inside the official limits
 
-- Start modest, not cheap. Underpricing is the most common first-month error, and it is harder to fix than starting slightly high.
-- Raise a price by 10 to 20% at a time. Watch both the number of purchases and revenue per hour.
-- Stop when the number of purchases falls faster than the price rises. At that point the price costs you more than it earns.
-- Test again as the audience grows. A price that worked at 200 followers can be wrong at 2,000.
+Stripchat publishes outer limits for most offers. Your bands must stay inside those limits, and the gaps between bands do more work than the exact figures.
 
-## Structure the menu in bands
+| Offer | Official range |
+|---|---|
+| Private or exclusive private show | 8 to 150 tokens per minute |
+| Spy mode | 4 to 60 tokens per minute |
+| Ticket show | 8 to 1,000 tokens for the whole show |
+| Epic Goal | from 2,000 tokens |
 
-- Tier the menu: 2 or 3 impulse items, several mid items, 1 or 2 anchors.
-- Add one genuinely premium option. The anchor makes the middle look reasonable without misleading anyone.
-- Make the middle tier the obvious value.
-- Bundle: 3 of one item, or a private show plus an album.
-- Use Goals to give spending a purpose, not only a price.
-
-### The bands in tokens
+The Tip Menu article sets no price range, so the menu is where your own judgement shows. We recommend bands that double at each step, so a viewer sees a decision rather than a rounding error.
 
 | Band | Examples | Tokens |
-|---|---:|---:|
+|---|---|---|
 | Impulse | hello, wink, pick the music | 5 to 25 |
 | Mid | a request, a dance, toy control | 30 to 100 |
-| Anchor | an extended request, a custom set | 120 to 300 |
-| Premium | a long private show, a bundle | 400 to 1,000 |
+| Anchor | extended request, custom set | 120 to 300 |
+| Premium | long private show, bundle | 400 to 1,000 |
 
-These figures are examples. The gaps matter more than the numbers. Each band should be about double the one below it, so a step up reads as a decision. If nothing sits between 100 and 1,000 tokens, that gap is where you lose money.
+If nothing sits between 100 and 1,000 tokens, that gap is where an interested viewer has no step to take. The offer ladder guide places these bands in order, from free chat to recurring income.
 
-[Tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) contains 4 complete menus priced this way.
+## Test one price at a time
 
-## Set Goals that convert
+No formula gives the right price in advance, because the audience, the hour and the month all move. You find it by changing 1 thing and watching what happens.
 
-- Choose a reward that justifies the amount: a show, a reveal, a milestone.
-- Stripchat's Goal article says the promised show must start when the goal amount is reached. Promise only a reward you can deliver at any hour the Goal could close.
-- Epic Goals stay visible on your profile, including while you are offline, and only tokens sent from the Epic Goal section count toward them.
-- A target too high feels unreachable. A target too low gives viewers no reason to tip.
-- Rotate a Goal that has sat at 90% for 3 weeks. Viewers stop tipping into a Goal that never closes.
+- Start modest, not cheap. Underpricing is a common first-month error, and a low price is harder to raise than a high price is to lower.
+- Raise a price by 10 to 20% at a time, then keep everything else the same for at least 6 streams.
+- Watch 2 numbers: the number of purchases and the revenue per hour. Stop when purchases fall faster than the price rises.
+- Test again as the audience grows, because a price that worked at 200 followers can be wrong at 2,000.
 
-## Price private, group and ticket shows
+Record each test in 1 line: date, item, old price, new price, streams, purchases, revenue per hour. The [analytics guide covers how to run that test over a full week]({{ '/guides/intermediate/analytics-experimentation/' | relative_url }}). With more data, [run larger tests with an experiment log]({{ '/guides/advanced/data-experimentation-scale/' | relative_url }}).
 
-- Private show: a per-minute rate clearly above menu items. State what is included before the timer starts.
-- Group show: per minute, for several viewers. Your attention is the limit, so price for the pacing you can keep.
-- Ticket show: one entry price for a planned show with a stated format.
+## Price the private-style shows
 
-A short private show delivered well protects your rating better than a cheap, rushed one. Stripchat lists private show rating as a StripScore factor, and viewers can see the rating.
+- **Private show.** Set a per-minute rate clearly above your menu items, and state what is included before the timer starts.
+- **Group show.** Several viewers pay per minute, so price for the pacing you can keep with more than 1 person in the room.
+- **Ticket show.** Charge 1 price for the whole show and describe the format in the announcement.
+- **Minimum duration.** Stripchat lets you set a minimum length for private and exclusive private shows.
 
-## Set Fan Club tiers
+Minimum duration deserves attention, because it decides who takes the risk. A viewer who leaves early pays for the minimum, and you receive the full amount. If you stop the show early, the viewer pays only for the minutes used. Technical problems cancel the minimum, so check your connection before a long booking.
 
-- Stripchat's Fan Club article describes 3 tiers: Soldier, Lord and Prince. Design the middle tier as the best value.
-- Choose the benefit of each tier yourself: Stripchat says the benefits are up to you. Useful benefits include attention in the room, a monthly set, early access, or a discount on your Tip Menu or private shows.
-- Stripchat lists a member badge in chat and private messaging with you as part of Fan Club membership. Check the current article before you promise anything else.
-- Subscriptions can run monthly, or run for 3, 6 or 12 months upfront.
-- Price for renewal. A lower price that renews beats a higher price that churns.
+Stripchat also gives you 2 discount tools. A temporary discount on private shows runs once in 24 hours and cannot be cancelled while it is active. The discount applies to any viewer who starts during the discount window. Personal Offers target grey viewers who have not bought tokens and who visited on 2 consecutive days. The offer gives 30% off a first private or exclusive private show, and it stays available for 7 days from activation. Once shown to a viewer, the offer gives 10 minutes to accept. The [offer ladder guide sets out the full Personal Offers rules]({{ '/guides/intermediate/offer-architecture/' | relative_url }}).
 
-## Measure the right numbers
+A short private show delivered well protects your private show rating, and viewers can see that rating after 10 ratings. A cheap, rushed show damages the factor that later buyers depend on.
 
-Track these weekly.
+## Use Goals as a price with a deadline
 
-- Revenue per hour: the headline figure, and the one Stripchat's score description centres on.
-- Average payment: total USD divided by the number of payments.
-- Conversion: viewer to first tipper, tipper to private show, viewer to Fan Club member.
-- Which Tip Menu items bring in most of the revenue. Usually a small subset.
+A Goal announces a public performance at a token amount, and Stripchat says the promised show must start when the Goal is reached. That rule sets your limit, because you must promise only a reward you can deliver at any hour the Goal could close.
 
-## Change 1 variable at a time
+- You can add up to 5 Goals before you start a stream, and the next Goal is announced when one is reached.
+- Stripchat's Community Guidelines treat a completed Goal that is not performed as a violation.
+- Do not edit a Goal just before it completes, because the guidelines list that as misleading behaviour.
+- A Goal announced inside a ticket show must say so in the Goal text, or the completed Goal counts as misleading.
+- An Epic Goal starts at 2,000 tokens, stays visible while you are offline, and only tokens sent from the Epic Goal section count.
+- A target that is too high feels unreachable, and a target that is too low gives viewers no reason to tip. Rotate a Goal that has sat at 90% for 3 weeks.
 
-Change 1 price, bundle or Goal. Run it across streams with similar length, day and promotion. Then compare revenue per hour. If you changed 5 things and the number moved, you learned that something happened, not what caused it.
+Example: a 3,000-token Goal that promises a 30-minute show carries USD 150 of token value at USD 0.05. Check that the reward fits the amount before you publish the Goal.
+
+## Set Fan Club tier prices
+
+Stripchat lets you change a Fan Club price at any time. You set the perks and the price, using a suggested value or your own figure.
+
+- Design the middle tier as the best value, so a member sees the reason to pay more.
+- Keep the top tier below 1 private show, or a member must choose between renewing and booking.
+- Price for renewal, because a lower price that renews beats a higher price that churns.
+- Check the current article before you promise a perk, because the optional extras are yours to define.
+
+The [Fan Club guide designs tiers you can deliver every month]({{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}).
+
+## Watch 4 numbers
+
+- **Revenue per hour.** Stripchat's Earnings page calculates your average hourly income over your last 30 hours of streaming.
+- **Average payment.** Total USD divided by the number of payments.
+- **Conversion.** Viewer to first tipper, tipper to private show, viewer to Fan Club member.
+- **Renewal.** Members who renewed divided by members due to renew.
+
+We recommend reviewing these 4 numbers weekly in your own record, because the platform page shows a rolling 30 hours rather than your month. Before you judge a price change, [set a tax reserve and track profit]({{ '/guides/intermediate/financial-management/' | relative_url }}) from each payment.
 
 ## Common mistakes
 
 - Pricing by the token number instead of the cash value.
 - Never raising a price after the first month.
 - 30 menu options that cause decision fatigue.
-- Goals with rewards nobody wants.
+- Goals with rewards nobody wants, or a reward you cannot deliver at any hour.
 - Cheap private shows that lower the rating you will rely on later.
 - Changing everything at once, then blaming the wrong thing.
+- A private show discount left active with no plan to review it.
 
 ## Checklist
 
 - [ ] Prices converted to cash before deciding.
+- [ ] Official limits checked for each offer.
 - [ ] Menu tiered, with one real anchor.
 - [ ] Middle tier designed as the best value.
-- [ ] One bundle live.
+- [ ] Minimum duration decided for private shows.
 - [ ] Goals tied to rewards I can deliver, and rotated.
-- [ ] Private show rate set and described.
-- [ ] One pricing test running.
+- [ ] One pricing test running, with a log.
 
 ## Sources
 
-- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 8 December 2026).
-- Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
+- Stripchat Help Centre — [Payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 17 December 2026).
+- Stripchat Help Centre — [What is minimum duration?](https://support.stripchat.com/hc/en-us/articles/4410734303377-What-is-minimum-duration) (checked 17 December 2026).
+- Stripchat Help Centre — [How to set a temporary discount on Private shows](https://support.stripchat.com/hc/en-us/articles/11750390801553-How-to-set-a-temporary-discount-on-Private-shows) (checked 17 December 2026).
+- Stripchat Help Centre — [How to use Personal Offers](https://support.stripchat.com/hc/en-us/articles/32545004774289-How-to-use-Personal-Offers) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Epic goal?](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (checked 17 December 2026).
+- Stripchat Help Centre — [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Stripchat Spy mode and how to use it](https://support.stripchat.com/hc/en-us/articles/4410734311441-What-is-Stripchat-Spy-mode-and-how-to-use-it) (checked 17 December 2026).

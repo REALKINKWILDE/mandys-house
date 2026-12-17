@@ -1,13 +1,14 @@
 ---
+title: "My.Club Studio Account: Control and Payouts"
 description: "How a My.Club studio account changes control and payouts, how to join one, and what to confirm in writing before an agency manages your club."
 related:
   - myclub-payouts-fees
   - myclub-verification-setup
-  - myclub-rules-privacy
+  - myclub-import-content
   - studio-agency-operations
-date: 2026-12-16
+date: 2026-12-17
 ---
-# 10. My.Club Studio and Agency Guide
+# 10. My.Club Studio Account: Control and Payouts
 
 *Pathway: My.Club · What changes when a studio controls the account and the payouts.*
 
@@ -23,13 +24,15 @@ My.Club's help article for studios says studios have complete control over the e
 
 The studio page at my.club/studio invites studios to register. It lists imports, payout methods, a content planner and the Digital Twin as studio tools. Those are platform descriptions, not promises about your earnings.
 
+The [Digital Twin and AI tools guide]({{ '/guides/myclub/myclub-digital-twin/' | relative_url }}) covers what the Twin does, how it sells, and how to pause it.
+
 ## Where the money goes
 
 A creator who joins a studio stops receiving direct payouts. My.Club sends every payout for that creator to the studio balance. The studio then pays the creator outside My.Club. My.Club does not set that second payment: the amount, the date and the method are for the studio and the creator to agree.
 
-My.Club describes the studio payout schedule in the same words as the creator schedule. Payouts are generated on Mondays and sent on Fridays, and international wire transfers go every other Friday. [Guide 6: payouts and fees]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) has the current methods, minimums and fees.
-
 We recommend getting the studio's payment terms in writing before you join. Ask for the percentage, the schedule, the method, who pays a transfer fee, and what happens to your balance if you leave.
+
+Ask which payout method the studio uses. The minimum for an international wire transfer is USD 500. Other methods have smaller minimums. A balance under the minimum waits for a later cycle. The [guide on My.Club payouts, fees and records]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) holds the payment cycle and the current table.
 
 ## Request to join a studio
 
@@ -44,17 +47,21 @@ My.Club's help article gives this route. You need the email address linked to th
 
 After approval, every payout for your account goes to the studio balance.
 
-## Joining through a studio that adds you
+## 3 ways a studio adds a creator
 
-A studio can add you from the Creators page in Statistics with the Add New Creator button. That creates a new account, which then needs identity documents. A studio can also accept a join request you sent, from its Notifications tab or from Account Settings, Studio Creators.
+My.Club's help article lists 3 routes into a studio account.
 
-Ask which email address will be registered on the creator account. An account whose recovery email you do not control is hard to recover later. We recommend keeping your own email address on any account that carries your name and documents.
+- **Create a new account.** The studio opens the Creators page in Statistics, clicks Add New Creator, and fills the fields. The new account then needs identity documents.
+- **Accept a join request.** You send the request from your own Account Settings. The studio approves it in the Notifications tab or in Account Settings, Studio Creators.
+- **Add a synced Stripchat account.** My.Club offers this route only after the studio syncs its Stripchat studio account.
+
+Ask which email address will be registered on the creator account. An account whose recovery email you do not control is hard to recover later. We recommend keeping your own email address on any account that carries your name and documents. You must [verify as a creator under a studio]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}) before you can be paid.
 
 ## Syncing a Stripchat studio account
 
 A studio that runs a Stripchat studio account can connect it to My.Club. The steps sit inside Stripchat, while you are logged in to the studio account. Open Settings and Privacy, find the my.club block, and click Create My.Club Account. Then create a new My.Club account or connect an existing one, and complete the fields or sign in.
 
-After the sync, the studio can add existing Stripchat model accounts to its My.Club studio. [Guide 2: connecting My.Club to Stripchat]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}) covers the connection flow and the checks to make before you connect.
+After the sync, the studio can add existing Stripchat model accounts to its My.Club studio. The [guide on connecting My.Club to Stripchat]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}) covers the connection flow and the checks to make before you connect.
 
 ## Removing or deleting a creator
 
@@ -65,11 +72,15 @@ The My Creators list offers 2 options for each account.
 
 My.Club's help article describes both options from the studio's side. Ask how a removal starts before you join. We recommend that you agree in writing which option the studio will use when you leave. Removal keeps your account. Deletion takes the club and its published content with it.
 
+My.Club's help article does not describe a way to restore a deleted club. That makes the written answer about deletion worth getting before you join. A studio that will not name the option is a reason to delay.
+
 ## Signing in as a creator
 
 A studio can sign in as a creator from the My Creators list. It opens the three-dot menu on the account, clicks Sign In as This Creator, and confirms. A purple banner then shows the creator session. A Back to My Creators button returns to the studio view.
 
 The studio does not need your password for this. Signed in as you, the studio has the same access as you, including posts, messages and settings. Compare any promise of full control with this feature. We recommend agreeing what the studio may do while signed in, and asking for a regular report of what it posted or sent.
+
+You can check that report from your own account. The Content Planner lists scheduled posts, stories and mass messages. Your Statistics page shows what was published and what sold. We recommend checking both once a week while a studio runs the club. If a post appears that you did not agree, ask the studio for the date, a copy and the reason.
 
 ## Read the contract before you sign
 
@@ -84,11 +95,13 @@ Get these answers in writing.
 - Who owns the content you make during the arrangement.
 - Who keeps payout records and statements.
 
-Do not assume you are an independent contractor, an employee, or anything else. Your status depends on your contract and on the law in your country. Take independent legal advice before you sign a long or exclusive contract, and keep your own copy.
+Do not assume you are an independent contractor, an employee, or anything else. Your status depends on your contract and on the law in your country. Take independent legal advice before you sign a long or exclusive contract, and keep your own copy. The advanced guide on [contracts for scale]({{ '/guides/advanced/legal-tax-compliance/' | relative_url }}) covers business structure, records and contracts.
 
 ## Keep your own access
 
-Keep the email address on the account, your identity documents, your payout statements and a copy of the contract. That paperwork makes a later removal workable. Do not give a studio or an agency the password to your personal email address. [Guide 9: rules, consent, privacy and account safety]({{ '/guides/myclub/myclub-rules-privacy/' | relative_url }}) covers account security.
+Keep the email address on the account, your identity documents, your payout statements and a copy of the contract. That paperwork makes a later removal workable. Do not give a studio or an agency the password to your personal email address. The guide on [locking down your accounts and devices]({{ '/guides/staying-safe/online/accounts-devices-trail/' | relative_url }}) covers email recovery and old logins.
+
+A monthly statement is easier to check than a memory. Ask the studio for one on a fixed day, with the gross amount, the studio share and your share. Compare the totals with your Statistics page. The [guide on keeping monthly records]({{ '/guides/intermediate/financial-management/' | relative_url }}) covers the ledger and the tax reserve.
 
 ## Support and escalation
 
@@ -99,7 +112,22 @@ My.Club gives help@my.club as the support address for studios and for creators.
 - My.Club's help articles cover the studio's tools. They do not describe how My.Club settles a dispute between a studio and a creator about the studio's own payments. Ask the support team what it can do.
 - If a studio withholds money it agreed to pay, keep your records and take local advice.
 
-[Studio and agency operations]({{ '/guides/advanced/studio-agency-operations/' | relative_url }}) covers contracts, hiring and exit terms in more detail.
+My.Club's studio page says its support team answers at any hour at help@my.club. Ask for the answer in writing, and keep the thread. A clear summary with dates is easier for support to act on.
+
+The [guide on studio and agency operations]({{ '/guides/advanced/studio-agency-operations/' | relative_url }}) covers contracts, hiring and exit terms in more detail.
+
+## Red flags in a studio offer
+
+- The agency asks for your password, or for a code sent to your email.
+- The offer has no written percentage, payment date or currency.
+- The contract runs for years, or carries a large penalty for leaving.
+- Nobody will answer which option applies when you leave: removal or deletion.
+- The studio will not say what it does while signed in as you.
+- The contract claims ownership of content you made before you joined.
+- The studio sets working hours you never agreed to.
+- You cannot get a copy of the signed contract.
+
+A studio that puts these answers in writing is not a bad sign. A studio that avoids them is. Take your time, and ask a second person you trust to read the contract.
 
 ## Checklist
 
@@ -111,16 +139,20 @@ My.Club gives help@my.club as the support address for studios and for creators.
 - [ ] My own email address is on the account, and I can access it.
 - [ ] I keep a copy of the contract, payout records and statements.
 - [ ] I have taken independent legal advice on the contract.
+- [ ] I know which route added my account to the studio.
+- [ ] I have checked the red flags in the studio offer, and the studio answered them.
+- [ ] I ask for a monthly statement and compare it with my Statistics page.
 - [ ] I have saved help@my.club for support.
 - [ ] A local adviser has answered my question about work status.
 
 ## Sources
 
-- My.Club Help Centre — [What is a Studio?](https://help.my.club/hc/en-us/articles/4566913334417-What-is-a-Studio) (checked 16 December 2026).
-- My.Club Help Centre — [How to connect my account to a studio?](https://help.my.club/hc/en-us/articles/11067871309713-How-to-connect-my-account-to-a-studio) (checked 16 December 2026).
-- My.Club Help Centre — [How to sync my Stripchat studio account with My.Club?](https://help.my.club/hc/en-us/articles/24292692080017-How-to-sync-my-Stripchat-studio-account-with-My-Club) (checked 16 December 2026).
-- My.Club Help Centre — [How to get payouts and what payout methods are available?](https://help.my.club/hc/en-us/articles/24835019708305-How-to-get-payouts-and-what-payout-methods-are-available) (checked 16 December 2026).
-- My.Club Help Centre — [How to add creators?](https://help.my.club/hc/en-us/articles/24290347940113-How-to-add-creators) (checked 16 December 2026).
-- My.Club Help Centre — [How to remove / delete creators?](https://help.my.club/hc/en-us/articles/24833897247505-How-to-remove-delete-creators) (checked 16 December 2026).
-- My.Club Help Centre — [How to sign in as my creator?](https://help.my.club/hc/en-us/articles/24834284463121-How-to-sign-in-as-my-creator) (checked 16 December 2026).
-- My.Club — [Studios page](https://my.club/studio) (checked 16 December 2026).
+- My.Club Help Centre — [What is a Studio?](https://help.my.club/hc/en-us/articles/4566913334417-What-is-a-Studio) (checked 17 December 2026).
+- My.Club Help Centre — [How to connect my account to a studio?](https://help.my.club/hc/en-us/articles/11067871309713-How-to-connect-my-account-to-a-studio) (checked 17 December 2026).
+- My.Club Help Centre — [How to add creators?](https://help.my.club/hc/en-us/articles/24290347940113-How-to-add-creators) (checked 17 December 2026).
+- My.Club Help Centre — [How to sync my Stripchat studio account with My.Club?](https://help.my.club/hc/en-us/articles/24292692080017-How-to-sync-my-Stripchat-studio-account-with-My-Club) (checked 17 December 2026).
+- My.Club Help Centre — [How to remove / delete creators?](https://help.my.club/hc/en-us/articles/24833897247505-How-to-remove-delete-creators) (checked 17 December 2026).
+- My.Club Help Centre — [How to sign in as my creator?](https://help.my.club/hc/en-us/articles/24834284463121-How-to-sign-in-as-my-creator) (checked 17 December 2026).
+- My.Club Help Centre — [How to get payouts and what payout methods are available?](https://help.my.club/hc/en-us/articles/24835019708305-How-to-get-payouts-and-what-payout-methods-are-available) and [When and how can I get payouts?](https://help.my.club/hc/en-us/articles/4406505063313-When-and-how-can-I-get-payouts) (checked 17 December 2026).
+- My.Club Help Centre — [I need help. How can I contact the Support Team?](https://help.my.club/hc/en-us/articles/4405385980945-I-need-help-How-can-I-contact-the-Support-Team) (checked 17 December 2026).
+- My.Club — [Studios page](https://my.club/studio) (checked 17 December 2026).
