@@ -70,9 +70,9 @@
 {%- comment -%}
   E-E-A-T properties for the two site-wide entities. Every value is already on
   a visible page: the site description is the home/about copy, /editorial/ is
-  the publishing principles page, /corrections/ is the public corrections log,
-  the founder's role comes from _data/people.yml, and 2025 and the contact
-  address are on /about/ and /contact/. The logo is the raster brand tile
+  the publishing principles page, the founder's role comes from
+  _data/people.yml, and 2025 and the contact address are on /about/ and
+  /contact/. The logo is the raster brand tile
   (512×512, opaque) rather than the SVG-only mark, because Google's
   Organization guidance wants a crawlable raster image; the SVG stays in the
   header and favicons.
@@ -140,7 +140,6 @@
     "email": "info@mandys.house",
     "founder": {"@id": {{ seo_person_id | jsonify }}},
     "publishingPrinciples": {{ '/editorial/' | absolute_url | jsonify }},
-    "correctionsPolicy": {{ '/corrections/' | absolute_url | jsonify }},
     "logo": {
       "@type": "ImageObject",
       "url": {{ seo_org_logo | absolute_url | jsonify }},

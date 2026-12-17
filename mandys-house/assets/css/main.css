@@ -13124,50 +13124,6 @@ h1.chapter__title,
   }
 }
 
-/* ── Corrections log: readable on a phone ────────────────────────────── */
-
-@media (max-width: 47.99rem) {
-  .prose .table-wrap[data-cols="3"] table {
-    display: block;
-    min-width: 0;
-  }
-
-  .prose .table-wrap[data-cols="3"] thead {
-    display: none;
-  }
-
-  .prose .table-wrap[data-cols="3"] tr {
-    display: block;
-    padding-block: 0.75rem;
-    border-block-end: 2px solid var(--line-strong);
-  }
-
-  .prose .table-wrap[data-cols="3"] td {
-    display: block;
-    width: auto;
-    padding: 0.15rem 0;
-    border: 0;
-  }
-
-  .prose .table-wrap[data-cols="3"] td:nth-child(2)::before,
-  .prose .table-wrap[data-cols="3"] td:nth-child(3)::before {
-    display: block;
-    color: var(--ink-3);
-    font-family: var(--font-mono);
-    font-size: var(--step--2);
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-  }
-
-  .prose .table-wrap[data-cols="3"] td:nth-child(2)::before {
-    content: "What was wrong";
-  }
-
-  .prose .table-wrap[data-cols="3"] td:nth-child(3)::before {
-    content: "What changed";
-  }
-}
-
 /* ── Guides mega: tabbed pathway panel ─────────────────────────────── */
 
 .mega--guides {
@@ -13348,7 +13304,7 @@ h1.chapter__title,
 
 .ref-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-s);
 }
 

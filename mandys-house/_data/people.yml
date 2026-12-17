@@ -61,7 +61,7 @@
         - "Then a sceptical pass: an untraceable claim is framed as opinion or cut."
         - "Anything about setup, pricing or layout that can be tested with a working model is tested before it is written up."
         - "Where I have not done something myself, I say so and check it with someone who has."
-        - "Corrections logged in public. No earnings screenshots, no invented average income."
+        - "Mistakes corrected when found. No earnings screenshots, no invented average income."
     - title: "Off the clock"
       items:
         - "London life, fashion, leather and future-funk."
@@ -154,9 +154,9 @@
     Working models read drafts where they can. Not every guide has had that read-through, and
     each guide’s Sources list says what was checked and when. Anything about setup, pricing or
     layout that can be tested with a working model is tested before it is written up. Where I
-    have not done a thing myself, I say so and check it with someone who has. Fixes are
-    recorded in public on the [corrections log](/corrections/), and the method is set out in
-    the [editorial standards](/editorial/).
+    have not done a thing myself, I say so and check it with someone who has. When a guide is
+    wrong I fix it and date the review, and the method is set out in the
+    [editorial standards](/editorial/).
 
     If you are new, start with the [beginner guides](/guides/), and read the privacy pages
     before you go live.
