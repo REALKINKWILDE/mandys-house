@@ -14,17 +14,19 @@ module MandysHouse
       table[HEADER_ROW].to_s.scan(/<th\b/).length
     end
 
-    def self.label_for(table)
+    def self.label_for(table, index)
       text = table[FIRST_HEADER, 1].to_s.gsub(/<[^>]+>/, " ").gsub(/\s+/, " ").strip
       text = text.gsub('"', "&quot;")
-      return "Table" if text.length < 3 || text == "#"
+      return "Table #{index}" if text.length < 3 || text == "#"
 
-      "Table: #{text}"
+      "Table #{index}: #{text}"
     end
 
     def self.wrap(content)
+      index = 0
       content.gsub(TABLE) do |table|
-        %(<div class="table-wrap" data-cols="#{columns(table)}" role="region" aria-label="#{label_for(table)}" tabindex="0">#{table}</div>)
+        index += 1
+        %(<div class="table-wrap" data-cols="#{columns(table)}" role="region" aria-label="#{label_for(table, index)}" tabindex="0">#{table}</div>)
       end
     end
   end
