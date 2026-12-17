@@ -123,8 +123,8 @@ stage names are not published here or in the guides.
 - **Then it gets tested.** Anything about pricing, scripting or layout is tried in a real room
   before it is written up as advice.
 
-**What we won't do:** invent earnings screenshots, quote "average model income" statistics
-that don't exist, or pretend a tactic works universally. If something depends on your body,
+**What we won't do:** invent earnings screenshots, make up "average model income" statistics,
+or pretend a tactic works universally. If something depends on your body,
 your market, your timezone or your tolerance for a particular kind of work, the guide says so.
 
 ## Editorial policy {#editorial}

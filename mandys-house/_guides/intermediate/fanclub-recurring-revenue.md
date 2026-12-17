@@ -46,7 +46,7 @@ Stripchat states that 1 token is worth USD 0.05 for a model, so the value column
 
 List only perks you can deliver every month, with time off included. A small club that renews is worth more than a large club that disappoints in week 3. If a tier promises a monthly album, the promise holds in the month you take a holiday.
 
-The Fan Club sits above your Tip Menu and private shows. The [offer architecture guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows where the recurring rung belongs in the full ladder.
+The Fan Club sits above your Tip Menu and private shows. The [offer architecture guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows where the recurring rung belongs in the full ladder. The Tip Menu rule applies to any item you add there. A paid item must be performed, so list only activities you are happy to do and could deliver on a bad day.
 
 ## Perks that do not add hours
 
@@ -149,6 +149,7 @@ A quiet month is not proof that the club failed. Check the 4 numbers before you 
 
 - Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Stripchat Fan Club and how does it work?](https://support.stripchat.com/hc/en-us/articles/4410734539665-What-is-Stripchat-Fan-Club-and-how-does-it-work) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [What are mass messages](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
 - Stripchat Help Centre — [How to record your public shows and edit recordings](https://support.stripchat.com/hc/en-us/articles/33839519850385-How-to-record-your-public-shows-and-edit-recordings) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Feed?](https://support.stripchat.com/hc/en-us/articles/4410727958801-What-is-Feed) (checked 17 December 2026).

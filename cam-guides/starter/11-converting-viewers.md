@@ -105,6 +105,8 @@ The difference between this flow and pressure is the answer to a no. When a view
 
 A price question in chat means the profile left the price out.
 
+A menu item is a promise, not only a price. Stripchat treats a paid Tip Menu item that you do not perform as a violation. List only activities you would happily perform ([the Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
+
 ## Protect your private show rating
 
 Your private show rating is a StripScore factor that Stripchat lists. The rating also tells future buyers whether a private show went well. Stripchat's rating article says the rating appears after at least 10 people rate your private shows. Each rater must spend at least 2 minutes in the show.
@@ -142,6 +144,7 @@ If you change 4 things at once, you learn nothing and you may blame the wrong ch
 - [ ] Price range defined: free, tips, private, Fan Club.
 - [ ] One main call to action in the bio and the room.
 - [ ] Every Tip Menu item described and priced.
+- [ ] Every item on my Tip Menu is one I would happily perform.
 - [ ] One low-priced item a new viewer can try.
 - [ ] Goal visible and relevant to the show.
 - [ ] Private show flow and rate set.
@@ -154,5 +157,6 @@ If you change 4 things at once, you learn nothing and you may blame the wrong ch
 
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).
 - Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
 - Stripchat Help Centre — [What is a private show rating and how to get it](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 17 December 2026).

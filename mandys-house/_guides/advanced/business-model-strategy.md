@@ -4,7 +4,7 @@ level: advanced
 order: 1
 subtitle: "Decide what business you are in, then steer it with numbers."
 description: "Run your channel as a business: choose a revenue mix on purpose, plan for uneven months, and steer by a few numbers you can actually act on."
-reading_time: 6
+reading_time: 7
 related:
   - financial-management
   - offer-architecture
@@ -94,7 +94,7 @@ the mix.
 
 | Route | Role | What it asks of you |
 |---|---|---|
-| Tips and Tip Menu | Daily | Volume and habit. Accepted Tip Menu requests must be performed |
+| Tips and Tip Menu | Daily | Volume and habit. A paid Tip Menu item must be performed |
 | Private, group and ticket shows | High value per session | Pacing, ratings, time |
 | Fan Club | Recurring | Perks you deliver every month |
 | Albums and recorded content | Semi-passive | Production time. Earns offline |
@@ -102,6 +102,8 @@ the mix.
 | Contests | Opportunistic | A bonus, not a plan |
 
 Each route asks for a different viewer stage. Learn how to [move viewers through the revenue stages]({{ '/guides/advanced/lifecycle-conversion/' | relative_url }}) before you set proportions.
+
+Stripchat's Tip Menu article states that a model must perform an item once a viewer pays for it. A listed item is a promise made in advance. We recommend listing only activities you are happy to perform and could deliver on a bad day. A higher price does not make a disliked item a good offer. The [offer architecture guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) sets out the rule, the tier design and the refund route.
 
 Set target proportions, for example 40% tips, 30% private shows and 30% recurring income.
 Review the proportions each quarter. Treat them as a design decision, not a forecast.
@@ -113,14 +115,14 @@ Run the year as 4 quarters, roughly. Know which quarter you are in.
 - **Stabilise:** a schedule you can keep, a complete profile, [an offer ladder that works]({{ '/guides/intermediate/offer-architecture/' | relative_url }}),
   and a predictable baseline. Aim for reliability, not growth.
 - **Grow:** content, discovery, audience reach.
-- **Scale:** raise a price when your numbers support it. Add formats, content that keeps
+- **Scale:** raise a price when your numbers support it, on an item you are happy to perform. Add formats, content that keeps
   selling, or a person who helps (A5, A6).
 - **Refine:** margins, retention and systems. Plan next year with real numbers.
 
 ## Steer by 6 numbers
 
 - **Revenue per hour.** This is the operating number, and the largest input to StripScore. The
-  [StripScore guide]({{ '/guides/starter/understanding-stripscore/' | relative_url }}) sets out the published weighting.
+  [StripScore guide]({{ '/guides/starter/understanding-stripscore/' | relative_url }}) sets out the weighting.
 - **Recurring revenue:** members × tier price in tokens.
 - **Churn:** members who did not renew ÷ members due to renew.
 - **Average transaction value:** tokens ÷ number of paying viewers.
@@ -172,6 +174,7 @@ If you are still in month 1, [start with the 30-day launch plan]({{ '/guides/sta
 
 - [ ] One-page model written and phases sketched.
 - [ ] Revenue mix targets set.
+- [ ] Tip Menu lists only items I would happily perform on a bad day.
 - [ ] Visibility route and consistent schedule written down.
 - [ ] Own 4-week trend recorded each week.
 - [ ] Weekly and monthly reviews scheduled.
@@ -181,6 +184,7 @@ If you are still in month 1, [start with the 30-day launch plan]({{ '/guides/sta
 ## Sources
 
 - Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
 - Stripchat Help Centre — [How to get more traffic and become a successful Model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).

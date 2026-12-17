@@ -24,6 +24,8 @@ My.Club's fan-side article describes 3 ways to start a call, and every one begin
 2. **Start the call.** With enough minutes, the fan clicks Start Call. The same options appear in the Request Menu under the Video Calls tab.
 3. **Or call from the chat.** In a conversation, the fan clicks the camera icon at the top.
 
+A video-call item in the Request Menu follows the Request Menu rule. Deliver within the period or My.Club refunds the buyer automatically. List only call lengths you would be happy to deliver on a low-energy day. Keep the schedule honest. The [ways to earn on My.Club]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}) guide covers the Request Menu rule.
+
 Two details change how you plan. The first is that bought minutes do not expire inside one call, because a fan can spend them across several calls and add more later. The second is the schedule. If you set no schedule, a fan can call you at any time while you are online. If you set one, a fan can call only inside those hours. A call made while you are offline might not reach you at all, so the schedule protects both sides.
 
 ## Enable video calls
@@ -64,7 +66,7 @@ Three questions settle the price of a minute. What do you want a 15-minute call 
 
 Example: if a 15-minute call should pay USD 45, the price per minute is USD 3. A 30-minute pack at the same rate is USD 90, and a 10% discount makes it USD 81. Check that USD 81 still feels right for 30 minutes of your time before you save the discount. The [pricing and bundles guide]({{ '/guides/myclub/myclub-pricing-bundles-tests/' | relative_url }}) covers the membership price beside this worksheet.
 
-My.Club publishes no share rate for video calls. The 80% figure covers membership fees, tips and messages only. Check the current terms and ask help@my.club before you build a month around calls. Payout fees and tax also sit outside the call price.
+The 80% figure covers membership fees, tips and messages only. Check the current terms and ask help@my.club about the share for video calls before you build a month around them. Payout fees and tax also sit outside the call price.
 
 ## Prepare for the call
 
@@ -138,11 +140,12 @@ Check your schedule before you step away, because a blank schedule lets a fan ca
 - [ ] 5 scripts rewritten in my own words, including the boundary refusal.
 - [ ] No-show and refund position requested from help@my.club.
 - [ ] No recording, no contact details and no other app for the call.
-- [ ] Video-call share rate checked, with the missing published rate noted.
+- [ ] Video-call share checked against the current terms before I built a month around calls.
 
 ## Sources
 
 - My.Club Help Centre — [What are video calls and how to enable them?](https://help.my.club/hc/en-us/articles/18986547169169-What-are-video-calls-and-how-to-enable-them) (checked 17 December 2026).
+- My.Club Help Centre — [Can I offer extra content?](https://help.my.club/hc/en-us/articles/10722889660433-Can-I-offer-extra-content) (Request Menu items and the automatic refund rule; checked 17 December 2026).
 - My.Club Help Centre — [Can I (video) call creators?](https://help.my.club/hc/en-us/articles/18986464529809-Can-I-video-call-creators) (checked 17 December 2026).
 - My.Club Help Centre — [How much of the money I earn do I get to keep?](https://help.my.club/hc/en-us/articles/4405385899409-How-much-of-the-money-I-earn-do-I-get-to-keep) and [How can I monetize my content?](https://help.my.club/hc/en-us/articles/4405385057169-How-can-I-monetize-my-content) (checked 17 December 2026).
 - My.Club Help Centre — [How to block someone rude?](https://help.my.club/hc/en-us/articles/10639915520017-How-to-block-someone-rude), [Community Guidelines](https://help.my.club/hc/en-us/articles/20015411587857-Community-Guidelines) and [My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) (checked 17 December 2026).

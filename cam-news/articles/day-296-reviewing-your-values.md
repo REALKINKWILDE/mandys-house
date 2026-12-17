@@ -52,8 +52,10 @@ failure; it is information. Either the value needs restating, or the price needs
 ## Values and the platform rules
 
 Personal values and platform rules are different things and both apply. Stripchat's Community Guidelines
-set the minimum; your values can be stricter. The Tip Menu documentation says accepted items are expected
-to be performed, so the honest menu is where value and policy meet: list only what you will genuinely do.
+set the minimum; your values can be stricter. The Community Guidelines say that by listing an item you
+agree in advance to perform it whenever it is paid for, and that not performing it is a violation. So the
+honest menu is where value and policy meet. List only what you would be glad to do, including on a bad
+day, and agree an alternative or refund if you cannot perform a tipped item.
 
 ## Revisit, do not relitigate
 
@@ -82,6 +84,6 @@ to be performed, so the honest menu is where value and policy meet: list only wh
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
 - Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).

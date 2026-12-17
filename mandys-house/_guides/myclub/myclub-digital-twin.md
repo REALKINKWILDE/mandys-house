@@ -5,7 +5,7 @@ pathway: myclub
 order: 7
 subtitle: "What the AI twin does, how to prepare it, and where to keep control."
 description: "How the My.Club Digital Twin works, the 4 setup steps, welcome message examples, voice messages and how to keep control of your photos."
-reading_time: 13
+reading_time: 12
 layout: guide-myclub
 related:
   - myclub-earning-features
@@ -20,7 +20,7 @@ My.Club builds an AI copy of your profile called the Digital Twin. The Twin answ
 
 My.Club describes the Twin as an automated counterpart that talks to fans in your style. The Help Centre says the Twin replies to messages and offers media at your prices. My.Club also says the Twin keeps working while you are offline (checked 17 December 2026).
 
-Treat that description as a feature list, not a sales forecast. No help page promises a figure for Twin sales.
+Treat that description as a feature list, not a sales forecast.
 
 The Twin speaks English only. The languages article, updated on 2 November 2026, says more languages will follow.
 
@@ -91,7 +91,7 @@ My.Club describes 3 groups in a Twin chat. Unregistered visitors can exchange a 
 
 Followers sit outside those 3 groups. A follower follows your club without buying a membership. My.Club says followers cannot message you and can see teaser posts only. The Twin article does not describe a follower separately, so plan for a follower as a non-member.
 
-My.Club publishes no conversion figure for the Twin. Judge the route from your own member numbers after a month or two.
+Judge the route from your own member numbers after a month or two.
 
 ## Write the welcome message
 
@@ -161,7 +161,7 @@ A Twin cannot fill an empty club. Fans still need a reason to click your link, a
 
 Keep requests that need your judgement in your own hands: custom videos, private calls and questions about your limits.
 
-The Help Centre states no rate for Twin sales. The share article lists the Digital Twin as an income source but gives the 80% figure for membership fees, tips and sales through Messages only. The monetization article lists 9 income sources in total, so 6 of them have no published rate. The [guide on My.Club payouts, fees and records]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) covers the payout schedule.
+The 80% share covers membership fees, tips and sales through Messages only. Check the current terms for the share that applies to Twin sales, and ask help@my.club before you plan around it. The [guide on My.Club payouts, fees and records]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) covers the payout schedule.
 
 Some weeks the Twin will earn nothing. A quiet week is not proof that you failed or that your folders are wrong. Change one folder or one price, then read your numbers again after 2 weeks. You are allowed to be new at this.
 

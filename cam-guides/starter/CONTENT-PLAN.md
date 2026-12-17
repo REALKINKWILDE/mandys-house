@@ -72,7 +72,7 @@ social links. Ties directly to StripScore completeness.
 **Sources:** `../../stripchat-bio-themes/reference/NOTES.md`, `why-your-profile-needs-a-gallery.md`, `how-to-make-the-most-of-the-new-tag.md`; `../../webcam-bio-seo/GUIDE.md`
 
 ### 7. Tokens, Pricing & Your Tip Menu
-Token value, tiered menu design, anchors, goals, private/group/ticket pricing, and
+Token value, the paid-item rule, tiered menu design, anchors, goals, private/group/ticket pricing, and
 Fan Club tiers — the revenue lever that dominates StripScore.
 **Sources:** support "How does Stripchat work"; `../../stripscore-guide/reference/third-party/ewohub.com__stripchat-goals-tip-menu-structure.md`; `../../webcam-bio-seo/reference/chaturgram/*tip*`
 
@@ -134,4 +134,5 @@ retention, review.
 ## Non‑negotiables baked into every guide
 - Stripchat only; no off‑platform payments, no promoting other adult streaming sites.
 - Age 18+, consent, and privacy first.
+- A paid Tip Menu item must be performed; list only activities you would happily perform.
 - No reliance on profile themes/custom panels (may not be available).

@@ -83,8 +83,9 @@ Adjust the wording, not the whole document.
 ## The platform context
 
 Your manifesto sits inside the platform's rules, not outside them. Stripchat's Community Guidelines set
-the minimum; your values can be stricter. The Tip Menu documentation says a paid item is expected to be
-performed, so the honest menu is where your values and the rules meet.
+the minimum; your values can be stricter. The Guidelines say that by listing an item you agree in advance
+to perform it whenever a viewer pays. Not performing it is a violation. That makes the honest menu, one
+that lists only what you would be glad to do, a place where your values and the rules meet.
 
 ## Common mistakes
 
@@ -108,7 +109,7 @@ performed, so the honest menu is where your values and the rules meet.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
 - Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
 - Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).

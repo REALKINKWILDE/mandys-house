@@ -62,3 +62,10 @@ The opening month is about getting set up and going live without wasting your fi
 ## Carry it forward
 
 Carry forward: a complete profile, a schedule you can keep, and the habit of reviewing each stream. Month 2 is about being found — the same foundations, pushed outwards.
+
+One rule from Day 7 is worth carrying into every later month: your Tip Menu is a list of promises. By listing an item you agree in advance to perform it whenever it is paid, and not performing it is a violation in Stripchat's Community Guidelines. List only what you would be glad to do on a bad day.
+
+## Sources
+
+- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).

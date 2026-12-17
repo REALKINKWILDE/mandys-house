@@ -1,8 +1,8 @@
 /* Mandy's House — privacy-first toolkit.
    Everything runs in this browser tab: no storage, no cookies, no network
    requests, no email capture. Each calculator works from the numbers typed
-   into its own form. The token value is Stripchat's published USD 0.05 for
-   models; every result is gross and arithmetic, not a prediction. */
+   into its own form. The token value is the USD 0.05 that Stripchat states
+   for models; every result is gross and arithmetic, not a prediction. */
 (function () {
   "use strict";
 
@@ -356,6 +356,7 @@
     var copyTextBtn = root.querySelector("[data-tip-copy-text]");
     var copyCsvBtn = root.querySelector("[data-tip-copy-csv]");
     var printBtn = root.querySelector("[data-tip-print]");
+    var happyEl = root.querySelector("[data-tip-happy]");
 
     var items = [];
     var nextId = 1;
@@ -437,14 +438,16 @@
         checkbox.setAttribute("data-tip-include", "");
         var pickLabel = make("label", "sr-only");
         pickLabel.setAttribute("for", checkbox.id);
-        pickLabel.textContent = "Include item " + (index + 1) + " in the menu";
+        pickLabel.textContent =
+          "Include " + displayName(item) + " in the menu, only if you are happy to perform it";
+        checkbox.setAttribute("aria-describedby", "tip-list-guidance");
         pickWrap.appendChild(checkbox);
         pickWrap.appendChild(pickLabel);
 
         var nameWrap = make("div", "tip-row__field");
         var nameLabel = make("label", "sr-only");
         nameLabel.setAttribute("for", "tip-item-" + item.id + "-name");
-        nameLabel.textContent = "Activity for item " + (index + 1);
+        nameLabel.textContent = "Activity name for item " + (index + 1);
         var nameInput = make("input");
         nameInput.type = "text";
         nameInput.id = "tip-item-" + item.id + "-name";
@@ -458,7 +461,7 @@
         var tokensWrap = make("div", "tip-row__tokens");
         var tokensLabel = make("label", "sr-only");
         tokensLabel.setAttribute("for", "tip-item-" + item.id + "-tokens");
-        tokensLabel.textContent = "Tokens for item " + (index + 1);
+        tokensLabel.textContent = "Tokens for " + displayName(item);
         var tokensInput = make("input");
         tokensInput.type = "number";
         tokensInput.id = "tip-item-" + item.id + "-tokens";
@@ -521,12 +524,32 @@
       items = source.map(function (item) {
         return { id: nextId++, name: item.name, tokens: item.tokens, included: true };
       });
+      resetHappy();
       renderList();
       renderTotals();
     }
 
     function setStatus(message) {
       if (statusEl) statusEl.textContent = message;
+    }
+
+    /* The confirmation box is a speed bump, not a gate on the data: nothing about
+       it is stored, and it clears whenever the list of items changes. */
+    function happyConfirmed() {
+      return !happyEl || happyEl.checked;
+    }
+
+    function resetHappy() {
+      if (happyEl) happyEl.checked = false;
+    }
+
+    function requireHappy() {
+      if (happyConfirmed()) return true;
+      setStatus(
+        "Tick the box to confirm every item on this menu is something you are happy to perform, then try again."
+      );
+      if (happyEl) happyEl.focus();
+      return false;
     }
 
     function copyValue(text, successMessage) {
@@ -594,6 +617,7 @@
       if (target.hasAttribute("data-tip-include")) {
         item.included = target.checked;
         row.classList.toggle("is-off", !item.included);
+        resetHappy();
         renderTotals();
       } else if (target.hasAttribute("data-tip-price")) {
         item.tokens = Math.max(0, Math.round(num(target.value) || 0));
@@ -616,6 +640,7 @@
       if (index < 0) return;
 
       items.splice(index, 1);
+      resetHappy();
       renderList();
       renderTotals();
 
@@ -656,6 +681,7 @@
       setText(addError, "");
       items.push({ id: nextId++, name: name, tokens: rawTokens, included: true });
       customName.value = "";
+      resetHappy();
       renderList();
       renderTotals();
       customName.focus();
@@ -667,6 +693,7 @@
         setStatus("No items are included yet. Tick an item first.");
         return;
       }
+      if (!requireHappy()) return;
       copyValue(menuText(), "Menu text copied.");
     });
 
@@ -675,10 +702,12 @@
         setStatus("No items are included yet. Tick an item first.");
         return;
       }
+      if (!requireHappy()) return;
       copyValue(menuCsv(), "CSV copied.");
     });
 
     printBtn.addEventListener("click", function () {
+      if (!requireHappy()) return;
       if (typeof window.print === "function") window.print();
     });
 

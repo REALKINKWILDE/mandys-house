@@ -30,7 +30,8 @@ None of that requires deceiving anybody. That is the whole test.
 - **Two or three items, not six.** Beyond three, the bundle is a menu again.
 - **Related, not random.** Things that naturally happen together.
 - **A visible saving.** If buying the bundle costs more than the parts, it is not a bundle.
-- **A duration you can honour.** Because a paid Tip Menu item is expected to be performed.
+- **A duration you can honour.** A paid Tip Menu item must be performed, so the running
+  time is part of the offer.
 - **Priced in tokens, like everything else.** Stripchat's menu is token-denominated; keep
   the maths legible at $0.05 per token.
 
@@ -51,8 +52,9 @@ It works, in the short term. It also:
 - **Wastes menu space** on something you never intend to fulfil.
 - **Teaches viewers to distrust your prices.** Once someone spots a fake option, every
   price on the menu becomes suspect.
-- **Sits awkwardly against the platform's expectation** that a tipped menu item is
-  performed. You do not want a line on your menu you are hoping nobody picks.
+- **Sits against the rule rather than an expectation.** The Community Guidelines list not
+  performing an item from your Tip Menu as a violation. A decoy is a line you are hoping
+  nobody picks. You do not want that on your menu at all.
 
 If you want a bundle to look good, make the bundle good. That is the sustainable version of
 the same psychology.
@@ -115,7 +117,8 @@ a long menu of clever structures.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 3 December 2026).
 - Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 3 December 2026).
 - Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).

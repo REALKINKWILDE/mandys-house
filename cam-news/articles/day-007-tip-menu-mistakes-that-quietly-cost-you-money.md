@@ -40,9 +40,13 @@ value. It turns one decision into a bigger one.
 
 ## Mistake 6: Listing things you won't perform
 
-Stripchat's Tip Menu documentation says that once an activity is paid for, the model is
-expected to perform it. That's the rule that makes a short, honest menu worth more than a
-long, aspirational one: **only list what you'll do on a bad day.**
+Stripchat's Tip Menu documentation says you are obliged to perform an activity once it has
+been tipped for. The Community Guidelines go further: not performing an item from your Tip
+Menu is a violation. By listing an item, you agree in advance to perform it whenever it is
+paid. That's the rule that makes a short, honest menu worth more than a long, aspirational
+one: **only list what you would be glad to do on a bad day.** If you cannot perform a listed
+item, agree an alternative with the user or refund. If the user does not accept the
+alternative, refund.
 
 ## Mistake 7: Underpricing, then never revisiting
 
@@ -87,5 +91,7 @@ levers you fully control.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
 - Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).

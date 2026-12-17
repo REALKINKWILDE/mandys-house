@@ -2,13 +2,26 @@
 layout: page
 title: "Stripchat tip menu templates"
 subtitle: "Four complete menus you can copy, cut down and price as your own."
-description: "Worked tip menu templates with token prices: non-nude, soft, nude and kink menus, plus a gradual non-nude to nude pricing ladder."
+description: "Worked Tip Menu templates with token prices for Stripchat: non-nude, soft, nude and kink menus, plus a gradual pricing ladder."
 permalink: /resources/tip-menu-templates/
 eyebrow: "Templates"
 ---
-A menu is a price list, not a performance. These are four shapes that work, priced in
+<p class="callout"><strong>The rule before any price.</strong> Stripchat's Community
+Guidelines say that by listing an item you agree in advance to perform it whenever it is
+paid for. Not performing an item from your Tip Menu is a violation. So the test for every
+row is not "would someone buy this". The test is "am I happy to perform this, and could I
+deliver it on a bad day". Every template below is a starting point only: delete each row
+you would not happily perform before you set a price.</p>
+
+A menu is a price list, not a performance. These are four example shapes, priced in
 tokens, so you can see how the entry point, the middle and the anchor relate to each other.
-Take one, delete half of it, and replace the rest with what you will actually do.
+Take one, delete half of it, and replace the rest with what you will actually do. The token
+prices are illustrative examples, not standard rates.
+
+The platform rule is short. Stripchat's Tip Menu article says you are obliged to perform
+the activity once you have been tipped for it. The Community Guidelines add that not
+performing items from your Tip Menu is a violation. Both articles were checked on
+17 December 2026, and the links are at the end of this page.
 
 Read [the pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})
 first if you have not. It covers the rule that matters more than any price: once a menu item
@@ -20,8 +33,11 @@ templates into one editable list and copies the result as text or CSV.
 
 ## How to read the tables
 
+- **Every figure is an example.** Token prices and dollar amounts below are a range to plan
+  around, not a promise, a market rate or a forecast. Set your own price from your comfort,
+  your time and your costs.
 - **Tokens** is what the viewer spends. **You receive** is tokens × $0.05, the value Stripchat
-  publishes for models. Check that figure before you publish anything.
+  states for models. Check that figure before you publish anything.
 - Prices here are shapes, not market rates. Two performers with the same menu can price it
   differently and both be right.
 - There is no viewer-price column, on purpose. What a token costs the viewer depends on the
@@ -36,7 +52,7 @@ None of these menus are explicit. They price a structure, and you choose the wor
 A non-nude menu sells attention, personality and anticipation. A nude menu sells
 nudity and explicit access. The price bands change with what the viewer is buying.
 
-| Stage | Typical tokens | USD to you | What the viewer buys | What to watch |
+| Stage | Example tokens | USD to you | What the viewer buys | What to watch |
 | --- | ---: | ---: | --- | --- |
 | Fully non-nude | 5–500 | $0.25–$25 | Chat, personality, small requests | Keep 2 or 3 entry items at 5–15 tokens. |
 | Soft or sensual | 15–1,000 | $0.75–$50 | Covered teasing, slow undress | Do not promise nudity at a low price. Set one price per act. |
@@ -47,16 +63,15 @@ The ranges overlap because the top price depends on time and definition, not nud
 A 15-token "say my name" item can sit in any room. A 1,500-token item needs a clear scope
 and a performer who can deliver it on a bad day.
 
-**What the comparison shows.** Soft, mild and dirty menu examples often start at 15
-tokens, while the non-nude template below starts at 5. Add two or three entry items at
-5–15 tokens if you want first-time tippers to join. In many ready-made sets, "fully nude"
-costs 75 tokens in the soft menu but 55 in the mild and dirty menus, and light touch costs
-150–200 in soft but 75 in the others. Set one price for the same act across all your menus.
+**What the comparison shows.** The templates below start at different points: the non-nude
+menu at 5 tokens and the soft menu at 10. Add two or three entry items at 5–15 tokens if
+you want first-time tippers to join. Set one price for the same act across all your menus.
 Never make an earlier rung cheaper when you add a more explicit one.
 
 ## Moving from non-nude to nude
 
-Use one menu and add one rung at a time. Do not paste three menus into one list.
+Use one menu and add one rung at a time. Do not paste three menus into one list. The token
+ranges below are examples to plan around, not a rule.
 
 1. Start with the non-nude template below. Keep 12–16 items, including two or three at
    5–15 tokens.
@@ -78,6 +93,9 @@ Use one menu and add one rung at a time. Do not paste three menus into one list.
 For a room built on personality, chat and teasing. Nothing comes off, which means the menu
 has to carry the energy itself.
 
+**Starting point only.** Every row below is an example. Delete any item you would not
+happily perform, then rename the rest in your own words.
+
 | Activity | Tokens | You receive |
 | --- | ---: | ---: |
 | Say hello, by name | 5 | $0.25 |
@@ -98,9 +116,9 @@ has to carry the energy itself.
 | Three minutes of attention | 300 | $15.00 |
 | You are my favourite today | 500 | $25.00 |
 
-**Why it works.** The first four items cost less than a coffee, so a first-time tipper can
-join in. The $2.50–$6 band is where most of the money is. The last three exist to make
-everything above them look reasonable, and to give a regular somewhere to go.
+**Why the shape works.** In this example, the first four items cost less than a coffee, so
+a first-time tipper can join in. The $2.50–$6 band is the middle to test for repeat sales.
+The last three make the rows below look reasonable, and give a regular somewhere to go.
 
 **Adapt it.** A persona menu (catgirl, sporty, elegant) swaps the wording and keeps the
 prices. Rename eight items and the same ladder reads as a completely different show.
@@ -111,6 +129,9 @@ prices. Rename eight items and the same ladder reads as a completely different s
 
 A bridge from the non-nude menu to full nudity. Stop at the last row you are comfortable
 with. Add one rung at a time; the top two rows are anchors, not a target.
+
+**Starting point only.** Every row below is an example. Keep only what you would happily
+perform on a bad day, and delete the rest.
 
 | Stage | Activity | Tokens | You receive |
 | --- | --- | ---: | ---: |
@@ -128,9 +149,9 @@ with. Add one rung at a time; the top two rows are anchors, not a target.
 | Anchor | Long sensual session, five minutes | 400 | $20.00 |
 | Anchor | Defined soft request | 500 | $25.00 |
 
-**Why it works.** The 10-token entry lets a first-time tipper join. The 40–120 band is the
-covered and partial stage, where the menu earns most. The 200+ rows pay for nudity and
-time. The top two give regulars a place to go without inventing a vague request.
+**Why the shape works.** The 10-token entry in this example lets a first-time tipper join.
+The 40–120 band prices the covered and partial stage. The 200+ rows price nudity and time.
+The top two give regulars a place to go without inventing a vague request.
 
 **Adapt it.** Stop before any row you would hesitate to perform. If you never go fully
 nude, remove the two nude rows and keep a longer session as your anchor. Add toys later
@@ -140,8 +161,11 @@ using the same bands; do not add them on the same day as your first nude row.
 
 ## Teasing, then nude
 
-The same ladder, with the clothes coming off in stages. Each step up is roughly double the
-one below it, so the jump never feels arbitrary.
+The same ladder, with the clothes coming off in stages. The gaps grow as the rows get more
+explicit, so the jump between them is easy to see.
+
+**Starting point only.** Every row below is an example. Delete anything you would not
+happily perform, and stop at the level you are comfortable with.
 
 | Activity | Tokens | You receive |
 | --- | ---: | ---: |
@@ -160,9 +184,9 @@ one below it, so the jump never feels arbitrary.
 | Nude pose of your choice | 300 | $15.00 |
 | Shower show, five minutes | 500 | $25.00 |
 
-**Why it works.** It is the same skill as menu one, with more room between the rungs. The
-$6 lingerie change is the obvious value: it costs more than a pose and much less than
-topless, so it sells.
+**Why the shape works.** It is the same skill as the first menu, with more room between
+the rungs. The $6 lingerie change sits between a pose and topless, so it is an easy step to
+explain.
 
 **Adapt it.** If you never go fully nude, stop at the level you are happy with and let the
 top item be a long private instead. A menu that ends at "lingerie" is not a worse menu.
@@ -171,8 +195,10 @@ top item be a long private instead. A menu that ends at "lingerie" is not a wors
 
 ## Kink and roleplay
 
-Priced by scene length and by count, because that is how the work actually scales. Every
-item here is something you can decline on a bad day, which is the test for any menu item.
+Priced by scene length and by count, because that is how the work actually scales.
+
+**Starting point only.** Every row below is an example. By listing an item you agree to
+perform it whenever it is paid for, so delete any row you would not happily perform.
 
 | Activity | Tokens | You receive |
 | --- | ---: | ---: |
@@ -190,12 +216,13 @@ item here is something you can decline on a bad day, which is the test for any m
 | Roleplay scene, ten minutes | 700 | $35.00 |
 | Full scene, fifteen minutes | 1,000 | $50.00 |
 
-**Why it works.** Counting things — strokes, minutes — makes the price easy to understand
-and easy to repeat, and it protects you from an open-ended request.
+**Why the shape works.** Counting things — strokes, minutes — makes the price easy to
+understand and easy to repeat, and it protects you from an open-ended request.
 
 **Adapt it.** Keep the scene lengths and change the content. Whatever you offer, write your
-limits down before you publish the menu. A price list is not a promise to be available for
-anything on it, on any day.
+limits down before you publish the menu. By listing an item you agree to perform it whenever
+it is paid for, so the limits belong in the list itself: keep off it anything you would not
+happily perform.
 
 ---
 
@@ -204,6 +231,9 @@ anything on it, on any day.
 Persona changes the wording, not the economics. These three menus use identical token
 prices and the same non-nude content — only the language moves. Rename the rows in the
 first menu and you have any of them.
+
+**Starting point only.** These rows are wording examples. Delete any row you would not
+happily perform.
 
 Earnings are tokens × $0.05, as above.
 
@@ -220,26 +250,31 @@ Earnings are tokens × $0.05, as above.
 | 250 | Pick my next move | Choose the music | Write your own rule |
 | 500 | You are my MVP | You are my favourite tonight | You are mine for the evening |
 
-The point is that none of these cost more to deliver than the others. A voice is free; the
-ladder is what you are actually pricing. If a persona menu needs different prices, that is a
-signal you have changed the content, not just the language.
+The point is that a voice is free. Reuse the same token ladder and change the wording. If a
+persona menu needs different prices, that is a signal you have changed the content, not
+just the language.
 
 Soft-domme here is verbal roleplay — titles, permissions, instructions. Agree the limits
-with yourself before you publish it, and price only what you will do on a bad day, the same
-as any other item.
+with yourself before you publish it, and price only what you would happily perform on a
+bad day, the same as any other item.
 
 ## Building the menu from a template
 
 The [Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}) loads these four
-templates into a single list. Tick the rows you will actually perform, edit the prices, add
+templates into a single list. Tick the rows you are happy to perform, edit the prices, add
 your own items, and copy the finished menu as text or CSV. It runs in your browser and saves
 nothing.
 
 The rules do not change because a tool is doing the copying:
 
-- **A paid item is an obligation.** Once a viewer pays, Stripchat expects you to perform the
-  item. If you cannot, refund within 20 minutes from your Earnings page. After 20 minutes a
-  refund is not possible, and paying outside the platform is not an alternative.
+- **A paid item is an obligation.** Stripchat's Community Guidelines say that by listing an
+  item you agree in advance to perform it whenever it is paid for, and that not performing an
+  item from your Tip Menu is a violation. If you cannot deliver, agree an alternative with the
+  viewer or refund within 20 minutes from your Earnings page. After 20 minutes a refund is
+  not possible, and paying outside the platform is not an alternative.
+- **Only list what you are happy to do.** The builder asks you to tick "Every item on this
+  menu is something I am happy to perform" before it copies or prints. The box is a reminder,
+  not a check on the list. Delete anything you would dread first.
 - **The item limit is reported two ways.** The Tip Menu help article says up to 50 custom
   activities. The Broadcasting overview says up to 30. Check the counter in My Show Controls
   before you paste a longer list.
@@ -251,15 +286,26 @@ The rules do not change because a tool is doing the copying:
    persona, and keep the prices.
 2. **Cut it to twelve to eighteen items.** Long menus cause decision fatigue and cost you
    sales.
-3. **Delete anything you would resent doing** on a bad day. This is the only rule that has
-   no exceptions.
-4. **Put your best value in the middle.** The middle is what most people buy.
+3. **Delete anything you would dread or resent doing** on a bad day. By listing an item you
+   agree to perform it whenever it is paid for, so this step has no exceptions.
+4. **Put your best value in the middle.** The middle tier is the one viewers compare the
+   rest against.
 5. **Keep one anchor at the top** so the middle looks reasonable.
 6. **Re-price once a quarter**, one change at a time. If you are moving from non-nude to
    nude, add one rung from the slow ladder at a time and raise the old row for the same act.
 
 When you are ready to test prices rather than set them, read
 [Advanced pricing]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}).
+
+## Before you publish: the happy-to-do checklist
+
+- [ ] Every row is something you are happy to perform and could deliver on a bad day.
+- [ ] You have deleted every example row you would dread, avoid or feel pushed into.
+- [ ] Each row says what happens, in words a stranger can understand.
+- [ ] The same act has the same price across every menu you use.
+- [ ] The list has 12 to 18 rows, and the counter in My Show Controls accepts it.
+- [ ] For each row you asked: if a viewer paid for this during a bad day, would I perform
+  it? If the answer was no, the row is gone.
 
 ## Where a menu stops
 
@@ -269,3 +315,14 @@ the Fan Club — are priced separately, and
 explains how to keep them from competing with each other. The
 [Fan Club guide]({{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}) covers
 the subscription rung in detail.
+
+## Sources
+
+Stripchat Help Centre articles, each checked 17 December 2026:
+
+- [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (up to 50 custom activities; "you are obliged to perform the activity once you have been tipped for it"; checked 17 December 2026).
+- [Stripchat Community Guidelines — Menus, goals, and agreed shows](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (by listing an item you agree in advance to perform it whenever it is paid for; not performing an item from your Tip Menu is a violation; checked 17 December 2026).
+- [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (refunds within 20 minutes; checked 17 December 2026).
+
+Rules and prices can change. Check the live articles before you rely on them, and check
+the item counter in My Show Controls before you publish a menu.

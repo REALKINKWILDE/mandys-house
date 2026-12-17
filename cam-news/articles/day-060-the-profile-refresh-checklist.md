@@ -59,6 +59,8 @@ stable so next quarter's comparison means something.
 ## 5. Offers
 
 - [ ] Tip Menu items are all things you will genuinely perform.
+- [ ] Every menu item is one I would be glad to perform on a bad night. A paid menu item
+      must be performed, and not performing it is a violation in the Community Guidelines.
 - [ ] Menu prices are ones you are not resentful about.
 - [ ] Fan Club tiers and perks match reality.
 - [ ] Goal and Topic templates ready to adapt in ninety seconds.
@@ -123,4 +125,6 @@ a visitor into a paying regular.
 - Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 3 December 2026).
 - Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 3 December 2026).

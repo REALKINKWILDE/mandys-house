@@ -84,7 +84,7 @@ Some performers work with a chronic condition, a disability, limited energy, car
 - **Set a minimum duration.** A minimum duration on Private and Exclusive Private shows keeps the agreed tokens if a viewer ends the show early. Stripchat says it does not apply when there is a technical issue.
 - **Bank content on a good day.** You can record your public, Group, Ticket and Spy shows, up to 40 minutes per day. The clips give you something to post on a day you cannot stream.
 - **Use typed text as part of the room.** Custom panels hold text that stays on screen. Message Translation turns viewers' messages into your language, but it does not translate your replies.
-- **Decide what you disclose.** You choose what viewers learn about your health, access needs or care hours. We found no Stripchat article that requires you to disclose a condition. Check the current Community Guidelines before you rely on that.
+- **Decide what you disclose.** You choose what viewers learn about your health, access needs or care hours. Check the current Community Guidelines before you rely on that.
 - **Keep the surroundings predictable.** The same light, sound and background each stream lowers the effort of starting. Batch photos, messages and admin into one block on another day.
 - **Plan around the hours you control.** Carer rotas, treatment days and transport decide some weeks. Publish hours through the Broadcast Schedule that you can keep in a bad week.
 
@@ -94,6 +94,7 @@ Some performers work with a chronic condition, a disability, limited energy, car
 - Separate work time from personal time. Do not be available permanently.
 - Protect your identity and privacy. They keep you employable on your terms.
 - Say no early. A clear refusal costs less than a broadcast you resent.
+- **Remove a Tip Menu item you resent.** Stripchat requires a paid Tip Menu item to be performed, so an item you dread is not income. It is a debt. List only activities you would happily deliver on a low-energy day ([the Tip Menu rule]({{ '/guides/intermediate/offer-architecture/' | relative_url }})).
 
 ## After a quiet stretch: a return plan
 
@@ -103,7 +104,7 @@ Then return in small steps:
 
 1. **Day 1: rest.** No analytics, no scrolling other rooms.
 2. **Day 2: notes.** Write 3 lines: what worked, what drained you, what changes.
-3. **Day 3: tidy one thing.** A thumbnail, a cover, a Topic, a Tip Menu item.
+3. **Day 3: tidy one thing.** A thumbnail, a cover, a Topic, or a Tip Menu item you resent. Remove the item, or add one you would happily perform.
 4. **Day 4: short stream.** 60 to 90 minutes at your usual time. Energy over length.
 5. **Day 5: your people.** Tell regulars when you are next on, and ask them to add you to Favorites ([retention and community]({{ '/guides/starter/retention-community/' | relative_url }})).
 6. **Day 6: repeat.** Same time, same length. Familiarity does the work.
@@ -198,6 +199,7 @@ Write the answers down:
 - [ ] Breaks scheduled with dates.
 - [ ] Boundaries written and enforced.
 - [ ] Support network identified, peers included.
+- [ ] Tip Menu holds only items I would happily perform on a low-energy day.
 - [ ] Return plan written for after a quiet stretch.
 - [ ] Financial buffer building.
 - [ ] Skills and income diversification plan.
@@ -207,6 +209,7 @@ Write the answers down:
 ## Sources
 
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (the no-penalty-for-days-off point; checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).
 - Stripchat Help Centre — [How to get more traffic and become a successful Model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (the 6-hour shift suggestion; checked 17 December 2026).
 - Stripchat Help Centre — [Restricting the chat to specific users](https://support.stripchat.com/hc/en-us/articles/4410727792657-Restricting-the-chat-to-specific-users), [Hiding Grey users' messages](https://support.stripchat.com/hc/en-us/articles/4410727797777-Hiding-Grey-users-messages) and [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) (checked 17 December 2026).

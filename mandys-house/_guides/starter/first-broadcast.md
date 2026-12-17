@@ -32,7 +32,7 @@ A new room often starts quiet, and it gets easier when you return long enough to
 - [ ] Light in front of you.
 - [ ] Wired connection; other apps closed.
 - [ ] Goal and Topic set for this session.
-- [ ] Tip Menu accurate.
+- [ ] Tip Menu accurate, and every item is one I would happily perform.
 - [ ] Background loaded.
 - [ ] Phone silenced and out of reach; notifications off.
 
@@ -143,7 +143,8 @@ If low mood lasts for days, talk to someone you trust, a doctor, or a support se
 ## When a viewer tips
 
 - **Thank the viewer by name** and mention the activity or the amount.
-- **Deliver what the Tip Menu says**, promptly, because Stripchat's Tip Menu article says the model is expected to perform an accepted request.
+- **Deliver what the Tip Menu says**, promptly. Stripchat's Community Guidelines treat a paid menu item that is not performed as a violation.
+- **If you cannot perform a paid item, say so now.** Agree a different item with the viewer, or refund within 20 minutes ([the Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
 - **Treat every viewer as a person**, and thank a bigger tipper without making a smaller tipper feel ignored.
 
 If an item has no price yet, [set prices for a tip or Tip Menu item]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) before your next stream.
@@ -173,9 +174,10 @@ Stripchat's Community Guidelines remain the authority on recording. The [safety 
 
 ## When a viewer asks for something you will not do
 
-- **"Not tonight" is a complete answer**, and you do not owe a reason or an apology.
+- **A request outside your Tip Menu is your choice.** "Not tonight" is a complete answer, and you do not owe a reason or an apology.
+- **A paid Tip Menu item is not a request.** If you cannot perform it, agree a different item with the viewer or refund within 20 minutes.
 - **Offer an alternative** if you have one: "Not that, but here is what I do."
-- **Mute or ban a viewer who keeps asking** after a clear no. A tip does not give a viewer permission to ask again.
+- **Mute or ban a viewer who keeps asking** after a clear no. A tip does not turn a request you refused into a menu item.
 - **Decline a request that breaks the rules** and report the request where the platform provides a report option.
 
 A clear no is easier than a boundary you negotiate every time, and if chat gets difficult, [chat moderation]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) covers the settings to use.
@@ -221,4 +223,4 @@ A strong first night predicts little about month 3, and a quiet first night pred
 - Stripchat Help Centre — [What is Stripchat Private show](https://support.stripchat.com/hc/en-us/articles/4410740312721-What-is-Stripchat-Private-show), [What is an Exclusive Private show](https://support.stripchat.com/hc/en-us/articles/4410740151057-What-is-an-Exclusive-Private-show), [What is Stripchat c2c (Cam2Cam) show](https://support.stripchat.com/hc/en-us/articles/4410727983121-What-is-Stripchat-c2c-Cam2Cam-show) and [What is the Spy show](https://support.stripchat.com/hc/en-us/articles/4410740305809-What-is-the-Spy-show) (checked 17 December 2026).
 - Stripchat Help Centre — [What is minimum duration](https://support.stripchat.com/hc/en-us/articles/4410734303377-What-is-minimum-duration) (checked 17 December 2026).
 - Stripchat Help Centre — [How to allow users to record your public shows?](https://support.stripchat.com/hc/en-us/articles/4410740160785-How-to-allow-users-to-record-your-public-shows), [How to record your public shows and edit recordings?](https://support.stripchat.com/hc/en-us/articles/33839519850385-How-to-record-your-public-shows-and-edit-recordings) and [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (video call recording rule; checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (video call recording and Tip Menus, Goals, and Shows; checked 17 December 2026).

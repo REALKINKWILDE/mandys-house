@@ -38,6 +38,8 @@ Stripchat's article names these inputs:
 - A complete profile.
 - Private show rating.
 
+A well-described Tip Menu is a promise as well as a score factor. Stripchat treats a paid Tip Menu item that you do not perform as a violation. List only activities you would happily perform ([the Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
+
 7 of the 9 factors depend on your setup, not on an audience. Start with those in your first week: microphone on, better resolution, described Tip Menu, background, gallery, Goal and Topic, complete profile ([profile guide]({{ '/guides/starter/build-your-profile/' | relative_url }})). Stripchat's gallery article says at least 1 public album with 5 photos helps the score. To [improve stream quality for the listed factors]({{ '/guides/intermediate/stream-production/' | relative_url }}), fix the sound before the light.
 
 The private show rating appears after at least 10 ratings, and each rater must spend at least 2 minutes in the private show. With positive ratings between 4 and 5, a model can appear in the "Best for Privates" category, based on votes over the past 6 months.
@@ -128,6 +130,7 @@ Compare yourself with your own numbers from last week, because that is the only 
 
 - [ ] Profile complete.
 - [ ] Tip Menu described and priced.
+- [ ] Every item on my Tip Menu is one I would happily perform.
 - [ ] Goal and Topic set.
 - [ ] At least one public album with 5 photos.
 - [ ] Background uploaded.
@@ -144,4 +147,4 @@ Compare yourself with your own numbers from last week, because that is the only 
 - Stripchat Help Centre — [What's Private show rating and how to get it](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 17 December 2026).
 - Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).
 - Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).

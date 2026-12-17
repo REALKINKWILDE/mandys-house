@@ -6,7 +6,7 @@ category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 4
 description: "Almost every broken Stripchat stream is preventable. Five minutes before going live catches the faults that ruin a night: no audio, black video or buffering."
-reading_time: 1
+reading_time: 2
 layout: post
 ---
 Almost every "my stream broke" story is preventable. Five minutes before you go live will
@@ -76,3 +76,4 @@ viewers' patience, which is the harder thing to win back.
 
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
 - Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).

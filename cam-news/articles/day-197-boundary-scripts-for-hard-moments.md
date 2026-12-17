@@ -119,15 +119,20 @@ Escalate in this order:
 
 You can undo a mute or ban later from **Banned & Muted Users**.
 
-## The refund exit
+## If you cannot perform a tipped item
 
-If someone paid for something you cannot or will not do, the cleanest exit is the refund: from
-**Earnings**, find the transaction, use the three dots, and refund tokens to the user — within
-**20 minutes**.
+The Community Guidelines are firm here. By listing an item on your Tip Menu, you agree in advance to
+perform it whenever a viewer pays. Not performing a listed item is a violation. If you cannot perform
+it, the Guidelines give two options: agree an alternative with the viewer, or refund. If the viewer does
+not accept the alternative, refund.
 
-> "I can't do that one, so I've refunded it. Happy to do something from the menu instead."
+To refund: from **Earnings**, find the transaction, use the three dots, and refund tokens to the user.
+The refund window is **20 minutes**.
 
-That removes the trap of feeling committed to something you do not want to do.
+> "I can't do that one right now. I can do [alternative] instead, or I can refund you."
+
+The refund is a backstop for the day you cannot deliver. It is not a way to take a request you never
+planned to perform. Keep the menu to items you would be glad to do.
 
 ## Practice them out loud
 
@@ -147,7 +152,7 @@ feels ridiculous and it works — the words are already in your mouth when you n
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 3 December 2026).
-- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 3 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 3 December 2026).

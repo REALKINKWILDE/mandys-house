@@ -4,7 +4,7 @@ level: intermediate
 order: 7
 subtitle: "Replace guesswork with a measurement habit you will keep."
 description: "Read your earning statistics, notice when two numbers disagree, and keep a 20-minute weekly review, a one-screen dashboard and a quiet-week table."
-reading_time: 6
+reading_time: 7
 related:
   - understanding-stripscore
   - data-experimentation-scale
@@ -60,6 +60,8 @@ Use this table before you change your schedule, prices or menu, and make 1 chang
 | Tips, few returns | No reason to return | Post your schedule, use names, keep a weekly format |
 
 No row is a diagnosis of you.
+
+A menu fix has 2 parts. Make the item clear, and check that you would happily perform it on a low-energy day. Stripchat requires a paid Tip Menu item to be performed. The [offer ladder guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) sets out that rule and the refund route.
 
 ## Compare only to your own last 4 weeks
 
@@ -164,6 +166,7 @@ Book the same 20 minutes each week, ideally before your next stream, and take 1 
 ## Sources
 
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page for studios](https://support.stripchat.com/hc/en-us/articles/4410734389777-Earning-statistics-page-for-studios) (checked 17 December 2026).

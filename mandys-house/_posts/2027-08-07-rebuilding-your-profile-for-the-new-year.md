@@ -6,7 +6,7 @@ category: "Review & Planning"
 category_slug: review-and-planning
 day: 340
 description: "Profiles drift. A photo stays up two years after the haircut, the bio still describes a schedule you abandoned, and the menu lists an item you would rather not do."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 Profiles drift. A photo stays up two years after the haircut, the bio still describes a schedule you
@@ -55,8 +55,10 @@ asset, not a one-time upload.
 
 This is the part most worth rebuilding.
 
-- Remove anything you will not perform. The Tip Menu documentation says a paid item is expected to be
-  performed, so an item you dread is a liability.
+- Remove anything you would not be glad to perform. By listing an item, you agree in advance to perform
+  it whenever a viewer pays. Not performing it is a violation. An item you dread on a bad day is a
+  liability, not an offer.
+- If you cannot perform a tipped item, agree an alternative with the viewer or refund.
 - Update prices to match what you charge now.
 - Rewrite descriptions so a newcomer understands what they are buying.
 - Check that the ordering makes sense — entry items first, premium later.
@@ -119,6 +121,8 @@ deliberately, not for the sake of novelty.
 ## Sources
 
 - Stripchat Help Centre — [How can I set up my profile](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 3 December 2026).
 - Stripchat Help Centre — [Profile and cover image upload guidelines](https://support.stripchat.com/hc/en-us/articles/4410734448401-Profile-and-Cover-image-upload-guidelines) (checked 3 December 2026).
 - Stripchat Help Centre — [Categories and how to appear in them](https://support.stripchat.com/hc/en-us/articles/5757641018513-Categories-and-how-to-appear-in-them) (checked 3 December 2026).

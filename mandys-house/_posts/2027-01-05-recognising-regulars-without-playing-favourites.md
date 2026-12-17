@@ -6,7 +6,7 @@ category: "Retention"
 category_slug: retention
 day: 126
 description: "Recognition is the cheapest thing you can give a viewer and the easiest thing to get wrong. Here is how to reward regulars without playing favourites."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 Recognition is the cheapest thing you can give a viewer and the easiest thing to get wrong. Do
@@ -76,7 +76,9 @@ next."
 
 **Yes, as a paid thing.** A Tip Menu item that moves a request to the front. Transparent,
 priced, available to anyone. This is the cleanest version, because nobody is special — the
-queue has a fast lane that everyone can buy.
+queue has a fast lane that everyone can buy. Because it is a menu item, you agree in advance
+to move the buyer to the front whenever it is paid. Price it so you would be glad to do
+that on your worst night.
 
 ## What never to do
 
@@ -116,5 +118,6 @@ rest of the room knows.
 ## Sources
 
 - Stripchat Help Centre — [Kings and top tippers in your room](https://support.stripchat.com/hc/en-us/articles/4410734421393-Kings-and-top-tippers-in-your-room) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).

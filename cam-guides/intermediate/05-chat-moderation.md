@@ -18,7 +18,9 @@ Chat is where a viewer decides to stay, and where boundaries get tested. The sam
 
 - Greet each arrival by name, and ask 1 open question.
 - You can be quiet, thoughtful or low-key. Hosting does not mean loud.
-- A request is a question, not an order. You can say yes or no.
+- A chat request is a question, not an order. You can say yes or no.
+- A paid Tip Menu item is different. Stripchat says you are obliged to perform an item once a viewer pays for it, so list only activities you would happily deliver. If you cannot perform a paid item, agree an alternative or refund the tokens ([the Tip Menu rule]({{ '/guides/intermediate/offer-architecture/' | relative_url }})).
+- A request outside the menu is yours to accept or refuse. Once you say yes and the viewer pays, it becomes a commitment.
 - You do not owe every viewer an answer. Your boundaries hold in chat and in private shows.
 
 ## Hosting a quiet room
@@ -178,5 +180,6 @@ One greeting or one callback is a ritual. The starter guide shows how to [build 
 
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Blocked Words, ban and mute controls, in-person meetings, spam; checked 17 December 2026).
 - Stripchat Help Centre — [Non-token payments](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [How to get more traffic and become a successful model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (schedule, hours and regulars; checked 17 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (turned-on microphone and stream quality are listed factors; checked 17 December 2026).

@@ -43,6 +43,7 @@ Everything here is an original synthesis of material gathered in this project:
 ## Ground rules baked into every guide
 - Stripchat only; no off-platform payments, no promoting other adult streaming sites.
 - 18+, consent, and privacy first.
+- A paid Tip Menu item must be performed; list only activities you would happily perform.
 - No dependence on custom profile themes.
 
 ## Note

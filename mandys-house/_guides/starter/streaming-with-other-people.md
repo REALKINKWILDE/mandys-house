@@ -80,7 +80,7 @@ Stripchat says a person registered on several accounts can stream from only one 
 
 - **Agree the order of the stream.** Decide who speaks, who performs and who leaves the frame, so the Account Holder stays visible while the account is live. A missing Account Holder is a rule breach.
 - **Remove the documents of someone who has left.** Stripchat lets an independent account remove the documents of a person who is not the Account Holder, through Documents then Edit. A studio account must remove them through My Models instead.
-- **Protect each person's limits.** One person's boundary is not overridden by the other person's comfort. Stripchat also expects a paid Tip Menu item to be performed, so list only what both people will do, as [legal and privacy basics]({{ '/guides/starter/legal-privacy-safety/' | relative_url }}) explains.
+- **Protect each person's limits.** One person's boundary is not overridden by the other person's comfort. Stripchat treats a paid Tip Menu item that is not performed as a violation. List only what both people would happily perform. If one person cannot perform a paid item, agree a different item with the viewer or refund within 20 minutes ([the Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
 
 ## Couples as a business
 
@@ -94,9 +94,9 @@ Our recommendations:
 
 - **Agree the number together, in writing.** Both people should be able to say the price aloud without hesitation.
 - **Say what the price includes.** Name the length, who does what, and what ends the show.
-- **List only what both people will do.** Stripchat says a paid Tip Menu activity must be performed. The Tip Menu holds up to 50 activities.
-- **Agree that either person can stop.** A stop signal and the right to use it belong in the deal, not outside it.
-- **Set the rate from your own costs.** Count the time of the person who is not on camera, including setup and messages. We found no official price guidance for couple shows.
+- **List only what both people would happily perform.** Stripchat treats a paid Tip Menu item that is not performed as a violation. The Tip Menu holds up to 50 activities.
+- **Agree that either person can stop.** A stop signal and the right to use it belong in the deal, not outside it. If a stop leaves a paid item undone, agree a different item or refund within 20 minutes.
+- **Set the rate from your own costs.** Count the time of the person who is not on camera, including setup and messages.
 
 ### Split the money before the first payout
 
@@ -173,12 +173,13 @@ Verification proves who someone is. It does not prove that the person agreed to 
 - [ ] No account passwords are shared.
 - [ ] The payout route to the Account Holder or studio is clear to everyone on the account.
 - [ ] The duo price, the split, and the plan if the relationship ends are written down.
+- [ ] The Tip Menu lists only items both of us would happily perform.
 
 ## Sources
 
 - Stripchat Help Centre — [How to add a second Model to the account](https://support.stripchat.com/hc/en-us/articles/4410740218257-How-to-add-a-second-Model-to-the-account) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434900325649-What-is-Account-Holder) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).
 - Stripchat Help Centre — [Rules & Penalties](https://support.stripchat.com/hc/en-us/articles/22536961950097-Rules-Penalties) (checked 17 December 2026).
 - Stripchat Help Centre — [Basic Tour for Studios](https://support.stripchat.com/hc/en-us/articles/15444121321105-Basic-Tour-for-Studios) (checked 17 December 2026).
 - Stripchat Help Centre — [Deleting Non-Account Holder documents on Model accounts](https://support.stripchat.com/hc/en-us/articles/41850641207825-Deleting-Non-Account-Holder-documents-on-Model-accounts) (checked 17 December 2026).

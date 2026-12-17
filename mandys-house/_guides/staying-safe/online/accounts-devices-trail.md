@@ -116,6 +116,8 @@ Stripchat emails you when it sees a login from an unusual or new location. The e
 
 If any of these appear, treat the account as compromised. Follow the steps below.
 
+A Tip Menu item added by someone else is more than a settings change. Stripchat requires a listed item to be performed when a viewer pays for it. Pause any item you did not add, then tell support which items are not yours ([the Tip Menu rule]({{ '/guides/intermediate/offer-architecture/' | relative_url }})).
+
 ## If you think someone is in your account
 
 Move quickly in this order. Panic is normal, but the sequence still works.
@@ -158,6 +160,7 @@ The next step is to [turn these habits into an OpSec system]({{ '/guides/staying
 
 ## Sources
 
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (menu path, single-device app, manual setup key, no recovery codes, wrong-code block; checked 17 December 2026).
 - Stripchat Help Centre — [What happens if there's a login to my account from an unusual location?](https://support.stripchat.com/hc/en-us/articles/4410740122129-What-happens-if-there-s-a-login-to-my-account-from-an-unusual-location) (verification email and link; checked 17 December 2026).
 - Stripchat Help Centre — [Changing your password](https://support.stripchat.com/hc/en-us/articles/4410734269329-Changing-your-password) (checked 17 December 2026).

@@ -4,7 +4,7 @@ level: starter
 order: 7
 subtitle: "Where the money is actually made."
 description: "Learn what a token is worth, how to build a Tip Menu that viewers can buy from, and how to price private shows, group shows and the Fan Club."
-reading_time: 9
+reading_time: 10
 related:
   - advanced-pricing
   - offer-architecture
@@ -23,17 +23,21 @@ Every token price has a USD value, so convert each price before you publish it. 
 
 ## The Tip Menu rule new models miss
 
-Stripchat's Tip Menu article states that you must perform an activity after a viewer pays for it through the Tip Menu.
+Stripchat's Community Guidelines state that you must perform an item from your public or private Tip Menu when a viewer pays for it. By listing an item, you agree in advance to perform it whenever a viewer pays for it. Not performing a menu item is a violation.
 
-- **List only activities you will perform on a bad day.** A paid request can arrive on any day, from any viewer, so do not price for your best mood.
-- **Refund within 20 minutes if you cannot deliver.** Stripchat lets you refund tokens received in the last 20 minutes from your Earnings page. Open Earnings, find the transaction, and choose Refund Tokens to User from the three-dot menu.
-- **Do not refund outside the platform.** After 20 minutes a refund is not possible, and payment outside the platform is not an alternative.
+We recommend listing only activities you are happy to perform. Could you deliver each item on a low-energy day or a bad day? If not, leave that item off the menu, because a paid request can arrive at any time. Do not list anything you dread, resent, or avoid doing at that price.
 
-The full procedure, and why a late refund is not possible, is in [the Tip Menu rule that limits every rung]({{ '/guides/intermediate/offer-architecture/' | relative_url }}). A short menu you can always deliver works better than a long menu you resent.
+- **A request outside the menu is your choice.** Stripchat says you are never obliged to accept one, so accept only the requests you want.
+- **Removing an item later does not cancel a paid request.** If a viewer has already paid, perform the item, agree a different item, or refund.
+- **If you cannot perform a paid item, say so now.** Agree a different item with the viewer, or refund the tokens. If the viewer says no to the alternative, refund the tokens.
+- **Refund within 20 minutes.** Stripchat lets you refund tokens received in the last 20 minutes from your Earnings page. Open Earnings, find the transaction, and choose Refund Tokens to User from the three-dot menu.
+- **Never settle a missed item outside the platform.** After 20 minutes a refund is not possible, and payment outside the platform breaks the payment rule.
+
+The same rule applies to every rung of your offer ladder, and [the Tip Menu rule that limits every rung]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows how. A short menu you can always deliver works better than a long menu you resent.
 
 ## What not to list
 
-- **Anything you would refuse at that price.** A high price does not make a disliked task easier to perform, so remove the item instead.
+- **Anything you would refuse, dread, or resent at that price.** A high price does not make a disliked task easier to perform, so remove the item instead.
 - **Anything that needs a person who is not approved on your account.** Every person on camera must be verified on that account, so a guest needs their own documents first.
 - **Anything that breaks the Community Guidelines.** In-person meetings, private contact details and payment outside tokens are the common cases in a Tip Menu.
 - **Anything that needs equipment or a skill you do not have yet.** Remove the item from the menu until you can deliver it reliably.
@@ -44,7 +48,7 @@ Build the first version in this order.
 
 {:.steps}
 
-1. **Write the activities you will always perform** on a bad day ([the Tip Menu rule](#the-tip-menu-rule-new-models-miss)).
+1. **Write the activities you would happily perform** on a bad day ([the Tip Menu rule](#the-tip-menu-rule-new-models-miss)).
 2. **Convert each idea to USD** with tokens × USD 0.05 before you pick a token number ([token arithmetic](#convert-tokens-to-money-before-you-set-a-price)).
 3. **Set 2 or 3 impulse items** at the lowest price you will accept for a quick task.
 4. **Set 3 mid-tier items** that you can repeat several times in one stream ([the tier shape](#design-the-menu-in-tiers)).
@@ -141,6 +145,7 @@ Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewe
 
 - Setting prices by the token number instead of the USD value.
 - Listing activities with no description.
+- Treating the refund button as a way to list items you would rather not perform.
 - Pricing a private show as a slightly larger tip rather than a per-minute rate.
 - Never checking prices again after month one.
 - Treating private shows and the Fan Club as optional extras rather than higher-value offers.
@@ -149,7 +154,8 @@ Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewe
 
 - [ ] My Tip Menu is built in tiers, and every item has a plain description.
 - [ ] I converted every price to USD before I decided on it.
-- [ ] I listed only activities I will actually perform.
+- [ ] I would happily perform every item on my Tip Menu.
+- [ ] I know that a paid menu item must be performed, and how to agree a different item or refund.
 - [ ] I have 1 anchor item above the mid tier.
 - [ ] I have set a Goal, with an Epic Goal as an option.
 - [ ] I have priced 1 private-style offer per minute.
@@ -159,6 +165,7 @@ Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewe
 
 - Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) and [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).
 - Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
 - Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) and [What is Epic goal](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (checked 17 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).

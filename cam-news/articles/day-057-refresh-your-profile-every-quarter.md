@@ -45,6 +45,11 @@ Your niche may have shifted; the profile should follow.
 Claims you can no longer support, prices that changed, perks you stopped offering. Nothing
 erodes trust faster than a promise the profile still makes and the room no longer keeps.
 
+A stale Tip Menu line is the sharpest version of this. By listing an item you agree in
+advance to perform it whenever it is paid, and the Community Guidelines list not performing a
+paid menu item as a violation. Remove the lines you would no longer do gladly. Do not leave
+them there out of habit.
+
 **4. Is anything missing?**
 
 New interests, new tags, a new recurring segment, a new Fan Club tier. Profiles grow or they
@@ -69,6 +74,8 @@ shrink; they never stay still.
 **Offers**
 
 - [ ] Tip Menu items are all things you will still perform.
+- [ ] Every menu item is one I would be glad to do on a bad day. A paid item must be
+      performed, and not performing it is a violation in the Community Guidelines.
 - [ ] Fan Club tiers and perks still match what you deliver.
 - [ ] Goals and Topic templates reflect the current show.
 - [ ] Nothing priced in a way you resent.
@@ -112,4 +119,5 @@ the cheapest leverage available to you.
 - Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 3 December 2026).
 - Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 3 December 2026).
 - Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).

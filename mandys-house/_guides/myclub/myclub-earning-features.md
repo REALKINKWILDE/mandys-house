@@ -5,7 +5,7 @@ pathway: myclub
 order: 5
 subtitle: "Understand each earning feature before you switch it on."
 description: "How each My.Club earning feature works: memberships, post types, tips, Request Menu, messages, paid fan photos, video calls, stories and the Digital Twin."
-reading_time: 14
+reading_time: 15
 layout: guide-myclub
 related:
   - what-is-myclub-for-stripchat-models
@@ -20,7 +20,7 @@ My.Club's Help Centre names 9 income sources. The list covers club membership, p
 
 ## What My.Club says you keep
 
-Creators keep 80% of membership fees, tips, and income from selling content through Messages. My.Club's article on your share names those 3 sources and no others. The monetization article lists 9 income sources, so the other 6 have no published rate. Check the current terms, and ask My.Club support before you plan around another feature.
+Creators keep 80% of membership fees, tips, and income from selling content through Messages. My.Club's article on your share names those 3 sources. The 80% share applies only where My.Club names it. For any other feature, check the current terms and ask My.Club support before you plan around it.
 
 The 80% is a share of what a fan pays. The share is not a forecast of what a fan will pay. Tax and payout costs also sit outside the figure. [My.Club payouts, minimums and fees]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) covers what actually arrives.
 
@@ -32,7 +32,7 @@ The 80% is a share of what a fan pays. The share is not a forecast of what a fan
 | Membership post | Content inside the club | Regular posts for members |
 | Secret post | 1 locked post, bought alone | A clear item and caption |
 | Tip | A thank you, nothing promised | Nothing in return |
-| Request Menu | A made-to-order item | Delivery in the period you set |
+| Request Menu | A made-to-order item | Delivery in the period you set; automatic refund if late |
 | Personal message | Content sent to 1 fan | A reply and a delivery |
 | Mass message | Content sent to a group at 1 price | A list, a price, a reason to open it |
 | Paid fan photo | The right to send you a photo | A price and a clear rule |
@@ -87,6 +87,8 @@ Request Menu sells made-to-order items, such as a custom photo set or a short vi
 
 My.Club refunds a purchased request automatically if you cannot deliver it within the period you set. We recommend you set a period longer than you expect to need. List only a request you can finish on a bad week as well as a good one. A refund costs you the sale and the fan's trust.
 
+Request Menu is not a Stripchat Tip Menu. A Stripchat Tip Menu lists activities for a live show, and Stripchat requires a paid item to be performed. A My.Club Request Menu sells a made-to-order item, and a purchased request is refunded automatically if you miss its delivery period. The [offer ladder guide for a Stripchat room]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) covers the Stripchat rule. In both places, list only work you are genuinely happy to deliver, including on a low-energy day. Do not list a request you dread or resent, because a late delivery costs the sale and the fan's trust.
+
 ## Personal messages and mass messages
 
 A personal message sells to 1 fan. A mass message sends 1 offer to a group. My.Club lets you choose paid members, followers, paying non-members or a custom list. The message can be free or priced. The price is the same for every recipient. You can attach up to 15 photos or videos.
@@ -103,7 +105,7 @@ We recommend you use a list for 1 group instead of sending every offer to everyo
 
 My.Club lets you set a price for fans to send you a photo. The feature covers photos only, and a fan can send one only when you have activated it. If you choose to accept only paid photos, the fan sees your price before sending.
 
-The Help Centre article on this feature describes the fan side. It gives no price cap and no share rate for paid fan photos, so check the current terms and your Statistics page. We recommend a short rule about what you accept and what you do not. A paid photo is a private message that can arrive at any hour.
+The Help Centre article on this feature describes the fan side. Check the current terms and your Statistics page for the price cap and share that apply to paid fan photos. We recommend a short rule about what you accept and what you do not. A paid photo is a private message that can arrive at any hour.
 
 ## Dream goals
 
@@ -129,7 +131,7 @@ My.Club calls the shared link a personal video-call landing page that is safe to
 
 A call needs quiet, a working camera and your full attention. Set a per-minute price that covers your time. Check each pack you add, because a large pack commits you to a long call. We recommend you keep your call schedule honest. A slot you do not answer is worse than a short schedule. You do not have to take a call you do not want.
 
-My.Club's blog on video calls, published in October 2023, adds details that the Help Centre article does not list. The blog says fans can send tips during a call. It names call packs of 5, 10, 15, 20 or 30 minutes and a per-minute price of up to USD 6.50. It also lists discounts of 5% to 50% on a pack. Treat those figures as blog-only and check the options in your account before you price a call.
+My.Club's blog on video calls from October 2023 adds details that the Help Centre article does not list. The blog says fans can send tips during a call. It names call packs of 5, 10, 15, 20 or 30 minutes and a per-minute price of up to USD 6.50. It also lists discounts of 5% to 50% on a pack. Treat those figures as blog-only and check the options in your account before you price a call.
 
 ## Stories
 
@@ -158,17 +160,17 @@ An offer ladder gives each fan 1 clear next step. Start with the first 3 rungs, 
 1. **Free teaser.** A teaser post or teaser story that is safe for public view.
 2. **Membership.** The main offer, with a price you can explain.
 3. **1 paid extra.** A secret post or a paid message with 1 bundle.
-4. **Request Menu.** Made-to-order items, limited to work you can deliver.
+4. **Request Menu.** Made-to-order items, limited to work you are happy to deliver.
 5. **Video call.** Add this last, with a schedule and minute packs you can honour.
 
 Each rung points to the next one. A slow start is normal. For a live room, see [how to build an offer ladder for a Stripchat room]({{ '/guides/intermediate/offer-architecture/' | relative_url }}).
 
 ## Boundaries before you switch a feature on
 
-- **Only list what you can deliver.** A paid request, a minute pack and a secret post all create an obligation. My.Club refunds an undelivered request, so an over-promise costs you money.
+- **Only list what you are happy to deliver.** A purchased request, a minute pack and a secret post all create an obligation. My.Club refunds a late request automatically, and a Stripchat Tip Menu item must be performed once paid. List only work you could deliver on a bad day, on either platform.
 - **Switch a feature off when you need to.** The Request Menu has a toggle for the menu and for each item. A paused feature is easier to restart than a feature you resent.
 - **Write your limits down.** A line in your profile such as "no calls after 22:00" saves a refusal in chat. You can change the line whenever you need to.
-- **You can refuse a request.** You do not have to explain why. My.Club's restrict option stops messages, comments and Request Menu access from 1 user.
+- **You can decline a request.** My.Club's blog says you have 24 hours to accept or decline one. A decline with a reason does not lower your completion rate. A request you accept still has its delivery period, and a late delivery is refunded automatically. My.Club's restrict option also stops messages, comments and Request Menu access from 1 user.
 
 Verify your identity first: My.Club locks the Pricing tab and hides your posts until approval, and payouts need approved documents. My.Club's blog also describes a photo check during a session. The [verification and club setup guide]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}) covers both checks.
 
@@ -185,7 +187,7 @@ Verify your identity first: My.Club locks the Pricing tab and hides your posts u
 - [ ] Documents approved before I opened the pricing tab.
 - [ ] Monthly membership price set, and each 3, 6 or 12-month plan saved.
 - [ ] Post type chosen on purpose for every post.
-- [ ] Only requests I can finish in the delivery period are listed.
+- [ ] Only requests I am happy to deliver inside the delivery period are listed.
 - [ ] Mass message audience, price and attachment count checked before sending.
 - [ ] Mass Messages tab checked after each send.
 - [ ] Video call price, packs and schedule set, with the blog-only pack figures checked in my account.
@@ -206,4 +208,5 @@ Verify your identity first: My.Club locks the Pricing tab and hides your posts u
 - My.Club Help Centre — [What are stories? How to pin a story in profile?](https://help.my.club/hc/en-us/articles/10903824519825-What-are-stories-How-to-pin-a-story-in-profile), [Stories Archive](https://help.my.club/hc/en-us/articles/15027939463441-Where-do-I-find-old-stories-Stories-Archive) and [How do I setup my Digital Twin?](https://help.my.club/hc/en-us/articles/23101783607313-How-do-I-setup-my-Digital-Twin) (checked 17 December 2026).
 - My.Club Help Centre — [How do I share my photos / videos with a creator?](https://help.my.club/hc/en-us/articles/4405385173009-How-do-I-share-my-photos-videos-with-a-creator) (checked 17 December 2026).
 - My.Club Blog — [Making your first posts on My.Club](https://my.club/blog/making-your-first-posts-on-my-club/) and [How to unleash your earning potential with video calls on My.Club](https://my.club/blog/how-to-unleash-your-earning-potential-with-video-calls-on-my-club/) (checked 17 December 2026).
+- My.Club Blog — [How do I set up and use custom requests feature for my benefit?](https://my.club/blog/how-do-i-set-up-and-use-custom-requests-feature-for-my-benefit/) (24 hours to accept or decline a request; checked 17 December 2026).
 - My.Club — [Monetization Guide](https://my.club/guide) and [Terms and Conditions](https://my.club/terms) (checked 17 December 2026).

@@ -99,7 +99,9 @@ gone — and it does not come back.
 2. **Do not debate.**
 3. **Mute** if they continue.
 4. **Report** if they are asking for payment details or pushing after a clear no.
-5. **Refund** anything paid for something you will not do — from Earnings, within **20 minutes**.
+5. **Agree an alternative or refund** if you cannot perform something you were paid for — from Earnings,
+   within **20 minutes**. The Community Guidelines treat a listed Tip Menu item as a commitment you
+   agreed to in advance.
 
 ## The honest summary
 
@@ -121,6 +123,6 @@ answer is no, and it does not need a reason beyond "that's not how this works".
 ## Sources
 
 - Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 3 December 2026).
-- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 3 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).

@@ -87,12 +87,17 @@ Because a paid item is expected to be performed, every entry is a promise about 
 twenty minutes. A cheap item that takes ages is not a cheap item — it is an expensive one
 wearing a low price.
 
+The Community Guidelines are plainer still: by listing an item you agree in advance to
+perform it whenever it is paid, and not performing a paid menu item is a violation. That is
+the test for your anchor and your premium band. They should be things you would be glad to
+perform on a bad night, not things you hope nobody picks.
+
 Two consequences:
 
 - **Price the duration, not the idea.** A 30-token item that takes two minutes is fine.
-- **If you cannot fulfil a request**, the Help Centre describes refunding tokens to the
-  viewer within 20 minutes from the Earnings page. Learn where that button is before you
-  need it.
+- **If you cannot perform a paid item**, the guidelines give you two options: agree an
+  alternative with the user, or refund. If the user does not accept the alternative, refund
+  within 20 minutes from the Earnings page. Learn where that button is before you need it.
 
 ## Testing without chaos
 
@@ -108,15 +113,16 @@ next month guessing again.
 ## Checklist
 
 - [ ] Menu has four deliberate bands.
-- [ ] Anchor is real, not decorative.
+- [ ] Anchor is real, and I would be glad to perform it on a bad night.
 - [ ] Every item priced against its duration.
 - [ ] Most-wanted requests sit in the middle.
 - [ ] Prices converted to dollars at $0.05 to sanity-check.
-- [ ] Refund route known (Earnings → transaction → refund, within 20 minutes).
+- [ ] Alternative-or-refund route known (Earnings → transaction → refund, within 20 minutes).
 - [ ] One band changed per test, two weeks per test.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
-- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 3 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).

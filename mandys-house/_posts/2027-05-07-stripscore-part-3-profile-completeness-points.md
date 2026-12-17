@@ -35,7 +35,9 @@ ratings.
 - Enough items to look like a menu, few enough to read.
 
 The Help Centre separately describes the mechanics: up to **50 activities**, up to **5 presets**, price
-sorting, and the obligation that a tipped item is performed.
+sorting, and the rule that a tipped item must be performed. By listing an item, you agree in advance to
+perform it whenever a viewer pays. Not performing it is a violation. That is one more reason to keep the
+list to activities you would be glad to do, even on a low-energy day.
 
 A menu with twelve legible items beats one with forty vague ones. And a menu with three items looks like
 an unfinished profile.
@@ -129,7 +131,8 @@ algorithm theory is the most common waste in this whole subject.
 ## Sources
 
 - Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 3 December 2026).
 - Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 3 December 2026).
 - Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 3 December 2026).

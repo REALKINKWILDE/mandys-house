@@ -80,6 +80,22 @@ next_steps:
   </div>
 </details>
 
+<details class="faq__item">
+  <summary>What happens if I do not perform a Tip Menu item?</summary>
+  <div class="faq__body">
+    <p>It is a rule violation. Stripchat's Community Guidelines say that by listing an item
+    you agree in advance to perform it whenever it is paid for, and that not performing an
+    item from your Tip Menu is a violation. The Tip Menu help article says you are obliged to
+    perform the activity once you have been tipped for it (both checked 17 December 2026).
+    Treat the menu as a promise: list only what you are happy to perform, and could deliver
+    on a bad day. If you cannot perform a paid item, agree an alternative with the viewer or
+    refund the tokens within 20 minutes from your Earnings page. The
+    <a href="{{ '/resources/tip-menu-templates/' | relative_url }}">Tip Menu templates</a> and
+    the <a href="{{ '/tools/tip-menu-builder/' | relative_url }}">Tip Menu builder</a> both
+    start from that test.</p>
+  </div>
+</details>
+
 </div>
 
 ## Hours and earnings
@@ -210,7 +226,7 @@ next_steps:
 </div>
 
 <div class="resources-tools__empty" data-faq-empty hidden>Nothing matched that word. Try a
-broader search, or clear the box to see all twelve questions again.</div>
+broader search, or clear the box to see all thirteen questions again.</div>
 
 <p class="callout"><strong>Still stuck?</strong> The <a href="{{ '/guides/starter/' | relative_url }}">starter
 series</a> answers most of this in depth, and the

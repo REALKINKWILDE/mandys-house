@@ -16,8 +16,8 @@ stream, a music stream or something with no genre at all.
 ## What you are working with
 
 Stripchat's Tip Menu supports up to **50 activities** with token prices, up to **5 saved
-presets**, price sorting, and manual ordering on desktop. A tipped item is expected to be
-performed.
+presets**, price sorting, and manual ordering on desktop. A tipped item must be performed;
+the Community Guidelines list not performing one as a violation.
 
 That is plenty of room. The constraint is not inventory; it is **legibility**. A viewer
 should be able to understand your entire offer in one glance and pick something in ten
@@ -94,6 +94,9 @@ Five presets is enough for a small library:
 That last one is the most useful and the least common. A menu you can run when you are at
 40% is worth more than a perfect menu you avoid using.
 
+It is also a test for every line. If you would not want to perform an item at 40% energy,
+take it off the menu. Do not leave it there hoping it will not sell.
+
 ## Description patterns
 
 - **Weak:** "Dance".
@@ -129,12 +132,14 @@ you are running in month twelve.
 - [ ] Impulse items under a minute and easy to say yes to.
 - [ ] Core items priced against duration.
 - [ ] One premium item, genuinely different.
+- [ ] Every item is one I would perform at 40% energy.
 - [ ] Every description names what and how long.
 - [ ] Saved as a preset, with a low-energy variant.
 - [ ] Monthly review of what actually sold.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).

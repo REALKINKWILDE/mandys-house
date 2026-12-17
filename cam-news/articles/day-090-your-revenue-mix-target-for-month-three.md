@@ -62,6 +62,11 @@ targets, and not advice about what you should earn.
 The point is not the percentages. The point is that **no single stream is doing everything**,
 and that each one has a job.
 
+One condition on the first row. The Tip Menu is the stream where every line is a promise. If
+you grow it, add only items you would be glad to perform on a bad night. By listing an item
+you agree in advance to perform it whenever it is paid, and the Community Guidelines list not
+performing it as a violation.
+
 ## How to find your own mix
 
 1. **Open the earnings page** and use the period filters.
@@ -142,6 +147,8 @@ person.
 ## Sources
 
 - Stripchat Help Centre — [How to make money on Stripchat: ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
 - Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
 - Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 3 December 2026).

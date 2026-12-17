@@ -35,7 +35,9 @@ you promise anything.
 - **They are high-intent.** Someone who asks for a specific thing has already decided they
   want it.
 - **They are low-competition.** Nobody else sells the exact thing your regular wants.
-- **They suit your constraints.** You can decline the ones you cannot do.
+- **They suit your constraints.** A custom request that is not on your menu is yours to
+  accept or refuse. If you list a custom item on the Tip Menu, you agree in advance to make
+  it whenever it is paid, so list only versions you would be glad to make.
 
 They are also unbounded, which is the problem.
 
@@ -85,8 +87,13 @@ That is not rude. It is the only way custom work stays profitable.
 
 ## What to decline
 
+Declining happens before money changes hands. Once a custom item is paid for through your
+Tip Menu, the Community Guidelines treat it as a commitment: you must perform it. If you
+cannot, you have two options — agree an alternative with the user, or refund. So the real
+decision is what you put on the menu in the first place.
+
 - **Anything outside your limits.** No amount of tokens changes this, and a request you
-  resent is a request you will perform badly.
+  resent is a request you will perform badly. It should never reach your Tip Menu.
 - **Anything outside the platform's rules.** Check them rather than guessing; the rules
   apply to custom work exactly as they do to public shows.
 - **Anything involving other people without their documented consent.**
@@ -101,8 +108,9 @@ That is not rude. It is the only way custom work stays profitable.
   the token system.
 - **Log it.** A line in a note: date, requester, what, when delivered. It resolves disputes
   and it tells you what sells.
-- **If you cannot deliver**, the Help Centre describes refunding tokens to the viewer within
-  20 minutes from the Earnings page. Know where that is.
+- **If you cannot deliver**, the guidelines give you two options: agree an alternative with
+  the user, or refund. If the user does not accept the alternative, refund tokens within 20
+  minutes from the Earnings page. Know where that is.
 
 ## When custom work is not worth it
 
@@ -117,14 +125,16 @@ per hour.
 - [ ] Written scope: length, content, exclusions, deadline, revisions.
 - [ ] Price built from performance + production + admin time.
 - [ ] Decline list written down.
+- [ ] Custom items on the menu are ones I would be glad to make on a bad day.
 - [ ] Delivery stays inside platform tools.
-- [ ] Refund process known.
+- [ ] Alternative-or-refund process known.
 - [ ] Monthly comparison of custom vs standard hourly yield.
 
 ## Sources
 
 - Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
 - Stripchat Help Centre — [What is the Private menu?](https://support.stripchat.com/hc/en-us/articles/4410727717265-What-is-the-Private-menu) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
-- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
 - Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 3 December 2026).

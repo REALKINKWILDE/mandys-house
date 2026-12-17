@@ -21,7 +21,7 @@ highlights:
     slug: "testing-one-price-change-at-a-time"
 subtitle: "Month 3 in review — 31 articles distilled to the ones that matter"
 description: "The money mechanics: anchoring, bundles, goal design, private pricing, and how to raise a price without losing the people who pay it."
-reading_time: 3
+reading_time: 4
 layout: roundup
 permalink: /roundups/monetisation-and-pricing/
 ---
@@ -77,12 +77,16 @@ according to the platform's own description, which is why this month is worth th
 ## Carry it forward
 
 Carry forward: a menu with four deliberate bands, one private rate you are not resentful
-about, and the habit of converting tokens to money before deciding anything. Next month feeds
-the engine — content pillars, batch shooting, and a calendar that survives a bad week.
+about, and the habit of converting tokens to money before deciding anything. Before the next
+price change, read the list again. Every item should be one you would be glad to perform on a
+good day and could still deliver on a bad one. By listing an item, you agree in advance to
+perform it whenever a viewer pays. Next month feeds the engine — content pillars, batch
+shooting, and a calendar that survives a bad week.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
 - Stripchat Help Centre — [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 3 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
