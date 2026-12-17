@@ -5,129 +5,84 @@ updated: 2026-12-04
 category: "Content"
 category_slug: content
 day: 94
-description: "A matrix sounds bureaucratic for something as simple as using the same photo twice. Here is a practical repurposing system for one shoot, many posts."
-reading_time: 3
+description: "A matrix sounds formal for using the same photo twice. This is a practical repurposing system that turns one shoot into many posts without new shooting."
+reading_time: 4
 layout: post
 ---
-A matrix sounds bureaucratic for something as simple as "use the same photo twice". But the
-reason most people fail at repurposing is that they repurpose by instinct, and instinct
-produces two outcomes: the same post everywhere, or nothing at all.
+A matrix sounds formal for something as simple as using the same photo twice. Most people fail at repurposing because they work by instinct, and instinct produces two outcomes: the same post everywhere, or nothing at all.
 
-## The grid
+## The grid of assets and places
 
-Two axes: **assets you have** and **places they can go**.
+The grid has two axes: the assets you have, and the places they can go.
 
 | Asset | Stripchat | Social | Profile | Off-platform |
 |---|---|---|---|---|
-| Still, face | Album | X, Instagram | Avatar or panel | Link-in-bio |
-| Still, full | Album | Instagram carousel | Cover | Blog |
-| Detail still | Feed post | Story | Panel image | — |
-| Vertical clip | Video album | Reels, TikTok | — | — |
-| Talking head | — | X thread, YouTube | — | Newsletter |
-| Stream highlight | Video album | Clip post | Feed | — |
+| Still, face | Album | Social feed | Avatar or panel | Link-in-bio |
+| Still, full | Album | Carousel | Cover | Blog |
+| Detail still | Feed post | Story | Panel image | None |
+| Vertical clip | Video album | Short-video app | None | None |
+| Talking video | None | Text thread | None | Newsletter |
+| Stream highlight | Video album | Clip post | Feed | None |
 
-You do not need to fill every cell. You need to know the cells exist, so that "I have six
-assets" turns into "I have eleven posts" without any new shooting.
+You do not need to complete every cell. You need to know that the cells exist, so that six assets can become eleven posts without any new shooting.
 
 ## The rule of one change
 
-Every time an asset moves to a new place, change **one** thing:
+Every time an asset moves to a new place, change one thing:
 
-- **Different crop.** The same image, composed differently.
-- **Different caption.** Same picture, new sentence.
-- **Different length.** Thirty seconds becomes ten.
-- **Different context.** A still becomes the answer to a question.
+- A different crop, so the same image is composed differently.
+- A different caption, so the same picture carries a new sentence.
+- A different length, so a 30-second clip becomes 10 seconds.
+- A different context, so a still becomes the answer to a question.
 
-If you change nothing, you have cross-posted. If you change everything, you have made new
-content. One change is the sweet spot: recognisable, but not a duplicate.
+If you change nothing, you have posted the same thing twice. If you change everything, you have made new content. One change is enough to stay recognisable without duplicating.
 
 ## Four worked examples
 
-**1. The talking head (60 seconds)**
+The talking video gives four outputs. Trim it to 30 seconds for a vertical clip and transcribe three lines into a text post. Screenshot a frame for a still with a quotation. You can also expand the argument into a profile panel or a newsletter item.
 
-- Trim to 30 seconds → vertical clip
-- Transcribe three lines → text post
-- Screenshot a frame → still with a quote
-- Expand the argument → profile panel or newsletter item
+The detail shot gives three outputs: the full frame on Feed, a tight crop as a panel image, and a carousel with two other details.
 
-**2. The detail shot**
+The stream highlight gives three as well. Cut the best ten seconds into a teaser clip, freeze a frame as a still, and use that frame with a caption as a post.
 
-- Full frame → Feed post
-- Tight crop → texture background or panel image
-- Combined with two others → carousel
+The photo set gives four: the five best in a public album, the rest in a paid album, one avatar candidate and one cover crop.
 
-**3. The stream highlight**
+## Platform rules for repurposed content
 
-- Best ten seconds → teaser clip
-- Freeze frame → still
-- Frame plus caption → "this happened last night" post
+On Stripchat, uploaded content is pre-moderated and hidden until it passes, so upload early. Feed posts reach viewers who have you in their favourites, and Feed content is reviewed faster than other uploads.
 
-**4. The photo set**
+Albums can be free, registered-only, friends-only or paid. Mass messages reach only Fan Club subscribers and Friends, with a limit of one per day. Video specs for uploads are MP4, MOV or MPEG format with H.264 encoding, up to 5 GB in size. Teasers should run for 15 to 60 seconds.
 
-- Five best → public album
-- Remainder → paid album
-- One → avatar candidate
-- One crop → cover image
-
-## The platform-specific constraints
-
-Repurposing across platforms is not just reformatting; the surfaces have different rules and
-shapes.
-
-**On Stripchat:**
-
-- Uploaded content is **pre-moderated** and hidden until it passes. Upload early.
-- **Feed** posts reach users who have you in their Favorites, and Feed content is reviewed
-  faster than other uploads.
-- **Albums** can be free, registered-only, friends-only or paid.
-- **Mass messages** reach only Fan Club subscribers and Friends, and there is a limit of one
-  per day.
-- **Video specs** are MP4/MOV/MPEG, H.264, up to 5 GB; teasers should be 15–60 seconds.
-
-**Off platform:** each network has its own aspect ratios, length limits and content policies.
-Assume reformatting is required and check the current rules rather than relying on last
-year's.
+Outside the platform, each network has its own aspect ratios, length limits and content policies. Assume that reformatting is required, and check the current rules rather than relying on last year's.
 
 ## What to stop doing
 
-- **Posting the identical asset everywhere on the same day.** It reads as automation.
-- **Watermarking with a competitor's name.** It looks absurd and may breach rules.
-- **Reusing a caption with a stale date.** "Live tonight!" three days later is worse than no
-  post.
-- **Repurposing anything you are not comfortable seeing again.** Repetition multiplies
-  exposure, not just reach.
+- Posting the identical asset everywhere on the same day, because it reads as automation.
+- Watermarking with another platform's name, which looks absurd and may break its rules.
+- Reusing a caption with a stale date, because "live tonight" three days later is worse than no post.
+- Repurposing anything you are not comfortable seeing again, because repetition multiplies exposure as well as reach.
 
-## The weekly 20 minutes
+## The weekly twenty minutes
 
-Once a week, open the folder from your batch session and fill in the grid. Not everything —
-just enough:
+Once a week, open the folder from your batch session and complete the grid. You do not need to complete every cell, only enough to cover the week. Pick three assets, choose two destinations for each, write one change per destination and schedule the results.
 
-1. Pick **three assets**.
-2. Choose **two destinations each**.
-3. Write **one change** per destination.
-4. Schedule them.
+Six posts from three assets, in 20 minutes, with no new shooting, is the whole engine.
 
-Six posts from three assets, in twenty minutes, with no new shooting. That is the whole
-engine.
-
-## What good looks like after a month
-
-You should be able to point at any post and say which asset it came from. If you cannot, you
-are creating from scratch every time, which is the thing this month exists to stop.
+After a month, you should be able to point at any post and say which asset it came from. If you cannot, you are creating from scratch every time, which is what this month exists to stop.
 
 ## Checklist
 
 - [ ] Matrix drawn for your own assets.
 - [ ] Batch folder named and sorted.
 - [ ] Three assets chosen this week.
-- [ ] Two destinations each, one change each.
+- [ ] Two destinations each, with one change each.
 - [ ] Stripchat uploads made early for pre-moderation.
-- [ ] Captions rewritten, not reused.
+- [ ] Captions rewritten rather than reused.
 - [ ] Nothing posted identically across platforms on the same day.
 
 ## Sources
 
-- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 3 December 2026).
-- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 3 December 2026).
-- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 3 December 2026).
-- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 3 December 2026).
+- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 17 December 2026).
+- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 17 December 2026).
+- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
+- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).

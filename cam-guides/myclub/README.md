@@ -27,8 +27,8 @@ Start with [CONTENT-PLAN.md](CONTENT-PLAN.md) for the guide map and sources.
 11. [Your First 30 Days on My.Club](11-your-first-30-days-on-myclub.md)
 12. [My.Club Fan Retention and Messaging](12-myclub-fan-retention-messaging.md)
 13. [My.Club Pricing: Membership, Bundles and Tests](13-myclub-pricing-bundles-tests.md)
-14. [My.Club Video Calls: Price, Packs, Schedule and Scripts](14-myclub-video-calls.md)
-15. [My.Club vs Stripchat: Two Platforms, One Connection](15-myclub-vs-stripchat.md)
+14. [My.Club Video Calls: Pricing and Scripts](14-myclub-video-calls.md)
+15. [My.Club vs Stripchat: What Is Different](15-myclub-vs-stripchat.md)
 
 ## Ground rules baked into every guide
 

@@ -4,115 +4,104 @@ date: "2027-06-12"
 updated: "2027-06-12"
 category: "Safety & Legal"
 title: "Consent and content: keeping records"
-description: "Consent on a platform is not a vibe. It is a documented state: who is verified, on which account, and who agreed to what."
+description: "Platform rules set who may appear on camera and where. Keep a short record for every shoot so you can answer any question about consent later."
 status: "published"
 ---
-
 # Consent and content: keeping records
 
-Consent on a platform is not a vibe. It is a documented state: who is verified, on which account,
-and who agreed to what. The paperwork is not bureaucracy — it is the thing that protects you if a
-question is ever asked.
+Stripchat's Community Guidelines set out who may appear in a broadcast and in uploaded content. The rule is specific, and a simple record answers any later question about consent.
 
-## The platform's rule, precisely
+## The rule, in full
 
-Stripchat's Community Guidelines are unusually clear:
+- A model may not broadcast without passing identity verification (KYC) on the account the broadcast comes from.
+- Only people registered and verified on that specific account may appear in that account's broadcasts and content.
+- Verification on another account does not carry over.
+- Nobody may upload photos or videos of a person without that person's consent. The person must also be registered and verified on the account where the content appears.
+- Screens count as appearing. A video call, footage on a display or a photo on a screen falls under the same rule.
+- In a Group account, the Account Holder must be present on camera in every stream.
 
-- Models may not broadcast without passing KYC on the account they are broadcasting from.
-- **Only individuals who are registered and verified on that specific account may appear** in that
-  account's broadcasts and content.
-- **Verification on another account does not carry over.**
-- No one may upload pictures or videos of a person without that person's consent and without them
-  being registered and verified on the account where the content appears.
-- **Screens count as appearing** — a video call, footage playing on a display, a photo on a screen.
-
-That is the whole compliance basis for any collaboration. Everything else is detail.
+The guidelines explain the logic: registration and verification are how Stripchat confirms consent. If a person is registered and verified on the account, the platform treats their participation as consensual. It does so unless there are clear signs of non-consensual filming or exploitation.
 
 ## The Account Holder
 
-For multi-person accounts there is one **Account Holder**: the lead model, present in every
-broadcast, and — on independent accounts — the person who receives all payments.
-
-Specifics worth knowing:
+An account with more than one registered person has one Account Holder. This is the lead model.
 
 - There can be only one per account.
-- It is set automatically to the earliest registered model, or the first approved person on a new
-  account, **and cannot be changed**.
-- It **cannot be removed** from a Group or Couple account.
-- If someone else is to receive payments, the route is a studio account, not a swap.
+- Stripchat sets it automatically: the earliest registered model, or the first approved person on a new account.
+- The Account Holder cannot be changed.
+- The Account Holder must be present during all streams.
+- On independent accounts, payouts go only to the Account Holder. To pay someone else, the route is a studio account.
+- You can see who the Account Holder is in My documents.
 
-If you are joining an existing account as a second person, understand that you are joining someone
-else's Account Holdership. That is a decision to make with your eyes open, ideally with advice.
+If you join an existing account as a second person, you join someone else's Account Holdership. Think about that before you agree.
 
 ## Removing a person's documents
 
-Stripchat allows you to remove documents of non-account holders from a model account:
+Stripchat lets you remove the documents of people who are not the Account Holder.
 
-- Independent model: **Documents → Edit → select the model → Remove**.
-- Studio-linked account: the studio must do it, via their studio profile → My Models → Edit →
-  Remove.
+- Independent model: open Documents, select Edit, find the person, then select Remove.
+- Studio-linked account: the studio does this through its studio profile, then My Models, then Edit and Remove.
 
-This matters because "removing someone from your content" has a technical step as well as a social
-one. If a collaboration ends, the documents can come off the account.
+If a collaboration ends, the documents can come off the account.
 
-## What to keep, and for how long
+## What to record
 
-For any collaboration or shoot involving another person:
+For every shoot or collaboration, keep:
 
-- **A written agreement** — messages are fine — covering what is filmed, where it is published,
-  what is excluded, and how takedown works.
-- **Confirmation of verification** on the account where the content appears, with a date.
-- **The consent statement** for anything unusual.
-- **The date and the publication locations.**
+- A written agreement. Messages are enough. Cover what is filmed, where it is published, what is excluded and how a takedown request works.
+- Confirmation that each person was verified on this account, with a date.
+- The consent note for anything unusual.
+- The date and the places where the content was published.
 
-How long to keep it: at least as long as the content exists publicly, plus a year. Some models keep
-everything indefinitely. Storage is cheap; reconstructing consent two years later is not possible.
+We recommend keeping these records for as long as the content exists, plus a year. Storage is cheap. Consent is hard to reconstruct 2 years later.
 
-## The record template
+## A simple record
 
 One line per shoot:
 
 ```
 Date: ______
 Account: ______
-People (verified on this account): ______
+People verified on this account: ______
 Content: ______
 Published: ______
 Takedown agreement: ______
 ```
 
-Six fields. It takes thirty seconds and answers almost every question that could later arise.
+Six fields. It takes 30 seconds and answers most later questions.
 
-## The situations that catch people
+## Cases that catch people
 
-- **A friend in the background.** Not registered, therefore not permitted, even briefly.
-- **A video call on screen.** Screens count.
-- **Old content with a former collaborator.** Consent was for publication then; if they ask you to
-  remove it now, the decent response is to remove it.
-- **A joint account where one person leaves.** The Account Holder cannot be removed; the exit needs
-  a plan, not an assumption.
-- **Content made before verification.** Even if everyone consented, it does not satisfy the rule.
+- A friend in the background. Not verified on the account, so not permitted, even for a moment.
+- A video call on screen. Screens count.
+- Old content with a former collaborator. If they ask you to remove it now, the fair response is to remove it.
+- A joint account where one person leaves. The Account Holder cannot be removed, so the exit needs a plan.
+- Content made before verification. Consent does not replace the verification rule.
 
-## What this is not
+## What a record does not cover
 
-This article is a summary of the platform's published rules, not legal advice. Consent law varies
-enormously by jurisdiction, and some places require more than a platform's verification process —
-written releases, age documentation, specific notices. If you are producing content with other
-people at any scale, get local advice once, and build your records around it.
+A record does not give you permission to publish something later that was excluded from the agreement. It does not replace verification on the account. It also does not settle who owns a joint account or how its earnings are split.
+
+Those points belong in the written agreement and, for a joint account, in local advice. A record shows what you agreed. It cannot create rights that were never agreed.
+
+## The legal side
+
+This article summarises Stripchat's published rules. It is not legal advice. Consent law varies by country, and some places ask for more than platform verification: written releases, age documents or specific notices. If you produce content with other people at any scale, ask for local advice once and build your records around it.
 
 ## Checklist
 
-- [ ] Verification confirmed per account, not per person.
+- [ ] Verification checked per account, not per person.
 - [ ] Account Holder understood before joining an account.
 - [ ] Written agreement for every collaboration.
-- [ ] Dates and publication locations recorded.
+- [ ] Dates and publication places recorded.
 - [ ] Screens and background people treated as appearing.
 - [ ] Document removal route known.
 - [ ] Records kept for as long as the content exists.
-- [ ] Local law considered for anything at scale.
+- [ ] Local law checked for anything at scale.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 3 December 2026).
-- Stripchat Help Centre — [Deleting Non-Account Holder documents on Model accounts](https://support.stripchat.com/hc/en-us/articles/41850641207825-Deleting-Non-Account-Holder-documents-on-Model-accounts) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
+- Stripchat Help Centre — [Deleting Non-Account Holder documents on Model accounts](https://support.stripchat.com/hc/en-us/articles/41850641207825-Deleting-Non-Account-Holder-documents-on-Model-accounts) (checked 17 December 2026).
+- Stripchat Help Centre — [What documents do I need to upload to create my account?](https://support.stripchat.com/hc/en-us/articles/4410734320785-What-documents-do-I-need-to-upload-to-create-my-account) (checked 17 December 2026).

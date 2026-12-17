@@ -24,6 +24,18 @@ sitemap: false
     <loc>{{ '/news/categories/' | absolute_url }}</loc>
   </url>
   <url>
+    <loc>{{ '/news/series/' | absolute_url }}</loc>
+  </url>
+  <url>
+    <loc>{{ '/news/series/seo-and-marketing/' | absolute_url }}</loc>
+  </url>
+  <url>
+    <loc>{{ '/news/series/pricing-psychology/' | absolute_url }}</loc>
+  </url>
+  <url>
+    <loc>{{ '/news/series/content-engine/' | absolute_url }}</loc>
+  </url>
+  <url>
     <loc>{{ '/roundups/' | absolute_url }}</loc>
   </url>
 {%- for c in site.data.categories %}

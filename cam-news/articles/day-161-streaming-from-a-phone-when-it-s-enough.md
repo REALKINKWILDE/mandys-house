@@ -4,118 +4,74 @@ date: "2027-05-13"
 updated: "2027-05-13"
 category: "Tech & Production"
 title: "Streaming from a phone: when it's enough"
-description: "A phone is not a compromise. For some shows it is genuinely the better tool, and for a first month it is often the only sensible option."
+description: "A phone is not a compromise. For some shows it is the better tool, and for a first month it is often the only sensible choice."
 status: "published"
 ---
 
 # Streaming from a phone: when it's enough
 
-A phone is not a compromise. For some shows it is genuinely the better tool, and for a first
-month it is often the only sensible option. What matters is knowing when it is enough and when
-it is holding you back.
+A phone is not a compromise. For some shows it is the better tool, and in a first month it is often the only sensible choice. What matters is knowing when it is enough and when it holds you back.
 
 ## What the platform supports
 
-Stripchat's mobile situation is more specific than most people realise:
+The mobile version of Stripchat is a progressive web app for iOS and Android. Open the site in your mobile browser, tap the install banner and follow the instructions.
 
-- **The mobile version is a Progressive Web App (PWA)** for iOS and Android. Open Stripchat in
-  your mobile browser, tap the install banner, and follow the instructions.
-- **There is no standalone app.** Stripchat states it does not offer one through the App Store,
-  Google Play, or as an APK, and warns that apps claiming to be it may be fraudulent and unsafe.
-  The only installation route is the official website.
-- **Mobile browsers need WebRTC support.** The Help Centre notes not all devices are supported
-  because of the broadcasting technology used.
-- **Plasma Streaming** is described as a mobile streaming app that works like external streaming
-  software: adjustable quality from 480p to 1080p, up to 60fps, background streaming, and a
-  built-in browser.
+There is no standalone app. Stripchat states that it does not offer one through app stores or as an APK. It warns that apps claiming to be the Stripchat app may be fraudulent and unsafe. The only installation route is the official website.
 
-## When a phone is genuinely better
+Stripchat also notes that not every device can broadcast. Some phones are not supported by the mobile streaming technology, so check the Help Centre device list before you plan a phone-only schedule.
 
-- **First month.** You have a camera and a microphone already. The barrier to starting is close
-  to zero.
-- **Location shows.** Balcony, garden, a hotel, a walk. A phone is the only practical option.
-- **Variety.** A different room, a different light, a different view. Novelty is content.
-- **Backup.** When the computer dies, the phone is the plan B from Part 7.
+## When a phone is better
 
-## When it is holding you back
+A first month is easier on a phone, because you already own a camera and a microphone. Location shows are also natural, such as a balcony, a garden or a hotel room. A phone can add variety as well, because a different room and a different light change the picture.
 
-- **You cannot control the frame.** No overlays, no scenes, no multi-source layout.
-- **You cannot control the light** as precisely as with a fixed setup.
-- **Battery and heat** become part of the show.
-- **Audio is the phone's mic**, which is fine and not great.
-- **You cannot see chat and your camera at once** on a small screen as comfortably.
+The phone is also your backup when a computer fails.
 
-If you find yourself fighting the device every stream, that is the signal to add a computer, not
-to try harder.
+## When it holds you back
 
-## The mobile setup checklist
+On a phone you cannot control the frame the way you can with OBS. You cannot add scenes, overlays or extra sources, and you cannot control the light as precisely. Battery and heat become part of the show, and the microphone is the phone microphone, which is fine and not great. Reading chat and watching your camera at the same time is also harder on a small screen.
 
-From the platform's own guidance:
+If you fight the device every stream, add a computer. Do not try harder.
 
-- **Stay close to the router** if streaming on Wi-Fi.
-- **Strong signal** if using mobile data.
-- **Battery above 50%.**
-- **Run the speed test** at speedtest.stripchat.com before starting.
-- **Close background apps**, on both iOS and Android.
-- **Restart the stream after one to two hours**, and check battery, connection and device
-  temperature.
-- **Clear cache and cookies** regularly.
-- **Keep the broadcast page in the foreground** — browsers may freeze or close backgrounded
-  pages.
-- **Monitor signal and battery during the stream.**
+## The setup checks
 
-## The outside-streaming rule
+Stripchat's mobile guide gives a clear list. Stay close to the router on Wi-Fi, and use a strong signal on mobile data. Keep the battery above 50%. Run the speed test before you start.
 
-This is the one that matters legally and per policy.
+- For 720p, use at least 4 Mbps upload and download.
+- For 1080p, use at least 7 Mbps download and 4 Mbps upload.
+- Keep ping under 200ms, and jitter under 4ms.
 
-If you stream outdoors, **ensure no unregistered people enter the frame.** Stripchat's Community
-Guidelines are explicit that only individuals registered and verified on the specific account may
-appear in that account's broadcasts and content, and that verification does not carry over from
-another account.
+Close background apps on iOS and Android. Restart the stream after 1 to 2 hours, and check the battery, connection and device temperature. Clear cache and cookies regularly, and keep the broadcast page in the foreground, because a browser may pause a page that runs in the background.
 
-Practically:
+## Streaming outside
 
-- **Choose quiet locations** and frame tightly.
-- **Stop the stream** if someone wanders into shot.
-- **Do not film strangers**, even at a distance, even blurred.
-- **Do not stream in changing rooms or anywhere with an expectation of privacy.**
+This part matters for policy. Stripchat's Community Guidelines say that only people registered and verified on the specific account may appear in that account's broadcasts and content. Verification on another account does not carry over. The same guidelines say that if you stream in a public place, you must take appropriate steps so that unregistered people do not appear. Stop the stream if the risk is high.
 
-The novelty of a location is worth less than a policy problem.
+In practice, choose quiet places and frame tightly. Stop the stream if someone walks into the shot. Do not film strangers, and do not stream in changing rooms or anywhere people expect privacy.
 
-## Making phone streams look deliberate
+## Make a phone stream look deliberate
 
-- **Landscape or portrait, decided.** Do not let the phone decide.
-- **A stable surface**, or a cheap tripod. Handheld is only a style if you commit to it.
-- **One window or one lamp**, positioned deliberately.
-- **Test the audio** in the actual room. A bathroom has different acoustics from a bedroom.
-- **Check the background** for identifying detail before you start.
+Choose horizontal or vertical framing, and do not let the phone decide for you. Use a stable surface or a cheap tripod. Position one window or one lamp with care, and test the audio in the actual room. Check the background for details that identify where you are.
 
-## When to move to a computer
+## When to add a computer
 
-Not because phones are lesser, but because the show needs things phones cannot do:
+Move to a computer when the show needs tools a phone does not have. Those tools include scenes and overlays, a separate microphone, fixed lighting, a second camera, and recording or editing alongside the stream.
 
-- Overlays and scenes (Part 2).
-- A separate microphone.
-- A fixed lighting setup.
-- Multi-camera (Part 13).
-- Recording and editing in parallel.
-
-You will know. The show will start asking for tools you do not have.
+You will know when that happens. The show will start asking for tools you do not have.
 
 ## Checklist
 
-- [ ] PWA installed from the official site.
+- [ ] Web app installed from the official site.
 - [ ] No third-party "Stripchat app" installed.
 - [ ] Speed test run before streaming.
-- [ ] Battery above 50%, charger nearby.
+- [ ] Battery above 50%, with a charger nearby.
 - [ ] Background apps closed.
-- [ ] Broadcast kept in the foreground.
-- [ ] Restart planned after one to two hours.
-- [ ] Outdoor streams checked for unregistered people in frame.
+- [ ] Broadcast page kept in the foreground.
+- [ ] Restart planned after 1 to 2 hours.
+- [ ] Outdoor streams checked for unregistered people in the frame.
 
 ## Sources
 
-- Stripchat Help Centre — [Does Stripchat have a mobile app?](https://support.stripchat.com/hc/en-us/articles/48746852616721-Does-Stripchat-have-a-mobile-app) (checked 3 December 2026).
-- Stripchat Help Centre — [How to properly set up your mobile broadcasting](https://support.stripchat.com/hc/en-us/articles/33602991770129-How-to-properly-set-up-your-mobile-broadcasting) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat hacks: camera & room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Does Stripchat have a mobile app?](https://support.stripchat.com/hc/en-us/articles/48746852616721-Does-Stripchat-have-a-mobile-app) (checked 17 December 2026).
+- Stripchat Help Centre — [How to properly set up your mobile broadcasting](https://support.stripchat.com/hc/en-us/articles/33602991770129-How-to-properly-set-up-your-mobile-broadcasting) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat hacks: camera & room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

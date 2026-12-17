@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-<link rel="stylesheet" href="{{ '/assets/css/search.css' | relative_url }}">
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/search.css' | relative_url }}?v={{ site.asset_version }}"
+>
 <main id="main">
   <header class="opener opener--solo">
     <div class="wrap opener__inner opener--solo">
@@ -16,8 +19,8 @@ layout: default
   <div class="wrap page__body search" data-search-page>
     <noscript>
       <p class="search__note">
-        Search needs JavaScript. Below is the full list of every guide, article, roundup and
-        resource page. You can also browse
+        Search needs JavaScript. Below is the full list of every guide, article, roundup, resource
+        page, tool and topic hub. You can also browse
         <a href="{{ '/news/categories/' | relative_url }}">by topic</a>, open the
         <a href="{{ '/resources/glossary/' | relative_url }}">glossary</a>, or use the
         <a href="{{ '/news/archive/' | relative_url }}">full archive</a>.
@@ -53,8 +56,8 @@ layout: default
     </form>
 
     <p class="search__hint" id="search-hint">
-      Search every guide, article, roundup and resource page. Every word you type must match, so
-      fewer words widen a search.
+      Search every guide, article, roundup, resource page, tool and topic hub. Every word you type
+      must match, so fewer words widen a search.
     </p>
 
     <div class="search__filterbar">
@@ -66,6 +69,8 @@ layout: default
         <button type="button" class="chip" data-filter="resource" aria-pressed="false">
           Resources
         </button>
+        <button type="button" class="chip" data-filter="tool" aria-pressed="false">Tools</button>
+        <button type="button" class="chip" data-filter="topic" aria-pressed="false">Topics</button>
         <button type="button" class="chip" data-filter="post" aria-pressed="false">Journal</button>
         <button type="button" class="chip" data-filter="roundup" aria-pressed="false">
           Roundups
@@ -363,7 +368,7 @@ layout: default
           <a class="search__section" data-search-section hidden></a>
         </li>
       {%- endfor -%}
-      {%- assign resource_urls = '/resources/glossary/,/resources/first-week/,/resources/tip-menu-templates/,/resources/faq/'
+      {%- assign resource_urls = '/resources/glossary/,/resources/first-week/,/resources/tip-menu-templates/,/resources/faq/,/resources/goal-progression-templates/,/resources/private-shows-and-cam2cam/,/resources/recordings-and-consent/,/resources/account-appeals/,/resources/takedown-and-leaks/,/resources/tax-and-records/,/resources/stream-troubleshooting/'
         | split: ','
       -%}
       {%- for rurl in resource_urls -%}
@@ -389,10 +394,33 @@ layout: default
             {%- elsif rurl == '/resources/tip-menu-templates/' -%}
               resource reference Templates tip menu templates token prices non-nude soft sensual nude
               kink roleplay teasing pricing ladder copy csv menu
-            {%- else -%}
+            {%- elsif rurl == '/resources/faq/' -%}
               resource reference FAQ questions answers how much can I expect to earn hours a week show
               my face find out who I am stripscore when do I get paid special equipment payout tax
               safety
+            {%- elsif rurl == '/resources/goal-progression-templates/' -%}
+              resource reference templates goal progression goal ladder goals queue planner printable
+              non-nude nude token values rewards checklist
+            {%- elsif rurl == '/resources/private-shows-and-cam2cam/' -%}
+              resource reference private shows exclusive private spy cam2cam cam 2 cam price ranges
+              minimum duration ratings recording consent tokens per minute
+            {%- elsif rurl == '/resources/recordings-and-consent/' -%}
+              resource reference recordings consent record show switch 720p 40 minute daily limit
+              takedown dmca who can record
+            {%- elsif rurl == '/resources/account-appeals/' -%}
+              resource reference account appeals warnings mutes suspensions bans rejected documents
+              verification support ticket
+            {%- elsif rurl == '/resources/takedown-and-leaks/' -%}
+              resource reference takedown leaks leak response template pack first hour checklist
+              evidence log dmca reporting harassment
+            {%- elsif rurl == '/resources/tax-and-records/' -%}
+              resource reference records tax payouts record keeping weekly close monthly close invoice
+              ledger tax reserve platform statements accountant
+            {%- elsif rurl == '/resources/stream-troubleshooting/' -%}
+              resource reference stream troubleshooting decision tree no picture black screen no sound
+              echo blur stutter obs mobile restart bitrate
+            {%- else -%}
+              resource reference {{ r.title }} {{ r.subtitle }} {{ r.description }} {{ r.eyebrow }}
             {%- endif -%}
           {%- endcapture -%}
           {%- capture rbody -%}
@@ -419,7 +447,7 @@ layout: default
               do. Tokens is what the viewer spends; you receive is tokens × $0.05, the value
               Stripchat publishes for models. Templates: non-nude playful, soft and sensual slow
               ladder, teasing then nude, and kink and roleplay, plus the pricing ladder.
-            {%- else -%}
+            {%- elsif rurl == '/resources/faq/' -%}
               Short answers to the things that come up first. How much can I expect to earn? Month
               one is usually quiet and revenue per hour matters more than hours broadcast. How many
               hours a week does this take? Two or three shorter sessions beat one marathon. Do I have
@@ -427,6 +455,8 @@ layout: default
               chargebacks. Can people find out who I am? Use geo-blocking for places where being
               recognised would be dangerous; a block is a visibility control, not anonymity. When do
               I get paid? Payouts are typically weekly, usually on Tuesdays.
+            {%- else -%}
+              {{ r.description }} {{ r.subtitle }}
             {%- endif -%}
           {%- endcapture -%}
           <li
@@ -469,6 +499,54 @@ layout: default
                 {%- endif -%}
               </span>
               <span class="search__desc">{{ h.description | truncatewords: 20 }}</span>
+              <span class="search__snippet" data-search-snippet hidden></span>
+            </a>
+            <a class="search__section" data-search-section hidden></a>
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+      {%- assign tool_urls = '/tools/,/tools/token-calculator/,/tools/revenue-per-hour/,/tools/tip-menu-builder/'
+        | split: ','
+      -%}
+      {%- for turl in tool_urls -%}
+        {%- assign tool = site.pages | where: 'url', turl | first -%}
+        {%- if tool -%}
+          <li
+            class="search__item"
+            data-type="tool"
+            data-sub="{{ tool.subtitle | escape }}"
+            data-terms="{{ tool.title | escape }} {{ tool.description | escape }} tool calculator builder free privacy-first"
+            data-headings=""
+            data-body="{{ tool.description | escape }}"
+          >
+            <a class="search__hit" href="{{ tool.url | relative_url }}">
+              <span class="search__title">{{ tool.title }}</span>
+              <span class="search__meta">Tool · free, nothing saved</span>
+              <span class="search__desc">{{ tool.description | truncatewords: 20 }}</span>
+              <span class="search__snippet" data-search-snippet hidden></span>
+            </a>
+            <a class="search__section" data-search-section hidden></a>
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+      {%- assign topic_urls = '/topics/,/topics/getting-seen/,/topics/pricing-money/,/topics/privacy-safety/,/topics/identity/,/topics/first-30-days/'
+        | split: ','
+      -%}
+      {%- for turl in topic_urls -%}
+        {%- assign topic = site.pages | where: 'url', turl | first -%}
+        {%- if topic -%}
+          <li
+            class="search__item"
+            data-type="topic"
+            data-sub="{{ topic.subtitle | escape }}"
+            data-terms="{{ topic.title | escape }} {{ topic.description | escape }} topic hub problem guides journal tools"
+            data-headings=""
+            data-body="{{ topic.description | escape }}"
+          >
+            <a class="search__hit" href="{{ topic.url | relative_url }}">
+              <span class="search__title">{{ topic.title }}</span>
+              <span class="search__meta">Topic hub · guides, journal and tools</span>
+              <span class="search__desc">{{ topic.description | truncatewords: 20 }}</span>
               <span class="search__snippet" data-search-snippet hidden></span>
             </a>
             <a class="search__section" data-search-section hidden></a>

@@ -4,135 +4,145 @@ date: "2027-10-18"
 updated: "2027-10-18"
 category: "Business & Scaling"
 title: "Agency contracts: what to check"
-description: "An agency promises to handle the parts of the business you do not want to: promotion, bookings, admin, or negotiation. Sometimes that is genuinely useful."
+description: "An agency can take promotion, bookings and admin off your desk. Check the fee base, the term, the account control and the exit terms first."
 status: "published"
 ---
 
 # Agency contracts: what to check
 
-An agency promises to handle the parts of the business you do not want to: promotion, bookings, admin, or
-negotiation. Sometimes that is genuinely useful. Sometimes it is an expensive layer between you and your
-own account. The contract is where the difference lives. This is general information, not legal advice;
-have anything long-term reviewed where you live.
+An agency says it will handle the parts of the business you do not want. That can mean promotion,
+bookings, admin or negotiation. Sometimes that help is worth the money. Sometimes an agency is an
+expensive layer between you and your own account.
 
-## What an agency might do
+The contract shows which one you have. This article gives general information, not legal advice. Ask a
+local professional to review anything long term.
+
+## What an agency may do
 
 - Marketing and promotion.
 - Booking and scheduling.
-- Content production support.
+- Help with content production.
 - Account management.
 - Payment handling.
 - Brand partnerships.
 
-Ask which of these are actually included, in writing. "Management" is not a service description.
+Ask in writing which of these services are included. "Management" is not a service description.
 
 ## The clauses that matter
 
+Read the contract for these 8 areas. Each one changes what the deal costs you.
+
 ### Fees and splits
 
-- What percentage is taken, and of what — gross, net, before or after platform fees?
-- Are there flat fees, minimums, or charges for services you did not ask for?
-- Who pays for advertising, editing, or travel?
+Ask 3 questions about the money. What percentage does the agency take? Is that share of gross income or
+net income? Does the share come out before or after platform fees?
 
-A split that sounds reasonable on gross can be very different on net.
+Also ask about flat fees, minimum charges and services you did not request. Find out who pays for
+advertising, editing or travel.
 
-### Term and renewal
+A split that sounds fair on gross income can look very different on net income.
 
-- How long is the initial term?
-- Does it auto-renew?
-- What notice is required to leave?
+### Length and renewal
+
+- How long is the first term?
+- Does the contract renew by itself?
+- How much notice do you give to leave?
 - Is there a cooling-off period where you live?
 
 ### Exclusivity
 
-- Does it cover one platform, several, or all work?
-- Does it survive after the contract ends?
-- What happens to work you started before signing?
+- Does the clause cover 1 platform, several platforms or all your work?
+- Does it continue after the contract ends?
+- What happens to work you started before you signed?
 
-Exclusivity is the clause most likely to limit your future options. Read it twice.
+Exclusivity limits your future choices more than any other clause. Read it twice.
 
 ### Control of accounts
 
-- Who is the account holder?
-- Who has access to settings, email, and payment details?
+- Who is the Account Holder?
+- Who can see the settings, the email and the payment details?
 - Can you remove access?
 - What happens to the account if you leave?
 
-If the answer is "the agency controls everything", understand exactly what that means before signing.
+Stripchat says the Account Holder is the lead model on an account with more than 1 registered person.
+The role cannot be changed. If the answer is "the agency controls everything", learn exactly what that
+means before you sign.
 
 ### Payment
 
 - Who receives the platform payout?
-- How and when are you paid?
+- How and when does the agency pay you?
 - What records do you get?
 - What happens if a payment is late or disputed?
 
+Stripchat sends payments to the Account Holder, and the payment details must match that person's name.
+That is one reason to know who holds the account.
+
 ### Ownership
 
-- Who owns content created during the term?
-- Who owns your stage name and brand?
+- Who owns content made during the term?
+- Who owns your stage name and your brand?
 - What can the agency do with your likeness after you leave?
 
-### Confidentiality and privacy
+### Privacy
 
-- What may the agency disclose about you?
+- What may the agency say about you?
 - Who sees your identity documents?
-- How is your data stored and deleted?
+- How does the agency store and delete your data?
 
-### Termination
+### Ending the contract
 
-- What triggers it?
-- What happens to content, accounts, and payments on exit?
-- Are there penalties for leaving early?
+- What events end the contract?
+- What happens to content, accounts and payments on exit?
+- Are there penalties if you leave early?
 
-## Red flags
+## Warning signs
 
-- Pressure to sign the same day.
-- No copy you can take away and read.
-- Verbal promises that are not in the document.
-- Control of your email, password, or ID documents.
-- Fees that are unclear or change after signing.
+- Pressure to sign on the same day.
+- No copy to take away and read.
+- Spoken promises that are missing from the document.
+- Control of your email, password or ID documents.
+- Fees that are unclear or change after you sign.
 - Exclusivity with no exit.
-- No named legal entity or address.
+- No named company or address.
 
-Any one of these is a reason to slow down. Several together is a reason to walk away.
+One of these is a reason to slow down. Several together are a reason to walk away.
 
 ## Questions to ask in writing
 
 1. What exactly will you do for me each month?
-2. What percentage do you take, calculated on what figure?
-3. Who is the account holder and who controls payouts?
-4. What is the term, and how do I leave?
+2. What percentage do you take, and on which figure?
+3. Who is the Account Holder, and who controls payouts?
+4. How long is the term, and how do I leave?
 5. What do I still own if I leave?
-6. Who has access to my personal information?
+6. Who can see my personal information?
 
 Keep the answers. A written answer is worth more than a friendly call.
 
-## Verify before you trust
+## Check before you trust
 
-- Search the entity name independently.
-- Ask for references from performers, not testimonials on their own site.
-- Check whether the platform has any relevant guidance or warnings.
-- Read the platform's Model Agreement so you know what an agency cannot override.
+- Look up the company name yourself and check that it is registered.
+- Ask to speak to performers who have worked with the agency.
+- Read Stripchat's Model Agreement, so you know what an agency cannot change.
 
-A third party cannot authorise something the platform prohibits. If an agency suggests otherwise, that is
-a warning sign in itself.
+Another person or company cannot allow something that the platform forbids. If an agency suggests
+otherwise, treat that as a warning sign.
 
 ## Common mistakes
 
-- **Signing on the day.** Never necessary.
-- **Not asking "of what?"** A percentage means little without the base.
-- **Ignoring exclusivity.** It follows you after the contract.
-- **Giving up account control.** The hardest thing to recover.
-- **No local review.** The cost of a lawyer is smaller than a bad term.
+- Signing on the same day, which is never necessary.
+- Not asking "of what?". A percentage means little without the base.
+- Ignoring exclusivity, which follows you after the contract.
+- Giving up account control, which is the hardest thing to recover.
+- Skipping local review. A lawyer costs less than a bad term.
 
 ## Checklist
 
 - [ ] Services listed explicitly.
 - [ ] Fee base and calculation understood.
-- [ ] Term, renewal, and notice checked.
+- [ ] Term, renewal and notice checked.
 - [ ] Exclusivity scope and duration read.
-- [ ] Account holder and access confirmed.
+- [ ] Account Holder and access confirmed.
 - [ ] Payout flow and records confirmed.
 - [ ] Ownership and post-term rights stated.
 - [ ] Privacy and data handling covered.
@@ -141,7 +151,7 @@ a warning sign in itself.
 
 ## Sources
 
-- Stripchat Help Centre — [Model Agreement information](https://support.stripchat.com/hc/en-us/articles/4410727759761-Model-Agreement-information) (checked 3 December 2026).
-- Stripchat Help Centre — [What is Account Holder](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 3 December 2026).
-- Stripchat Help Centre — [How to detach my model account from a Studio](https://support.stripchat.com/hc/en-us/articles/12674203404305-How-to-detach-my-model-account-from-a-Studio) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Model Agreement information](https://support.stripchat.com/hc/en-us/articles/4410727759761-Model-Agreement-information) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Account Holder](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
+- Stripchat Help Centre — [How to detach my model account from a Studio](https://support.stripchat.com/hc/en-us/articles/12674203404305-How-to-detach-my-model-account-from-a-Studio) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

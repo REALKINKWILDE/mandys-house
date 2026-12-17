@@ -1,7 +1,8 @@
 # Reader quotes supplied by Stephen, 17 December 2026.
 # Keep the reader's permission on file. Do not add quotes without consent.
-# Each placement picks one entry at build time, so the quote changes on the
-# next rebuild without any JavaScript.
+# Bylines are the first name, age and city supplied by Stephen. Each placement
+# picks one entry at build time, so the quote changes on the next rebuild
+# without any JavaScript.
 
 - quote: "The Tip Menu guide forced me to convert every price into real money first. I stopped guessing at tokens and finally set rates I could actually live with."
   by: "Clara, 21, Barcelona"

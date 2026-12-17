@@ -5,129 +5,111 @@ updated: 2027-01-13
 category: "Retention"
 category_slug: retention
 day: 134
-description: "A viewer is not one audience. They are five audiences at different distances from you, and the message that suits one will actively repel another."
+description: "A viewer at one stage needs a different message from a viewer at another. Here is how to match the message to each stage without pressure."
 reading_time: 3
 layout: post
 ---
-A viewer is not one audience. They are five audiences at different distances from you, and the
-message that suits one will actively repel another. Lifecycle messaging is the discipline of
-matching the message to the stage.
+A room holds several kinds of viewer at once. One just arrived, one tipped last week, and one has not visited for 2 months. A message that suits one person will annoy another. Match the message to the stage.
 
-## The five stages
+## Five stages
 
 | Stage | Who | What they need |
 |---|---|---|
-| **New** | Followed or visited recently, never tipped | Reassurance, orientation |
-| **First-timer** | Tipped once | Confirmation that it was worth it |
-| **Regular** | Tipped in the last 30 days, repeatedly | Recognition |
-| **Lapsing** | No visit in 3–6 weeks | A light reminder, no pressure |
-| **Lapsed** | No visit in 2–3 months | One attempt, then silence |
+| New | Visited recently, never tipped | Ease and information |
+| First tip | Tipped once | A reason to feel good about it |
+| Regular | Visited and tipped in the last 30 days | Recognition |
+| Lapsing | No visit in 3 to 6 weeks | A light reminder |
+| Lapsed | No visit in 2 to 3 months | Quiet, and an open profile |
 
-The boundaries are approximate. What matters is that you treat the stages differently.
+The time limits are a guide. The important point is to treat the stages in different ways.
 
-## What you can actually send
+## What you can send
 
-Before designing campaigns, know the channels:
+Before you plan messages, check the channels:
 
-**Feed posts** reach users who have you in their Favorites. Stripchat also logs your activity
-there automatically — new content, contest wins.
+- Feed posts reach users who have you in their Favorites. Stripchat also posts your new content and contest wins to your Feed automatically.
+- Mass messages reach Fan Club subscribers and Friends only. There is a limit of one mass message per day, and you cannot send 2 paid mass messages in a row.
+- Private messages reach Friends, or people whose message settings allow it. Stripchat says users can choose to receive private messages only from their Friends and Favorites. The other person must accept a Friend request first.
+- Followers are not a messaging list. They can see your profile when you go live if they added you to Favorites. They can also enable notifications.
 
-**Mass messages** reach **Fan Club subscribers and Friends only**, with a limit of **one per
-day** and no two paid messages in a row.
-
-**Private messages** to Friends, and to anyone whose preferences allow it. Note the Friends
-mechanics: a request must be accepted, you cannot cancel one you sent, and a rejection blocks
-a second attempt.
-
-**Followers** are not a messaging list. They get your presence and, if they enabled it,
-notifications when you go online.
-
-That means lifecycle messaging is mostly **Feed plus Friends**, not a broadcast engine. Design
-accordingly.
+So most of your messages use the Feed and your Friends list. Plan for those 2 channels.
 
 ## Stage 1: new
 
-You have no direct channel yet. So the work happens in the room and on the profile:
+You have no direct channel yet. The work happens in the room and on the profile.
 
-- **Greet them by name** when they arrive.
-- **Explain what the room is** in one sentence — the Topic does this before you speak.
-- **Have something to look at**: a public album, a recent Feed post.
-- **Ask nothing.** The first visit is not a sales opportunity.
+- Greet the person by name when they arrive.
+- Tell them what the room is in one sentence. Your Topic can do this before you speak.
+- Give them something to look at: a public album or a recent Feed post.
+- Ask for nothing. The first visit is not a time to sell.
 
-## Stage 2: first-timer
+## Stage 2: first tip
 
-The most under-served stage on the platform. Someone tipped once and heard nothing specific
-afterwards.
+This stage gets the least attention. Someone tipped once, and that was that.
 
-- **Thank them by name**, in the room, when it happens.
-- **Follow up in the Feed**, vaguely and warmly: "Good night tonight."
-- **Do not DM them a pitch.** They just paid; a follow-up offer reads as greed.
+- Thank them by name when it happens.
+- Mention them on the Feed in a warm, general post: "Good night tonight."
+- Do not send a sales message. They just paid. Another offer reads as greed.
 
-The goal of this stage is simply: **make the second tip feel normal.**
+The aim here is simple: make a second tip feel normal, not a debt.
 
 ## Stage 3: regular
 
-Recognition, not messaging:
+Regulars need recognition more than messages.
 
-- **Use their name** every visit.
-- **Remember one detail.**
-- **Mention their return** if they have been away a fortnight.
-- **Give them the small priority gift occasionally**, said out loud.
+- Use their name on each visit.
+- Remember one detail.
+- Mention their return if they have been away for 2 weeks.
+- Give a small priority favour sometimes, and say it out loud.
 
-Regulars do not need campaigns. They need to not be taken for granted.
+Regulars do not need campaigns. They need to feel noticed.
 
 ## Stage 4: lapsing
 
-Four to six weeks of silence. This is the only stage where a message is genuinely warranted.
+This means 4 to 6 weeks of silence. This is the only stage where a message is often worth sending.
 
-- **One message**, three sentences, no obligation to reply (Part 7 of this month covers the
-  wording).
-- **Channel:** Friends list or Fan Club, whichever applies.
-- **Then stop.** One attempt.
+- Send one message of 3 sentences or fewer.
+- Offer no duty to reply.
+- Use the Friends list or the Fan Club, whichever applies.
+- Then stop.
 
 ## Stage 5: lapsed
 
-Two to three months. At this point:
+This means 2 to 3 months. At this point:
 
-- **Leave the door visibly open** — a current schedule panel, a recent Feed post.
-- **Do not chase.** A second message rarely works and often costs goodwill.
-- **Do not delete them from anything.** They may return in a year.
+- Keep a current schedule panel and a recent Feed post, so your profile shows you are active.
+- Do not chase. A second message rarely helps.
+- Do not remove them from your Friends list. They may return next year.
 
-## The mistake to avoid: one message for everyone
+## One message for everyone fails
 
-The same mass message sent to all five stages produces:
-
-- **Confusion** for newcomers.
-- **Pressure** for regulars.
-- **Nothing** for the lapsed.
-
-Segment by behaviour, not by hope.
+The same mass message sent to all 5 stages gives newcomers confusion and gives regulars pressure. It gives lapsed viewers nothing. Match the message to what the person needs.
 
 ## A simple monthly rhythm
 
 | Week | Action | Channel |
 |---|---|---|
 | 1 | Album or clip post | Feed |
-| 2 | One mass message with something new | Fan Club + Friends |
-| 3 | Ritual announcement | Feed + Topic |
-| 4 | Personal check-ins with two lapsing regulars | DM |
+| 2 | One mass message with something new | Fan Club and Friends |
+| 3 | Ritual announcement | Feed and Topic |
+| 4 | Personal check-ins with 2 lapsing regulars | Private message |
 
-Four touches a month, none of them a campaign, all of them within the platform's limits.
+That is 4 contacts a month. None is a campaign. All sit inside the platform's limits.
 
 ## Checklist
 
 - [ ] Five stages defined.
-- [ ] Each stage's message written.
-- [ ] Mass message within one-per-day limit.
-- [ ] No pitch to first-timers.
-- [ ] One message only to lapsing viewers.
-- [ ] Lapsed viewers left alone, door open.
+- [ ] One message written for each stage.
+- [ ] Mass message within the one-per-day limit.
+- [ ] No sales message to a first-timer.
+- [ ] One message only to a lapsing viewer.
+- [ ] Lapsed viewers left alone, profile kept active.
 - [ ] Monthly rhythm scheduled.
-- [ ] No segmentation by spend alone.
+- [ ] Messages matched to behaviour, not to spend alone.
 
 ## Sources
 
-- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 3 December 2026).
-- Stripchat Help Centre — [My Friends](https://support.stripchat.com/hc/en-us/articles/4410727860625-My-Friends) (checked 3 December 2026).
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
+- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
+- Stripchat Help Centre — [My Friends](https://support.stripchat.com/hc/en-us/articles/4410727860625-My-Friends) (checked 17 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).

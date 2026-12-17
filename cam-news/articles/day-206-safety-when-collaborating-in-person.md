@@ -10,102 +10,85 @@ description: "First, the rule: Stripchat's Community Guidelines prohibit arrangi
 
 # Safety when collaborating in person
 
-First, the rule: **Stripchat's Community Guidelines prohibit arranging in-person meetings through the
-platform.** That is not a grey area, and it applies whether the meeting is for content or anything
-else. Industry events are different — you can announce that you will be at an event — but a private
-meeting with an individual user is not something the platform can be used for.
+The rule comes first. Stripchat's Community Guidelines prohibit arranging in-person meetings through the platform. The rule covers a meeting for content and a meeting for anything else. Industry events are different: you can announce that you will attend. A private meeting with one user is not something the platform can be used for.
 
-That leaves a real question: models do collaborate in person, having connected elsewhere. This is the
-protocol for that, and it assumes nothing about the other person except that you have not met them.
+Models still collaborate in person, after connecting somewhere else. This is the protocol for that situation. It assumes nothing about the other person except that you have not met them yet.
 
 ## Before you agree
 
-- **Verify identity independently.** Not a profile, not a video call. Something that survives a
-  search.
-- **Check they are verified on the account** where content will appear — this is a platform rule, and
-  it is also a proxy for "a real person who has been through a process".
-- **Talk on a call**, ideally video, before meeting.
-- **Agree the content in writing**, including what is excluded, exactly as Part 18 describes.
-- **Agree the money**, if any, and how it is handled. Remember that platform activity is paid in
-  tokens, and in-person content for the platform is still platform activity.
+- Check identity independently. A profile and a video call are not enough. Look for something that survives a search.
+- Confirm the other person is registered and verified on the account where the content will appear. This is a platform rule, and it also shows that a real person passed a check.
+- Talk on a call, ideally with video, before you meet.
+- Agree the content in writing, including what is out of scope.
+- Agree any money and how it is handled. Platform activity is paid in tokens, and in-person content for the platform is still platform activity.
 
 ## The first meeting
 
-**Public, daytime, short.** A café, not a hotel room. Ninety minutes, not a weekend.
+**Public, daytime, short.** Choose a café, not a hotel room. Plan 90 minutes, not a weekend.
 
-**Tell someone.** Name, location, time, and when you will check in. Send them a photo of the person
-if you have one. This is not paranoia; it is the same thing you would do for a date with a stranger.
+**Tell someone.** Give them a name, a place, a time and a check-in time. Send them a photo of the person if you have one. You would do the same for a date with a stranger.
 
-**Arrive and leave independently.** Your own transport, your own way home. Never let someone drive
-you on a first meeting.
+**Travel independently.** Use your own transport both ways. Do not let someone drive you on a first meeting.
 
-**Keep your phone charged and on you.**
+**Keep your phone charged and with you.**
 
-**Have an exit line**: "I've got to be somewhere at four." Planned in advance, used without
-apology.
+**Prepare an exit line.** "I have to be somewhere at four." Plan it in advance and use it without apology.
 
 ## The shoot itself
 
-- **A neutral location** you chose, or a studio with staff present.
-- **Someone else knows the address** and the expected finish time.
-- **A check-in** at the start and the end — a text, a call, a code word.
-- **Your own transport**, still.
-- **No unregistered people on camera.** Even for a second, even in the background. The rules on
-  verification apply wherever the content is going.
-- **Consent, recorded.** Everyone confirmed on the account, in writing, before filming.
-- **The right to stop.** At any point, for any reason, without negotiating. Say it before you start
-  so it is established rather than argued.
+- Choose a neutral place yourself, or use a studio with staff present.
+- Make sure someone else knows the address and the expected finish time.
+- Set a check-in at the start and the end. Use a text, a call or a code word.
+- Use your own transport again.
+- Allow no unregistered people on camera. Not for a second, and not in the background. Verification rules apply to every person who appears.
+- Record consent. Everyone confirmed on the account, in writing, before filming.
+- Keep the right to stop. You may stop at any point, for any reason, without a discussion. Say this before you start, so the rule exists before anyone needs it.
 
-## The financial safety
+## Money and the platform rules
 
-- **No cash in an envelope** for platform content.
-- **No bank transfers** between you for platform activity.
-- **Platform activity is paid in tokens**, which means the arrangement runs through the account
-  structure — and on independent accounts, payments go to the Account Holder.
-- **If it is a non-platform shoot** — a mainstream project, a paid modelling job — that is a
-  different arrangement with different rules, and it should have a written agreement and, ideally,
-  advice.
+- Do not accept cash for platform content.
+- Do not accept a bank transfer for platform activity. Payment other than tokens is prohibited, in both directions.
+- Platform activity is paid in tokens, so the money runs through the account. On an independent account, payouts go to the Account Holder.
+- A non-platform shoot is a different arrangement with different rules. A mainstream modelling job, for example, needs a written agreement and, ideally, advice.
 
-## The red flags
+## Red flags
 
-- **Refusal to video call.**
-- **Pressure to meet somewhere private first.**
-- **Reluctance to be verified on the account.**
-- **"We don't need to write it down."**
-- **Offering to arrange transport** for a first meeting.
-- **Any suggestion that you not tell anyone.**
+- Refusal to make a video call.
+- Pressure to meet somewhere private first.
+- Reluctance to be verified on the account.
+- "We do not need to write it down."
+- An offer to arrange your transport to a first meeting.
+- Any suggestion that you tell nobody.
 
-Any one of those is enough to cancel, and cancelling costs nothing but a rearranged afternoon.
+Any one of these is enough to cancel. Cancelling costs you a rearranged afternoon.
 
 ## If something goes wrong
 
-- **Leave.** You do not need a reason or a goodbye.
-- **Call the person you told.**
-- **Get to a public place.**
-- **Contact local emergency services** if you are in danger.
-- **Document afterwards** — what happened, when, who.
-- **Report** through the platform if it involved a user or content.
+- Leave. You do not need a reason or a goodbye.
+- Call the person you told.
+- Go to a public place.
+- Contact local emergency services if you are in danger.
+- Write down what happened, when and who was there.
+- Report through the platform if a user or platform content was involved.
 
-## What this article is not saying
+## What this article does not say
 
-It is not saying in-person collaboration is bad. It is saying that the safety protocol is the same as
-for meeting any stranger, plus the platform's verification rules — and that the protocol is not
-optional because you have talked for months.
+It does not say that in-person collaboration is wrong. It says the safety steps are the same as for meeting any stranger, plus the platform's verification rules. The steps do not become optional because you have talked for months.
 
 ## Checklist
 
-- [ ] Identity verified independently.
-- [ ] Both parties verified on the publishing account.
-- [ ] Content and exclusions agreed in writing.
+- [ ] Identity checked independently.
+- [ ] Both people verified on the publishing account.
+- [ ] Content and limits agreed in writing.
 - [ ] Payment method understood and compliant.
-- [ ] First meeting public, daytime, short.
+- [ ] First meeting public, daytime and short.
 - [ ] Someone told, with a check-in time.
 - [ ] Independent transport arranged.
 - [ ] Exit line prepared.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
-- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 3 December 2026).
-- Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 17 December 2026).

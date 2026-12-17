@@ -10,112 +10,95 @@ status: "published"
 
 # Social media privacy hygiene
 
-Social accounts are where the work identity lives in public. They are also where most accidental
-disclosures happen, because they are designed to encourage sharing and privacy is an afterthought.
+Social accounts are where your work identity lives in public. They are also where most accidental disclosures happen. The apps are built to encourage sharing, so privacy is easy to forget.
 
-## The eight settings that matter
+## The 8 settings that matter
 
-**1. Contact sync off.**
-The single biggest leak. If your phone book is uploaded, the platform suggests your account to
-everyone you know. Turn it off at signup, and check again after updates.
+**Contact sync.** This is the biggest leak. If the app uploads your phone book, it suggests your account to everyone you know. Turn contact sync off when you sign up, then check again after an app update.
 
-**2. Location off.**
-Not just posts — the camera app, the story feature, the "near you" suggestions. Turn location off
-for the app entirely.
+**Location.** Check more than your posts. The camera, the story feature and the "near you" suggestions all use location. Turn location off for the whole app.
 
-**3. Separate email and phone.**
-The account should not share contact details with anything personal.
+**Email address and phone number.** The account should share no contact details with anything personal.
 
-**4. No linked accounts.**
-"Connect your Instagram" links identities. Avoid.
+**Linked accounts.** A prompt to connect other accounts links two identities. Decline it.
 
-**5. Private by default, public by choice.**
-Make the decision consciously rather than accepting the default.
+**Private by default.** Choose your audience on purpose. Do not accept the default because it is easier.
 
-**6. Two-factor on everything.**
-Especially the email that controls the accounts.
+**Two-factor authentication (2FA).** Turn 2FA on for every account. The email address that controls the accounts matters most. Stripchat's Help Centre explains how 2FA works.
 
-**7. Restricted DMs.**
-Where the platform allows it, limit messages to people you follow, or turn them off.
+**Direct messages.** Where the app allows it, limit messages to people you follow. You can also turn messages off.
 
-**8. Review connected apps quarterly.**
-Old tools retain access long after you stop using them.
+**Connected apps.** Check which apps still have access, and do it every 3 months. Old tools keep access long after you stop using them.
 
 ## What not to post
 
-- **Your street, your building, your view.** A distinctive window is an address.
-- **Your car with a plate visible.**
-- **Your post, parcels, or delivery notifications.**
-- **Your workplace, uniform, or badge.**
-- **Other people** without their consent — and note that people in your photos have their own
-  privacy.
-- **Real-time location.** "At the gym now" plus a known gym is an address.
+- Your street, your building or your view. A distinctive window is an address.
+- Your car, if the number plate is visible.
+- Your post, your parcels or a delivery notification.
+- Your workplace, your uniform or your badge.
+- Other people, unless they agree. They have their own privacy.
+- Your location in real time. "At the gym now" names a gym, and a gym is an address.
 
-The test: would a stranger with a search engine be able to narrow you down to a hundred buildings?
+The test is simple. Could a stranger with a search engine narrow you down to 100 buildings?
 
-## The DM boundary
+## The direct message boundary
 
-Social DMs are where the work identity gets tested most:
+Direct messages are where your work identity gets tested most.
 
-- **Set a response expectation.** "I answer these on Sundays" is a boundary, not rudeness.
-- **Do not negotiate bookings in DMs.** Platform activity happens on the platform, in tokens.
-- **Do not send content in DMs.** It ends up screenshotted.
-- **Block early.** A person who argues with your first no will argue with your fifth.
+- Set an expectation for replies. "I answer these on Sundays" is a boundary, not rudeness.
+- Do not negotiate bookings in direct messages. Platform activity happens on the platform, in tokens.
+- Do not send content in direct messages. It ends up in a screenshot.
+- Block early. A person who argues with your first no will argue with your fifth.
 
-Remember the platform's own rules here: sharing your own socials is permitted, but **advertising
-other live-streaming platforms, payment services or content subscription services** is prohibited,
-and repeatedly pushing contact details is treated as spam.
+Stripchat's Community Guidelines allow you to share your own social accounts and messaging apps. The same guidelines prohibit advertising other live-streaming platforms, payment services or content subscription services. Posting the same contact details again and again is treated as spam.
 
-## The screenshot assumption
+## Assume every post is screenshotted
 
-Everything you post publicly will be screenshotted eventually. That is not pessimism; it is the
-medium.
+Anything you post in public will be screenshotted at some point. That is not pessimism. It is how the medium works.
 
-So:
+- Post only what you would be happy to see in a search result.
+- A screenshot loses its context. A joke becomes a statement.
+- Do not post when you are angry. Delete does not work once someone has saved a copy.
 
-- **Post only what you would be comfortable seeing in a search result.**
-- **Assume a screenshot loses its context** — a joke becomes a statement.
-- **Do not post angry.** Delete is not delete once someone has saved it.
+## Followers and exposure
 
-## The follower question
+A large follower count brings more exposure. That is the trade. Two habits reduce the risk:
 
-A large follower count increases exposure. That is the trade. Two things reduce the risk:
+- Keep personal accounts separate. Do not link them "for convenience".
+- Do not accept requests from people you know, unless you have decided to be open with them.
 
-- **Keep your personal accounts genuinely separate**, not linked "for convenience".
-- **Do not accept requests from people you know** unless you have decided to be open with them.
+## The 3-month audit
 
-## The quarterly audit
+Book 20 minutes, 4 times a year, and check:
 
-Twenty minutes, four times a year:
-
-- [ ] Contact sync still off.
-- [ ] Location still off.
-- [ ] Connected apps reviewed.
-- [ ] Old posts checked for identifying detail.
-- [ ] Two-factor confirmed on every account.
-- [ ] DMs reviewed for anything that should not be there.
-- [ ] Search your stage name and look at what comes up.
-- [ ] Search your real name and check that the work identity does not appear.
+- [ ] Contact sync is still off.
+- [ ] Location is still off.
+- [ ] Connected apps have been reviewed.
+- [ ] Old posts show no identifying detail.
+- [ ] Two-factor is on for every account.
+- [ ] Direct messages hold nothing that should not be there.
+- [ ] A search for your stage name shows what you expect.
+- [ ] A search for your real name does not show your work identity.
 
 ## The honest limit
 
-Social platforms change their defaults, their features and their privacy settings regularly. A
-setup that was private last year may not be now. That is why the audit is quarterly rather than
-annual — not because you forgot, but because they changed something.
+Social apps change their defaults, features and privacy settings all the time. A private setup last year may not be private now.
+
+That is why the audit runs every 3 months. You did not forget. The platform changed something.
 
 ## Checklist
 
 - [ ] Contact sync disabled.
-- [ ] Location disabled at the app level.
-- [ ] Separate email and phone.
+- [ ] Location disabled for the whole app.
+- [ ] Separate email address and phone number.
 - [ ] No linked accounts.
-- [ ] Two-factor everywhere.
-- [ ] DMs restricted.
+- [ ] Two-factor on every account.
+- [ ] Direct messages restricted.
 - [ ] No identifying posts.
-- [ ] Quarterly audit scheduled.
+- [ ] Audit booked every 3 months.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 3 December 2026).
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 17 December 2026).
+- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).

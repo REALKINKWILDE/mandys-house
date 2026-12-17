@@ -15,11 +15,11 @@ layout: default
 
         <p class="opener__kicker">
           {%- if paginator.total_posts > 0 -%}
-            Topic
+            Thread
             <span aria-hidden="true">·</span>
             {{ paginator.total_posts }} article{% if paginator.total_posts != 1 %}s{% endif %}
           {%- else -%}
-            Topic
+            Thread
             <span aria-hidden="true">·</span>
             Opens {{ page.starts | date: '%-d %B %Y' }}
           {%- endif -%}

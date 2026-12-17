@@ -5,122 +5,81 @@ updated: 2026-11-26
 category: "Monetisation"
 category_slug: monetisation
 day: 86
-description: "Seasons change demand, and demand changes what a price means. Use the calendar as a free test schedule instead of an excuse to discount."
+description: "Seasons change demand, and demand changes what a price means. Use the calendar as a free test schedule rather than an excuse to discount."
 reading_time: 4
 layout: post
 ---
-Seasons change demand, and demand changes what a price means. Used well, the calendar is a
-free experiment schedule. Used badly, it is a set of excuses for discounting in December.
+Seasons change demand, and demand changes what a price means. Used well, the calendar is a free test schedule. Used badly, it becomes a set of excuses for discounting in December.
 
-## What actually changes with the season
+## What changes with the season
 
-**New arrivals.** Holidays bring people who are not usually on the platform. They do not know
-your prices and they have no anchor for them.
+New arrivals matter, because holidays often bring viewers who are not usually on the platform. Those viewers do not know your prices and have no anchor for them.
 
-**Budget.** Late January is thin. December is not. This is not a moral judgement, it is a
-cash-flow fact.
+Budget matters too, because late January often brings fewer viewers with less money, while December often brings more. This is a cash-flow pattern rather than a judgement about anyone.
 
-**Time.** People have more of it in some weeks and much less in others.
+Time and attention change as well: viewers have more time in some weeks, and competition often peaks around holidays when everyone is promoting.
 
-**Attention.** Competition for attention peaks around holidays, because everyone is
-promoting.
+## The mistake of discounting at peak
 
-Each of these makes the same price behave differently — which is exactly why a seasonal test
-can be informative.
+When the platform is busy, the instinct is to run a promotion to capture the traffic. That instinct is usually backwards, because peak demand is when a price holds rather than when it falls.
 
-## The mistake: discounting at peak
+If your room is full in mid-December, a discount sells at a lower rate something that would have sold at the higher one. January is different, because quiet rooms and low traffic give a promotion something to capture.
 
-The instinct when the platform is busy is to run a promotion to "capture" the traffic. That is
-usually backwards. Peak demand is when a price holds, not when it is cut.
+## Three seasonal experiments to run
 
-If your room is full in mid-December, discounting sells at a lower rate something that would
-have sold at the higher one. The January version of that decision — quiet rooms, no traffic —
-is where a promotion actually has something to capture.
+The January restart tests a lower entry point rather than a discount. Add a cheap impulse item or a short Group show at a modest per-minute rate, and watch whether the January audience converts. You are testing a lower barrier, not deciding to lower your price permanently.
 
-## The three seasonal experiments worth running
+The December capacity test tries a higher price on one item during a busy month. If the higher price holds in December, you may have been underpricing all year.
 
-**1. The January restart.**
-Quiet, broke, and full of new-year resolution. Test a **lower entry point** rather than a
-discount: a cheap impulse item, or a short group show at a modest per-minute rate. You are
-testing whether a lower barrier converts the January audience, not whether you should lower
-your price permanently.
+The seasonal product test uses a themed album or show, priced as a separate product rather than as a discount on an existing one. It tests demand for the theme as well as the price.
 
-**2. The December capacity test.**
-Busy month, high traffic, high willingness to spend. Test a **higher** price on one item. If
-it holds in December, you may have been underpricing all year.
-
-**3. The seasonal product.**
-A themed album or show, priced as a distinct product rather than a discount on an existing
-one. This tests demand for the theme, not just the price.
-
-One experiment per season. More than that and you cannot tell which season did what.
+Run one experiment per season, because more than one makes it impossible to tell which season did what.
 
 ## Why cross-season comparison fails
 
-You cannot compare February income to December income and conclude anything about price. Too
-much changed:
+You cannot compare February income with December income and learn anything about price, because too much changes at once. Audience size, hours worked and competition for attention all move together, and a promotion or a platform contest changes the month as well.
 
-- Audience size
-- Hours worked
-- Competition for attention
-- Whether you ran a promotion
-- Whether the platform ran a contest or event
+For that reason, a seasonal test should compare within one season: two weeks at price A and two weeks at price B, both in January. The conditions stay similar, and only one thing changes.
 
-This is why the seasonal test should compare **within** a season: two weeks at price A, two
-weeks at price B, both in January. Same conditions, one variable.
+## Keeping a seasonal record
 
-## Keeping records
-
-A single table, four rows a year:
+Use one table with four rows a year:
 
 | Season | Test | Predicted | Actual | Kept? |
 |---|---|---|---|---|
-| Jan | Entry item 20→10 tk | +volume | +80% volume | Yes |
-| Apr | Private 12→14 tk | −5% sessions | −3% sessions | Yes |
-| Jul | Bundle added | 20% take | 6% take | No |
-| Dec | Premium 300→400 tk | same | −50% | Reverted |
+| January | Entry item 20 to 10 tokens | More volume | 80% more volume | Yes |
+| April | Private show 12 to 14 tokens | 5% fewer sessions | 3% fewer sessions | Yes |
+| July | Bundle added | 20% take-up | 6% take-up | No |
+| December | Premium 300 to 400 tokens | Same volume | 50% less volume | Reverted |
 
-After two years, this table is the most valuable document you own, because it is about your
-audience rather than someone else's.
+After two years, this table becomes the most useful record you own, because it describes your audience rather than someone else's.
 
-## The calendar traps
+## Calendar traps to avoid
 
-- **Comparing a holiday week to a normal week.** Two weeks either side of the same date.
-- **Running a promotion and a price test together.** Two variables.
-- **Forgetting your own hours.** A busy month you worked twice as hard in is not evidence
-  about pricing.
-- **Judging in the first 48 hours.** Seasonal traffic arrives in waves.
+- Comparing a holiday week with a normal week, rather than comparing two weeks either side of the same date.
+- Running a promotion and a price test together, which adds a second change.
+- Forgetting your own hours, because a busy month where you worked twice as long is not evidence about price.
+- Judging in the first 48 hours, because seasonal traffic arrives in waves.
 
-## What to do with a positive result
+## What to do with a result
 
-A test that works is a hypothesis, not a policy. Before making a seasonal result permanent:
+A positive result is one piece of evidence rather than a rule. Before you make it permanent, repeat the test once in a different month. Check whether it reduced sales of something else, and tell regulars before the price becomes permanent. Then hold it for a quarter before you call it settled.
 
-1. **Repeat it once**, ideally in a different month.
-2. **Check the second-order effects** — did it cannibalise something else?
-3. **Tell regulars** before the price becomes permanent.
-4. **Hold it for a quarter** before calling it settled.
-
-## What to do with a negative result
-
-Write it down and move on. A failed experiment that is recorded saves you from repeating it,
-which is worth more than most successes.
-
-The only real failure is changing four things in December, having a good month, and
-concluding that the new everything works.
+A negative result is worth recording, because a failed experiment that is written down saves you from repeating it. The only real failure is changing four things in December, having a good month and concluding that all four changes worked.
 
 ## Checklist
 
 - [ ] One experiment chosen for the coming season.
 - [ ] Comparison weeks chosen within the same season.
-- [ ] Prediction written down.
+- [ ] Prediction recorded before the test.
 - [ ] Hours held steady.
 - [ ] No promotion running alongside.
 - [ ] Result logged in the seasonal table.
-- [ ] Positive result repeated before being made permanent.
+- [ ] Positive result repeated before it becomes permanent.
 
 ## Sources
 
-- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
+- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

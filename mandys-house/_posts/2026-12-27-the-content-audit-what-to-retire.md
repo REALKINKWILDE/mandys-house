@@ -6,118 +6,100 @@ category: "Content"
 category_slug: content
 day: 117
 description: "Old content is not neutral. It teaches new visitors what to expect, and it often teaches the wrong thing: an old price, an old look, a schedule you dropped."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-Old content is not neutral. It sits on your profile teaching new visitors what you are like,
-and it often teaches them the wrong thing — an old price, an old look, a schedule you stopped
-keeping. The audit takes an afternoon and quietly fixes a dozen small problems.
+Old content is not neutral. It sits on your profile teaching new visitors what you are like, and it often teaches the wrong thing. An old price, an old look or a schedule you stopped keeping all send the wrong message. An audit takes an afternoon and fixes a dozen small problems.
 
 ## What to audit
 
-**Profile surfaces** (the ones people actually read):
+Start with the profile surfaces that people actually read:
 
-- Custom panels, including the oldest one.
-- Album descriptions.
-- Cover image and background.
-- The Topic template.
-- The Feed.
+- Custom panels, including the oldest one on the page.
+- Panel descriptions, album titles and album prices.
+- The cover image and the profile background.
+- The Topic text you last used.
+- The Feed, going back further than you expect.
 
-**Content library:**
+Then move on to the content library:
 
-- Public albums.
-- Paid albums.
-- Videos.
-- Anything published to social that is still reachable.
+- Public albums and paid albums.
+- Videos in the gallery.
+- Anything you published elsewhere that is still reachable.
 
 ## The four verdicts
 
-For every item, choose one:
+For every item, choose one verdict.
 
-| Verdict | When |
+| Verdict | When to use it |
 |---|---|
-| **Keep** | Accurate, on-brand, still earns attention |
-| **Update** | Right content, wrong information |
-| **Reprice** | Still good, no longer worth the price |
-| **Retire** | Outdated look, wrong claim, or dead |
+| **Keep** | The item is accurate, on brand and still earns attention |
+| **Update** | The content is right but the information is wrong |
+| **Reprice** | The item is still good but no longer worth its price |
+| **Retire** | The look is outdated, the claim is wrong or the item is dead |
 
-"Retire" does not always mean delete. Sometimes it means unpublish, or move to a friends-only
-tier, or bundle into an archive album.
+"Retire" does not always mean delete. Sometimes it means unpublish the item, move it to a friends-only audience, or bundle it into an archive album.
 
 ## What to look for
 
-**Stale information.** Prices, schedules, perks, promises. This is the highest-value part of
-the audit, because outdated promises are what make people distrust an account.
+**Stale information** includes prices, schedules, perks and promises, and this is the highest-value part of the audit. Outdated promises are what make people distrust an account.
 
-**Broken links.** Every link in every panel. A 404 on a profile is a small, loud failure.
+**Broken links** need checking in every panel, since a dead link on a profile is a small and loud failure.
 
-**Old looks.** A photo set from eighteen months ago may still be charming. A photo set from
-eighteen months ago that no longer resembles you is a mismatch.
+**Old looks** are worth a second thought. A photo set from eighteen months ago may still be charming. That same set becomes a mismatch if the person in it no longer resembles you.
 
-**Claims you cannot support.** "Best in category", "top 1%", anything you cannot verify.
-Remove them.
+**Claims you cannot support** invite doubt, so remove phrases such as "best in category" or "top 1%" when you cannot verify them.
 
-**Dead paid albums.** If nothing has sold in six months, repricing or retiring is better than
-leaving a shop window with a dust layer.
+**Dead paid albums** deserve action. If nothing has sold from an album in six months, repricing or retiring it works better than leaving a shop window with dust on it.
 
-**Anything you regret.** This is the most important category. If an image makes you
-uncomfortable now, that is sufficient reason to remove it. You do not owe anyone an
-explanation.
+**Anything you regret** matters most of all. If an image makes you uncomfortable now, that is reason enough to remove it, and you owe nobody an explanation.
 
 ## The mechanics of removing
 
-- **Unpublishing** hides content while keeping it. Good for seasonal material.
-- **Deleting** removes it. Check whether the platform asks you to confirm, and take a moment —
-  it is usually irreversible.
-- **Repricing** is a republish in practice: changing an album's price is a decision about
-  what the set is worth now.
-- **Reference checking.** If a panel links to an album you deleted, the link breaks. Audit
-  links after any deletion.
+- **Unpublishing hides content** while keeping the file, which suits seasonal material.
+- **Deleting removes the content,** and Stripchat's Help Centre notes that an album a user has already bought cannot be removed. You can hide that album with the Unpublished status instead.
+- **Repricing is a fresh decision** about what a set is worth now, so treat it as a republish.
+- **Check references afterwards.** If a panel links to an album you deleted, the link breaks, so audit links after any deletion.
 
 ## The pre-moderation detail
 
-Uploaded content is pre-moderated before it appears on Stripchat, and Feed content is
-prioritised. That matters in one direction: **replacing** an image can leave a gap while the
-new one is reviewed. If a panel image is important, upload the replacement before deleting
-the original.
+Stripchat pre-moderates uploaded content before it appears, and Feed content is reviewed first. That matters in one direction: **replacing** an image can leave a gap while moderation reviews the new file. If a panel image matters, upload the replacement before you delete the original.
 
 ## The audit in ninety minutes
 
-- **0–15 min:** open every profile surface on a phone and read it as a stranger.
-- **15–30 min:** mark every stale claim, price and schedule.
-- **30–50 min:** click every link; note the broken ones.
-- **50–70 min:** go through albums and decide keep/update/reprice/retire.
-- **70–90 min:** execute. Update links last, after deletions.
+- **First 15 minutes:** open every profile surface on a phone and read it as a stranger would.
+- **Next 15 minutes:** mark every stale claim, price and schedule.
+- **Minutes 30 to 50:** click every link and note the broken ones.
+- **Minutes 50 to 70:** go through albums and give each one a verdict.
+- **Last 20 minutes:** make the changes, and update links last, after deletions.
 
 ## What to write down
 
-A single line per retired item, so you do not re-add it by accident:
+Keep one line per retired item, so you do not add it back by accident later.
 
 | Item | Verdict | Why | Date |
 |---|---|---|---|
-| Album "winter 1" | Retire | Old look | 30 Mar |
-| Panel "prices" | Update | Old menu | 30 Mar |
+| Album "winter 1" | Retire | Old look | 30 March |
+| Panel "prices" | Update | Old menu | 30 March |
 
 ## The quarterly rhythm
 
-Do this every three months, ideally in a quiet week. It pairs naturally with the profile
-refresh and the menu audit, and together they take one afternoon per quarter — which is far
-less than the steady drip of small embarrassments that accumulates without them.
+Do an audit every three months, ideally in a quiet week. It pairs well with a profile refresh and a Tip Menu review, and together they take one afternoon per quarter. That is far less work than the steady drip of small embarrassments that builds up without them.
 
 ## Checklist
 
-- [ ] Every profile surface read on a phone.
-- [ ] Stale prices, schedules and claims listed.
-- [ ] Every link clicked.
-- [ ] Albums given keep/update/reprice/retire verdicts.
-- [ ] Replacements uploaded before deletions.
-- [ ] Anything you regret removed, without hesitation.
-- [ ] Retirement log written.
-- [ ] Next audit date set.
+- [ ] Every profile surface has been read on a phone.
+- [ ] Stale prices, schedules and claims are listed.
+- [ ] Every link has been clicked and checked.
+- [ ] Each album has a keep, update, reprice or retire verdict.
+- [ ] Replacements are uploaded before anything is deleted.
+- [ ] Anything you regret has been removed without hesitation.
+- [ ] The retirement log is written.
+- [ ] The next audit date is set.
 
 ## Sources
 
-- Stripchat Help Centre — [How can I delete an album/photo/video from my Gallery](https://support.stripchat.com/hc/en-us/articles/4410734453649-How-can-I-delete-an-album-photo-video-from-my-Gallery) (checked 3 December 2026).
-- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 3 December 2026).
-- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 3 December 2026).
-- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 3 December 2026).
+- Stripchat Help Centre — [How can I delete an album/photo/video from my Gallery](https://support.stripchat.com/hc/en-us/articles/4410734453649-How-can-I-delete-an-album-photo-video-from-my-Gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
+- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 17 December 2026).
+- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).

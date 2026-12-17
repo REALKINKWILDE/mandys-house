@@ -5,132 +5,120 @@ updated: 2027-01-12
 category: "Retention"
 category_slug: retention
 day: 133
-description: "VIP usually means a discount for people who spend more. That is not an experience; it is a price list. Here is how to design a VIP tier that feels real."
+description: "A VIP tier should feel like care, not a discount list. Here are four levels you can build with tools that already exist on Stripchat."
 reading_time: 4
 layout: post
 ---
-"VIP" usually means "discount for people who spend more". That is not an experience; it is a
-price list. A real VIP layer is a set of predictable courtesies that make your best viewers
-feel recognised — and it can be built entirely from tools that already exist.
+"VIP" often means a discount for people who spend more. That is a price list, not an experience. A useful VIP level is a set of predictable courtesies. You can build it with tools you already have.
 
-## The four layers
+## Four levels
 
-Think of it as a ladder, each rung cheap to add:
+Start at level 1. Each level adds one thing:
 
-**Layer 1 — Everyone.** Greeted by name, answered in order, thanked specifically.
-**Layer 2 — Regulars.** Remembered, noticed, sometimes given the small gift of a priority.
-**Layer 3 — Fan Club.** Structured access: perks, albums, messaging within bounds.
-**Layer 4 — Room leaders.** The people who keep the room good: recognition, a role, a thanks.
+- Level 1 is for everyone. You greet people by name, answer requests in order, and thank people clearly.
+- Level 2 is for regulars. You remember them, notice their return, and sometimes give a small gift.
+- Level 3 is your Fan Club. Members get structure: perks, albums and messages with limits.
+- Level 4 is for room leaders. These are the people who help the room feel good. You recognise them and may offer a Knight role.
 
-Most accounts jump straight to layer 3 and wonder why it feels transactional. Layers 1 and 2
-are what make layer 3 mean anything.
+Many accounts start at level 3 and wonder why it feels like a shop. Level 1 and level 2 are what make level 3 mean something.
 
-## Layer 1: the free layer
+## Level 1: everyone
 
-- **Names**, consistently.
-- **Fair queueing** for requests.
-- **Specific thanks** — "thanks for the song request" beats "thanks for the tips".
-- **A predictable schedule**, published in a profile panel.
+- Use names.
+- Answer requests in order.
+- Thank people for the specific thing. "Thanks for the song request" is better than "thanks for the tips".
+- Publish a schedule in a profile panel.
 
-None of this costs anything. All of it is what most "VIP programmes" are trying to buy back.
+This level costs nothing. It also does the work that many paid programmes try to buy.
 
-## Layer 2: regulars
+## Level 2: regulars
 
-Stripchat gives you two visible signals to work with:
+Stripchat gives you 2 public ranking features:
 
-**Top Tippers.** You can make your daily and monthly top-tipper list visible to all users from
-the user list in your room. It is a public leaderboard, and it motivates.
+- Top Tippers. You can make your daily and monthly list visible to all users. Open the user list in your room, select Top Tippers, and enable "Make Visible for All Users".
+- The King. The King is the highest tipper in the last 12 hours of streaming. Stripchat calculates it automatically. You can set a minimum token amount: 0, 10, 50, 100, 500, or a custom amount. You can change the setting only while you are offline.
 
-**The King.** The highest tipper in the last 12 hours of streaming, calculated automatically
-and shown in chat. You set the minimum token threshold — options include 0, 10, 50, 100, 500,
-or a custom amount — and you can only change it while offline.
+Use them with care:
 
-Used well:
+- Set the King threshold so the crown moves sometimes, not every night.
+- Make Top Tippers visible when the room is busy. A longer list reads better.
+- Congratulate the King once. You do not need to do it every 12 hours.
 
-- **Set the King threshold so the crown moves occasionally**, not nightly. Then it means
-  something.
-- **Make Top Tippers visible when the room is busy**, so the list has depth.
-- **Congratulate the King out loud once.** Not every twelve hours.
+## Level 3: Fan Club
 
-## Layer 3: Fan Club
+The Fan Club has 3 tiers: Soldier, Lord and Prince. You set the price for each tier. Members can pay monthly or upfront for 3, 6 or 12 months. Each tier gives a badge in your room.
 
-This is where structure lives. Three tiers, monthly or 3/6/12-month upfront payment, a badge
-in your room, and perks you define.
+You decide the perks. Options include discounts on your Tip Menu and Private shows, exclusive photos and videos, and private messaging. You can also create Fan Club albums that only subscribers can see.
 
-A blueprint that does not create an unpaid job:
+A simple plan that does not create unpaid work. Example:
 
 | Tier | The promise | What it costs you |
 |---|---|---|
-| Entry | Badge + monthly album | One album a month |
-| Middle | Early access to sets | Publishing a day early |
-| Top | One priority reply a week | One reply a week |
+| Entry | Badge and monthly album | One album a month |
+| Middle | Early access to new sets | Publishing 1 day early |
+| Top | One priority reply each week | One reply each week |
 
-Note what is absent: unlimited messaging, daily attention, custom content on demand. Those are
-not perks, they are responsibilities.
+Notice what is missing: unlimited messages, daily attention, and custom content on demand. Those are duties, not perks.
 
-## Layer 4: room leaders
+## Level 4: room leaders
 
-The people who make your room good — the ones who welcome newcomers, keep the tone, and never
-ask for anything — are the most under-recognised group on the platform.
+Some people welcome newcomers, keep the tone calm, and ask for nothing. They are easy to overlook.
 
-For them:
+For them you can:
 
-- **Name them in a milestone post.**
-- **Ask their opinion** on a format change.
-- **Offer a Knight role if they want it** — remembering that only Ultimate members can be
-  Knights, the maximum is 25, and you must ask consent first.
-- **Thank them publicly, once.** Not every stream.
+- Mention them in a milestone post.
+- Ask their opinion before a format change.
+- Offer a Knight role if they want it. Only Ultimate members can be Knights. You can have up to 25. Ask for consent first.
+- Thank them in public once, not every stream.
 
 ## What VIP does not mean
 
-- **It does not mean off-platform contact.** No phone numbers, no private chat elsewhere, no
-  meetings. Stripchat's guidelines prohibit arranging in-person meetings through the platform.
-- **It does not mean off-platform payment.** Accepting payment other than tokens for platform
-  activity is listed as dishonest behaviour, and the violation is complete the moment details
-  are shared.
-- **It does not mean unlimited access to you.**
-- **It does not mean they set the schedule.**
+- It does not mean a private meeting. You must not arrange in-person meetings through Stripchat.
+- It does not mean payment outside tokens. Stripchat's guidelines list other payment methods as dishonest behaviour. Stripchat treats the violation as complete when you share the details.
+- It does not mean unlimited access to you.
+- It does not mean the viewer sets your schedule.
 
-Every one of those is a boundary that does not have a price.
+These boundaries do not have a price.
 
-## The written blueprint
+## The one-page plan
 
-One page, four lines:
+Write your plan on one page:
 
 ```text
-Layer 1: Greet by name; fair queue; specific thanks; published schedule.
-Layer 2: Top Tippers visible on busy nights; King threshold set so it moves.
-Layer 3: Three tiers — album / early access / one reply a week.
-Layer 4: Room leaders thanked once a month; Knight offers by consent.
+Level 1: Greet by name; fair queue; specific thanks; published schedule.
+Level 2: Top Tippers visible on busy nights; King threshold set so it moves.
+Level 3: Three tiers: album, early access, one reply a week.
+Level 4: Room leaders thanked once a month; Knight offers by consent.
 ```
 
-If it does not fit on one page, it will not be delivered.
+If the plan does not fit on one page, you will not deliver it.
 
-## Measuring it
+## Check the result
 
-Not "do they feel special". Three concrete things:
+Ask 3 questions:
 
-- **Do regulars return monthly?**
-- **Do Fan Club members renew?**
-- **Do the room leaders still show up?**
+- Do regulars return each month?
+- Do Fan Club members renew?
+- Do the room leaders still appear?
 
-If all three are yes, the blueprint is working. If only the first, your structured layer is
-too thin. If none, the free layer is missing and no amount of tiers will fix it.
+If all 3 answers are yes, the plan is working. If only the first is yes, level 3 is too thin. If none is yes, level 1 is missing, and no tier structure will fix that.
 
 ## Checklist
 
-- [ ] Layer 1 behaviours in place before anything else.
-- [ ] Leaderboard visibility chosen deliberately.
+- [ ] Level 1 habits in place first.
+- [ ] Top Tippers visibility chosen on purpose.
 - [ ] King threshold set and left alone.
-- [ ] Three tiers defined with costed perks.
-- [ ] No unlimited messaging promised.
+- [ ] Three Fan Club tiers defined.
+- [ ] Each perk has a cost in your time.
+- [ ] No unlimited messages promised.
 - [ ] Room leaders thanked.
 - [ ] Knight offers made only with consent.
-- [ ] Blueprint fits on one page.
+- [ ] Plan fits on one page.
 
 ## Sources
 
-- Stripchat Help Centre — [Kings and top tippers in your room](https://support.stripchat.com/hc/en-us/articles/4410734421393-Kings-and-top-tippers-in-your-room) (checked 3 December 2026).
-- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 3 December 2026).
-- Stripchat Help Centre — [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Kings and top tippers in your room](https://support.stripchat.com/hc/en-us/articles/4410734421393-Kings-and-top-tippers-in-your-room) (checked 17 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Stripchat Fan Club and how does it work?](https://support.stripchat.com/hc/en-us/articles/4410734539665-What-is-Stripchat-Fan-Club-and-how-does-it-work) (checked 17 December 2026).
+- Stripchat Help Centre — [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

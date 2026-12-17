@@ -85,7 +85,7 @@ Our recommendations for a man building a position:
 - **Treat Guys as a category, not a position.** The category says where you sit. Your one-line test still has to say what the show is.
 - **Read the Guys section and its contest list as a viewer.** Note what the rooms there promise. Then own one detail: a format, a mood or an interest.
 - **Set your own rate.** The Pricing panel on the broadcasting page holds your rates for Private, Exclusive Private, Group, Ticket, Spy and VR shows. A rate copied from another section is a guess, not a benchmark.
-- **List only what you will do.** Stripchat says a paid Tip Menu activity must be performed, and not performing it is a violation. A listed item is a promise you make in advance. Keep only activities you are happy to do and could deliver on a bad day. The [offer ladder guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) explains the rule and the refund route. The Tip Menu holds up to 50 activities.
+- **List only what you will do.** Stripchat says a paid Tip Menu activity must be performed, and not performing it is a violation. A listed item is a promise you make in advance. Keep only activities you are happy to do and could deliver on a bad day. The [offer ladder guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) explains the rule and the refund route. The Tip Menu article says up to 50 activities, while the Broadcasting overview says up to 30. Check the counter in My Show Controls before you build a longer list.
 
 Income varies by hours, niche and audience, so treat any earnings figure as an example or range, not a promise.
 
@@ -143,7 +143,7 @@ Our recommendations:
 - **Recording.** You can record your public, Group, Ticket and Spy shows, up to 40 minutes per day. The clips give you content for days you do not stream.
 - **Avatar option.** The VTubers category accepts an animated 2D or 3D avatar with facial and motion tracking. The application needs a short video that shows you before you turn the character on.
 
-Disclosure is your choice. Check the current Community Guidelines and Rules & Penalties before you rely on that, because rules change.
+Whether you tell viewers about a health condition or an access need is your choice. Check the current Community Guidelines and Rules & Penalties before you rely on that, because rules change.
 
 The [disabled and chronically ill models guide]({{ '/guides/intermediate/disabled-and-chronically-ill-models/' | relative_url }}) covers the setup, the pace and the boundary scripts in more depth.
 
@@ -282,7 +282,8 @@ Some models get lucky early. A clip travels, a regular arrives with tokens, or a
 - Stripchat Help Centre — [Categories and how to appear in them](https://support.stripchat.com/hc/en-us/articles/5757641018513-Categories-and-how-to-appear-in-them) and [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (fixed and custom categories, language, age, body type, hair, interests; checked 17 December 2026).
 - Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
 - Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (limits, any language, no category names; checked 17 December 2026).
-- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) and [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (rates by show type, 50 activities, paid requests performed; checked 17 December 2026).
+- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) and [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (rates by show type, paid requests performed, 50 activities; the Broadcasting overview gives 30; checked 17 December 2026).
+- Stripchat Help Centre — [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (the Tip Menu counter shows up to 30 custom options; checked 17 December 2026).
 - Stripchat Help Centre — [Flirting Mode Rules](https://support.stripchat.com/hc/en-us/articles/8290754598673-Flirting-Mode-Rules) (checked 17 December 2026).
 - Stripchat Help Centre — [VTubers Category Streaming Rules](https://support.stripchat.com/hc/en-us/articles/40462076360081-VTubers-Category-Streaming-Rules) (checked 17 December 2026).
 - Stripchat Help Centre — [Restricting the chat to specific users](https://support.stripchat.com/hc/en-us/articles/4410727792657-Restricting-the-chat-to-specific-users), [Hiding Grey users' messages](https://support.stripchat.com/hc/en-us/articles/4410727797777-Hiding-Grey-users-messages) and [Silencing Guests](https://support.stripchat.com/hc/en-us/articles/4410727816209-Silencing-Guests) (checked 17 December 2026).

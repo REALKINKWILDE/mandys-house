@@ -4,114 +4,99 @@ date: "2027-04-20"
 updated: "2027-04-20"
 category: "Retention"
 title: "Celebrating milestones without spam"
-description: "A milestone is worth marking. It is also the moment an account usually turns into a campaign, and an audience can tell the difference."
+description: "A milestone is worth marking. It is also when an account can start to feel like an advert. Here is how to celebrate and then return to normal."
 status: "published"
 ---
 
 # Celebrating milestones without spam
 
-A milestone is worth marking. It is also the moment accounts most often turn into a campaign,
-and the audience can tell the difference between a celebration and a push.
+A milestone is worth marking. It is also the point where an account can start to feel like an advert. Your audience can tell the difference between a celebration and a sales push.
 
-## What counts as a milestone
+## Three kinds of milestone
 
-Three different kinds, and they behave differently:
+- Platform milestones. Stripchat runs a Milestone Awards programme for follower counts. Girls, Couples and Groups have 6 tiers: 100K, 250K, 500K, 1M, 1.5M and 2M followers. Solo Male and Trans have 6 tiers: 50K, 100K, 250K, 500K, 1M and 1.5M. There is no application. Stripchat contacts qualifying models directly, and the emails go out in batches.
+- Contest results. Stripchat runs a 3-Hour Contest and a Monthly Contest. Stripchat posts contest wins to your Feed automatically.
+- Personal milestones. A year since your first stream, 100 streams, a new camera, or a number only you care about.
 
-**Platform milestones.** Stripchat runs a **Milestone Awards** programme for follower counts.
-There are six tiers per category: **100K, 250K, 500K, 1M, 1.5M and 2M followers** for Girls,
-Couples and Groups, and **50K, 100K, 250K, 500K, 1M and 1.5M** for Solo Male and Trans. There
-is no sign-up — Stripchat contacts qualifying models directly, and emails go out in batches.
+The first kind belongs to the platform. The second is automatic. The third is yours to control.
 
-**Contest results.** Stripchat runs 3-hour and monthly contests. Contest wins are posted to your
-**Feed** automatically.
+## One post, one thank you, one gift
 
-**Personal milestones.** A year since your first stream, a hundred streams, a new camera, a
-subscriber count only you care about.
+A good milestone post has 3 parts:
 
-The first kind is the platform's. The second kind is automatic. The third kind is the one you
-control.
-
-## The rule: one post, one thanks, one thing for them
-
-A good milestone has three parts:
-
-1. **Say what happened**, plainly. "1,000 followers" not "a huge milestone".
-2. **Credit the people.** They made it happen; say so.
-3. **Do one small thing for them.** A longer stream, a free album, a Q&A. Not a discount on
-   something they already bought.
+1. Say what happened, plainly. "1,000 followers" is better than "a huge milestone".
+2. Thank the people. They made it happen.
+3. Do one small thing for them. A longer stream, a free album or a question session. Do not use a discount on something they already bought.
 
 Then stop. One post, then normal service.
 
-## Why the platform milestones are different
+## Platform milestones work differently
 
-You cannot campaign your way to 100K followers in a week, and trying to is how accounts become
-unpleasant. If you ever reach one:
+You cannot create a 100K follower month by posting harder. If you ever reach one of these tiers:
 
-- **The award arrives by email**, in a batch, after review. There is nothing to chase.
-- **You will be asked for a name and shipping details** when you qualify.
-- **Do not announce an award you have not been contacted about.** "Qualifying" and "awarded"
-  are not the same thing.
+- Stripchat contacts you by email after review. The emails are sent in batches.
+- Stripchat asks for the name you want printed on the award and your shipping details. Stripchat reviews the name before printing.
+- You receive a shipping confirmation with tracking information after Stripchat sends the award.
+- Do not announce an award before Stripchat contacts you. Reaching a number and receiving an award are not the same event.
 
-If you are not near a tier, the tier is not a plan. It is a fact about accounts much larger than
-yours.
+If you are far from a tier, that tier is not a plan. It describes accounts much larger than yours.
 
 ## What makes a milestone post feel like spam
 
-- **A countdown to it.** "Only 12 followers until…" is a campaign.
-- **A reward gated behind the number.** "At 5,000 I'll do X" creates an obligation and a
-  pressure campaign at once.
-- **Repeated reminders.** One post is a celebration; three is a telethon.
-- **A milestone that resets.** If the same number gets celebrated monthly, it is not a
-  milestone.
-- **Manufactured urgency.** "Last chance to help me hit this" is not a thing.
+- A countdown. "Only 12 followers until..." is a campaign.
+- A reward tied to a number. "At 5,000 I will do X" creates a duty and pressure at the same time.
+- Repeated reminders. One post is a celebration. Three posts is a fundraising drive.
+- A milestone that resets. If you celebrate the same number each month, it is not a milestone.
+- Invented urgency. "Last chance to help me reach this" is not a real deadline.
 
-## The personal milestone done well
+## A personal milestone
 
-The milestones that land are specific and small:
+Small, specific milestones work best. Example:
 
-> "One year since my first stream today. That first night had three viewers, one of whom was
-> me on my phone. Thanks for making it a room."
+> "One year since my first stream today. That first night had 3 viewers. One of them was me on my phone. Thank you for making it a room."
 
-That is a story, not an ask. It gives people something to respond to, and it makes them part of
-the history rather than the audience for it.
+That is a story, not a request. It gives people something to reply to. It also makes them part of the history.
 
-## Thanking the right people
+## Thank the right people
 
-- **Name the regulars** who were there at the start.
-- **Thank the quiet ones**, not just the top of the leaderboard.
-- **Do not rank people.** "Thanks to my top ten" turns a celebration into a hierarchy.
-- **Do not reveal amounts.** Nobody needs their spending read aloud.
+- Name the regulars who were there at the start.
+- Thank quiet viewers, not only the top of the list.
+- Do not rank people. "Thanks to my top 10" turns a celebration into a hierarchy.
+- Do not read amounts aloud. Nobody needs their spending announced.
 
-## The one thing you give them
+## One thing to give them
 
-Options that cost you nothing and feel generous:
+Options that cost little and feel generous:
 
-- **A longer ritual** that week.
-- **A free album** from the archive.
-- **A Q&A** where they set the questions.
-- **A behind-the-scenes post** you would not normally share.
+- A longer ritual that week.
+- A free album from your archive.
+- A question session where viewers set the questions.
+- A behind-the-scenes post you would not normally share.
 
-What does not work: a discount, a "sale", or anything that requires them to spend to participate
-in your celebration.
+What does not work: a discount, a sale, or anything that asks people to spend to join your celebration.
 
-## The automatic ones
+## Automatic posts
 
-Stripchat posts new content and contest wins to your Feed. That is free social proof, and it
-means some celebrations happen without you writing anything. The correct response is usually a
-single line of thanks, not a second post.
+Stripchat posts new content and contest wins to your Feed. Some celebrations happen without you writing anything. A single line of thanks is usually enough. You do not need a second post.
+
+## The next day
+
+The day after a milestone post, return to your normal stream. Do not mention the number again. People remember how the room felt, more than they remember the count.
+
+A small milestone needs a small post. The size of the celebration should match the size of the event.
 
 ## Checklist
 
-- [ ] Milestone type identified (platform, contest, personal).
+- [ ] Milestone type identified: platform, contest or personal.
 - [ ] No campaign to reach a number.
 - [ ] One post, with the number stated plainly.
-- [ ] People credited, without ranking.
-- [ ] One small thing given, not sold.
-- [ ] No award announced before it is confirmed.
+- [ ] People thanked, without ranking.
+- [ ] One small gift given, not sold.
+- [ ] No award announced before Stripchat confirms it.
 - [ ] Return to normal service afterwards.
 
 ## Sources
 
-- Stripchat Help Centre — [What are Milestone Awards?](https://support.stripchat.com/hc/en-us/articles/51131799792273-What-are-Milestone-Awards) (checked 3 December 2026).
-- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 3 December 2026).
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
+- Stripchat Help Centre — [What are Milestone Awards?](https://support.stripchat.com/hc/en-us/articles/51131799792273-What-are-Milestone-Awards) (checked 17 December 2026).
+- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 17 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).

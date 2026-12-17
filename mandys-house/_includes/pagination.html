@@ -24,7 +24,7 @@
                 ><span class="sr-only">Page </span>{{ trail.num -}}
               </span>
             {%- else %}
-              <a href="{{ trail.path | relative_url }}"
+              <a href="{{ trail.path | replace: 'index.html', '' | relative_url }}"
                 ><span class="sr-only">Page </span>{{ trail.num -}}
               </a>
             {%- endif %}

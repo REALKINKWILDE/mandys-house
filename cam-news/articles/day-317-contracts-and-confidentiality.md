@@ -4,116 +4,131 @@ date: "2027-10-16"
 updated: "2027-10-16"
 category: "Business & Scaling"
 title: "Contracts and confidentiality"
-description: "The moment money, content, or personal information moves between you and another person, a contract is doing work whether or not one exists on paper."
+description: "Money, content and private details move between people every week. A written agreement decides what happens when something goes wrong."
 status: "published"
 ---
 
 # Contracts and confidentiality
 
-The moment money, content, or personal information moves between you and another person, a contract is
-doing work whether or not one exists on paper. A written one simply decides in advance what happens when
-things go wrong. This article is general information, not legal advice; contract law is local and the
+Money, content and personal information move between people in this work every week. An agreement
+exists whether you write it down or not. A written agreement simply decides in advance what happens when
+something goes wrong.
+
+This article gives general information only. It is not legal advice. Contract law is local, and the
 details matter.
 
 ## When you need one
 
-- Hiring an editor, designer, assistant, or moderator.
-- Collaborating with another performer.
-- Working with a studio or agency.
-- Licensing content to a third party.
-- Taking on a sponsor or affiliate arrangement.
-- Any arrangement where someone else handles your accounts or data.
+- You hire an editor, designer, assistant or moderator.
+- You work with another performer.
+- You work with a studio or an agency.
+- You license content to someone else.
+- You take a sponsor or affiliate arrangement.
+- Someone else handles your accounts or your data.
 
-If the answer to "what happens if this goes wrong?" is a shrug, you need a document.
+If the answer to "what happens if this goes wrong?" is a shrug, write something down.
 
 ## What a basic agreement covers
 
-### Parties and scope
+A short agreement can still cover the important parts. Check that yours answers each question below.
 
-Who is involved, and exactly what work is included. Vague scope is the most common source of disputes.
+### Who is involved and what work
+
+Name the people and the exact work. A vague scope causes most disputes.
 
 ### Payment
 
-Amount, currency, schedule, method, and what happens if work is late or rejected. Tie payment to
+Write the amount, the currency, the date, the method and the late payment rule. Tie payment to
 deliverables, not to goodwill.
 
-### Ownership and licensing
+Example: 50% on delivery and 50% after approval, in GBP, by bank transfer, within 7 days.
 
-Who owns the raw material, the finished asset, and the right to reuse it. "Work for hire" means different
-things in different jurisdictions, so state it explicitly.
+### Ownership and licences
+
+Say who owns the raw files, the finished asset and the right to reuse it. "Work made for hire" means
+different things in different countries, so name the owner in plain words.
 
 ### Confidentiality
 
-What may not be shared, with whom, and for how long. This is essential in this industry, where the
-material and the identity are sensitive.
+Say what may not be shared, with whom and for how long. Confidentiality matters in this industry, where
+the material and the identity are both sensitive.
 
-### Term and termination
+### When it ends
 
-When it starts, when it ends, and how either party exits. Include notice periods and what happens to
-access and files on exit.
+Write the start date, the end date and how either side leaves. Add a notice period, and say what happens
+to access and files on exit.
 
-### Dispute resolution
+### Disagreements
 
-Which jurisdiction's law applies, and how disagreements are handled. This is where local advice matters
-most.
+Name the law that applies and how a disagreement is handled. This is where local advice matters most.
 
-## Confidentiality, specifically
+## Confidentiality in detail
 
-A confidentiality clause is not a magic shield. It is a promise with consequences. Make it useful:
+A confidentiality clause is a promise with consequences. It is not a magic shield. Make it useful:
 
-- **Define what is confidential** — footage, identities, addresses, account details, viewer data.
-- **Define the exceptions** — where disclosure is legally required, for example.
-- **Set a duration** that is realistic and enforceable where you live.
-- **Require return or deletion of material** at the end.
-- **Name the consequence** of a breach, where local law allows.
+- Define what is confidential: footage, names, addresses, account details, viewer data.
+- Define the exceptions, such as a legal duty to disclose.
+- Set a duration that is realistic and can be enforced where you live.
+- Require the return or deletion of material at the end.
+- Name the consequence of a breach, where local law allows.
 
-Do not rely on a template pulled from the internet for something this sensitive. Have it reviewed.
+Do not use a free template for something this sensitive. Ask a local professional to read it first, and
+pay for an hour of their time if that is all you need.
 
 ## Keep control of access
 
-Contracts govern behaviour; access controls govern reality.
+Contracts govern behaviour. Access controls govern reality.
 
-- Do not share passwords. Use scoped access where the tools support it.
-- Keep two-factor authentication on your own accounts.
-- Separate the account holder role from contractor roles.
-- Revoke access the day an engagement ends.
+- Do not share passwords. Use limited access where the tools allow it.
+- Keep two-factor authentication on for your own accounts.
+- Keep the Account Holder role separate from contractor roles.
+- Remove access on the day an engagement ends.
 
 ## Read before you sign
 
-- **Understand every clause**, or ask someone who does.
-- **Watch for broad assignment of rights** — you may be giving away more than you intend.
-- **Watch for exclusivity** that limits your other work.
-- **Watch for auto-renewal** and notice periods.
-- **Keep a signed copy** somewhere you control.
+- Understand every clause, or ask someone who does.
+- Watch for a broad transfer of rights, because you may give away more than you intend.
+- Watch for exclusivity that limits your other work.
+- Watch for automatic renewal and long notice periods.
+- Keep a signed copy somewhere you control.
 
-## The platform's own terms are separate
+If a clause is still unclear after 2 readings, ask about it in writing before you sign.
 
-Your agreement with Stripchat is governed by the platform's Model Agreement and Community Guidelines.
-Those are not replaced by a contract with a collaborator, and a collaborator cannot authorise something
-the platform prohibits. Read the current Model Agreement information before relying on any arrangement.
+## Stripchat's own terms are separate
+
+Stripchat's Model Agreement and Community Guidelines govern your account. An agreement with someone
+else does not replace them. That person also cannot allow something the platform forbids.
+
+Read the current Model Agreement information before you rely on any arrangement. Stripchat says every
+model must sign the Model Agreement before broadcasting.
+
+## A simple example
+
+Example: you pay an editor GBP 60 for 4 clips a week. The agreement says who owns the clips and who may
+post them. It also sets the notice period and the file handling if the work stops.
 
 ## Common mistakes
 
-- **No written agreement.** Memory is not a contract.
-- **Scope described in one word.** "Content" is not a scope.
-- **No ownership clause.** Both sides assume they own the files.
-- **Confidentiality with no definition.** It cannot be enforced.
-- **Signing without reading.** Especially auto-renewal and exclusivity.
+- No written agreement. Memory is not a contract.
+- A scope of one word. "Content" is not a scope.
+- No ownership clause, so both sides think they own the files.
+- Confidentiality with no definition, which is hard to enforce.
+- Signing without reading, especially the renewal and exclusivity terms.
 
 ## Checklist
 
 - [ ] Every paid or collaborative relationship has a written agreement.
 - [ ] Scope defined by deliverables.
-- [ ] Payment terms explicit.
+- [ ] Payment terms written in full.
 - [ ] Ownership and licensing stated.
 - [ ] Confidentiality defined, with exceptions and duration.
-- [ ] Termination and file handling covered.
+- [ ] Ending the agreement and handling files covered.
 - [ ] Local review obtained for high-stakes contracts.
-- [ ] Access limited and revoked on exit.
+- [ ] Access limited and removed on exit.
 
 ## Sources
 
-- Stripchat Help Centre — [Model Agreement information](https://support.stripchat.com/hc/en-us/articles/4410727759761-Model-Agreement-information) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [What is Account Holder](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 3 December 2026).
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 3 December 2026).
+- Stripchat Help Centre — [Model Agreement information](https://support.stripchat.com/hc/en-us/articles/4410727759761-Model-Agreement-information) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Account Holder](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
+- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).

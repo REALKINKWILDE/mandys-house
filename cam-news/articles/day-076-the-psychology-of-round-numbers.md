@@ -4,131 +4,101 @@ date: "2027-02-17"
 updated: "2027-02-17"
 category: "Monetisation"
 title: "The psychology of round numbers"
-description: "Round numbers are easy to read, easy to remember, and easy to say out loud. They are also, sometimes, the reason a price feels arbitrary."
+description: "Round numbers are easy to read, remember and say aloud. They can also make a price feel arbitrary, so decide which effect you want before you choose."
 status: "published"
 ---
 
 # The psychology of round numbers
 
-Round numbers are easy to read, easy to remember, and easy to say out loud. They are also,
-sometimes, the reason a price feels arbitrary. Knowing which effect is in play helps you
-choose deliberately instead of by habit.
+Round numbers are easy to read, easy to remember and easy to say aloud. They can also make a price feel arbitrary, so it helps to know which effect you want before you choose a number.
 
 ## Why round numbers feel different
 
-Three well-documented effects, none of them mysterious:
+- Fluency: a viewer reads 500 faster than 487, and less effort makes a decision easier.
+- Value bands: round numbers sit in bands such as 100, 500 and 1,000, so viewers read them as tiers rather than precise prices.
+- A clear decision: a precise number suggests that you calculated something, while a round number suggests that you chose it. On a fixed-price menu, a clear choice is usually the better signal.
 
-**Fluency.** 500 is processed faster than 487. Anything that reduces effort increases the
-chance of a decision being made.
+## Tokens and money
 
-**Anchoring to value bands.** Round numbers sit in bands — 100, 500, 1,000. A viewer reads
-them as tiers rather than as precise prices, which is often exactly what you want on a menu.
-
-**Expectation of negotiation.** A precise number suggests calculation; a round number
-suggests a decision you made. On a fixed-price menu, "decision" is the right signal.
-
-## Tokens versus money
-
-This is where most advice goes wrong. Stripchat's menu is in tokens, but the viewer's wallet
-is in money, and the model's income is at **$0.05 per token**.
-
-That means roundness lands differently at each step:
+Stripchat's menu is in tokens, but the viewer's wallet is in money, and your income is USD 0.05 per token. That means roundness lands differently at each step.
 
 | Tokens | Dollars to you | Reads as |
 |---|---|---|
-| 10 | $0.50 | Trivial |
-| 50 | $2.50 | Small |
-| 100 | $5 | A clear unit |
-| 500 | $25 | A considered purchase |
-| 1,000 | $50 | An event |
+| 10 | USD 0.50 | Trivial |
+| 50 | USD 2.50 | Small |
+| 100 | USD 5 | A clear unit |
+| 500 | USD 25 | A considered purchase |
+| 1,000 | USD 50 | An event |
 
-Notice that the "round" numbers in tokens (100, 500, 1,000) are also round in dollars at
-$0.05 — which is a happy accident of the exchange rate and one reason token prices cluster
-where they do.
+Because USD 0.05 divides evenly into many round token amounts, the same numbers are also round in dollars. That is one reason token prices cluster around 100, 500 and 1,000.
 
 ## Where round numbers help
 
-- **Menu structure.** 50 / 100 / 250 / 500 makes the ladder legible at a glance.
-- **Goals.** A 1,000-token goal is instantly understood as a unit.
-- **Fan Club tiers.** Round monthly prices are easier to compare and to justify.
-- **Tips requested for a specific thing.** "500 for the full song set" is a sentence.
+- Menu structure: 50, 100, 250 and 500 make the ladder easy to read at a glance.
+- Goals: a 1,000-token goal is understood at once as one unit.
+- Fan Club tiers: round monthly prices are easier to compare and to justify.
+- A tip for one thing: "500 tokens for the full song set" is a clear request.
 
-## Where they hurt
+## Where they cause problems
 
-- **Adjacent items with the same roundness.** Three items at 100 tokens look like one item
-  priced three times. Vary them.
-- **Very small round numbers.** "10 tokens" can read as "not worth doing" — which may be
-  exactly what you want for an impulse item, and exactly wrong for anything that takes
-  effort.
-- **Round numbers everywhere.** A menu of 50/100/150/200/250 reads as guesswork. One or two
-  non-round numbers can signal that you actually thought about duration.
+- Three items at 100 tokens look like one item priced three times, so vary the prices inside a band.
+- A very small round number such as 10 tokens can read as not worth doing. That suits an impulse item and fails for anything that takes effort.
+- A menu of 50, 100, 150 and 200 reads as guesswork, while one or two non-round numbers show that you thought about duration.
 
 ## The "just below" question
 
-Lots of retail advice says 9-ending prices feel cheaper. On a token menu, this is mostly
-noise:
+Retail advice often says that prices ending in 9 feel cheaper. On a token menu, that effect is weak for three reasons.
 
-- A viewer is not spending $9.99; they are spending 200 tokens.
-- Token purchases are packaged, so the marginal "cheapness" is diluted.
-- Camming is not grocery shopping; the buyer is not comparing across three brands.
+- A viewer spends tokens rather than dollars, so 190 tokens does not look like USD 9.99.
+- Token purchases come in packages, which dilutes the sense of a small saving.
+- A viewer in your room is not comparing your price with three other brands.
 
-You can test it, but do not build a strategy on it. If you do test, test one item and give
-it two weeks.
+You can test the idea, but do not build a strategy on it, and if you test, change one item and wait two weeks.
 
-## What actually drives the decision
+## What drives the decision more
 
-More than roundness, these matter:
+Four things matter more than roundness:
 
-1. **Whether the description is clear.** An unclear item is never bought, at any price.
-2. **Whether the price matches the duration.** A round number for a four-minute item is
-   fine; a round number for a forty-minute item is suspicious.
-3. **Whether there is an obvious entry point.** One cheap, easy thing unlocks the menu.
-4. **Whether the room is warm.** Price psychology is tiny compared with whether people like
-   you.
+1. A clear description, because an unclear item is not bought at any price.
+2. A price that matches the duration. A round number for 4 minutes is fine, and the same number for 40 minutes looks wrong.
+3. An obvious entry point, because one cheap, easy item opens the menu.
+4. A room that feels friendly, because price psychology matters less than whether viewers like you.
 
 ## A structure that reads well
 
-Keep the bands round and the individual items slightly varied:
-
 | Band | Price shape |
 |---|---|
-| Impulse | One low round number (e.g. 20) |
-| Core | 2–4 items, round-ish but varied |
+| Impulse | One low round number, for example 20 |
+| Core | 2 to 4 items, mostly round but varied |
 | Premium | One clearly higher round number |
 | Anchor | One real, high round number |
 
-The bands are round because they need to be understood; the items inside can be varied
-because they need to be distinguished.
+Keep the bands round because viewers must understand them, and vary the items inside a band because viewers must tell them apart.
 
-## The one rule worth keeping
+## The rule to keep
 
-**Never let a round number hide a bad deal for you.** "100 tokens" sounds clean until you
-realise the thing takes twenty-five minutes. Roundness is presentation; the arithmetic is the
-substance.
+Never let a round number hide a bad deal for you, because 100 tokens sounds clean until you remember that the task takes 25 minutes. Roundness is presentation, while the arithmetic is the substance.
 
 ## Testing it
 
-If you want to know whether your audience cares:
-
 1. Pick one core item.
-2. Change 200 to 190 (or 210 to 200). Nothing else.
-3. Run two weeks.
-4. Compare how often it is requested and what the average request value is.
+2. Change 200 tokens to 190, and change nothing else.
+3. Run the new price for two weeks.
+4. Compare how often the item is requested and the average request value.
 
-One item, one change, two weeks. Anything more elaborate will not produce a signal you can
-trust.
+One item, one change and two weeks give a signal you can trust, while anything more elaborate will not.
 
 ## Checklist
 
-- [ ] Bands round and legible.
-- [ ] Items inside bands varied enough to be distinct.
-- [ ] Every price checked against duration.
-- [ ] No item priced at a round number it does not earn.
-- [ ] One roundness test run at a time.
-- [ ] Descriptions clear regardless of price.
+- [ ] Bands are round and easy to read.
+- [ ] Items inside each band vary enough to be distinct.
+- [ ] Every price is checked against duration.
+- [ ] No item is priced at a round number it does not earn.
+- [ ] One roundness test runs at a time.
+- [ ] Descriptions are clear whatever the price.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
-- Stripchat Help Centre — [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
+- Stripchat Help Centre — [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 17 December 2026).

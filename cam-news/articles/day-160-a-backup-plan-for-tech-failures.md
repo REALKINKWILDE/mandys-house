@@ -4,106 +4,75 @@ date: "2027-05-12"
 updated: "2027-05-12"
 category: "Tech & Production"
 title: "A backup plan for tech failures"
-description: "Something will fail: a cable, a camera, a router, a browser update. The only question is whether you find out at 7:59pm or already know the answer."
+description: "A cable, a camera or a router will fail one evening. The question is whether you learn that at 7:59pm or you already have a plan ready."
 status: "published"
 ---
 
 # A backup plan for tech failures
 
-Something will fail. A cable, a camera, a router, a browser update, a fuse. The only variable is
-whether you find out at 7:59pm or whether you already know what you will do.
+Something will fail one evening. It may be a cable, a camera, a router or a browser update. The only question is whether you discover the problem at 7:59pm or you already know what you will do.
 
 ## The failures worth planning for
 
-| Failure | Frequency | Recovery time if planned |
-|---|---|---|
-| Camera not detected | Common | 2 minutes |
-| Audio device not captured | Common | 3 minutes |
-| Browser or OBS crash | Common | 3 minutes |
-| Wi-Fi dropout | Common | 1 minute |
-| Router or ISP outage | Occasional | Hours — needs a plan B |
-| Power cut | Rare | Depends |
-| Hardware failure (camera, mic) | Occasional | Needs a spare |
+Some failures are common. A camera may go undetected, or a microphone may not be captured. A browser or OBS may crash, and Wi-Fi may drop. Others are occasional, such as a router outage, a power cut, or a broken camera or microphone.
 
-Most of this list is solved by knowing your own setup. The last three need equipment or a
-decision.
+Most of the common ones are solved by knowing your own setup. The occasional ones need a spare part or a decision.
 
-## The minimum viable backup kit
+## The smallest useful kit
 
-- **A second cable** for your camera, and a second for your connection if you have one.
-- **A phone with the Stripchat PWA installed**, which the Help Centre describes as the mobile
-  version available for iOS and Android — installed from the official site, not an app store.
-- **A cheap USB microphone**, or the phone's built-in mic as a fallback.
-- **A power bank or laptop battery** that can carry an hour.
-- **Your stream key and RTMP URL written down**, in case you need to set up OBS again from
-  scratch on a different machine.
+- A second cable for your camera, and a second network cable if you use one.
+- A phone with the Stripchat web app installed from the official site.
+- A cheap USB microphone, or the phone microphone as a fallback.
+- A power bank or a charged laptop battery that can carry one hour.
+- Your stream key and RTMP URL written down, in case you must create the OBS setup again on another machine.
 
-The last one sounds paranoid and saves an evening.
+The last item sounds extreme, and it saves an evening.
 
-## The phone fallback, properly set up
+## The phone plan, prepared early
 
-Do this **before** you need it:
+Install the web app from the official Stripchat site. Stripchat describes the mobile version as a progressive web app for iOS and Android, installed from the browser. The Help Centre also states that Stripchat does not offer a standalone app through app stores or as an APK. It warns that apps claiming to be the Stripchat app may be fraudulent and unsafe.
 
-1. **Install the PWA** from the official Stripchat site. Note the warning: Stripchat does not
-   offer a standalone app through the App Store, Google Play or as an APK, and apps claiming to
-   be it may be fraudulent.
-2. **Log in and test a broadcast** for two minutes.
-3. **Check your phone can reach your account** if your computer dies.
-4. **Know the difference** between the mobile browser and a dedicated streaming app — the Help
-   Centre mentions Plasma Streaming as an external-software option for mobile, with adjustable
-   quality up to 1080p and 60fps.
+Then log in and test a broadcast for 2 minutes. Check that your phone can reach your account if your computer fails. Two minutes of testing turns a theoretical backup into a real one.
 
-Two minutes of testing turns a theoretical backup into a real one.
+## The message plan
 
-## The communication plan
+When technology fails, the downtime is not the whole problem. The silence is.
 
-When tech fails, the gap is not the downtime. It is the silence.
+Have one line ready, such as "Back as soon as I can. Sorry about the gap." Post it to the Feed, which reaches the users who have you in their Favorites. If the gap will be long, update the Broadcast Schedule in your profile as well.
 
-Have a ready line, and a place to put it:
-
-> "Tech meltdown — back as soon as I can. Sorry."
-
-Post it to the **Feed**, which reaches users who have you in their Favorites. If it is going to be
-long, update the schedule panel.
-
-You do not need a mass message for this. A Feed post is the proportionate response.
+You do not need a mass message for this. A Feed post is enough, and a mass message is limited to 1 per day.
 
 ## The restart procedure
 
-Write it down, because under pressure you will forget:
+Write these steps down, because under pressure you will forget them.
 
-1. **End the stream properly** in the Broadcast Centre. Closing the browser does not stop the
-   broadcast — the Help Centre is explicit about this.
-2. **Fix one thing.**
-3. **Check the Audio Mixer** has movement when you speak.
-4. **Re-check the camera source** is the right device.
-5. **Start the broadcast on Stripchat**, then confirm it is live, not just OBS.
-6. **Say what happened** in one sentence.
+1. End the stream in the Broadcast Centre. Closing your browser does not stop the broadcast.
+2. Fix one thing.
+3. Check that the Audio Mixer moves when you speak.
+4. Check that the camera source is the right device.
+5. Start the broadcast on Stripchat, then confirm that it is live.
+6. Say what happened in one sentence.
 
-Step one prevents the worst outcome: a stream that appears live while you troubleshoot.
+Step one prevents the worst outcome, which is a stream that still looks live while you troubleshoot.
 
-## What kills a stream that a plan would not
+## What makes a failure worse
 
-- **Two changes at once.** You will not know which one fixed it.
-- **Rebooting everything at once.** Now you have five suspects.
-- **Updating software mid-crisis.** You have introduced a variable during a failure.
-- **Apologising for ten minutes.** Fix it, say one line, move on.
+- Changing 2 things at once, so you never learn which one fixed it.
+- Restarting everything at once, which gives you 5 suspects.
+- Updating software in the middle of a crisis, which adds a variable.
+- Apologising for 10 minutes. Fix the problem, say one line, and continue.
 
-## The quarterly test
+## A quarterly test
 
-Once a quarter, deliberately break something:
+Once a quarter, break something on purpose. Unplug the camera and reconnect it. Switch to the phone and stream for 5 minutes. Restart the router and time the recovery.
 
-- **Unplug the camera**, and reconnect it.
-- **Switch to the phone** and stream for five minutes.
-- **Restart the router** and time the recovery.
-
-Fifteen minutes, four times a year, and the failure becomes routine instead of catastrophic.
+Fifteen minutes, 4 times a year, and the failure becomes routine instead of catastrophic.
 
 ## Checklist
 
-- [ ] Spare camera cable and ethernet cable.
-- [ ] PWA installed and tested.
-- [ ] Backup microphone or phone mic known.
+- [ ] Spare camera cable and network cable.
+- [ ] Web app installed from the official site and tested.
+- [ ] Backup microphone or phone microphone known.
 - [ ] Power backup available.
 - [ ] Stream key and RTMP URL recorded.
 - [ ] Feed post drafted for outages.
@@ -112,7 +81,8 @@ Fifteen minutes, four times a year, and the failure becomes routine instead of c
 
 ## Sources
 
-- Stripchat Help Centre — [Does Stripchat have a mobile app?](https://support.stripchat.com/hc/en-us/articles/48746852616721-Does-Stripchat-have-a-mobile-app) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 3 December 2026).
-- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 3 December 2026).
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
+- Stripchat Help Centre — [Does Stripchat have a mobile app?](https://support.stripchat.com/hc/en-us/articles/48746852616721-Does-Stripchat-have-a-mobile-app) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 17 December 2026).
+- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 17 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).

@@ -4,107 +4,79 @@ date: "2027-03-09"
 updated: "2027-03-09"
 category: "Content"
 title: "The 80/20 rule for promo vs value"
-description: "The rule is simple to state and hard to practise: for every ten things you post, roughly eight should give something and two should ask for something."
+description: "For every ten things you post, roughly eight should give something and two should ask. Accounts often fail because almost every post is an ask."
 status: "published"
 ---
 
 # The 80/20 rule for promo vs value
 
-The rule is simple to state and hard to practise: for every ten things you post, roughly eight
-should give something and two should ask for something. Most accounts fail not because they
-post too much, but because almost everything they post is an ask.
+The rule is simple to state and hard to practise. For every ten things you post, roughly eight should give something and two should ask for something. Accounts often fail because almost everything they post is an ask.
 
-## What counts as "value"
+## What counts as value in a post
 
-Value is not "a nice photo". It is anything the viewer gets without spending:
+Value is not just a nice photo, but anything the viewer gets without spending:
 
-- **A tip or a technique** they can use.
-- **A story** that is worth the ten seconds.
-- **A joke** that lands.
-- **A look behind the scenes.**
-- **An answer** to something people actually ask.
-- **Aesthetic pleasure** — a genuinely good image, which is a real category.
-- **Company** — a chat stream where the conversation is the point.
+- A tip or technique they can use.
+- A story that is worth ten seconds.
+- A joke that lands.
+- A look behind the scenes.
+- An answer to something viewers actually ask.
+- A good image, because a strong picture is a real category of value.
+- Company, because a chat stream where the conversation is the point gives something too.
 
-The test: could someone describe what they got from the post? "I learned where to put the
-light" is value. "She posted again" is not.
+The test is simple: could someone describe what they got from the post? "I learned where to put the light" is value, while "she posted again" is not.
 
-## What counts as "promo"
+## What counts as promotion in a post
 
-- "I'm live now."
-- "New album, link in bio."
-- "Fan Club is 20% off."
-- "Go vote for me."
-- "Last chance."
+Promotion includes "I am live now", a new album with a link in your bio, a Fan Club discount, a request for votes and a "last chance" message.
 
-All legitimate. All asks. The 80/20 rule does not ban them; it ratios them.
+All of these are legitimate, and all of them are asks, so the rule does not ban them but only sets a ratio.
 
-## Why the ratio works
+## Why the 80/20 ratio works
 
-**It keeps you in the feed.** Platforms suppress accounts that only promote, because users
-ignore them. Even where no rule says so, the audience behaviour does the suppressing.
+The ratio works for a few reasons. People ignore accounts that only promote, which lowers your reach even when no rule is involved. A promotion also works better when the viewer already wants what you offer, and value is what creates that wanting.
 
-**It builds the reason to click.** A promo works when the person already wants what you
-offer. Value is what creates the wanting.
+The ratio also survives scrutiny. An account of ten useful things and two asks reads as a person, while twelve asks read as a shop.
 
-**It survives scrutiny.** An account of ten useful things and two asks reads as a person. An
-account of twelve asks reads as a shop.
+## The exceptions to the ratio
 
-## The exceptions
+Launch weeks are an exception, because a new album or show can justify three or four promotional posts. Announce the launch, then return to normal.
 
-**Launch weeks.** A new album or a new show can justify three or four promo posts in a week.
-Announce it as a launch and return to normal afterwards.
+Live weeks are another, because if you stream five nights you will post five teasers, and teasers stop mattering within hours. Milestones are a third, because a celebration is a share rather than a promotion.
 
-**Live weeks.** If you stream five nights, you will post five teasers. That is fine — teasers
-are time-bound and disappear from relevance within hours.
+The rule describes the default rather than every week. It also allows a clear ask, such as a tip request for one specific thing. A direct request with a reason is more honest than a week of hints.
 
-**Milestones.** A celebration is not a promo; it is a share.
+## Applying the ratio on Stripchat surfaces
 
-The rule is about **the default**, not every week.
+The ratio applies inside the platform too, with different surfaces.
 
-## Applying it on Stripchat
+Feed is a mix, because Stripchat posts your activity automatically, such as new albums and contest wins, and you can add your own posts. Your own posts should mostly say what the automatic feed cannot, such as a plan, a question or a story.
 
-The ratio applies inside the platform too, with different surfaces:
+Custom panels are almost pure value, since a schedule, an FAQ or a short piece of writing gives a viewer something. Your Topic is a description rather than a pitch, so it should describe instead of sell.
 
-- **Feed** is a mix: Stripchat posts your activity automatically (new albums, contest wins),
-  and you can add your own. Your own posts should mostly be things the automatic feed cannot
-  say — a plan, a question, a story.
-- **Custom panels** are almost pure value: a schedule, an FAQ, a short piece of writing.
-- **Topic** is a live description, not a pitch. It should describe, not sell.
-- **Mass messages** are the highest-risk surface. One per day, to Fan Club subscribers and
-  Friends, and no two paid messages in a row. A daily "buy this" message is the fastest way
-  to lose subscribers.
+Mass messages are the highest-risk surface. You can send one per day to Fan Club subscribers and Friends, and you cannot send two paid messages in a row. A daily message saying "buy this" is the fastest way to lose subscribers.
 
-## Counting your own
+## Counting your last twenty posts
 
-Open your last twenty posts and mark each V or P. Most people are surprised.
+Open your last 20 posts and mark each one V or P, because most people are surprised by the result.
 
-If you are above 50% promo:
-
-- **Convert one promo into a value post** by adding the reason. "New album" becomes "New
-  album — here's the story behind the third photo."
-- **Replace one promo with a tip** from your idea bank.
-- **Move promotion to stories or ephemeral formats**, where it is expected.
+If more than half are promotion, convert one by adding the reason. A new album then becomes a new album with the story behind the third photo. Replace another with a tip from your idea bank, and move promotion to temporary posts where it is expected.
 
 ## The honest version of the rule
 
-Eighty per cent value is not a marketing trick. It is a description of why anyone follows
-anyone. People follow for what they get, and they buy from people they already value. The
-ratio is just bookkeeping for that fact.
+Eighty per cent value is not a marketing trick, because it describes why anyone follows anyone. People follow for what they get and they buy from people they already value, so the ratio is only bookkeeping.
 
 ## Checklist
 
-- [ ] Last twenty posts marked V or P.
-- [ ] Ratio calculated.
-- [ ] Idea bank has at least ten value posts ready.
-- [ ] One promo converted to value this week.
-- [ ] Feed mix checked (automatic vs your own posts).
-- [ ] Mass message cadence within limits.
-- [ ] Launch weeks treated as exceptions, not the default.
+- [ ] Last twenty posts marked V or P, with the ratio calculated.
+- [ ] Idea bank has ten value posts ready, and one promotional post converted this week.
+- [ ] Feed mix checked, automatic against your own posts.
+- [ ] Mass message cadence within the one-per-day limit.
+- [ ] Launch weeks treated as exceptions rather than the default.
 
 ## Sources
 
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
-- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 3 December 2026).
-- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 3 December 2026).
-- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 3 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
+- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).

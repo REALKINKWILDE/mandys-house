@@ -4,125 +4,79 @@ date: "2027-05-04"
 updated: "2027-05-04"
 category: "Retention"
 title: "Community boundaries at scale"
-description: "Boundaries that work with ten people break at a hundred. Not because the rules are wrong, but because you cannot personally enforce them at that volume."
+description: "Rules that work for 10 viewers become hard at 100. You cannot read every message, so filters, chat limits and helpers do the work."
 status: "published"
 ---
 
 # Community boundaries at scale
 
-Boundaries that work with ten people break at a hundred. Not because the rules are wrong, but
-because you cannot personally enforce them at that volume. Scaling is a design problem, and it
-starts with admitting that attention does not scale.
+Boundaries that work with 10 viewers break with 100. The rules are not wrong. You simply cannot enforce them alone at that volume, so a bigger room needs a design rather than more effort.
 
-## What changes as a room grows
+## What changes in a big room
 
-- **You stop reading everything.** Chat moves faster than you can follow.
-- **Individuals become anonymous.** You cannot greet everyone by name.
-- **Bad actors get cover.** Noise hides low-level harassment.
-- **Delegation stops being optional.**
-- **Your own patience becomes the bottleneck.**
+You stop reading everything, because chat moves faster than you can follow. You cannot greet everyone by name, and one rude message hides in the noise. You also cannot moderate and perform at the same time, which makes your own patience the limit.
 
-None of these is a failure. They are the predictable costs of a larger room.
+None of this is a failure. It is the normal cost of a larger room.
 
-## The four-layer design
+## Filter words first
 
-**Layer 1 — filter.** Blocked Words & Phrases, up to 300 entries, hidden from you and everyone
-else, with the sender not notified. This is the cheapest scale you will ever get: it works
-while you are mid-sentence.
+Stripchat's Blocked Words and Phrases filter hides public chat messages that contain words you choose. You can add up to 300 words or phrases. The filter hides the message from you and from everyone in the room, and the sender does not know.
 
-Use it for:
+Use it for insults and slurs. Use it for your real name, phone number, city or address. Use it for the one phrase that keeps appearing and spoiling the room.
 
-- Slurs and insults.
-- **Your real name, contact details, city, address.**
-- The specific phrase that keeps appearing and ruins the room.
+To switch it on, open Settings and Privacy, find the Blocked Words and Phrases panel, and turn the filter on.
 
-**Layer 2 — access.** The "Who can chat" setting under My Show Controls lets you restrict chat to
-users who have bought tokens or subscriptions, or to registered users with verified emails
-(which the Help Centre recommends). Also available: hiding Grey users' messages, with the
-caveat that it may reduce chat activity.
+## Choose who can chat
 
-**Layer 3 — action.** Ban and mute, for 24 hours, 30 days, or forever, from chat, Messages, the
-user list or the earnings page. You choose a reason, and prior tips and comments from that user
-are deleted.
+On the broadcasting page, the "Who can chat" panel under My Show Controls gives 2 options. You can allow users who have bought tokens or subscriptions, or registered users with verified emails. Stripchat marks the second option as recommended.
 
-**Layer 4 — delegation.** Knights: Ultimate members only, maximum 25, able to mute any user in
-public chat for 24 hours, unable to mute other Knights or 100-level users. Ask consent first.
+You can also hide messages from Grey users in the chat settings. Stripchat warns that hiding those messages may reduce chat activity.
 
-## The written policy
+## Mute and ban
 
-At scale, you need one page that anyone could read and apply:
+You can ban or mute a user from public chat, the user list, the Messages panel or the Earnings page. Bans last 24 hours, 30 days or forever. You choose a reason from a list, and Stripchat removes that user's earlier tips and comments from the chat.
 
-- **What gets a warning.** Rudeness, mild boundary pushing.
-- **What gets a mute.** Slurs, harassment, repeated personal questions.
-- **What gets a ban.** Threats, hate speech, anything involving minors, anything illegal.
-- **What never gets discussed.** Other viewers, your personal details, moderation decisions in
-  public.
+If you change your mind, you can unban or unmute someone later in the Banned and Muted Users section.
 
-Write it once. It removes the decision from the moment, which is when decisions are worst.
+## Helpers
 
-## When you cannot be the moderator
+Knights are viewers who help you moderate. Only Ultimate members can become Knights, and you can have up to 25. A Knight can mute any user in your public chat for 24 hours, and can unmute that person earlier. A Knight cannot mute another Knight or a 100-level user.
 
-Some nights you cannot both perform and police. The options:
+Stripchat asks you to get the user's consent before you make them a Knight. Ask first.
 
-- **Restrict chat** for that stream, with a line in the Topic explaining it.
-- **Have a Knight present**, if one is available and willing.
-- **Run a lower-chat format** — a game, a task, a co-working hour.
-- **End the stream.** Genuinely available, and sometimes correct.
+## Write the rules down
 
-## The emotional load
+At this size you need one page that anyone could follow. A warning covers rudeness and small pushes on a limit. A mute covers slurs, harassment and repeated personal questions. A ban covers threats, hate speech, anything involving minors and anything illegal. Other viewers, your personal details and moderation decisions are never discussed in public.
 
-At scale, you will receive more of everything: more warmth, more demands, more boundary testing,
-more strangers with intense feelings about you.
+Write the page once. It takes the decision out of the moment, and moments are a bad place to decide.
 
-The protections are structural, not moral:
+## When you cannot moderate
 
-- **A response window** for messages.
-- **A scope** for Fan Club perks.
-- **One private thing** that is not content.
-- **A peer** who understands the job.
-- **Permission to end a stream** without explanation.
+Some nights you cannot perform and police at the same time. You can restrict chat for that stream, and say so in the Topic. You can ask a Knight to be present. You can run a quieter format, such as a game, a task or a shared work hour. You can also end the stream, which is allowed and sometimes correct.
 
-## What does not scale, and should not
+## The safety net
 
-- **Being known by name.** Let it become a privilege of the regulars rather than a duty for
-  everyone.
-- **Personal replies to every message.** Not possible, and not required.
-- **Remembering every detail.** Five names and one detail each is enough.
+Stripchat's administrators monitor the site at all times. They appear in blue with an "Admin" note, and they can visit without warning. They never ask for your password.
 
-Trying to keep a ten-person level of intimacy at a hundred people is how models burn out while
-being told they are successful.
-
-## The admin safety net
-
-Stripchat's site is monitored by administrators, identifiable by a blue colour and an "Admin"
-note. They can visit without warning, and the Help Centre states they will never ask for your
-password. Reporting is available on messages, broadcasts, content and profiles, with action
-times listed from 5–15 minutes for messages to 24 hours for the report form.
-
-Use it when it is warranted, and not as a substitute for your own tools — overreporting is
-penalised.
-
-## The honest trade
-
-A bigger room is not automatically a better one. If the growth means you spend the stream
-moderating rather than performing, the room has outgrown its design. Slow down, restrict, or
-delegate — in that order.
+You can report messages, broadcasts, photos, videos and profiles. Stripchat lists reply times from 5 to 15 minutes for a message up to 24 hours for the report form. Use reports when they are needed, because too many reports in a short time can bring penalties.
 
 ## Checklist
 
-- [ ] Blocked words include personal details, not just slurs.
-- [ ] Chat access setting chosen deliberately.
-- [ ] Ban durations understood.
-- [ ] Knights appointed only with consent.
+- [ ] Blocked words include personal details, not only insults.
+- [ ] Chat limit chosen on purpose.
+- [ ] Ban lengths understood.
+- [ ] Knights asked before appointment.
 - [ ] One-page policy written.
-- [ ] Low-chat formats available for bad nights.
-- [ ] Response window public.
-- [ ] Permission to end a stream in place.
+- [ ] A quiet format ready for a bad night.
+- [ ] Reply window stated in public.
+- [ ] Permission to end a stream without a reason.
 
 ## Sources
 
-- Stripchat Help Centre — [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) (checked 3 December 2026).
-- Stripchat Help Centre — [Restricting the chat to specific users](https://support.stripchat.com/hc/en-us/articles/4410727792657-Restricting-the-chat-to-specific-users) (checked 3 December 2026).
-- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 3 December 2026).
-- Stripchat Help Centre — [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 3 December 2026).
-- Stripchat Help Centre — [How to find the administrator in the chat](https://support.stripchat.com/hc/en-us/articles/4410734277265-How-to-find-the-administrator-in-the-chat) (checked 3 December 2026).
+- Stripchat Help Centre — [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) (checked 17 December 2026).
+- Stripchat Help Centre — [Restricting the chat to specific users](https://support.stripchat.com/hc/en-us/articles/4410727792657-Restricting-the-chat-to-specific-users) (checked 17 December 2026).
+- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 17 December 2026).
+- Stripchat Help Centre — [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 17 December 2026).
+- Stripchat Help Centre — [How to find the administrator in the chat](https://support.stripchat.com/hc/en-us/articles/4410734277265-How-to-find-the-administrator-in-the-chat) (checked 17 December 2026).
+- Stripchat Help Centre — [Hiding Grey users' messages](https://support.stripchat.com/hc/en-us/articles/4410727797777-Hiding-Grey-users-messages) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 17 December 2026).

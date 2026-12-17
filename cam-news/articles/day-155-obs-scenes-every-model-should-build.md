@@ -4,109 +4,76 @@ date: "2027-05-07"
 updated: "2027-05-07"
 category: "Tech & Production"
 title: "OBS scenes every model should build"
-description: "Scenes are OBS's way of switching between arrangements of sources — camera, overlays, a break screen — without rebuilding anything mid-stream."
+description: "A scene is a saved layout of your stream. Five simple scenes cover almost every show, and each one takes about 4 minutes to build."
 status: "published"
 ---
 
 # OBS scenes every model should build
 
-Scenes are OBS's way of switching between arrangements of sources — camera, overlays, a break
-screen — without rebuilding anything mid-stream. Most people build one scene and never touch it
-again. Five is better, and each takes about four minutes.
+A scene is a saved arrangement of sources. It can hold your camera, an overlay or a break screen. With one click you can change the whole layout without rebuilding anything during a show.
 
-## First, the setup facts
+## The setup facts
 
-From Stripchat's OBS guide:
+Stripchat's OBS guide gives these steps.
 
-- Log in, start your broadcast, then click **"Switch to External Broadcast Software"** below the
-  broadcast window. Review the recommended settings in the dialog — you will need those values.
-- In OBS: **Settings → Stream**, Service **Stripchat**, Server = the RTMP URL from your broadcast
-  page, Stream Key = your broadcast token. **Keep that token private.**
-- **Starting OBS does not start your broadcast.** You must also start it on Stripchat.
-- **Closing your browser will not stop the broadcast.** End the stream in the Broadcast Centre.
+- Log in to your model account and start a broadcast.
+- Below the broadcast window, click "Switch to External Broadcast Software" and read the recommended settings.
+- In OBS, open Settings, then Stream. Choose Stripchat as the service, paste the RTMP URL from your broadcast page as the server, and paste your broadcast token as the stream key.
+- Keep the stream key private.
+- Starting OBS does not start your broadcast. You must also start it on Stripchat.
+- Closing your browser does not stop the broadcast. End the stream in the Broadcast Centre.
 
-That last pair catches people every week.
+The last 2 points catch people every week.
 
-## The five scenes
+## Five scenes
 
-**1. Main.** Full-frame camera, minimal overlay. This is where 90% of the stream happens.
+1. Main. Full-frame camera with little overlay. Most of the stream happens here.
+2. Wide. The camera pulled back so the room is visible. Useful for costume changes and props.
+3. Chat focus. A smaller camera and larger chat or overlay, for questions and reading.
+4. Break. A static screen that says it is a break.
+5. Closing. A static screen with your schedule and where to find you.
 
-**2. Wide.** Camera pulled back, with the room visible. Useful for costume changes, props, and
-anything where the environment is the point.
+## The break scene and the rules
 
-**3. Chat focus.** Camera smaller, chat or an overlay larger. For Q&A segments and reading
-sessions.
+This scene has a policy side. Stripchat's Community Guidelines list the use of pre-recorded content in broadcasts as dishonest behaviour. The same page says that BRB screens and intro loops are fine, as long as it is completely clear that they are not live. Passing pre-recorded footage off as a live show is a serious violation.
 
-**4. Break.** A static screen that says what it is. No sound, or gentle music.
+So the break scene should say "break" in words. It should be static rather than a loop of you performing, and it should not run for hours while you are elsewhere.
 
-**5. Closing.** A static screen with your schedule and where to find you.
+If the screen could make a viewer think you are there, it is not a break screen.
 
-## The break scene, and the rule about it
+## Build a scene in 4 minutes
 
-This is the one with a compliance consequence.
+Duplicate the Main scene, then rename it. Change one thing, such as hiding the camera or adding a text source. Right-click the new source, open Transform, and choose Fit to Screen so nothing spills outside the frame.
 
-Stripchat's Community Guidelines list **using pre-recorded content in broadcasts** as dishonest
-and misleading, and note that **passing pre-recorded footage off as a live show is a serious
-violation**.
-
-They also note the exception: **BRB screens and intro loops are fine, as long as it is completely
-clear they are not live.**
-
-So your break scene should:
-
-- **Say it is a break**, in words.
-- **Be static** — not a loop of you performing.
-- **Not run for hours** while you are elsewhere.
-
-If it looks like you might be there, it is not a break screen. It is a misleading broadcast.
-
-## Building a scene in four minutes
-
-1. **Duplicate the Main scene** (right-click → Duplicate).
-2. **Rename it.**
-3. **Change one thing** — hide the camera, add a text source, resize.
-4. **Right-click the source → Transform → Fit to screen** so it does not spill.
-
-Duplication is the whole trick. Building from scratch each time produces five scenes that look
-like five different streams.
+Duplication is the trick. Five scenes built from scratch look like 5 different streams.
 
 ## Sources worth adding once
 
-- **Video Capture Device** — your camera.
-- **Audio Input Capture** — your microphone, if it is not auto-detected.
-- **Image** — a logo or a divider, used sparingly.
-- **Text** — schedule, or "back in five".
-- **Browser** — only if you have a specific widget; it costs CPU.
+Add your camera as a Video Capture Device. Add a microphone as Audio Input Capture if OBS does not find it. An Image source can hold a logo, and a Text source can hold your schedule or "back in 5 minutes". Add a Browser source only if you need a particular widget, because it costs processor time.
 
-Keep the list short. Every source is something that can fail.
+Keep the list short. Every source is something else that can fail.
 
 ## Transitions
 
-A one-second fade between scenes is enough. Long transitions are a novelty that becomes an
-annoyance by night three. Avoid stinger videos with loud audio.
+A 1-second fade between scenes is enough. A long transition feels like a novelty on night one and an annoyance by night three. Avoid stinger videos with loud audio.
 
-## The test before you trust it
+## Test before you trust it
 
-- **Switch through all five scenes** while recording locally.
-- **Check the audio does not drop** when you switch.
-- **Check no source is cropped** at the edges.
-- **Check the break scene reads as a break** at a glance.
-
-Two minutes, once, saves a stream.
+Switch through all 5 scenes while recording locally. Check that the audio does not drop when you switch. Check that nothing is cropped at the edges, and that the break scene reads as a break at a glance.
 
 ## What not to build
 
-- **A scene per outfit.** You will never use eight.
-- **A scene with six browser sources.** CPU cost for no benefit.
-- **A scene you cannot explain in one sentence.** That is a sign it is doing too much.
-- **Anything that pretends to be live when it is not.**
+- A scene for every outfit, since you will never use 8 of them.
+- A scene with 6 browser sources, which costs processor time for no gain.
+- A scene you cannot explain in one sentence.
+- Anything that pretends to be live when it is not.
 
 ## Checklist
 
-- [ ] Stream key and RTMP URL from the broadcast page.
-- [ ] Token kept private.
-- [ ] Broadcast started on Stripchat, not just OBS.
-- [ ] Five scenes built, duplicated from Main.
+- [ ] Stream key and RTMP URL copied from the broadcast page.
+- [ ] Stream key kept private.
+- [ ] Broadcast started on Stripchat, not only in OBS.
+- [ ] Five scenes built by duplicating Main.
 - [ ] Break scene clearly labelled.
 - [ ] Closing scene shows the schedule.
 - [ ] All scenes tested with a local recording.
@@ -114,6 +81,6 @@ Two minutes, once, saves a stream.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [How to go live on Stripchat: start your stream and broadcast](https://support.stripchat.com/hc/en-us/articles/4410740328593-How-to-go-live-on-Stripchat-start-your-stream-and-broadcast) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How to go live on Stripchat: start your stream and broadcast](https://support.stripchat.com/hc/en-us/articles/4410740328593-How-to-go-live-on-Stripchat-start-your-stream-and-broadcast) (checked 17 December 2026).

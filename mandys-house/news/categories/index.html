@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Stripchat journal topics"
-description: "Browse the Mandy’s House journal by topic: pricing, retention, safety, StripScore, tech, mindset and more practical guides for Stripchat models."
+title: "Stripchat journal threads: browse by theme"
+description: "The Mandy’s House journal runs in threads: SEO & Marketing, Monetisation, Tips & Tricks and Content are open. Browse each thread’s archive and RSS feed."
 permalink: /news/categories/
 ---
 {%- assign live_articles = site.posts | where_exp: 'p', "p.category != 'Roundup'" -%}
@@ -19,18 +19,20 @@ permalink: /news/categories/
           <ol>
             <li><a href="{{ '/' | relative_url }}">Home</a></li>
             <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
-            <li>Topics</li>
+            <li>Threads</li>
           </ol>
         </nav>
         <p class="opener__kicker">Browse</p>
-        <h1 class="opener__title">Running threads</h1>
+        <h1 class="opener__title">Journal threads on Stripchat</h1>
         <p class="opener__lede">
-          The journal runs on a rotating set of themes. Each topic has its own archive and its own
-          RSS feed, and opens here as soon as its first article is published.
+          The journal runs on a rotating set of threads. Each thread has its own archive and its own
+          RSS feed, and opens here as soon as its first article is published. Looking for the
+          problem-based hubs that mix guides, tools and journal posts? Those are the
+          <a href="{{ '/topics/' | relative_url }}">Topics</a>.
         </p>
         <p class="opener__meta">
           <span>
-            {{- live_topics }} topic{% if live_topics != 1 %}s{% endif -%}
+            {{- live_topics }} thread{% if live_topics != 1 %}s{% endif -%}
           </span>
           <span aria-hidden="true">·</span>
           <span>{{ live_articles.size }} articles</span>
@@ -58,7 +60,7 @@ permalink: /news/categories/
               </p>
               <p class="topic-card__latest">Latest: {{ articles.first.title }}</p>
               <span class="topic-card__cta">
-                Browse topic<span class="sr-only"> : {{ c.name }}</span>
+                Browse thread<span class="sr-only"> : {{ c.name }}</span>
                 <svg class="icon icon--xs" aria-hidden="true">
                   <use href="#i-arrow"></use>
                 </svg>
@@ -68,5 +70,64 @@ permalink: /news/categories/
         </li>
       {%- endfor -%}
     </ul>
+
+    <section class="section" aria-labelledby="threads-series-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Read in order</p>
+          <h2 class="chapter__title" id="threads-series-title">Journal series</h2>
+          <p class="chapter__lede">
+            Three subjects the journal has taken apart over several days, each listed part by part
+            with a short summary of every article.
+          </p>
+        </div>
+      </header>
+
+      <ul class="related__list">
+        <li>
+          <a href="{{ '/news/series/seo-and-marketing/' | relative_url }}">
+            <span class="related__name">SEO &amp; Marketing series: 12 parts on discovery</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/news/series/pricing-psychology/' | relative_url }}">
+            <span class="related__name">Pricing Psychology series: 5 parts on why prices read</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/news/series/content-engine/' | relative_url }}">
+            <span class="related__name"
+              >Content Engine series: 4 parts on keeping a posting habit</span
+            >
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/news/series/' | relative_url }}">
+            <span class="related__name">All three series, with what each one covers</span>
+          </a>
+        </li>
+      </ul>
+    </section>
   </div>
+
+  {%- capture thread_items -%}
+    {%- assign pos = 0 -%}
+    {%- for c in site.data.categories -%}
+      {%- assign articles = site.posts | where: 'category_slug', c.slug -%}
+      {%- if articles.size == 0 -%}{%- continue -%}{%- endif -%}
+      {%- assign pos = pos | plus: 1 -%}
+      {%- if pos > 1 -%},{%- endif -%}
+      {"@type": "ListItem", "position": {{ pos }}, "name": {{ c.name | jsonify }}, "url": {{ '/news/category/' | append: c.slug | append: '/' | absolute_url | jsonify }}}
+    {%- endfor -%}
+  {%- endcapture -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": {{ page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "numberOfItems": {{ pos | jsonify }},
+      "itemListElement": [{{ thread_items }}]
+    }
+  </script>
 </main>

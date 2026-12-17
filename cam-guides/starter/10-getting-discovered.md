@@ -14,7 +14,7 @@ date: 2026-12-17
 
 A viewer can find you in two places: inside Stripchat, through search and browsing, and outside it, through social posts and links. Both routes need a show that is easy to describe and easy to find again.
 
-Every new model wants to know how to be seen. Make the picture clear, choose labels that match the show, stay findable while you are offline, and turn up when you said you would.
+Every new model wants to know how to be seen. Make the picture clear, choose labels that match the show, stay findable while you are offline, and turn up when you said you would. The [getting seen topic hub]({{ '/topics/getting-seen/' | relative_url }}) collects this guide with the journal posts on discovery.
 
 ## How viewers find you
 

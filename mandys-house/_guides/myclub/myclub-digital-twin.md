@@ -99,7 +99,7 @@ The Twin opens a chat with a welcome message. My.Club advises 2 or 3 short sente
 
 Examples. Pick one and change the words to your own voice.
 
-- "Hi, this is my Digital Twin. I answer in my creator's style and can show her photos. What brings you here today?"
+- "Hi, this is my Digital Twin. I answer in my creator's style and can show their photos. What brings you here today?"
 - "Hello. My Twin keeps the chat open while I am offline. Do you want a short tour of the club?"
 
 Check for promises you cannot keep. The message must not offer a live show, a video call or a reply from you at a set hour. Naming the Twin also avoids confusion about who is typing.

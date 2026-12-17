@@ -16,7 +16,7 @@ Stripchat's StripScore article lists profile factors, including **profile comple
 
 ## What the profile does
 
-A new model can prepare every listed factor before an audience arrives. The profile also gives a curious viewer a reason to open your room. Every field is free to change later, so treat the first version as a draft. If you do not have an account yet, read [how Stripchat works]({{ '/guides/starter/how-stripchat-works/' | relative_url }}) first.
+A new model can prepare every listed factor before an audience arrives. The profile also gives a curious viewer a reason to open your room. Every field is free to change later, so treat the first version as a draft. If you do not have an account yet, read [how Stripchat works]({{ '/guides/starter/how-stripchat-works/' | relative_url }}) first. The [getting seen topic hub]({{ '/topics/getting-seen/' | relative_url }}) collects this guide with the discovery guides.
 
 ## What a viewer sees first
 

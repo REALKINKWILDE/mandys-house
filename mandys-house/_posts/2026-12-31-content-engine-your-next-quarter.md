@@ -5,116 +5,103 @@ updated: 2026-12-31
 category: "Content"
 category_slug: content
 day: 121
-description: "A month of content work is enough to build the system. It is not enough to prove it. This is the review that turns four weeks of practice into a ninety-day plan."
-reading_time: 3
+description: "Four weeks of content work built the system. This review turns that practice into a ninety-day plan you can check at the end of each month."
+reading_time: 4
 layout: post
 ---
-A month of content work is enough to build the system. It is not enough to prove it. This is
-the review that turns four weeks of practice into a ninety-day plan.
+One month of content work is enough to build a system. It is not enough to prove that the system works. This review turns 4 weeks of practice into a plan for the next 90 days.
 
 ## The month in five questions
 
-**1. Did the batch sessions happen?**
-Count them. If you planned four and did one, the system is not yet real.
+Answer these honestly, in writing:
 
-**2. How many days did one session cover?**
-If a session covers a week, the engine works. If it covers two days, either you are shooting
-too little or posting too much.
+- Did the batch sessions happen? Count them. If you planned 4 and did 1, the system is not real yet.
+- How many days did one session cover? A session that covers a week is working. A session that covers 2 days means you shoot too little or post too much.
+- Which format gave the most for the hours? Use your own notes, not memory.
+- Which pillar did you neglect? There is usually one. It is often the one that needs thinking rather than shooting.
+- What did you skip 3 times or more? If you skipped it 3 times, it is not part of your system. Remove it, or schedule it properly.
 
-**3. Which format earned its hours?**
-From the ROI table (Part 28). The answer is often not the format you enjoy most.
+## Three numbers to record
 
-**4. Which pillar did you neglect?**
-There is always one. It is usually the one that requires thinking rather than shooting.
+We recommend recording only these:
 
-**5. What did you skip, repeatedly?**
-Anything skipped three times is not in your system. Either remove it or admit you want it and
-schedule it properly.
+- Batch sessions completed. Your own plan sets the target. Example: 4 sessions in the month.
+- Posts published. Compare the number with the minimum you set for the month.
+- Followers. The earnings page shows a Followers panel. It counts the users who have you in their Favorites.
 
-## The three numbers
+The first two are inputs you control. The third is a result you can influence. Record all three so the next quarter has a baseline.
 
-Write these down and nothing else:
+## Set three goals for the quarter
 
-- **Batch sessions completed** (target: four).
-- **Posts published** (target: your floor × 4).
-- **Profile clicks** (no target — just the number, so next quarter has a baseline).
+Choose one goal from each group:
 
-The first two are inputs you control. The third is an output you influence.
+- A system goal about how you work. Example: "4 batch sessions a month, every month." Example: "The content bank never drops below 3 items."
+- A craft goal about quality. Example: "Every clip has captions." Example: "One talking-head video each month."
+- An experiment goal you will test. Example: "Test a paid album at a new price for 30 days."
 
-## Setting the next quarter
+None of these is "get more followers". A follower goal describes a result you cannot control. Choose goals you can complete in a bad week.
 
-Three goals, one per category:
-
-**1. A system goal.**
-Something about how you work. "Four batch sessions a month, every month." "The content bank
-never drops below three items."
-
-**2. A craft goal.**
-Something about quality. "Every clip captioned." "All profile images pass the 64-pixel test."
-"One talking head per month."
-
-**3. An experiment goal.**
-Something you will test. "Run the three-post test on one new channel." "Try a seasonal set and
-measure it." "Test a paid album at a new price."
-
-Notice that none of these is "get more followers". Follower goals are outcomes dressed as
-plans, and they make you feel bad on a Tuesday for reasons outside your control.
-
-## The quarterly calendar
+## Shape the quarter
 
 | Month | Focus |
 |---|---|
-| 1 | Re-establish the batch session after the review |
+| 1 | Re-start the batch session after this review |
 | 2 | Improve the weakest format |
-| 3 | Run one experiment, then review |
+| 3 | Run one experiment, then review again |
 
-One focus per month, so that the quarter has a shape rather than a list.
+One focus per month gives the quarter a shape. A list of 12 aims gives it none.
 
-## What to keep from this month
+## Keep these five habits
 
-- **The idea bank.** Twenty minutes a week, forever.
-- **The six-shot list.** It works for any niche.
-- **The repurposing grid.** One change per destination.
-- **The bank.** Two weeks of reserve.
-- **The audit.** Quarterly, ninety minutes.
+- The idea bank. Give it 20 minutes each week.
+- The six-shot list. It works for any niche.
+- The repurposing grid. Change one thing for each destination.
+- The bank. Keep 2 weeks of reserve items.
+- The audit. Do a 90-minute audit each quarter.
 
-Those five habits are the entire engine. Everything else in this month was explanation.
+These five habits are the system. The rest of the month explained how to use them. If you keep only these, you still have a system.
 
-## What to drop
+## Drop these
 
-- **Formats you did not enjoy and did not perform.** Two reasons is enough.
-- **Platforms with no clicks.** Keep the handle, stop posting.
-- **Any process that added a step without adding output.**
-- **Perfectionism about individual posts.** One bad post is invisible in a year.
+- Formats you did not enjoy and that did not perform. Two reasons are enough to retire a format.
+- Platforms with no profile visits. Keep the account. Stop posting.
+- Any process that adds a step without adding output.
+- Perfectionism about single posts. One weak post is hard to see in a year of work.
 
-## The honest check
+Dropping work is part of the review. A plan that keeps every task is not a plan. It is a wish list with dates.
 
-At the end of the quarter, ask whether the system survived a bad week. If it did — if you
-posted from the bank, cut a stream, and came back without a gap — the system works. If it
-collapsed the first time you were ill, it was a personality trait with a spreadsheet, and it
-needs to be smaller.
+## The bad-week test
 
-Smaller is the answer far more often than more disciplined.
+At the end of the quarter, ask one question. Did the system survive a bad week?
+
+A system survives when you post from the bank, cut a stream, and return without a gap. A system that collapsed the first time you were ill was a habit with a spreadsheet. Make that system smaller.
+
+Smaller is the answer more often than more disciplined. A plan you keep for 90 days beats a plan you follow for 9.
+
+## Why the review matters
+
+Without a review, a busy month feels like progress. A written review shows what really happened. It also shows what to stop. That is the value of 30 minutes with a notebook: you trade a vague feeling for 3 facts.
 
 ## What comes next
 
-Month five is retention: the maths of returning viewers, rituals that create appointments,
-Fan Club onboarding, and the top causes of churn. It is the natural next step, because content
-brings people in and retention is what makes them worth having brought.
+Next month covers retention. It looks at returning viewers, rituals, Fan Club onboarding, and the reasons people stop visiting. Content brings people into the room. Retention decides whether they return.
+
+You do not need to reread this month. Run the review, keep the habits, and start the next month with one focus.
 
 ## Checklist
 
-- [ ] Five questions answered honestly.
+- [ ] Five questions answered in writing.
 - [ ] Three numbers recorded.
 - [ ] One system goal set.
 - [ ] One craft goal set.
 - [ ] One experiment goal set.
 - [ ] Quarterly calendar drawn.
-- [ ] Five habits kept, everything else dropped.
+- [ ] Five habits kept.
+- [ ] One task dropped.
 - [ ] Bad-week test written down.
 
 ## Sources
 
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
-- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).

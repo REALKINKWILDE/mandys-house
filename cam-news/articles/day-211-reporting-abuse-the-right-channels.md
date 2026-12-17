@@ -10,108 +10,97 @@ description: "Reporting to the wrong place is why nothing happens. Three systems
 
 # Reporting abuse: the right channels
 
-Reporting to the wrong place is the most common reason nothing happens. There are three separate
-systems — platform, platform trust & safety, and the state — and each handles different things.
+Reporting to the wrong place is the most common reason nothing happens. Three separate systems handle abuse: the platform, specialist support services, and the police. Each one handles different problems.
 
-## The three channels
+## The 3 channels
 
-**1. The platform** handles rule breaches: prohibited content, harassment in chat, scams, fake
-tipping, impersonation.
+**1. The platform** handles rule breaches. These include prohibited content, harassment in chat, scams, fake tipping and impersonation.
 
-**2. Specialist services** handle image abuse, doxxing support, and industry-specific help.
+**2. Specialist services** handle image abuse, doxxing support and practical help after online harassment.
 
-**3. The police** handle crimes: threats, stalking, harassment, blackmail, non-consensual imagery in
-some jurisdictions, and anything involving a minor.
+**3. The police** handle crimes. These include threats, stalking, harassment, blackmail, non-consensual images in some countries, and anything involving a minor.
 
-A single incident may need two of the three. That is normal, and it is not double-reporting.
+One incident may need 2 of the 3. That is normal. It is not double-reporting.
 
 ## Reporting inside the platform
 
-From the Help Centre, the routes are:
+The Help Centre lists these routes:
 
-- **Public messages** — hover, three dots, "Report Message".
-- **Private messages** — same, in the message thread.
-- **Broadcasts** — three dots above the broadcast, "Report Model".
-- **Content (photos and videos)** — open the item, three dots, "Report Content".
-- **Accounts** — hover a username, "Report" on the profile card; or "Report Model" on a model
-  profile.
-- **Report form** — from the sidebar.
+- **Public messages.** Hover over the message, click the three dots, then "Report Message".
+- **Private messages.** Use the same three dots in the message thread.
+- **Broadcasts.** Click the three dots above the broadcast, then "Report Model".
+- **Content.** Open the photo or video, click the three dots, then "Report Content".
+- **Accounts.** Hover over a username and click "Report" on the profile card. Or open a model profile and click "Report Model".
+- **Report form.** Open the sidebar on the left and click "Report Content".
 
-Stated action times: **5–15 minutes** for a message, **1–2 hours** for a model profile or uploaded
-content, **24 hours** for the report form.
+The Help Centre gives rough action times. A message takes 5 to 15 minutes. A model profile or uploaded content takes 1 to 2 hours. The report form takes 24 hours. A person reviews each report.
 
-Two practical cautions from the same article: **overreporting can lead to penalties**, and you can
-report a maximum of **10 models per day**. Also, reporting a model who is in your Favorites removes
-them from it.
+The same article gives two cautions. Overreporting can lead to penalties, and you can report a maximum of 10 models per day. Reporting a model in your Favorites also removes that model from your Favorites.
 
-## What makes a report effective
+## What makes a report work
 
-- **Specific.** The message, the time, the username, the content.
-- **Evidenced.** Screenshots before the content disappears.
-- **Accurate.** Do not inflate; a false report wastes the channel and can count against you.
+- **Specific.** Give the message, the time, the username and the content.
+- **Evidenced.** Take screenshots before the content disappears.
+- **Accurate.** Do not inflate. A false report wastes the channel and can count against you.
 - **Proportionate.** One report per incident, not one per minute.
 
 ## Reporting image abuse
 
-If your content has been reposted elsewhere, two routes:
+If your content has been reposted on another site, there are 2 routes.
 
-- **The platform's DMCA Protection** service, from Settings and Privacy — third-party, and it **may
-  take a few months**.
-- **Google's copyright infringement form**, for search results.
+- **DMCA Protection**, from Settings and Privacy. Stripchat offers this as an extra service. A third-party company handles the requests, so the platform does not control the outcome. The Help Centre says removal can take a few months.
+- **A search engine's copyright form**, if you want a search result removed.
 
-Part 5 of this month covers making those requests effective.
+Keep a list of every URL you submit. The list turns a repeat problem into a short task.
 
 ## Reporting to the police
 
 Consider it when:
 
-- **There are threats** to your safety.
-- **Someone has appeared** where you are, or approached people you know.
-- **There is blackmail** or sextortion.
-- **Someone is sharing intimate images without consent** — criminal in many jurisdictions.
-- **Anyone involved is under 18.**
+- There are threats to your safety.
+- Someone has appeared where you are, or has approached people you know.
+- There is blackmail or sextortion.
+- Someone is sharing intimate images without consent. This is a crime in many countries.
+- Anyone involved is under 18.
 
 What helps:
 
-- **A timeline**, written factually.
-- **Screenshots and URLs**, saved, not just described.
-- **Usernames and any identifying details.**
-- **A note of what you have already done** with the platform.
+- A timeline, written as facts.
+- Screenshots and URLs, saved rather than described.
+- Usernames and any identifying details.
+- A note of what you have already done with the platform.
 
-You do not need to be certain a crime has been committed to ask. Reporting a concern is not the same
-as making an allegation.
+You do not need to be certain a crime happened before you ask. Reporting a concern is not the same as making an allegation.
 
 ## Specialist support
 
-Organisations exist specifically for image-based abuse, doxxing and online harassment, and they often
-provide faster practical help than either of the other channels. Search for the national service where
-you live — many countries have one — and note that they can often help with takedowns directly.
+Services exist for image-based abuse, doxxing and online harassment. They often give faster practical help than the other two channels. Search for the national service where you live, and ask whether it can help with takedowns directly.
 
-## The order to do things
+## The order to work in
 
-1. **Ensure immediate safety** if there is any.
-2. **Document** — screenshots, dates, URLs.
+1. **Deal with immediate safety first**, if there is any risk.
+2. **Keep records**: screenshots, dates, URLs.
 3. **Report to the platform** for the rule breach.
-4. **Report to police** if a crime may be involved.
+4. **Report to the police** if a crime may be involved.
 5. **Contact a specialist service** for practical support.
 6. **Tell someone you trust.**
 
-Steps 3, 4 and 5 are not alternatives.
+Steps 3, 4 and 5 are not alternatives. They do different jobs.
 
 ## What not to do
 
-- **Do not confront the person** before documenting.
-- **Do not delete your evidence** after reporting.
-- **Do not report repeatedly** to the same channel in the hope it moves faster.
-- **Do not assume a platform action resolves a criminal matter.**
-- **Do not post the evidence publicly.** It spreads the content and can compromise an investigation.
+- Do not confront the person before you keep records.
+- Do not delete your evidence after you report.
+- Do not report to the same channel again and again hoping it moves faster.
+- Do not assume a platform action settles a criminal matter.
+- Do not post the evidence in public. It spreads the content and can harm an investigation.
 
 ## Checklist
 
 - [ ] Platform report routes known.
 - [ ] Action times understood.
-- [ ] Evidence habit established.
-- [ ] DMCA route bookmarked.
+- [ ] Evidence habit in place.
+- [ ] DMCA Protection route saved.
 - [ ] Local police non-emergency number saved.
 - [ ] National image-abuse service identified.
 - [ ] Timeline template ready.
@@ -119,6 +108,6 @@ Steps 3, 4 and 5 are not alternatives.
 
 ## Sources
 
-- Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 3 December 2026).
-- Stripchat Help Centre — [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 17 December 2026).
+- Stripchat Help Centre — [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

@@ -13,6 +13,7 @@ guide_urls:
   - /guides/staying-safe/in-person/touring-events-and-scale/
   - /guides/intermediate/collaborations-cross-promo/
   - /guides/intermediate/chat-moderation/
+  - /guides/intermediate/non-nude-and-flirting-mode/
 journal_urls:
   - /news/privacy-settings-to-lock-before-day-one/
   - /news/when-to-say-no-scripts-for-awkward-requests/
@@ -36,7 +37,10 @@ journal_urls:
 {%- endfor -%}
 {%- assign start_guide = site.guides | where: 'url', page.guide_urls[0] | first -%}
 
-<link rel="stylesheet" href="{{ '/assets/css/topics.css' | relative_url }}">
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/topics.css' | relative_url }}?v={{ site.asset_version }}"
+>
 <main id="main" class="page topic-hub">
   <header class="opener opener--solo">
     <div class="wrap opener__inner">
@@ -85,9 +89,11 @@ journal_urls:
       Nothing here promises complete anonymity. A viewer can screenshot anything you show, a VPN can
       bypass a country block, and a leak can happen in week one. What you can control is how hard
       the link to your real name is to find, how quickly an account is secured, and what you do in
-      the first 48 hours after a leak. The guides run from the legal and privacy foundations to
-      accounts, devices and opsec, then to meeting someone in person. Read the foundations first;
-      the rest is reference you can come back to when you need it.
+      the first 48 hours after a leak. What you choose not to show is a boundary too: Flirting Mode
+      is Stripchat's non-nude setting, and it has its own rules for the public room. The guides run
+      from the legal and privacy foundations to accounts, devices and opsec, then to meeting someone
+      in person. Read the foundations first; the rest is reference you can come back to when you
+      need it.
     </p>
 
     <section class="section" aria-labelledby="safety-guides-title">
@@ -96,8 +102,8 @@ journal_urls:
           <p class="chapter__kicker">The guides</p>
           <h2 class="chapter__title" id="safety-guides-title">Online first, then in person</h2>
           <p class="chapter__lede">
-            Nine guides: the foundations, the online pathway, the in-person pathway, then the
-            collaboration and moderation guides that keep other people safe too.
+            {{ guide_count }} guides: the foundations, the online pathway, the in-person pathway,
+            then the collaboration, moderation and non-nude guides that keep other people safe too.
           </p>
         </div>
       </header>
@@ -292,11 +298,12 @@ journal_urls:
       <ul class="topic-more__list">
         <li><a href="{{ '/topics/getting-seen/' | relative_url }}">Getting seen</a></li>
         <li><a href="{{ '/topics/pricing-money/' | relative_url }}">Pricing and money</a></li>
+        <li><a href="{{ '/topics/identity/' | relative_url }}">Identity and access</a></li>
         <li><a href="{{ '/topics/first-30-days/' | relative_url }}">Your first 30 days</a></li>
       </ul>
     </nav>
     <p class="topic-back">
-      <a href="{{ '/topics/' | relative_url }}">All four topics</a>
+      <a href="{{ '/topics/' | relative_url }}">All five topics</a>
     </p>
   </div>
 

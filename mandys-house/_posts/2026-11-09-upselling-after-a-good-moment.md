@@ -5,133 +5,107 @@ updated: 2026-11-09
 category: "Monetisation"
 category_slug: monetisation
 day: 69
-description: "The best time to sell the next thing is thirty seconds after someone enjoyed the last thing. The worst time is every thirty seconds."
+description: "Offer the next thing 30 seconds after someone enjoys the last thing. Learn what to suggest, what to avoid, and how the Tip Menu carries the ask."
 reading_time: 4
 layout: post
 ---
-The best time to sell the next thing is thirty seconds after someone enjoyed the last thing.
-The worst time is every thirty seconds. The difference is whether the offer feels like a
-continuation or a demand.
+The best time to offer the next thing is 30 seconds after someone enjoyed the last thing. The worst time is every 30 seconds. The difference is whether the offer feels like a continuation or a demand.
 
-## What "a good moment" is
+## What a good moment is
 
-Not a big tip. A good moment is when the room is **engaged**:
+Not a big tip. A good moment is when the room is engaged:
 
-- Someone laughed out loud in chat.
-- A request landed and you delivered it well.
-- A goal completed and the room reacted.
-- A regular said something warm unprompted.
+- Someone laughs in chat.
+- A request lands and you deliver it well.
+- A goal completes and the room reacts.
+- A regular says something warm without being asked.
 
-Those are the moments when attention is high and resistance is low. They are also the
-moments most models ruin by immediately asking for something.
+Those are the moments when attention is high. They are also the moments some models spoil by asking for something straight away.
 
 ## Wait, then point
 
-The sequence that works has three beats:
+Three steps:
 
-1. **Finish the moment.** Do not cut it short to sell. Let the laugh land, finish the song,
-   complete the thing they paid for.
+1. **Finish the moment.** Do not cut it short to sell. Let the laugh land, finish the song, complete what they paid for.
 2. **Mark it.** One line: "That was a good one." Acknowledging the moment makes it real.
 3. **Point at the next thing.** Once, specifically, with a reason.
 
 Example:
 
-> "Right, that's the best roast I've had all week. If you want the long version of that,
-> it's the ten-minute one on the menu."
+> "That is the best roast I have had all week. If you want the long version, it is the 10-minute one on the menu."
 
-That is an upsell. It is not pressure, because it offers a *related* thing to someone who
-just demonstrated they like that thing.
+That is an upsell. It is not pressure, because it offers a related thing to someone who showed that they like that thing.
 
-## What to upsell, and when
+## What to offer, and when
 
 | Moment | Natural next step |
 |---|---|
-| They laughed at chat banter | A longer chat item, or a private conversation |
+| They laughed at chat banter | A longer chat item, or a Private show |
 | They requested a song | The next song, or a full set |
 | They completed a goal | The next goal in the sequence |
-| They tipped a small item | The bundle containing it |
-| They complimented your photos | The album, or Fan Club |
-| They said they'd missed you | Fan Club, or the schedule |
+| They tipped a small item | The bundle that contains it |
+| They complimented your photos | The album, or the Fan Club |
+| They said they missed you | The Fan Club, or the schedule |
 
-The pattern: **the upsell extends the pleasure they just had**. It does not switch category.
+The pattern: the offer extends the pleasure they had. It does not switch category.
 
 ## What not to do
 
-- **Ask for a tip immediately after a tip.** It reads as a slot machine that pays out in
-  demands.
-- **Upsell to a new person.** A stranger who just arrived has no good moment behind them
-  yet.
-- **Upsell in private messages uninvited.** That is spam, and it is the fastest way to lose
-  a regular.
-- **Bundle the upsell with guilt.** "If you liked that, you'd tip more" is not an offer.
-- **Repeat the same upsell three times.** Once is an offer; three times is a nag.
+- **Ask for a tip straight after a tip.** It reads as a machine that pays out in demands.
+- **Upsell to a new arrival.** A stranger has no good moment behind them yet.
+- **Upsell in private messages uninvited.** That is spam, and it loses regulars.
+- **Attach guilt.** "If you liked that, you would tip more" is not an offer.
+- **Repeat the same offer 3 times.** Once is an offer. Three times is a nag.
 
 ## The menu does most of the work
 
-The single biggest improvement to upselling is not a better line — it is a clearer menu.
-Stripchat's Tip Menu is interactive: users select an activity and pay at the same time, and
-you must perform what was paid for. That means the menu can carry the ask so you do not have
-to.
+The biggest improvement to upselling is not a better line. It is a clearer menu. Stripchat's Tip Menu is interactive: a user selects an activity and pays at the same time, and you must perform what was paid for. The menu can carry the ask so you do not have to.
 
-A well-built menu lets you say "it's on the menu" and move on. No negotiation, no awkward
-price conversation, no pressure. The menu is the salesperson; you are the host.
+A clear menu lets you say "it is on the menu" and move on. No negotiation, no awkward price talk, no pressure.
 
-## The one-line offer library
+## Five lines to keep ready
 
-Keep five lines ready, so you are not inventing under pressure:
+- "There is a longer version of that on the menu, if you want it." Point at it once, then stop.
+- "That is goal 2 done. Goal 3 is the one I have been looking forward to." Name the next goal.
+- "If you liked that, the album has the rest of the set." Connect the moment to the album.
+- "You are here most Tuesdays. The Fan Club is for people who are here most Tuesdays." Tie the offer to a habit.
+- "Same time on Saturday, and Saturday's show is the bigger one." End on a time and a reason to return.
 
-- **"There's a longer version of that on the menu, if you want it."**
-- **"That's goal two done — goal three is the one I've been looking forward to."**
-- **"If you liked that, the album has the rest of the set."**
-- **"You're here most Tuesdays — the Fan Club is for people who are here most Tuesdays."**
-- **"Same time Saturday, and Saturday's is the bigger one."**
+## Selling without lying
 
-Each is one sentence, names the thing, and stops.
-
-## Upselling without lying
-
-A few honesty rules that protect you:
-
-- **Only offer what you would be glad to perform.** A menu item is a commitment. The
-  Community Guidelines say that by listing an item you agree in advance to perform it
-  whenever it is paid, and that not performing it is a violation. An upsell that points at a
-  line you dread is a trap you set for yourself.
-- **Only offer what exists.** "The album" must be published, not planned.
+- **Only offer what you would be glad to perform.** A menu item is a commitment. The Community Guidelines say that by listing an item you agree in advance to perform it whenever it is paid. An offer that points at a line you dread is a trap you set for yourself.
+- **Only offer what exists.** The album must be published, not planned.
 - **Do not invent scarcity.** If the offer will be there tomorrow, do not say it will not.
-- **Do not promise escalation.** "And then it gets wild" is a claim about the future that
-  you have to honour.
+- **Do not promise an escalation.** "And then it gets wild" is a claim about the future that you have to honour.
 
 ## Measure it cheaply
 
-You do not need analytics for this. Once a week, note:
+You do not need analytics. Once a week, note three things:
 
-- **How many upsells you made.** (Roughly.)
-- **How many were taken.**
-- **Whether anyone seemed annoyed.**
+- How many offers you made, roughly.
+- How many were taken.
+- Whether anyone seemed annoyed.
 
-If the take rate is near zero, your offers are probably in the wrong place in the
-conversation. If people seem annoyed, you are offering too soon or too often.
+If the take rate is near zero, your offers are probably in the wrong place in the conversation. If people seem annoyed, you are offering too soon or too often.
 
 ## The long version
 
-The most profitable upsell is not a menu item. It is the habit of coming back. Someone who
-enjoys a session and is told, warmly, when the next one is, will return. That is a sale that
-costs nothing and compounds for years.
+The most profitable offer is not a menu item. It is the habit of coming back. Someone who enjoys a session and is told, warmly, when the next one is, will return. That sale costs nothing.
 
 ## Checklist
 
 - [ ] Upsell only after a moment has fully landed.
 - [ ] One sentence, one specific thing.
 - [ ] Never offer what you will not perform.
-- [ ] Every item I upsell is one I would be glad to perform on a bad night.
+- [ ] Every item you offer is one you would be glad to perform on a bad night.
 - [ ] No uninvited private-message selling.
-- [ ] Menu carries the price, not you.
+- [ ] The menu carries the price, not you.
 - [ ] Five ready-made lines written down.
 - [ ] Take rate checked weekly.
 
 ## Sources
 
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
-- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 3 December 2026).
-- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).

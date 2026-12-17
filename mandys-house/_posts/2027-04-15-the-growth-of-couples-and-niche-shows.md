@@ -5,98 +5,91 @@ updated: 2027-04-15
 category: "Industry Updates"
 category_slug: industry-updates
 day: 226
-description: "Two different things get called \"niche\": the category you are in, and the thing that makes you distinctive. The first is a setting. The second is your business."
-reading_time: 3
+description: "Couples is a category in its own right on Stripchat. What a two-person account requires, where couples fail, and how to build a niche you can repeat."
+reading_time: 4
 layout: post
 ---
-Two different things get called "niche": the category you are in, and the thing that makes you
-distinctive. The first is a setting. The second is your business.
+People use the word "niche" for two different things. One is the category you choose. The other is what makes your room distinctive. The first is a setting. The second is your business.
 
-## The categories, as the platform defines them
+## The categories Stripchat uses
 
-Stripchat's contest structure is the clearest public statement of categories: **Girls, Couples, Guys
-and Trans**, each with its own ranking and prizes, and the Girls' monthly contest split into regions.
+The contest pages show how the platform divides its models. The Monthly Contest has 4 categories: Girls, Couples, Guys and Trans. The Girls' contest is also split into regions, because there are many female models.
 
-That gives you a useful fact: **Couples is a first-class category**, not a sub-genre. It has its own
-competition, its own ranking, and its own audience.
+The 3-Hour Contest runs in 3 groups: Girls and Couples, Guys, and Trans. Each group has its own ranking and its own prizes.
 
-Two structural details matter if you are considering it:
+So Couples is a category in its own right. Couples has its own competition, its own ranking and its own audience. Couples is not a sub-genre of another category.
 
-**Verification is per account.** Only individuals registered and verified on the specific account may
-appear, and verification does not carry over. A couple means two verified people on that account.
+## What a two-person account requires
 
-**Account Holder rules.** On multi-person accounts there is one Account Holder who must be **present
-during all streams**, especially when the show is performed by a group, and on independent accounts
-receives the payments. It is set automatically and cannot be changed.
+Two rules matter before you invite anyone to join you.
 
-If you are the second person joining an account, understand what you are joining before you do.
+**Verification happens per account.** Only people registered and verified on a specific account may appear on that account. Verification on another account does not carry over. A couple means 2 verified people on the one account.
+
+**The Account Holder must be present.** Every account has one Account Holder: the first person approved on it. Stripchat sets this role automatically and it cannot be changed. On a Group account, the Guidelines say the Account Holder must be present on camera during every stream. Payouts on an independent account go to the Account Holder.
+
+The Help Centre also notes a limit of 6 people on one account. Models can hold several couple or group accounts, as long as the combination of people is different.
 
 ## Why couples can work
 
-- **Two personalities** create more conversational surface than one.
-- **Different energy** suits different segments.
-- **Shared audience** — both people bring regulars.
-- **Content economies** — joint sets and clips do double duty.
+Two people create more conversation than one. Different energy appeals to different viewers. Each person may bring their own regulars. Joint clips and photo sets also do double duty, because one session produces material for 2 profiles.
 
-## Why couples can fail
+## Where couples fail
 
-- **One person carries the show** and resents it.
-- **The schedule becomes a negotiation** every single night.
-- **The audience picks a favourite**, and the other person becomes a prop.
-- **Money is unclear**, which is where friendships end.
-- **Boundaries differ**, and one person's limit becomes a live argument.
+- One person carries the show and starts to resent it.
+- The schedule becomes a negotiation every night.
+- Viewers pick a favourite, and the other person feels like a prop.
+- Money stays vague, which is where friendships break.
+- Limits differ, and a boundary becomes an argument on camera.
 
-Most of these are solved before the first stream, in writing. None of them are solved by goodwill.
+None of those problems solves itself with goodwill. Most of them are solved before the first stream, in writing.
 
-## The niche question
+## Write it down before the first stream
 
-Separate from category: what makes your room recognisable?
+A short agreement covers:
 
-Three ways to be distinctive:
+- Who does which tasks, from setup to messages.
+- Which nights you stream, and how you change them.
+- How you split money, including tips and private shows.
+- What each person will not do, and how either person says stop.
+- How you end the arrangement, and who keeps which recordings.
 
-**1. The thing you do.** A format — a game, a ranking, a craft, a theme.
-**2. The way you are.** Tone, humour, pace. Harder to copy, harder to teach.
-**3. The person you are.** Your history, your interests, your specificity.
+Both people should keep a copy. If you are the second person joining, read this before you agree.
 
-The most durable is the third, because it cannot be cloned by someone reading your menu.
+## What makes a room distinctive
 
-## The trap of "niche" as a label
+Category is one thing. Distinctiveness is another. Three places to look:
 
-- **A niche is not a costume.** Wearing the aesthetic without the substance reads as a trend.
-- **A niche is not a smaller audience.** It is a more specific one, which usually means more loyal.
-- **A niche can be too narrow.** If nobody searches for it and nobody browses to it, it is a hobby.
+1. **A format.** A game, a weekly ranking, a craft or a theme.
+2. **A manner.** Your tone, your pace and your kind of humour.
+3. **Your own life.** Your interests, your history and the details only you have.
 
-Test: can you describe it in one sentence that a stranger would understand and find interesting?
+The third is hardest to copy. Somebody can read your menu and repeat your format. Nobody can repeat your history.
 
-## Building a niche that converts
+## Test a niche in 8 weeks
 
-1. **Pick something you can do weekly.** Not once.
-2. **Name it.** A named thing is a brand; an unnamed thing is a mood.
-3. **Make it searchable** — in your interests, tags and Topic.
-4. **Do it for eight weeks** before judging.
-5. **Measure profile clicks and repeat viewers**, not vibes.
+Pick something you can do every week. Give it a name, because a named thing is easier to remember and easier to search. Put the name in your interests, your tags and your Topic.
 
-## What the trends do not tell you
+Then run it for 8 weeks before you judge it. Count profile clicks and returning viewers. Profile clicks and returning viewers tell you more than a comment in chat.
 
-- **Whether your audience likes it.** Only your room can answer that.
-- **Whether it is "growing".** Category size is not published, and a "growing niche" claim is usually
-  someone's impression.
-- **Whether it pays.** That is a pricing and retention question, not a category one.
+## What a category cannot tell you
+
+Category size is not published, so nobody can tell you whether Couples is growing. A claim that a niche is "growing" is usually somebody's impression. Whether a niche earns money is a question about your prices and your retention, not about the category.
 
 ## Checklist
 
-- [ ] Category set correctly before going live.
-- [ ] All participants verified on the account.
-- [ ] Account Holder role understood.
-- [ ] Written agreement if two people are involved.
+- [ ] Category set before going live.
+- [ ] Every participant verified on the account.
+- [ ] Account Holder role understood by both people.
+- [ ] Written agreement signed by both people.
 - [ ] Money split agreed in advance.
 - [ ] Niche described in one sentence.
-- [ ] Named and searchable in interests, tags and Topic.
-- [ ] Eight-week test before judging.
+- [ ] Name used in interests, tags and Topic.
+- [ ] 8-week test planned before judging.
 
 ## Sources
 
-- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 3 December 2026).
-- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 3 December 2026).
+- Stripchat Help Centre: [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 17 December 2026).
+- Stripchat Help Centre: [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre: [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
+- Stripchat Help Centre: [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 17 December 2026).

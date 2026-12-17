@@ -5,112 +5,76 @@ updated: 2027-04-19
 category: "Industry Updates"
 category_slug: industry-updates
 day: 230
-description: "Piracy is not the failure of one platform. It follows from content being copyable, so the honest question is what a platform does when it happens."
-reading_time: 3
+description: "What Stripchat's rules, takedown service and upload checks cover, what they cannot stop, and how much time a monthly takedown routine deserves."
+reading_time: 4
 layout: post
 ---
-Piracy in this industry is not a failure of any one platform. It is a consequence of content being
-copyable, and the honest question is not "how do we stop it" but "what does the platform actually
-offer, and what does that leave me to do".
+Any image or video that can be watched can be copied. Copying happens on every platform, so the useful question is not "how do we stop it". The useful question is what the platform offers and what is left for you to do.
 
-## What the platform actually offers
+## What the platform offers
 
-Three things, and it is worth being precise about each:
+**A rule that protects your content.** The Community Guidelines state that copying, reproducing, distributing, publishing or otherwise exploiting content from Stripchat on third-party websites without authorisation is prohibited. The rule covers mirror sites, commercial re-uploads and channels that share models' content elsewhere.
 
-**A rule in your favour.** The Community Guidelines state that copying, reproducing, distributing,
-publishing or otherwise exploiting content from Stripchat on third-party websites without
-authorisation is expressly prohibited. That rule exists to protect models, and it applies to users of
-the platform.
+**A takedown service.** Stripchat offers a copyright removal service for models. You log in, go to Settings and Privacy, find the DMCA Protection field and submit the links to infringing content. The Help Centre says a third party runs the service. Stripchat does not control the requests, and removal may take a few months.
 
-**A takedown service.** DMCA is offered as an additional service: from **Settings and Privacy**, in the
-**DMCA Protection** field, you submit the infringing URLs. The Help Centre is explicit that the service
-is run by a third party, that Stripchat does not control the requests, and that removal **may take a few
-months**. There is also a route through Google's copyright form for search results.
+**Checks before content appears.** Stripchat checks uploads before they go live. The list includes Feed posts, panel photos, background photos, videos, photo albums and cover images. If content breaks a rule, the platform removes it and tells you.
 
-**Pre-moderation of uploads.** Content uploaded to Stripchat is reviewed before it appears — Feed,
-panels, backgrounds, videos, albums, covers. That protects the platform. It does nothing about what
-happens after a viewer downloads a stream.
+The third item protects what enters the platform. Upload checks do nothing about what leaves it.
 
-That third point is the honest limit: pre-moderation is about what enters the platform, not what
-leaves it.
+## Why copying continues
 
-## Why piracy persists anyway
+Screenshots take one second. Recording depends on the setting you choose, and in an Exclusive Private show the viewer keeps the only copy. Re-uploading is cheap, and a mirror site can be replaced in an afternoon.
 
-- **Screenshots are unpreventable.** Any viewer can take one.
-- **Recording depends on settings**, and on the other party in a private show.
-- **Re-uploads are cheap.** A mirror costs almost nothing to run.
-- **Takedown is slow** by the platform's own description.
-- **Some hosts ignore requests entirely.**
+None of that means you should ignore piracy. Copying means you should expect some of it and plan a routine rather than a reaction.
 
-None of that is a reason to stop. It is a reason to set expectations and a cadence.
+## What the takedown route looks like
 
-## The realistic posture
+1. Collect the links. A full web address for each page that hosts your content.
+2. Log in to your model account.
+3. Go to Settings and Privacy and find the DMCA Protection field.
+4. Submit the links as a single request.
+5. Record the date, the site and the outcome in your own notes.
 
-**Accept that some content will be copied.** If that is unacceptable for a specific image or clip, do
-not publish it.
+Requests can take months, so treat submission as the start of a process. Repeating the request every week does not speed it up.
 
-**Reduce the volume** — fewer full sets in public, more teasers, watermarks, paid access for the best
-material.
+## A routine that fits a working life
 
-**Set a monthly takedown session** rather than checking constantly. Thirty minutes, submit new URLs,
-close the tab.
+**Accept that some content will be copied.** If one image or clip must never circulate, do not publish it at all.
 
-**Keep a log.** Date, host, URL, outcome. It becomes the basis for the next round.
+**Reduce what is available.** Keep fewer full sets in public, and use short samples to promote paid albums. Add your username to public images so a copy shows where it came from.
 
-**Treat identification as a separate, urgent category.** A leaked clip is a copyright problem. A leaked
-clip with your address is a safety problem, and the response is different.
+**Set one session each month.** Thirty minutes, new links only, then close the tab. A fixed slot stops piracy from taking attention every day.
 
-## What other platforms do
+**Keep a simple log.** A table with date, site, link and result turns your notes into evidence if a pattern appears.
 
-Worth knowing, because it shapes what to expect:
+**Treat identification as urgent and separate.** A copied clip is a copyright problem. A copied clip that shows your address is a safety problem, and it needs a different response immediately.
 
-- **Some strip metadata**, some do not.
-- **Some offer DMCA services**, some require you to do it yourself.
-- **Some pre-moderate**, most do not.
-- **None can prevent screenshots.**
+## Recording settings
 
-Comparisons are legitimate, but the baseline — copyable content, slow takedown, mirror sites — is
-industry-wide.
+Your recording setting decides what a viewer can keep. Stripchat lets you allow recording of Private and Exclusive Private shows. Recordings can be saved to your video list, and you choose whether to publish them and at what price.
 
-## The economics
+The Help Centre notes that the highest quality for a Private show recording is 720p. The page also notes that in an Exclusive Private show only the viewer receives a copy. Read your current settings and decide on purpose rather than by default.
 
-Piracy costs you customers who would have paid, and it costs you a peculiar kind of time: the hour you
-spend refreshing a search page is an hour you did not spend streaming.
+## How much attention piracy deserves
 
-The useful calculation is not "how much have I lost". It is: **how much of my attention does this
-deserve per month?** Thirty minutes is a reasonable answer. Three hours a week is not, and it will not
-change the outcome.
+Piracy costs you some sales. It also costs attention, and an hour spent refreshing a search page is an hour not spent streaming.
+
+A better calculation is: how much of your time should this get each month? Thirty minutes is a reasonable answer. Three hours a week will not change the outcome, and it will change your mood.
 
 ## What to do this month
 
-- [ ] Check the recording settings on your account, and decide deliberately.
-- [ ] Watermark public content with your own handle.
-- [ ] Move your best material behind paid access.
-- [ ] Submit any known infringing URLs through DMCA Protection.
-- [ ] Set a monthly thirty-minute takedown session.
-- [ ] Create the evidence folder.
-- [ ] Stop checking daily.
-
-## The honest summary
-
-The platform gives you a rule, a slow takedown service, and pre-moderation that protects it rather than
-you. The rest is prevention, cadence, and a decision about how much of your life to spend on a problem
-that cannot be solved completely.
-
-## Checklist
-
-- [ ] Guidelines rule noted.
-- [ ] DMCA route bookmarked.
-- [ ] Google form saved.
-- [ ] Recording settings decided.
-- [ ] Watermark on public content.
-- [ ] Best material paid.
-- [ ] Monthly session scheduled.
-- [ ] Identification cases escalated separately.
+- [ ] Check the recording settings on your account and decide.
+- [ ] Put your username on public images and clips.
+- [ ] Move your best material into paid albums.
+- [ ] Submit known infringing links through DMCA Protection.
+- [ ] Book a 30-minute session once a month.
+- [ ] Start a simple log of links and results.
+- [ ] Note any case that involves personal details separately.
+- [ ] Stop checking every day.
 
 ## Sources
 
-- Stripchat Help Centre — [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (checked 3 December 2026).
+- Stripchat Help Centre: [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre: [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (checked 17 December 2026).

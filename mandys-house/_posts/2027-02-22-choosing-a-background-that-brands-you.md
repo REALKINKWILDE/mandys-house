@@ -5,128 +5,108 @@ updated: 2027-02-22
 category: "Tech & Production"
 category_slug: tech-and-production
 day: 174
-description: "Your background is one of the few design choices Stripchat rewards twice: visitors see it first, and the platform says adding one helps your StripScore."
+description: "A profile background is a wide banner, not a poster. Use the right size, follow the platform rules and pick an image that matches your avatar."
 reading_time: 3
 layout: post
 ---
-Your profile background is one of the few design decisions Stripchat rewards twice: it is the
-first thing a visitor sees, and the platform states that adding one positively affects your
-StripScore.
+Your profile background sits at the top of your profile page. It is the first image a visitor sees, and it is much wider than it is tall. Most backgrounds that look wrong were designed as posters.
 
-## The rules, first
+## The platform rules
 
-Stripchat's background content guidelines are short and specific:
+Stripchat's background content guidelines set 4 limits:
 
-- The content must **represent the actual performer or a performer's body part**.
-- No minors.
-- No prohibited content (the Community Guidelines apply).
-- No copyrighted content with watermarks or logos.
+- The content must show the actual performer or a performer's body part.
+- It must not contain minors.
+- It must not contain prohibited content.
+- It must not contain copyrighted content with watermarks or logos.
 
-And the technical requirements:
+Stripchat says its moderation team reviews content around the clock, and that you can expect a review within 12 hours of submitting it. The same rules apply to your profile photo and your cover image, which must also be free of nudity.
 
-- A background can be a **photo or a video**.
-- A background **video must be under 10 GB**.
-- Background images display at roughly **1892 × 364** on a full HD screen, about **390 × 204** on
-  mobile.
+## Sizes and formats
 
-- The guidance is to **avoid portrait or vertical images**, because they crop badly.
+Stripchat's technical requirements article gives the numbers:
 
-That aspect ratio is the whole design constraint. It is a letterbox, not a poster.
+- A background can be a photo or a video.
+- A background video must be under 10 GB.
+- A horizontal image displays at about 1892 × 364 pixels on a full HD screen. On a 2K screen it displays at about 1920 × 364. On a phone it displays at about 390 × 204.
+- Avoid portrait or vertical images, because they crop badly.
 
-## Designing for a letterbox
+That shape is the main design constraint. Plan for a strip, not a square.
 
-A wide strip changes what works:
+## What works in a strip
 
-**Works:**
+- A wide view of a room or a surface.
+- A texture: fabric, wood grain or plaster.
+- A colour field with one small subject at the side.
+- A row of objects.
+- A short, slow video loop.
 
-- A wide shot of a room or surface.
-- A texture: fabric, wood grain, plaster.
-- A colour field with a small subject at one side.
-- Multiple objects in a row.
+## What fails
 
-**Fails:**
+- A portrait or square photo.
+- A full-body shot, which becomes a head and one shoulder.
+- A busy image with too much detail.
+- Text, which is unreadable at 364 pixels tall.
+- A stock photo of a room you do not have.
 
-- Anything portrait or square.
-- A full-body shot, which becomes a head and a slice of shoulder.
-- Detail-heavy images, which become noise at this height.
-- Text, which is unreadable at 364 pixels tall on most screens.
+## Two jobs, not three
 
-## What a background is doing
+A background can signal tone and extend your identity. A busy image does neither. Pick a base colour and one accent colour, then use the same pair in your avatar, overlays and panel images. The images then look like one account.
 
-Three jobs, and you only get to do two well:
+Stripchat's profile help page says that adding a background has a positive effect on your StripScore. Treat that as a platform statement, not a promise of placement. A background that loads fast and matches your other images is still the sensible choice.
 
-1. **Signalling tone.** Warm, clinical, playful, dark.
-2. **Extending your brand.** The colours and textures you use everywhere else.
-3. **Filling the frame** so the profile does not look bare.
+## An example
 
-If you try to do all three with a busy image, you achieve the third and lose the first two.
+Example: a plain colour field with one lamp shape at the right edge. At 1892 × 364 the lamp is a small detail, and the colour carries the rest of the banner.
 
-## The four background styles that work
+Keep the main subject inside the middle third. A phone crops the sides, so a subject placed at the edge can vanish on mobile.
 
-**1. The colour field.** One colour, matching your accent. Minimal, consistent, and impossible to
-get wrong. Works for almost every brand.
+## Video backgrounds
 
-**2. The texture.** Fabric, paper, wood, plaster. Gives depth without competing.
+A moving background adds atmosphere. It also costs bandwidth and pulls the eye away from you.
 
-**3. The environment.** A wide crop of your actual set — the light, the wall, the chair. Signals
-"this is where it happens".
+- Keep the movement slow.
+- Make the loop smooth, so the jump back to the start does not show.
+- Keep the file small and stay under 10 GB.
+- Use a loop of 5 to 10 seconds, and test it on a phone before you upload it.
 
-**4. The motion loop.** A short video of a curtain moving, lights twinkling, a candle. Use sparingly
-and keep the file small.
+## Match the rest of your design
 
-## Video backgrounds: worth it?
-
-A moving background signals effort and creates atmosphere. It also:
-
-- **Costs attention** — movement in peripheral vision competes with your content.
-- **Costs bandwidth** to load.
-- **The loop must be smooth**, or the jump is distracting.
-- **Must stay under 10 GB**, which is generous but not infinite.
-
-If you use one, keep the movement slow and the loop short. A gentle flicker is atmosphere; a busy
-animation is a distraction.
-
-## Making it match everything else
-
-The background should use the same colours as your avatar, overlays and thumbnails. That is what
-turns a set of images into an identity.
-
-Practical approach:
-
-- **Pick your two colours** (a base and an accent).
-- **Make the background the base colour**, with a small accent element.
-- **Use the same image family** for your cover and panel images where possible.
+- Pick 2 colours: a base and an accent.
+- Make the background the base colour, with one small accent element.
+- Use the same image family for your cover and panel images.
 
 ## What to avoid
 
-- **Portrait images**, which crop to nothing.
-- **A stock image of a room you do not have.** It reads as a template.
-- **Watermarked or borrowed images**, which breach the guidelines.
-- **Anything showing a person other than you.**
-- **Text-heavy designs**, unreadable at this height.
+- Portrait images, which crop to nothing.
+- A stock image of a room you do not have.
+- Borrowed or watermarked images, which break the guidelines.
+- Any person other than you.
+- A text-heavy design. The height is too small.
 
 ## The test
 
-1. Upload it.
-2. View your profile on a phone.
-3. Look at it from arm's length.
-4. Ask: does it look like the same account as my avatar?
+1. Upload the image.
+2. Open your profile on a phone.
+3. Hold the phone at arm's length.
+4. Ask: does this look like the same account as my avatar?
 
-If not, the background is doing a different job from the rest of your design.
+If it does not, the background is doing a different job from the rest of your design.
 
 ## Checklist
 
-- [ ] Image or video is compliant with the guidelines.
+- [ ] Image or video follows the background rules.
+- [ ] Avatar and cover image checked for nudity and watermarks.
 - [ ] Horizontal, designed for a wide crop.
-- [ ] Roughly 1892 × 364 prepared for desktop.
-- [ ] Checked at mobile width.
-- [ ] Colours match avatar and overlays.
-- [ ] No text, or text that survives at 364px.
-- [ ] Video under 10 GB and loops cleanly, if used.
-- [ ] Background uploaded — it affects StripScore.
+- [ ] Checked at phone width.
+- [ ] Colours match the avatar and overlays.
+- [ ] No text, or text that reads at 364 pixels tall.
+- [ ] Video under 10 GB and loops smoothly, if used.
+- [ ] Background uploaded.
 
 ## Sources
 
-- Stripchat Help Centre — [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
+- Stripchat Help Centre — [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 17 December 2026).
+- Stripchat Help Centre — [Profile and cover image upload guidelines](https://support.stripchat.com/hc/en-us/articles/4410734448401-Profile-and-Cover-image-upload-guidelines) (checked 17 December 2026).

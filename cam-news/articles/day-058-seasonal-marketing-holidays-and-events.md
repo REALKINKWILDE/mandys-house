@@ -4,114 +4,91 @@ date: "2027-01-30"
 updated: "2027-01-30"
 category: "SEO & Marketing"
 title: "Seasonal marketing: holidays and events"
-description: "Audiences behave differently at different times of year. That is not a growth hack; it is a calendar. Plan seasonal offers and content around real dates."
+description: "Plan seasonal streams and albums around real dates. Check Stripchat's seasonal categories and contest schedule before you build a calendar."
 status: "published"
 ---
 
 # Seasonal marketing: holidays and events
 
-Audiences behave differently at different times of year. That is not a growth hack; it is a
-calendar. The models who benefit are the ones who planned in October for December, rather
-than noticing on the 20th.
+Audiences behave differently at different times of year. Some of that is a calendar: holidays, school terms and paydays. Some of it is the platform's event schedule. Both reward planning.
 
-## The two kinds of season
+## Two kinds of season
 
-**Calendar seasons.** New Year, Valentine's, spring, summer, Halloween, Christmas. Predictable
-every year, which means you can prepare for them.
+**Calendar seasons.** New Year, Valentine's Day, spring, summer, Halloween, Christmas. These arrive on the same date every year, so you can prepare for them.
 
-**Platform seasons.** Events, contests and promotional periods run by Stripchat. Stripchat
-runs 3-hour and monthly contests, with double StripPoints during Boost Time according to its
-contest article. Check the current contest rules for dates rather than assuming last year's
-schedule.
+**Platform seasons.** Seasonal categories and contests that Stripchat runs. Seasonal categories appear in Stream Specifics, and each requires a sample video. Contests run on a published schedule.
 
-Calendar seasons are for your audience. Platform seasons are for your ranking. Both are
-worth planning around, for different reasons.
+## Check what the platform runs
+
+Stripchat's [Stream Specifics](https://support.stripchat.com/hc/en-us/articles/4410734287889-What-are-Stream-Specifics) page lists seasonal categories such as Halloween, Christmas, Easter Celebration, Valentine's Day and Cosplay Con. Each one needs a sample video of at least 30 seconds, with sound, in MP4, MOV or MPEG format. Staff review the sample and send a notification if it is approved.
+
+The [Christmas category](https://support.stripchat.com/hc/en-us/articles/15268563091345-Christmas-category) article shows the standard. The outfit must match the theme completely. A Christmas tree in the background is not enough. Dates for each event are announced in Model News.
+
+Contests are separate. The [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) article describes a 3-hour contest and a monthly contest, and says Boost Time earns double StripPoints. Check the current contest page for dates rather than assuming last year's schedule.
 
 ## Plan three months ahead
 
-Seasonal marketing fails when it is reactive. A rough annual rhythm:
-
 | When | Prepare | Run |
 |---|---|---|
-| Sept–Oct | Halloween shoot, costume content | October |
-| Oct–Nov | Winter/holiday shoot | December |
-| Jan | Valentine's ideas, couple content | February |
-| Mar–Apr | Spring refresh, new avatar | April |
-| Jun | Summer content, lighter schedule | Jul–Aug |
+| September to October | Halloween shoot and costume content | October |
+| October to November | Holiday shoot | December |
+| January | Valentine's ideas and couple content | February |
+| March to April | Spring refresh and a new avatar | April |
+| June | Summer content and a lighter schedule | July and August |
 
-Shooting out of season feels strange and works. A Halloween set shot in September is
-stress-free; one shot on 29 October is a panic.
+Shooting out of season feels odd, and it works. A Halloween set shot in September costs no stress. A set shot on 29 October costs a night.
 
-## What actually works
+Keep the props simple. A costume you will wear again, one string of lights and a plain background cover most themes. Expensive props do not earn more tokens than a clear idea.
 
-**The themed stream.** A named event: "spooky movie night", "Valentine's Q&A", "Christmas
-film ranking". One evening, one theme, announced a week ahead.
+## What works
 
-**The themed content drop.** A small album matching the season, in the gallery and on the
-Feed.
+- **A themed stream.** One evening, one theme, announced a week ahead. Give it a short name and use that name in the Topic.
+- **A themed album.** A small set that matches the season, in the gallery and on the Feed.
+- **One seasonal Tip Menu item**, and only if you will perform it all month. A seasonal line is still a menu item: by listing it you agree to perform it whenever it is paid.
+- **A yearly tradition.** The same stream, with the same name, in the same week each year.
 
-**The seasonal menu item.** One extra Tip Menu entry for the month — and only if you will
-genuinely perform it. A seasonal line is still a Tip Menu item: by listing it you agree to
-perform it whenever it is paid, all month, and not performing it is a violation. If you
-would resent it by the twentieth, leave it out.
+## What fails
 
-**The return of a tradition.** The same stream, same name, same week, every year. Traditions
-build memory; memory builds the habit of returning.
+- Following a trend you do not understand.
+- Discounting everything. A permanent sale is not a sale.
+- Pretending scarcity with "only tonight" every night.
+- Ignoring timezones. Your Christmas Eve may be Boxing Day morning for a viewer.
+- Working every hour in December.
 
-## What does not work
+## Quiet periods
 
-- **Jumping on a trend you do not understand.** The audience can tell.
-- **Discounting everything.** A permanent sale is not a sale.
-- **Pretending scarcity.** "Only tonight" every night.
-- **Ignoring timezones.** Your "Christmas Eve" may be someone else's Boxing Day morning.
-- **Burning out in December.** The busiest month is also when everyone else is tired.
-
-## The quiet periods matter more
-
-Late January after the holidays. Mid-August. The first week of September. These are the
-months when audiences are broke, busy, or away — and also when competition for attention can
-be lower.
-
-Use quiet periods for:
-
-- **The quarterly profile refresh.**
-- **Batch shooting**, when there is no pressure to be live.
-- **Experiments**, because a failure costs less.
-- **Rest**, planned, without guilt.
+Late January, mid-August and the first week of September are quiet for many models. Use those weeks for the quarterly profile refresh, batch shooting, small experiments and rest. Fewer viewers also means a failed experiment costs less.
 
 ## Prepare for the two big ones
 
-December and Valentine's do most of the seasonal work in this industry. For each:
+December and Valentine's Day carry most of the seasonal work in this industry.
 
-- **Shoot six weeks ahead.**
-- **Write the stream plan in one page.**
-- **Announce two weeks ahead**, not two days.
-- **Have buffer content** in case you get ill.
-- **Plan the following week off** in advance, so the recovery is scheduled rather than
-  accidental.
+- Shoot 6 weeks ahead.
+- Write the stream plan on one page.
+- Announce 2 weeks ahead, not 2 days.
+- Keep buffer content in case you get ill.
+- Plan the following week off in advance, so the rest is scheduled.
 
-## The anti-seasonal approach
+## The alternative
 
-If seasonal marketing bores you, there is a perfectly good alternative: **be relentlessly
-consistent**. Same days, same time, same format, all year. No themes, no costumes, no
-campaigns — just reliability.
+If seasonal marketing does not interest you, consistency is a valid choice. Same days, same time, same format, all year. Few models do this well. Choose the approach you can sustain. A calendar you abandon in March is worse than no calendar.
 
-It works, because it is rare. Very few people do it. Choose whichever you can actually
-sustain; a themed calendar you abandon in March is worse than no calendar at all.
+A middle path also works. Pick 2 events a year, such as Halloween and Christmas, and ignore the rest. Two themed weeks you can plan properly beat a full calendar you dread.
 
 ## Checklist
 
-- [ ] Seasonal calendar sketched for the next twelve months.
+- [ ] Seasonal calendar sketched for the next 12 months.
 - [ ] Out-of-season shoots booked.
 - [ ] One named recurring event per quarter.
-- [ ] Quiet periods assigned to refresh and rest.
-- [ ] Current contest and Boost Time rules checked before relying on dates.
-- [ ] Recovery week scheduled after December.
+- [ ] Quiet weeks given to a refresh or rest.
+- [ ] Current category and contest requirements checked.
+- [ ] A recovery week scheduled after December.
 
 ## Sources
 
-- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 3 December 2026).
-- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 3 December 2026).
+- Stripchat Help Centre — [What are Stream Specifics?](https://support.stripchat.com/hc/en-us/articles/4410734287889-What-are-Stream-Specifics) (checked 17 December 2026).
+- Stripchat Help Centre — [Christmas category](https://support.stripchat.com/hc/en-us/articles/15268563091345-Christmas-category) (checked 17 December 2026).
+- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).

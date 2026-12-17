@@ -5,125 +5,89 @@ updated: 2027-01-29
 category: "Retention"
 category_slug: retention
 day: 150
-description: "Asking why someone left is useful and easy to get wrong. The difference is whether the question reads as an invitation or as an interrogation."
-reading_time: 3
+description: "Asking why someone left can teach you a lot. It can also feel like pressure. The difference is one question, asked kindly, with no duty to reply."
+reading_time: 4
 layout: post
 ---
-Asking why someone left is one of the most useful things you can do, and one of the easiest to
-get wrong. The difference is whether the question is an invitation or an interrogation.
+You can learn a lot from one question to a viewer who left. You can also make that person uncomfortable. The wording of the question decides which one happens.
 
-## The reality first
+## The honest picture first
 
-Most people will not answer. That is not a failure of your survey; it is how people leave
-things. The ones who do answer are worth listening to carefully, and they are rarely
-representative.
+Most people will not answer. That is normal, because people leave quietly. The few who do answer are worth listening to, but they do not speak for everyone.
 
-So the design goal is not a high response rate. It is **making it safe to answer honestly**, so
-that the small number who do reply tell you something true.
+So a good exit survey does not chase a high reply rate. It makes an honest reply safe, so the small number who answer tell you something true.
 
-## Who you can ask
+## Who you can reach
 
-Only people you can reach:
+You can only ask people you can still message. Friends are reachable through private chat. Fan Club members are reachable through a message or the daily mass message. Lapsed regulars are reachable if you are still Friends.
 
-- **Friends**, via private message.
-- **Fan Club members**, via message or mass message (one per day).
-- **Lapsed regulars** you are still connected to.
+Everyone else has gone quiet and there is no channel. That is the point where most exit surveys simply do not apply.
 
-Everyone else has gone quiet, and there is no channel. That is the point at which most exit
-surveys simply do not apply.
+## Ask one question
 
-## The question
+One question is enough.
 
-One question, not five:
+> "You have not been around for a while, and that is completely fine. I am only curious whether something on my side mattered, or whether life simply got busy. Either answer helps. You do not need to reply."
 
-> "You've not been around for a while and that's completely fine — I'm just curious whether it
-> was something on my end, or just life getting busy. Either answer is useful, and you don't
-> need to reply."
-
-Why it works:
-
-- **It pre-empts the awkward answer.** "Just life" is offered as a legitimate option.
-- **It takes responsibility** without self-flagellation.
-- **It removes the obligation.** "You don't need to reply" is what makes it kind.
-- **It is one question.** A form is a demand; a question is a conversation.
+The wording does several jobs at once. It offers "life got busy" as a real answer. It takes some responsibility without blaming yourself. It removes the duty to reply, and it is one question. A form is a demand, while a question is a conversation.
 
 ## What not to ask
 
-- **"Why did you stop tipping me?"** — the money framing makes it transactional.
-- **"Was it the price increase?"** — leading, and invites a fight.
-- **"Did someone say something?"** — implies drama.
-- **"Are you okay??"** — reads as alarm, and puts a stranger in the position of reassuring you.
-- **A multi-question survey.** Nobody completes it, and the ones who start feel managed.
+- "Why did you stop tipping me?" The money framing makes it a transaction.
+- "Was it the price increase?" It leads the answer and invites an argument.
+- "Did someone say something?" It suggests drama.
+- "Are you okay??" It sounds like alarm, and it asks a stranger to reassure you.
+- A list of questions. Nobody finishes it, and the people who start feel managed.
 
-## Handling the answers
+## When you get an answer
 
-Three responses, and none of them is defensiveness:
+3 replies cover almost everything, and none of them is defensive.
 
-**"That's fair, thank you."** For criticism. Full stop. No explanation of why you did it.
+- For criticism: "That is fair. Thank you." Stop there, and do not explain your reasons.
+- For "life got busy": "Good to hear from you. I hope things are well." Keep it warm and short.
+- For a specific problem: "That is useful. I will think about it." Then think about it.
 
-**"Glad to hear it, hope things are good."** For "just life". Warm, brief.
-
-**"That's useful, I'll think about it."** For a specific problem — and then actually think about
-it.
-
-What you must not do is argue, explain your constraints, or ask follow-up questions. The person
-gave you a gift; do not invoice them for more.
+Do not argue, and do not explain your limits. Do not ask more questions either. The person gave you something, and you should not send them a bill for it.
 
 ## When the answer is about you
 
-Sometimes it will be:
+Some answers will be about your room. "Your streams got shorter." "The chat got strange." "You stopped doing the thing I liked."
 
-- "Your streams got shorter."
-- "The chat got weird."
-- "You stopped doing the thing I liked."
+These are the useful ones, so write them down. If 2 people say the same thing, it is a pattern. If one person says it, it is one opinion. Act on patterns, not on one person.
 
-Those are the valuable ones. Write them down. If two people say the same thing, it is a pattern,
-and it belongs in the churn review (Part 6 and Part 27).
+## Privacy
 
-If one person says it, it is a data point. Act on patterns, not on individuals.
+- Do not quote the answer in public. "Someone told me my streams got boring" is a betrayal.
+- Do not name the person in the room, even to thank them.
+- Do not screenshot the message for content.
+- Delete the message after you note the point, unless you need it for a record.
 
-## The privacy side
+## Sometimes do not ask
 
-- **Do not quote them publicly.** "Someone told me my streams got boring" is a betrayal.
-- **Do not name them** in the room, even positively.
-- **Do not screenshot the exchange** for content.
-- **Delete the message** once you have noted the substance, unless you need a record.
+Sometimes the better step is to fix the obvious thing. A schedule panel can be out of date. A Feed can have nothing new. A ritual can stop without notice. A door can be closed in practice even when you mean it to be open.
 
-## The alternative to a survey
+People also come back on their own time, often months later. An exit survey is for the few relationships where the answer is worth the small awkwardness. It is not a process to run on everyone.
 
-Sometimes the better move is not to ask at all, and instead:
+## What to do with the answers
 
-- **Fix the obvious things** — a stale schedule panel, a dormant Feed, a ritual that stopped.
-- **Leave the door visibly open.**
-- **Wait.** People come back on their own schedule, often months later.
+Once a quarter, read what you have and ask 3 questions. Is there a repeated theme? Is it something you control? What is the smallest change that answers it?
 
-An exit survey is for the few relationships where the information is worth the awkwardness. It
-is not a standard process to run on everyone.
-
-## What to do with the findings
-
-Once a quarter, gather whatever answers you have and ask:
-
-1. **Is there a repeated theme?**
-2. **Is it something I control?**
-3. **What is the smallest change that addresses it?**
-
-Then make that change, and tell the room you made it. The loop closes with action, not with
-data collection.
+Then make that change and tell the room. The work ends with an action, not with a folder of answers.
 
 ## Checklist
 
-- [ ] Channel confirmed (Friends, Fan Club).
-- [ ] One question, not a survey.
-- [ ] "Just life" offered as a valid answer.
-- [ ] No obligation to reply.
-- [ ] Answers acknowledged without argument.
+- [ ] Channel confirmed: Friends or Fan Club.
+- [ ] One question, not a form.
+- [ ] "Life got busy" offered as a real answer.
+- [ ] No duty to reply.
+- [ ] Answers accepted without argument.
 - [ ] No public quoting.
-- [ ] Patterns noted, individuals not.
-- [ ] One change made from the findings.
+- [ ] Patterns noted, names not.
+- [ ] One change made from the answers.
 
 ## Sources
 
-- Stripchat Help Centre — [My Friends](https://support.stripchat.com/hc/en-us/articles/4410727860625-My-Friends) (checked 3 December 2026).
-- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [My Friends](https://support.stripchat.com/hc/en-us/articles/4410727860625-My-Friends) (checked 17 December 2026).
+- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
+- Stripchat Help Centre — [Using the private chat](https://support.stripchat.com/hc/en-us/articles/4410727620497-Using-the-private-chat) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

@@ -4,102 +4,73 @@ date: "2027-02-07"
 updated: "2027-02-07"
 category: "Monetisation"
 title: "Raising prices without losing regulars"
-description: "Every model eventually underprices themselves, usually in the first month, usually by accident. Here is how to raise prices without losing your regulars."
+description: "Raise a price after a stable month, tell regulars first, and change one thing at a time. Here is how to keep the customers who matter."
 status: "published"
 ---
 
 # Raising prices without losing regulars
 
-Every model eventually underprices themselves, usually in the first month, usually
-accidentally. The question is not whether to raise prices but how to do it without turning
-your best customers into former customers.
+Most models underprice themselves at some point, usually in the first month and usually by accident. The question is how to raise a price without turning your best customers into former customers.
 
-## Why prices need to move
+## Why prices move
 
-- **You got better.** Audio, lighting, structure, confidence. The offer changed.
-- **Your costs changed.** Equipment, software, rent, the hours you are not doing something
-  else.
-- **Your floor moved.** A rate you were fine with at twenty streams is not the same rate at
-  two hundred.
+- **You improved.** Audio, lighting, structure and confidence all change the offer.
+- **Your costs changed.** Equipment, software, rent and the hours you are not doing something else.
+- **Your floor moved.** The rate you accepted at 20 streams is not the rate you accept at 200.
 
-None of these require an apology. A price rise is a normal business decision, and treating
-it as shameful is what makes the announcement awkward.
+None of these need an apology. A price rise is a normal business decision. Treating it as shameful is what makes the announcement awkward.
 
-## The four-week rule
+## Wait for a stable month
 
-Do not raise prices in response to a bad week. Raise them after a **stable month** — one
-where you hit your hours, your regulars turned up, and you know the current numbers.
+Do not raise prices after a bad week. Raise them after a stable month, when you hit your hours, your regulars attended and you know your current numbers.
 
-Why: a rise during a dip looks like desperation, and you will not be able to tell whether
-the resulting drop in bookings is the price or the market.
+A rise during a dip looks like desperation, and you cannot tell whether a drop in bookings comes from the price or from the month.
 
 ## Tell the people who matter first
 
-Order of operations:
-
-1. **Decide privately.** Write the new number and the date.
-2. **Tell regulars before anyone else.** Not a broadcast; a direct, specific message to the
-   people who book regularly.
-3. **Announce publicly** a week before it takes effect.
-4. **Update the profile and menu** on the day, not before.
+1. **Decide privately.** Write down the new number and the date.
+2. **Tell regulars before anyone else.** Send a direct message to the people who book often.
+3. **Announce it publicly** a week before it takes effect.
+4. **Update the profile and the menu** on the day, not before.
 5. **Hold the number** for at least a month.
 
-The people who book most are the least likely to leave over a modest rise and the most
-likely to feel disrespected by finding out from a menu.
+The people who book most are the least likely to leave over a modest rise. They are also the most likely to feel disrespected if they learn about it from a menu.
 
-## The script
+## A short script
 
-Short, warm, no justification spiral:
+> "Quick notice: from the 1st, Privates are 12 tokens a minute. Nothing else changes. Same schedule. I wanted you to hear it from me first."
 
-> "Quick heads-up: from the 1st, privates go up to 12 tokens a minute. Nothing else changes
-> — same schedule, same nonsense. Wanted you to hear it from me first."
+Three sentences: the change, the date and what stays the same. It does not apologise and it does not invite a debate.
 
-Three sentences. It names the change, the date, and what stays the same. It does not
-apologise, and it does not invite a debate.
+For a Tip Menu change:
 
-For a Tip Menu change, the same pattern works:
+> "Small menu tidy-up: two prices moved up and one new cheap item is in. Live tonight at 20:00 UTC."
 
-> "Menu's had a small tidy-up — a couple of things moved up, one new cheap one added. Live
-> tonight at 8."
+## Honouring the old price
 
-## Grandfathering, and when not to
+Some models keep the old price for existing subscribers or regulars for one month. That is generous, and it also protects the relationship while the new number settles.
 
-Some models honour the old price for existing subscribers or for regulars for one month.
-That is generous and it is also a hedge: it keeps the relationship intact while the new
-number settles.
+Do not offer the old price when it creates two price lists you have to remember during a stream. Do not offer it when the old price was below your floor. Do not offer it to one person only, because a single-person price is a discount and you should name it as one.
 
-When not to grandfather:
-
-- **When it creates two parallel price lists you have to remember under pressure.**
-- **When the old price was below your floor.**
-- **When it applies to one person only** — that is a discount, and it should be described
-  as one, privately.
-
-## What actually makes people leave
+## What makes people leave
 
 Not the number. These:
 
-- **Being surprised.** A price change discovered mid-request feels like a trap.
+- **Surprise.** A price change discovered mid-request feels like a trap.
 - **Being treated as a wallet.** A rise announced with a hard sell reads as extraction.
-- **A visible drop in quality.** If the price goes up and the session gets shorter, the
-  message is that the rise was a tax.
+- **A drop in quality.** If the price rises and the session shortens, the rise feels like a tax.
 - **Public negotiation.** Never argue about your prices in the room.
 
 ## What keeps them
 
 - **The same welcome.** Regulars stay for recognition more than price.
 - **The same reliability.** The schedule is the product.
-- **A visible reason.** "Better lighting, new camera" is a reason. "Costs went up" is a
-  reason too, if said once, plainly.
-- **A cheaper option that is still good.** Keep one genuinely low-priced thing so nobody
-  has to leave to spend less.
+- **A visible reason.** "Better lighting and a new camera" is a reason. "Costs went up" is also a reason, said once and plainly.
+- **A cheaper option that is still good.** Keep one low-priced item so nobody has to leave to spend less.
 
-## Raising one thing at a time
+## One change at a time
 
-If you change private rates, the menu, the Fan Club and the gallery prices in the same week,
-you have manufactured a crisis and none of it is measurable.
-
-Sequence them across a quarter:
+Suppose you change Private rates, the menu, the Fan Club and gallery prices in one week. You have made a crisis, and you cannot measure any of it.
 
 | Month | Change |
 |---|---|
@@ -107,18 +78,15 @@ Sequence them across a quarter:
 | 2 | One menu band |
 | 3 | Fan Club tier prices |
 
-By the end of the quarter you will know which one your audience actually minded.
+By the end of the quarter you will know which change your audience minded.
 
 ## The number to watch
 
-**Bookings per regular**, not total income. If your twenty regulars still book the same
-number of sessions after a rise, you were underpriced and nothing was lost. If half vanish,
-the rise was too steep, too sudden, or explained badly — and you can tell which by whether
-they left silently or said something.
+Watch bookings per regular, not total income. If your 20 regulars book the same number of sessions after a rise, you were underpriced. If half disappear, the rise was too steep, too sudden or explained badly.
 
 ## Checklist
 
-- [ ] New price decided from your own floor.
+- [ ] The new price is decided from your own floor.
 - [ ] Raised after a stable month, not a bad one.
 - [ ] Regulars told first, individually.
 - [ ] Public announcement one week ahead.
@@ -129,6 +97,6 @@ they left silently or said something.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
-- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 3 December 2026).
-- Stripchat Help Centre — [How to set a temporary discount on Private shows?](https://support.stripchat.com/hc/en-us/articles/11750390801553-How-to-set-a-temporary-discount-on-Private-shows) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 17 December 2026).
+- Stripchat Help Centre — [How to set a temporary discount on Private shows?](https://support.stripchat.com/hc/en-us/articles/11750390801553-How-to-set-a-temporary-discount-on-Private-shows) (checked 17 December 2026).

@@ -206,6 +206,8 @@
     or page.url == '/news/categories/'
     or page.url == '/roundups/'
     or page.url == '/guidebook/'
+    or page.url contains '/topics/'
+    or page.url contains '/news/series/'
   -%}
     {%- assign seo_page_type = 'CollectionPage' -%}
   {%- endif %}
@@ -250,7 +252,7 @@
 {%- endif -%}
 {%- comment -%}
   ItemList for the two kinds of guide index that show a plain list of titles:
-  the /guides/ overview (four per level, then the safety pathways and My.Club)
+  the /guides/ overview (every level, then the safety pathways and My.Club)
   and each level hub, which lists every guide in that level.
 {%- endcomment -%}
 {%- if page.url == '/guides/' -%}
@@ -259,7 +261,7 @@
     {%- assign seo_first = true -%}
     {%- for l in site.data.levels -%}
       {%- assign seo_lvl_items = site.guides | where: 'level', l.key | sort: 'order' -%}
-      {%- for g in seo_lvl_items limit: 4 -%}
+      {%- for g in seo_lvl_items -%}
         {%- assign seo_pos = seo_pos | plus: 1 -%}
         {%- unless seo_first -%},{%- endunless -%}
         {"@type": "ListItem", "position": {{ seo_pos }}, "name": {{ g.title | jsonify }}, "url": {{ g.url | absolute_url | jsonify }}}
@@ -310,6 +312,29 @@
     }
   </script>
 {%- endif -%}
+{%- assign seo_crumb_person = site.data.people | where: 'key', page.person | first -%}
+{%- assign seo_crumb_topic = '' -%}
+{%- case page.url -%}
+  {%- when '/topics/getting-seen/' -%}
+    {%- assign seo_crumb_topic = 'Getting seen' -%}
+  {%- when '/topics/pricing-money/' -%}
+    {%- assign seo_crumb_topic = 'Pricing and money' -%}
+  {%- when '/topics/privacy-safety/' -%}
+    {%- assign seo_crumb_topic = 'Privacy and safety' -%}
+  {%- when '/topics/identity/' -%}
+    {%- assign seo_crumb_topic = 'Identity and access' -%}
+  {%- when '/topics/first-30-days/' -%}
+    {%- assign seo_crumb_topic = 'Your first 30 days' -%}
+{%- endcase -%}
+{%- assign seo_crumb_tool = '' -%}
+{%- case page.url -%}
+  {%- when '/tools/token-calculator/' -%}
+    {%- assign seo_crumb_tool = 'Token calculator' -%}
+  {%- when '/tools/revenue-per-hour/' -%}
+    {%- assign seo_crumb_tool = 'Revenue per hour' -%}
+  {%- when '/tools/tip-menu-builder/' -%}
+    {%- assign seo_crumb_tool = 'Tip Menu builder' -%}
+{%- endcase -%}
 {%- assign crumb_level = '' -%}
 {%- assign crumb_level_url = '' -%}
 {%- assign crumb_pathway_name = '' -%}
@@ -355,7 +380,7 @@
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
         {"@type": "ListItem", "position": 2, "name": "Journal", "item": {{ '/news/' | absolute_url | jsonify }}},
-        {"@type": "ListItem", "position": 3, "name": "Topics", "item": {{ '/news/categories/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 3, "name": "Threads", "item": {{ '/news/categories/' | absolute_url | jsonify }}},
         {"@type": "ListItem", "position": 4, "name": {{ page.category | jsonify }}, "item": {{ seo_canonical | jsonify }}}
       ]
     }
@@ -466,7 +491,7 @@
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
         {"@type": "ListItem", "position": 2, "name": "Journal", "item": {{ '/news/' | absolute_url | jsonify }}},
-        {"@type": "ListItem", "position": 3, "name": "Topics", "item": {{ seo_canonical | jsonify }}}
+        {"@type": "ListItem", "position": 3, "name": "Threads", "item": {{ seo_canonical | jsonify }}}
       ]
     }
   </script>
@@ -522,4 +547,93 @@
       }
     </script>
   {%- endif %}
+{%- elsif page.layout == 'page' and page.title and page.title != '' %}
+  {%- assign seo_crumb_is_resource = false -%}
+  {%- if page.url contains '/resources/' -%}
+    {%- assign seo_crumb_is_resource = true -%}
+  {%- endif -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+        {%- if seo_crumb_is_resource -%}
+          {"@type": "ListItem", "position": 2, "name": "Resources", "item": {{ '/resources/' | absolute_url | jsonify }}},
+          {"@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": {{ seo_canonical | jsonify }}}
+        {%- else -%}
+          {"@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": {{ seo_canonical | jsonify }}}
+        {%- endif -%}
+      ]
+    }
+  </script>
+{%- elsif page.url == '/sitemap/' %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": "Sitemap", "item": {{ seo_canonical | jsonify }}}
+      ]
+    }
+  </script>
+{%- elsif page.layout == 'profile' and seo_crumb_person %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": "About", "item": {{ '/about/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 3, "name": {{ seo_crumb_person.name | jsonify }}, "item": {{ seo_canonical | jsonify }}}
+      ]
+    }
+  </script>
+{%- elsif page.url == '/topics/' %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": "Threads", "item": {{ seo_canonical | jsonify }}}
+      ]
+    }
+  </script>
+{%- elsif seo_crumb_topic != '' %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": "Topics", "item": {{ '/topics/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 3, "name": {{ seo_crumb_topic | jsonify }}, "item": {{ seo_canonical | jsonify }}}
+      ]
+    }
+  </script>
+{%- elsif page.url == '/tools/' %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": "Tools", "item": {{ seo_canonical | jsonify }}}
+      ]
+    }
+  </script>
+{%- elsif seo_crumb_tool != '' %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": "Tools", "item": {{ '/tools/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 3, "name": {{ seo_crumb_tool | jsonify }}, "item": {{ seo_canonical | jsonify }}}
+      ]
+    }
+  </script>
 {%- endif %}

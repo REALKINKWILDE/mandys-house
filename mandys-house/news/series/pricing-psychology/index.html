@@ -1,0 +1,210 @@
+---
+layout: default
+title: "Stripchat Pricing Psychology series: 5 parts"
+description: "The Pricing Psychology series for Stripchat models in 5 parts: anchoring, bundles and decoys, goal design, private show pricing and Fan Club tier economics."
+permalink: /news/series/pricing-psychology/
+series_name: "Pricing Psychology"
+part_urls:
+  - /news/pricing-psychology-part-1-anchoring-your-menu/
+  - /news/pricing-psychology-part-2-bundles-and-decoys/
+  - /news/pricing-psychology-part-3-goal-design-and-reward-framing/
+  - /news/pricing-psychology-part-4-private-show-pricing-per-minute/
+  - /news/pricing-psychology-part-5-fan-club-tier-economics/
+---
+{%- assign part_count = 0 -%}
+{%- for u in page.part_urls -%}
+  {%- assign p = site.posts | where: 'url', u | first -%}
+  {%- if p -%}
+    {%- assign part_count = part_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign first_part = site.posts | where: 'url', page.part_urls[0] | first -%}
+{%- assign last_url = page.part_urls | last -%}
+{%- assign last_part = site.posts | where: 'url', last_url | first -%}
+{%- assign first_month = first_part.date | date: '%B %Y' -%}
+{%- assign last_month = last_part.date | date: '%B %Y' -%}
+
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/topics.css' | relative_url }}?v={{ site.asset_version }}"
+>
+<main id="main" class="page topic-hub">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
+            <li><a href="{{ '/news/series/' | relative_url }}">Series</a></li>
+            <li aria-current="page">Pricing Psychology</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Series · Pricing Psychology</p>
+        <h1 class="opener__title">Stripchat Pricing Psychology series: 5 parts</h1>
+        <p class="opener__lede">
+          Five articles on why a price reads the way it does: how a Tip Menu is anchored, how
+          bundles and decoys move a viewer's choice, how a Goal is framed, what a private show
+          minute is worth and how Fan Club tiers stack against each other.
+        </p>
+        <p class="opener__meta">
+          <span>{{ part_count }} parts</span>
+          <span aria-hidden="true">·</span>
+          {%- if first_part and last_part -%}
+            <span>
+              {%- if first_month == last_month -%}
+                Published {{ first_part.date | date: '%-d' }} to
+                {{ last_part.date | date: '%-d %B %Y' }}
+              {%- else -%}
+                Published {{ first_part.date | date: '%-d %B' }} to
+                {{ last_part.date | date: '%-d %B %Y' }}
+              {%- endif -%}
+            </span>
+            <span aria-hidden="true">·</span>
+          {%- endif -%}
+          <span>Read in order or by part</span>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap page__body">
+    <p class="topic-intro">
+      Every price on Stripchat is read next to another price. A menu is one document, seen top to
+      bottom in a few seconds, so where an expensive item sits changes what the cheap item feels
+      like. This series takes that idea through the places a price appears: the Tip Menu, the
+      bundle, the Goal, the private show and the Fan Club. It is the why behind the numbers; the
+      guides and the calculators do the arithmetic. Read part 1 first, because the rest builds on
+      anchoring, then follow the part that matches what you are repricing this month.
+    </p>
+
+    <section class="section" aria-labelledby="series-parts-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">The parts</p>
+          <h2 class="chapter__title" id="series-parts-title">
+            All {{ part_count }} parts, in order
+          </h2>
+        </div>
+      </header>
+
+      <ol class="ix">
+        {%- for u in page.part_urls -%}
+          {%- assign p = site.posts | where: 'url', u | first -%}
+          {%- if p %}
+            <li class="ix__row">
+              <a class="ix__link" href="{{ p.url | relative_url }}">
+                <span class="ix__num" aria-hidden="true">
+                  {{- forloop.index | prepend: '0' | slice: -2, 2 -}}
+                </span>
+                <span class="ix__body">
+                  <span class="ix__title">{{ p.title }}</span>
+                  <span class="ix__desc">{{ p.description }}</span>
+                  <span class="ix__meta">
+                    <span>{{ p.reading_time }} min read</span>
+                    <span aria-hidden="true">·</span>
+                    <time datetime="{{ p.date | date_to_xmlschema }}">
+                      {{- p.date | date: '%-d %b %Y' -}}
+                    </time>
+                  </span>
+                </span>
+                <span class="ix__go" aria-hidden="true">
+                  <svg class="icon" focusable="false">
+                    <use href="#i-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="series-next-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Go deeper</p>
+          <h2 class="chapter__title" id="series-next-title">
+            Guides, tools and hubs behind the series
+          </h2>
+        </div>
+      </header>
+
+      <ul class="related__list">
+        <li>
+          <a href="{{ '/topics/pricing-money/' | relative_url }}">
+            <span class="related__name">Pricing and money: the topic hub</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/guides/intermediate/advanced-pricing/' | relative_url }}">
+            <span class="related__name">Pricing tests: tokens, Tip Menu and private shows</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/guides/intermediate/goal-progression/' | relative_url }}">
+            <span class="related__name">Goal progression: build Goals that fill</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/tools/tip-menu-builder/' | relative_url }}">
+            <span class="related__name">Tip Menu builder: try the prices on your own menu</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/news/category/monetisation/' | relative_url }}">
+            <span class="related__name">Monetisation archive: every article in the thread</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <nav class="topic-more" aria-label="Journal series">
+      <span class="topic-more__label">Journal series</span>
+      <ul class="topic-more__list">
+        <li>
+          <a href="{{ '/news/series/seo-and-marketing/' | relative_url }}">SEO &amp; Marketing</a>
+        </li>
+        <li><a href="{{ '/news/series/content-engine/' | relative_url }}">Content Engine</a></li>
+        <li><a href="{{ '/news/series/' | relative_url }}">All series</a></li>
+      </ul>
+    </nav>
+    <p class="topic-back">
+      <a href="{{ '/news/' | relative_url }}">The journal, latest first</a>
+    </p>
+  </div>
+
+  {%- capture series_items -%}
+    {%- assign pos = 0 -%}
+    {%- for u in page.part_urls -%}
+      {%- assign p = site.posts | where: 'url', u | first -%}
+      {%- if p -%}
+        {%- assign pos = pos | plus: 1 -%}
+        {%- if pos > 1 -%},{%- endif -%}
+        {"@type": "ListItem", "position": {{ pos }}, "name": {{ p.title | jsonify }}, "url": {{ p.url | absolute_url | jsonify }}}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": {{ page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "numberOfItems": {{ pos | jsonify }},
+      "itemListElement": [{{ series_items }}]
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": "Journal", "item": {{ '/news/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 3, "name": "Series", "item": {{ '/news/series/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 4, "name": "Pricing Psychology", "item": {{ page.url | absolute_url | jsonify }}}
+      ]
+    }
+  </script>
+</main>

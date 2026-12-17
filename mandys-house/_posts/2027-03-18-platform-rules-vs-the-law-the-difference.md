@@ -6,109 +6,85 @@ category: "Safety & Legal"
 category_slug: safety-and-legal
 day: 198
 description: "People use \"allowed\" to mean two different things, and the confusion causes real problems. Something can be legal and against the rules."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-People use "allowed" to mean two different things, and the confusion causes real problems. Something
-can be legal and against the rules. Something can be within the rules and illegal where you live.
-Knowing which is which tells you what to do when they disagree.
+People use the word "allowed" for two different systems. Something can be legal and still break the platform rules. Something can follow the rules and be illegal where you live. Knowing which system you are asking about tells you what to do when they disagree.
 
-## Two different systems
+## Two systems, two enforcers
 
-**Platform rules** are a private agreement. Stripchat publishes Community Guidelines and Terms of
-Use; by using the platform you agree to follow them. Enforcement is by the platform: content removal,
-muting, suspension, account closure.
+**Platform rules** are a private agreement. Stripchat publishes its Terms of Use and its Community Guidelines. When you use the platform, you agree to follow them. The platform enforces the rules with content removal, mutes, suspension or account closure.
 
-**The law** is public and enforced by the state. Breaching it can mean fines, criminal liability, or
-civil claims — and no platform can protect you from that.
+**The law** is public. The state enforces it. Breaking the law can mean a fine, a criminal charge or a civil claim. No platform can protect you from that.
 
-They overlap constantly, and neither is a subset of the other.
+The two overlap all the time. Neither sits inside the other.
 
-## Where the rules are stricter
+## When the platform rules are stricter
 
-Often the platform forbids things the law permits, because it is managing a brand and a payment
-relationship:
+The platform often forbids what the law allows. It is protecting a brand and a payment relationship.
 
-- **Off-platform payment for platform activity** — legal in most places, prohibited by the rules.
-- **Advertising other companies or brands** on the platform — prohibited, regardless of legality.
-- **Arranging in-person meetings** through the platform — prohibited.
-- **Promoting other live-streaming or subscription services** — prohibited.
+- **Payment for platform activity from outside the platform.** Legal in most places, prohibited by the rules.
+- **Advertising other companies or brands** on the platform. Prohibited, whatever the local law says.
+- **Arranging in-person meetings** through the platform. Prohibited.
+- **Promoting other live-streaming or subscription services.** Prohibited.
 
-If you break these, the consequence is a platform one. Nobody is arrested for mentioning a brand.
+Breaking one of these brings a platform penalty. Nobody is arrested for naming a brand.
 
-## Where the law is stricter
+## When the law is stricter
 
-This is the dangerous direction. It is why the Community Guidelines have a section titled
-**Your Local Laws**. That section says plainly that every user and model must understand and
-follow the local laws that apply to them. It also says that the platform's privacy and safety
-tools do not remove that responsibility.
+This is the dangerous direction. The Community Guidelines have a section called **Your Local Laws**. That section says every user and model must understand and follow the laws that apply to them. It also says that privacy and safety tools do not remove that duty.
 
-Examples of the pattern:
+The pattern shows up in several places:
 
-- **Content that is permitted on the platform** may be criminal in some jurisdictions.
-- **Age and consent requirements** can exceed what the platform's verification checks.
-- **Tax obligations** exist regardless of how the platform reports earnings.
-- **Recording and distribution law** varies enormously — including laws about filming in public, and
-  about sharing images.
+- Content that the platform permits may be a crime in some countries.
+- Age and consent rules can be stricter than the platform's verification checks.
+- Tax duties exist however the platform reports your earnings.
+- Recording and sharing law differs widely. It covers filming in public places and sharing images.
 
-The Guidelines also include a specific worked example: a change in England and Wales law on
-depictions of strangulation or suffocation, and what the platform does in response — including
-hiding such content from UK viewers and refusing to show certain accounts to them. That is the
-platform adapting its controls to a legal change, in public.
+The Guidelines give one clear example. From 6 November 2026, England and Wales criminalised pornographic images that show one person strangling or suffocating another. The law covers acted and consensual scenes that look real, and it reaches images kept in an account or in cloud storage. Stripchat's response is to hide that content from UK viewers and to stop showing profiles that use related terms to UK viewers.
 
-## The practical hierarchy
+## The order to ask the questions
 
-When you are deciding whether to do something:
+Before you decide to do something, work through these:
 
-1. **Is it legal where I am?** If not, stop. The rules are irrelevant.
-2. **Is it legal where the content will be seen?** This is where things get complicated, and where
-   specialised advice is worth having.
-
+1. **Is it legal where I am?** If not, stop. The platform rules do not matter at this point.
+2. **Is it legal where viewers will be?** This is the complicated one. Specialised advice helps here.
 3. **Is it allowed on the platform?** If not, it will be removed.
-4. **Is it something I want to do?** The rules and the law are the floor, not the ceiling.
+4. **Do I want to do it?** The rules and the law are a floor, not a ceiling.
 
-That last line matters. Something can be legal, permitted, and still not something you want.
+The last question matters. Something can be legal, permitted and still not something you want to do.
 
 ## Why "the platform allows it" is not a defence
 
-- **The platform is not your lawyer.** Its guidelines explicitly say you remain responsible for your
-  own compliance.
-
-- **Enforcement is inconsistent by nature.** Platforms review at scale; a thing that slipped through
-  is not a thing that is allowed.
-
-- **Laws change faster than guidelines.** A permitted practice can become a legal problem while the
-  help centre still describes it.
+- The platform is not your lawyer. Its guidelines say you stay responsible for your own compliance.
+- Enforcement is uneven by nature. Platforms review at scale, so one slipped-through case does not make a practice allowed.
+- Laws change faster than help pages. A permitted practice can become a legal problem while the Help Centre still describes it.
 
 ## What to do when they conflict
 
-- **Follow the stricter one.** Always.
-- **Ask locally**, once, if the conflict is significant — a lawyer in your jurisdiction knows your
-  position; a help centre does not.
-
-- **Document your reasoning**, in case you need to explain a decision later.
-- **Tell the platform** if a rule seems to require something illegal where you are. Support can
-  clarify, and they would rather know.
+- Follow the stricter rule. Every time.
+- Ask locally, once, if the conflict is significant. A lawyer in your country knows your position. A help page does not.
+- Write down your reasoning, so you can explain a decision later.
+- Tell the platform if a rule seems to need something illegal where you are. Support can clarify, and the team would rather know.
 
 ## What this article is not
 
-It is not legal advice, and it cannot tell you what is lawful where you live. It is a map of two
-systems that people routinely conflate, so that you know which one you are asking about.
+This article is not legal advice. It cannot tell you what is lawful where you live. It maps two systems that people often confuse, so you know which one you are asking about.
 
 ## Checklist
 
 - [ ] Community Guidelines read once, in full.
 - [ ] The "Your Local Laws" section noted.
-- [ ] Local rules for your jurisdiction identified.
+- [ ] Local rules for your country identified.
 - [ ] The stricter standard followed when they conflict.
 - [ ] Professional advice considered for anything borderline.
 - [ ] No reliance on "the platform allows it" as a defence.
-- [ ] Guidelines re-read after major changes.
-- [ ] Decisions documented.
+- [ ] Guidelines re-read after a major change.
+- [ ] Decisions written down.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 3 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
-- Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 17 December 2026).
+- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
+- Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).

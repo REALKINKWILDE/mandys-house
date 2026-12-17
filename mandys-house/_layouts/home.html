@@ -1,12 +1,13 @@
 ---
 layout: default
 title: "Mandy’s House — honest guides for new Stripchat models"
-description: "A former cam model's notes on starting out on Stripchat: setup, StripScore, pricing, privacy and building an income that lasts — checked by working models."
+description: "A former cam model's notes on starting out on Stripchat: setup, StripScore, pricing, privacy and building an income that lasts — with input from working models."
 body_class: "home"
 ---
 {%- assign starter = site.guides | where: 'level', 'starter' | sort: 'order' -%}
 {%- assign lead = starter | first -%}
 {%- assign briefs = starter | slice: 1, 6 -%}
+{%- assign setup = site.guides | where_exp: 'g', 'g.url contains "equipment-tech-setup"' | first -%}
 {%- assign myclub = site.guides | where: 'track', 'myclub' | sort: 'order' -%}
 {%- assign latest = site.posts | where_exp: 'p', "p.category != 'Roundup'" | slice: 0, 5 -%}
 {%- assign roundup = site.posts | where: 'category', 'Roundup' | first -%}
@@ -27,7 +28,7 @@ body_class: "home"
       <div class="hero__copy-inner">
         <p class="hero__kicker">
           <span class="hero__dot" aria-hidden="true"></span>
-          By a former cam model, checked by working ones
+          By a former cam model, with input from working models
         </p>
         <h1 class="hero__title">The honest guide to starting on <em>Stripchat</em>.</h1>
         <p class="hero__lede">
@@ -188,12 +189,13 @@ body_class: "home"
       </ol>
 
       {%- if myclub.size > 0 %}
-        <aside class="callout mt-xl">
+        <div class="callout mt-xl">
           <strong>Also in the house: the My.Club pathway.</strong>
-          {{ myclub.size }} guides for adding My.Club beside your Stripchat work: connecting
-          accounts, verification, payouts, the Digital Twin and keeping the rules straight.
+          My.Club is a separate subscription platform with its own operator, rules and payouts. Its
+          {{ myclub.size }} guides cover adding it beside your Stripchat work: connecting accounts,
+          verification, payouts, the Digital Twin and keeping the rules straight.
           <a href="{{ '/guides/myclub/' | relative_url }}">Open the My.Club pathway →</a>
-        </aside>
+        </div>
       {%- endif %}
     </div>
   </section>
@@ -361,11 +363,13 @@ body_class: "home"
           One lamp, one wall, a door that locks and a camera that isn't borrowed. The setup guides
           cover what actually shows on screen — and what you can stop worrying about.
         </p>
-        <p class="spread__meta">
-          <span>Starter · guide 04</span>
-          <span aria-hidden="true">·</span>
-          <span>3 min read</span>
-        </p>
+        {%- if setup %}
+          <p class="spread__meta">
+            <span>Starter · guide {{ setup.order | prepend: '0' | slice: -2, 2 }}</span>
+            <span aria-hidden="true">·</span>
+            <span>{{ setup.reading_time }} min read</span>
+          </p>
+        {%- endif %}
         <a
           class="btn btn--accent"
           href="{{ '/guides/starter/equipment-tech-setup/' | relative_url }}"
@@ -428,7 +432,34 @@ body_class: "home"
     </div>
   </section>
 
-  {%- comment -%} ── CHAPTER 05 · THE PROMISE ────────────────────────────{%- endcomment -%}
+  {%- comment -%} ── CHAPTER 05 · REFERENCE AND TRUST ─────────────────────{%- endcomment -%}
+  <section class="field field--paper chapter" aria-labelledby="reference-title">
+    <div class="wrap">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Check it yourself</p>
+          <h2 class="chapter__title" id="reference-title">Reference and <em>standards</em></h2>
+          <p class="chapter__lede">
+            The pages behind the guides: the reference shelf, the calculators, the hubs by problem,
+            and the public record of how this site is written and corrected.
+          </p>
+        </div>
+      </header>
+
+      <div class="hero__actions">
+        <a class="link-arrow" href="{{ '/resources/' | relative_url }}">Reference shelf →</a>
+        <a class="link-arrow" href="{{ '/tools/' | relative_url }}">Tools →</a>
+        <a class="link-arrow" href="{{ '/topics/' | relative_url }}">Start by problem →</a>
+        <a class="link-arrow" href="{{ '/editorial/' | relative_url }}">Editorial standards →</a>
+        <a class="link-arrow" href="{{ '/corrections/' | relative_url }}">Corrections log →</a>
+        <a class="link-arrow" href="{{ '/updates/' | relative_url }}">Updates →</a>
+        <a class="link-arrow" href="{{ '/community/' | relative_url }}">Community →</a>
+        <a class="link-arrow" href="{{ '/search/' | relative_url }}">Search the site →</a>
+      </div>
+    </div>
+  </section>
+
+  {%- comment -%} ── CHAPTER 06 · THE PROMISE ────────────────────────────{%- endcomment -%}
   <section class="field field--paper chapter" aria-labelledby="promise-title">
     <div class="wrap">
       <header class="chapter__head">
@@ -443,10 +474,10 @@ body_class: "home"
           <svg class="icon" aria-hidden="true">
             <use href="#i-shield"></use>
           </svg>
-          <h3>Stripchat only</h3>
+          <h3>Stripchat first</h3>
           <p>
-            No cross-platform filler, no “try this other site” advice. Everything here is about one
-            platform.
+            One live platform, plus My.Club as a clearly separate subscription platform. No other
+            camsite filler, no “try this other site” advice.
           </p>
         </div>
         <div class="promise__item">

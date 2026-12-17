@@ -5,108 +5,91 @@ updated: 2026-10-27
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 56
-description: "Most social numbers feel like progress but do not pay you. Five do. Track those, ignore the rest, and spend your time on what brings people in."
-reading_time: 3
+description: "Impressions and likes feel like progress but do not pay you. Track five numbers that link social posts to paying viewers, and ignore the rest."
+reading_time: 4
 layout: post
 ---
-Every platform gives you a dashboard full of numbers that feel like progress. Impressions,
-reach, likes, saves, shares — none of them pay you. Five do. Track those and ignore the rest.
+Each platform shows you a dashboard of impressions, reach, likes, saves and shares. Most of these numbers feel like progress. None of them pay you. Five numbers connect a post to income. Track those and ignore the rest.
 
 ## The five
 
-**1. Profile clicks.** How many people left the platform to look at you. This is the only
-"reach" number that means someone moved toward you.
+1. **Profile clicks.** How many people left the platform to look at your profile. This is the only reach number that shows someone moved toward you.
+2. **Follows.** People who asked to be told when you are live. Not likes. Follows.
+3. **Stream entries.** How many followers clicked into your room. The gap between this number and the one before it is your profile conversion.
+4. **Paying users.** The number of people who tipped, not the amount. The Earnings page has a Paying Users tab. It shows each user's tips by source, the date of the last tip and the total tokens.
+5. **Repeat pays.** How many of last week's tippers tipped again. This is retention. It decides whether you have a business or a run of good luck.
 
-**2. Follows.** People who asked to be told when you are live. Not likes — follows.
+Every other number is a diagnostic, not a target. A high impression count with no clicks tells you that the post reached people who did not care. That is worth knowing, but it is not a result.
 
-**3. Stream entries.** How many of those followers actually clicked into your room. The gap
-between this and the previous number is your profile conversion.
-
-**4. Paying users.** The count of people who tipped, not the amount. Stripchat's earnings
-page lists paying users with a breakdown by source and the date of their last tip.
-
-**5. Repeat pays.** How many of last week's tippers tipped again. This is retention, and it
-is the number that decides whether you have a business or a series of coincidences.
-
-Everything else is diagnostic, not a target.
-
-## Where to get each one
+## Where each number comes from
 
 | Number | Source |
 |---|---|
-| Profile clicks | Link-in-bio analytics, per-channel UTM |
-| Follows | Platform follower count, weekly |
-| Stream entries | Viewer count at the ten-minute mark |
-| Paying users | Stripchat earnings page → Paying Users |
-| Repeat pays | Same tab, sorted by last-tip date |
+| Profile clicks | Your link-in-bio analytics, with a tracking parameter on each channel |
+| Follows | Your follower count, recorded each week |
+| Stream entries | Viewer count 10 minutes after you go live |
+| Paying users | Earnings page, Paying Users tab |
+| Repeat pays | The same tab, sorted by the date of the last tip |
 
-Stripchat states that its earnings statistics update every 24 hours, so do not expect
-real-time numbers. Work weekly, not hourly.
+Stripchat says its earning statistics update every 24 hours. Expect a daily figure, not a live one. Work weekly, not hourly.
 
-## The ratios that reveal the problem
+## The ratios that show the problem
 
-Raw numbers hide the diagnosis. Compute these:
+- **Click rate** = profile clicks ÷ impressions. A low rate means the post did not attract clicks.
+- **Follow rate** = follows ÷ profile clicks. A low rate means the profile did not persuade.
+- **Entry rate** = stream entries ÷ follows. A low rate means the timing or the Topic.
+- **Tip rate** = paying users ÷ stream entries. A low rate means the room or the offer.
+- **Return rate** = repeat pays ÷ paying users. A low rate points at the experience, not the marketing.
 
-- **Click rate** = profile clicks ÷ impressions. Low means the hook is weak.
-- **Follow rate** = follows ÷ profile clicks. Low means the profile does not persuade.
-- **Entry rate** = stream entries ÷ follows notified. Low means the timing or the Topic.
-- **Tip rate** = paying users ÷ stream entries. Low means the room or the offer.
-- **Return rate** = repeat pays ÷ paying users. Low means the experience, not the marketing.
+Each ratio points at one stage. Fixing the wrong stage wastes months.
 
-Each ratio points at one stage. Fixing the wrong stage is why people spend months optimising
-discovery when their profile is the problem.
+## One tab, five columns
 
-## The one-tab method
-
-If dashboards overwhelm you, use one spreadsheet with five columns and one row per week.
-That is it. Eight weeks of five columns tells you more than any analytics tool will.
+Use one spreadsheet with 5 columns and one row per week. That is enough. Eight weeks of 5 columns will tell you more than an analytics tool.
 
 | Week | Clicks | Follows | Entries | Payers | Repeats |
 |---|---|---|---|---|---|
 | W1 | 42 | 11 | 6 | 2 | 0 |
 | W2 | 55 | 14 | 9 | 3 | 1 |
 
-(The numbers above are illustrative, not benchmarks. Yours will be different and that is
-not a verdict.)
+These numbers are examples, not benchmarks. Yours will differ, and a small number is not a verdict.
+
+## What to do with the result
+
+The ratio with the lowest score is your bottleneck. Change one thing that touches it, then wait 2 weeks before you read the numbers again.
+
+If the click rate is low, rewrite the hook or the image on your posts. If the follow rate is low, rewrite the first panel of your profile. If the entry rate is low, check whether your Topic and your usual hour match what you promised. If the return rate is low, look at the room, the welcome and the request you make at the end of a stream.
 
 ## Reading a flat week
 
-Before concluding anything:
+Before you conclude anything, check 4 things:
 
 - **Was it a holiday?** Seasonality is real.
-- **Did you change something?** If you changed three things, you cannot attribute anything.
+- **Did you change something?** If you changed 3 things, you cannot attribute the result.
 - **Were you live as often?** Hours are the denominator.
-- **Did you post less?** Traffic follows posting with a delay.
+- **Did you post less?** Traffic follows posting after a delay.
 
-Only after those four is "the strategy is not working" a fair conclusion.
+Only after those 4 checks is "the plan is not working" a fair conclusion.
 
-## The trap of platform-native metrics
+## Platform numbers are not income
 
-Impressions go up when a platform decides to show your post to more people. That is not
-your doing and it is not your income. The same post can get 50,000 impressions and three
-clicks. The three clicks are the truth.
+Impressions rise when a platform shows a post to more people. That is not your doing and it is not your income. A post can get 50,000 impressions and 3 clicks. The 3 clicks are the truth.
 
-## Reporting to yourself
+## A monthly note
 
-Once a month, write three sentences:
-
-1. What grew.
-2. What did not.
-3. What one thing you will test next month.
-
-Three sentences. Not a deck. The discipline is in the writing, not the volume.
+Once a month, write 3 sentences: what grew, what did not, and one thing you will test next month. The value is in the writing, not the length.
 
 ## Checklist
 
-- [ ] Five columns in a spreadsheet, one row per week.
-- [ ] UTM parameters on every channel.
-- [ ] Ratios computed, not just totals.
+- [ ] 5 columns in a spreadsheet, one row per week.
+- [ ] A tracking parameter on every channel.
+- [ ] Ratios worked out, not totals alone.
 - [ ] One stage identified as the bottleneck.
-- [ ] Native impressions not treated as success.
+- [ ] Platform impressions not treated as success.
 - [ ] Three-sentence monthly note written.
 
 ## Sources
 
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 17 December 2026).

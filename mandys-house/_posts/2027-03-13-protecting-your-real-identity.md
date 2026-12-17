@@ -9,124 +9,103 @@ description: "Most identity leaks are not dramatic. They happen because the same
 reading_time: 4
 layout: post
 ---
-Most identity leaks are not dramatic. They happen because the same photo appeared in two places, or
-a username was reused, or a delivery address was in a photo. This article is about the small overlaps
-that add up.
+Most identity leaks are not dramatic. A photo appears in two places. A username is reused. A parcel sits in the background of a shot. Small overlaps like these join your work identity to your private life.
 
-## The principle: two lives, one device
+You do not need to be untraceable. You need an ordinary search to come up empty. That takes separation in 5 places: your name, your contact details, your accounts, your images and your habits.
 
-The goal is not to be untraceable. It is to ensure that **nothing in your work identity points at
-your personal one**, and that ordinary searching does not connect them.
+## Keep your names apart
 
-That requires separation in five places: identity, contact, accounts, images, and habits.
+- Choose a stage name that is not a version of your real name. Avoid childhood nicknames, initials and birth years.
+- Pick a look that you have never posted on a personal account. This is harder than it sounds, and it is the most common leak.
+- Leave out details that narrow you down. Your town, your employer, your course and your pet's name all help a stranger.
 
-## Identity
+## Separate your contact details
 
-- **A stage name** that is not a variation of your real one, a childhood nickname, or your initials
-  plus a birth year.
-- **A face-visible look** you have not posted on personal accounts. This is harder than it sounds,
-  and it is the most common leak vector.
-- **No shared details** — your town, your job, your course, your dog's name.
+- Use a work email address with no link to your legal name.
+- Do not give out a personal phone number. Use platform messages instead.
+- Do not share calendars or cloud folders with your work accounts.
+- Use a password manager. A separate identity should not mean reused passwords.
 
-## Contact
+## Create new accounts
 
-- **A dedicated email address** used only for this work, separate from anything linked to your legal
-  name.
-- **No personal phone number**, ever. Use platform messaging, not SMS.
-- **No shared calendars or cloud accounts.**
-- **A password manager**, so the separate identity does not mean reused passwords.
+Create social accounts from the work email address. Import no contacts, and do not sync your phone book.
 
-## Accounts
+Do not connect a work account to the same outside services as a personal account. A "sign in with" button can link two identities without telling you.
 
-- **New social accounts**, created from the work email, with no imported contacts and no phone
-  contact sync.
-- **Do not connect accounts** to the same third-party services as your personal ones. "Sign in with
-  Google" links identities silently.
-- **Two-factor authentication** on all of them, on separate recovery options.
-- **Different profile photos** from anything personal.
+Turn on two-factor authentication (2FA) for every account. Stripchat's Help Centre explains how 2FA works on the platform. Set recovery details that do not lead back to your private email address.
 
-## Images
+## Check every image
 
-- **Strip metadata** before uploading anything public. Location, device and timestamps travel with
-  files.
-- **Check reflections** — mirrors, windows, screens, glasses.
-- **Check backgrounds** for post, parcels, documents, distinctive furniture, view.
-- **Never reuse a photo** between the work identity and the personal one. Reverse image search
-  connects them in seconds.
+Remove the hidden information that every camera file carries (metadata) before you upload. Location, device and time travel with the file.
 
-## Habits
+- Check reflections in mirrors, windows, screens and glasses.
+- Check the background for post, parcels, documents and furniture that names the room.
+- Never reuse one photo between the two identities. An image search can find the match in seconds.
 
-This is the part that decides whether all of the above holds:
+## Watch your habits
 
-- **Do not post from the same device while logged into personal accounts.** Cross-posting is the
-  easiest mistake to make.
-- **Do not talk about your work identity on personal accounts**, even obliquely.
-- **Do not check your own profile from a personal device** logged into anything connected.
-- **Do not accept friend requests from people you know personally** without thinking about it first.
+Habits decide whether the rest of the work holds.
 
-## What geo-blocking does and does not do
+- Do not post from a device that is signed in to personal accounts.
+- Do not mention your work on personal accounts, even as a joke.
+- Do not open your own profile from a personal device.
+- Think before you accept a friend request from someone you know.
 
-Stripchat's geo-blocking feature hides your profile from countries and regions. It is useful, and
-the Help Centre notes it may reduce your traffic.
+## What geo-blocking can and cannot do
 
-It is not a shield:
+Stripchat's [geo-blocking feature](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) hides your profile from countries and regions. The Help Centre says the setting may reduce your traffic.
 
-- **VPNs defeat it.**
-- **Content can be copied and redistributed.**
-- **It says nothing about search engines.**
+Geo-blocking is a limited control. It does not guarantee anonymity:
 
-Use it, and do not rely on it.
+- A VPN can get around a country block.
+- Viewers can copy and share content.
+- Geo-blocking does nothing about search engines.
 
-## The search test
+Use the setting. Do not treat it as a shield.
 
-Once a quarter:
+## Run the search test
 
-1. **Search your stage name.** Note every result.
-2. **Search your real name plus one detail** (your town, your job). Note whether your work identity
-   appears in the results.
-3. **Reverse image search** one work photo and one personal photo. If they connect, change the
-   photos.
+Do this once every 3 months:
 
-That third test is the one people skip and the one most likely to find the leak.
+1. Search your stage name. Write down every result.
+2. Search your real name with one detail, such as your town.
+3. Search one work photo and one personal photo by image.
 
-## If someone connects the dots
+The image test is the one people skip. It is also the one most likely to find a leak.
 
-- **Do not confirm it.** Denial is not dishonesty here; it is a boundary.
-- **Do not engage** with the person who raised it.
-- **Document** what was said and where.
-- **Review** what made the connection possible, and fix it.
-- **Consider local advice** if it is threatening rather than awkward.
+## If someone joins the dots
 
-## The family and work question
+- Do not confirm the link.
+- Do not argue with the person who raised it.
+- Save what they said, and where they said it.
+- Find what made the link possible, then fix it.
+- Get local advice if the message is a threat.
 
-You may choose to tell some people and not others, and you may change your mind. What matters is
-that the decision is yours and is not forced by an accidental revelation.
+## Family, friends and work
 
-Practical protection:
+You can tell some people and not others. You can also change your mind later. What matters is that you decide, and not an accidental reveal.
 
-- **Separate bank accounts**, if you can.
-- **A separate delivery address** for work equipment, if you buy any.
-- **A clear story** you are comfortable telling if a colleague or relative asks about your schedule.
+- Keep a separate bank account if you can.
+- Use a separate delivery address for work equipment.
+- Prepare one short answer for questions about your schedule.
 
 ## The honest limit
 
-A determined person with time, skill and a grudge can often find a link. You are not trying to defeat
-that person; you are trying to make sure the ordinary, lazy, accidental path does not reveal you. That
-is achievable, and it is what all of the above is for.
+A determined person with time and skill can often find a link. You will not stop that person. You can block the easy, accidental path. That goal is realistic, and it is what all of this work is for.
 
 ## Checklist
 
-- [ ] Stage name unconnected to real name.
-- [ ] Dedicated email and phone policy.
-- [ ] Separate social accounts, no contact imports.
-- [ ] No "sign in with" crossover.
-- [ ] Metadata stripped from all uploads.
-- [ ] No photo reuse between identities.
-- [ ] Quarterly name and reverse-image search.
-- [ ] Story prepared for casual questions.
+- [ ] Stage name unconnected to your real name.
+- [ ] Work email address and phone rule in place.
+- [ ] Separate social accounts, with no contact imports.
+- [ ] No "sign in with" links between identities.
+- [ ] Metadata removed from every upload.
+- [ ] No photo reused between identities.
+- [ ] Name and image search done every 3 months.
+- [ ] Short answer ready for casual questions.
 
 ## Sources
 
-- Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 3 December 2026).
+- Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).

@@ -6,107 +6,100 @@ category: "Industry Updates"
 category_slug: industry-updates
 day: 217
 description: "Subscription fatigue is real: people keep a limited number of monthly charges, and a new one has to replace an old one. What that means for your tiers."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-"Subscription fatigue" describes a real behaviour without needing a market study: people have a
-limited number of monthly charges they are willing to keep, and each new one has to displace
-something. That has direct consequences for a Fan Club.
+"Subscription fatigue" describes a behaviour you can see without a market study. People keep a limited number of monthly charges, and each new charge has to replace something. That has direct effects on a Fan Club.
+
+No one has a reliable public number for this. Treat the idea as a way to think, not as a statistic.
 
 ## The behaviour, plainly
 
-- **A subscriber has a mental budget**, not a financial one, for recurring charges.
-- **Cancelling is easier than starting.** It is one click and no conversation.
-- **The question at renewal is not "do I like this?"** It is "do I still want this more than the
-  other things I already have?"
-- **Forgotten subscriptions get cancelled aggressively** when someone reviews their statement.
+- A subscriber has a mental budget for recurring charges, separate from the money available.
+- Cancelling is easier than starting. It takes one click and no conversation.
+- At renewal, the question is not "do I like this?" It is "do I want this more than the other charges I already have?"
+- Forgotten subscriptions get cancelled fast when someone reads their statement.
 
-None of that is a criticism of subscription businesses. It is the environment they operate in.
+None of that is a criticism of subscriptions. It is the conditions they run in.
 
-## What it means for a Fan Club
+## What a Fan Club gives you
 
-Stripchat's Fan Club gives you **three tiers**, with subscription paid monthly or upfront for **3, 6
-or 12 months**, a badge in the room, and perks that are entirely up to you. You set the prices, and
-you can adjust them at any time.
+Stripchat's [Fan Club help article](https://support.stripchat.com/hc/en-us/articles/4410734539665-What-is-Stripchat-Fan-Club-and-how-does-it-work) describes the mechanics:
 
-In a fatigued market, three consequences follow:
+- Fan Club has 3 subscription tiers: Soldier, Lord and Prince.
+- Subscribers pay monthly, or upfront for 3, 6 or 12 months.
+- Each tier carries a badge in the chat room.
+- You set the price for each tier, and you can change it at any time.
+- Perks are up to you. They can include Fan Club photos and videos, private messaging, and discounts on your Tip Menu or Private shows. They can also include free spying on Private shows, if you allow spying.
 
-**1. One tier is often enough to start.** Three tiers multiply decisions. If someone cannot tell the
-difference between them in five seconds, they will not choose.
+## What fatigue means for your tiers
 
-**2. The perk must be nameable.** "Access" is not a perk. "A new album on the first of the month" is.
+**1. One tier is often enough to start.** Three tiers multiply the decisions a subscriber has to make. If someone cannot see the difference in 5 seconds, they will not choose.
 
-**3. Delivery must be predictable.** A subscription whose value arrives irregularly feels like a
-charge, not a benefit.
+**2. A perk needs a name.** "Access" is not a perk. "A new album on the first of the month" is.
 
-## The anti-fatigue design
+**3. Delivery needs to be predictable.** A subscription whose value arrives at random feels like a charge, not a benefit.
 
-**One unmistakable thing per tier.** Badge plus album. Badge plus early access. Badge plus one
-priority reply.
+## Design that resists fatigue
 
-**A delivery date.** First of the month, every month. People remember rhythms.
+**One clear thing per tier.** Badge plus album. Badge plus early access. Badge plus one priority reply.
 
-**A reason to stay that is not guilt.** Content, recognition, access — not "I'll be sad if you go".
+**A delivery date.** The first of the month, every month. People remember rhythms.
 
-**Price honesty.** If you raise it, say so before the renewal. A surprise rise is the fastest route to
-a cancellation.
+**A reason to stay that is not guilt.** Content, recognition, access. Not "I will be sad if you go".
 
-**No dark patterns.** No hidden auto-renewal, no "cancel by email", no fake scarcity at renewal. The
-platform's subscription mechanics are what they are; do not add tricks on top.
+**Honest prices.** If you raise a price, say so before the renewal. A surprise rise is the fastest route to a cancellation.
 
-## What fatigue looks like in the data
+**No tricks.** No hidden renewal, no fake scarcity at renewal time. Stripchat's subscription mechanics are what they are. Do not add pressure on top.
 
-You cannot see other people's subscriptions, but you can see your own patterns:
+## What fatigue looks like in your numbers
 
-- **Renewal rate** — of last month's members, how many are still members?
-- **Tenure** — are members lasting one month, three, twelve?
-- **Downgrades** — are people moving from a high tier to a low one rather than leaving?
-- **Silent lapsing** — members who never message and then vanish.
+You cannot see other people's subscriptions. You can see your own patterns:
 
-The last one is the fatigue signal: they did not decide to leave you, they decided to reduce charges.
+- **Renewal rate.** Of last month's members, how many are still members?
+- **Tenure.** Do members last 1 month, 3 months or 12?
+- **Downgrades.** Are people moving to a lower tier instead of leaving?
+- **Silent lapsing.** Members who never message, then vanish.
 
-## The response to a member who lapses
+The last one is the fatigue signal. Those people did not decide to leave you. They decided to cut a charge.
 
-- **Do not chase with a discount.** That rewards leaving.
-- **Do not guilt.** It confirms the decision.
-- **Ask once, softly, if they want to say why.** Part 26 of this month covers the wording.
-- **Leave the door open.** A current schedule and a recent Feed post.
+## When a member lapses
 
-Some will return. Many will not. That is not a verdict on your tier structure.
+- Do not chase with a discount. It rewards leaving.
+- Do not use guilt. It confirms the decision.
+- Ask once, lightly, whether they want to say why.
+- Leave the door open. A current schedule and a recent Feed post do that.
 
-## The 12-month option as an anti-fatigue tool
+Some will return. Many will not. That is not a verdict on your tiers.
 
-Upfront 3, 6 and 12-month subscriptions exist, and they solve fatigue in the obvious way: one charge
-instead of twelve decisions.
+## Long subscriptions
 
-They also lock you in. A 12-month tier should contain only perks you are certain you can deliver for
-twelve months. If in doubt, offer 90 days.
+Upfront 3, 6 and 12-month options exist, and they solve fatigue in an obvious way. You get one charge instead of 12 decisions.
 
-## What the trend does not justify
+They also tie you down. A 12-month tier should hold only perks you are sure you can deliver for 12 months. If you are unsure, offer 3 months.
 
-- **Removing subscriptions entirely.** A predictable base is still the most valuable income shape
-  available.
-- **Discounting to retain.** It buys a month, not a habit.
-- **Adding tiers to look substantial.** More choice is more fatigue.
+One more detail from the Help Centre: if you suspend your Fan Club, existing subscribers keep their membership until they cancel it themselves.
 
-## The honest summary
+## What this does not justify
 
-Subscriptions are harder to keep than they used to be, and the fix is not cleverer marketing. It is
-fewer, clearer, more predictable things — delivered on a date, with a name you can say out loud.
+- **Removing subscriptions.** A predictable base is still the most useful income shape you can build.
+- **Discounting to keep people.** A discount buys a month, not a habit.
+- **Adding tiers to look bigger.** More choice means more fatigue.
 
 ## Checklist
 
 - [ ] Tier count justified, not maximal.
-- [ ] Each perk nameable in five words.
+- [ ] Each perk described in 5 words.
 - [ ] Delivery date fixed.
 - [ ] Renewal rate tracked.
 - [ ] Tenure tracked.
 - [ ] Lapsed members left with the door open.
-- [ ] No discount-chasing.
-- [ ] Long subscriptions matched to sustainable perks.
+- [ ] No discount chasing.
+- [ ] Long subscriptions matched to perks you can keep.
 
 ## Sources
 
-- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 3 December 2026).
-- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Stripchat Fan Club and how does it work?](https://support.stripchat.com/hc/en-us/articles/4410734539665-What-is-Stripchat-Fan-Club-and-how-does-it-work) (checked 17 December 2026).
+- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).

@@ -5,112 +5,101 @@ updated: 2027-02-20
 category: "Tech & Production"
 category_slug: tech-and-production
 day: 172
-description: "A power cut during a stream is rare and memorable. You vanish mid-sentence, the room keeps watching a frozen frame, and nobody knows whether you are coming back."
-reading_time: 3
+description: "A power cut stops the stream and leaves viewers watching a frozen frame. A laptop battery, a charged phone and a ready message shorten the pause."
+reading_time: 4
 layout: post
 ---
-A power cut during a stream is rare and memorable. You vanish mid-sentence, the room keeps
-watching a frozen frame, and nobody knows whether you are coming back. A small amount of planning
-turns a disaster into a two-minute interruption.
+A power cut ends the stream in the middle of a sentence. Viewers can see a frozen frame until the platform closes the broadcast. A small plan turns a lost night into a short pause.
 
-## What actually happens in a cut
+## What happens in a cut
 
-- **The stream stops.** Not pauses — stops.
-- **The broadcast may remain "live"** on the platform until it times out.
-- **Your recording, if any, is truncated** or lost.
-- **Your audience sees nothing**, with no explanation.
+- The stream stops. It does not pause.
+- The broadcast can stay marked as live for a short time.
+- A local recording can end early or be lost.
+- Viewers get no explanation.
 
-The last one is the part you can fix.
+The last point is the one you control.
 
 ## The cheapest protection, in order
 
-**1. A laptop instead of a desktop.** A laptop has a built-in battery, which is a free UPS. If you
-stream from a laptop, a short outage does not interrupt you at all.
+1. Stream from a laptop. Its battery works as a small backup supply, so a short cut does not stop the show.
+2. Install the Stripchat web app on your phone. Stripchat offers its mobile version as a progressive web app (PWA) for iOS and Android. Open stripchat.com in the phone browser and tap the install banner above the header. Stripchat says it does not offer a standalone app through app stores, so do not install any app that claims to be one.
+3. Add a UPS for a desktop. A UPS (uninterruptible power supply) runs a computer and router for a few minutes. That is enough time to end the stream and post a message.
+4. Use surge protection. A spike can damage equipment even when the power supply stays on.
 
-**2. A phone with the PWA installed.** Part 7 covers this. It is not a replacement rig, but it lets
-you tell people what happened.
+## The order of what to do
 
-**3. A UPS** — an uninterruptible power supply — for a desktop setup. A modest one runs a computer
-and router for a few minutes, which is enough to end the stream properly and post a message.
+If the power fails and you have a minute:
 
-**4. Surge protection.** Not backup, but the cheaper half of the same problem: a spike that kills
-your equipment is worse than an outage.
+1. End the broadcast in the Broadcast Center, if the battery still allows it.
+2. Post one line on your Feed from your phone.
+3. Note the time.
 
-## The order of what to save
+## The message to keep ready
 
-If the power goes and you have a couple of minutes:
+Save this on your phone:
 
-1. **End the stream properly** if you can.
-2. **Post on the Feed** — one line, from the phone.
-3. **Note the time.**
-4. **Do not troubleshoot the computer** while it is on battery.
+> "Power cut. I will post when I am back online."
 
-That is the whole plan. The audience is the priority; the machine can wait.
+Feed is the section where users see your activity and your own posts. Users who have you in Favorites get a notification about Feed updates, so a Feed post reaches the people most likely to be waiting.
 
-## The message
+If you will be away for more than an hour, add a second post later.
 
-Keep one ready:
+## What a UPS can and cannot do
 
-> "Power cut — sorry, back as soon as it's back. Will post when I'm on."
+A UPS keeps the computer and router alive for a few minutes. That protects the machine from a hard shutdown and gives you time to end the broadcast.
 
-Post it to the Feed, which reaches users who have you in your Favorites. If it is going to be
-longer than an hour, update the schedule panel.
+A UPS does not keep a show running through a long outage. Size it for a clean shutdown, not for the stream.
 
-## What a UPS does and does not do
+## Protect the rest of the setup
 
-**Does:** keeps the machine and router alive for a few minutes, prevents a hard shutdown, gives you
-time to end cleanly.
+- Put a surge protector in front of the computer, router and lights.
+- Keep a charged power bank for the phone.
+- Keep a copy of your OBS scene collection and presets somewhere else.
+- Route cables so nobody trips over them in the dark.
 
-**Does not:** keep you streaming for an hour. Do not plan to continue through an outage.
+## After the power returns
 
-Size it for the shutdown, not for the stream.
+1. Check in the Broadcast Center that the old stream has ended.
+2. Check the camera and audio devices. A USB device sometimes needs to be connected again.
+3. Record a short test clip before you go live.
+4. Say in one sentence what happened.
+5. Start the show.
 
-## Protecting the rest of the setup
+Do not apologise for the whole show. One line is enough.
 
-- **Surge protector for everything**, not just the computer.
-- **Cable management that does not strain connectors** (Part 20 covers this).
-- **A charged power bank** for the phone, so the backup is actually usable.
-- **Nothing important on a single drive.** Stream setup files, overlays, and presets should be
-  backed up somewhere else.
+## Tell viewers what to expect
 
-## The recovery
+If the cut was long, update your schedule or post a second Feed line before you go live. A short message that gives a new time helps more than an apology.
 
-After the power returns:
-
-1. **Check the stream is actually stopped** in the Broadcast Centre.
-2. **Boot and check the camera and audio devices** — USB devices sometimes need replugging.
-3. **Run the short test** from Part 18 before going back live.
-4. **Say what happened** in one sentence when you return.
-5. **Do not apologise for ten minutes.** One line, then the show.
+Do not share the reason in detail. "Power cut, back tomorrow at the usual time" tells people what they need and keeps your private life private.
 
 ## What not to do
 
-- **Stream from a desktop with no protection and no plan.** Fine until it is not.
-- **Try to continue on battery** if the connection has dropped anyway.
-- **Leave the old stream "running"** while you set up a new one.
-- **Buy a huge UPS** before buying a surge protector.
+- Do not try to continue a stream that has already dropped.
+- Do not leave an old broadcast running while you start a new one.
+- Do not buy a large UPS before you own a surge protector.
+- Do not keep the only copy of your presets on the streaming computer.
 
-## The honest assessment
+## Small outages, small cost
 
-Most models do not need a UPS. They need a laptop, a charged phone, and a prepared sentence. Those
-three things cover 95% of outages at almost no cost.
+Most setups need 3 things: a laptop or a small UPS, a charged phone and a prepared sentence. Those cover a short cut at almost no cost.
 
-If you run a desktop, a modest UPS is a sensible one-time purchase — and it is still cheaper than
-the stream you lose on a Saturday night.
+If you run a desktop, a modest UPS is a sensible one-time purchase. It is cheaper than a lost show on a busy night.
 
 ## Checklist
 
-- [ ] Phone charged and PWA installed.
-- [ ] Feed message drafted.
+- [ ] Phone charged and the Stripchat web app installed.
+- [ ] Feed message drafted and saved.
 - [ ] Surge protection in place.
-- [ ] UPS considered if desktop.
+- [ ] UPS considered if I use a desktop.
 - [ ] Recovery steps written down.
-- [ ] Backup of presets and overlays.
+- [ ] Copy of presets and overlays kept elsewhere.
 - [ ] Return message prepared.
-- [ ] No plan to stream through an outage.
+- [ ] No plan to stream through a long outage.
 
 ## Sources
 
-- Stripchat Help Centre — [Does Stripchat have a mobile app?](https://support.stripchat.com/hc/en-us/articles/48746852616721-Does-Stripchat-have-a-mobile-app) (checked 3 December 2026).
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
-- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 3 December 2026).
+- Stripchat Help Centre — [Does Stripchat have a mobile app?](https://support.stripchat.com/hc/en-us/articles/48746852616721-Does-Stripchat-have-a-mobile-app) (checked 17 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 17 December 2026).

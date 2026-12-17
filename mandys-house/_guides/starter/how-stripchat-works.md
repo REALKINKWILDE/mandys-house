@@ -50,7 +50,7 @@ For a model, the cost is time and effort rather than money, and payout fees and 
 
 Stripchat's Help Centre states that **1 token is worth USD 0.05 to the model**, and every price you set uses that value.
 
-Example: a menu item priced at 30 tokens returns USD 1.50 before tax. The calculation is 30 × USD 0.05 = USD 1.50.
+Example: a menu item priced at 30 tokens returns USD 1.50 before tax. The calculation is 30 × USD 0.05 = USD 1.50. The [token calculator]({{ '/tools/token-calculator/' | relative_url }}) converts a price in either direction, tokens to USD or USD to tokens.
 
 The value is not take-home pay, because tax, currency conversion and payout fees come later. The value is also not the price the viewer paid, because token package prices vary with package size.
 

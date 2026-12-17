@@ -4,117 +4,110 @@ date: "2027-06-15"
 updated: "2027-06-15"
 category: "Safety & Legal"
 title: "Metadata and your uploads"
-description: "Every photo from a phone carries a small file of hidden information: when it was taken, on what device, and — if location services were on — roughly where."
+description: "Every phone photo carries a hidden file of data: when it was taken, on which device and, if location was on, roughly where. Remove it before you upload."
 status: "published"
 ---
 
 # Metadata and your uploads
 
-Every photo from a phone carries a small file of hidden information: when it was taken, on what
-device, and — if location services were on — roughly where. That file travels with the image unless
-you remove it.
+Every photo from a phone carries a hidden file of data. That data records when the photo was taken and on which device. If location services were on, the data also records roughly where you were.
 
-## What is in there
+The file travels with the image until someone removes it. That hidden data is called metadata.
 
-**EXIF data** typically includes:
+## What the file holds
 
-- **Date and time**, to the second.
-- **Device make and model.**
-- **Camera settings.**
-- **GPS coordinates**, if location was enabled.
-- **Sometimes software and editing history.**
+Photo metadata usually includes:
 
-For a video, there is similar embedded data, plus creation timestamps.
+- The date and time, to the second.
+- The make and model of the device.
+- Camera settings.
+- GPS coordinates, if location was on.
+- Sometimes the software used and the edit history.
 
-None of that is visible when you look at the picture. All of it is readable by anyone who downloads
-the file.
+A video carries similar data, plus creation times.
 
-## Why it matters more than it sounds
+None of this shows when you look at the picture. Anyone who downloads the file can read all of it.
 
-- **Two photos taken at the same place at different times** can be linked by coordinates.
-- **A timestamp** can be matched against something else you posted publicly.
-- **A device model**, combined with other details, narrows things down.
-- **A file posted to one platform and reposted elsewhere** carries its metadata along the way.
+## Why small details matter
 
-The platform's rules on personal information apply to images as much as to text, and coordinates are
-personal information.
+- Two photos taken in the same place at different times can link by coordinates.
+- A time stamp can match a moment you posted about somewhere else.
+- A device model, with other details, narrows a search.
+- A file that moves from one site to another keeps its data on the way.
 
-## How to strip it
+Stripchat's Community Guidelines treat personal information as protected. GPS coordinates are personal information.
 
-**The reliable method: re-encode.** Opening an image in an editor and exporting it usually drops
-metadata. That is why screenshots are metadata-free — they are new files.
+## How to remove it
 
-Options:
+The reliable method is to re-encode the file. Open the image in an editor and export a new copy. Exporting usually drops the data. Screenshots work for the same reason: they are new files.
 
-- **A metadata removal tool** that processes a folder in bulk. Best for regular use.
-- **Your editor's export**, which typically strips by default.
-- **A screenshot**, for a single image in a hurry — crude but effective, at the cost of quality.
-- **Phone settings**: disabling location for the camera app prevents GPS data being written in the
-  first place.
+Your options:
 
-The last one is the best default. Prevention beats scrubbing.
+- A metadata removal tool that processes a whole folder at once. Best for regular use.
+- Your editor's export, which usually removes the data by default.
+- A screenshot, for one image in a hurry. It costs quality, but it works.
+- Phone settings. Turn location off for the camera app, and the phone writes no GPS data.
 
-## The batch habit
+The phone setting is the best default. Prevention is easier than cleaning up.
 
-Build it into your export step:
+## Make it a habit
 
-1. **Export** from your editor.
-2. **Run the folder** through the stripping tool.
-3. **Check one file** occasionally, using a metadata viewer, to confirm the tool works.
-4. **Then upload.**
+Build the step into every export:
 
-One extra step, thirty seconds, and it is done for everything in the folder.
+1. Export the file from your editor.
+2. Run the folder through the removal tool.
+3. Check one file with a metadata viewer, so you know the tool works.
+4. Upload the folder.
 
-## What platforms do
+The step takes about 30 seconds. It covers every file in the folder.
 
-Some social platforms strip metadata on upload. Some do not. Some strip location but keep other
-fields. The behaviour changes, and it varies by file type.
+## What other sites do
 
-**Do not rely on it.** Treat stripping as your job, because it is the only part you control.
+Some social platforms remove metadata on upload. Some do not. Some remove location but keep other fields. The behaviour changes, and it varies by file type.
 
-## The other metadata people forget
+Do not depend on it. Removing metadata is your job, because it is the only part you control.
 
-- **File names.** "IMG_20260605_143022.jpg" contains a date. "Work CV final.pdf" contains an
-  identity.
-- **Document properties.** Some editors embed your name or device in the file.
-- **Titles and descriptions** you write yourself, which can contain more than you meant.
-- **Screenshots of screens**, which may include notification previews in the corner.
+## The details people forget
 
-Rename before uploading, and look at the whole frame.
+- File names. "IMG_20260605_143022.jpg" contains a date. "Work CV final.pdf" contains an identity.
+- Document properties. Some editors write your name or device into the file.
+- Titles and descriptions you write yourself. They can say more than you meant.
+- Screenshots of screens, which may show notification previews in the corner.
 
-## Videos are worse
+Rename files before you upload. Then look at the whole frame, not just the subject.
 
-- **More fields**, including creation time and device.
-- **Larger files** that get re-uploaded and re-hosted, each hop possibly preserving metadata.
-- **Recordings from OBS** carry their own file metadata.
+## Video needs the same care
 
-The same rule applies: strip before publishing, and check one file.
+- Video files hold more fields, including creation time and device.
+- Large files get re-uploaded and re-hosted. Each copy may keep the data.
+- Recordings from streaming software carry their own file data.
 
-## What to do if you already published something
+The rule is the same for video: remove the data before you publish, then check one file.
 
-- **Remove the post**, then re-upload a stripped version.
-- **Remember that copies may already exist** with the metadata intact.
-- **Act on the assumption that the data is out.** If it was your address, that is a safety matter,
-  not a tidy-up.
-- **Check future uploads**, because the habit is the actual fix.
+## If you already published something
+
+- Remove the post, then upload a clean copy.
+- Expect that copies may already exist with the data intact.
+- Treat the data as public. If the data was your address, this is a safety problem, not a tidy-up.
+- Check your next uploads. The habit is the real fix.
 
 ## The simple rule
 
-If you would not publish your street name in the caption, do not publish it in the file either.
+If you would not write your street name in the caption, do not publish it in the file either.
 
 ## Checklist
 
-- [ ] Location disabled for the camera app.
-- [ ] Metadata stripped as part of every export.
-- [ ] One file checked per batch to confirm the tool works.
+- [ ] Location off for the camera app.
+- [ ] Metadata removed during every export.
+- [ ] One file checked per batch, to confirm the tool works.
 - [ ] Files renamed before upload.
-- [ ] No document properties leaking a name.
-- [ ] Videos treated the same as photos.
-- [ ] Existing posts reviewed for embedded data.
-- [ ] Never relying on a platform to strip for you.
+- [ ] No document properties showing a name.
+- [ ] Video handled the same way as photos.
+- [ ] Existing posts checked for hidden data.
+- [ ] No reliance on a platform to remove data for you.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 3 December 2026).
-- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 17 December 2026).
+- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 17 December 2026).

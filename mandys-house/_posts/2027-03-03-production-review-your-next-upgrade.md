@@ -5,118 +5,125 @@ updated: 2027-03-03
 category: "Tech & Production"
 category_slug: tech-and-production
 day: 183
-description: "A month of technical work ends with a decision, not a shopping list. One upgrade, chosen because it fixes the thing that is actually limiting you."
-reading_time: 3
+description: "A month of technical work ends with one decision. Review your recordings, name the bottleneck and choose a single upgrade that fixes it."
+reading_time: 4
 layout: post
 ---
-A month of technical work ends with a decision, not a shopping list. One upgrade, chosen because it
-fixes the thing that is actually limiting you.
+A month of technical work should end with one choice, not a shopping list. Pick the change that fixes the fault you can actually see.
 
-## The five questions
+## Five questions
 
-Answer these before touching a retailer.
+Answer these before you open a shop page.
 
-**1. What do viewers complain about?**
-Sound, blur, buffering, "you froze". Their words point at the fix. Yours do not.
-
-**2. What does your own review say?**
-Watch ten minutes of your last stream — not live, afterwards. Audio first, then image, then
-stability.
-
-**3. What is the bottleneck, in order?**
-Connection, audio, light, camera. The first one that fails is the one to fix.
-
-**4. What would the upgrade cost, in money and in setup time?**
-A camera costs money. A cable costs money and five minutes. A microphone stand costs less and fixes
-more.
-
-**5. What would you stop doing to pay for it?**
-Not a financial question — an attention one. Every new piece of equipment adds a thing that can go
-wrong.
+1. What do viewers mention? Sound, blur, buffering, freezing. Their words point at the fault. Your guesses point at a purchase.
+2. What does your own recording show? Watch 10 minutes of your last stream afterwards. Audio first, then image, then stability.
+3. What is the first limit in the chain? Connection, audio, light, camera. Fix the first one that fails.
+4. What does the change cost in money and in setup time? A cable is cheap and takes minutes. A camera costs more and needs testing.
+5. What can go wrong after the change? Every new device adds a driver, a setting or a cable to check.
 
 ## The decision table
 
-| Symptom | Upgrade |
-|---|---|
-| Echo, hiss, "we can't hear you" | Microphone and placement |
-| Grainy, dark, flat image | Lighting |
-| Pixelation, freezing, dropped frames | Cable, router, or plan |
-| Soft image, stable stream | Camera |
+| Symptom | Change to make |
+| --- | --- |
+| Echo, hiss, "I cannot hear you" | Microphone and microphone placement |
+| Grainy, dark image | Lighting |
+| Pixelation, freezing, dropped frames | Cable, router or plan |
+| Soft image on a stable stream | Camera |
 | No manual control over exposure | Camera |
-| Everything fine, want variety | Second camera |
+| Everything works and you want variety | Second camera |
 
-Read the left column honestly. Most people are in row two and buy row four.
+Read the left column honestly. Many people sit in row 2 and buy row 4.
 
-## What to write down
+## The one-page rig note
 
-A single page, updated quarterly:
+Keep this page and update it every quarter:
 
 ```text
-Current rig: ______________
-Known weaknesses: ______________
-Last change (date + what): ______________
-Next upgrade (chosen): ______________
-Reason: ______________
+Current setup: ______
+Known weaknesses: ______
+Last change (date and what): ______
+Next change (chosen): ______
+Reason: ______
 ```
 
-Six lines. It stops the same decision being re-litigated every time you see a sale.
+Five lines. It stops the same decision from returning every time a sale appears.
 
-## The 30-day rule
+## The 30-day wait
 
-Before buying anything above a trivial cost:
+Before you buy anything expensive:
 
-- **Wait thirty days.** If the need is real, it survives. If it was a mood, it does not.
-- **During those thirty days**, do the free version: move the mic closer, add a blanket, run a
-  cable.
-- **Then buy** if the problem is still there.
+- Wait 30 days. A real need survives the wait.
+- Use the free version during the wait: move the microphone, add a blanket, run a cable.
+- Buy only if the fault is still there.
 
-Half of gear purchases are solved by a free change during the waiting period.
+Many purchases stop making sense during the wait.
 
 ## What "done" looks like
 
-Not "the best setup". A setup where:
+Not the best setup. A setup where:
 
-- **You can hear yourself clearly** in the recording.
-- **The image is correctly exposed and stable.**
-- **The stream does not stutter.**
-- **You can start in five minutes** without troubleshooting.
+- You hear yourself clearly in a recording.
+- The image is exposed correctly and stable.
+- The stream does not stutter.
+- You can start in 5 minutes without troubleshooting.
 
-That is a working rig. Everything above it is optional, and optional things should not be purchased
-under pressure.
+That is a working rig. Anything above it is optional, and optional purchases should not happen in a hurry.
 
-## The maintenance habit
+## When to break the 30-day rule
 
-Once a quarter:
+A fault that stops you streaming does not wait 30 days. If the camera fails, the microphone dies or the connection drops every night, fix it now.
 
-- **Clean the lens.**
-- **Check for software updates** in your maintenance window.
-- **Re-run your settings** if the room changed.
-- **Re-test the backup** — the phone, the spare cable, the second browser.
+The wait is for upgrades, not repairs. A broken device is a repair. A picture that is slightly soft is an upgrade decision.
 
-Maintenance is cheaper than replacement, and it is the part that gets skipped when streaming is
-going well.
+## What to do when nothing is wrong
 
-## The honest summary
+If the review finds no fault, change nothing. Add a line to the rig note: "No change this quarter". That note stops a sale from creating a problem you did not have.
 
-Your next upgrade is probably not a camera. It is probably a cable, a microphone stand, or a lamp —
-something that costs less than the thing you were about to buy and fixes the thing that is actually
-wrong.
+Use the saved money on a backup instead: a spare cable, a second light bulb or a charged power bank. A spare part fixes a bad night faster than a new camera.
 
-That is not a satisfying answer, and it is the correct one.
+## Score each part
+
+Give each part of the setup a score from 1 to 5:
+
+- Audio: can you hear every word clearly in a recording?
+- Light: is your face evenly lit, with no harsh shadow?
+- Image: is the picture sharp enough and stable?
+- Stability: did the stream run without a freeze?
+
+The lowest score is where the next change goes. If 2 scores tie, choose the cheaper fix first.
+
+## When to repeat the review
+
+Repeat the review every quarter, and after any change to the room, the computer or the connection. A setup that worked in winter can fail in summer when a window is open and a fan is running.
+
+The review takes 30 minutes. It costs nothing, and it prevents a purchase you do not need.
+
+## Quarterly maintenance
+
+- Clean the lens.
+- Check for software updates in your update hour.
+- Re-check your settings if the room has changed.
+- Test the backup: the phone, the spare cable, the second browser.
+
+## A worked example
+
+Suppose a viewer says the audio drops when you move. Example: the cause is a microphone cable pulled tight. The change is a longer cable and a slack loop, not a new microphone.
+
+Example: the image is grainy at night. The fix is a brighter, softer light near the camera. A camera purchase would add detail and noise.
 
 ## Checklist
 
-- [ ] Viewer complaints collected.
-- [ ] Ten minutes of own stream reviewed.
-- [ ] Bottleneck identified in order.
+- [ ] Viewer comments collected.
+- [ ] 10 minutes of my last stream reviewed.
+- [ ] First limit in the chain identified.
 - [ ] Cost and setup time estimated.
 - [ ] Wrong-row purchases ruled out.
-- [ ] Thirty-day wait started.
-- [ ] Free version attempted first.
-- [ ] Rig page updated.
+- [ ] 30-day wait started.
+- [ ] Free option tried first.
+- [ ] Rig note updated.
 
 ## Sources
 
-- Stripchat Help Centre — [How can I get the best stream quality?](https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat hacks: camera & room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (checked 3 December 2026).
-- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 3 December 2026).
+- Stripchat Help Centre — [How can I get the best stream quality?](https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat hacks: camera & room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (checked 17 December 2026).
+- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 17 December 2026).

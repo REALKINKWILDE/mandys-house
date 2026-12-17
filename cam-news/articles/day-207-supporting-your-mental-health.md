@@ -10,125 +10,104 @@ description: "This work has specific psychological pressures, and most advice ab
 
 # Supporting your mental health
 
-This work has specific psychological pressures, and most advice about "self-care" does not address
-them. What follows is practical: what the pressures are, what helps structurally, and when to get
-proper help.
+This work has specific psychological pressures. Most advice about self-care does not address them. This article covers what the pressures are, what helps in practice, and when to get proper help.
 
-## The pressures that are specific to this work
+## The pressures specific to this work
 
-**Constant emotional labour.** Being warm, attentive and responsive for hours is work, even when it
-looks like chatting.
+**Emotional labour.** Being warm, attentive and responsive for hours is work. It looks like chatting, and it is still work.
 
 **Isolation.** The job is often done alone, at night, with people you never meet.
 
-**Identity management.** Two lives, kept separate, with the constant low-level vigilance that
-requires.
+**Identity management.** Two separate lives need constant small vigilance, all day.
 
-**Comparison.** The platform shows you the top of the range, continuously, with no context about
-hours, costs or history.
+**Comparison.** The platform shows you the top of the range all day. It shows you no context: hours worked, costs paid or time taken.
 
-**Boundary load.** Requests arrive constantly; saying no is a skill you have to use every single day.
+**Boundary load.** Requests arrive constantly. Saying no is a skill you use every day.
 
-**Precarity.** Income varies, and there is no sick pay, no holiday pay, no manager.
+**Irregular income.** Money changes from month to month. There is no sick pay, no holiday pay and no manager.
 
-Naming these matters, because otherwise they read as personal failings rather than working
-conditions.
+Naming these pressures matters. Without a name, they read as personal failings. They are working conditions.
 
-## The structural protections
+## Protection that comes from design
 
-These are workload design, not mood management.
+These steps change your workload. They are not mood management.
 
-**1. A schedule you can keep.** The floor, not the ceiling. Stripchat states there is no penalty for
-taking days off, and that your StripScore will not go down.
+**1. A schedule you can keep.** Set the floor, not the ceiling. Stripchat's [StripScore article](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) states there are no penalties for taking days off, and the StripScore will not go down.
 
-**2. A response window.** "I answer messages on Sundays" is a boundary that makes the rest of the
-week survivable.
+**2. A reply window.** "I answer messages on Sundays" is a boundary. It makes the rest of the week easier.
 
-**3. A scope for Fan Club messaging.** A perk, not an inbox you owe.
+**3. Limits on Fan Club messages.** Fan Club messaging is a perk you offer. It is not an inbox you owe.
 
-**4. One part of your life that is not content.** A hobby, a place, a person. Not for privacy — for
-identity.
+**4. One part of your life that is not content.** A hobby, a place, a person. Not for privacy. For identity.
 
 **5. A peer.** Someone who does this work and does not need it explained.
 
-**6. An end to the day.** A ritual that marks "work is over": lights off, laptop closed, a walk.
+**6. An end to the day.** A routine that marks the finish: lights off, laptop closed, a walk.
 
-## The signs worth acting on
+## Signs worth acting on
 
-- **Dread before streams**, most weeks.
-- **Flatness during streams** you used to enjoy.
-- **Sleep that has changed** and stayed changed.
-- **Withdrawal** from friends, including online ones.
-- **Irritability** that spills into ordinary conversations.
-- **Using alcohol or spending** to manage the feeling.
-- **A sense of unreality** about your own life.
+- Dread before streams, most weeks.
+- Flatness during streams you used to enjoy.
+- Sleep that has changed, and stayed changed.
+- Withdrawal from friends, including online friends.
+- Irritability that spills into ordinary conversations.
+- Using alcohol or spending to manage a feeling.
+- A sense of unreality about your own life.
 
-Three or more, lasting weeks, is not a bad month. It is a signal.
+If 3 or more of these last for weeks, that is not a bad month. It is a signal.
 
-## What actually helps
+## What helps
 
-- **Reduce before you optimise.** Cut a stream before you try to make it better.
-- **Fix the sleep first.** Almost everything looks worse than it is at 4am.
-- **Tell one person.** Isolation is the amplifier.
-- **Move your body**, unremarkably. A walk counts.
-- **Stop reading about other people's income.**
-- **Take the break you are already considering.** You do not need permission, and there is no
-  penalty for days off.
+- Reduce before you optimise. Cut one stream before you try to improve it.
+- Fix sleep first. Almost everything looks worse than it is at 04:00.
+- Tell one person. Isolation makes everything louder.
+- Move your body, in a small way. A walk counts.
+- Stop reading about other people's income.
+- Take the break you are already considering. You do not need permission, and there is no penalty for days off.
 
 ## What does not help
 
-- **Working through it.** Burnout is not a discipline problem.
-- **Comparing your low point to someone's highlight reel.**
-- **"Self-care" that is really spending.** A candle is not a boundary.
-- **Decision-making in a bad week.** Quitting, rebranding, moving — all better decided later.
+- Working through it. Burnout is not a discipline problem.
+- Comparing your low point with someone's best week.
+- Self-care that is really spending. A candle is not a boundary.
+- Big decisions in a bad week. Quitting, rebranding or moving are better decided later.
 
 ## When to get professional help
 
-- **If it lasts more than a few weeks.**
-- **If it affects sleep, eating, or your ability to work.**
-- **If you have thoughts of harming yourself.** That is a reason to contact a professional or a crisis
-  line today, not a reason to push through.
-- **If you are relying on substances** to get through streams.
+- If it lasts more than a few weeks.
+- If it affects sleep, eating or your ability to work.
+- If you have thoughts of harming yourself. Contact a professional or a crisis line that day, and do not push through.
+- If you need alcohol or drugs to get through a stream.
 
-Stripchat's help pages are about the platform. They are not mental health support, and no article —
-including this one — is a substitute for a clinician.
+Stripchat's help pages cover the platform. They are not mental health support. No article, including this one, replaces a clinician.
 
-Find local services, or a crisis line in your country. If you are in immediate danger, contact
-emergency services.
+Find local services or a crisis line in your country. If you are in immediate danger, contact emergency services.
 
-## The money-anxiety loop
+## The money worry loop
 
-One specific trap: a quiet month producing both financial worry and the conclusion that you must work
-more, which produces worse streams, which produces a quieter month.
+One trap is common. A quiet month brings money worry and the idea that you must work more. Working more produces tired streams, and tired streams produce a quieter month.
 
-Break it by changing the variable that is not hours:
+Break the loop by changing something other than your hours:
 
-- **Raise one price** rather than adding a night.
-- **Ask a regular what they would pay for.**
-- **Deliver one better thing** instead of five more things.
+- Raise one price instead of adding a night.
+- Ask a regular what they would pay for.
+- Deliver one thing better instead of 5 things more.
 
-And if the money is genuinely short, that is a financial problem with financial solutions — a payment
-plan, a benefits check, a conversation with someone who does budgets. Not a reason to stream through
-exhaustion.
-
-## The one thing
-
-You are allowed to be a person who does this job, not a job that happens to a person. The schedule,
-the boundaries and the rest are how that stays true.
+If money is genuinely short, that is a money problem with money answers. A payment plan, a benefits check or a talk with someone who helps with budgets can all help. Streaming through exhaustion is not one of the answers.
 
 ## Checklist
 
-- [ ] Working conditions named, not internalised.
+- [ ] Pressures named as working conditions.
 - [ ] Schedule set at the floor.
-- [ ] Response window public.
+- [ ] Reply window stated in public.
 - [ ] One non-content part of life protected.
-- [ ] Peer identified.
-- [ ] End-of-day ritual in place.
+- [ ] A peer identified.
+- [ ] End-of-day routine in place.
 - [ ] Signs checked honestly.
-- [ ] Professional help sought if it persists.
+- [ ] Professional help booked if it lasts.
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
-- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 3 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 17 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).

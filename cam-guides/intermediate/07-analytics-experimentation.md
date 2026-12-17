@@ -45,7 +45,7 @@ Open the page from the token balance button, then Earnings, to see 4 panels at t
 | Private Show Rating | A 1 to 5 score and the votes | Why a viewer voted low |
 | My Performance | Average hourly income from your last 30 hours | Your week or your month |
 
-"My Performance" covers 30 hours, so one long private show moves it. Tokens History lists each transaction, and Paying Users groups tips by viewer, source and last tip date. Stripchat updates the page every 24 hours, and the filters cover this month, the previous 4 months or your whole history.
+"My Performance" covers 30 hours, so one long private show moves it. Tokens History lists each transaction, and Paying Users groups tips by viewer, source and last tip date. Stripchat updates the page every 24 hours, and the filters cover this month, the previous 4 months or your whole history. The [revenue per hour calculator]({{ '/tools/revenue-per-hour/' | relative_url }}) turns your own hours and tokens into a monthly range with every assumption visible.
 
 ## A diagnostic table for a quiet week
 
@@ -68,7 +68,7 @@ A menu fix has 2 parts. Make the item clear, and check that you would happily pe
 The only fair comparison is your own last 4 weeks, because 1 big night can mislead you.
 
 - Compare this week with your rolling 4-week average, since you cannot see a model who is having a slow month.
-- Do not compare with the top room or a model who started last month, because you cannot see her hours, regulars or luck.
+- Do not compare with the top room or a model who started last month, because you cannot see their hours, regulars or luck.
 - For larger samples and controlled tests, the [advanced data guide]({{ '/guides/advanced/data-experimentation-scale/' | relative_url }}) takes the same method further.
 
 ## When two numbers disagree

@@ -5,108 +5,100 @@ updated: 2027-05-06
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 247
-description: "Revenue is the largest component of StripScore, roughly 50 to 80% according to the platform's own description. Here is how to improve revenue per hour."
-reading_time: 3
+description: "Revenue is the largest part of StripScore, at roughly 50 to 80 per cent by Stripchat's own description. How the hourly figure works and what moves it."
+reading_time: 4
 layout: post
 ---
-Revenue is the largest component of StripScore — roughly 50–80% according to the platform's own
-description. That makes one question worth more than all the others combined: **what does revenue per
-hour actually mean, and how do you move it?**
+Revenue is the largest part of StripScore. Stripchat says it accounts for roughly 50 to 80 per cent of the score. That makes one question worth more than the rest: what does revenue per hour mean, and how do you change it?
 
 ## Two different numbers
 
-**Total revenue** is what you earned.
+**Total revenue** is what you earned. **Revenue per hour** is what you earned divided by the time it took.
 
-**Revenue per hour** is what you earned divided by the time it took.
+Stripchat says the score depends on how much you earn. The Earnings page names money made per hour over the long run as the most important element. The two numbers can move in opposite directions, and that difference is the point of this article.
 
-StripScore is described as depending on how much you earn, with the earnings page adding that hourly
-income is the most important element over the long run. The two numbers can move in opposite directions,
-and the distinction is the whole article.
-
-A model streaming forty hours for the same income as another streaming fifteen is not doing better. She
-is doing the same, more expensively.
+Example: two models each earn 10,000 tokens in a month. One streams 40 hours and the other streams 15. They earned the same money, and the second one spent far fewer hours to get it.
 
 ## Where the figure comes from
 
-The earnings page's **My Performance** panel shows average hourly income, calculated from your **last 30
-broadcast hours**. That is a moving average, so it responds faster than a monthly total, and it is worth
-watching as a trend rather than a verdict.
+Your Earnings page has a My Performance panel. The panel shows average hourly income, calculated from the tokens you earned in your last 30 hours of broadcasts.
 
-It is also the figure that most closely reflects what the ranking is looking at.
+The Help Centre gives an example: 30,000 tokens across 30 hours shows as 1,000 tokens per hour, with the USD equivalent beside it.
 
-## The four levers
+The figure is a rolling average, so it reacts faster than a monthly total. Watch it as a trend across a few weeks rather than as a verdict on one evening.
 
-Revenue per hour is a fraction. You can change the numerator, the denominator, or both.
+## Four ways to move it
 
-**1. Raise the numerator — pricing.** The menu, private rates, album prices. Covered in Month 3. This is
-the fastest lever and the one most models avoid.
+Revenue per hour is a fraction. You can change the top, the bottom or both.
 
-**2. Raise the numerator — conversion.** The share of viewers who spend. Profile, menu legibility, the
-first thirty seconds.
+**Raise your prices.** Menu items, private rates and album prices all sit at the top of the fraction. This is the fastest lever, and the one most models avoid for too long.
 
-**3. Lower the denominator — cut dead hours.** A quiet 2am slot that produces almost nothing is dragging
-the average down. Cutting it raises the figure without earning a penny more.
+**Improve conversion.** The share of viewers who spend depends on your profile, how readable your Tip Menu is, and the first minutes of a stream.
 
-**4. Raise both — retention.** Returning viewers spend more per hour because they skip the audition.
+**Work fewer hours, not more.** A slot that earns almost nothing pulls your average down. Removing it raises the figure without earning a single extra token.
 
-Notice that three of the four do not require you to work more. That is the useful part.
+**Keep viewers coming back.** Returning viewers spend sooner, because they do not need to decide who you are. Retention lifts the top of the fraction.
+
+Three of those 4 do not ask you to work longer. That is the part worth noticing.
 
 ## The dead-hours question
 
-Most models have one slot that produces very little. They keep it because it "might pick up", or because
-the schedule would look thin.
+Most models have one slot that earns very little. They keep it because it might improve, or because the schedule looks thin without it.
 
 Test it honestly:
 
-- **Track the slot for four weeks.** Tokens earned, hours streamed.
-- **Compare with your other slots.** Not against an ideal — against your own average.
-- **If it is below half your average**, cut it for a month and watch the overall figure.
+- Track the slot for 4 weeks. Record tokens and hours.
+- Compare it with your own average, not with anybody else's numbers.
+- If it sits well below half your average, drop it for a month and watch the overall figure.
 
-A model who cuts four dead hours a week and loses 3% of income has raised revenue per hour by roughly
-20%. That is a real change to the score's largest input, achieved by doing less.
+Example: 20 hours a week at 600 tokens per hour is 12,000 tokens. Cut 4 weak hours and lose 3 per cent of income, and you have 11,640 tokens across 16 hours. That is about 727 tokens per hour, an increase of roughly 21 per cent.
+
+The example is illustrative, and the arithmetic is simple enough to repeat with your own numbers.
 
 ## What not to do
 
-- **Do not stream longer to raise a total.** It lowers the hourly figure, which is the one that counts.
-- **Do not compare your hourly rate to anyone else's.** Different categories, hours, audiences, countries.
-- **Do not chase a single good night.** One generous viewer is not a trend.
-- **Do not treat the 30-hour figure as a verdict.** It is a rolling window; it will wobble.
+- **Add hours to raise a total.** More hours at the same rate lowers the hourly figure, and it costs rest.
+- **Compare your rate with other models.** Categories, audiences, countries and hours all differ.
+- **Chase one good night.** One generous viewer is not a trend.
+- **Treat the 30-hour figure as a verdict.** It moves, and it will wobble.
 
-## The honest composition
+Rest is part of this calculation. A schedule you can hold for a year beats a schedule that produces one strong month and a month off ill.
 
-Revenue per hour is the product of three things:
+## What the figure is made of
 
-> **viewers per hour × conversion rate × average spend per payer**
+Revenue per hour can be read as 3 numbers multiplied together:
 
-If you want to improve it, find which of the three is weakest:
+> viewers per hour × conversion rate × average spend per payer
 
-| Symptom | Weakest term |
+If you want to lift the result, find the weakest of the 3:
+
+| What you see | Weakest part |
 |---|---|
 | Few viewers, good conversion | Viewers per hour |
 | Many viewers, few payers | Conversion |
-| Payers, low average | Pricing |
-| All three fine | Hours |
+| Payers, low average spend | Pricing |
+| All 3 reasonable | Your hours |
 
-That table is the whole diagnostic. Everything else in this month is detail.
+The table is a diagnostic. Everything else in this series is detail around it.
 
-## What this means for the month
+## How this fits the rest of the series
 
-The remaining articles cover profile completeness, consistency, contests, topics, tags and galleries.
-All of them matter — for the 20–50% of the score that is not revenue. But if your hourly figure is
-falling and your profile is complete, the answer is in this article, not the next one.
+The remaining parts cover profile completeness, consistency, topics, tags and galleries. Those factors matter for the 20 to 50 per cent of the score that is not revenue.
+
+If your hourly figure is falling while your profile is complete, the answer sits in this article rather than the next one.
 
 ## Checklist
 
-- [ ] Hourly figure checked on the earnings page.
-- [ ] Total and hourly distinguished.
-- [ ] Four levers identified.
-- [ ] Dead hours tracked for four weeks.
-- [ ] Three-term composition applied.
+- [ ] Hourly figure found on the Earnings page.
+- [ ] Total and hourly figures kept apart.
+- [ ] Four levers reviewed against your account.
+- [ ] One weak slot tracked for 4 weeks.
+- [ ] Three-part composition applied.
 - [ ] No comparison with other models.
-- [ ] No streaming-longer strategy.
+- [ ] No plan to add hours to raise a total.
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
+- Stripchat Help Centre: [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre: [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

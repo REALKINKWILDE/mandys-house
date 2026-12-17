@@ -5,109 +5,86 @@ updated: 2027-02-02
 category: "Tech & Production"
 category_slug: tech-and-production
 day: 154
-description: "If you can only improve one thing this month, improve the audio. Not the camera, not the lighting, not the backdrop."
+description: "If you can change one thing this month, change the sound. A soft picture is easy to watch. Harsh audio makes viewers leave."
 reading_time: 3
 layout: post
 ---
-If you can only improve one thing this month, improve the audio. Not the camera, not the
-lighting, not the backdrop. Audio is the sense people forgive least, and it is the cheapest of
-the four to fix properly.
+A slightly soft picture is easy to watch for an hour. Harsh sound is hard to listen to for 10 minutes. If you can improve only one thing this month, make it the audio.
 
-## Why audio beats video
+## Why sound matters more
 
-- **Bad video is tolerable.** A soft image still reads as a person.
-- **Bad audio is exhausting.** Crackle, echo and clipping make people leave without knowing why.
-- **Audio carries personality.** Tone, laughter, timing — the things that make people stay.
-- **Viewers often listen while doing something else.** If they cannot hear you, there is no
-  stream.
+- A soft image still reads as a person.
+- Crackle, echo and clipping tire the ear, and viewers leave without knowing why.
+- Tone, laughter and timing carry your personality.
+- Many viewers listen while they do something else.
 
-A viewer will watch a slightly grainy 720p stream for an hour. Nobody listens to a hiss for ten
-minutes.
+A viewer will watch a slightly grainy 720p stream for an hour. Few people will listen to a hiss for 10 minutes.
 
-## What the platform expects
+## What the platform's guides say
 
-Stripchat's OBS setup article is specific about audio:
+Stripchat's OBS setup article covers the sound settings. It says to check the Audio Mixer for activity. If the mixer is flat, or the wrong device is captured, go to Settings, then Audio, and select the right microphone.
 
-- **Audio bitrate: 128 kbps.**
-- The troubleshooting article adds **sample rate 48,000 Hz**, with CBR preferred.
-- OBS captures desktop audio and your microphone by default; check the **Audio Mixer** for
-  activity.
-- If there is no movement, or the wrong device is captured, go to **Settings → Audio** and
-  select the correct devices.
+The same guide asks for an audio bitrate of 128 kbps, while its resolution table lists 96 kbps in every row. That is a conflict inside one article, so check the current page before you copy a value. The troubleshooting article gives 128 kbps with CBR preferred, and a sample rate of 48,000 Hz.
 
-That last point is the single most common audio failure: the stream is running, the mixer is
-flat, and the microphone was never selected.
+The most common audio fault is simple. The microphone was never selected, and the mixer stays flat.
 
-## The order to fix things in
+## Fix the room before you buy a microphone
 
-**1. Get the microphone close.** Distance matters more than quality. A cheap mic 15cm from your
-mouth beats an expensive one across the room, because it picks up your voice instead of the
-room.
-
-**2. Kill the room noise.** A fan, a fridge, a neighbour. Turn it off or move it. Software noise
-suppression helps and cannot perform miracles.
-
-**3. Treat the echo.** A hard room with bare walls makes everything sound like a bathroom. Soft
-furnishings, a curtain, a rug, a wardrobe behind you. (Part 16 of this month covers this
-properly.)
-
-**4. Then, and only then, buy a microphone.** A USB microphone on a stand is the standard first
-purchase, and the Help Centre lists examples of recommended models — treat those as examples,
-not requirements.
+1. Move the microphone closer. Distance matters more than price, and a cheap microphone 15cm from your mouth beats an expensive one across the room.
+2. Remove the noise. A fan, a fridge or a neighbour can spoil a stream, so turn the fan off or move it. Software noise suppression helps a little.
+3. Soften the echo. Bare walls make a room sound like a bathroom. A curtain, a rug, a wardrobe or a soft chair absorbs part of it.
+4. Then buy a microphone. A USB microphone on a stand is the usual first purchase. The Help Centre lists example models, and those are examples rather than requirements.
 
 ## The settings that matter
 
-- **Gain**: raise until your normal speaking voice sits comfortably, then stop. If you have to
-  shout to peak, the gain is wrong.
-- **No clipping.** Peaks should not touch the top. Clipping cannot be fixed later.
-- **No compression tricks.** OBS has filters; use noise suppression and a gentle limiter if you
-  know what you are doing, and nothing else.
-- **Monitor with headphones.** You cannot judge audio through laptop speakers, because they
-  colour everything.
+Gain. Raise the level until your normal voice sits comfortably, then stop. If you must shout to reach the top, the gain is too high.
 
-## The five-minute test
+Clipping. The loudest peaks should not touch the top of the meter. Clipping cannot be repaired later.
 
-Before every stream:
+Filters. Use noise suppression. Add a gentle limiter only if you know how it works.
 
-- [ ] Audio Mixer shows movement when you speak.
-- [ ] Recording a ten-second clip sounds like you, not like a room.
-- [ ] No hiss when you are silent.
-- [ ] No echo when you clap once.
-- [ ] Music (if any) sits under your voice, not over it.
+Headphones. Laptop speakers colour the sound. Monitor with headphones instead.
+
+## A 5-minute test
+
+Before each stream, run these checks.
+
+- The Audio Mixer moves when you speak.
+- A 10-second recording sounds like you, not like a room.
+- There is no hiss when you are silent.
+- There is no echo when you clap once.
+- Music, if you use it, sits under your voice.
 
 Ten seconds of recording catches more problems than any checklist.
 
-## What not to spend money on
+## Where not to spend
 
-- **A condenser microphone in an untreated room.** It will hear the room better than it hears
-  you.
-- **A shock mount before you have a stand.** Fix the basic chain first.
-- **An audio interface** before you have a reason for one.
-- **A brand because someone on a forum insisted.** Your room is the variable.
+- A condenser microphone in a room without soft furnishings. It hears the room as much as it hears you.
+- A shock mount before you own a stand.
+- An audio interface before you have a reason for one.
+- A microphone because a stranger praised it online. Your room is the variable.
 
-## The honest hierarchy
+## The order of spending
 
-| Fix | Cost | Effect |
-|---|---|---|
-| Move the mic closer | £0 | Largest |
-| Soft furnishing | £0–20 | Large |
-| USB mic on a stand | £40–100 | Moderate |
-| Audio interface | £100+ | Small, for most |
+1. Move the microphone closer. This costs nothing and helps most.
+2. Add soft furnishings. The cost is low and the effect is large.
+3. Buy a USB microphone on a stand. The cost and the effect are both moderate.
+4. Add an audio interface. The cost is high, and the effect is small in most rooms.
 
-Spend down that list, not up it.
+Spend down this list, not up it.
 
 ## Checklist
 
 - [ ] Correct microphone selected in OBS.
-- [ ] Audio bitrate 128 kbps; sample rate 48 kHz.
-- [ ] Mic within 15–20cm of your mouth.
-- [ ] Background noise sources removed.
+- [ ] Audio bitrate value checked on the current guide.
+- [ ] Microphone within 15 to 20cm of your mouth.
+- [ ] Noise sources removed.
 - [ ] Headphones used for monitoring.
-- [ ] Ten-second test recording checked.
 - [ ] Gain set with no clipping.
+- [ ] A 10-second test recording checked.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 3 December 2026).
-- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 3 December 2026).
-- Stripchat Help Centre — [How can I get the best stream quality?](https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 17 December 2026).
+- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I get the best stream quality?](https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality) (checked 17 December 2026).

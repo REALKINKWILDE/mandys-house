@@ -4,90 +4,77 @@ date: "2027-09-17"
 updated: "2027-09-17"
 category: "Mindset & Health"
 title: "Managing anxiety before going live"
-description: "The ten minutes before a stream are the hardest of the day for many models. The work is public, unpredictable, and there is no colleague to hide behind."
+description: "The ten minutes before a stream can be the hardest of the day. How to plan for the unknowns, calm your body, and tell nerves from a health problem."
 status: "published"
 ---
 
 # Managing anxiety before going live
 
-The ten minutes before a stream are the worst ten minutes of the day for a lot of models. The work is
-public, unpredictable, and there is no colleague to hide behind. Some nerves are normal; some are a
-signal.
-
-This is general guidance, not medical advice.
+The 10 minutes before a stream can be the worst part of the day. The work is public, unpredictable, and there is no colleague to hide behind. Some nerves are normal. Some are a signal. This is general guidance, not medical advice.
 
 ## What the anxiety is usually about
 
-- **Being watched** — the basic fact of the job.
-- **Not knowing who will arrive** — social unpredictability.
-- **The numbers** — will tonight be quiet.
-- **A specific person** — someone who has been difficult.
-- **The gap between how you feel and how you need to appear.**
+- Being watched, which is the basic fact of the job.
+- Not knowing who will arrive.
+- The numbers, and whether tonight will be quiet.
+- One specific person who has been difficult before.
+- The gap between how you feel and how you need to appear.
 
-Naming which one it is helps, because they have different fixes.
+Name which one it is, because each one has a different fix.
 
-## The logistics that reduce it
+## Remove the uncertainty you can
 
-Anxiety loves uncertainty, so remove the uncertainty you can:
+Anxiety grows in gaps. Close the ones you can close before you sit down.
 
-- **Ten-point tech check** — camera, mic, audio meter, connection.
-- **Topic written** before you sit down.
-- **Tags ready.**
-- **A plan for the first ten minutes.**
-- **A low-energy format** ready if you are not up to the full thing.
+- Run the tech check: camera, microphone, audio meter, connection.
+- Write the Topic before you sit down.
+- Prepare the tags.
+- Plan the first 10 minutes.
+- Keep a low-energy format ready for a night when you are not up to the full show.
 
-Most pre-stream dread is really "what if something is broken and I have to fix it live".
+Most pre-stream dread is a version of one question. What if something breaks and I have to fix it live?
 
-## The two-minute intervention
+## A 2-minute routine before you start
 
-Before you start:
+1. Breathe out for longer than you breathe in. Breathe in for 4 counts and out for 6, 5 times.
+2. Put both feet on the floor and notice the contact.
+3. Name 3 things you can see in the room.
+4. Say your opening sentence aloud once.
 
-1. **Breathe out longer than you breathe in.** Four in, six out, five times.
-2. **Put both feet on the floor** and notice the contact.
-3. **Name three things you can see** in the room.
-4. **Say your opening sentence aloud**, once.
+The fourth step does the most work. Anxiety about speaking drops when you speak.
 
-The fourth is the most useful. Anxiety about speaking is reduced by speaking.
+## Open a room, do not perform
 
-## The reframe that works
-
-Not "I must be brilliant" but **"I am opening a room"**.
-
-The job in the first minute is not to perform; it is to make the space welcoming. That is a smaller,
-achievable task, and it produces the performance as a by-product.
+Replace "I must be brilliant tonight" with "I am opening a room". The job in the first minute is to make the space welcoming, not to prove anything. That is a smaller task, and the performance arrives as a side effect.
 
 ## During the stream
 
-- **Slow down.** Anxiety speeds speech; deliberately slowing reads as calm and calms you.
-- **Use the format.** Structure is a shelter when you are anxious.
-- **Use the tools.** Mute early; you do not have to tolerate a room that is making you worse.
-- **End early if you need to.** A short stream is not a failure.
+- Slow down. Anxiety speeds speech up, and a slower pace calms you as well as the room.
+- Follow the format. Structure is a shelter on an anxious night.
+- Use the moderation tools early. You do not have to tolerate a room that is making you worse.
+- End early if you need to. A short stream is not a failure.
 
 ## What does not help
 
-- **Drinking to take the edge off.** It works for twenty minutes and costs the evening.
-- **Checking the viewer count** repeatedly. It is the number most likely to spike anxiety.
-- **Reading the room's silence as judgement.** Most people are just quiet.
-- **Pushing through a panic attack on camera.** Stop the stream. Nobody's evening is worth that.
+- Drinking to take the edge off. It works for 20 minutes and costs the evening.
+- Checking the viewer count every few seconds, which is the number most likely to raise your anxiety.
+- Reading silence as judgment. Most people are simply quiet.
+- Pushing through a panic attack on camera. Stop the stream, because no evening is worth that.
 
 ## When it is more than nerves
 
-Nerves settle once you are live. Anxiety that does not settle, that builds across weeks, or that starts to
-prevent you streaming is a health matter:
+Nerves settle once you are live. Signs that this is a health matter:
 
-- **Persistent dread before every stream**, even good ones.
-- **Physical symptoms** — racing heart, nausea, shaking — that interfere.
-- **Avoidance** — cancelling more often than not.
-- **Sleep disruption** the night before.
+- Dread before every stream, including the good ones.
+- Physical symptoms such as a racing heart, nausea, or shaking.
+- Cancelling more often than you go live.
+- Sleep disruption the night before a stream.
 
-Talk to a doctor or a qualified professional. Anxiety is treatable, and the treatments are well
-established. Nothing here is a substitute for that.
+Talk to a doctor or a qualified professional. Anxiety is treatable, and the treatments are well established.
 
-## The honest note
+## A stream that happens
 
-You do not have to eliminate the nerves. Most performers have them and work anyway, because the structure
-and the preparation carry the first few minutes. The goal is a stream that happens, not a stream without
-butterflies.
+You do not have to remove the nerves. Most performers have them and work anyway, because preparation and structure carry the first few minutes. Aim for a stream that happens, not for a stream without nerves.
 
 ## Checklist
 
@@ -97,10 +84,10 @@ butterflies.
 - [ ] Low-energy format available.
 - [ ] Two-minute breathing and grounding done.
 - [ ] Opening sentence said aloud.
-- [ ] Reframe applied: opening a room, not performing.
-- [ ] Professional help considered if it persists.
+- [ ] Aim set: opening a room, not performing.
+- [ ] Professional help considered if the signs persist.
 
 ## Sources
 
-- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 3 December 2026).
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
+- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 17 December 2026).
+- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 17 December 2026).

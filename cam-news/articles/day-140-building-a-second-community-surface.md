@@ -4,123 +4,111 @@ date: "2027-04-22"
 updated: "2027-04-22"
 category: "Retention"
 title: "Building a second community surface"
-description: "A second surface, whether a Discord server, a Telegram channel or a group chat, can deepen a community substantially. Here is how to run one safely."
+description: "A group chat or channel you control can keep a community close between streams. It can also become a second job. Here is how to run one safely."
 status: "published"
 ---
 
 # Building a second community surface
 
-A second surface — a Discord server, a Telegram channel, a group chat — can deepen a community
-substantially. It can also become a second job, a moderation problem, and a compliance risk, all
-at once.
+A second place for your community can keep people close between streams. It can also become a second job, a moderation problem and a rule risk at the same time.
 
-## The rule you need to know first
+## The rule first
 
-Stripchat's Community Guidelines draw the line precisely, and it is more permissive than many
-models assume:
+Stripchat's Community Guidelines set the line. The rule is more open than some models expect.
 
-**Allowed:** sharing your own social media accounts, messaging platforms, and your link-in-bio
-page.
+You can share your own social media accounts, messaging platforms and your link-in-bio page.
 
-**Not allowed:** advertising other live-streaming platforms, payment services or content
-subscription services; offering or arranging shows outside the platform; sharing malicious
-links; or running an account whose primary purpose is to lead users elsewhere.
+You must not:
 
-**And:** repetition matters. Posting the same contact details again and again in a short window
-is treated as spam.
+- Advertise other live-streaming platforms, payment services or content subscription services.
+- Offer or arrange shows outside the platform.
+- Share malicious links.
+- Run an account whose main purpose is to lead users off the platform.
+- Share the same contact details again and again in a short time. The guidelines treat that as spam.
 
-Separately, the guidelines prohibit **arranging in-person meetings** through the platform, and
-list **asking for or accepting payment methods other than those offered by the site** as
-dishonest behaviour — the violation is complete the moment details are shared.
+Two more rules apply. You must not arrange in-person meetings through Stripchat. You must not ask for or accept payment methods other than those the site offers. Stripchat treats the second rule as dishonest behaviour, and the violation is complete when the details are shared.
 
-So a second surface is permitted. What it cannot be is a route around the platform.
+A second place for your community is allowed. It must not become a way around the platform.
 
-## What a second surface is good for
+## What it is good for
 
-- **Between-stream presence.** A place for the community to talk when you are offline.
-- **Announcements** that do not depend on a feed algorithm.
-- **Retention** — members of a group chat return to the stream.
-- **Moderation culture** — regulars helping newcomers.
+- Contact between streams. People can talk when you are offline.
+- Announcements that do not depend on any feed.
+- A reason to return to the stream.
+- Help from regulars. They can welcome newcomers.
 
 ## What it is not good for
 
-- **Selling.** Platform activity stays on the platform, paid in tokens.
-- **Moving people off-platform for content.** That is a rule problem.
-- **Replacing the room.** If the group chat becomes the main event, the stream loses.
-- **A 24/7 job.** Which it will become if you do not design against it.
+- Selling. Paid platform activity stays on the platform and uses tokens.
+- Moving people away for content. That breaks the rules.
+- Replacing the room. If the group chat becomes the main event, the stream loses.
+- A job with no end. It will become one if you do not plan limits.
 
-## Choosing the surface
+## Choose the place
 
-Three practical criteria:
+Ask 3 questions:
 
-**Where your audience already is.** Ask them. A server nobody joins is worse than nothing.
-**How much moderation it needs.** A group chat needs someone present; a broadcast channel does
-not.
-**Whether you can leave.** If the platform dies or you stop, can you communicate that? A
-channel you control is better than one you do not.
+- Where is your audience already? Ask them. A place nobody joins is worse than no place.
+- How much moderation does it need? A group chat needs someone present. A channel for announcements does not.
+- Can you leave? If the service closes or you stop, can you tell people? A place you control is safer.
 
-For most models, a simple announcement channel beats a full server, at least at first.
+For most models, a simple channel for announcements is better than a full group at first.
 
-## Designing against the second job
+## Keep it sustainable
 
-Rules that keep it sustainable:
+- State when you read messages. "I read this on Sundays" is a limit, not rudeness.
+- Appoint moderators for calm, not for enthusiasm. Give them written rules.
+- Pin one short list of rules about behaviour.
+- Close rooms you do not use. An empty room looks abandoned.
+- Do not promise to be available around the clock. You will break that promise within a week.
 
-- **State opening hours** for the chat. "I read this on Sundays" is a boundary, not rudeness.
-- **Appoint moderators**, chosen for calm rather than enthusiasm, and give them a written
-  protocol.
-- **Have a single pinned rules message**, short and behavioural.
-- **Close channels you do not use.** An empty channel looks abandoned.
-- **Never promise 24/7 availability.** You will break it in a week.
+## Stay within the rules
 
-## The compliance habits
+- Never post a payment request in the group. No bank details and no wishlists that work as payment.
+- Never arrange a meeting. Not even "maybe at an event" in a private message.
+- Share your link once in a pinned message. Do not repeat it in every chat.
+- Do not advertise other platforms. Not a cam site and not a subscription site.
+- Read the current guidelines before you add a new place. They can change.
 
-- **Never post a payment request** in the group. No bank details, no wishlists that function as
-  payment, no "cash app me".
-- **Never arrange a meet-up.** Not even a "maybe at an event" in DMs.
-- **Keep your own sharing non-repetitive.** Post your link once in a pinned message, not in
-  every conversation.
-- **Do not advertise other platforms.** Not a competitor cam site, not a subscription site.
-- **Check the current guidelines** before adding any new surface — they change.
+## Protect privacy
 
-## The privacy habits
+- Use a separate name. Do not link your personal accounts.
+- Control invites. Open links attract scrapers. Approve people before they join.
+- Do not post details that identify you. Ask members not to post them either.
+- Assume screenshots. Someone can share anything you say there.
 
-- **Use a separate identity.** A different display name, no personal accounts linked.
-- **Moderate invites.** Open links attract scrapers; consider invite approval.
-- **Do not post identifying details**, and ask members not to.
-- **Assume screenshots.** Anything said there can be shared elsewhere.
+## When to close it
 
-## When to shut it down
+- It costs more than it gives back.
+- It causes stress rather than support.
+- Moderation takes your streaming hours.
+- It has moved into content or payment that belongs on the platform.
 
-- **It is costing more than it returns.**
-- **It has become a source of stress rather than support.**
-- **Moderation is eating your streaming hours.**
-- **It has drifted into content or payment that belongs on the platform.**
+Closing a place is not a failure. Announce it once, pin the notice for 2 weeks, then archive it.
 
-Closing a surface is not a failure. Announce it once, pin it for a fortnight, and archive.
+## Test the idea first
 
-## The test before you build
+Ask 3 questions:
 
-Ask three questions:
+1. Have at least 10 people asked for this?
+2. Can I give it 2 hours a week and no more?
+3. Does it add to the room, or replace it?
 
-1. **Do at least ten people have asked for this?**
-2. **Can I give it two hours a week and no more?**
-3. **Is it adding to the room, or replacing it?**
-
-If any answer is no, wait. The room is the community; a second surface is an annexe.
+If any answer is no, wait. The room is the community. A second place is an extra.
 
 ## Checklist
 
-- [ ] Sharing your own socials is confirmed as permitted.
+- [ ] You have confirmed that sharing your own social accounts is allowed.
 - [ ] No other platforms advertised.
-- [ ] No off-platform payment, ever.
+- [ ] No payment outside tokens.
 - [ ] No meeting arrangements.
 - [ ] Link posted once, not repeatedly.
-- [ ] Opening hours stated.
-- [ ] Moderators appointed with a protocol.
-- [ ] Shutdown criteria decided in advance.
+- [ ] Reading hours stated.
+- [ ] Moderators appointed with written rules.
+- [ ] Closing rules decided in advance.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 3 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Spam, Scams, and Advertising" (checked 17 December 2026).
+- Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 17 December 2026).
+- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).

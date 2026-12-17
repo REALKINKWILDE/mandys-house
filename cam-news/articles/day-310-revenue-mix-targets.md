@@ -4,93 +4,110 @@ date: "2027-10-09"
 updated: "2027-10-09"
 category: "Business & Scaling"
 title: "Revenue mix targets"
-description: "A channel with one revenue source has one point of failure. Revenue mix is the deliberate balance between them, so a quiet week does not sink a month."
+description: "One income source is one point of failure. Learn to set revenue mix targets from your own figures, so a quiet week does not sink the month."
 status: "published"
 ---
 
 # Revenue mix targets
 
-A channel with one revenue source is a channel with one point of failure. Revenue mix is the deliberate
-balance between the ways money arrives, so that a quiet week in one stream does not empty the month.
-Targets are useful, but only as questions you ask of your own data — not as a formula someone else
-promises will work.
+A channel with one income source has one point of failure. A revenue mix is the balance between the ways
+money arrives. A sensible mix means that one quiet week does not empty the whole month.
 
-## Know the sources available
+Targets are useful as questions about your own data. They are not a formula that someone else can
+promise will work for you.
 
-Stripchat's help centre lists the earning methods it currently supports. In broad terms these include:
+## What the platform supports
 
-- **Tips** during a public show.
-- **Tip Menu** items with set prices.
-- **Private, group, and ticket shows.**
-- **Fan Club** subscriptions.
-- **Galleries and albums.**
-- **Goals and Epic Goal**, which structure tipping toward a target.
-- **Contests** and platform events, which have their own terms.
-- **Interactive toys** as part of paid activity.
+Stripchat's help centre lists the ways a model can earn. The current list includes:
 
-Check the current articles before building a plan on any one of them; features and terms change.
+- Tips during a public show.
+- Tip Menu items with set prices.
+- Private shows, group shows and ticket shows.
+- Fan Club subscriptions.
+- Galleries and albums.
+- Goals and Epic Goal, which aim tips at a target.
 
-## Why mix matters
+Contests and platform events also exist, and each one has its own terms. Interactive toys can be part of
+paid activity too.
 
-- **Different rhythms.** Tips are immediate; subscriptions are recurring; private shows are lumpy.
-- **Different risks.** A change to one feature should not remove your income.
-- **Different effort.** Some sources reward hours live, others reward content published once.
-- **Different audiences.** Some viewers tip, others subscribe, others book private time.
+Check the current articles before you build a plan on one feature, because features and terms change.
+
+## Why a mix matters
+
+Each source behaves in a different way. Tips arrive at once, subscriptions arrive every month, and
+private shows arrive in clusters. A change to one feature should not remove all of your income.
+
+Some sources reward hours live, and others reward content you publish once. Viewers differ too, because
+some tip, some subscribe and some book private time.
 
 ## Build your own baseline
 
-Before setting a target, measure. Use your earnings statistics and payout reports to split last month's
-income by source. You are looking for:
+Measure before you set a target. Use earnings statistics and payout reports to split last month's income
+by source. Look for 3 things:
 
-- The share each source contributed.
-- Which sources are growing and which are flat.
-- How concentrated the income is — one viewer, one source, or one night.
+- the share each source gave
+- which sources are growing and which are flat
+- how concentrated the income is
 
-Concentration is the thing to watch. A month carried by a single large tipper is not a stable month.
+Concentration is the number to watch. One viewer or one night may carry a whole month, and that month is
+not stable.
 
-## Setting targets as ranges
+## One source, one failure
 
-A target should be a range with a reason, not a fixed percentage copied from a post.
+Suppose 70% of your income comes from private shows. A price change, a quiet month or a week of illness
+then hits almost everything at once.
 
-- **Floor source** — the one that reliably covers fixed costs. Often subscriptions or regular tips.
-- **Growth source** — the one you are deliberately testing this quarter.
-- **Opportunistic source** — contests, events, or seasonal pushes.
+2 or 3 smaller sources would soften the same month. You do not need equal shares from every source.
+You need a mix where no single source can remove your rent.
 
-Example, clearly labelled: if your fixed costs are covered by Fan Club and regular tips, you might set a
-quarterly goal of testing private-show promotion, rather than demanding that private shows become 30% of
-income. The number serves the experiment; the experiment is not reverse-engineered to hit the number.
+## Set targets as ranges
+
+A target should be a range with a reason behind it. Do not copy a percentage from someone else's post.
+
+- Floor source: the source that reliably covers fixed costs. Subscriptions or regular tips often fit.
+- Growth source: the one source you test this quarter.
+- Extra source: contests, events or seasonal work.
+
+Example: suppose Fan Club and regular tips cover your fixed costs. You might set a quarterly goal about
+private show promotion. Do not demand that private shows become 30% of income. The number serves the
+test, not the other way round.
 
 ## What not to do
 
-- **Do not copy someone else's percentages.** Their audience, hours, and boundaries differ.
-- **Do not chase a source that conflicts with your limits.** A revenue mix that requires acts you will
-  not perform is not a plan.
-- **Do not treat a peak month as proof.** One viral night is not a mix.
-- **Do not ignore costs.** A source with high fees or chargebacks may be worth less than it looks.
+- Do not copy another performer's percentages, because their audience and hours differ from yours.
+- Do not chase a source that needs acts you will not perform. That mix is not a plan.
+- Do not treat one strong month as proof. One good night is not a mix.
+- Do not ignore costs. Fees and chargebacks can make a source worth less than it looks.
 
-## Keep it within the rules
+## Stay inside the rules
 
-Revenue mix decisions are also compliance decisions:
+Revenue choices are also compliance choices.
 
-- **Platform activity is paid in tokens.** Stripchat's help centre says accepting payment in other ways
-  for platform interactions is prohibited.
-- **Off-platform promotion has rules.** Read the current guidance before pushing viewers elsewhere.
-- **Contests and promotions have terms.** Check them rather than assuming.
+Stripchat says models must accept only tokens for platform activity. The help centre states that other
+payment methods for platform interactions are prohibited.
 
-## Review quarterly
+Read the current guidance before you promote anything outside the room. Contests and promotions also have
+terms, so check them instead of guessing.
 
-- Split last quarter's income by source.
-- Ask which source is most concentrated and whether that is acceptable.
-- Pick one source to test and one to protect.
-- Write the result into the one-page plan.
+## Review every 3 months
+
+- Split the quarter's income by source.
+- Ask which source is most concentrated, and whether that is acceptable.
+- Pick one source to test and one source to protect.
+- Copy the result into your one-page plan.
+
+## Keep the mix visible
+
+Write the current shares at the top of your plan, so you can see them at a glance. Numbers on paper are
+easier to question than a vague feeling that income is fine.
 
 ## Common mistakes
 
-- **One source, no plan.** The most common fragility.
-- **Too many experiments at once.** Nothing gets a fair test.
-- **Targets with no baseline.** You cannot know if you hit a number you never measured.
-- **Ignoring the rules** in pursuit of a new stream of income.
-- **Confusing gross with net** when comparing sources.
+- One source and no plan, which is the most common weak point.
+- Too many tests at once, so none of them gets a fair run.
+- Targets with no baseline, so you never know if you hit them.
+- Breaking a rule to add income.
+- Comparing gross figures instead of net figures.
 
 ## Checklist
 
@@ -99,13 +116,13 @@ Revenue mix decisions are also compliance decisions:
 - [ ] Concentration identified.
 - [ ] Floor source named.
 - [ ] One growth source chosen for the quarter.
-- [ ] Targets expressed as ranges with reasons.
+- [ ] Targets written as ranges with reasons.
 - [ ] Rules checked for any new source.
 - [ ] Review date set.
 
 ## Sources
 
-- Stripchat Help Centre — [How to make money on Stripchat: ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [How to make money on Stripchat: ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).

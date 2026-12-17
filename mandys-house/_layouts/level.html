@@ -86,7 +86,10 @@ layout: default
   {%- endif %}
 {%- endfor %}
 
-<link rel="stylesheet" href="{{ '/assets/css/hubs.css' | relative_url }}">
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/hubs.css' | relative_url }}?v={{ site.asset_version }}"
+>
 <main id="main">
   <section class="field field--{{ page.level }}">
     <div class="wrap">

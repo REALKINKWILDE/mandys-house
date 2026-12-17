@@ -1,0 +1,364 @@
+---
+layout: default
+title: "Stripchat Identity and Access: Start Here"
+description: "Who you are on Stripchat shapes the room: male models, couples, disabled and chronically ill models, non-nude shows and Flirting Mode, with the guides for each."
+permalink: /topics/identity/
+guide_urls:
+  - /guides/starter/build-your-profile/
+  - /guides/intermediate/persona-brand-positioning/
+  - /guides/intermediate/male-models-on-stripchat/
+  - /guides/intermediate/couples-as-a-business/
+  - /guides/starter/streaming-with-other-people/
+  - /guides/intermediate/disabled-and-chronically-ill-models/
+  - /guides/intermediate/non-nude-and-flirting-mode/
+journal_urls:
+  - /news/the-7-profile-fields-that-move-stripscore-most/
+  - /news/your-visual-identity-across-platforms/
+  - /news/the-one-sentence-bio-formula-that-clarifies-your-offer/
+  - /news/followers-friends-and-fans-the-difference/
+  - /news/when-to-say-no-scripts-for-awkward-requests/
+  - /news/how-to-greet-lurkers-without-scaring-them-off/
+---
+{%- assign guide_count = 0 -%}
+{%- for u in page.guide_urls -%}
+  {%- assign g = site.guides | where: 'url', u | first -%}
+  {%- if g -%}
+    {%- assign guide_count = guide_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign journal_count = 0 -%}
+{%- for u in page.journal_urls -%}
+  {%- assign p = site.posts | where: 'url', u | first -%}
+  {%- if p -%}
+    {%- assign journal_count = journal_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign start_guide = site.guides | where: 'url', page.guide_urls[0] | first -%}
+
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/topics.css' | relative_url }}?v={{ site.asset_version }}"
+>
+<main id="main" class="page topic-hub">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/topics/' | relative_url }}">Topics</a></li>
+            <li aria-current="page">Identity and access</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Topic · Identity and access</p>
+        <h1 class="opener__title">Stripchat Identity and Access: Start Here</h1>
+        <p class="opener__lede">
+          Identity and access is the part of the job that decides what a room expects before you say
+          a word: the gender and body fields on your profile, the category you are listed in,
+          whether you stream alone or as a couple, whether you undress at all, and how much you can
+          work in a week. This hub gathers the guides and journal articles for the models those
+          decisions land on first.
+        </p>
+        <p class="opener__meta">
+          <span>{{ guide_count }} guides</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ journal_count }} journal articles</span>
+          <span aria-hidden="true">·</span>
+          <span>Profile and reference</span>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap page__body">
+    {%- if start_guide %}
+      <aside class="callout topic-start" aria-labelledby="identity-start-title">
+        <p class="pin" id="identity-start-title">Start here</p>
+        <strong>
+          <a href="{{ start_guide.url | relative_url }}">{{ start_guide.title }}</a>
+        </strong>
+        <p class="topic-start__why">
+          The profile fields, including the ones Stripchat sets for you, and the words that describe
+          the show you actually run.
+        </p>
+      </aside>
+    {%- endif %}
+
+    <p class="topic-intro">
+      Stripchat sorts models by a small number of fields: gender, body type, age, interests and the
+      categories a room is eligible for. Some of those fields only support can change, and the rest
+      are yours. What they decide is who is looking, what the room expects and what price looks
+      reasonable to a viewer before you have typed a word. This hub covers the decisions that follow
+      from that: how men are placed in the Guys section, how a couple runs one account and one
+      price. It also covers how a disabled or chronically ill model paces a week and decides what to
+      disclose, and how a non-nude room works under Flirting Mode. Read the profile and positioning
+      guides first, then the one that matches your situation. None of this is a side track: the room
+      is shaped by these decisions, not the other way round.
+    </p>
+
+    <section class="section" aria-labelledby="identity-guides-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">The guides</p>
+          <h2 class="chapter__title" id="identity-guides-title">
+            The profile first, then your situation
+          </h2>
+          <p class="chapter__lede">
+            {{ guide_count }} guides: the fields and the positioning come first, then the four
+            situations that change what a room expects.
+          </p>
+        </div>
+      </header>
+
+      <ol class="ix">
+        {%- for u in page.guide_urls -%}
+          {%- assign g = site.guides | where: 'url', u | first -%}
+          {%- if g %}
+            <li class="ix__row">
+              <a class="ix__link" href="{{ g.url | relative_url }}">
+                <span class="ix__num" aria-hidden="true">
+                  {{- forloop.index | prepend: '0' | slice: -2, 2 -}}
+                </span>
+                <span class="ix__body">
+                  <span class="ix__title">{{ g.title }}</span>
+                  <span class="ix__desc">{{ g.description }}</span>
+                  <span class="ix__meta">
+                    <span>{{ g.reading_time }} min read</span>
+                    {%- if g.subtitle %}
+                      <span aria-hidden="true">·</span>
+                      <span>{{ g.subtitle }}</span>
+                    {%- endif %}
+                  </span>
+                </span>
+                <span class="ix__go" aria-hidden="true">
+                  <svg class="icon" focusable="false">
+                    <use href="#i-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="identity-journal-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">From the journal</p>
+          <h2 class="chapter__title" id="identity-journal-title">The fields a room reads first</h2>
+          <p class="chapter__lede">
+            Shorter pieces on the profile fields, your visual identity, a bio that says who the room
+            is for, and the boundary scripts for the questions that follow.
+          </p>
+        </div>
+      </header>
+
+      <ol class="related__list">
+        {%- for u in page.journal_urls -%}
+          {%- assign p = site.posts | where: 'url', u | first -%}
+          {%- if p %}
+            <li>
+              <a href="{{ p.url | relative_url }}">
+                <span class="related__name">{{ p.title }}</span>
+                <time datetime="{{ p.date | date_to_xmlschema }}">
+                  {{- p.date | date: '%-d %b %Y' -}}
+                </time>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="identity-questions-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Short answers</p>
+          <h2 class="chapter__title" id="identity-questions-title">Questions this topic answers</h2>
+        </div>
+      </header>
+
+      <div class="topic-qa">
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">Can men stream on Stripchat?</h3>
+          <p class="topic-qa__a">
+            Yes. The gender on your model account decides which section your profile appears in, and
+            men are listed under Guys. Only Stripchat support can change that field, and it asks for
+            a gender change certificate to move between Girls and Guys. The Guys section is a place
+            on the site, not a description of your show.
+            <a href="{{ '/guides/intermediate/male-models-on-stripchat/' | relative_url }}"
+              >Male Models on Stripchat</a
+            >
+            covers the category, pricing from the Pricing panel and positioning.
+          </p>
+        </div>
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">Can two people share one Stripchat account?</h3>
+          <p class="topic-qa__a">
+            Yes, as a couple or group account: one account, with each person who appears on camera
+            approved and listed. One person is the Account Holder, the role cannot be swapped later,
+            and that person must be on camera during every stream. Stripchat pays the account once,
+            to the Account Holder.
+            <a href="{{ '/guides/starter/streaming-with-other-people/' | relative_url }}"
+              >Streaming with other people</a
+            >
+            covers the account mechanics, and
+            <a href="{{ '/guides/intermediate/couples-as-a-business/' | relative_url }}"
+              >Couples as a Business</a
+            >
+            covers the price, the split and the exit plan.
+          </p>
+        </div>
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">Can you stream on Stripchat without getting nude?</h3>
+          <p class="topic-qa__a">
+            Yes. Flirting Mode is the non-nude setting: you switch it on under My Profile and can
+            switch it off again. While it is on, nudity and sexual activity leave the public show,
+            and Stripchat places the room in the Flirting category. Stripchat says stream quality
+            should be at least 720p in the mode, and the rules also limit what a Tip Menu or Goal
+            can promise.
+            <a href="{{ '/guides/intermediate/non-nude-and-flirting-mode/' | relative_url }}"
+              >Non-Nude Shows and Flirting Mode</a
+            >
+            has the rule list and menu ideas.
+          </p>
+        </div>
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">Do you have to tell viewers about a disability?</h3>
+          <p class="topic-qa__a">
+            No. Disclosure is your choice: the Help Centre pages on streaming with a disability do
+            not ask you to describe your health. If you do say something, keep it short and factual,
+            and write the line before you go live. Stripchat also gives you controls that lower the
+            load, including chat limits and a minimum duration on private shows.
+            <a
+              href="{{ '/guides/intermediate/disabled-and-chronically-ill-models/' | relative_url }}"
+              >Disabled and Chronically Ill Models</a
+            >
+            lists the features that cut effort.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="identity-tools-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Reference</p>
+          <h2 class="chapter__title" id="identity-tools-title">Look these up while you decide</h2>
+        </div>
+      </header>
+
+      <ul class="resource-grid">
+        <li>
+          <a
+            class="resource-card"
+            href="{{ '/guides/intermediate/persona-brand-positioning/' | relative_url }}"
+          >
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-spark"></use>
+            </svg>
+            <h3>Persona and positioning</h3>
+            <p>
+              The strategy guide for the niche, the promise and the identity fields behind them,
+              including the Trans category.
+            </p>
+            <span class="resource-card__go">
+              Open the guide
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/resources/glossary/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-book"></use>
+            </svg>
+            <h3>Glossary</h3>
+            <p>
+              Flirting Mode, Stream Specifics, Current Show Persons and the rest, defined plainly.
+            </p>
+            <span class="resource-card__go">
+              Open the glossary
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a
+            class="resource-card"
+            href="{{ '/resources/private-shows-and-cam2cam/' | relative_url }}"
+          >
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-shield"></use>
+            </svg>
+            <h3>Private shows and Cam2Cam</h3>
+            <p>
+              What each paid show is, what it costs and where the limits sit before you offer it.
+            </p>
+            <span class="resource-card__go">
+              Open the reference
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/resources/recordings-and-consent/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-mail"></use>
+            </svg>
+            <h3>Recordings and consent</h3>
+            <p>Who may record a show, what you agree to and how to ask for a copy or a removal.</p>
+            <span class="resource-card__go">
+              Open the reference
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <nav class="topic-more" aria-label="Other topics">
+      <span class="topic-more__label">Other topics</span>
+      <ul class="topic-more__list">
+        <li><a href="{{ '/topics/getting-seen/' | relative_url }}">Getting seen</a></li>
+        <li><a href="{{ '/topics/pricing-money/' | relative_url }}">Pricing and money</a></li>
+        <li><a href="{{ '/topics/privacy-safety/' | relative_url }}">Privacy and safety</a></li>
+        <li><a href="{{ '/topics/first-30-days/' | relative_url }}">Your first 30 days</a></li>
+      </ul>
+    </nav>
+    <p class="topic-back">
+      <a href="{{ '/topics/' | relative_url }}">All five topics</a>
+    </p>
+  </div>
+
+  {%- capture topic_items -%}
+    {%- assign pos = 0 -%}
+    {%- for u in page.guide_urls -%}
+      {%- assign g = site.guides | where: 'url', u | first -%}
+      {%- if g -%}
+        {%- assign pos = pos | plus: 1 -%}
+        {%- if pos > 1 -%},{%- endif -%}
+        {"@type": "ListItem", "position": {{ pos }}, "name": {{ g.title | jsonify }}, "url": {{ g.url | absolute_url | jsonify }}}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": {{ page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "numberOfItems": {{ pos | jsonify }},
+      "itemListElement": [{{ topic_items }}]
+    }
+  </script>
+</main>

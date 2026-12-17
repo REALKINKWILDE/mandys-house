@@ -34,7 +34,7 @@ A group show has paying viewers, while a group account holds several approved mo
 - **Guests are not exempt.** A partner, friend, assistant or flatmate must be approved before the camera turns on. Approval applies even when that person only sits in the background.
 - **Content follows the same rule.** Stripchat prohibits uploading pictures or videos of a person without that person's consent and without that person's verification on the account where the content appears.
 - **Public places are risky.** Keep unregistered people out of frame when you stream from a public place. Stripchat says to stop the stream if the risk of an unregistered person appearing is high and you cannot control the room.
-- **Video calls have recording rules.** Stripchat prohibits recording during a Cam2Cam show without the consent of every participant. Recording a user requires that user's personal consent, and the chosen setting controls whether your shows can be recorded from the user side.
+- **Video calls have recording rules.** Stripchat prohibits recording during a Cam2Cam show without the consent of every participant. Recording a user requires that user's personal consent, and the chosen setting controls whether your shows can be recorded from the user side. The [private shows and Cam2Cam pack]({{ '/resources/private-shows-and-cam2cam/' | relative_url }}) lists the paid formats and their rules.
 - **Consent continues during the stream.** Verification confirms identity and platform consent for the account. Agree limits before the stream, and stop the segment without delay if someone withdraws consent.
 
 An accidental appearance still breaks the rule. Stripchat's penalty list includes a warning for the accidental depiction of a non-verified person. A guest who walks through the shot therefore leaves a record on your account.
@@ -83,50 +83,9 @@ Stripchat says a person registered on several accounts can stream from only one 
 
 ## Couples as a business
 
-The rules above decide who may appear and who gets paid. They do not decide how two people price a show, divide the money or close the account. Those are business decisions, and they are easier to make before the first stream than after a bad month.
+The rules above decide who may appear and who gets paid. They do not decide how two people price a show, divide the money or close the account. Three basics are worth writing down before the first stream. Agree one duo price, since a duo show sells as one show. Agree the split in writing, because Stripchat pays an independent account once, to the Account Holder. Agree who keeps the account, because the Account Holder role cannot be changed.
 
-### Price the pair as one show
-
-A duo show has one price. The Pricing panel on the broadcasting page sets your rates for Private, Exclusive Private, Group, Ticket, Spy and VR shows. A Group show uses a price per minute per viewer, and a Ticket show uses one fixed price between 8 and 1,000 tokens.
-
-Our recommendations:
-
-- **Agree the number together, in writing.** Both people should be able to say the price aloud without hesitation.
-- **Say what the price includes.** Name the length, who does what, and what ends the show.
-- **List only what both people would happily perform.** Stripchat treats a paid Tip Menu item that is not performed as a violation. The Tip Menu holds up to 50 activities.
-- **Agree that either person can stop.** A stop signal and the right to use it belong in the deal, not outside it. If a stop leaves a paid item undone, agree a different item or refund within 20 minutes.
-- **Set the rate from your own costs.** Count the time of the person who is not on camera, including setup and messages.
-
-### Split the money before the first payout
-
-Stripchat pays an independent account once, to the Account Holder. Payments can only go to the Account Holder, and Stripchat does not add a second payment recipient. The split is therefore a private agreement between the two of you. Stripchat has no field for it.
-
-Our recommendations:
-
-- **Write down the percentage or sum each person receives.** Do this before the first payout, not after it arrives.
-- **Pick a payment date.** Stripchat sends payouts automatically every Tuesday, and every other Tuesday for International Wire Transfer. A split can follow the same week.
-- **Name who pays fees and expenses,** and who keeps the receipts.
-- **Name what happens if one person misses a stream,** or stops early. A show you announced together is still a promise to the viewers.
-- **Keep your own records.** Download a payout report from Payments history and share it, so both people have the numbers. Stripchat says models declare their own earnings and file their own tax forms.
-- **Know the limit of this page.** General information about sharing money is not tax, legal or financial advice. Ask a qualified local adviser for anything binding.
-
-If you want the money to reach the other person, the platform route is a studio account. Stripchat says a studio has total control over its model accounts, and the studio owner pays the models. Read [studio and agency operations]({{ '/guides/advanced/studio-agency-operations/' | relative_url }}) before you choose that route.
-
-### If the relationship ends
-
-Stripchat's account rules do not change when a relationship does. The removal route for the other person's documents is above, and the Account Holder stays on the account. What the rules do not cover is the plan. Make it while you still agree.
-
-Our recommendations:
-
-- **Decide early what happens to the account.** Write down who keeps it, and whether you both keep access while the last shows run.
-- **Decide what happens to the gallery and to joint clips.** Stripchat says an album a user has already bought cannot be removed. You can hide an album with the Unpublished status instead.
-- **Agree what each person may post afterwards.** Name which clips each of you can keep, share, or ask the other to take down.
-- **Plan the last show and the first solo one.** Tell regulars what changes, and check the Current Show Persons setting before you stream alone.
-- **Change shared passwords and payment settings.** Do both in the same week, and download your own payout report.
-
-We recommend a written agreement for anything that ties you together financially, such as a shared home or a joint account. That is general information, not legal advice.
-
-This section covers the account rules and the basics of a duo price and a split. The [couples as a business guide]({{ '/guides/intermediate/couples-as-a-business/' | relative_url }}) goes further on Group and Ticket mechanics, the payout route and a written agreement.
+The [couples as a business guide]({{ '/guides/intermediate/couples-as-a-business/' | relative_url }}) covers the rest: Group and Ticket mechanics, the payout route, a written agreement and a plan for the gallery if the relationship ends. [Records, tax and payouts]({{ '/resources/tax-and-records/' | relative_url }}) has a ledger for the money you share.
 
 ## Guests, screens and the room
 
@@ -142,7 +101,7 @@ Verification proves who someone is. It does not prove that the person agreed to 
 
 - **Agree the limits before the stream.** Name what each person will do, what nobody will do, and how either person stops a scene.
 - **Agree a stop signal.** A word or a hand sign ends the scene at once, without an argument in front of viewers.
-- **Agree the footage.** Decide who may record, who may post clips and how a clip comes down. The [in-person collaboration guide]({{ '/guides/staying-safe/in-person/collaborating-in-person/' | relative_url }}) has a fuller checklist for footage after a shared shoot, and [collaborations and cross-promotion]({{ '/guides/intermediate/collaborations-cross-promo/' | relative_url }}) covers remote guest spots.
+- **Agree the footage.** Decide who may record, who may post clips and how a clip comes down. The [in-person collaboration guide]({{ '/guides/staying-safe/in-person/collaborating-in-person/' | relative_url }}) has a fuller checklist for footage after a shared shoot, and [collaborations and cross-promotion]({{ '/guides/intermediate/collaborations-cross-promo/' | relative_url }}) covers remote guest spots. The [recordings and consent pack]({{ '/resources/recordings-and-consent/' | relative_url }}) covers the Record Show switch and the 40-minute daily limit.
 - **Agree the money in writing.** Name the split, the timing, who keeps receipts and what happens if one person stops early.
 - **Write it in a message.** Five lines sent before the stream create a record that both people can check afterwards.
 
@@ -185,7 +144,8 @@ Verification proves who someone is. It does not prove that the person agreed to 
 - Stripchat Help Centre — [Basic Tour for Studios](https://support.stripchat.com/hc/en-us/articles/15444121321105-Basic-Tour-for-Studios) (checked 17 December 2026).
 - Stripchat Help Centre — [Deleting Non-Account Holder documents on Model accounts](https://support.stripchat.com/hc/en-us/articles/41850641207825-Deleting-Non-Account-Holder-documents-on-Model-accounts) (checked 17 December 2026).
 - Stripchat Help Centre — [How to start a Group Show](https://support.stripchat.com/hc/en-us/articles/4410740201745-How-to-start-a-Group-Show) (checked 17 December 2026).
-- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices), [How to start a Ticket show?](https://support.stripchat.com/hc/en-us/articles/4410727725457-How-to-start-a-Ticket-show) and [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (rates by show type, ticket price range, 50 activities and paid requests performed; checked 17 December 2026).
+- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices), [How to start a Ticket show?](https://support.stripchat.com/hc/en-us/articles/4410727725457-How-to-start-a-Ticket-show) and [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (rates by show type, ticket price range, 50 activities; the Broadcasting overview gives 30; paid requests performed; checked 17 December 2026).
+- Stripchat Help Centre — [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (the Tip Menu counter shows up to 30 custom options; checked 17 December 2026).
 - Stripchat Help Centre — [How do I change the payment recipient?](https://support.stripchat.com/hc/en-us/articles/51380449034001-How-do-I-change-the-payment-recipient) and [Stripchat payment methods and options: frequency and minimum amounts](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (one recipient, Tuesday payouts; checked 17 December 2026).
 - Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) and [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I delete an album/photo/video from my Gallery](https://support.stripchat.com/hc/en-us/articles/4410734453649-How-can-I-delete-an-album-photo-video-from-my-Gallery) (a purchased album cannot be removed; checked 17 December 2026).

@@ -4,109 +4,104 @@ date: "2027-11-06"
 updated: "2027-11-06"
 category: "Review & Planning"
 title: "Your best and worst streams"
-description: "Your best and worst streams are the most useful sessions of the year, and most people remember neither accurately. What to write down instead."
+description: "Your best and worst streams hold the most useful lessons of the year. Compare the conditions, separate luck from choices, and test one change."
 status: "published"
 ---
 
 # Your best and worst streams
 
-Your best and worst streams are the two most informative sessions of the year, and most people remember
-neither accurately. The best gets attributed to talent; the worst to bad luck. A structured comparison
-turns both into something you can use.
+Your best stream and your worst stream hold more useful information than any other two nights of the year. Most people remember both badly, because they credit the good night to skill and blame the bad night on luck. A written comparison turns both nights into evidence you can use.
 
-## Pick the two
+## Pick two nights and name the measure
 
-- **Best** by the measure you care about — income, atmosphere, or how you felt afterwards. Say which.
-- **Worst** by the same measure. Be specific about what "worst" means.
+Choose the best stream and the worst stream by one measure, such as income, atmosphere, or how you felt after you stopped. Write the measure down before you compare anything else, so the comparison stays honest.
 
-If you have records, use them. If not, pick the two you remember most clearly and note that the memory is
-partial.
+If you keep records, use them. If you keep none, pick the two nights you remember most clearly. Write "memory only" beside them, because memory edits the details each time you retell them.
 
-## Compare the conditions
+Example: you choose income per hour. A 3-hour stream that earned 1,500 tokens gives 500 tokens per hour. At Stripchat's stated value of USD 0.05 per token, that is USD 25 an hour before costs. Treat the figure as an example and not as a target.
 
-For each stream, write down:
+## Record the same facts for both
 
-- **Time and day.**
-- **Length.**
-- **Viewer numbers** at the start, middle, and end.
-- **What was on the menu and the goal.**
-- **What you wore, how the room looked, how the audio sounded.**
-- **What you did differently** in the first ten minutes.
-- **Who showed up** — regulars, newcomers, or a big tipper.
-- **How you felt** before and after.
+Write each item in the same order for each night, because a table stops you comparing different things.
 
-The differences are the experiment you accidentally ran.
+| Item | Best night | Worst night |
+| --- | --- | --- |
+| Day and start time | | |
+| Length | | |
+| Viewers at start, middle, and end | | |
+| Goal and Topic | | |
+| Tip Menu changes | | |
+| Room, lighting, and audio | | |
+| First 10 minutes | | |
+| Who arrived | | |
+| Energy before and after | | |
 
-## Separate the controllable from the accidental
+Leave the table blank until you have both nights in front of you. Filling it from memory first creates the pattern you expect, not the pattern that happened.
 
-- **Controllable:** schedule, setup, menu, opening, pacing, boundaries.
-- **Accidental:** a viral moment, a generous stranger, a platform-wide quiet night, an outage.
+## Separate what you controlled from luck
 
-Only the controllable parts become lessons. The accidental parts become context.
+Two lists stop you blaming the wrong thing for a result.
 
-## Look for the invisible variable
+- You control the start time, the length, the setup, the Tip Menu, the Goal, the opening, the pace, and how well you hold a boundary.
+- You do not control a sudden crowd, one generous tipper, a quiet night across the site, or an outage.
 
-The most common hidden factor is not technique; it is state.
+Only the first list gives you a lesson. The second list explains the night and then stops there. Write each item on the correct list before you decide what the night means.
 
-- Were you rested?
-- Were you resentful about being live?
-- Were you rushing?
-- Were you trying to hit a number?
+## Check how you felt
 
-Viewers respond to state more than to scripts. A tired stream that still worked is worth studying; a
-well-produced stream that felt flat is worth studying too.
+The most common hidden factor is not technique but your own condition that night. Ask whether you were rested, whether you were angry about being live, and whether you were rushing to finish. Ask also whether you were chasing a number.
 
-## What the worst stream can teach
+Your mood arrives before your words do, and viewers hear it in your voice and your pace. A tired night that still worked deserves study. A careful production that felt flat deserves study too.
 
-- **Which boundary you abandoned** under pressure.
-- **Which technical failure** you had no plan for.
-- **Which kind of night** you should end early rather than endure.
-- **Which viewer dynamic** you should not repeat.
+## What the worst night can show
 
-The worst stream is often the cheapest diagnostic you will ever get.
+- The boundary you dropped when someone pushed against it.
+- The technical failure that found you with no plan.
+- The kind of night that you should end early.
+- The viewer pattern that you should not repeat.
 
-## What the best stream cannot teach
+Each item on that list is a test you can run next week with a small change.
 
-A single great night is not a formula. Before you rebuild your channel around it, ask:
+Read this list without judging yourself for what happened. A mistake becomes useful when you write it as a condition rather than a fault in your character.
 
-- Could you reproduce it next week?
-- Was it the format, the audience, or the timing?
-- Did it leave you able to do it again tomorrow?
+## What the best night does not prove
 
-If the answer to the last question is no, it may be a peak rather than a model.
+One strong night is not a method, so before you rebuild your channel around it, ask 3 questions.
 
-## Make one change
+- Could you repeat the same night next week?
+- Was it the format, the audience, or the hour?
+- Did it leave you able to work the next day?
 
-Do not overhaul everything based on two sessions. Choose one change to test for a month:
+If the last answer is no, treat the night as a peak. A peak is not a baseline, and a peak rarely repeats on request.
 
-- A different opening.
-- A shorter stream.
-- A revised menu.
-- A fixed start time.
+## Test one change for four weeks
 
-Then compare the next four weeks against the previous four.
+Do not rebuild everything after two nights, because you can test only one change at a time.
 
-## Common mistakes
+- A different opening in the first 5 minutes.
+- A shorter stream with a fixed end time.
+- One new price on the Tip Menu.
+- A fixed start time for every stream.
 
-- **Remembering selectively.** The best and worst are both distorted.
-- **Attributing luck to skill.** Or the reverse.
-- **Changing everything at once.** You learn nothing.
-- **Ignoring how you felt.** State is a variable.
-- **Treating a peak as a baseline.** It rarely repeats on demand.
+Stripchat's Broadcast Schedule lets you publish the days and times you usually stream, so viewers know when to return. You can enable the schedule widget in My Profile, select your slots, and save them. Then compare the next four weeks with the four before, because one change makes the result readable.
+
+## Mistakes that spoil the comparison
+
+Remembering selectively is the first mistake, because the good night grows and the bad night shrinks each time you retell it. Crediting luck to skill is the second, and the reverse happens just as often. Changing 5 things at once is the third, because you learn nothing about any one of them. Ignoring your own condition is the fourth, because sleep and stress are variables too.
 
 ## Checklist
 
-- [ ] Best and worst identified with a stated measure.
-- [ ] Conditions recorded for both.
-- [ ] Controllable and accidental factors separated.
-- [ ] Personal state considered.
-- [ ] One lesson from the worst written down.
-- [ ] One caution about the best written down.
-- [ ] A single change chosen to test.
-- [ ] Four-week comparison scheduled.
+- [ ] Best and worst night chosen, with the measure written down.
+- [ ] The same facts recorded for both nights, in the same order.
+- [ ] Controlled and unplanned factors listed separately.
+- [ ] Sleep, mood, and energy recorded for both nights.
+- [ ] One lesson taken from the worst night, written as a condition.
+- [ ] One caution taken from the best night, written as a question.
+- [ ] One change chosen for the next four weeks.
+- [ ] Four-week comparison date set in the calendar.
 
 ## Sources
 
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [How much do Stripchat models make: earnings per hour](https://support.stripchat.com/hc/en-us/articles/5790317503889-How-much-do-Stripchat-models-make-earnings-per-hour) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 3 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [How much do Stripchat models make: earnings per hour](https://support.stripchat.com/hc/en-us/articles/5790317503889-How-much-do-Stripchat-models-make-earnings-per-hour) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).

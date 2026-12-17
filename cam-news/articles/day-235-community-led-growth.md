@@ -4,105 +4,95 @@ date: "2027-07-26"
 updated: "2027-07-26"
 category: "Industry Updates"
 title: "Community-led growth"
-description: "Growth is usually described as something you do to an audience. Community-led growth is something the audience does, if you have built a room worth belonging to."
+description: "A room becomes a community when regulars welcome newcomers. The four conditions that make it happen, the tools that help, and the habits that break it."
 status: "published"
 ---
 
 # Community-led growth
 
-Growth is usually described as something you do to an audience. Community-led growth is something the
-audience does, if you have built a room worth belonging to. It is the cheapest acquisition channel
-available and the slowest.
+Most growth advice describes something you do to an audience. Community-led growth is something the audience does for you, once the room is worth belonging to. Community is the cheapest way to grow, and the slowest.
 
-## How it actually works
+## How it works in a room
 
-- **A regular brings a friend.** "You'd like this room."
-- **A Newcomer arrives to find someone else saying hello first.**
-- **The in-jokes are explained**, not gatekept.
-- **The schedule is known**, so the visit becomes a habit.
+A regular brings a friend. A newcomer arrives and somebody else says hello first. An old joke gets explained rather than kept private. The schedule is known, so a visit becomes a habit.
 
-None of that is a campaign. It is the byproduct of a room where people feel seen.
+None of that is a campaign. All of it is the result of a room where people feel noticed.
 
-## The four conditions
+## Four conditions
 
-**1. Names.** People are greeted. Recognition is the mechanism.
+**Names.** Greet people. Recognition does most of the work, and it costs nothing.
 
-**2. A shared thing.** A ritual, a running joke, a weekly segment. Something that is *the room's*, not
-just yours.
+**A shared thing.** A weekly segment, a running joke or a ritual that belongs to the room rather than only to you.
 
-**3. Safety.** The norms are enforced consistently, especially against the people who spend most.
+**Safety.** The rules apply to everyone, including the people who spend the most. A rule that bends for a big tipper is not a rule.
 
-**4. Room to participate.** Questions with easy answers, polls, a bit anyone can join.
+**Room to take part.** Questions with easy answers, polls, or a game anybody can join.
 
-Remove any of the four and the community becomes an audience.
+Remove any of the 4 and the community becomes an audience again.
 
-## The tools that support it
+## Tools that support it
 
-- **Knights** — up to 25, Ultimate members only, able to mute in public chat for 24 hours. Appointed
-  with consent, chosen for calm. They keep the room stable while you perform.
-- **Blocked Words & Phrases** — up to 300 entries, hidden from everyone. The cheapest scale available.
-- **Who can chat** — restrict to token-buyers or verified-email registrants. A blunt instrument; use it
-  only when the room needs it.
-- **Feed** — reaches users who have you in their Favorites, and carries your own posts alongside the
-  automatic activity log.
-- **Fan Club** — the structured layer, where the people who are most "in" can be recognised.
+**Knights.** Stripchat lets you appoint loyal viewers as Knights. The limit is 25, and only Ultimate users can be appointed. A Knight can mute another user in public chat for 24 hours and can unmute them sooner. The Help Centre asks you to get the user's consent first, and the responsibility is real, so choose calm people.
 
-## What community-led growth looks like in numbers
+**Blocked Words and Phrases.** The filter hides messages that contain words you choose, in any language. You can add up to 300 words and phrases. The sender still sees their own message, and nobody else does. Use it for insults, your real name and your contact details.
 
-Not reach. Three things:
+**Who can chat.** You can set your room so only registered users, users with tokens or everyone can chat. Use the strictest setting only when your room needs it, because a new viewer who cannot say hello may not stay.
 
-- **Newcomers who are welcomed by someone other than you.**
-- **Regulars who bring a name you have not seen.**
-- **People who return after a gap**, because the room is still the room.
+**Feed.** Posts reach users who have you in their Favorites. Feed carries your own posts alongside automatic announcements of new content.
 
-The first one is the real milestone. It means the community has its own momentum.
+**Fan Club.** Fan Club has 3 tiers, and you choose the perks. Fan Club gives your most loyal viewers a way to be recognised.
+
+## What it looks like, without analytics
+
+Three things show that a community is working:
+
+- Newcomers get welcomed by somebody other than you.
+- Regulars arrive with a name you have never seen.
+- People come back after a gap, because the room is still the room.
+
+The first one is the real milestone. Once viewers welcome each other, the room has its own momentum.
 
 ## What breaks it
 
-- **A big tipper who runs the room.** The rest leave quietly.
-- **Inconsistent norms.** A rule that applies to some people is not a norm.
-- **Neglect during busy periods.** The community is the first thing dropped when work is heavy, and the
-  last thing that recovers.
-- **Turning the community into a funnel.** The moment every interaction becomes a pitch, people stop
-  being members and become leads.
+- **One big tipper who runs the room.** Other viewers leave quietly.
+- **Rules that apply to some people only.** Inconsistency teaches people that the room is not theirs.
+- **Neglect during busy weeks.** A community is the first thing dropped when work gets heavy, and the last thing that recovers.
+- **Turning every conversation into a pitch.** When every greeting becomes a sale, viewers stop being members and become leads.
 
-## The cadence
+## A rhythm that holds
 
-- **Weekly:** the ritual, the greeting, the names.
-- **Monthly:** one thing for the room — a Q&A, an extra hour, a thank-you post.
-- **Quarterly:** review the norms and the moderators, and ask the room one question.
+**Weekly:** the greeting, the names, the recurring segment.
 
-Anything more frequent becomes management. Anything less and the room drifts.
+**Monthly:** one thing for the room. A question and answer session, an extra hour, or a thank-you post.
 
-## The measurement that matters
+**Quarterly:** review your rules and your moderators, and ask the room one question.
 
-Two numbers, no analytics:
+More often than that becomes management. Much less and the room drifts.
 
-- **How many people did you greet by name this week?**
-- **How many people greeted someone else?**
+## Two numbers worth noticing
 
-The second one is community. The first one is the precondition for it.
+You do not need a dashboard for either of these:
 
-## The honest summary
+- How many people did you greet by name this week?
+- How many people greeted somebody else?
 
-Community-led growth is not a growth hack; it is a consequence. You cannot manufacture it with a
-campaign, and you can lose it with a single season of neglect. What you can do is build the four
-conditions and keep them running long enough for people to notice.
+The second number is community. The first is the habit that makes it possible.
 
 ## Checklist
 
-- [ ] Names used consistently.
+- [ ] Names used consistently in chat.
 - [ ] One shared ritual running.
-- [ ] Norms enforced equally.
-- [ ] Easy ways to participate.
+- [ ] Rules applied equally to everyone.
+- [ ] Easy ways for a viewer to take part.
 - [ ] Knights appointed with consent, if needed.
 - [ ] Blocked words covering the basics.
-- [ ] Monthly thing for the room scheduled.
-- [ ] Greeting count and peer-greeting noticed.
+- [ ] Monthly item for the room scheduled.
+- [ ] Greetings noticed, including greetings between viewers.
 
 ## Sources
 
-- Stripchat Help Centre — [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 3 December 2026).
-- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 3 December 2026).
-- Stripchat Help Centre — [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) (checked 3 December 2026).
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
+- Stripchat Help Centre: [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 17 December 2026).
+- Stripchat Help Centre: [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 17 December 2026).
+- Stripchat Help Centre: [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) (checked 17 December 2026).
+- Stripchat Help Centre: [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre: [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).

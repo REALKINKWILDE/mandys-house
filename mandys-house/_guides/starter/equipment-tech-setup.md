@@ -94,7 +94,7 @@ Stripchat supports broadcasting from a web browser, and OBS is optional. If you 
 | 1280 x 720 | 1500 to 2500 kbps | 96 kbps | 24 to 30 |
 | 1920 x 1080 | 3000 to 6000 kbps | 96 kbps | 24 to 30 |
 
-Stripchat also lists an audio bitrate of 128 kbps and a sample rate of 48,000 Hz.
+Stripchat also lists an audio bitrate of 128 kbps and a sample rate of 48,000 Hz. The official articles disagree on some numbers, so the [troubleshooting decision tree]({{ '/resources/stream-troubleshooting/' | relative_url }}) compares the tables before you copy a setting.
 
 ## Streaming from a phone
 
@@ -136,7 +136,7 @@ Stripchat lists an uploaded background photo or video among its StripScore facto
 | Viewers cannot hear you | Wrong input device, or a muted microphone | Select the microphone again and check the mute state |
 | Camera access denied, or a black screen | Browser permission, or another app holding the camera | Allow the camera and microphone, close other camera apps, reload the page |
 
-For echo, washed-out images, focus and alert sources, use the quick fixes in the stream production guide.
+For echo, washed-out images, focus and alert sources, use the quick fixes in the stream production guide. For a longer walk through by symptom, including OBS, mobile and restarts, use the [streaming troubleshooting decision tree]({{ '/resources/stream-troubleshooting/' | relative_url }}).
 
 ## The five-minute check
 

@@ -20,7 +20,7 @@ A social post rarely fills a room on the night you post it. A post is not a swit
 
 Stripchat's help article on traffic says there is no hidden trick for traffic. Social posts work the same way: they add up over weeks, through people who see you several times. Look at a month before you judge the channel.
 
-You see other models' best posts, not their quiet weeks. You are seeing someone's best day, not her whole month. Different niches attract different audiences. Track your own numbers for your own channel.
+You see other models' best posts, not their quiet weeks. You are seeing someone's best day, not their whole month. Different niches attract different audiences. Track your own numbers for your own channel.
 
 If your streams are quiet, the first fixes are the room, the schedule and the profile, not more posting. The [getting discovered guide]({{ '/guides/starter/getting-discovered/' | relative_url }}) covers the visibility that lives on the platform itself.
 

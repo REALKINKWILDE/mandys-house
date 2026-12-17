@@ -5,109 +5,116 @@ updated: "2027-08-27"
 category: "StripScore & Discovery"
 status: "published"
 title: "Rank plateaus: what to do"
-description: "Every account plateaus. The number stops moving for a month, then two, and it feels broken. Usually nothing is broken; something is saturated."
+description: "A flat month on the earnings page is usually a plateau, not a fault. Here is how to check the parts that feed your hourly figure, then make one change."
 ---
 
 # Rank plateaus: what to do
 
-Every account plateaus. The number stops moving for a month, then two, and the temptation is to conclude
-that something is broken. Usually nothing is broken; something is saturated.
+Most accounts have flat months. The hourly figure stops moving for a month, then another, and it
+is tempting to decide that something is broken. Often nothing is broken. Something has stopped
+growing.
 
-## What a plateau actually is
+## What a plateau is
 
-If revenue is 50–80% of the score, and revenue per hour has been flat for eight weeks, your score has
-little reason to move.
+Stripchat says revenue makes up roughly 50 to 80% of StripScore, and describes hourly income as the
+most important element over the long run. If your tokens per hour has been flat for 8 weeks, your
+StripScore has little reason to move.
 
-That is the first diagnostic: **is the plateau in the score, or in the thing that feeds it?**
+That gives you the first question to ask: is the plateau in the score, or in the figure that feeds
+it?
 
-## The four terms
+## A simple model of the hourly figure
 
-Recall the composition:
+This is our arithmetic, not a Stripchat formula:
 
-> **viewers per hour × conversion rate × average spend per payer**
+```text
+tokens per hour ≈ viewers per hour × share who pay × tokens per payer
+```
 
-A plateau means at least one term has stopped growing. Check them in order:
+The model is only a way to sort causes. Run the three parts in order.
 
-**Viewers per hour.** Has your reach changed? Look at profile clicks from your own channels. If they are
-flat, discovery is flat.
+Viewers per hour. Has your reach changed? Look at profile views you can see from your own channels.
+If those are flat, discovery is flat.
 
-**Conversion.** Are the same number of people tipping out of a similar crowd? If conversion fell while
-viewers held, the room or the menu changed.
+Share who pay. Are a similar number of people spending out of a similar crowd? If the share fell
+while viewers held, something in the room or the Tip Menu changed.
 
-**Average spend.** Are payers spending less per visit? That is a pricing or an offer problem.
+Tokens per payer. Are payers spending less per visit? That points to price or to the offer.
 
-**Hours.** Did hours rise? A flat total on rising hours is a decline.
+Hours. Did your hours rise? A flat total on rising hours is a decline.
 
-## The five causes, honestly
+## Five likely causes
 
-**1. Saturation of your current audience.** You have reached most of the people who will come at these
-times with this format. Growth needs new people, not more effort with the same ones.
+- Your current audience is saturated. You may have reached most of the people who come at these
+  times for this format.
+- Your schedule is fixed. The same slots can keep finding the same crowd.
+- Your format has become predictable in a way that no longer holds attention.
+- Your price sits in the wrong place. Underpricing caps income, and overpricing caps entries.
+- You have hit a structural limit: hours, energy or the size of a category.
 
-**2. Your schedule.** Same slots, same audience. Moving one slot can find a different crowd.
-
-**3. Your format.** If the ritual has become predictable in a bad way, the room is not sticky.
-
-**4. Your price.** Underpricing caps revenue; overpricing caps conversion. A plateau is often one or the
-other sitting unnoticed for months.
-
-**5. Structural limits.** Hours, energy, category size. Some plateaus are a size, not a problem.
+Some plateaus are a size rather than a problem. One model works 10 hours a week and is content.
+Another wants 30. They are asking different questions.
 
 ## What to do, in order
 
-**1. Prove it is a plateau.** Eight weeks of flat tokens per hour. Not four.
+1. Confirm it is a plateau. Use 8 weeks of tokens per hour, not 4.
+2. Check the three parts of the model. One will have gone flat first.
+3. Change one thing that addresses the flat part.
+4. Give it 4 weeks.
+5. Decide: keep it, revert it, or accept where you are.
 
-**2. Check the four terms.** One will be flat first.
-
-**3. Change one thing** that addresses the flat term:
-
-| Flat term | Change |
-|---|---|
-| Viewers | One new channel, or a better clip |
-| Conversion | Rewrite the first panel or one menu band |
-| Average spend | Raise one price, or add a bundle |
+| Flat part | One change to try |
+| --- | --- |
+| Viewers | One new source of visitors, or a better clip |
+| Share who pay | Rewrite the first profile panel or one Tip Menu price |
+| Tokens per payer | Raise one price, or add a bundle |
 | Hours | Cut the weakest slot |
-
-**4. Give it four weeks.**
-
-**5. Decide:** keep, revert, or accept.
 
 ## What not to do
 
-- **Do not rebuild everything.** You lose the ability to attribute, and you lose the audience's recognition.
-- **Do not double your hours.** It lowers the figure you are trying to raise.
-- **Do not discount.** A plateau is not a demand emergency.
-- **Do not compare with a public number.** Their plateau may be higher; their costs and history are
-  invisible.
-- **Do not conclude you are failing.** A plateau at a level you would have been delighted by a year ago is
-  a success with a bad marketing team.
+- Do not rebuild everything. You lose the ability to tell what worked, and viewers lose the thing
+  they recognised.
+- Do not double your hours. That lowers the hourly figure you are trying to raise.
+- Do not discount. A plateau is not an emergency.
+- Do not compare with a public number. Another model's history and costs are invisible to you.
+- Do not treat a plateau as failure. A level you would have been pleased with a year ago is a
+  success having a quiet month.
 
 ## When the plateau is the answer
 
-Some plateaus are correct. If you are streaming the hours you want, earning what you need, and the score
-is stable, the right response is to stop optimising and enjoy it.
+Some plateaus are the right place to stop. If you work the hours you want, earn what you need, and
+the figure is stable, the sensible response is to stop optimising.
 
-Growth is not compulsory. A stable room with regulars is the actual goal for most people, and it looks
-exactly like a plateau from the inside.
+Growth is optional. A stable room with regulars is the aim for many models, and from the inside it
+looks exactly like a plateau.
 
-## The reframe
+## The useful question
 
-The question is not "how do I get off this plateau". It is: **is this the plateau I want to be on?**
+Instead of asking how to leave the plateau, ask whether this is the plateau you want.
 
-If yes, the work is maintenance. If no, the work is one change, four weeks, and honesty about which term
-was flat.
+If yes, the work is maintenance: keep the schedule, keep the album current, keep the greetings
+personal. If no, the work is one change, 4 weeks, and honesty about which part was flat.
+
+## Common mistakes
+
+- Changing five things in one week.
+- Adding hours to fix a revenue figure.
+- Judging the result after 10 days.
+- Assuming another model's public count explains your own.
+- Forgetting to check that your hours did not rise while your income stayed flat.
 
 ## Checklist
 
-- [ ] Eight weeks of tokens per hour collected.
-- [ ] Four terms checked in order.
-- [ ] Flat term identified.
-- [ ] One change chosen and matched to that term.
-- [ ] Four weeks given.
+- [ ] 8 weeks of tokens per hour collected.
+- [ ] The three parts of the model checked in order.
+- [ ] The flat part identified.
+- [ ] One change chosen to match that part.
+- [ ] 4 weeks given before judging.
 - [ ] No rebuild, no extra hours, no discount.
 - [ ] Public comparisons ignored.
-- [ ] "Is this the plateau I want" answered.
+- [ ] The question about the plateau answered honestly.
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).

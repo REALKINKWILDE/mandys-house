@@ -5,127 +5,99 @@ updated: 2026-11-23
 category: "Monetisation"
 category_slug: monetisation
 day: 83
-description: "Most pricing advice fails for one reason: nobody tested it. You changed four things, income went up, and you learned nothing you can repeat."
-reading_time: 3
+description: "Pricing advice often fails because nobody tested it. Change one thing, watch one number, and you learn something you can use again."
+reading_time: 4
 layout: post
 ---
-Most pricing advice fails for one reason: nobody tested it. You changed four things, income
-went up, and you learned nothing you can repeat. This is a short method for learning
-something real from a small audience.
+Most pricing advice fails for one reason: nobody tested it. You changed four things, income went up, and you learned nothing you can repeat. This is a short method for learning something real from a small audience.
 
-## Why one variable
+## Why one change at a time works
 
-You have limited data. Every extra change divides it.
+You have limited data, and every extra change divides it. If you raise a rate, reword three items and add a show format in one week, you cannot tell what caused the result.
 
-If you raise a private rate, reword three menu items and add a new show format in the same
-fortnight, and bookings fall, you cannot tell which change did it — so you cannot fix it. You
-can only revert everything and start again, which is the same as not having tested at all.
+**One change, two weeks, one number** is the whole method.
 
-**One change, two weeks, one number.**
+## Choosing the number to watch first
 
-## Choosing the number
-
-Pick the metric **before** you change anything, and write it down.
+Pick the metric before you change anything, and record it.
 
 | Change | Watch |
 |---|---|
-| Private per-minute rate | Sessions completed, private rating |
+| Private per-minute rate | Sessions completed, Private show rating |
 | Menu price | Requests for that item |
-| Bundle added | Bundles taken vs parts sold |
+| Bundle added | Bundles taken compared with parts sold |
 | Fan Club tier price | Renewals, new subscribers |
 | Album price | Albums sold |
 
-One primary metric. You may note secondary effects, but do not let them change your mind
-mid-test.
+One primary metric is enough, though you can note secondary effects without letting them change your mind.
 
-## The two-week window
+## Why the test runs for two weeks
 
-Why two weeks:
+One week is too short, because a single good night can change the result. A month is slow, and you may forget what you changed. Two weeks cover a weekday and a weekend pattern at least twice.
 
-- **One week is noise.** A single good night can dominate.
-- **A month is slow**, and you will have forgotten what you changed.
-- **Two weeks covers both a weekday and a weekend pattern**, at least twice.
+If you stream every fortnight rather than every week, use four sessions instead of 14 days. The rule is enough repetitions rather than enough calendar days.
 
-If your schedule is fortnightly rather than weekly, use four sessions instead of fourteen
-days. The rule is "enough repetitions", not "enough calendar".
+## Other changes that spoil a test
 
-## Confounds to control
+These things will ruin your test if you ignore them:
 
-Things that will ruin your test if you ignore them:
+- Hours live: a week with twice as many hours measures hours rather than price.
+- Promotion: a social campaign during the test adds a second change.
+- Season: a price rise in the week after New Year measures the season too.
+- New equipment: a lighting change is another variable.
+- A sudden large audience: if one clip reaches thousands of people, note it and extend the test.
 
-- **Hours live.** If you tested a price in a week where you streamed twice as long, you
-  measured hours, not price.
-- **Promotion.** Do not run a social campaign during a pricing test.
-- **Seasonality.** Do not test a price rise in the week after New Year's.
-- **New equipment.** A lighting change is a second variable.
-- **A viral moment.** If one clip suddenly reaches thousands of people, your sample is
-  contaminated. Note it and extend the test.
-
-## The measurement you have
+## The measurements you already have
 
 Stripchat's earnings page gives you more than most models use:
 
-- **My Performance** — average hourly income, calculated from your **last 30 broadcast hours**.
-- **Paying Users** — per user, broken down by source, with the date of their last tip.
-- **Tokens History** — every transaction.
-- Filters for the current month, any of the previous four, or lifetime.
+- My Performance shows average hourly income, calculated from your last 30 broadcast hours.
+- Paying Users shows each viewer's spending by source, with the date of their last tip.
+- Tokens History lists every transaction.
+- Period filters cover the current month, any of the previous four months, or lifetime.
 
-The 30-hour figure is a moving average, so it responds reasonably quickly. Treat it as a
-trend, not a verdict — a single 30-hour window is still a small sample.
+The 30-hour figure is a moving average, so it responds reasonably quickly. Treat it as a trend rather than a verdict, because one 30-hour window is still a small sample.
 
-For a pricing test, the most honest measures are usually:
+For a pricing test, the most honest measures are requests per hour for the item you changed and tokens per hour overall. The number of paying users matters too, because it tells you whether you reduced your audience.
 
-- **Requests per hour** for the item you changed.
-- **Tokens per hour** overall.
-- **Number of paying users**, which tells you if you shrank the audience.
+## Keeping a record of each test
 
-## Writing it down
-
-Keep a log. Five columns, one row per test:
+Keep a log with five columns and one row per test:
 
 | Date | Change | Predicted | Actual | Verdict |
 |---|---|---|---|---|
-| 4 Mar | Core item 80→100 | Same volume | −40% requests | Too far |
-| 18 Mar | Core item 80→90 | −10% volume | −5% volume | Kept |
+| 4 March | Core item 80 to 100 tokens | Same volume | 40% fewer requests | Too far |
+| 18 March | Core item 80 to 90 tokens | 10% less volume | 5% less volume | Kept |
 
-The **prediction** column is the important one. Writing down what you expect forces you to
-have a theory, and a theory is what you are actually testing.
+The prediction column matters most, because writing down what you expect forces you to have a theory, which is what you are really testing.
 
-## What counts as a result
+## What counts as a result of the test
 
-- **A big change in one direction.** Clear enough to act on.
-- **No change.** Also a result: the audience is not price-sensitive on that item.
-- **Chaos.** Usually a confound. Check the list above before concluding anything.
+A large change in one direction is clear enough to act on. No change is also a result, because it shows that your audience is not price-sensitive on that item. Chaos is usually another change in the list above, so check for one before you conclude anything.
 
-Small changes in the "right" direction are not results. They are hope with a spreadsheet.
+Small changes in the expected direction are not results but hope, not evidence.
 
-## When to stop testing
+## When you should stop testing prices
 
-Some things should not be tested:
+Some things should not be tested at all:
 
-- **Your boundaries.** Not a variable.
-- **Your floor.** A price below it is not an experiment, it is a mistake.
-- **Anything that makes you dread the stream.** A profitable price you avoid is not
-  profitable.
+- Your boundaries, because they are not a variable.
+- Your minimum rate, because a price below it is a mistake rather than an experiment.
+- Anything that makes you dread the stream, because a price you avoid is not profitable.
 
-## The compounding value
+## The value of a small written record
 
-Four good tests a year is plenty. After two years you have eight results about your own
-audience — which is more than any guide can give you, including this one. That is the whole
-point: the method is portable. Nobody else's numbers will ever fit your room.
+Four good tests a year is plenty, and two years give you eight results about your own audience, more than any guide can give you. The method travels with you, while nobody else's numbers will fit your room.
 
 ## Checklist
 
-- [ ] One change chosen.
-- [ ] Primary metric written down before changing.
-- [ ] Prediction written down.
-- [ ] Two weeks or four sessions, whichever is longer.
-- [ ] Hours, promotion and seasonality held steady.
+- [ ] One change chosen, with the primary metric and prediction recorded before the change.
+- [ ] Two weeks or four sessions, with hours, promotion and season held steady.
 - [ ] Result logged in five columns.
-- [ ] Decision made: keep, revert, or adjust once.
+- [ ] Decision made: keep, revert or adjust once.
 
 ## Sources
 
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
-- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 3 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 17 December 2026).

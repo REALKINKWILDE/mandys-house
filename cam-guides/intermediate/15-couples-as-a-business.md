@@ -45,7 +45,7 @@ Two worked examples. Both use Stripchat's published model token value of USD 0.0
 
 These are illustrations, before fees or tax. They are not take-home income and not a forecast.
 
-The same panel sets your Private and Exclusive Private rates, which Stripchat describes as 8 to 150 tokens per minute. You can also set a minimum duration. Stripchat says the total is the price multiplied by the minutes, and that the minimum does not apply when there is a technical issue.
+The same panel sets your Private and Exclusive Private rates, which Stripchat describes as 8 to 150 tokens per minute. You can also set a minimum duration. Stripchat says the total is the price multiplied by the minutes, and that the minimum does not apply when there is a technical issue. The [private shows and Cam2Cam pack]({{ '/resources/private-shows-and-cam2cam/' | relative_url }}) shows how Private and Exclusive Private sit beside Group and Ticket.
 
 ## How Group and Ticket shows actually behave
 
@@ -72,7 +72,7 @@ Our recommendations, as general information and not legal or tax advice:
 - **Pick a payment date.** A split that follows the payout week is easier to run.
 - **Name who pays fees and expenses**, and who keeps receipts.
 - **Name what happens if one person misses a show**, or stops early. An announced show is a promise to viewers.
-- **Keep your own records.** Download a payout report from Payments History and share it.
+- **Keep your own records.** Download a payout report from Payments History and share it. The [records, tax and payouts pack]({{ '/resources/tax-and-records/' | relative_url }}) has a ledger for the shared money.
 - **Ask a qualified local adviser** before you sign anything binding. Stripchat says models declare their own earnings and file their own tax forms.
 
 If the money has to reach the other person through the platform, the route is a studio account. Stripchat says a studio has total control over its model accounts, and the studio pays its models. Read [studio and agency operations]({{ '/guides/advanced/studio-agency-operations/' | relative_url }}) before either of you agrees to that.

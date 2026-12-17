@@ -1,10 +1,13 @@
 ---
 layout: default
 title: "Stripchat Topics for Models"
-description: "Four starting points for Stripchat models: getting seen, pricing and money, privacy and safety, and your first 30 days, with the guides and posts for each."
+description: "Five starting points for Stripchat models: getting seen, pricing and money, privacy and safety, identity and access, and your first 30 days."
 permalink: /topics/
 ---
-<link rel="stylesheet" href="{{ '/assets/css/topics.css' | relative_url }}">
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/topics.css' | relative_url }}?v={{ site.asset_version }}"
+>
 <main id="main" class="page topic-index">
   <header class="opener opener--solo">
     <div class="wrap opener__inner">
@@ -18,7 +21,7 @@ permalink: /topics/
         <p class="opener__kicker">Topics</p>
         <h1 class="opener__title">Stripchat topics, grouped by the problem you have</h1>
         <p class="opener__lede">
-          Four ways into the site, grouped by the problem you have rather than by level. Each topic
+          Five ways into the site, grouped by the problem you have rather than by level. Each topic
           hub collects the guides, journal articles and tools for one question, in the order to read
           them.
         </p>
@@ -28,13 +31,15 @@ permalink: /topics/
 
   <div class="wrap page__body">
     <p class="topic-intro">
-      Mandy's House has 61 guides and a journal that publishes daily. This page is the shortcut:
-      pick the topic that matches what you are trying to do, and the hub gathers everything for it
-      in one place. Getting seen is discovery and ranking. Pricing and money covers tokens, tip
-      menus, private shows, Fan Club and payouts. Privacy and safety covers the legal side, leaks,
-      accounts and meeting people in person. Your first 30 days is the ordered route from sign-up to
-      first payout. If you would rather browse by level instead, the curriculum index and the
-      guidebook list every guide in reading order.
+      Mandy's House has {{ site.guides.size }} guides and a journal that publishes daily. This page
+      is the shortcut: pick the topic that matches what you are trying to do, and the hub gathers
+      everything for it in one place. Getting seen is discovery and ranking. Pricing and money
+      covers tokens, tip menus, private shows, Fan Club, Goals and payouts. Privacy and safety
+      covers the legal side, leaks, accounts and meeting people in person. Identity and access
+      covers the models a room makes assumptions about: men, couples, disabled and chronically ill
+      models, and non-nude rooms. Your first 30 days is the ordered route from sign-up to first
+      payout. If you would rather browse by level instead, the curriculum index and the guidebook
+      list every guide in reading order.
     </p>
 
     <ul class="resource-grid">
@@ -46,7 +51,7 @@ permalink: /topics/
           <h2>Getting seen</h2>
           <p>
             How viewers discover your room: the grid, thumbnails, tags and Topics, profile fields,
-            StripScore and the outside traffic that feeds them.
+            StripScore, special categories and the outside traffic that feeds them.
           </p>
           <span class="resource-card__go">
             Browse getting seen
@@ -63,8 +68,8 @@ permalink: /topics/
           </svg>
           <h2>Pricing and money</h2>
           <p>
-            What tokens are worth, how to build and price a Tip Menu, private shows and Fan Club
-            tiers, and how payouts, records and tax reserves work.
+            What tokens are worth, how to build and price a Tip Menu, private shows, Fan Club tiers
+            and Goal ladders, and how payouts, records and tax reserves work.
           </p>
           <span class="resource-card__go">
             Browse pricing and money
@@ -82,10 +87,28 @@ permalink: /topics/
           <h2>Privacy and safety</h2>
           <p>
             The legal and privacy basics, leak and doxxing response, accounts and devices, opsec,
-            and meeting people in person.
+            non-nude shows and meeting people in person.
           </p>
           <span class="resource-card__go">
             Browse privacy and safety
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="resource-card" href="{{ '/topics/identity/' | relative_url }}">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-spark"></use>
+          </svg>
+          <h2>Identity and access</h2>
+          <p>
+            Who you are in the room: male models, couples, disabled and chronically ill models,
+            non-nude shows and Flirting Mode, and the profile fields behind them.
+          </p>
+          <span class="resource-card__go">
+            Browse identity and access
             <svg class="icon icon--xs" aria-hidden="true">
               <use href="#i-arrow"></use>
             </svg>
@@ -137,6 +160,11 @@ permalink: /topics/
           </a>
         </li>
         <li>
+          <a href="{{ '/news/series/' | relative_url }}">
+            <span class="related__name">Journal series, in reading order</span>
+          </a>
+        </li>
+        <li>
           <a href="{{ '/tools/' | relative_url }}">
             <span class="related__name">Free calculators and the Tip Menu builder</span>
           </a>
@@ -156,12 +184,13 @@ permalink: /topics/
       "@type": "ItemList",
       "name": {{ page.title | jsonify }},
       "url": {{ page.url | absolute_url | jsonify }},
-      "numberOfItems": 4,
+      "numberOfItems": 5,
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Getting seen", "url": {{ '/topics/getting-seen/' | absolute_url | jsonify }}},
         {"@type": "ListItem", "position": 2, "name": "Pricing and money", "url": {{ '/topics/pricing-money/' | absolute_url | jsonify }}},
         {"@type": "ListItem", "position": 3, "name": "Privacy and safety", "url": {{ '/topics/privacy-safety/' | absolute_url | jsonify }}},
-        {"@type": "ListItem", "position": 4, "name": "Your first 30 days", "url": {{ '/topics/first-30-days/' | absolute_url | jsonify }}}
+        {"@type": "ListItem", "position": 4, "name": "Identity and access", "url": {{ '/topics/identity/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 5, "name": "Your first 30 days", "url": {{ '/topics/first-30-days/' | absolute_url | jsonify }}}
       ]
     }
   </script>

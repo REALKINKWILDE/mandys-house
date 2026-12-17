@@ -4,106 +4,126 @@ date: "2027-10-17"
 updated: "2027-10-17"
 category: "Business & Scaling"
 title: "Studio vs solo: trade-offs"
-description: "Working solo and working with a studio are different businesses with different risks. Neither is inherently better."
+description: "Solo work and studio work carry different risks. Check who holds the account, where the money goes, and what you can take with you."
 status: "published"
 ---
 
 # Studio vs solo: trade-offs
 
-Working solo and working with a studio are different businesses with different risks. Neither is
-inherently better. The right answer depends on what you need: equipment, audience, admin support, or
-simply fewer decisions. What matters is that you understand who controls the account, where the money
-goes, and what you can take with you if you leave.
+Working solo and working with a studio are different businesses with different risks. Neither one is
+better in every case. The right choice depends on what you need: equipment, an audience, admin help or
+fewer decisions.
+
+3 questions matter most. Who controls the account? Where does the money go? What can you take with
+you if you leave?
 
 ## What a studio can offer
 
-- **Equipment and space** you may not be able to afford alone.
-- **Audience and promotion** through an established channel.
-- **Admin support** — scheduling, moderation, editing.
-- **A team** to work alongside, which suits some people.
-- **Onboarding** if you are new and want guidance.
+- Equipment and space that you may not afford alone.
+- An audience and promotion through an established channel.
+- Admin support, such as scheduling, moderation and editing.
+- A team to work beside, which suits some people.
+- Onboarding and guidance if you are new.
 
 ## What a studio can cost
 
-- **A share of your earnings.** The split varies; read the agreement.
-- **Less control** over schedule, content, and sometimes account settings.
-- **Dependence** on the studio's systems and continued operation.
-- **Privacy considerations**, because more people are involved.
-- **Contract terms** that may restrict where else you can work.
+- A share of your earnings. The split is the studio's decision.
+- Less control over your schedule, your content and sometimes your settings.
+- Dependence on the studio's systems and on the studio staying open.
+- More people with access to your material.
+- Contract terms that may limit other work.
+
+## What Stripchat requires of studios
+
+Stripchat publishes Studio Rules for studio accounts. The rules require studios to verify the age of
+every model before any activity starts. They also ban coercion, pressure and harassment.
+
+Stripchat says it can block a studio that abuses or coerces models. Read the Studio Rules before you
+join, and use them if something goes wrong.
 
 ## The questions that decide it
 
+Ask these questions before you sign anything. Get the answers in writing.
+
 ### Who holds the account?
 
-Stripchat distinguishes between the account holder and other models on an account, and explains how to
-add a second model. Understand which role you would have. If you are not the account holder, you may not
-control settings, payouts, or the content.
+Stripchat separates the Account Holder from other models on an account. The Account Holder is the lead
+model when an account has more than 1 registered person.
+
+Stripchat says the Account Holder appears in every broadcast, and receives all payments on an
+independent account. There can be only 1 Account Holder per account, and the role cannot be changed.
+Check My documents to see who holds it.
 
 ### Where does the money go?
 
-Who is the payment recipient? How and when are you paid? What records do you receive? Ask for the answer
-in writing and check it against the platform's current payment articles.
+Stripchat pays USD 0.05 per token to a studio account. The studio then decides how to split that money
+with its models. Ask for your share in writing, with a day and a payment method.
+
+If you want someone else to receive your payments, the help centre says you can create a studio. You
+then attach the model account to that studio.
 
 ### What happens if you leave?
 
-Can you detach your model account from a studio? The help centre describes detachment processes, including
-from a blocked studio. Understand the process and any conditions before you sign, not after.
+Read the detachment process before you sign. Stripchat says the process depends on how the account was
+created.
 
-### What are you allowed to do elsewhere?
+If your account was independent before you joined the studio, support can often detach it. If the studio
+created the account, the account belongs to the studio. Stripchat also says models can detach themselves
+from a studio that has been blocked permanently.
 
-Does the agreement restrict other platforms, other studios, or independent work? Is that restriction
-enforceable where you live?
+### Can you work elsewhere?
+
+Stripchat says a model cannot have an active independent account and a studio account at the same time.
+The same rule covers 2 accounts under different studios.
+
+Read the terms about other work as well, because some studio agreements limit other platforms or
+independent work.
 
 ### What do you keep?
 
-Audience, content, records, and your stage name. Ask explicitly, because assumptions differ.
+Audience, content, records and your stage name. Ask in plain words, because assumptions differ on both
+sides.
 
-## Studio plus independent work
+## Warning signs
 
-Stripchat's help centre describes working in a studio and as an individual model at the same time. That
-may be possible, but it raises questions about time, exclusivity, and which audience belongs to which
-arrangement. Read both sets of terms, not just one.
+- Pressure to sign on the same day.
+- No written agreement, or one you cannot take home to read.
+- No clear answer about the payout split.
+- Control of your email, your password or your identity documents.
+- Limits that follow you after you leave.
+- A studio that will not say who the Account Holder is.
 
-## Red flags
+Each of these needs a clear answer before you commit.
 
-- Pressure to sign immediately.
-- No written agreement, or one you cannot take away to read.
-- Reluctance to explain the payout split.
-- Control of your email, password, or identity documents.
-- Restrictions that follow you after you leave.
-- A studio that will not say who the account holder is.
+## The privacy part
 
-None of these is automatically disqualifying, but each needs a clear answer before you commit.
+A studio means more people can see your material, your schedule and possibly your identity. That is a
+real cost, not a small detail. Ask who has access, what is recorded and how long it is kept.
 
-## The privacy dimension
+## Keep your options open
 
-A studio means more people can see your material, your schedule, and possibly your identity. That is a
-real trade-off, not a footnote. Ask who has access, what is recorded, and how long it is kept.
+- Keep your own email and access to your records.
+- Keep copies of every agreement and payout statement.
+- Learn the detachment process before you need it.
+- Do not sign an exclusivity term you do not understand.
+- Ask a local professional before you sign anything long term.
 
-## Keeping your options
-
-- **Keep your own email** and access to your records.
-- **Keep copies** of every agreement and payout statement.
-- **Know the detachment process** before you need it.
-- **Do not sign exclusivity** you do not understand.
-- **Ask a local professional** before signing anything long-term.
-
-This is general information, not legal advice.
+This page gives general information, not legal advice.
 
 ## Common mistakes
 
-- **Assuming the studio is the account holder.** Check.
-- **Not asking where payouts go.** The answer matters most when something breaks.
-- **Signing without reading the exit terms.** Leaving is part of the deal.
-- **Giving up your own email access.** It weakens every other protection.
-- **Treating a verbal promise as a contract.** Get it in writing.
+- Assuming the studio is the Account Holder. Check.
+- Not asking where payouts go. The answer matters most when something breaks.
+- Signing without reading the exit terms. Leaving is part of the deal.
+- Giving up your own email access. That weakens every other protection.
+- Treating a spoken promise as a contract. Get it in writing.
 
 ## Checklist
 
-- [ ] Account holder role confirmed.
+- [ ] Account Holder role confirmed.
 - [ ] Payment recipient and schedule understood in writing.
 - [ ] Detachment process known.
-- [ ] Exclusivity and other-platform terms read.
+- [ ] Other-platform terms read.
 - [ ] Ownership of audience and content agreed.
 - [ ] Privacy and access questions answered.
 - [ ] Own email and records kept.
@@ -111,8 +131,9 @@ This is general information, not legal advice.
 
 ## Sources
 
-- Stripchat Help Centre — [Working in a studio and as an individual model at the same time](https://support.stripchat.com/hc/en-us/articles/4410727850385-Working-in-a-studio-and-as-an-individual-model-at-the-same-time) (checked 3 December 2026).
-- Stripchat Help Centre — [How to detach my model account from a Studio](https://support.stripchat.com/hc/en-us/articles/12674203404305-How-to-detach-my-model-account-from-a-Studio) (checked 3 December 2026).
-- Stripchat Help Centre — [How to detach my model account from a blocked Studio](https://support.stripchat.com/hc/en-us/articles/12674007413137-How-to-detach-my-model-account-from-a-blocked-Studio) (checked 3 December 2026).
-- Stripchat Help Centre — [What is Account Holder](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 3 December 2026).
-- Stripchat Help Centre — [How to add a second Model to the account](https://support.stripchat.com/hc/en-us/articles/4410740218257-How-to-add-a-second-Model-to-the-account) (checked 3 December 2026).
+- Stripchat Help Centre — [Studio Rules](https://support.stripchat.com/hc/en-us/articles/19410761348113-Studio-Rules) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Account Holder](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
+- Stripchat Help Centre — [Basic Tour for Studios](https://support.stripchat.com/hc/en-us/articles/15444121321105-Basic-Tour-for-Studios) (checked 17 December 2026).
+- Stripchat Help Centre — [Working in a studio and as an individual model at the same time](https://support.stripchat.com/hc/en-us/articles/4410727850385-Working-in-a-studio-and-as-an-individual-model-at-the-same-time) (checked 17 December 2026).
+- Stripchat Help Centre — [How to detach my model account from a Studio](https://support.stripchat.com/hc/en-us/articles/12674203404305-How-to-detach-my-model-account-from-a-Studio) (checked 17 December 2026).
+- Stripchat Help Centre — [How to detach my model account from a blocked Studio](https://support.stripchat.com/hc/en-us/articles/12674007413137-How-to-detach-my-model-account-from-a-blocked-Studio) (checked 17 December 2026).

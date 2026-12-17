@@ -9,115 +9,90 @@ description: "A joint shoot produces the best material either of you will make t
 reading_time: 4
 layout: post
 ---
-A joint shoot produces the best material either of you will make that month — and it creates
-the most ways for something to go wrong. The safety work is almost entirely front-loaded, in
-the twenty minutes before anyone takes a photo.
+A joint shoot can produce the best material either of you makes that month. It also creates the most ways for something to go wrong. Most of the safety work happens in the twenty minutes before anyone picks up a camera.
 
-## The non-negotiable: who may appear
+## The rule that is not negotiable
 
-Stripchat's Community Guidelines are explicit. Models may not broadcast without passing KYC
-on the account they stream from, and **only individuals who are registered and verified on
-that specific account may appear** in that account's broadcasts and content. Verification on
-one account does not carry over to another.
+Stripchat's Community Guidelines are clear about who may appear. Only people who are registered and verified on a specific account may appear in that account's broadcasts and content. Verification on one account does not carry over to another account.
 
-For content, the same principle applies: nobody uploads pictures or videos of a person
-without that person's consent and without them being registered and verified on the account
-where the content appears.
+That rule covers photos and videos as well as live shows. Nobody uploads a picture of another person without that person's consent. The same person also needs to be registered and verified on the account where the content appears.
 
-Practically:
+What that means in practice:
 
-- **Check registration before the shoot**, not after.
-- **"It's just a photo"** is not an exemption.
-- **Screens count.** A video call, a photo on a screen, footage playing in the background —
-  all fall under the same rule.
-- **If in doubt, don't shoot it.** A missed photo is cheaper than a removed account.
+- **Check registration before the shoot,** not after you have made the files.
+- **"It is just a photo"** is not an exemption from the rule.
+- **Screens count as well,** because a video call, a photo on a screen or footage playing in the background all fall under the same rule.
+- **If you are unsure, do not shoot it.** A missed photo costs nothing, and a removed account costs the income from it.
 
 ## Agree five things in writing
 
-A message thread is enough. It does not need to be a contract.
+A message thread is enough for this, and it does not need to look like a formal contract.
 
-1. **What will be shot.** Not "some content" — the actual set, outfits, themes.
-2. **Where it will be published.** Which accounts, which albums, which platforms.
-3. **What will not be published.** The outtakes, the ones where someone blinked, the ones
-   that felt like too much.
-4. **Who may repost, and for how long.** Including whether third parties can share it.
-5. **How to take it down.** A named route and a named timescale, ideally seven days.
+1. **What will be shot,** named as a set with outfits and themes rather than "some content".
+2. **Where it will be published,** listing the accounts, the albums and the sites.
+3. **What will not be published,** including the outtakes, the frames where someone blinked and anything that felt like too much.
+4. **Who may repost and for how long,** including whether anyone outside the shoot may share the files.
+5. **How to take it down,** with a named route and a timescale such as seven days.
 
-That fifth one is the one people skip, and it is the one that prevents a falling-out six
-months later.
+People skip the fifth item most often, and it is the one that prevents a falling-out six months later.
 
 ## File hygiene
 
-Joint shoots create shared files, and shared files are where privacy leaks.
+Joint shoots create shared files, and shared files are where privacy leaks begin.
 
-- **Transfer by link, not by giving account access.** No shared logins, ever.
-- **Send originals only to the person who needs them**, then delete the transfer.
-- **Strip metadata before sending.** Location and device data travel with the file.
-- **Name files sensibly.** "shoot-march-red" beats "IMG_4821".
-- **Agree a deletion date** for anything not published. Unsorted archives become a liability.
+- **Transfer by link rather than by account access,** and never share a login with anyone.
+- **Send originals only to the person who needs them,** then delete the transfer.
+- **Strip metadata before sending,** because location and device data travel with the file.
+- **Agree a deletion date** for anything that will not be published, because unsorted archives become a liability.
 
 ## Who publishes what
 
-A simple, fair split:
+A simple split keeps things fair between the two people in the shoot.
 
-- **Each person posts the images they appear in**, from their own account.
-- **Each person credits the other** once, in the caption.
-- **Neither posts the other's solo material** without a specific yes.
-- **Neither sells a joint set** without agreeing a split in writing.
+- **Each person posts the images they appear in,** from their own account.
+- **Each person credits the other** once, in the caption or the panel description.
+- **Nobody posts the other person's solo material** without a specific yes for that file.
+- **Nobody sells a joint set** without agreeing the split in writing first.
 
-If money is involved between you, write it down before the shoot. "We'll sort it out" is how
-friendships end.
+If money changes hands between you, write the amount and the date down before the shoot. The phrase "we will sort it out later" is how friendships end, so write it down first.
 
 ## On-platform specifics
 
-- **Uploaded content is pre-moderated** before it appears; Feed content is reviewed faster.
-  Build that delay into your posting plan.
-- **Private show recording** is a separate consent question. If recording is enabled on an
-  account, the other person in a private show can also save a copy to their gallery.
-- **Exclusive private shows** behave differently again — the user can save a recording even
-  if the model does not get one. Know which show type you are running.
-- **Video call recording** requires the consent of all participants.
+- **Uploaded content is pre-moderated** before it appears, and Stripchat reviews Feed content faster than other uploads. Build that delay into your posting plan.
+- **Private show recording** is a separate consent question from appearing in the shoot. Check the current Help Centre page for the show type you plan to run before you agree to it.
+- **Video call recording** requires the consent of every participant, so ask before anyone presses record.
 
-None of these is a reason not to collaborate. All of them are reasons to ask first.
+None of these points is a reason to avoid collaborating with another model. Each one is a good reason to ask a question before you start.
 
 ## Red flags
 
-- **Someone reluctant to register.** Non-negotiable, and a fast exit.
-- **"We don't need to write it down."** You do.
-- **Pressure to shoot something you had not agreed.** The answer is no, and the shoot can
-  end.
-- **Requests to publish before you have seen the edit.** Always see the edit.
-- **Anyone who wants your login "to help".** Never.
+- **Someone reluctant to register** is a red flag, because the rule is not negotiable and reluctance is your exit.
+- **"We do not need to write it down"** is never true here, because a message thread is enough and it protects you both.
+- **Pressure to shoot something you did not agree to** ends the conversation, and the shoot can end with it.
+- **A request to publish before you have seen the edit** is a reason to wait, so always see the edit first.
+- **Anyone who wants your login to help** is a risk, so never share a password even with a friend.
 
 ## The pre-shoot checklist
 
-- [ ] Both parties registered and verified on the publishing account.
-- [ ] Written agreement: what, where, what not, reposts, takedown.
-- [ ] File transfer method agreed.
-- [ ] Metadata stripping planned.
-- [ ] Deletion date for unused material.
-- [ ] Publishing split and credit agreed.
-- [ ] Private/recording settings understood.
-
-## The point
-
-Collaboration is a trust exercise with paperwork. The paperwork is not distrust — it is what
-lets you both relax and shoot something good, knowing that the awkward questions are already
-answered.
+- [ ] Both people are registered and verified on the publishing account.
+- [ ] A written agreement covers what, where, what not, reposts and takedown.
+- [ ] A file transfer method is agreed and does not use shared logins.
+- [ ] Metadata stripping is planned for every file before it travels.
+- [ ] A deletion date is set for material you will not publish.
+- [ ] The publishing split and the credit line are agreed.
+- [ ] Recording settings for each show type are understood by both people.
 
 ## Checklist
 
-- [ ] Registration checked before the shoot.
-- [ ] Five things agreed in writing.
-- [ ] Transfer by link only.
-- [ ] Metadata stripped.
-- [ ] Publishing split agreed.
-- [ ] Takedown route named.
-- [ ] Edits seen before publishing.
+- [ ] Registration is checked before the shoot, not after it.
+- [ ] Five things are agreed in writing in a message thread.
+- [ ] Files travel by link and never through account access.
+- [ ] Metadata is stripped before any file is sent, and the takedown route is named.
+- [ ] Each person sees the edit before anything is published.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (checked 3 December 2026).
-- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 3 December 2026).
-- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (checked 17 December 2026).
+- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).

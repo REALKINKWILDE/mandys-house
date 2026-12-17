@@ -1,9 +1,11 @@
 /* Mandy's House service worker.
    The core shell is precached on install. After the first visit the page sends
-   PRECACHE, and the worker warms every remaining page and asset in the
-   background from `/precache.json`, so one visit is enough to use the whole
-   site offline. Pages are network-first with a cache fallback; other
-   same-origin assets are stale-while-revalidate.
+   PRECACHE, and the worker warms the offline set from `/precache.json` (the
+   guide curriculum, reference pages, tools, topic hubs and newest journal
+   posts), so one visit is enough to use those offline. Pages are
+   network-first with a cache fallback; other same-origin assets are
+   stale-while-revalidate, so an article or image outside the set is cached
+   the first time it is read.
 
    The cache name is derived from the `v` query parameter that main.js appends
    to the registration URL. A new deploy means a new URL, which makes the

@@ -33,13 +33,13 @@ A viewer sits at one rung and either moves up or leaves. A viewer who has never 
 
 Those figures are examples, and Stripchat sets the outer limits that your ladder must stay inside. A private or exclusive private show can cost 8 to 150 tokens per minute. A group show is priced per minute at a rate you set. A ticket show costs 8 to 1,000 tokens for the whole show. A paid album can cost 1 to 9,999 tokens. The [pricing guide sets out the official limits]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) for each offer. The gaps between your rungs matter more than the exact figures, because each rung should read as a clear step.
 
-No viewer buys every rung, so make each rung obvious, affordable and worth taking for the viewers already interested.
+No viewer buys every rung, so make each rung obvious, affordable and worth taking for the viewers already interested. The [pricing and money topic hub]({{ '/topics/pricing-money/' | relative_url }}) collects this guide with the rest of the money material.
 
 ## Design each rung
 
 ### Rungs 1 and 2: tips and menu items
 
-Keep these easy to buy, with a low price and a description that tells the viewer what happens next. These small sales build the habit of spending on you. The Tip Menu article says you can add up to 50 custom activities, while the Broadcasting overview page says up to 30. Check the counter in My Show Controls before you build a menu longer than 30. A 30-item menu is easy to write and hard to buy from, so we recommend 12 to 18 items you are happy to perform.
+Keep these easy to buy, with a low price and a description that tells the viewer what happens next. These small sales build the habit of spending on you. The Tip Menu article says you can add up to 50 custom activities, while the Broadcasting overview page says up to 30. Check the counter in My Show Controls before you build a menu longer than 30. A 30-item menu is easy to write and hard to buy from, so we recommend 12 to 18 items you are happy to perform. The [Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}) loads worked menus you can edit.
 
 Once you see where viewers pause, the pricing guide shows how to test prices and set the menu in bands. Change 1 band at a time, then watch the number of purchases and the revenue per hour.
 
@@ -47,7 +47,7 @@ Once you see where viewers pause, the pricing guide shows how to test prices and
 
 Set the price clearly above your menu items. State what is included before the timer starts, because a viewer who pays per minute needs to know what the minute contains. A group show fills the same minutes with several paying viewers, so price for the pacing you can keep. A ticket show asks for 1 payment and promises a stated format.
 
-Stripchat lists private show rating among the StripScore factors, and viewers see that rating after 10 ratings. A short private show delivered well protects a score that later buyers will read.
+Stripchat lists private show rating among the StripScore factors, and viewers see that rating after 10 ratings. A short private show delivered well protects a score that later buyers will read. The [private shows and Cam2Cam pack]({{ '/resources/private-shows-and-cam2cam/' | relative_url }}) lists the four paid formats and what each one allows.
 
 ### Rung 4: albums, recordings and custom sets
 
@@ -181,7 +181,7 @@ These are options to adapt, not a sequence to finish in one week. Let the ladder
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (up to 50 custom activities; checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (up to 50 custom activities; the Broadcasting overview gives 30; checked 17 December 2026).
 - Stripchat Help Centre — [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (Tip Menu counter shows up to 30 custom options; checked 17 December 2026).
 - Stripchat Help Centre — [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (not performing a paid Tip Menu item is a violation; agree an alternative or refund; checked 17 December 2026).
 - Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).

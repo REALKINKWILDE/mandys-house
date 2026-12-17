@@ -5,100 +5,114 @@ updated: "2027-09-01"
 category: "StripScore & Discovery"
 status: "published"
 title: "A 90-day rank improvement plan"
-description: "Three blocks of thirty days, each with one job. Everything here maps to a published factor or a documented mechanic — no folklore, no guessing at weights."
+description: "A 90-day plan in three 30-day blocks: fill the free profile factors, then work on hourly income, then keep the room. Every step maps to a published factor."
 ---
 
 # A 90-day rank improvement plan
 
-Three blocks of thirty days, each with one job. Everything here maps to a published factor or a documented
-mechanic — no folklore, no guessing at weights.
+Three blocks of 30 days, each with one job. Every item below maps to a factor Stripchat publishes or
+a mechanic the help pages document. There is no folklore here and no guessing at weights.
 
-## Block 1 — Days 1–30: completeness
+## Block 1, days 1 to 30: completeness
 
-**The job: fill the free points.**
+The job is to fill the factors that cost nothing.
 
-Six of the eight published factors are completeness items. Address them all.
+Most of the items on Stripchat's factor list are about completeness, and all of them are free to
+fix.
 
-- **Week 1:** microphone confirmed live every stream; resolution matched to your connection.
-- **Week 2:** horizontal background uploaded; public album brought to five or more images.
-- **Week 3:** every Tip Menu item described, not just priced; interests filled.
-- **Week 4:** Topic template written; one Goal with a real reward; one custom panel.
+- Week 1: confirm the microphone is live for every stream, and match resolution to your connection.
+- Week 2: upload a horizontal background and bring a public album to 5 or more images.
+- Week 3: write a description for every Tip Menu item, not just a price, and finish your profile
+  panels.
+- Week 4: write a Topic template, set one Goal with a real reward, and check the first panel a
+  viewer reads.
 
-**Exit criteria:** every published factor either present or consciously declined, with a reason.
+Exit check: every published factor is either in place or deliberately declined, with a reason you
+can state. Write the list on paper. A factor you have decided against is not a gap; it is a choice.
 
-## Block 2 — Days 31–60: revenue per hour
+## Block 2, days 31 to 60: income per hour
 
-**The job: work the largest input.**
+The job is to work on the largest input.
 
-- **Week 5:** log four weeks of tokens per hour per slot. Identify the weakest slot.
-- **Week 6:** cut or move the weakest slot. Do not replace it yet.
-- **Week 7:** raise one price. One. Hold everything else.
-- **Week 8:** compare tokens per hour with the block-1 baseline.
+- Week 5: log 4 weeks of tokens per hour for each time slot. Find the weakest slot.
+- Week 6: cut or move the weakest slot. Do not replace it yet.
+- Week 7: raise one price. One. Hold everything else still.
+- Week 8: compare tokens per hour with your block 1 baseline.
 
-**Exit criteria:** the hourly figure has either risen or you know which term blocked it — viewers,
-conversion, or spend.
+Exit check: the hourly figure has risen, or you know which part blocked it: viewers, the share who
+pay, or what payers spend.
 
-## Block 3 — Days 61–90: retention and rating
+## Block 3, days 61 to 90: retention and rating
 
-**The job: make the room hold.**
+The job is to make the room hold.
 
-- **Week 9:** names. Greet every arrival by name for a week, and count payers at the end.
-- **Week 10:** one ritual, run four times.
-- **Week 11:** protect the first two minutes of every private. Check the rating's vote count.
-- **Week 12:** review repeat payers against the block-1 baseline.
+- Week 9: greet every arrival by name for a week, and count payers at the end of it.
+- Week 10: run one regular segment 4 times.
+- Week 11: plan the first 2 minutes of every private show. Check the vote count on your private
+  rating.
+- Week 12: compare repeat payers with your block 1 baseline.
 
-**Exit criteria:** repeat payer rate stable or rising, and private rating holding with a growing vote
-count.
+Exit check: repeat payers are steady or rising, and the private rating is holding with more votes.
 
 ## The weekly rhythm
 
 | Day | Task | Time |
-|---|---|---|
-| Sunday | Log the scoreboard | 10 min |
-| Sunday | One small improvement from the block's list | 20 min |
-| Stream days | Show up, greet by name | — |
-| Month end | Full review | 30 min |
+| --- | --- | --- |
+| Sunday | Log the week's numbers | 10 minutes |
+| Sunday | One small fix from the current block | 20 minutes |
+| Stream days | Show up and greet by name | as scheduled |
+| Month end | Full review | 30 minutes |
 
 ## What is not in the plan
 
-- **Tag experiments.** Not a published factor.
-- **A camera purchase.** Not a published factor.
-- **A rebrand.** Recognisable beats novel.
-- **A second platform.** Fragments attention.
-- **Contest chasing.** Bonus, not plan.
+- Tag experiments. Custom Tags are not on the published factor list.
+- A camera purchase. Not a published factor.
+- A rebrand. Being recognisable serves you better than being new.
+- A second platform. It splits your attention.
+- Contest chasing. A contest is a bonus, not a plan.
 
-## What to expect at day 90
+## What day 90 looks like
 
 Not a number. Four signs:
 
-1. **The hourly figure is higher** than at day 1, or you know exactly why not.
-2. **A handful of names recur** without being chased.
-3. **The room runs on a rhythm** you did not have to invent weekly.
-4. **You could run another ninety days** at this cadence.
+1. Your hourly figure is higher than on day 1, or you know exactly why it is not.
+2. A few names recur without being chased.
+3. The room runs on a rhythm you no longer have to invent each week.
+4. You could run another 90 days at this pace.
 
-If all four are true, the account is compounding. If only the fourth, you have built the right machine and
-the market has not found it yet — which is a timing problem, not a strategy one.
+If all four are true, the account is building on itself. If only the fourth is true, you have built
+the right routine and the right viewers have not found it yet.
 
-## The honest caveat
+## The caveat
 
-Ranking is a blend you cannot fully see, and 50–80% of it is revenue you influence indirectly. This plan
-deliberately focuses on the parts you control. It may not move a number you cannot observe; it will move
-the things that number is made of.
+Ranking is a blend you cannot see fully. Stripchat says revenue accounts for roughly 50 to 80% of
+StripScore, and you influence revenue indirectly. This plan focuses on the parts you control. It may
+not move a number you cannot observe. It will move the inputs that number is made of. Treat the 3
+blocks as experiments, not as a promise of a higher position.
+
+## Common mistakes
+
+- Doing all three blocks at once.
+- Skipping block 1 because it feels too simple.
+- Raising 3 prices in week 7.
+- Running a second platform in week 5.
+- Reviewing at day 30 and deciding the plan failed.
+- Chasing a contest during block 2.
 
 ## Checklist
 
 - [ ] Block 1 completeness audit done.
-- [ ] Every published factor addressed or declined.
+- [ ] Every published factor in place or declined with a reason.
 - [ ] Block 2 slot data logged.
-- [ ] One price raised, held.
-- [ ] Block 3 names habit running.
-- [ ] Ritual run four times.
-- [ ] Private rating votes checked.
-- [ ] Day-90 review scheduled.
+- [ ] One price raised and held.
+- [ ] Block 3 greeting habit running.
+- [ ] Regular segment run 4 times.
+- [ ] Private rating vote count checked.
+- [ ] Day 90 review in the calendar.
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 3 December 2026).
-- Stripchat Help Centre — [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 3 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 17 December 2026).
+- Stripchat Help Centre — [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 17 December 2026).

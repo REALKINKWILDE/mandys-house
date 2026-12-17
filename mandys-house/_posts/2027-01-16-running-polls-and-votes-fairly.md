@@ -5,115 +5,108 @@ updated: 2027-01-16
 category: "Retention"
 category_slug: retention
 day: 137
-description: "Polls are one of the cheapest ways to make a room feel like a group rather than an audience. Here is how to run votes fairly and keep them fun."
+description: "Stripchat's Polls extension lets quiet viewers take part without typing. Here is how to run a poll that stays fair and keeps its result."
 reading_time: 4
 layout: post
 ---
-Polls are one of the cheapest ways to make a room feel like a group rather than an audience. On
-Stripchat there is no dedicated polling tool, so the mechanics are yours to design — which
-means the fairness is yours too.
+Polls give quiet viewers an easy way to take part. Stripchat has a Polls extension for this. The tool is simple. Fairness depends on how you use it.
 
-## Why polls work
+## What the Polls extension does
 
-- **They invite a reply** from people who would not otherwise type.
-- **They create a result**, which is a small shared event.
-- **They give you information** about what the room actually wants.
-- **They make decisions visible**, so nobody feels overruled by you.
+Stripchat's Help Centre says Polls is an extension you add to your room. You can ask a question and let the audience vote.
 
-That last one matters most in a room with big tippers. A public vote is a legitimate way to
-settle "what happens next" without anyone being the villain.
+To install it, open the Extensions tab on your broadcasting page. Find Polls in the Extensions Library, choose "Install", then "OK".
 
-## Four ways to run one, none of which need a feature
+To start a poll during a show, click the joystick next to the message input. Open Games & Fun, then Polls. You then set:
 
-**1. The chat vote.**
-"Type A or B." You count the messages. Fast, chaotic, good for a small room.
+- The question.
+- Between 2 and 5 response options.
+- The duration. A poll can run for up to 10 minutes.
 
-**2. The counted vote with a cutoff.**
-"Voting closes when the song ends." Removes the "one more vote" problem and creates a moment.
+You can also set a price for voting, which makes it a paid poll. Only registered users can vote. The results are anonymous. When the time is up, Stripchat announces the result in the chat.
 
-**3. The Tip Menu vote.**
-Two or three options, each a menu item. The vote costs tokens, which means it is a genuine
-preference rather than a free opinion. Use this when every option is work you would be glad
-to do, because each one is a menu item. Whichever option is paid for must be performed; the
-Community Guidelines list not performing a paid menu item as a violation. Do not put an
-option on the ballot that you are hoping will lose.
+## Why polls help
 
-**4. The Feed poll.**
-Post two options on the Feed, which reaches users who have you in their Favorites, and count
-responses in the next stream. Slow, asynchronous, useful for scheduling questions.
+- They invite a reply from people who do not normally type.
+- They create a small shared result.
+- They show you what the room wants.
+- They make a choice visible, so nobody feels that you decided alone.
 
-## The fairness problems
+That last point helps in a room with big tippers. A public vote is a clear way to settle "what happens next" without making one person the problem.
 
-Be honest about the limits, because pretending they do not exist is how votes lose credibility:
+## Write a fair question
 
-**One person can vote many times.** In a chat vote, nothing stops it. You can mitigate by
-counting names rather than messages, and by saying so.
+A poll is only useful if the question is clear.
 
-**Loudness is not consensus.** Twenty messages from four people is four people.
+- Ask one thing. "Which outfit for the next hour: A or B?"
+- Use 2 options, or 3 at most. Five options split the vote.
+- Keep the wording neutral. Do not describe one option as "the good one".
+- Set a time that everyone can see. Ten minutes is the maximum.
+- Do not offer an option you would refuse to perform.
 
-**Money can decide.** A Tip Menu vote is weighted by spending, which is fine — but call it what
-it is. "This one's a token vote" is honest; "the room has decided" is not.
+If you set a price for voting, the result is a paid promise. Treat the winning option like a Tip Menu item. Stripchat says a model must perform a Tip Menu item once a user pays for it. Do not add a paid poll option that you hope will lose.
 
-**Lurkers do not vote.** Most of your audience will not participate, and that is not
-indifference. It is how audiences work.
+## Who can vote
 
-## Running one well
+Only registered users can vote. Guests cannot take part, so say that in the room before you start.
 
-1. **State the question plainly.** "Which film next: A or B?"
-2. **State the rules.** "One vote per person, counting names. Closes at the end of the song."
-3. **State the stakes.** "Winner decides the next hour."
-4. **Count visibly.** Read the tally out loud as you go.
-5. **Honour the result** even if it is not what you wanted.
-6. **Close it.** A poll that never ends is not a poll.
+The results are anonymous, so you will not see who chose which option. That is good for shy viewers. It also means you cannot check whether one person voted with several accounts.
 
-That fifth point is the whole thing. The first time you overrule a vote, polls stop being
-useful and become decoration.
+A paid poll has a further limit. People who cannot or do not want to spend tokens cannot vote. That is a choice about your room, not a fact about the room's wishes. If you use a paid poll, say that the vote is weighted by spending.
 
-## When not to run a vote
+## Fairness rules
 
-- **When the outcome is not yours to give.** Your limits are not a ballot.
-- **When the question is about a person.** "Should Sam leave?" is not a vote; it is bullying
-  with a tally.
-- **When the room is tiny.** Three voters is three voters; just ask them.
-- **When you have already decided.** A fake poll is worse than no poll.
+- Say the rules before the poll starts. Example: "One vote per account. It closes in 5 minutes."
+- Close it on time. Do not add minutes because the result looks wrong.
+- Honour the result. The first time you ignore a poll, later polls stop working as a way to choose.
+- Do not use a poll for a decision that is yours alone. Your limits are not a ballot.
+- Do not use a poll about a person. "Should Sam stay?" is a way to bully someone with numbers.
+- Do not use a poll when the room has 3 people. Ask them directly.
 
-## The tie
+## Chat votes
 
-Have a rule before you need it: coin flip, your choice, or the cheaper option. Any of those
-works. Deciding in the moment looks arbitrary.
+You can also run a vote in the chat without the extension. The risks are different.
 
-## What to do with the result
+- One person can type many times. Count names, not messages, and say so.
+- A loud group can sound like a majority. Read the names back as the tally.
+- Set a clear end point. "Voting closes when the song ends."
+- Read the tally aloud so people can check it.
 
-Two uses:
+A chat vote is fast and informal. A Polls vote is cleaner and shows one vote per registered user.
 
-**Immediate.** Do the thing that won.
+## If the vote is a tie
 
-**Later.** Note the question and the result. After a month you have a small record of what the
-room actually prefers — which is more reliable than your sense of it, because you remember the
-loud people and not the quiet majority.
+Decide the rule before you need it. You can run a second, shorter poll. You can flip a coin on stream. You can choose the cheaper or quicker option.
 
-## The retention angle
+Any rule works if you state it first. A rule invented after the result looks unfair.
 
-A vote is a small act of participation, and participation is the gateway to belonging. Someone
-who has voted once is more likely to type again, and someone who types is more likely to stay.
+## Use the result
 
-The value is not the answer. It is the act of asking.
+Do the thing that won. Then write down the question and the result in your notes.
+
+After a few weeks, you have a record of what the room actually chose. That record is more reliable than memory. You tend to remember the loud people, not the quiet majority.
+
+## Keep it human
+
+A poll is a small act of taking part. A viewer who votes once may type later. A viewer who types may return.
+
+The value is not only the answer. It is the act of asking.
 
 ## Checklist
 
-- [ ] Question stated plainly.
-- [ ] Rules stated, including one-vote enforcement.
-- [ ] Stakes stated.
-- [ ] Tally counted visibly.
-- [ ] Result honoured.
-- [ ] Poll closed.
+- [ ] Polls extension installed.
+- [ ] Question is clear and neutral.
+- [ ] Between 2 and 5 options.
+- [ ] Duration set, with 10 minutes as the maximum.
+- [ ] The room knows only registered users can vote.
+- [ ] Paid poll options are all ones I would perform.
+- [ ] Result honoured and poll closed on time.
 - [ ] Tie rule decided in advance.
-- [ ] Every Tip Menu vote option is one I would be glad to perform.
-- [ ] Results noted for future planning.
+- [ ] Result noted for future planning.
 
 ## Sources
 
+- Stripchat Help Centre — [What are polls?](https://support.stripchat.com/hc/en-us/articles/4410727836945-What-are-polls) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
-- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 3 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).

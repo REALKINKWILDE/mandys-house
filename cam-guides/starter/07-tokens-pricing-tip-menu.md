@@ -71,6 +71,8 @@ An anchor is a real activity at a real price, so list one you would actually per
 
 {% include figures/menu-ladder.html caption="Example: the shape of a menu. The middle tier does most of the selling, and the anchor above it makes the middle look reasonable." %}
 
+The [Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}) loads worked menus and lets you edit each price before you copy the text. The [token calculator]({{ '/tools/token-calculator/' | relative_url }}) checks the USD value of a row. All three calculators are in [Tools]({{ '/tools/' | relative_url }}).
+
 Later you can [test prices and structure the Tip Menu in bands]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}).
 
 ## Goals set a target
@@ -136,7 +138,7 @@ Stripchat sets an outer price range for each paid show type, and the rate inside
 - **Set a minimum duration on the Pricing panel** for Private, Exclusive Private or both. A viewer who leaves early still pays for the minimum, but the rule does not apply to technical problems.
 - **Your Private show rating appears after 10 ratings**, and a viewer must stay at least 2 minutes to rate. A rating between 4 and 5 can place you in Best for Privates, over a 6-month window.
 
-Refund rules limit what a viewer can claim. A complaint must arrive within 48 hours, and a Private or Exclusive Private longer than 5 minutes is not fully refundable. Spying is not covered by the refund policy. The [pricing guide]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) covers how to choose a rate inside these ranges.
+Refund rules limit what a viewer can claim. A complaint must arrive within 48 hours, and a Private or Exclusive Private longer than 5 minutes is not fully refundable. Spying is not covered by the refund policy. The [pricing guide]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) covers how to choose a rate inside these ranges, and the [private shows and Cam2Cam pack]({{ '/resources/private-shows-and-cam2cam/' | relative_url }}) keeps the four formats, minimum duration and recording rules in one table.
 
 ## Fan Club
 
@@ -149,7 +151,7 @@ Stripchat's ways-to-earn article lists the Fan Club as an earning route. A Fan C
 - **Raise prices in small steps** as demand grows. Underpricing is a common mistake.
 - **Keep any scarcity claim true.** A "tonight only" offer works only when the offer is real.
 
-Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewers/' | relative_url }}) for the scripts that go with these prices.
+Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewers/' | relative_url }}) for the scripts that go with these prices. The [pricing and money topic hub]({{ '/topics/pricing-money/' | relative_url }}) collects this guide with the rest of the money material.
 
 ## Common mistakes
 

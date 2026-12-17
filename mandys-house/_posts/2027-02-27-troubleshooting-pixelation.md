@@ -5,113 +5,105 @@ updated: 2027-02-27
 category: "Tech & Production"
 category_slug: tech-and-production
 day: 179
-description: "Pixelation — blocky squares, smeared motion, a face that dissolves when you move — is a bandwidth symptom, almost always."
-reading_time: 3
+description: "Blocky squares and smeared motion usually point to bandwidth, not the camera. Check upload speed, bitrate, resolution and CPU load in that order."
+reading_time: 4
 layout: post
 ---
-Pixelation — blocky squares, smeared motion, a face that dissolves when you move — is a bandwidth
-symptom, almost always. It is also the problem people most often try to fix by buying a camera,
-which is like fixing a radio signal by buying a better speaker.
+Pixelation shows as blocks, smeared movement and a face that breaks up when you move. It is a data problem almost every time. A new camera often makes it worse, because a better camera captures more detail to send.
 
-## What pixelation actually means
+## What pixelation means
 
-The encoder has a fixed budget of data per second. When the scene needs more than the budget — fast
-motion, lots of detail, changing light — it spends less on each part of the picture. Blocks appear.
+The encoder has a budget of data each second. When the scene needs more than the budget, it spends fewer bits on each part of the picture. Blocks appear.
 
-So the causes are always one of:
+Four causes cover almost every case:
 
-1. **Not enough bitrate** for the content and resolution.
-2. **Not enough connection** to carry the bitrate.
-3. **Not enough CPU** to encode properly.
-4. **Packet loss**, usually on Wi-Fi.
+1. A bitrate that is too low for the content and the resolution.
+2. A connection that cannot carry the bitrate.
+3. A CPU that cannot encode fast enough.
+4. Packet loss, often on Wi-Fi.
 
-## The diagnostic order
+## Check in this order
 
-Work down this list, changing one thing at a time.
+Change one thing at a time.
 
-**1. Run a speed test.** Upload, at streaming time. Stripchat links regional WebRTC tests in its
-quality article. If upload is unstable, nothing downstream will fix it.
+1. Run a speed test. Stripchat's mobile guide recommends at least 4 Mbps upload for 720p. For 1080p it recommends 4 Mbps upload and 7 Mbps download. It also gives targets for ping and jitter: under 200 ms and under 4 ms.
+2. Check the connection type. Stripchat's webcam article says to use a cable, because Wi-Fi may not provide the stability streaming needs.
+3. Check dropped frames in OBS. The stats panel shows them.
+4. Lower the bitrate. If dropped frames and pixelation both improve, the connection was the limit.
+5. Lower the resolution before the frame rate. 1080p at a low bitrate looks worse than 720p at the same bitrate.
+6. Check CPU load. Software encoding at a high resolution on a weak machine produces blocks that look like a network fault.
+7. Check the room. Wi-Fi interference, other devices and another person streaming all take bandwidth.
 
-**2. Check the connection type.** Wired? If not, that is the first suspect (Part 6).
+## What each change does
 
-**3. Check dropped frames.** OBS shows a stats panel. Dropped frames mean the connection cannot
-carry what you are sending.
-
-**4. Lower the bitrate.** If dropping frames and lowering bitrate fixes it, the connection was the
-limit.
-
-**5. Lower the resolution, not the frame rate first.** 1080p at low bitrate looks worse than 720p
-at the same bitrate.
-
-**6. Check CPU.** Software encoding at high resolution on a weak machine produces blockiness that
-looks like bandwidth loss and is not.
-
-**7. Check the room.** Wi-Fi interference, other devices, someone else streaming.
-
-## The trade-offs, plainly
-
-| Change | Effect on pixelation |
-|---|---|
+| Change | Effect |
+| --- | --- |
 | Lower bitrate | Fewer dropped frames, more blocks |
-| Lower resolution | Blocks get bigger but fewer |
-| Lower frame rate | Less motion to encode |
-| Better connection | Directly fixes the cause |
-| Hardware encoding | Frees CPU, often smoother |
+| Lower resolution | Fewer but larger blocks |
+| Lower frame rate | Less movement to encode |
+| Better connection | Fixes the cause |
+| Hardware encoding | Frees the CPU |
 
-The counter-intuitive one: **lowering bitrate can make pixelation worse and stability better.**
-You are trading detail for continuity. That is usually the right trade, because viewers forgive
-softness and never forgive stutter.
+Lowering the bitrate can make detail worse and stability better. That trade is usually right. Viewers forgive a soft image and do not forgive a frozen one.
+
+If the stream is blocky only when you move, the bitrate is the first suspect. If it is blocky when you sit still, check the resolution and the CPU.
 
 ## What does not help
 
-- **A better camera.** It captures more detail, which costs more bitrate.
-- **A bigger resolution.** Same problem.
-- **More aggressive compression settings** you do not understand.
-- **Blaming the platform.** Check your side first; the troubleshooting article starts there too.
+- A better camera. It captures more detail, which needs more bitrate.
+- A higher resolution on the same connection.
+- Compression settings you do not understand.
+- Blaming the platform before you check your own side.
 
-## The mobile version
+## The recording test
 
-Pixelation on mobile has the same causes with different names:
+Record locally while you stream. Then compare.
 
-- **Wi-Fi distance** from the router.
-- **Mobile signal** and weather.
-- **Battery and heat** causing throttling.
-- **Background apps** competing.
+- A clean recording and a blocky stream means the problem is bandwidth.
+- A blocky recording means the problem is encoding or settings.
 
-The mobile guidance suggests staying near the router, closing background apps, monitoring battery,
-and restarting the stream after an hour or two.
+That one comparison separates the 2 causes, and few people try it.
 
-## The settings that reduce it
+## Mobile and OBS settings
 
-- **CBR**, so the encoder does not starve during motion.
-- **2-second keyframe**, which the OBS article flags as important.
-- **A bitrate inside the recommended band** for your resolution.
-- **Hardware encoding** if your machine struggles.
-- **zerolatency tune**, which the OBS article also flags.
+On mobile, Stripchat's guide suggests staying near the router, closing background apps and restarting the stream after 1 to 2 hours. It also recommends keeping the battery above 50% and the broadcast page in the foreground.
 
-## The test that settles it
+In OBS, the setup guide recommends CBR, a keyframe interval of 2 seconds, the zerolatency tune and a bitrate inside the table for your resolution. It also suggests hardware encoding if the CPU struggles.
 
-Record locally while streaming. Then:
+## Bitrate to try
 
-- **If the recording is clean and the stream is blocky**, the problem is bandwidth.
-- **If the recording is also blocky**, the problem is encoding or settings.
+Stripchat's OBS guide gives a starting range for each resolution. Treat it as a starting point, not a target.
 
-That single comparison separates the two categories, and almost nobody does it.
+- 320 × 240: 300 to 600 kbps.
+- 640 × 480: 600 to 1000 kbps.
+- 854 × 480: 800 to 1200 kbps.
+- 1280 × 720: 1500 to 2500 kbps.
+- 1920 × 1080: 3000 to 6000 kbps.
+
+Start at the lower end for your resolution. If the picture blocks during movement, move up one step when the upload line allows it.
+
+The guide also sets an audio bitrate of 128 kbps and lists 96 kbps in the table. Either is enough for speech. Speech needs less data than music, so an audio change rarely fixes a picture problem.
+
+## Check the camera setting too
+
+Stripchat's webcam article says a pixelated image or wrong aspect ratio can come from a different resolution in the capture software compared with the site. Set the same resolution in both places.
 
 ## Checklist
 
-- [ ] Speed test run at streaming time.
-- [ ] Connection type checked.
-- [ ] Dropped frames observed.
-- [ ] Bitrate lowered to test.
+- [ ] Speed test run at the time I stream.
+- [ ] Wired connection tested.
+- [ ] Dropped frames checked in OBS.
+- [ ] Bitrate lowered as a test.
 - [ ] Resolution reduced before frame rate.
-- [ ] CPU usage checked.
-- [ ] Local recording compared with stream.
-- [ ] CBR and 2-second keyframe confirmed.
+- [ ] CPU load checked.
+- [ ] Local recording compared with the stream.
+- [ ] Same resolution set on the camera and the site.
+- [ ] CBR and a 2-second keyframe confirmed.
 
 ## Sources
 
-- Stripchat Help Centre — [How can I get the best stream quality?](https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality) (checked 3 December 2026).
-- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 3 December 2026).
-- Stripchat Help Centre — [How to properly set up your mobile broadcasting](https://support.stripchat.com/hc/en-us/articles/33602991770129-How-to-properly-set-up-your-mobile-broadcasting) (checked 3 December 2026).
+- Stripchat Help Centre — [How can I get the best stream quality?](https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality) (checked 17 December 2026).
+- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 17 December 2026).
+- Stripchat Help Centre — [How to properly set up your mobile broadcasting](https://support.stripchat.com/hc/en-us/articles/33602991770129-How-to-properly-set-up-your-mobile-broadcasting) (checked 17 December 2026).
+- Stripchat Help Centre — [How to fix webcam issues](https://support.stripchat.com/hc/en-us/articles/4410727684625-How-to-fix-webcam-issues) (checked 17 December 2026).

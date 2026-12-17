@@ -9,119 +9,107 @@ description: "Bookkeeping sounds like a January problem. Ten minutes a month rem
 reading_time: 3
 layout: post
 ---
-Bookkeeping sounds like a January problem. It is actually a ten-minutes-a-month habit that removes
-the January problem entirely — and it is much easier to start in month one than to reconstruct in
-month eighteen.
+Bookkeeping looks like a January problem. It is really a habit of 10 minutes a month. That habit removes the January problem, and it is much easier to start in month one than to rebuild in month eighteen.
 
-## The minimum viable system
+## The smallest system that works
 
-You do not need software, a course, or a system with a name. You need three things:
+You do not need software, a course or a system with a name. You need 3 things.
 
-**1. A ledger.** One spreadsheet with one row per month.
+**A ledger.** One spreadsheet, with one row per month.
 
-**2. A receipts folder.** One folder, digital, sorted by month.
+**A receipts folder.** One digital folder, sorted by month.
 
-**3. A bank account** used only for this work, if you can.
+**A bank account** used only for this work, if you can open one.
 
-That is it. Everything else is convenience.
+That is the whole system. Everything else is convenience.
 
 ## The monthly ledger
 
-Six columns, twelve rows a year:
+Six columns, 12 rows a year:
 
 | Month | Gross received | Tokens earned | Expenses | Set aside | Notes |
 |---|---|---|---|---|---|
 | Jan | | | | | |
 
-Fill it once a month, from the payout report and your bank statement. Ten minutes.
+Fill one row a month from your payout report and your bank statement. It takes about 10 minutes.
 
-The **set aside** column is the one people skip and the one that matters most. Whatever percentage
-you have decided is reserved for tax, record the number. It turns a vague intention into a figure.
+The **set aside** column is the one people skip, and it is the one that matters most. Record the percentage you keep for tax, and write the number down. That turns a vague plan into a figure you can check.
 
-## Expense categories that actually matter
+## Expense groups that matter
 
-Do not over-classify. Six categories cover almost everything:
+Do not over-classify. Six groups cover almost everything:
 
-- **Equipment** — camera, mic, lights, computer, cables.
-- **Software and subscriptions** — editing tools, scheduling, storage.
-- **Home costs** — a proportion of rent, utilities, internet, if you work from home.
+- **Equipment**: camera, microphone, lights, computer, cables.
+- **Software and subscriptions**: editing tools, scheduling, storage.
+- **Home costs**: part of your rent, utilities and internet, if you work from home.
 - **Props and wardrobe** used for work.
-- **Professional fees** — accountant, legal, insurance.
+- **Professional fees**: accountant, legal advice, insurance.
 - **Bank and payment fees.**
 
-Rules for claiming vary by jurisdiction, and the proportion of home costs you can claim is a local
-question. That is what the accountant is for. Your job is to have the receipts.
+Rules on what you can claim vary by country. The share of home costs you can claim is a local question. Your accountant answers that question. Your job is to keep the receipts.
 
 ## The receipts habit
 
-- **Photograph paper receipts immediately**, or you will lose them.
-- **Name files by date and vendor**: `2027-06-03-camera-cable.jpg`.
-- **Keep digital invoices** from software subscriptions — most are emailed and easily lost.
-- **Store in the cloud**, in a folder you will find in two years.
-- **Do not delete the folder** when the year ends. Retention periods vary; keep several years.
+- Photograph paper receipts straight away, or you will lose them.
+- Name each file by date and seller, for example `2027-06-03-camera-cable.jpg`.
+- Keep digital invoices from subscriptions. Most arrive by email and get lost.
+- Store everything in the cloud, in a folder you will still find in 2 years.
+- Keep the folder when the year ends. Retention periods vary, and several years is safer.
 
-## Reconciling the payout
+## Check the payout each month
 
-Once a month, check that:
+Once a month, confirm these:
 
-- **The payout report total** matches what arrived in your bank.
-- **Any difference** is explainable — fees, currency, timing.
-- **The tokens earned** figure, at $0.05, is roughly consistent with the gross.
+- The payout report total matches what arrived in your bank.
+- Any difference has a reason: fees, currency or timing.
+- The tokens earned figure, at USD 0.05 per token, is roughly consistent with the gross.
 
-Three checks, five minutes. If something does not reconcile, ask support with specifics rather than
-letting it drift.
+That is 3 checks and about 5 minutes. If something does not match, ask support with the details. Do not let it drift.
 
-## Why a separate account
+## Why a separate account helps
 
-- **Everything in it is work income**, which makes the annual total obvious.
-- **Expenses come out of it**, which makes them obvious too.
-- **An audit or a query** becomes a matter of exporting one statement.
-- **It separates the work identity** from your personal finances, which is a privacy benefit as well.
+- Everything in the account is work income, so the yearly total is obvious.
+- Expenses come out of the same account, so they are obvious too.
+- A query becomes a matter of exporting one statement.
+- The work identity stays apart from your personal finances, which also helps privacy.
 
-## The quarterly review
+## The 3-month review
 
-Once a quarter, twenty minutes:
+Book 20 minutes every 3 months:
 
-- **Total the quarter.**
-- **Compare with the previous quarter.**
-- **Check the set-aside is where you think it is.**
-- **Look for subscriptions you no longer use** and cancel them.
-- **Check the receipts folder is complete.**
+- Total the quarter.
+- Compare it with the quarter before.
+- Check that the set-aside figure is where you think it is.
+- Find subscriptions you no longer use, and cancel them.
+- Check the receipts folder is complete.
 
-Quarterly is frequent enough to catch drift and rare enough to actually happen.
+Every 3 months is often enough to catch drift, and rare enough that it happens.
 
 ## What not to do
 
-- **Do not keep it all in your head.** You will be wrong about the totals.
-- **Do not use your personal account for everything.** It makes every year harder.
-- **Do not chase perfect categorisation** in month one. A rough system you keep beats a perfect one
-  you abandon.
-- **Do not reconstruct at the deadline.** That is the whole reason for the habit.
-- **Do not mix work and personal purchases** on one card if you can avoid it.
+- Do not keep totals in your head. You will be wrong.
+- Do not run everything through your personal account. It makes every year harder.
+- Do not chase perfect categories in month one. A rough system you keep beats a perfect one you abandon.
+- Do not rebuild at the deadline. That is the reason for the habit.
+- Do not mix work and personal purchases on one card if you can avoid it.
 
 ## When to move to software
 
-When the spreadsheet becomes annoying — usually when expenses get frequent enough that manual entry
-is slower than an app that reads receipts. That is a good problem, and it means the habit worked.
-
-## The honest summary
-
-Ten minutes a month, six columns, one folder, one account. That is the entire discipline, and it is
-the difference between a calm January and a panicked one.
+Move when the spreadsheet starts to annoy you. That usually happens once expenses are frequent enough that typing them takes longer than an app that reads receipts. It is a good problem. It means the habit worked.
 
 ## Checklist
 
-- [ ] Ledger created with six columns.
-- [ ] Receipts folder created and named by month.
-- [ ] Separate bank account opened.
-- [ ] Payout report downloaded monthly.
+- [ ] Ledger created with 6 columns.
+- [ ] Receipts folder created and sorted by month.
+- [ ] Separate bank account open.
+- [ ] Payout report downloaded each month.
 - [ ] Set-aside figure recorded.
-- [ ] Reconciliation done monthly.
-- [ ] Quarterly review scheduled.
-- [ ] Subscriptions reviewed for unused items.
+- [ ] Monthly check done.
+- [ ] 3-month review booked.
+- [ ] Unused subscriptions cancelled.
 
 ## Sources
 
-- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 3 December 2026).
+- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).

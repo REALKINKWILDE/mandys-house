@@ -5,108 +5,117 @@ updated: 2027-05-09
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 250
-description: "StripScore is a number you cannot fully see, which makes it a bad thing to track directly. Here is a weekly scoreboard that uses the signals you can control."
-reading_time: 3
+description: "Track the inputs you can see rather than a number you cannot. A seven-column weekly table, where each figure comes from, and how to read four weeks of rows."
+reading_time: 4
 layout: post
 ---
-StripScore is a number you cannot fully see, which makes it a bad thing to track directly. What you can
-track is the set of inputs the platform actually lists — and that fits on one line a week.
+StripScore is a composite you cannot break apart, which makes it a poor thing to track day by day. The inputs behind it are visible, and they fit on one line a week.
 
-## The scoreboard
+## A table with seven columns
 
-Seven columns, one row per week:
-
-| Week | Hours | Tokens | Tokens/hr | Payers | Repeat | Notes |
+| Week | Hours | Tokens | Tokens per hour | Payers | Repeat | Notes |
 |---|---|---|---|---|---|---|
 | 1 | | | | | | |
 
-That is the whole system. It takes four minutes on a Sunday, because most of it comes from two places:
-your payout report and the earnings page's **Paying Users** tab.
+The table is the whole system. Filling one row takes about 4 minutes on a Sunday, because most of the numbers come from two places in your account.
 
-## Why these columns
+## Where the numbers come from
 
-**Hours** — the denominator. Without it nothing else means anything.
+**Hours.** Your own record, from your schedule and any cancelled streams.
 
-**Tokens** — the numerator, before conversion.
+**Tokens.** Your Earnings page, in the Tokens History tab, filtered to the week.
 
-**Tokens per hour** — the figure that most closely reflects the largest component of the score.
+**Payers.** The Paying Users tab on the same page, which lists each user, the source of their tips and their total tokens.
 
-**Payers** — the count of people who spent, not the amount. Conversion.
+**Repeat.** How many of last week's payers appear again this week.
 
-**Repeat** — how many of last week's payers appeared again. Retention.
+**Notes.** Anything that explains an unusual week.
 
-**Notes** — hours cut, a stream missed, a goal that filled, a weird night. This column is what makes the
-others interpretable three months later.
+The Help Centre notes that earnings statistics update every 24 hours. You can filter them by the current month, any of the previous 4 months, or lifetime. A Sunday review reads clean numbers.
 
-## What to look at, in order
+## Why each column earns its place
 
-**1. Is tokens per hour rising or falling?** That is the trend that matters.
+**Hours** is the denominator. Without it, nothing else means much.
 
-**2. If flat, is it viewers or conversion?** Payers relative to hours tells you.
+**Tokens** is the numerator, before conversion.
 
-**3. If falling, did hours rise?** A total that holds while hours grow is a decline.
+**Tokens per hour** is the figure closest to the largest part of StripScore. It turns 20,000 tokens a month into something you can compare with last month.
 
-**4. If repeat is zero**, the room is not holding anyone, and no amount of ranking work will fix it.
+**Payers** counts people rather than amounts. A week with 8 payers and a lower total may be healthier than a week with 1 payer and a higher total.
+
+**Repeat** is your retention, in one number.
+
+**Notes** is the column that makes the rest readable in 3 months. Write "cancelled Thursday", "price change on the 12th" or "goal filled twice". Without that, a dip is a mystery.
+
+## What to read, in order
+
+1. **Is tokens per hour rising or falling?** The tokens per hour trend matters most.
+2. **If it is flat, is the cause viewers or payers?** Payers relative to hours tells you.
+3. **If it is falling while hours rise, you are working more for less.**
+4. **If Repeat is zero, the room is not holding anybody**, and no ranking work will fix that.
 
 ## The four-week rule
 
-Do not react to a week. React to four.
+Do not react to one week. React to 4.
 
-A single week can be distorted by a holiday, a big tipper, a bad connection, or a mood. Four weeks of
-the same direction is a trend worth acting on.
+A single week can be distorted by a holiday, one generous viewer, a bad connection or your own mood. Four weeks moving in the same direction is a trend worth acting on.
 
 ## The monthly read
 
-Once a month, look at the four rows together and answer three questions:
+Once a month, look at the 4 rows together and answer 3 questions:
 
-- **Which column moved most?**
-- **Which change did I make that might explain it?**
-- **What is the one thing to test next month?**
+- Which column moved most?
+- Which change did I make that might explain it?
+- What is the one thing to test next month?
 
-One thing. The scoreboard is for direction, not for optimisation.
+One thing. The scoreboard shows direction, not a project plan.
 
-## What not to put on it
+## What to leave off the table
 
-- **The StripScore number itself**, if it is displayed in your account — it is a composite you cannot
-  decompose, and watching it daily produces anxiety rather than decisions.
-- **Viewer counts at a single moment.** They fluctuate for reasons unrelated to you.
-- **Follower totals.** Useful annually, misleading weekly.
-- **Anything you cannot influence.**
+- **The StripScore number itself.** It is a blend you cannot break down, and watching it daily produces worry rather than decisions.
+- **Viewer counts at one moment.** They move for reasons that have nothing to do with you.
+- **Follower totals.** Useful once a year, misleading once a week.
+- **Anything you cannot affect.**
 
-## The obsession risk
+## Keeping it from becoming an obsession
 
-Stats are seductive because they feel like work. Two guards:
+Statistics feel like work, which is why they can take over an evening. Two guards help:
 
-**Fixed review times.** Sunday, ten minutes. Not every night.
+**Fixed review times.** Sunday afternoon, 10 minutes. Not every night.
 
-**A rule about downturns.** If a week is bad, you may look once and then not again until the next
-scheduled review. Repeated checking does not change the number and does change your mood.
+**A rule for bad weeks.** If a week is poor, look once and then not again until the next review. Checking repeatedly does not change the number, and it does change your mood.
 
-## What the scoreboard enables
+## What 8 weeks of rows can answer
 
-After eight weeks you can answer questions that no guide can:
+After 2 months, the table answers questions no guide can:
 
-- **Which night is actually best?**
-- **Did the price change work?**
-- **Is the ritual bringing people back?**
-- **Am I working more for the same money?**
+- Which night actually earns best?
+- Did the price change work?
+- Is the weekly segment bringing people back?
+- Am I working more for the same money?
 
-Those answers are worth more than any ranking theory, because they are about your room.
+Those answers are about your room, which makes them more useful than any ranking theory.
+
+## Getting your payout figures
+
+For a monthly check, download your payout report. Open Payments history from the tokens menu, choose a period and select the option to send the report to your email. It arrives as a PDF and matches your token totals.
+
+Example: 8,000 tokens in a week, times USD 0.05, is USD 400. That is the stated token value, not take-home pay.
 
 ## Checklist
 
 - [ ] Seven columns set up.
 - [ ] Weekly entry scheduled.
-- [ ] Tokens per hour computed, not just totals.
+- [ ] Tokens per hour calculated.
 - [ ] Payers counted separately from amounts.
-- [ ] Notes column used.
+- [ ] Notes column used every week.
 - [ ] Four-week rule applied before reacting.
-- [ ] StripScore number not tracked daily.
-- [ ] Monthly read scheduled.
+- [ ] StripScore number left off the table.
+- [ ] Monthly read booked in your calendar.
 
 ## Sources
 
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
+- Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre: [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre: [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).
+- Stripchat Help Centre: [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

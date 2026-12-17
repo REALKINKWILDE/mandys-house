@@ -127,7 +127,7 @@
                   </a>
                 </div>
                 <div class="mega__col">
-                  <p class="mega__kicker">By topic</p>
+                  <p class="mega__kicker">By thread</p>
                   <ul class="mega__list mega__list--cols">
                     {%- assign shown = 0 %}
                     {%- for c in site.data.categories %}
@@ -143,7 +143,7 @@
                     {%- endfor %}
                   </ul>
                   <a class="mega__more" href="{{ '/news/categories/' | relative_url }}"
-                    >All topics</a
+                    >All threads</a
                   >
                 </div>
                 <div class="mega__col">
@@ -152,7 +152,9 @@
                     <li><a href="{{ '/roundups/' | relative_url }}">Monthly roundups</a></li>
                     <li><a href="{{ '/news/archive/' | relative_url }}">Full archive</a></li>
                     <li><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
-                    <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
+                    {%- unless page.url == '/offline/' %}
+                      <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
+                    {%- endunless %}
                   </ul>
                 </div>
               </div>
@@ -199,18 +201,14 @@
                     <li>
                       <a href="{{ '/resources/faq/' | relative_url }}">Questions new models ask</a>
                     </li>
-                    <li>
-                      <a href="https://ideas.mandys.house/"
-                        >Content ideas gallery
-                        <span class="sr-only">(18+, opens ideas.mandys.house)</span></a
-                      >
-                    </li>
                   </ul>
                 </div>
                 <div class="mega__col">
                   <p class="mega__kicker">Find things</p>
                   <ul class="mega__list">
-                    <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
+                    {%- unless page.url == '/offline/' %}
+                      <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
+                    {%- endunless %}
                     <li><a href="{{ '/topics/' | relative_url }}">Topics</a></li>
                     <li><a href="{{ '/news/archive/' | relative_url }}">Everything by date</a></li>
                     <li><a href="{{ '/roundups/' | relative_url }}">Monthly roundups</a></li>
@@ -291,7 +289,9 @@
                   <ul class="mega__list">
                     <li><a href="{{ '/community/' | relative_url }}">Community</a></li>
                     <li><a href="{{ '/topics/' | relative_url }}">Topics</a></li>
-                    <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
+                    {%- unless page.url == '/offline/' %}
+                      <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
+                    {%- endunless %}
                   </ul>
                 </div>
               </div>
@@ -302,11 +302,13 @@
     </nav>
 
     <div class="header-tools">
-      <a class="icon-btn" href="{{ '/search/' | relative_url }}" aria-label="Search the site">
-        <svg class="icon" aria-hidden="true">
-          <use href="#i-search"></use>
-        </svg>
-      </a>
+      {%- unless page.url == '/offline/' %}
+        <a class="icon-btn" href="{{ '/search/' | relative_url }}" aria-label="Search the site">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-search"></use>
+          </svg>
+        </a>
+      {%- endunless %}
 
       <button
         class="icon-btn theme-toggle"
@@ -421,7 +423,7 @@
               </div>
               <ul class="mn-list" id="mn-journal" data-mn-panel>
                 <li><a href="{{ '/news/' | relative_url }}">Latest articles</a></li>
-                <li><a href="{{ '/news/categories/' | relative_url }}">By topic</a></li>
+                <li><a href="{{ '/news/categories/' | relative_url }}">By thread</a></li>
                 <li><a href="{{ '/roundups/' | relative_url }}">Monthly roundups</a></li>
                 <li><a href="{{ '/news/archive/' | relative_url }}">Full archive</a></li>
               </ul>
@@ -463,12 +465,9 @@
                 </li>
                 <li><a href="{{ '/tools/' | relative_url }}">Tools</a></li>
                 <li><a href="{{ '/resources/faq/' | relative_url }}">FAQ</a></li>
-                <li>
-                  <a href="https://ideas.mandys.house/"
-                    >Content ideas <span class="sr-only">(18+, opens ideas.mandys.house)</span></a
-                  >
-                </li>
-                <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
+                {%- unless page.url == '/offline/' %}
+                  <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
+                {%- endunless %}
               </ul>
             </div>
 

@@ -109,6 +109,8 @@ You can change the display name and the email address in Account Settings. My.Cl
 
 ## If something goes wrong
 
+Most of these have a fix in the account or in My.Club's Help Centre. If My.Club restricts or closes the account, use My.Club's own support route. For Stripchat-side warnings, blocks and document rejections, the [warnings, blocks and appeals pack]({{ '/resources/account-appeals/' | relative_url }}) lists the appeal route for each action.
+
 ### The my.club block is missing
 
 The block sits in Settings and Privacy on the Stripchat page. Confirm that you are in the correct account type before you report a problem. A creator account and a studio account can show different settings.

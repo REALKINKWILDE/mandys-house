@@ -1,5 +1,5 @@
 ---
-title: "My.Club Video Calls: Price, Packs, Schedule and Scripts"
+title: "My.Club Video Calls: Pricing and Scripts"
 description: "How My.Club video calls work: what fans buy first, how to enable calls and minute packs, a pricing worksheet, prep, boundary scripts and privacy."
 related:
   - myclub-earning-features
@@ -8,7 +8,7 @@ related:
   - myclub-fan-retention-messaging
 date: 2026-12-17
 ---
-# 14. My.Club Video Calls: Price, Packs, Schedule and Scripts
+# 14. My.Club Video Calls: Pricing and Scripts
 
 *Pathway: My.Club · Paid minutes, a schedule you can keep, and words for the hard moments.*
 

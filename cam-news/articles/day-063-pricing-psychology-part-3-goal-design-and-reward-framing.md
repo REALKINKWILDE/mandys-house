@@ -5,137 +5,108 @@ updated: "2027-02-04"
 category: "Monetisation"
 series: "Pricing Psychology — Part 3"
 title: "Pricing Psychology 3: goal design"
-description: "A Goal is a promise with a price tag. That is powerful, and it comes with one duty many models underestimate. How to design one you can keep."
+description: "A Goal is a promise with a price on it. Design a reward you can keep, size the number, and check the rules that apply when a goal fills."
 status: "published"
 ---
 
 # Pricing Psychology Part 3: Goal design and reward framing
 
-A Goal is a promise with a price tag: if enough people tip, something specific happens. That
-structure is powerful, and it comes with a binding condition most models underestimate.
+A Goal is a promise with a price on it. If enough people tip, something specific happens. That structure is useful, and it comes with a condition: the platform expects the promise to be kept.
 
 ## What the platform says
 
-Stripchat's Goal is where you announce a special public performance that you will put on if
-the token target is reached. You set the description and the amount. The Help Centre is
-explicit: **when the goal is reached, the promised show must start.**
+Stripchat's [Goal and Topic](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) article describes a Goal as a special public performance that you put on if the token target is reached. You set the description and the amount. The article is direct: when the goal is reached, the promised show must start.
 
-Other details worth knowing:
+The same page adds three details:
 
-- You can add **up to five goals** before starting a stream.
-- Once one is reached, the next is announced automatically in the room.
-- Users can send the whole remaining amount in a single tip if they want to.
-- **Epic goal** is separate: it sits on your profile, stays visible even when you are
-  offline, starts at **2,000 tokens**, and only tokens sent directly from the Epic goal
-  section count. Those tokens are received immediately.
+- You can add up to 5 goals before you start a stream.
+- Once one goal is reached, the next is announced in your room automatically.
+- A user can send the whole remaining amount in a single tip.
 
-That last point matters: two goals on the same stream are not one pot. Money arriving by
-another route does not move the goal bar.
+**Epic goal** is a separate feature. It sits on your profile and stays visible when you are offline. It starts at 2,000 tokens, and only tokens sent from the Epic goal section count. You receive those tokens immediately. The [Epic goal](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) page shows a progress bar and the number of contributors.
+
+Two goals in one stream are not one pot. Money that arrives by another route does not move the bar.
 
 ## Design the reward, not the number
 
-Most bad goals are bad because the reward is vague. "1,000 tokens and I'll do something
-fun" is not a reward; it is an implication.
+Most weak goals have a vague reward. "1,000 tokens and I will do something fun" is not a reward. It is a hint. A reward that works is:
 
-A good goal reward is:
-
-- **Specific** — a named thing, not a category.
-- **Bounded** — you know when it ends.
-- **Deliverable at your energy level** — not a marathon you will resent.
-- **Worth the ask** — the amount should feel proportionate to what happens.
-- **Announced in advance** — the reward is part of the pitch, not a surprise.
+- **Specific.** A named thing, not a category.
+- **Bounded.** You know when it ends.
+- **Possible at your energy level.** Not a marathon you will resent.
+- **Worth the ask.** The amount should feel proportionate.
+- **Announced in advance.** The reward is part of the offer.
 
 ## The arithmetic of a goal
 
-At the stated **$0.05** model token value, 1,000 tokens is a $50 gross figure. That is before
-tax and before platform-level deductions, and it is not take-home pay. But it is a useful
-sanity check: are you asking $50 of a room for something that takes eight minutes?
+At the stated model token value of USD 0.05, 1,000 tokens is USD 50 gross. That is before tax, and it is not take-home pay. It is still a useful check. Are you asking a room for USD 50 for something that takes 8 minutes?
 
-Two rules of thumb worth testing:
+Two ideas to test:
 
-- **Tier your goals** rather than setting one large number. Small first step, then the bigger
-  reward. Up to five goals exists precisely for this.
-- **Cap the time.** "When this hits, we do X, then back to chat" beats an open-ended
-  escalation you have to sustain.
+- **Tier your goals.** Set a small first step, then a larger reward. The 5-goal limit exists for this.
+- **Cap the time.** "When this fills, we do X, then back to chat" is easier to keep than an open-ended promise.
 
 ## Sequencing five goals
 
-A structure that tends to work:
-
 | Position | Size | Reward type |
 |---|---|---|
-| 1 | Small | Instant, low effort, gets the bar moving |
+| 1 | Small | Instant and low effort, to get the bar moving |
 | 2 | Medium | The main event of the stream |
 | 3 | Medium | A variation on the main event |
 | 4 | Large | The ambitious thing |
-| 5 | Large | Reserved — often unused |
+| 5 | Large | Held back, often unused |
 
-The first goal's job is not income. It is **evidence that the bar can move**. A goal sitting
-at zero for forty minutes tells every new arrival that the room does not believe in it.
+The first goal is not for income. Its job is to show that the bar can move. A bar at zero for 40 minutes tells every new arrival that the room does not believe in the goal.
 
-## Reward framing that stays honest
+## Framing that stays honest
 
-- **Say what happens, not what it will feel like.** "I'll read the first chapter" beats
-  "something you'll never forget".
-- **Do not promise escalation you cannot perform.** Anything sexual still has to sit inside
-  your own limits and the platform's rules.
+- **Say what happens, not how it will feel.** "I will read the first chapter" beats "something you will never forget".
+- **Do not promise an escalation you cannot perform.** Anything sexual still has to sit inside your own limits and the platform rules.
 - **Do not reuse the same reward every night with a different number.** Viewers notice.
-- **Do not punish the room when a goal fails.** Silence after an unmet goal is the most
-  expensive reaction available — it tells people their tips did not matter.
+- **Do not punish the room when a goal misses.** Silence after an unmet goal tells people that their tips did not matter.
 
 ## When a goal misses
 
-It happens. The room was small, the reward was unclear, the timing was wrong, or the number
-was too ambitious for the audience you have.
+It happens. The room was small, the reward was unclear, the timing was wrong, or the number was too high for the audience you have.
 
-What to do:
+1. **Say something warm.** "Not tonight. We will try again on Saturday." Then move on.
+2. **Note the progress.** Write down how far the bar got.
+3. **Change one thing next time.** The reward, the number or the slot. Not all three.
 
-1. **Say something warm.** "Not tonight — we'll try again Saturday." Then move on.
-2. **Write down the bar's progress.** Stripchat's Epic goal page shows a progress bar and
-   contributions; use the same discipline for ordinary goals.
-3. **Change one variable next time** — the reward, the number, or the slot. Not all three.
+## Epic goals as an offline asset
 
-## Epic goals: the offline asset
+An Epic goal stays on your profile and accepts tips while you are offline. Two cautions:
 
-Because an Epic goal is visible on your profile and accepts tips while you are offline, it
-is the closest thing to a passive goal. Two cautions:
+- **Keep it current.** A goal reached 2 months ago still sitting there reads as abandoned.
+- **Keep it real.** It stays attached to your profile, so it should be something you are working towards, such as equipment or a project.
 
-- **Keep it current.** A goal you achieved two months ago, still sitting there, reads as
-  abandoned.
-- **Keep it real.** It is attached to your profile permanently, so it should be something
-  you are genuinely working towards — equipment, a trip, a project.
+## The rules that matter
 
-## The ethical line
+Stripchat's [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) list these as violations:
 
-A goal is a contract, and Stripchat's Community Guidelines treat it as one. The listed
-violations include **not performing a completed goal**, and **updating your goals right before
-completion on purpose**. Goals also have to be completed within a reasonable time — some
-rewards are quick, some take longer, but they have to happen.
+- Not performing a completed goal.
+- Updating your goals right before completion on purpose.
+- Begging for tips to cover personal expenses.
 
-There is also a specific limit worth knowing: **begging for tips to cover personal expenses**
-— rent, utility bills, food and similar — is listed as a violation. Epic goals are
-specifically exempt from that rule, but ordinary in-stream goals are not.
+The guidelines add that you should complete goals within a reasonable time. Some rewards are quick and some take longer. Either way, the goal has to be performed.
 
-So design goals around **things you want to make or do**, not around bills. "New microphone"
-is fine. "Help with rent" is a rule problem wearing a goal's clothing.
+Epic goals are exempt from the rule on personal expenses. Ordinary in-stream goals are not. Design goals around things you want to make or do, not around bills. "New microphone" is fine. "Help with rent" is a rule problem with a goal around it.
 
-If you are not certain you will deliver at 2am on a bad night, do not advertise that reward.
-Design goals you would be glad to fulfil at your worst energy — that is the version that
-lasts.
+There is one more detail for ticket shows. Completing a room goal inside a ticket show counts as misleading unless the goal text itself says "in ticket show". A ticket emoji is not enough.
 
 ## Checklist
 
 - [ ] First goal is small and quick.
-- [ ] Up to five goals sequenced, not one large ask.
+- [ ] Up to 5 goals sequenced, not one large ask.
 - [ ] Every reward is specific and bounded.
-- [ ] Tokens converted at $0.05 to sanity-check the ask.
-- [ ] Nothing promised you might not deliver.
-- [ ] Epic goal current, real, and above the 2,000-token minimum.
-- [ ] A script ready for a missed goal.
+- [ ] Tokens converted at USD 0.05 as a check.
+- [ ] Nothing promised that you might not deliver.
+- [ ] Epic goal current, real and above the 2,000-token minimum.
+- [ ] A line ready for a missed goal.
 
 ## Sources
 
-- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 3 December 2026).
-- Stripchat Help Centre — [What is Epic goal?](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Epic goal?](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

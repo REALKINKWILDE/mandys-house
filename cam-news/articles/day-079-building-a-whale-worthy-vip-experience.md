@@ -4,138 +4,92 @@ date: "2027-02-20"
 updated: "2027-02-20"
 category: "Monetisation"
 title: "Building a whale-worthy VIP experience"
-description: "The word \"whale\" is industry shorthand for a big spender, and it is worth saying plainly: a whale is a person."
+description: "The word \"whale\" is industry shorthand for a big spender, and a whale is a person. Treat a high spender as a person and the relationship lasts."
 status: "published"
 ---
 
 # Building a whale-worthy VIP experience
 
-The word "whale" is industry shorthand for a big spender, and it is worth saying plainly: a
-whale is a person. Treating them as a revenue source is both unkind and, in practice, the
-fastest way to lose them. Treating them as a person with more money than time is how you
-keep them for years.
+The word "whale" is industry shorthand for a big spender, and it is worth saying plainly: a whale is a person. Treating that person as a revenue source is unkind, and it is also the fastest way to lose them.
 
-## Why big tippers matter, and what they actually want
+## What big spenders actually want
 
-A small number of viewers often account for a large share of income on most platforms,
-including this one — the earnings page's Paying Users tab makes that visible per user, with
-each person's total and the date of their last tip.
+Stripchat's earnings page includes a Paying Users tab, which shows each viewer's total spend and the date of their last tip. That tab shows how much of your income depends on a few people.
 
-What those viewers tend to want is not more content. It is:
+What those viewers tend to want is not more content. They want four things:
 
-- **Recognition.** Being known by name, remembered between sessions.
-- **Influence.** A request that gets taken seriously.
-- **Access.** Something not available to everyone, without it being a second job.
-- **Predictability.** Knowing when you are on and what they will get.
+- Recognition, because being known by name and remembered between sessions matters.
+- Influence, because a request that is taken seriously feels different from one that is ignored.
+- Access to something other viewers do not have, without it becoming a second job.
+- Predictability, because knowing when you are live and what they will get reduces effort.
 
-Notice that none of these is "a discount".
+Notice that none of these is a discount.
 
-## The tools you have
+## The tools you already have
 
-Stripchat provides a few specific mechanisms worth understanding:
+Stripchat provides a few specific tools that are worth understanding.
 
-**Top tippers and the King.** The King is the highest tipper in the room within the last 12
-hours of streaming, calculated automatically in chat, and other users can see when someone is
-crowned. You choose the minimum token threshold to wear the crown — options include 0, 10,
-50, 100, 500, or a custom amount — and you can only change that setting while offline.
+The King title goes to the highest tipper in the room within the last 12 hours of streaming. Stripchat calculates it in chat, and other viewers can see when someone is crowned. You choose the minimum token amount that a viewer must tip to wear the crown, from 0, 10, 50, 100, 500 or a custom amount. You can change that setting only while you are offline.
 
-The Help Centre also notes you can make your daily and monthly **Top Tippers** list visible to
-all users from the user list in your room. That is a public leaderboard, and leaderboards
-motivate.
+You can also make your daily and monthly Top Tippers lists visible to all viewers from the user list in your room. That creates a public table of names and amounts, which gives viewers a reason to tip.
 
-**Fan Club tiers.** Three tiers, with benefits you define — badges, exclusive albums,
-discounts, private messaging. This is the natural home for "VIP" perks because it is
-structured and recurring.
-
-**Private messaging.** Part of Fan Club if you choose to offer it, and something to bound
-rather than leave open-ended.
-
-**Albums.** Exclusive sets can live in Fan Club-only albums rather than being sent privately.
+Fan Club has three tiers, named Soldier, Lord and Prince. You define the benefits in each tier, and you can choose badges, exclusive albums, discounts or private messaging. The tiers give you a structured and recurring place for VIP perks.
 
 ## Design the experience, not the gifts
 
-A VIP experience is a set of predictable courtesies:
+A VIP experience is a set of predictable courtesies rather than a list of products:
 
-- **They are greeted by name** when they arrive.
-- **Their request is acknowledged** even if it is queued behind something.
-- **They get one thing nobody else gets** — an album, a preview, a shout-out.
-- **They are not the only person you talk to.** This matters more than it sounds.
-- **They know when you are next on.** The schedule is the product.
+- Greet the viewer by name when they arrive.
+- Acknowledge their request, even when it waits behind something else.
+- Give them one thing that nobody else gets, such as an album, a preview or a shout-out.
+- Talk to other viewers too, because this matters more than it sounds.
+- Tell them when you are next live, because your schedule is part of the offer.
 
-None of that requires special software. It requires attention, which is the thing you are
-actually selling.
+None of that needs special software, only attention, which is the thing you are really selling.
 
-## Setting the threshold
+## Setting the King threshold
 
-The King minimum is a real lever and it is easy to get wrong.
+The King minimum is a real lever, and it is easy to set badly. A threshold of zero or a very low amount makes the crown change hands constantly, so it stops meaning anything. A threshold that is too high means nobody wears it, and the list stays empty.
 
-**Too low (or zero)** — the crown flips constantly among small tippers, and it stops meaning
-anything.
+A useful approach is to set the threshold so that the crown changes hands occasionally rather than every night. Then leave it alone for a month. You can change the setting only while you are offline, so decide before the stream.
 
-**Too high** — nobody wears it, and the leaderboard is an empty shelf.
+## The public Top Tippers list
 
-A useful approach: set it so that the crown changes hands occasionally, not nightly. Then
-leave it alone for a month. Because you can only change it while offline, decide before the
-stream, not during one.
+Making Top Tippers visible can motivate viewers, but consider the people at the bottom of the list. One enormous number next to a row of small ones can discourage the viewers you most want to convert.
 
-## The public leaderboard
+You can make the list visible during busy streams, when it has depth, and hide it during quiet ones. Thank the middle of the list as well as the top, because the viewer who tipped 50 tokens three times is a future regular.
 
-Making Top Tippers visible is a genuine motivator, but consider the people at the bottom of
-it. A leaderboard with one enormous number and a row of small ones can discourage the very
-people you want to convert.
+## What not to do with a VIP
 
-Options:
-
-- **Make it visible during busy streams**, when the list looks alive.
-- **Keep it off during quiet ones**, when a sparse list is worse than none.
-- **Thank the middle of the list**, not just the top. The person who tipped 50 tokens three
-  times is your future regular.
-
-## What not to do
-
-- **Do not create a private tier that promises more than you can deliver.** Unlimited
-  messaging is an unpaid job with a subscription attached.
-- **Do not let one person run the room.** Other viewers can see who is being favoured, and
-  they leave.
-- **Do not accept off-platform payment for platform activity.** Stripchat's Help Centre says
-  that is prohibited, and it is the single most common way a "VIP relationship" turns into a
-  problem.
-- **Do not treat spending as consent to anything.** Boundaries apply to everyone, at every
-  price.
-- **Do not chase.** If someone stops tipping, a message asking why is not customer service.
+- Do not build a private tier that promises more than you can deliver. Unlimited messaging becomes an unpaid job with a subscription attached.
+- Do not let one viewer run the room, because other viewers see who is favoured and they leave.
+- Do not accept payment outside tokens for platform activity. Stripchat's Help Centre says this is prohibited, and it is the most common way a VIP relationship turns into a problem.
+- Do not treat spending as consent to anything, because your boundaries apply to every viewer at every price.
+- Do not chase a viewer who stops tipping. A message asking why is not customer service.
 
 ## When a big tipper becomes a problem
 
-It happens. Signs:
+The signs are usually clear: requests that cross your limits, jealousy about other viewers, and pressure to be available outside your schedule. Another sign is an attempt to move the relationship off the platform.
 
-- Requests that cross your limits.
-- Jealousy about other viewers.
-- Pressure to be available outside your schedule.
-- Attempts to move the relationship off-platform.
+Restate the boundary once, plainly. If the behaviour continues, mute or block the viewer and keep a record. Stripchat has reporting tools, so use them. Losing a big tipper costs less than losing your room, and much less than losing your peace.
 
-Response, in order: restate the boundary once, plainly. If it continues, mute or block, and
-keep the record. Stripchat has reporting tools; use them. Losing a big tipper is cheaper than
-losing your room, and much cheaper than losing your peace.
+## The long-term view
 
-## The long game
-
-The most valuable VIP is not the one who tips the most in a month. It is the one who is still
-there in two years, still tipping modestly, still saying hello. That person is built by
-consistency and courtesy, not by a special offer.
+The most valuable VIP is not the viewer who tips the most in one month. It is the viewer who is still there in two years, still tipping modestly and still saying hello. Consistency and courtesy build that relationship, rather than a special offer.
 
 ## Checklist
 
 - [ ] King threshold set deliberately and left alone.
 - [ ] Top Tippers visibility decided with room size in mind.
-- [ ] One exclusive perk that is genuinely sustainable.
-- [ ] Fan Club perks written down and bounded.
-- [ ] No off-platform payment, ever.
+- [ ] One exclusive perk chosen that is sustainable.
+- [ ] Fan Club perks recorded and limited.
+- [ ] No payment outside tokens, ever.
 - [ ] Boundary script prepared for pressure.
 - [ ] Mid-tier tippers thanked as well as the top.
 
 ## Sources
 
-- Stripchat Help Centre — [Kings and top tippers in your room](https://support.stripchat.com/hc/en-us/articles/4410734421393-Kings-and-top-tippers-in-your-room) (checked 3 December 2026).
-- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
+- Stripchat Help Centre — [Kings and top tippers in your room](https://support.stripchat.com/hc/en-us/articles/4410734421393-Kings-and-top-tippers-in-your-room) (checked 17 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).

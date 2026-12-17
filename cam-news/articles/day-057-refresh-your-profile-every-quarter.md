@@ -4,120 +4,94 @@ date: "2027-01-29"
 updated: "2027-01-29"
 category: "SEO & Marketing"
 title: "Refresh your profile every quarter"
-description: "Profiles rot slowly. A photo from last spring, a schedule from when you had a different job, a panel describing a show you stopped running six months ago."
+description: "Profiles go stale slowly. A quarterly refresh takes an hour and keeps your photos, schedule, menu and interests accurate."
 status: "published"
 ---
 
 # Refresh your profile every quarter
 
-Profiles rot slowly. A photo from last spring, a schedule from when you had a different job,
-a panel describing a show you stopped running six months ago. None of it is dramatic, and
-all of it quietly costs you clicks.
+Profiles go stale slowly. A photo from last spring, a schedule from a job you left, a panel for a show you stopped running. None of it looks dramatic. All of it costs clicks.
 
-A quarterly refresh takes an hour and prevents the slow drift.
+A quarterly refresh takes about an hour.
 
-## Why quarterly, not monthly
+## Why quarterly
 
-Monthly is too often: you change things before you have data, and your regulars never get
-used to anything. Yearly is too rare: an outdated profile is a conversion problem for
-twelve months.
+Monthly is too often. You change things before you have data, and regulars never learn what to expect. Yearly is too rare. An outdated profile loses viewers for 12 months.
 
-Quarterly matches the natural cycle of a cam model's year — new content, seasonal shifts,
-and enough time for a change to prove itself.
+Quarterly matches the way a model's year runs: new content, seasonal changes, and enough time for one change to show a result. It also gives a regular 3 months to get used to the profile before it moves again.
 
-## The four-part audit
+## Four questions
 
-**1. Does it still describe what you do?**
+**1. Does the profile still describe what you do?** Read your first panel as a stranger would. If it describes someone you used to be, rewrite it.
 
-Read your first panel as a stranger. If the answer is "someone I used to be", rewrite it.
-Your niche may have shifted; the profile should follow.
+**2. Is anything broken?** Check each of these:
 
-**2. Is anything broken?**
-
-- Links that 404.
+- Links that do not open.
 - A schedule for a time you no longer work.
-- A gallery that has not been added to in three months.
+- A gallery that has not changed in 3 months.
 - A Feed with nothing in it.
 - A cover image you no longer like.
 
-**3. Is anything misleading?**
+**3. Is anything misleading?** Look for claims you cannot support, prices that changed and perks you stopped offering. A stale Tip Menu line is the sharpest example. By listing an item, you agree in advance to perform it whenever it is paid. Stripchat's [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) list not performing a paid menu item as a violation. Remove the lines you would no longer perform gladly.
 
-Claims you can no longer support, prices that changed, perks you stopped offering. Nothing
-erodes trust faster than a promise the profile still makes and the room no longer keeps.
-
-A stale Tip Menu line is the sharpest version of this. By listing an item you agree in
-advance to perform it whenever it is paid, and the Community Guidelines list not performing a
-paid menu item as a violation. Remove the lines you would no longer do gladly. Do not leave
-them there out of habit.
-
-**4. Is anything missing?**
-
-New interests, new tags, a new recurring segment, a new Fan Club tier. Profiles grow or they
-shrink; they never stay still.
+**4. Is anything missing?** New interests, new tags, a new recurring segment, a new Fan Club tier. Stripchat lets you add interests under My Profile, then My Information. Users can also search models by interest, so an empty list leaves a search unused.
 
 ## The refresh checklist
 
 **Photos**
 
-- [ ] Avatar still looks like you, still passes the image guidelines.
-- [ ] Cover image current and compliant.
-- [ ] Background photo or video present.
-- [ ] Six or more recent images in the public album.
+- [ ] Avatar still looks like you and follows the image guidelines.
+- [ ] Cover image is current and compliant.
+- [ ] Background photo or video is present. Stripchat says a background has a positive effect on StripScore.
+- [ ] The public album has 6 or more recent images.
 
 **Words**
 
-- [ ] First panel passes the four-second test.
-- [ ] Main keyword phrase still accurate.
-- [ ] Interests updated to match the current show.
-- [ ] Schedule rewritten for the next quarter.
+- [ ] The first panel answers who, what happens, when and why to stay.
+- [ ] The main search phrase is still accurate.
+- [ ] Interests are updated to match the current show.
+- [ ] The schedule is rewritten for the next quarter.
 
 **Offers**
 
-- [ ] Tip Menu items are all things you will still perform.
-- [ ] Every menu item is one I would be glad to do on a bad day. A paid item must be
-      performed, and not performing it is a violation in the Community Guidelines.
-- [ ] Fan Club tiers and perks still match what you deliver.
-- [ ] Goals and Topic templates reflect the current show.
-- [ ] Nothing priced in a way you resent.
+- [ ] Every Tip Menu item is something you will still perform.
+- [ ] Every menu item is one you would be glad to perform on a bad day.
+- [ ] Fan Club tiers and perks match what you deliver.
+- [ ] Goal and Topic templates reflect the current show.
+- [ ] Nothing is priced in a way you resent.
 
 **Housekeeping**
 
-- [ ] All links checked.
-- [ ] Feed has a recent post.
-- [ ] Old paid albums reviewed for accuracy.
-- [ ] Password and two-factor authentication still current.
+- [ ] Every link opens.
+- [ ] The Feed has a post from the last 2 weeks.
+- [ ] Old paid albums have been checked for accuracy.
+- [ ] Password and two-factor authentication are current.
 
-## What to change, and what to leave alone
+## Change one structural thing
 
-Change **one structural thing** per quarter: a new segment, a new tier, a new photo set. Leave
-the rest stable so you can tell what moved.
+Change one thing per quarter: a new segment, a new tier or a new photo set. Leave the rest stable so you can tell what moved.
 
-If you change everything at once and your numbers improve, you have learned nothing you can
-repeat.
+If you change everything at once and the numbers improve, you have learned nothing you can repeat.
 
-## Log it
+## Write it down
 
-Keep a one-page file: date, what you changed, what you expected, what happened. After a
-year you have four data points about your own audience — more than any guide can give you.
+Keep a one-page file with the date, what you changed, what you expected and what happened. After a year you have 4 data points about your own audience. That is more than any guide can give you.
 
-## The compounding argument
-
-Your profile is the one marketing asset that every channel feeds. Improving it improves the
-return on your posts, your collaborations, your clips and your time. An hour a quarter is
-the cheapest leverage available to you.
+A refresh is also a good moment to check the security settings. Confirm that your password is unique and that two-factor authentication is still on. A profile you cannot access is worth nothing.
 
 ## Checklist
 
-- [ ] Quarterly date in the calendar.
-- [ ] Four-part audit completed.
-- [ ] One structural change chosen.
-- [ ] Change logged with a prediction.
-- [ ] Everything else left stable.
+- [ ] The quarterly date is in your calendar.
+- [ ] The four questions are answered.
+- [ ] One structural change is chosen.
+- [ ] The change is logged with a prediction.
+- [ ] Everything else is left stable.
 
 ## Sources
 
-- Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 3 December 2026).
-- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 3 December 2026).
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 3 December 2026).
+- Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 17 December 2026).
+- Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
+- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

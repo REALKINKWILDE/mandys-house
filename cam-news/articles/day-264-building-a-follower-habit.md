@@ -4,101 +4,116 @@ date: "2027-08-24"
 updated: "2027-08-24"
 category: "StripScore & Discovery"
 title: "Building a follower habit"
-description: "Followers are the only audience the platform lets you notify for free, which makes them the cheapest retention tool you have. How to earn them."
+description: "A follow is a standing request to be told when you are live. Here is what Favorites and notifications do on Stripchat, and how to ask without pressure."
 status: "published"
 ---
 
 # Building a follower habit
 
-Followers are the only audience the platform lets you notify for free. That makes them the cheapest
-retention mechanism available — and most models treat them as a vanity number instead of a channel.
+A follow is a viewer saying they want to know when you are live again. Stripchat turns that into
+practical tools. You appear at the top of the viewer's home page, your posts show in their Feed,
+and they can switch on a notification. Those tools make followers one of the most useful parts of
+your account.
 
-## What a follow actually does
+Treating followers as a score to raise misses the point. Treating a follow as a service you offer
+gets you further.
 
-From the Help Centre's model guide:
+## What a follow does
 
-- Users follow by **clicking the heart icon** on your profile.
-- Your profile appears on their **index page every time you go online**.
-- Followers can switch on **"Notify when online"**, which sends push notifications and email.
-- The earnings page shows **Followers** as the total number of users who have you in their Favorites.
+Stripchat's article on Favorites describes what happens when a viewer adds you:
 
-So a follow is not a compliment. It is a **standing request to be told when you are live**. That is a
-useful thing for a viewer to have, which is why asking for it can be honest rather than needy.
+- The viewer uses the heart icon in your room.
+- You appear at the top of their home page whenever you are live.
+- They can find you at any time in their My Favorites section.
+- Your posts appear in their Feed.
 
-## Why the habit matters more than the number
+The earnings page also shows a "Followers" panel, which Stripchat defines as the total number of
+users who have you in their Favorites.
 
-A follower who has enabled notifications will hear from you. A follower who has not will see you if they
-happen to open the site.
+So a follow is not a compliment. It is a standing request to be told when you are live.
 
-The difference between 200 followers who have notifications on and 2,000 who do not is the entire value
-of the list. So the ask is not "follow me" — it is "turn the notifications on, that is what it does".
+## Why notifications matter
 
-## Milestones, as documented
+A viewer who added you will see you when they open the site. A viewer who has also switched on
+"Notify when online" hears from you directly.
 
-Stripchat runs a **Milestone Awards** programme for follower counts: six tiers per category, from **100K to
-2M** for Girls, Couples and Groups, and **50K to 1.5M** for Solo Male and Trans. No sign-up; the platform
-contacts qualifying models directly, in batches.
+Stripchat says that option sends an email and a push notification when you come online or send a
+message. A large Favorites list with notifications off is a list. A smaller list with notifications
+on is an audience.
 
-Useful context, and not a target. The thresholds are in the tens of thousands, which is many years of
-work for most accounts.
+That changes how you ask. "Follow me" asks for a click. "Turn on notifications and you will get a
+message when I go live" explains the benefit.
 
-## The four ways to earn follows
+## Milestones
 
-**1. Ask once per stream, at a natural pause.** Not in the first thirty seconds, not at the end of a
-dead room.
+Stripchat runs a Milestone Awards programme for follower counts. There are 6 tiers for each model
+category:
 
-> "If you want a nudge when I'm live, the heart does that."
+- Girls, Couples and Groups: 100K, 250K, 500K, 1M, 1.5M and 2M followers.
+- Solo Male and Trans: 50K, 100K, 250K, 500K, 1M and 1.5M followers.
 
-**2. Put a quiet line in the profile.** "Follow for a nudge when I'm on."
+There is no sign-up. Stripchat contacts qualifying models directly, and emails go out in batches.
 
-**3. Convert a good moment.** After something lands: "That's the kind of thing the heart is for."
+This is context, not a plan. The lowest threshold is 50,000 followers, which is a long way off for
+most accounts. A model with 300 engaged regulars has a working room.
 
-**4. Give them a reason before the ask.** A follow follows value, not the other way round.
+## Four ways to earn follows
 
-## What kills the habit
+1. Ask once per stream at a natural pause. Not in the first 30 seconds, and not in a silent room.
+2. Put one quiet line in your profile, such as "Follow for a message when I go live".
+3. Ask after a good moment. When something lands, that is when the request makes sense.
+4. Give the viewer a reason first. A follow usually follows value, not the other way round.
 
-- **Begging.** "Follow follow follow" is noise.
-- **Hostage framing.** "Follow or I'll end the stream" works once and poisons the room.
-- **Fake countdowns.** "Only 3 follows until…" resets nightly and teaches nobody anything.
-- **Asking before value.** A viewer who has just arrived has no reason yet.
+A simple sentence works. "If you want a message when I am live, the heart does that."
 
-## The consistency layer
+## What harms the ask
 
-A follow is worth less than a habit. If you want the deeper version:
+- Repeating "follow me" every few minutes. It becomes noise.
+- Framing a follow as a threat. "Follow or I end the stream" works once and spoils the room.
+- Countdowns that reset every night. They teach viewers that the number means nothing.
+- Asking before you have given the viewer anything to follow.
 
-> "I'm here Tuesdays and Saturdays, same time. That's the whole schedule."
+You can also skip the ask entirely. A room that is worth returning to earns follows without a
+script.
 
-A viewer who trusts your schedule does not need to be reminded to follow. They just show up, which is
-better.
+## The schedule layer
 
-## Measurement
+A follow is useful. A habit is better.
 
-- **Follows per stream** — rough, but useful.
-- **Notification opt-in** — you cannot see it, but you can hear it in attendance.
-- **Return rate** — of last month's tippers, how many came back.
+When you publish a schedule and keep it, viewers do not need a reminder. They know that you are
+there on Tuesday and Saturday at 20:00. Publish your Broadcast Schedule on your profile, say the
+days out loud in the room, and keep both accurate.
 
-The last one is the real check. Followers who never return are a number; followers who return are an
-audience.
+## How to measure it
 
-## The honest summary
+- Follows per stream. Rough, but it shows whether the ask is working.
+- Attendance. If a notification arrives and the room fills, the list is working.
+- Return rate. Of last month's payers, how many came back? This is the real check.
 
-Following is a lightweight commitment, and the ask is legitimate when it is offered as a service rather
-than a demand. Ask once, explain what it does, and then do the thing that makes it worth having: show up
-when you said you would.
+Followers who never return are a number. Followers who return are an audience.
+
+## Common mistakes
+
+- Treating the follower total as the goal.
+- Asking for a follow before giving a reason.
+- Explaining the heart but never mentioning notifications.
+- Using pressure or a countdown.
+- Having a published schedule you do not keep.
 
 ## Checklist
 
-- [ ] One follow ask per stream, with the benefit stated.
-- [ ] Profile includes a quiet follow line.
+- [ ] One follow ask per stream, with the benefit explained.
+- [ ] A quiet follow line in the profile.
 - [ ] Notifications explained as the useful version.
-- [ ] No hostage framing or fake countdowns.
-- [ ] Schedule stated in plain words.
-- [ ] Return rate tracked, not just follows.
-- [ ] Milestones understood as context, not a plan.
+- [ ] No pressure and no fake countdowns.
+- [ ] Schedule stated in plain words and kept.
+- [ ] Return rate tracked as well as follows.
+- [ ] Milestones understood as context, not a target.
 
 ## Sources
 
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [What are Milestone Awards?](https://support.stripchat.com/hc/en-us/articles/51131799792273-What-are-Milestone-Awards) (checked 3 December 2026).
-- Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 3 December 2026).
+- Stripchat Help Centre — [What are Favorites, and how to become someone's Favorite?](https://support.stripchat.com/hc/en-us/articles/5789950376721-What-are-Favorites-and-how-to-become-someone-s-Favorite) (checked 17 December 2026).
+- Stripchat Help Centre — [What does the "Notify when online" button do?](https://support.stripchat.com/hc/en-us/articles/4410727963025-What-does-the-Notify-when-online-button-do) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Milestone Awards?](https://support.stripchat.com/hc/en-us/articles/51131799792273-What-are-Milestone-Awards) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).

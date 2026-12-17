@@ -10,119 +10,96 @@ description: "The request you will hear most is: can we do it privately? The ans
 
 # Off-platform requests: why they're banned
 
-"Could we just do it privately?" is the most common request you will receive, and the answer is no —
-not because the platform is being difficult, but because the arrangement it replaces is the only one
-with any protection in it.
+"Could we do it privately?" is the request you will hear most. The answer is no. The platform is not being difficult. The arrangement the request replaces is the only one with any protection in it.
 
-## What the rules actually say
+## What the rules say
 
-Three separate provisions, and they overlap:
+Three separate rules cover this request, and they overlap.
 
-**Payment.** Stripchat's Help Centre states that accepting payments other than tokens for platform
-activity is prohibited. The Community Guidelines go further, listing **asking for, suggesting, or
-accepting payment methods other than those offered by the website** as dishonest behaviour — and
-noting the violation is complete the moment the details are shared, whether or not money moves.
+**Payment.** Stripchat's Help Centre says that accepting any payment other than tokens for platform activity is prohibited. The page adds that models who request or accept other payment methods can be banned immediately. The [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) list asking for, suggesting or accepting another payment method as dishonest behaviour. The violation is complete the moment the details are shared, whether or not money moves.
 
-**Driving users off the platform.** The Guidelines list as violations: repeatedly sharing ways of
-contact leading outside the platform; sharing malicious links; **offering or arranging shows outside
-the platform**; advertising other live-streaming platforms or content subscription services; and any
-account whose primary purpose is to lead users elsewhere.
+**Driving users off the platform.** The Guidelines list several violations here. They include sharing ways to contact someone outside the platform again and again, sharing malicious links, and offering or arranging shows outside the platform. They also cover advertising other live-streaming platforms or content subscription services. An account whose main purpose is to lead users elsewhere breaks the rule too.
 
-**Meetings.** Arranging in-person meetings through the platform is prohibited.
+**Meetings.** The Guidelines prohibit arranging in-person meetings through the platform. An agreement plus swapped details counts as arranging a meeting.
 
 ## What is allowed
 
-This is more permissive than many models assume, and the Guidelines say so explicitly:
-
-> You can share your own social media accounts, messaging platforms, and your link-in-bio page. You
-> cannot advertise other cam platforms, payment services, or subscription sites.
+The rules are more open than many models expect. The Guidelines say: "You can share your own social media accounts, messaging platforms, and your link-in-bio page. You cannot advertise other cam platforms, payment services, or subscription sites."
 
 So:
 
-- **Allowed:** your own socials, your link-in-bio, your messaging platforms.
+- **Allowed:** your own social accounts, your link-in-bio page, your messaging apps.
 - **Not allowed:** other cam platforms, payment services, subscription sites.
-- **Repetition is the trigger:** posting the same contact details again and again in a short window
-  is treated as spam.
+- **Repetition is the trigger:** posting the same contact details again and again in a short window counts as spam.
 
-That distinction — your own presence versus other businesses — is the whole rule in one line.
+That is the whole rule in one line. Your own presence is fine. Other businesses are not.
 
-## Why it exists, beyond the rule
+## Why the rule exists
 
-- **Dispute resolution.** Inside the platform there is a record and a process. Outside there is
-  nothing.
-- **Fraud protection.** Chargebacks and fraudulent payments are absorbed by the platform for tokens.
-  Off-platform, you absorb them.
-- **Verification.** A payment outside the system has no connection to a verified account.
-- **Safety.** Off-platform arrangements are how models end up meeting strangers with no record of
-  the arrangement.
+- **Records.** Inside the platform there is a record and a process. Outside there is nothing.
+- **Fraud.** Chargebacks and fraudulent payments are absorbed by the platform for token payments. Outside, you absorb them.
+- **Verification.** A payment outside the system has no link to a verified account.
+- **Safety.** Off-platform arrangements are how models end up meeting strangers with no record of the plan.
 
-The rule is not primarily about the platform's revenue. It is about the fact that the protection you
-rely on exists only inside the system.
+The rule is not mainly about platform income. The protection you rely on exists only inside the system.
 
-## The common requests, and the answers
+## Common requests and replies
 
 **"Can I pay you directly?"**
-> "Everything's in tokens here — that's the only way I take payment."
 
-**"Let's talk on WhatsApp instead."**
-> "I keep everything on here. My socials are in my bio if you want to follow."
+> "Everything is in tokens here. That is the only way I take payment."
 
-**"I'll pay double outside."**
-> "Double of nothing is still nothing, because I don't do it."
+**"Let us talk on another app instead."**
+
+> "I keep everything on here. My social accounts are in my bio if you want to follow."
+
+**"I will pay double outside."**
+
+> "I do not do it at any price."
 
 **"Just this once."**
-> "There isn't a version of this that's just once."
 
-**"Send me your bank details, I'll transfer."**
-> "No. And I'd stop asking that if I were you."
+> "There is no version of this that happens once."
 
-The last one is worth saying plainly: requesting payment details is a violation on their side too,
-and it is often the opening of a scam.
+**"Send me your bank details and I will transfer."**
 
-## What happens if you do it
+> "No. Please stop asking."
 
-- **The transaction has no protection.** If they reverse it, you have no recourse.
-- **It is a rule breach**, with enforcement attached.
-- **It can look like something worse.** An account that moves payments off-platform looks, to
-  moderation, like an account being run for another purpose.
-- **It escalates.** The first exception becomes the expectation, and the second becomes a demand.
+The last one matters most. A request for payment details breaks the rules on the other person's side too, and it is often the first step of a scam.
 
-## The privacy angle
+## What happens if you agree
 
-Off-platform arrangements usually require contact details. A phone number is an identity; a bank
-transfer carries a name. The moment that leaves, your separation between work and personal life is
-gone — and it does not come back.
+- The payment has no protection. If the buyer reverses it, you have no route back.
+- It is a rule breach, with enforcement attached.
+- It can look worse than it is. An account that moves payments off the platform looks, to moderation, like an account run for another purpose.
+- It grows. The first exception becomes an expectation, and the second becomes a demand.
 
-## What to do when someone pushes
+## The privacy cost
 
-1. **State it once**, plainly.
+Off-platform arrangements need contact details. A phone number is an identity. A bank transfer carries a name. Once that leaves your hands, the separation between your work and your private life is gone. It does not come back.
+
+## When someone keeps pushing
+
+1. **State the answer once**, plainly.
 2. **Do not debate.**
-3. **Mute** if they continue.
-4. **Report** if they are asking for payment details or pushing after a clear no.
-5. **Agree an alternative or refund** if you cannot perform something you were paid for — from Earnings,
-   within **20 minutes**. The Community Guidelines treat a listed Tip Menu item as a commitment you
-   agreed to in advance.
-
-## The honest summary
-
-Off-platform requests are not a grey area, and they are not a compliment. They are a request to
-remove every protection from a transaction, made by someone who benefits from that removal. The
-answer is no, and it does not need a reason beyond "that's not how this works".
+3. **Mute** the user if they continue.
+4. **Report** the user if they ask for payment details, or if they keep pushing after a clear no.
+5. **Agree an alternative or refund** if you cannot perform something you were paid for. A Tip Menu item is a commitment you accepted in advance. Open Earnings, find the transaction and use the three dots. The refund option works within 20 minutes.
 
 ## Checklist
 
 - [ ] Payment accepted only in tokens.
-- [ ] Own socials shared freely; other platforms never.
-- [ ] No contact details in the room or profile.
+- [ ] Own social accounts shared; other platforms never.
+- [ ] No contact details in the room or the profile.
 - [ ] No meeting arrangements.
-- [ ] Script memorised for the four common requests.
+- [ ] Replies practised for the common requests.
 - [ ] Mute and report used when pushed.
 - [ ] Refund route known.
 - [ ] No exceptions "just once".
 
 ## Sources
 
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
+- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 3 December 2026).
+- Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 17 December 2026).
 - Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).

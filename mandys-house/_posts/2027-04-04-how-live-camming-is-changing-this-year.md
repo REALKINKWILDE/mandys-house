@@ -9,96 +9,72 @@ description: "Most trend writing is confident prediction. This month looks at wh
 reading_time: 3
 layout: post
 ---
-Trend writing usually means confident prediction. This month takes a different approach: what can
-actually be verified about the platform and the wider market, what cannot, and what a model should do
-with the difference.
+Trend writing usually means confident prediction. This article takes a different approach. It looks at what you can verify about the platform. It also covers what you cannot verify, and what a model should do with the difference.
 
-## What is verifiable
+## What you can check
 
-You can check these in the platform's own documentation today:
+You can confirm these facts in Stripchat's own documentation today, 17 December 2026.
 
-**Mobile broadcasting is first-class.** Stripchat's mobile version is a Progressive Web App for iOS
-and Android, installed from the official site. There is no App Store or Play Store app, and the Help
-Centre warns that apps claiming to be it may be fraudulent. A separate mobile streaming app, Plasma
-Streaming, offers adjustable quality up to 1080p and 60fps.
+**Mobile broadcasting is a real option.** Stripchat's mobile version is a progressive web app for iOS and Android, installed from the official site. There is no app in the app stores, and the Help Centre warns that apps claiming to be Stripchat may be fraudulent. Some devices do not support mobile broadcasting, and the Help Centre lists the ones it recommends.
 
-**VR is a supported mode.** VR streaming is available from a model account, recommended with a
-Dreamcam VR camera, and watchable in a headset's built-in browser. It needs more bandwidth than a 2D
-stream because it sends two camera feeds, and a provider fee is deducted weekly from VR earnings.
+**VR is a supported mode.** VR streaming is available from a model account. The Help Centre recommends a Dreamcam VR camera, and notes that other VR cameras work with no quality guarantee. VR sends 2 camera feeds, so it needs more bandwidth than a 2D stream. A provider fee applies to VR earnings, and the platform deducts the fee every Monday.
 
-**Interactive toys are integrated.** Lovense and Kiiroo are supported, with connection methods
-documented for browser extension, mobile, and full control.
+**Interactive toys are integrated.** Stripchat supports Lovense and Kiiroo toys, with setup guides for mobile and desktop.
 
-**Payments are token-based and tightly ruled.** The model token value is stated as $0.05; payout
-percentage varies by package; non-token payment for platform activity is prohibited.
+**Payment is token-based and tightly ruled.** The model token value is stated as USD 0.05. The payout percentage varies with the token package a viewer buys. Payment other than tokens for platform activity is prohibited.
 
-**Regulation is moving.** The Community Guidelines contain a worked example of a legal change in
-England and Wales, and the platform's response — including hiding certain content from UK viewers.
+**Regulation is moving.** The Community Guidelines contain a worked example. From 6 November 2026, England and Wales criminalised pornographic images of strangulation or suffocation. The platform hides that content from UK viewers.
 
-## What is not verifiable
+## What you cannot check
 
-Be sceptical of anyone who gives you these as fact:
+Be sceptical of anyone who gives you these as facts:
 
-- **"The industry is growing by X%."** Almost always a vendor's figure, measured loosely.
-- **"Traffic peaks at these times."** No platform publishes a timetable, and your audience is not the
-  average.
-- **"The algorithm now rewards Y."** Ranking details are not public. Anyone claiming otherwise is
-  guessing or selling.
-- **"Everyone is moving to Z."** Anecdote from a handful of visible accounts.
+- "The industry is growing by X per cent." This is usually a seller's figure, measured loosely.
+- "Traffic peaks at these times." No platform publishes a timetable, and your audience is not the average.
+- "The ranking system now rewards Y." Ranking details are not public. Anyone who claims to know them is guessing or selling.
+- "Everyone is moving to Z." This is one story from a handful of visible accounts.
 
-None of that makes the claims false. It makes them unusable for decisions.
+Those claims may be true. They are still not useful for a decision, because you cannot check them.
 
-## The three shifts that matter to an individual model
+## The 3 shifts that matter to you
 
-Strip away the noise and three things genuinely change how you work:
+Set the noise aside. Three changes genuinely affect how you work.
 
-**1. Distribution is fragmented.** Viewers arrive from social platforms, clips, search and direct
-notification. That makes your profile — the one destination all of them share — more important than
-any single channel.
+**1. Viewers arrive from many places.** They come from social platforms, clips, search and notifications. Your profile is the one place all of them meet. That makes the profile more important than any single channel.
 
-**2. Mobile removed the setup barrier.** A phone is now a legitimate first rig, which means the
-expensive part of starting is time and consistency, not equipment.
+**2. A phone is a legitimate first setup.** Mobile broadcasting is good enough to start, so the expensive part of starting is time, not equipment.
 
-**3. Rules are tightening, not loosening.** Verification, payment routing, off-platform conduct and
-content rules are all more explicit than they were a few years ago. That is good for people who
-follow them, and expensive for people who do not.
+**3. The rules are getting tighter.** Verification, payment routing, off-platform conduct and content rules are all more explicit than they were a few years ago. That protects people who follow them. It costs people who do not.
 
 ## What to do about it
 
-- **Invest in the profile**, because it is the only surface every channel feeds.
-- **Keep a phone fallback**, because mobile is now genuinely capable.
-- **Read the guidelines quarterly**, because they are a living document.
-- **Test small, one change at a time**, because most trend claims cannot be verified from outside.
+- **Improve your profile**, because every channel leads there.
+- **Test your phone as a fallback**, because mobile now works well enough.
+- **Re-read the guidelines every 3 months**, because they change.
+- **Change one thing at a time**, because most trend claims cannot be checked from outside.
 - **Ignore forecasts about your income.** Nobody outside your account can produce one.
 
-## The honest frame
+## A test for any trend claim
 
-"Trends" is mostly a genre of content, not a body of knowledge. The useful part is the small set of
-things that are documented, plus a discipline for everything else: does this change what I do next
-week, and can I check it?
+Ask 2 questions. Does this change what I do next week? Can I check it against a source?
 
-If a trend claim cannot pass that test, it belongs in a group chat, not in your plan.
-
-## What's next
-
-Part 2 looks at the one technology with the clearest, most checkable effect on a room: interactive
-toys.
+If a claim fails both, it is a topic for a group chat, not a line in your plan.
 
 ## Checklist
 
-- [ ] Verifiable claims separated from forecasts.
+- [ ] Checkable facts separated from forecasts.
 - [ ] Profile treated as the shared destination.
-- [ ] Phone fallback available and tested.
+- [ ] Phone fallback tested.
 - [ ] Guidelines re-read this quarter.
-- [ ] One small test running, not five.
+- [ ] One small test running, not 5.
 - [ ] No income forecast relied upon.
 - [ ] Sources checked for any trend claim that matters.
-- [ ] Trend content consumed as entertainment, not data.
+- [ ] Trend content read as entertainment, not data.
 
 ## Sources
 
-- Stripchat Help Centre — [Does Stripchat have a mobile app?](https://support.stripchat.com/hc/en-us/articles/48746852616721-Does-Stripchat-have-a-mobile-app) (checked 3 December 2026).
-- Stripchat Help Centre — [How does VR streaming work?](https://support.stripchat.com/hc/en-us/articles/52483317908241-How-does-VR-streaming-work) (checked 3 December 2026).
-- Stripchat Help Centre — [Use of interactive toys](https://support.stripchat.com/hc/en-us/articles/4410734295825-Use-of-interactive-toys) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
+- Stripchat Help Centre — [Does Stripchat have a mobile app?](https://support.stripchat.com/hc/en-us/articles/48746852616721-Does-Stripchat-have-a-mobile-app) (checked 17 December 2026).
+- Stripchat Help Centre — [How does VR streaming work?](https://support.stripchat.com/hc/en-us/articles/52483317908241-How-does-VR-streaming-work) (checked 17 December 2026).
+- Stripchat Help Centre — [Use of interactive toys](https://support.stripchat.com/hc/en-us/articles/4410734295825-Use-of-interactive-toys) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

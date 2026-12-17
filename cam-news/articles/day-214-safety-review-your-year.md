@@ -10,41 +10,32 @@ description: "A year of safety work is invisible when it succeeds. Nothing happe
 
 # Safety review: your year
 
-A year of safety work is invisible when it succeeds. Nothing happens. That is the point, and it is
-also why people stop doing it — there is no feedback loop telling you it worked.
+Safety work is invisible when it succeeds. Nothing happens. That is the point. It is also why people stop, because nothing tells you it worked.
 
-This is the review that closes the loop.
+This review closes that gap.
 
-## What you are measuring
+## What you measure
 
-Not "did anything bad happen". That is luck as much as practice. Measure the **conditions** you
-control:
+Do not ask "did anything bad happen". Luck plays as much part as practice. Measure the conditions you control:
 
-- **Did you have the checks in place** when the year started, and do you now?
-- **Did the gaps you found get closed**, or did they reopen?
-- **Did a problem escalate** further than it needed to?
-- **Did you recover** in a reasonable time?
+- Did you have the checks in place when the year started, and do you have them now?
+- Did the gaps you found get closed, or did they reopen?
+- Did a problem grow further than it needed to?
+- Did you recover in a reasonable time?
 
-Those four are inside your control. Everything else is weather.
+Those 4 are inside your control. The rest is chance.
 
-## The four questions
+## The 4 questions
 
-**1. What almost happened?**
-The near-misses are the most useful data you have. A message that looked like a scam. A photo with a
-landmark in it. A payout detail you nearly clicked.
+**1. What nearly happened?** Near misses are the most useful data you have. A message that looked like a scam. A photo with a landmark in it. A payout link you almost clicked.
 
-Write them down. Near-misses are free lessons.
+Write them down. A near miss is a free lesson.
 
-**2. What did happen, and how did it go?**
-Not just the incident — the response. Did you know where to report? Did you have the evidence? Was
-the plan findable?
+**2. What did happen, and how did your response go?** The incident matters less than the response. Did you know where to report? Did you have the evidence? Could you find the plan?
 
-**3. What did you decide not to fix?**
-Every year has a few. "I know my room is identifiable and I've chosen to accept it" is a legitimate,
-documented decision. "I never got round to it" is the one to catch.
+**3. What did you decide not to fix?** Every year has a few. "I know my room can be identified and I accept that" is a valid decision with a note beside it. "I never got round to it" is the one to catch.
 
-**4. What is the one gap left?**
-One. Not five. The thing you would fix first if you had an afternoon.
+**4. What is the one gap left?** One, not 5. The thing you would fix first if you had a free afternoon.
 
 ## The scorecard
 
@@ -59,65 +50,62 @@ Boundary practice:     strong / partial / weak
 Support network:       strong / partial / weak
 ```
 
-"Partial" is a normal answer for most people, in most years. The point is to see which line has been
-partial for three years running.
+"Partial" is a normal answer in most years. The point is to see which line has been partial for 3 years running.
 
-## What good looks like after a year
+## What a good year looks like
 
-- **Nothing obvious in a search.** Stage name and real name do not connect.
-- **No reused password.** A breach anywhere is contained.
-- **All payment inside the platform.** No exceptions, no arrangements.
-- **A room you could show a stranger** without revealing where you live.
-- **Boundaries that need less explaining** than they did in month one.
-- **Someone to call**, and a plan that fits on a page.
+- Nothing obvious in a search. Your stage name and your real name do not connect.
+- No reused password. A breach anywhere stays contained.
+- All payment inside the platform. No exceptions and no side arrangements.
+- A room you could show a stranger without revealing where you live.
+- Boundaries that need less explaining than they did in month one.
+- Someone to call, and a plan that fits on one page.
 
-None of that is dramatic. All of it is durable.
+None of that is dramatic. All of it lasts.
 
-## The costs, honestly
+## What it costs
 
-- **Some traffic**, from geo-blocking.
-- **Some spontaneity**, from the checks.
-- **Some warmth**, from boundaries that used to be flexible.
-- **Some time**, roughly two hours a quarter.
+- Some traffic, from geo-blocking. The Help Centre says geo-blocking may reduce traffic.
+- Some spontaneity, from the checks.
+- Some warmth, from boundaries that used to bend.
+- Some time, roughly 2 hours a quarter.
 
-That is the price, and it is worth stating plainly. People abandon safety work when nobody admits it
-costs anything.
+That is the price. It is worth saying plainly, because people stop safety work when nobody admits it costs anything.
 
-## The thing that compounds
+## What adds up
 
-The reason to keep doing this is not fear. It is that **each item you close stays closed**, and the
-cumulative effect after two or three years is a setup that is genuinely hard to compromise by
-accident.
+The reason to keep going is not fear. Each item you close stays closed. After 2 or 3 years, you have a setup that is genuinely hard to break into by accident.
 
-An account with no plan accumulates small exposures. An account with a quarterly review does not. The
-difference only becomes visible when something goes wrong — which is exactly when you need it.
+An account with no plan collects small exposures. An account with a review every 3 months does not. You only see the difference when something goes wrong, which is exactly when you need it.
 
-## What comes next
+## If the year was bad
 
-Month eight is industry trends and analysis: what is changing on the platform and around it, and how
-to read the noise. It is a different register from this one, and it works better because the
-foundations here are in place.
+A bad year does not mean the system failed. It usually means one gap stayed open too long.
 
-## The one sentence
+Do not rebuild everything. Pick the one gap from question 4 and close it this week. Then run the review again in 3 months.
 
-Write it down and put it somewhere you will see it in three months:
+If the bad year involved a threat to your safety, put the safety work first and the admin second. The checklist can wait a week. Your address and your accounts cannot.
 
-> "The checks are the job, not the interruption."
+## Booking the next one
+
+Put the next review in your calendar before you close this page. Pick a date about 3 months out, and add a second date a year from now for the yearly version.
+
+If an incident happens in between, move the review forward. Do not wait for the date.
 
 ## Checklist
 
-- [ ] Near-misses recorded.
+- [ ] Near misses written down.
 - [ ] Incidents and responses reviewed.
-- [ ] Decisions not to fix documented.
+- [ ] Decisions not to fix written down.
 - [ ] One remaining gap identified.
 - [ ] Scorecard filled in.
-- [ ] Three-year pattern checked.
+- [ ] 3-year pattern checked.
 - [ ] Costs acknowledged.
-- [ ] Next quarter's review scheduled.
+- [ ] Next review booked.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 3 December 2026).
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 3 December 2026).
-- Stripchat Help Centre — [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 17 December 2026).
+- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
+- Stripchat Help Centre — [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).

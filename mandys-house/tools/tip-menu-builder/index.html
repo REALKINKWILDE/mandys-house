@@ -4,7 +4,10 @@ title: "Stripchat Tip Menu builder"
 description: "Build a Stripchat Tip Menu you can deliver: pick a template, keep only items you are happy to perform, edit token prices and copy text or CSV."
 permalink: /tools/tip-menu-builder/
 ---
-<link rel="stylesheet" href="{{ '/assets/css/tools.css' | relative_url }}">
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/tools.css' | relative_url }}?v={{ site.asset_version }}"
+>
 
 <main id="main" class="page tool-page">
   <header class="opener opener--solo">
@@ -276,4 +279,7 @@ permalink: /tools/tip-menu-builder/
   </div>
 </main>
 
-<script src="{{ '/assets/js/tools.js' | relative_url }}" defer></script>
+<script
+  src="{{ '/assets/js/tools.js' | relative_url }}?v={{ site.asset_version }}"
+  defer
+></script>

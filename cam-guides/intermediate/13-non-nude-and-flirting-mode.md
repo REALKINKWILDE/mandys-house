@@ -130,9 +130,11 @@ Flirting Mode hides nudity. It does not hide you. The same privacy limits apply 
 
 - **Your country flag comes from your documents.** Stripchat's country article says the flag is set from your ID and can be hidden or shown, but not changed.
 - **Geo-blocking is a filter.** Stripchat lets you block countries and some regions, and it warns that traffic may fall. We recommend assuming that a viewer with a VPN can get around a country block.
-- **Screenshots and recordings exist.** Stripchat's recording switch lives in My Show Controls, and viewers can record when you allow it. The [safety guide]({{ '/guides/starter/legal-privacy-safety/' | relative_url }}) covers consent, leaks and takedown.
-- **Republished content has a route.** Stripchat's takedown article explains how to report content used on other sites.
+- **Screenshots and recordings exist.** Stripchat's recording switch lives in My Show Controls, and viewers can record when you allow it. The [safety guide]({{ '/guides/starter/legal-privacy-safety/' | relative_url }}) covers consent, leaks and takedown, and the [recordings and consent pack]({{ '/resources/recordings-and-consent/' | relative_url }}) explains both recording directions.
+- **Republished content has a route.** Stripchat's takedown article explains how to report content used on other sites, and the [takedown and leak response pack]({{ '/resources/takedown-and-leaks/' | relative_url }}) holds the templates.
 - **Backgrounds and profile photos carry detail.** The background content guidelines require content to show the actual performer, with no minors, no prohibited content and no watermarked copyright material. Check a room or a photo for names, post and street signs before you publish it.
+
+The [privacy and safety topic hub]({{ '/topics/privacy-safety/' | relative_url }}) collects this guide with the online safety pathway.
 
 ## Checklist
 

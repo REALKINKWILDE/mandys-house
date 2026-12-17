@@ -5,110 +5,121 @@ updated: 2027-05-20
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 261
-description: "The Topic is the most underused field on the platform. It costs nothing, it takes ninety seconds, and almost nobody writes a good one."
-reading_time: 3
+description: "The Topic field is free and takes about a minute to write. Here is what Stripchat says it is for, what makes a good one, and how to write one before every show."
+reading_time: 4
 layout: post
 ---
-The Topic is the most underused field on the platform. It costs nothing, it takes ninety seconds, and
-almost nobody writes a good one.
+The Topic field sits under your broadcasting window and costs nothing to change. Stripchat lists a
+"detailed Goal and Topic" among its StripScore factors, and viewers read the Topic before they
+decide whether to enter your room.
 
-## What the field is for
+## What the Topic is for
 
-Stripchat describes **Topic** as the place to describe your chat room and everything that happens in it
-— show announcements, anything you want users to know — while keeping it show- and profile-related.
+Stripchat describes the Topic as the place to describe your chat room and what happens in it. You
+can also use it for show announcements. Anything you put there must relate to your show or your
+profile.
 
-It is set from **My Show Controls**, and you get a confirmation panel before going live where you can
-check and edit it.
-
-It is also, in practice, the first sentence a browsing viewer reads. That makes it a discovery field as
-much as a description.
+You set the Topic in the "My Show Controls" tab, below the broadcasting window. When you click
+"Start Show", Stripchat shows a confirmation panel where you can check and edit the Topic before
+you go live.
 
 ## What a good Topic does
 
-- **Says what is happening**, in the present tense.
-- **Names the thing**, so a search can match it.
-- **Sets a tone**, so the right viewer clicks.
-- **Avoids pressure**, so the room does not feel like a shop.
+- It says what is happening now, in the present tense.
+- It names the thing a viewer might be looking for.
+- It sets a tone, so the right viewer chooses your room.
+- It avoids pressure, so the room does not read like a price list.
 
-## Five patterns that work
+## Five patterns
 
 | Pattern | Example |
-|---|---|
-| Activity + mood | "Slow Sunday chat, bad jokes welcome" |
-| Niche + promise | "Vinyl hour — requests in chat" |
-| Occasion | "Birthday stream, goal is a new mic" |
+| --- | --- |
+| Activity and mood | "Slow Sunday chat, bad jokes welcome" |
+| Interest and offer | "Vinyl hour, requests in chat" |
+| Occasion | "Birthday stream, small Goal" |
 | Series | "Episode 4: ranking every biscuit" |
-| Time signal | "Two hours, tea, no plans" |
+| Simple plan | "Two hours, tea, no plans" |
 
-All five share the same property: a stranger could decide whether it is for them.
+Each example lets a stranger decide whether the room is for them. That is the whole job.
 
 ## What fails
 
-- **"Hi" or an emoji.** No information.
-- **Menu language.** "Cheap privates now" reads as pressure.
-- **A list of six activities.** Nobody is doing six things.
-- **Yesterday's Topic.** A stale date is worse than a blank field.
-- **Personal details.** Never.
+- "Hi" or a single emoji. It gives no information.
+- Price language. "Cheap privates now" reads as pressure.
+- A list of 6 activities. Nobody is doing 6 things at once.
+- Yesterday's Topic. A stale date is worse than a blank field.
+- Personal details. Never put them in a public field.
 
-## The search connection
+## Search and browse
 
-Two separate mechanisms, often confused:
+Two different tools are often confused here.
 
-**Searching by interest.** The platform's interests article notes users can search models by interest —
-which means your **Interests** field is a searchable keyword set.
+Interests are searchable. Stripchat says users can search models by interest, and that you can add
+interests in My Profile, then My Information, then Interests, then Choose. Your interest tags appear
+in your profile and in that search.
 
-**Reading a Topic.** Not a search field, but a browsing one: a viewer scrolling rooms reads the line under
-your name.
+Custom Tags are also for finding. You add up to 7 before a stream. Stripchat says accurate tags
+make it easier for viewers who want specific content to find your stream.
 
-So the division of labour is: **Interests and Custom Tags for matching a search**, and **Topic for
-convincing the viewer who is already looking at the room**.
+The Topic is a browsing field. Stripchat does not describe it as a search keyword. It is the line a
+viewer reads while looking at your room.
 
-## Writing one in ninety seconds
+So the division is simple. Interests and Custom Tags help someone find you. The Topic helps the
+person who has already found you decide to enter.
 
-1. **What am I doing right now?** Present tense, one thing.
-2. **What is the tone?** One word.
-3. **Is there a named series?** Use it.
-4. **Delete everything else.**
+## Writing one in a minute
 
-Three elements, one sentence, done.
+Answer two questions:
 
-## The template approach
+1. What am I doing right now? One activity, present tense.
+2. What is the tone? One word.
 
-Keep four or five templates and adapt the blanks:
+Then cut everything else. One sentence is enough. If you run a recurring series, add the episode
+number so regulars recognise it.
 
-- "[thing] night — [thing] in chat"
+## Keep templates
+
+A blank field is the real obstacle at the start of a stream. Keep 3 or 4 templates and fill the
+gaps.
+
+- "[activity] night, [thing] in chat"
 - "Episode [number] of [series]"
-- "[activity] until [time], then [thing]"
-- "Working on [task] with [person]"
+- "[activity] until [time], then [activity]"
+- "Working on [task] with [guest]"
 
-A template removes the blank page, which is the actual obstacle.
+Fill the gaps and read the line once. Then start.
 
 ## What the Topic cannot do
 
-- **It cannot fix an empty room.** It converts browsers into entries; it does not create browsers.
-- **It cannot outrank revenue.** No named StripScore factor covers it directly, though a "detailed Goal
-  and Topic" is one of the listed items.
-- **It cannot be scheduled.** It is set at the point you go live, which is why a template matters.
+- It cannot fill an empty room. It helps a browsing viewer choose you. It does not bring viewers to
+  the site.
+- It cannot replace revenue as a ranking input. "Detailed Goal and Topic" is one item on a list
+  where revenue is the largest part.
+- It cannot be prepared days ahead. You set it at the point you go live, which is why templates
+  help.
 
-## The honest summary
+## Common mistakes
 
-The Topic is a free, live, 90-second piece of copy that most rooms waste. Write one every stream, name
-the thing, and stop writing "hi".
+- Leaving last week's Topic up during a different show.
+- Writing an essay. Two lines is the most a browsing viewer will read.
+- Using the Topic to advertise another platform or a private contact. Stripchat's Community
+  Guidelines prohibit driving users off the platform.
+- Skipping the Interests field, which is the one that search can match.
 
 ## Checklist
 
 - [ ] Topic written before going live.
 - [ ] Present tense, one activity.
-- [ ] A named series used where possible.
-- [ ] No prices or pressure.
+- [ ] A named series used where it fits.
+- [ ] No prices or pressure in the Topic.
 - [ ] No personal details.
-- [ ] Templates kept for fast rewriting.
-- [ ] Interests filled as the search field.
-- [ ] Old Topic never left up.
+- [ ] Templates kept for fast writing.
+- [ ] Interests filled in, because users can search by interest.
+- [ ] Old Topic replaced at the start of each show.
 
 ## Sources
 
-- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 3 December 2026).
-- Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 3 December 2026).
-- Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
+- Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
+- Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).

@@ -1,5 +1,5 @@
 ---
-title: "My.Club and Stripchat: Two Platforms, One Connection"
+title: "My.Club vs Stripchat: What Is Different"
 description: "My.Club and Stripchat compared: what each platform is, how fans pay, shared words, what the connection syncs, rules on each side and when to run both."
 related:
   - what-is-myclub-for-stripchat-models
@@ -8,7 +8,7 @@ related:
   - fanclub-recurring-revenue
 date: 2026-12-17
 ---
-# 15. My.Club and Stripchat: Two Platforms, One Connection
+# 15. My.Club vs Stripchat: What Is Different
 
 *Pathway: My.Club · What is shared, what is separate, and how to hold both without mixing the rules.*
 

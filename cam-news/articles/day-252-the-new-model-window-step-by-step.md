@@ -4,102 +4,112 @@ date: "2027-08-12"
 updated: "2027-08-12"
 category: "StripScore & Discovery"
 title: "The New Model window, step by step"
-description: "The new-model promotion is the only time-limited advantage the platform gives you, and most models waste it by treating the limits as targets."
+description: "The New Model Promotion adds a NEW badge and a place in the New Models category. Here is how the 30 days, the 80 hours and the 15-minute start work."
 status: "published"
 ---
 
 # The New Model window, step by step
 
-The new-model promotion is the only time-limited advantage the platform gives you, and most models waste
-it by treating the limits as targets. Here is what it actually is and how to use it without burning out.
+Stripchat gives new model accounts a New Model Promotion. The promotion adds a "NEW" badge to your
+stream thumbnail and places you in the New Models category. It is time-limited, and many models
+treat its limits as targets. Here is what the promotion is and how to plan around it.
 
-## What it is
+## What the promotion includes
 
-Stripchat's article describes a **promo period for new models** as **up to 30 days and 80 streaming
-hours**, ending when either limit is reached first.
+Stripchat lists two benefits during the promotion:
 
-Read that again with the emphasis in the right place: **whichever comes first**. It is a ceiling, not a
-quota.
+- A "NEW" badge on your stream thumbnail.
+- Placement in the "New Models" category.
 
-## What that means arithmetically
+Stripchat runs the promotion for up to 30 days and a total of 80 streaming hours. The promotion
+ends automatically when you reach the 80-hour limit or when the 30 days run out. Whichever happens
+first ends it.
 
-- **30 days at 3 hours a night** is 90 hours — you would hit the 80-hour limit before the month ends.
-- **30 days at 2.5 hours a night** is 75 hours — the day limit arrives first.
-- **80 hours in 10 days** is 8 hours a day, which is a way to spend the whole window in one exhausting
-  fortnight and have nothing left afterwards.
+## When the clock starts
 
-The window closes either way. The only question is what you have built when it does.
+The promotion does not start when you create the account. It starts after your first successful
+broadcast. Stripchat gives you 15 free minutes at the start of that first broadcast to check your
+camera, microphone and settings.
 
-## The wrong way to use it
+After you have streamed for at least 15 minutes, you receive an initial StripScore of 125. That is
+the official start of the 30-day period.
 
-- **Marathon streams to "use up" the hours.** You will be tired for the last third, and tired streams do
-  not convert.
-- **Streaming every day regardless of what works.** You will learn nothing about which night is yours.
-- **Assuming the promotion guarantees viewers.** It is visibility, not an audience.
-- **Building nothing else.** A window without a profile, a menu and a schedule produces traffic that
-  bounces.
+Your first stream also starts the timer. Prepare the room before you press start, not during the
+stream.
 
-## The right way
+## The arithmetic
 
-Use the window to **establish the habits you will keep after it ends**:
+The 80 hours are a ceiling, not a quota. Three simple examples show why:
 
-**Week 1 — finish the profile.** Eight documented factors from Part 3. Mic, background, album, menu,
-Topic, goal. The promotion sends people; the profile converts them.
+- 3 hours a night for 30 nights is 90 hours. You would reach the 80-hour limit before the month
+  ended.
+- 2 hours a night for 30 nights is 60 hours. The 30-day limit would arrive first.
+- 80 hours in 10 days is 8 hours a day. That spends the whole promotion in one tired fortnight.
 
-**Week 2 — find the rhythm.** Stream at consistent times. Note which night produces engagement. Do not
-optimise yet.
+Stripchat's page tells models to use all 80 hours before the 30 days end. We recommend a different
+target: a rhythm you can keep after the promotion ends. The 80 hours are the maximum the platform
+counts. They are not hours you owe.
 
-**Week 3 — start the ritual.** A named segment, once. Something people can come back for after the
-promotion ends.
+## Week 1: finish the profile
 
-**Week 4 — collect, don't chase.** Ask followers to enable notifications. Publish a schedule. Keep the
-bank stocked.
+The promotion sends people to your room. Your profile decides what they do next. Work through the
+StripScore factor list while the badge is active. The list covers a complete profile, a detailed
+Tip Menu, a Goal and Topic, public albums, a background, and a microphone that is switched on.
 
-## The thing that survives
+Stripchat says the Broadcast Center holds a full checklist of profile and broadcast settings. Use
+that list as your to-do list for the week.
 
-The promotion ends. What remains is:
+## Week 2: find a rhythm
 
-- **Your profile**, if it was complete.
-- **Your followers**, if you gave them a reason to follow.
-- **Your habit**, if you built one you can keep.
-- **Your data**, if you were writing it down.
+Stream at times you can repeat next month. Note which nights bring chat and which nights stay
+quiet. One bad night is one bad night. Do not rebuild your whole show because of it.
 
-Those four are the actual product of the window.
+## Week 3: start one ritual
 
-## The arithmetic of restraint
+Pick one named segment that regulars can expect, such as a quiz, a fixed opening song, or a weekly
+theme. The badge gives you a reason to ask people to follow. A ritual gives them a reason to come
+back after the badge disappears.
 
-If you have 80 hours available and a sustainable rhythm of three hours a night, the window will last
-about 26 nights. That is nearly a month of consistent presence — which is a better use of the promotion
-than 12 nights of six-hour streams.
+## Week 4: give people a way back
 
-Consistency inside the window produces the thing the window cannot: a habit that outlives it.
+Publish your Broadcast Schedule on your profile so viewers can see your days and times. Ask
+regulars to switch on "Notify when online". Stripchat says this option sends an email and a push
+notification when you come online or send a message.
 
-## What to do on the last day
+## Common mistakes
 
-- **Write down your numbers**: hours, tokens, tokens per hour, payers, repeat payers.
-- **Keep the schedule running** at the same times.
-- **Note what the promotion actually changed** — if anything.
-- **Do not celebrate by taking a week off.** The familiarity you built is the fragile part.
+- Marathon streams to use up the hours. Tired streams are harder to watch and harder to work.
+- Streaming every day at a different hour, so you learn nothing about your audience.
+- Treating the NEW badge as an audience. The badge is visibility. Viewers still choose to stay.
+- Reaching week 4 with no profile, no menu and no schedule.
 
-## The honest note
+## On the last day
 
-The promotion is real and worth using well. It is also small relative to the thing it is a promotion
-for: a room people return to. If the window closes and you have a schedule, a profile and a handful of
-names you recognise, you used it correctly.
+- Write down your numbers: hours, tokens, payers and repeat payers.
+- Keep your schedule running at the same times.
+- Note what the promotion changed, if anything.
+- Do not take a week off to celebrate. The habit is the fragile part.
+
+## What remains
+
+The badge disappears and the category placement ends. What remains is your profile, your regulars,
+your schedule and your notes. Those four are the useful product of the window.
 
 ## Checklist
 
-- [ ] Either-limit rule understood.
-- [ ] Profile complete before the window.
-- [ ] Sustainable hours chosen, not maximum.
-- [ ] Consistent times established.
-- [ ] One ritual started.
-- [ ] Followers asked to enable notifications.
-- [ ] Numbers recorded at the end.
-- [ ] Schedule continued afterwards.
+- [ ] I know the promotion starts after my first successful broadcast.
+- [ ] I know about the 15 free minutes and the initial StripScore of 125.
+- [ ] I chose hours I can repeat, not the maximum.
+- [ ] My profile factors are in place before the window ends.
+- [ ] I stream at consistent times.
+- [ ] One regular segment exists.
+- [ ] The Broadcast Schedule is published.
+- [ ] My numbers are written down on the last day.
 
 ## Sources
 
-- Stripchat Help Centre — [What is a promo period for new models?](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
+- Stripchat Help Centre — [What is a promo period for new models?](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 17 December 2026).
+- Stripchat Help Centre — [Categories and how to appear in them](https://support.stripchat.com/hc/en-us/articles/5757641018513-Categories-and-how-to-appear-in-them) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
+- Stripchat Help Centre — [What does the "Notify when online" button do?](https://support.stripchat.com/hc/en-us/articles/4410727963025-What-does-the-Notify-when-online-button-do) (checked 17 December 2026).

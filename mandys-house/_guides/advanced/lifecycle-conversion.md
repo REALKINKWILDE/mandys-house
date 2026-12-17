@@ -60,7 +60,7 @@ You can switch Personal Offers on in My Details. An active offer gives the viewe
 
 Read the counters in the Personal Offers panel. They show how many offers were shown and how many were activated. A low activation count is a fact about the offer, not about your worth. The [analytics guide]({{ '/guides/intermediate/analytics-experimentation/' | relative_url }}) shows how to compare one month with the next. Check the counters once a month, and change one thing at a time.
 
-Prepare one small paid step first. A clear Tip Menu with prices you will honour, and items you are happy to perform, does that work. Stripchat's Tip Menu article says you can list up to 50 activities and save 5 presets.
+Prepare one small paid step first. A clear Tip Menu with prices you will honour, and items you are happy to perform, does that work. Stripchat's Tip Menu article says you can list up to 50 activities and save 5 presets. The Broadcasting overview says the counter shows up to 30. Check the counter in My Show Controls before you build a longer list, as the [Tip Menu guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) explains.
 
 ## Messages for each stage
 
@@ -158,6 +158,7 @@ The step that already converts is the comfortable place to work. The largest dro
 
 - Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (the Tip Menu counter shows up to 30 custom options; checked 17 December 2026).
 - Stripchat Help Centre — [How to use Personal Offers](https://support.stripchat.com/hc/en-us/articles/32545004774289-How-to-use-Personal-Offers) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Stripchat Fan Club and how does it work](https://support.stripchat.com/hc/en-us/articles/4410734539665-What-is-Stripchat-Fan-Club-and-how-does-it-work) (checked 17 December 2026).
 - Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).

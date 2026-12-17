@@ -4,100 +4,108 @@ date: "2027-08-13"
 updated: "2027-08-13"
 category: "StripScore & Discovery"
 title: "Why viewer count misleads"
-description: "Viewer count is the most-watched number in any room and one of the least informative. Here is why it misleads and which numbers deserve your attention."
+description: "Viewer count is the number everyone watches and one of the least useful. Here is what it measures, what it hides, and which numbers to check instead."
 status: "published"
 ---
 
 # Why viewer count misleads
 
 Viewer count is the most-watched number in any room and one of the least informative. It measures
-attention, not income, and it moves for reasons that have nothing to do with how well you are doing.
+attention at one moment. It does not measure income, and it moves for reasons that have nothing to
+do with how well you are working.
 
-## What the number actually includes
+## What the number includes
 
-- **Lurkers** who never type.
-- **Grey users** who have not yet purchased tokens.
-- **People passing through** on the way somewhere else.
-- **Second tabs** left open while someone does something else.
+The viewer count adds together people who are doing very different things:
 
-None of those people are going to spend. A room of sixty can produce less than a room of eight, and it
-regularly does.
+- Lurkers who watch and never type.
+- Grey users. Stripchat says a user becomes Grey on level 1 at sign-up and stays Grey until the
+  first token purchase.
+- People passing through on the way to another room.
+- Open tabs left running while someone does something else.
 
-## The three numbers that matter more
+A room of 60 people can produce fewer tokens than a room of 8. The count does not tell you which
+kind of room you have.
 
-**Payers.** The count of people who spent, from the Paying Users tab. Conversion.
+## Three numbers that matter more
 
-**Tokens per hour.** The figure the earnings page computes over your last 30 broadcast hours, and the
-closest thing to the largest input to StripScore.
+Your earnings page shows four panels at the top, and two tabs below them. Three figures on that
+page describe more of your business than viewer count does.
 
-**Repeat payers.** Of last month's spenders, how many came back. Retention.
+The first is payers. The "Paying Users" tab lists transactions by user, with the source of each
+tip, the date of the last tip and the total. The number of people on that list is the number of
+customers you have.
 
-Those three describe a business. Viewer count describes a moment.
+The second is tokens per hour. Stripchat shows this in the "My Performance" panel, which averages
+the tokens you earned over your last 30 hours of broadcasts. Stripchat also describes hourly
+income as the most important element of StripScore over the long run. The same page says revenue
+makes up roughly 50 to 80% of the score.
+
+The third is repeat payers. Look at last month's list and count how many names appear again this
+month. That number is retention.
 
 ## Why it misleads in both directions
 
-**A high count with low income** usually means the room is being used as background — pleasant, unpaid
-company. That is a legitimate thing to offer, but it is not a business.
+A high count with low income usually means people are using the room as background. That can be a
+pleasant room to sit in. It is not the same as a room with customers.
 
-**A low count with good income** is often a room of regulars who are quietly spending. It looks like
-failure from outside and works from inside.
+A low count with steady income usually means a small group of regulars who spend. From outside it
+looks like a quiet night. From inside it is a working night.
 
-The second case is why models who compare publicly visible counts get discouraged for no reason.
+Those two cases explain most of the worry that viewer count creates.
 
 ## The comparison trap
 
-Viewer count is the only metric that is public. That makes it the one everyone compares, which makes it
-the most misleading of all.
+Viewer count is the only figure that is public. That makes it the one everyone compares, which
+makes it the most misleading of the set.
 
-You cannot see another model's hours, prices, conversion, retention, expenses or history. Comparing your
-count to theirs is comparing one visible number across two invisible situations.
+You cannot see another model's hours, prices, payers, expenses or history. Comparing your count to
+theirs compares one visible number across two invisible situations. The comparison tells you
+nothing about either.
 
 ## What viewer count is good for
 
-Not nothing:
+The number still has uses:
 
-- **A rough signal of discovery** — did the new thumbnail work?
-- **A sense of room temperature** — is the chat alive?
-- **A scheduling hint** — is this hour better than that one?
+- A rough signal that a new thumbnail or title brought people in.
+- A sense of whether the chat is active.
+- A check on whether one time slot is busier than another.
 
-Use it as a diagnostic of attention. Do not use it as a scorecard.
+Use it to diagnose attention. Do not use it as a scorecard.
 
 ## The 30-hour window
 
-The earnings page's hourly figure uses your **last 30 broadcast hours**. That is long enough to smooth a
-single bad night and short enough to respond within a fortnight.
+The hourly figure on the earnings page covers your last 30 broadcast hours. That window is long
+enough to smooth one bad night and short enough to show a change within a fortnight.
 
-If you want one number to watch daily, watch that one. It moves for the right reasons.
-
-## The honest reframe
-
-You are not running a room with an audience. You are running a small business with customers, some of
-whom are quiet.
-
-A busy room with no customers is a hobby with good attendance. A quiet room with four regulars who spend
-is a business that happens to look empty.
+Stripchat says the earnings page stats update every 24 hours. You can filter them by the current
+month, any of the previous four months, or lifetime. If you want one number to watch, watch the
+hourly figure, and read it weekly rather than hourly.
 
 ## What to do this week
 
-- **Note your payer count**, not your viewer peak.
-- **Note tokens per hour** from the earnings page.
-- **Note how many of your payers you greeted by name.**
-- **Ignore the peak count entirely** for seven days.
+- Note your payer count, not your viewer peak.
+- Note tokens per hour from the earnings page.
+- Count how many payers you greeted by name.
+- Stop checking the viewer count for seven days.
+- Write the three numbers in one place and compare them next week.
 
-The third one usually explains the other two.
+The greeting count is the part you control tonight. If your payers keep coming back to a room
+where nobody says their name, the count will show it within a month. That is more useful than any
+peak figure on the screen.
 
 ## Checklist
 
 - [ ] Viewer count treated as a diagnostic, not a scorecard.
 - [ ] Payers counted weekly.
-- [ ] Tokens per hour watched instead.
-- [ ] Repeat payers tracked.
+- [ ] Tokens per hour read from the earnings page.
+- [ ] Repeat payers counted from last month's list.
 - [ ] No comparison with public counts.
-- [ ] 30-hour figure used for daily reading.
+- [ ] The 30-hour figure used for the weekly reading.
 - [ ] Greeting habit checked against payer count.
 
 ## Sources
 
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat user-level system](https://support.stripchat.com/hc/en-us/articles/4410734472593-Stripchat-user-level-system) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat user-level system](https://support.stripchat.com/hc/en-us/articles/4410734472593-Stripchat-user-level-system) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).

@@ -4,101 +4,79 @@ date: "2027-05-11"
 updated: "2027-05-11"
 category: "Tech & Production"
 title: "The wired-vs-wifi decision"
-description: "The least interesting article of the month and the one most likely to fix your stream. Wi-Fi causes most faults that people blame on their camera."
+description: "Wi-Fi causes many problems that people blame on the camera. A cable is cheap and removes most of the guesswork. Here is when Wi-Fi is enough."
 status: "published"
 ---
 
 # The wired-vs-wifi decision
 
-This is the least interesting article in the month and the one most likely to fix your stream.
-Wi-Fi is the single most common cause of the problems people blame on their camera.
+This is the least interesting topic of the month and the one most likely to fix your stream. Wi-Fi causes many faults that people blame on their camera.
 
-## What the platform says
+## What Stripchat says
 
-Stripchat's camera and room guide puts it plainly: prefer a **cable connection**, because Wi-Fi
-may not be stable enough. Its mobile guidance adds the practical version — if you stream from
-home on Wi-Fi, stay close to the router.
+Stripchat's camera and room guide is direct. Prefer a cable connection, because Wi-Fi may not be stable enough. The equipment page says the same, and the guide to webcam problems tells you to use a cable, not Wi-Fi, if the picture lags.
 
-Note what that is not saying. It is not saying Wi-Fi cannot work. It is saying Wi-Fi is the
-variable, and variables are what ruin streams.
+The mobile guide adds a practical version. If you stream from home on Wi-Fi, stay close to the router.
 
-## Why Wi-Fi fails in ways you cannot see
+None of this says Wi-Fi cannot work. It says Wi-Fi is a variable, and variables are what spoil streams.
 
-- **Interference.** Neighbours' networks, microwaves, baby monitors, thick walls.
-- **Contention.** Everyone in the house streaming, downloading, or on a call.
-- **Signal fluctuation.** A bar drops for four seconds; the stream drops frames for twenty.
-- **Upload asymmetry.** Home connections are usually much slower up than down. Your download
-  speed tells you almost nothing about your stream.
+## Why Wi-Fi fails quietly
 
-That last point is the one people miss. A 500 Mbps download with a weak upload will stream badly.
+- Interference from other networks, microwaves and thick walls.
+- Other people in the home streaming, downloading or on a call.
+- A signal that drops for a few seconds, which makes the stream drop frames for longer.
+- Upload speed that is much lower than download speed.
 
-## The test that actually matters
+The last point is the one people miss. A fast download figure tells you almost nothing about your stream, because a stream sends data and does not receive it.
 
-Run an upload speed test, repeatedly, at the time you usually stream:
+## The test that matters
 
-- **Before the stream**, on the device you stream from.
-- **Three times**, because the first result is often optimistic.
-- **On the same connection**, not a phone on mobile data.
+Run an upload test again and again, at the time you usually stream. Do it on the device you stream from, and do it 3 times, because the first result is often the best. Use the same connection, not a phone on mobile data.
 
-Stripchat links regional WebRTC connection tests in its quality article. Run the one for your
-region, then run it again at 8pm on a Saturday, which is when everything is worst.
+Stripchat hosts a speed test for models. Run it at the time you would normally be live, including a weekend evening when the network is busy.
 
-## The decision tree
+Stripchat's pages give different minimums. The equipment page asks for at least 4 Mbps upload, and the camera and room guide suggests 10 Mbps upload for HD. Check the current pages, and treat any figure well below them as a warning sign.
 
-**Can you run a cable?**
+## Decide in 3 questions
 
-- **Yes** → do it. Even a long one along a skirting board beats a perfect Wi-Fi signal.
-- **No** → next question.
+Can you run a cable? If yes, use it. Even a long cable along the floor beats a perfect Wi-Fi signal.
 
-**Can you use powerline adapters or a mesh node with an ethernet port?**
+Can you use a powerline adapter or a mesh unit with a cable port? If yes, that is often close enough to wired for streaming.
 
-- **Yes** → that is usually close enough to wired for streaming purposes.
-- **No** → next question.
+Can you move the router closer, or stream closer to it? If yes, do that and remove anything blocking the line between you and the router. If no, accept Wi-Fi and lower your bitrate until the stream is stable. Stability beats sharpness.
 
-**Can you move the router closer, or stream closer to it?**
+## If you must use Wi-Fi
 
-- **Yes** → do that, and remove obstructions between you and it.
-- **No** → accept Wi-Fi and reduce your bitrate until it is stable. Stability beats sharpness.
-
-## Things that help Wi-Fi if you must
-
-- **5GHz where possible**, shorter range but less crowded.
-- **A clear line of sight** to the router, or one wall maximum.
-- **Stop other devices**, or at least pause the downloads.
-- **Avoid streaming on mobile data** unless the signal is genuinely strong; Stripchat's mobile
-  guide notes weather and location changes affect it.
-- **Restart the stream periodically** on long sessions, as the mobile guide suggests.
+- Use the 5 GHz band where possible. It has a shorter range and more free space.
+- Keep a clear line of sight to the router, or one wall at most.
+- Pause downloads and updates on other devices while you stream.
+- Avoid mobile data unless the signal is strong. Stripchat's mobile guide notes that weather and movement affect it.
+- Restart the stream after 1 to 2 hours on a long session, as the mobile guide suggests.
 
 ## What a cable costs
 
-A long ethernet cable costs less than a ring light and fixes more. If you have been considering a
-camera upgrade, buy the cable first and see whether the "camera problem" was a connection
-problem.
+A long network cable costs less than a ring light and fixes more. If you were thinking about a camera upgrade, buy the cable first. Then check whether the camera problem was a connection problem.
 
-## The diagnostic habit
+## A habit for diagnosis
 
-When something looks wrong, ask in this order:
+When something looks wrong, ask in this order. Is it wired? Is anything else using the connection? What is the dropped-frame count? What did the speed test say at this time of day?
 
-1. **Is it wired?**
-2. **Is anything else using the connection?**
-3. **What is the dropped-frame count?**
-4. **What did the speed test say at this time of day?**
-
-Most streams never get past question one.
+Most bad streams never get past question one.
 
 ## Checklist
 
-- [ ] Upload speed tested three times, at streaming time.
+- [ ] Upload speed tested 3 times, at streaming time.
 - [ ] Dropped frames checked during a stream.
-- [ ] Cable used, or a documented reason it cannot be.
-- [ ] Powerline or mesh considered as an alternative.
-- [ ] Router position optimised.
+- [ ] Cable used, or a reason recorded why it cannot be.
+- [ ] Powerline adapter or mesh unit considered.
+- [ ] Router position improved.
 - [ ] Other devices paused during streams.
-- [ ] Bitrate reduced if Wi-Fi is the only option.
+- [ ] Bitrate lowered if Wi-Fi is the only option.
 - [ ] Speed test repeated when problems appear.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat hacks: camera & room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (checked 3 December 2026).
-- Stripchat Help Centre — [How can I get the best stream quality?](https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality) (checked 3 December 2026).
-- Stripchat Help Centre — [How to properly set up your mobile broadcasting](https://support.stripchat.com/hc/en-us/articles/33602991770129-How-to-properly-set-up-your-mobile-broadcasting) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat hacks: camera & room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I get the best stream quality?](https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality) (checked 17 December 2026).
+- Stripchat Help Centre — [How to properly set up your mobile broadcasting](https://support.stripchat.com/hc/en-us/articles/33602991770129-How-to-properly-set-up-your-mobile-broadcasting) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat speedtest: fix streaming issues](https://support.stripchat.com/hc/en-us/articles/4410734166801-Stripchat-speedtest-fix-streaming-issues) (checked 17 December 2026).

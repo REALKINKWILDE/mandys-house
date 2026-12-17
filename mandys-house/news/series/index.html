@@ -1,0 +1,154 @@
+---
+layout: default
+title: "Stripchat journal series: read them in order"
+description: "Three series in the Stripchat journal: SEO & Marketing in 12 parts, Pricing Psychology in 5 and the Content Engine in 4, with every part in reading order."
+permalink: /news/series/
+---
+<link
+  rel="stylesheet"
+  href="{{ '/assets/css/topics.css' | relative_url }}?v={{ site.asset_version }}"
+>
+<main id="main" class="page topic-index">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
+            <li aria-current="page">Series</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Journal · Series</p>
+        <h1 class="opener__title">Stripchat journal series: read them in order</h1>
+        <p class="opener__lede">
+          Most of the journal is one article a day. A series is one subject taken apart over several
+          days, in an order that builds. These are the three that have finished running. Each hub
+          lists every part with a short summary, so you can read straight through or jump to the
+          part you need.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap page__body">
+    <ul class="resource-grid">
+      <li>
+        <a class="resource-card" href="{{ '/news/series/seo-and-marketing/' | relative_url }}">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-search"></use>
+          </svg>
+          <h2>SEO &amp; Marketing</h2>
+          <p>
+            Twelve parts on discovery: keywords, bios, tags, link in bio, social playbooks,
+            measurement, collaborations and a 90-day plan.
+          </p>
+          <span class="resource-card__go">
+            Read the series
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="resource-card" href="{{ '/news/series/pricing-psychology/' | relative_url }}">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-tag"></use>
+          </svg>
+          <h2>Pricing Psychology</h2>
+          <p>
+            Five parts on why a price reads the way it does: anchoring, bundles and decoys, Goal
+            framing, private show minutes and Fan Club tiers.
+          </p>
+          <span class="resource-card__go">
+            Read the series
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="resource-card" href="{{ '/news/series/content-engine/' | relative_url }}">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-spark"></use>
+          </svg>
+          <h2>Content Engine</h2>
+          <p>
+            Four parts on keeping a posting habit alive: pillars and idea banks, batch shooting, the
+            repurposing matrix and a posting calendar.
+          </p>
+          <span class="resource-card__go">
+            Read the series
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+      </li>
+    </ul>
+
+    <section class="section" aria-labelledby="series-more-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Other ways into the journal</p>
+          <h2 class="chapter__title" id="series-more-title">If a series is not what you need</h2>
+        </div>
+      </header>
+
+      <ul class="related__list">
+        <li>
+          <a href="{{ '/news/' | relative_url }}">
+            <span class="related__name">The journal, latest first</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/news/categories/' | relative_url }}">
+            <span class="related__name">Journal threads: every running theme</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/news/archive/' | relative_url }}">
+            <span class="related__name">The archive, by date</span>
+          </a>
+        </li>
+        <li>
+          <a href="{{ '/topics/' | relative_url }}">
+            <span class="related__name">Topics: the guides and posts grouped by problem</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <p class="topic-back">
+      <a href="{{ '/news/' | relative_url }}">The journal, latest first</a>
+    </p>
+  </div>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": {{ page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "numberOfItems": 3,
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "SEO & Marketing series", "url": {{ '/news/series/seo-and-marketing/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": "Pricing Psychology series", "url": {{ '/news/series/pricing-psychology/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 3, "name": "Content Engine series", "url": {{ '/news/series/content-engine/' | absolute_url | jsonify }}}
+      ]
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": "Journal", "item": {{ '/news/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 3, "name": "Series", "item": {{ page.url | absolute_url | jsonify }}}
+      ]
+    }
+  </script>
+</main>

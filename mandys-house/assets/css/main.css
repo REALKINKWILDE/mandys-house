@@ -14052,6 +14052,25 @@ h1.chapter__title,
   transform: rotate(180deg);
 }
 
+/* Keyboard / no-JS fallback: focus inside the item reveals the panel even
+   when main.js has not set .is-open, and with scripting off hover works too
+   (html.no-js is removed by the head script when JS is available). Escape
+   still suppresses it through .mega-dismissed, and pointer hover with JS
+   still uses the intent delay above. */
+.nav__item--mega:focus-within:not(.mega-dismissed) > .mega,
+.no-js .nav__item--mega:hover > .mega {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  content-visibility: visible;
+  pointer-events: auto;
+}
+
+.nav__item--mega:focus-within:not(.mega-dismissed) .nav__caret,
+.no-js .nav__item--mega:hover .nav__caret {
+  transform: rotate(180deg);
+}
+
 /* ══════════════════════════════════════════════════════════════════════════
    EDITORIAL COMPONENT PASS — sharp geometry, rules, italic display accents
    ══════════════════════════════════════════════════════════════════════════ */

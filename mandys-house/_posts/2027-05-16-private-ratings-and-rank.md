@@ -5,99 +5,99 @@ updated: 2027-05-16
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 257
-description: "Private show rating appears once in the StripScore factor list, and once again as the key to a discovery category."
+description: "Private show rating is one StripScore factor and the key to the Best for Privates category. Here is how Stripchat counts it and how to earn one honestly."
 reading_time: 3
 layout: post
 ---
-Private show rating appears once in the StripScore factor list, and once again as the key to a discovery
-category. It is the only factor that is judged by viewers rather than by you, which makes it the one you
-cannot simply tick off.
+Private show rating appears once in the StripScore factor list and once again as the key to a
+discovery category. It is the only factor that viewers judge instead of you, so you cannot tick it
+off a list. You can only repeat the behaviour that earns it.
 
-## The mechanics, precisely
+## The mechanics
 
 Stripchat's article on the subject is short and specific:
 
-- Your private rating becomes **visible once at least 10 people** have rated your private shows.
-- To count, a viewer must have spent **at least 2 minutes** in a private show with you and rated it.
-- A rating **between 4 and 5** can place you in the **Best for Privates** category.
-- That category is calculated from votes over the **past six months**.
-- The earnings page shows the score **on a scale of 1 to 5** and the number of votes received.
+- Your private show rating becomes visible once at least 10 people have rated your private shows.
+- A rating counts only if the viewer spent at least 2 minutes in a private show with you and rated
+  it.
+- A rating between 4 and 5 can place you in the Best for Privates category.
+- Stripchat calculates that category from votes over the past 6 months.
+- The earnings page shows the score on a scale of 1 to 5 and the number of votes you received.
 
-Three details do a lot of work there: the ten-vote floor, the two-minute threshold, and the six-month
+Three details do most of the work: the 10-vote floor, the 2-minute threshold, and the 6-month
 window.
 
-## What the two-minute threshold means
+## What the 2-minute rule means
 
-A rating requires two minutes in a private show. That means **short, rushed sessions produce the thinnest
-possible sample**, and the rating is formed on the least representative experience.
+A viewer can rate you only after spending at least 2 minutes in a private show. That is a low bar
+on purpose. It also means a rushed session is rated on very little.
 
-The practical implication: the first two minutes of a private are the most important two minutes in your
-business. They are:
+Our recommendation: treat the first two minutes as the part that decides the rating. Greet the
+viewer by name. Confirm what they paid for and how long it lasts. Then start. A session that opens
+clearly tends to be remembered well, and the rating follows the memory.
 
-- **The welcome.** Name, tone, "what are you after tonight?"
-- **The confirmation.** What will happen, for how long.
-- **The start.** Something specific, not a warm-up.
+## The 6-month window
 
-A session that opens well tends to be rated well, because that is the part the rater remembers.
+A 6-month average moves slowly in both directions:
 
-## The six-month window
+- One poor week stays in the calculation for months.
+- One strong week makes less difference than people hope.
+- A steady month is worth more than a lucky night.
 
-Averages over six months move slowly in both directions. That means:
-
-- **Early bad sessions follow you** for half a year.
-- **Early good sessions protect you** for half a year.
-- **A great week does not fix a poor month.**
-
-This is the strongest argument for not underpricing at the start: cheap pricing produces short, rushed,
-thinly-rated sessions, and the average sticks.
+This is a good reason to avoid underpricing at the start if it brings short, rushed sessions. It
+is also a good reason not to panic after one bad rating.
 
 ## How to earn ratings honestly
 
-- **Ask once, at the end**, in the room or in the private: "If that was good, the rating helps me."
-- **Do not ask repeatedly.** It converts a rating into a favour.
-- **Do not offer anything in exchange.** That is not a rating; it is a transaction, and it misrepresents
-  the score.
-- **Do not rank people by whether they rated.**
-- **Do the thing you said you would do**, on time, well. That is the actual mechanism.
+- Ask once, at the end of a private show, and only if the session went well.
+- Do not ask again in the same session.
+- Do not offer tokens, photos or free time in exchange for a rating.
+- Do not keep a list of who rated and reward them differently.
+- Do the thing you agreed to do, well and on time. That is the mechanism.
 
-## What the rating does to discovery
+Asking once is reasonable. Asking repeatedly turns a rating into a favour, and a favour is not
+feedback.
 
-Two effects, both documented:
+## What the rating does
 
-**It is a StripScore factor**, so it participates in the 20–50% of the score that is not revenue.
+Two effects are documented.
 
-**It gates a category.** Best for Privates is a browse surface in its own right, and it is calculated
-from six months of votes.
+Private show rating is a StripScore factor. It sits outside the revenue portion of the score, which
+Stripchat describes as 50 to 80% of the total.
 
-So a 4.2 average with ninety votes is worth more than a 5.0 with four, in both senses: it is more likely
-to be accurate, and it is more likely to survive the six-month calculation.
+The rating also opens a category. Best for Privates is a browsing surface in its own right, and it
+is calculated from 6 months of votes. A rating of 4.4 from 80 voters tells a viewer more than a 5.0
+from 3 voters. The first number is more likely to be accurate, and it is more likely to last.
 
 ## What not to do
 
-- **Do not chase votes from people who spent two minutes.** They will rate; it will be thin.
-- **Do not ask non-customers.** They cannot rate.
-- **Do not treat a 4.9 as a target.** Consistency matters more than a peak.
-- **Do not read the number daily.** It moves slowly by design.
+- Do not chase ratings from viewers who barely stayed. They may rate, and the score will reflect
+  very little.
+- Do not ask viewers who never joined a private show. Only participants can rate.
+- Do not treat 4.9 as a goal. Consistency serves you better than a peak.
+- Do not read the number every day. It moves slowly by design.
 
-## The honest summary
+## Common mistakes
 
-Private rating is the most humane factor on the list: it is about whether people enjoyed the thing they
-paid for. The levers are a good welcome, an honest description, and enough time for the session to be
-worth rating. None of those requires a strategy meeting.
+- Treating the rating as unrelated to StripScore.
+- Rushing the start of a private show to answer a request quickly.
+- Offering gifts for ratings.
+- Assuming one bad rating has ruined a long average.
+- Forgetting that your rating is hidden until 10 people have voted.
 
 ## Checklist
 
-- [ ] Ten-vote threshold known.
-- [ ] Two-minute rule understood.
-- [ ] First two minutes of a private planned.
-- [ ] Rating asked for once, not repeatedly.
-- [ ] Nothing offered in exchange.
-- [ ] Average and vote count checked monthly.
-- [ ] Six-month window respected in expectations.
-- [ ] No daily reading of the number.
+- [ ] The 10-vote threshold is known.
+- [ ] The 2-minute rule is understood.
+- [ ] The first two minutes of a private show are planned.
+- [ ] A rating is requested once, at the end.
+- [ ] Nothing is offered in exchange for a rating.
+- [ ] Average and vote count are checked monthly.
+- [ ] The 6-month window is built into my expectations.
+- [ ] The number is not read daily.
 
 ## Sources
 
-- Stripchat Help Centre — [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
+- Stripchat Help Centre — [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).

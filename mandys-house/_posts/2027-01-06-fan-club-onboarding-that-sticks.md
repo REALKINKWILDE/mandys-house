@@ -5,121 +5,107 @@ updated: 2027-01-06
 category: "Retention"
 category_slug: retention
 day: 127
-description: "Subscriptions do not churn at renewal. They churn in the first week, when someone pays, gets nothing immediately, and quietly decides the badge was enough."
-reading_time: 3
+description: "Most subscribers who leave do it early, when the first week gives them nothing to point at. Here is how to build a Fan Club welcome that sticks."
+reading_time: 4
 layout: post
 ---
-Subscriptions do not churn at renewal. They churn in the first week, when someone pays, gets
-nothing immediately, and quietly decides the badge was enough. The onboarding is where
-retention is won.
+Most subscribers who leave do it early. They pay, receive nothing they can point at, and decide the badge was enough. The first week decides whether the subscription lasts.
 
-## What the subscriber is asking
+## What the subscriber asks
 
-Four questions, in order:
+A new Fan Club member tends to ask 4 questions:
 
-1. **What did I actually get?**
-2. **Was it worth what I paid?**
-3. **Will there be more?**
-4. **Can I talk to you?**
+1. What did I get?
+2. Was it worth the price?
+3. Will there be more?
+4. Can I talk to you?
 
-If the first week answers all four, the subscription survives. If it answers none, you have
-their money for one month and no more.
+If the first week answers all 4, the member has a reason to renew. If the first week answers none, you have one month of income and no more.
 
-## The first hour
+## What Stripchat's Fan Club includes
 
-Stripchat's Fan Club gives you three tiers, subscriptions paid monthly or upfront for 3, 6 or
-12 months, and a badge in your room. Perks are entirely up to you. So the first-hour
-experience is something you design, not something that arrives by default.
+Stripchat's Help Centre describes Fan Club as a paid subscription feature. It has 3 tiers: Soldier, Lord and Prince. You set the price for each tier.
 
-A workable sequence:
+Members can pay monthly or upfront for 3, 6 or 12 months. Each tier gives the member a badge in your room. The perks are up to you. The Help Centre lists options such as:
 
-**Immediately** — the badge appears. That is automatic. Say something about it in the room:
-"Welcome in, Sam" is usually enough, and it costs nothing.
+- Discounts on your Tip Menu and Private shows, if you choose to offer them.
+- Exclusive Fan Club photos and videos, if you share them.
+- Private messaging with you.
 
-**Within a day** — a direct message that answers the four questions in plain words. Not a
-sales pitch; a short, warm orientation.
+You can also create albums that only Fan Club subscribers can see. Check the gallery page for the current controls before you set one up.
 
-**Within the week** — the first perk, delivered. An album, a clip, a priority reply. It must
-be something they can point at.
+## The first day
 
-If your first perk is "access to things that will exist later", you have sold a promise.
+The badge appears on its own. Say something when a member joins. "Welcome in, Sam" is enough, and it costs nothing.
 
-## The welcome message
+Within a day, send a short message that answers the 4 questions. It does not need to sell. It needs to orient the person. Example:
 
-Four sentences, written once, personalised slightly:
+> "Thanks for joining. Your tier includes the monthly album and messages. The new album goes up on the first of each month. I reply to messages most evenings. If something is not what you expected, tell me."
 
-> "Thanks for joining. Here's what your tier gets you: [one line]. New album goes up on the
-> first of each month, and I'm around for messages most evenings. If something's not what you
-> expected, tell me."
+That last sentence matters. It gives the member an easy way to raise a problem before they leave.
 
-That last sentence is the most valuable one. It turns a silent churn into a conversation.
+## Describe the perks
 
-## Naming the perks
+A perk that a member cannot describe is hard to value. Write one clear line for each tier. Example, using the 3 tiers:
 
-A perk nobody can name is not a perk. Write them as a list, in the tier description:
+- Entry tier: badge, monthly album, messages.
+- Middle tier: the entry perks, plus early access to new sets.
+- Top tier: the middle perks, plus one priority reply each week.
 
-- **Tier one:** badge, monthly album, messages.
-- **Tier two:** everything above, plus early access to sets.
-- **Tier three:** everything above, plus one priority reply per week.
+Three rules help:
 
-Three rules:
+- One clear extra for each tier.
+- No unlimited promises unless you want an open inbox forever.
+- Each perk has a date. "First of the month" is a date.
 
-- **One unmistakable thing per tier.**
-- **No unlimited anything** unless you genuinely want an unpaid inbox.
-- **Every perk has a delivery date**, even if it is "first of the month".
+## The second payment problem
 
-## The renewal cliff
+For many subscriptions, the second payment is the hard one. Two habits help:
 
-Most churn happens at the second payment. Two things reduce it:
+- Keep a regular rhythm. If a new album arrives on the first of each month, the member receives value before the next payment.
+- Say when you deliver a perk. A silent delivery is easy to miss.
 
-**A predictable rhythm.** If something new lands on the first of every month, the subscriber
-experiences the value before the renewal lands.
+## Week two
 
-**A visible reason.** When a perk is delivered, say so. A silent delivery is invisible value.
+Week two is quiet. The new feeling has gone, and a habit has not formed yet. Plan one small contact:
 
-## What to do in week two
+- One photo, clip or note, sent without a request.
+- One mention in the room.
+- Nothing that reads as a reminder to pay.
 
-The danger zone, when the novelty has faded and the habit has not formed:
+Week two shows that the subscription is a relationship, not only a payment.
 
-- **One small thing**, unprompted. A photo, a clip, a note.
-- **One acknowledgement** in the room.
-- **Nothing that feels like a reminder to pay.**
+## Set the messaging limit
 
-Week two is where you demonstrate that the subscription is a relationship rather than a
-transaction.
+Private messaging is a common Fan Club perk. If you offer it:
 
-## The messaging boundary
+- State when you reply. "I reply within 2 days" is honest.
+- State the subject. Messages about the stream and about the member are enough.
+- Do not promise instant replies.
+- Treat messages as a perk, not a duty.
 
-Fan Club perks can include private messaging. If you offer it:
+Stripchat also has mass messages. You can send them to Fan Club subscribers and Friends. There is a limit of one mass message per day, and you cannot send 2 paid mass messages in a row. A paid mass message can include up to 5 photos or videos. Use this channel for news, not pressure.
 
-- **State the response window.** "I reply within a couple of days" is honest and manageable.
-- **State the scope.** "Messages about the stream and about you" — not therapy, not 24/7.
-- **Never promise instant replies.** You will break it in a fortnight.
-- **Use it as a perk, not a duty.** A message from a subscriber should be a pleasure to open.
+## The 30-day test
 
-Stripchat also offers **mass messages** to Fan Club subscribers and Friends, limited to one
-per day. That is your broadcast channel to members — use it for the rhythm, not for pressure.
+After 30 days, ask one question: could a member describe what they received, without looking at the page?
 
-## The honest test
-
-After thirty days, ask: **could a subscriber describe what they got, without looking?**
-
-If yes, they will probably renew. If no, they will not — and no amount of discounting fixes a
-subscription that cannot be described.
+If yes, they have a reason to renew. If no, a discount will not fix a subscription that cannot be described.
 
 ## Checklist
 
-- [ ] Four onboarding questions answered in week one.
-- [ ] Welcome message written and personalised.
-- [ ] Perks listed with delivery dates.
-- [ ] First perk delivered within seven days.
-- [ ] Week-two touch planned.
-- [ ] Messaging scope and response window stated.
-- [ ] Mass message rhythm within the one-per-day limit.
-- [ ] Thirty-day describability test applied.
+- [ ] Four questions answered in week one.
+- [ ] Welcome message written.
+- [ ] Perks listed for each tier with dates.
+- [ ] First perk delivered within 7 days.
+- [ ] Week-two contact planned.
+- [ ] Messaging scope and reply time stated.
+- [ ] Mass message rhythm within the daily limit.
+- [ ] 30-day test applied.
 
 ## Sources
 
-- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 3 December 2026).
-- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 3 December 2026).
-- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 3 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Stripchat Fan Club and how does it work?](https://support.stripchat.com/hc/en-us/articles/4410734539665-What-is-Stripchat-Fan-Club-and-how-does-it-work) (checked 17 December 2026).
+- Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
+- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).

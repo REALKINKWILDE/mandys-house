@@ -5,114 +5,120 @@ updated: 2027-05-15
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 256
-description: "Three of the eight published StripScore factors can be fixed in an afternoon, for nothing. This is the most efficient ninety minutes available to a new account."
-reading_time: 3
+description: "Three published StripScore factors cost nothing and take one afternoon: a live microphone, a background image and a public album. Here is the order to fix them."
+reading_time: 4
 layout: post
 ---
-Three of the eight published StripScore factors can be fixed in an afternoon, for nothing. This is the
-most efficient ninety minutes available to a new account.
+Three factors on Stripchat's StripScore list can be fixed in one afternoon without spending
+anything. They are a microphone that is switched on, an uploaded background, and public photo
+albums or videos. They suit a new account because each one is either present or absent, which
+means no interpretation and no guessing.
 
-## 1. The microphone (2 minutes)
+## The microphone
 
-The factor is literal: **a microphone turned on during a broadcast.**
+Stripchat's factor is literal: a microphone that is turned on during a broadcast. It costs
+nothing, takes two minutes to check, and it is the most commonly missed point on the list.
 
-What to check:
+Check four things before you press start:
 
-- **Correct device selected** in OBS Settings → Audio, or in your browser's permissions.
-- **Not muted** — in software, on the headset, or on the interface.
-- **Audio Mixer shows movement** when you speak, and still when you do not.
-- **No clipping** at normal speaking volume.
+- The correct device is selected in OBS audio settings or in your browser permissions.
+- The microphone is not muted in software.
+- The audio meter moves when you speak and is still when you are silent.
+- The volume does not clip when you speak normally.
 
-Why it is the best-value item on any list: it costs no money, takes two minutes, and is binary. You
-either have the factor or you do not.
+Add these checks to your pre-stream routine and the factor stays in place.
 
-Add to the pre-stream checklist and it never happens again.
+## The background
 
-## 2. The background (30 minutes)
+The factor is an uploaded background photo or video. The platform does not require a beautiful
+one. It requires one that meets the rules and the size limits.
 
-The factor is **an uploaded background photo or video**. Not a beautiful one — one.
+Stripchat's upload requirements say:
 
-What the technical requirements say:
+- A background can be a photo or a video.
+- A background video must be under 10 GB.
+- A horizontal image displays at about 1892 x 364 on a full HD screen and about 390 x 204 on
+  mobile. Stripchat warns that portrait or vertical images crop badly.
 
-- A background can be a **photo or a video**.
-- A background **video must be under 10 GB**.
-- It displays at roughly **1892 × 364** on a full HD screen, about **390 × 204** on mobile.
-- **Avoid portrait or vertical images** — they crop badly.
+Content rules also apply. The background must show the actual performer or a part of the
+performer's body. It must not contain minors, prohibited content, or copyrighted material with a
+logo or watermark. Stripchat says moderation reviews background content, and that you can expect
+review within 12 hours of submitting it.
 
-And the content rules apply: it must represent the actual performer, contain no minors, no prohibited
-content, and no watermarked copyrighted material.
+A plain wall, a curtain, a texture or a blurred room photo all work. Export it wide, upload it from
+My Profile, and check how it looks on a phone.
 
-The fastest version: one horizontal photo of a plain wall or a texture, exported at roughly 1900 × 364.
-Ten minutes to shoot, five to export.
+## The gallery
 
-## 3. The gallery (45 minutes)
+The factor is public photo albums and videos. Stripchat's gallery article adds a threshold: you
+need at least one public album with 5 photos to gain a good StripScore.
 
-The factor is **public photo albums and videos**, and the gallery article adds the threshold: at least
-**one public album with five photos** to gain a good StripScore.
+A simple plan for 5 images:
 
-What to do:
+- One clear face photo.
+- One full frame that shows your setting.
+- One close detail that is not explicit.
+- One photo in a different outfit or room.
+- One recent photo, so the album looks current.
 
-- **Pick five good images** — a face, a full frame, a detail, a different setting, one recent.
-- **Export within the limits**: JPG or PNG, under 10 MB, 100×100 to 3840×3840.
-- **Write an album description**, which almost nobody does and everybody reads.
-- **Upload early**, because uploaded content is **pre-moderated** before it appears.
+Use JPG or PNG under 10 MB, with a minimum of 100 x 100 and a maximum of 3840 x 3840. Write an
+album description, because a title alone tells a new viewer very little.
 
-Five images is a threshold, not a target. But it is the threshold, and a profile with three photos is
-below it.
+Upload early. Stripchat pre-moderates photos, videos, panels and backgrounds before they appear.
+An album uploaded ten minutes before your stream may not be visible when the room fills.
 
-## The ninety minutes
+Once the free album is live, you can decide whether to sell others. Stripchat lets you set a price
+between 1 and 9,999 tokens per photo album or video gallery. You can also choose the audience: free
+for all, registered users, users on your friends list, or anyone who pays your price.
 
-| Task | Time |
-|---|---|
-| Check microphone | 2 min |
-| Shoot a horizontal background | 10 min |
-| Export and upload it | 10 min |
-| Choose five album images | 15 min |
-| Export and upload them | 20 min |
-| Write the album description | 10 min |
-| Check the profile end to end | 15 min |
+## The afternoon plan
 
-Ninety-two minutes. Three factors, no spending.
+| Task | Rough time |
+| --- | --- |
+| Check the microphone | 2 minutes |
+| Take a wide background photo | 10 minutes |
+| Export and upload the background | 10 minutes |
+| Choose 5 album images | 15 minutes |
+| Export and upload them | 20 minutes |
+| Write the album description | 10 minutes |
+| Review the profile end to end | 15 minutes |
 
-## Why these three
-
-They share three properties that make them worth doing first:
-
-- **Documented.** Each is on the published list.
-- **Deterministic.** You either have them or you do not — no interpretation.
-- **Cheap.** No equipment, no recurring cost.
-
-Compare that with the alternatives people spend a weekend on: a camera purchase, a rebrand, a new tagging
-strategy. None of those is on the list.
+The times are a rough plan, not a promise. Most of it is waiting for uploads.
 
 ## What these will not do
 
-- **They will not fix revenue.** If your hourly figure is low, these are not the answer.
-- **They will not fill a room.** They remove a ceiling; they do not create demand.
-- **They will not stay fixed.** Albums age, backgrounds stop matching your look. Revisit quarterly.
+These three items remove an easy limit. They do not create demand.
 
-## The honest framing
+A complete profile will not fix a low hourly figure on its own. The largest input to StripScore is
+revenue, which Stripchat describes as roughly 50 to 80% of the score. A background and an album
+also age. Photos stop matching your current look, so review them every few months.
 
-These are the free points. Taking them is not a strategy; it is clearing the deck so that the strategy —
-pricing, retention, content — is not being quietly held back by an empty gallery and a muted microphone.
+Take the free points, then move to the work that actually depends on you: prices, conversation,
+retention and a schedule you can keep.
 
-Most accounts that "have tried everything" have not tried these.
+## Common mistakes
+
+- Streaming an hour with a muted microphone.
+- Uploading a vertical phone photo as a background and losing the sides.
+- Uploading 5 near-identical images to fill the album.
+- Leaving the album description empty.
+- Uploading content minutes before a stream and wondering where it went.
 
 ## Checklist
 
-- [ ] Microphone confirmed live.
+- [ ] Microphone confirmed live before every stream.
 - [ ] No clipping at speaking volume.
 - [ ] Horizontal background prepared.
-- [ ] Background within size and content rules.
-- [ ] Public album with five or more images.
+- [ ] Background within the size and content rules.
+- [ ] Public album with 5 or more images.
 - [ ] Album description written.
 - [ ] Uploads made early enough for pre-moderation.
-- [ ] Profile reviewed end to end.
+- [ ] Profile reviewed end to end on a phone.
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 3 December 2026).
-- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 3 December 2026).
-- Stripchat Help Centre — [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 3 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 17 December 2026).
+- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 17 December 2026).
