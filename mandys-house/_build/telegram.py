@@ -10,8 +10,10 @@ Standard library only: no pip step in CI, nothing to keep patched.
 Environment
   TELEGRAM_BOT_TOKEN  BotFather token (repository secret)
   TELEGRAM_CHAT_ID    channel id, usually -100… (repository secret)
-  TELEGRAM_GROUP_URL  discussion group link shown on each post; default
+  TELEGRAM_EXTRA_BUTTON_URL   optional second button URL; default
                       https://t.me/mandyshousegroup, set empty to hide
+  TELEGRAM_EXTRA_BUTTON_TEXT  optional second button label; default
+                      "Join the group discussion"
   FEED_URL            default https://mandys.house/feed.xml
   STATE_FILE          default telegram-seen.json, restored from the
                       telegram-state branch and saved back after each run
@@ -34,9 +36,15 @@ ATOM = "{http://www.w3.org/2005/Atom}"
 FEED_URL = os.environ.get("FEED_URL", "https://mandys.house/feed.xml")
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
-GROUP_URL = os.environ.get(
-    "TELEGRAM_GROUP_URL", "https://t.me/mandyshousegroup"
+# Kept for older workflow copies; the generic names below take precedence.
+GROUP_URL = os.environ.get("TELEGRAM_GROUP_URL", "").strip()
+EXTRA_URL = os.environ.get(
+    "TELEGRAM_EXTRA_BUTTON_URL", GROUP_URL or "https://t.me/mandyshousegroup"
 ).strip()
+EXTRA_TEXT = (
+    os.environ.get("TELEGRAM_EXTRA_BUTTON_TEXT", "Join the group discussion").strip()
+    or "Join the group discussion"
+)
 STATE = Path(os.environ.get("STATE_FILE", "telegram-seen.json"))
 DRY_RUN = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
 FORCE_LATEST = os.environ.get("FORCE_LATEST", "").lower() in ("1", "true", "yes")
@@ -132,12 +140,12 @@ def message_text(entry):
 
 
 def reply_markup(link):
-    """Buttons under an announcement: the article and the discussion group."""
+    """Buttons under an announcement: the article and an optional extra link."""
     rows = []
     if link:
         rows.append([{"text": "Read the article", "url": link}])
-    if GROUP_URL:
-        rows.append([{"text": "Join the group discussion", "url": GROUP_URL}])
+    if EXTRA_URL:
+        rows.append([{"text": EXTRA_TEXT, "url": EXTRA_URL}])
     return {"inline_keyboard": rows} if rows else None
 
 
