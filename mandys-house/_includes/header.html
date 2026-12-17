@@ -39,40 +39,13 @@
                       </a>
                     </p>
                     <p class="mega__hint">{{ lvl.hint }}</p>
-                    {%- if lvl.groups.size > 0 %}
-                      {%- comment -%}
-                        A level with `groups` (Intermediate) lists every guide,
-                        split into named halves with the order ranges so the
-                        grouping is announced, not just implied by position.
-                      {%- endcomment -%}
-                      {%- for grp in lvl.groups %}
-                        {%- assign offset = grp.start | minus: 1 %}
-                        {%- assign length = grp.stop | minus: grp.start | plus: 1 %}
-                        {%- assign group_items = items | slice: offset, length %}
-                        {%- capture group_id %}mega-{{ lvl.key }}-{{ grp.key }}{% endcapture %}
-                        <p
-                          class="mega__kicker{% unless forloop.first %} mt-l{% endunless %}"
-                          id="{{ group_id }}"
-                        >
-                          {{ grp.label }} · {{ grp.range }}
-                        </p>
-                        <ul class="mega__list" aria-labelledby="{{ group_id }}">
-                          {%- for g in group_items %}
-                            <li>
-                              <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
-                            </li>
-                          {%- endfor %}
-                        </ul>
+                    <ul class="mega__list">
+                      {%- for g in items limit: 6 %}
+                        <li>
+                          <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                        </li>
                       {%- endfor %}
-                    {%- else %}
-                      <ul class="mega__list">
-                        {%- for g in items limit: 6 %}
-                          <li>
-                            <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
-                          </li>
-                        {%- endfor %}
-                      </ul>
-                    {%- endif %}
+                    </ul>
                     <a
                       class="mega__more"
                       href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}"
