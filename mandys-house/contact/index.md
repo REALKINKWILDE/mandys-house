@@ -5,6 +5,16 @@ subtitle: "Corrections, questions, and things I got wrong."
 description: "How to contact Mandy’s House: send a message through the form, email info@mandys.house, or find the house on Telegram and Reddit."
 permalink: /contact/
 eyebrow: "Contact"
+next_steps:
+  - label: "Corrections log"
+    url: "/corrections/"
+    note: "Every confirmed error, dated."
+  - label: "Editorial standards"
+    url: "/editorial/"
+    note: "Who writes this and how it is checked."
+  - label: "Ways to help"
+    url: "/support/"
+    note: "Free ways to support the site."
 ---
 <!--
   OWNER NOTES (not rendered):
@@ -15,7 +25,7 @@ eyebrow: "Contact"
 <p class="callout"><strong>If you are dealing with a leak, a threat or a stalker:</strong>
 do not send identifying details by email. Start with the
 <a href="{{ '/resources/takedown-and-leaks/' | relative_url }}">takedown and leak response
-pack</a>. For a report, use Stripchat's own routes: the
+pack</a>. For a report, use Stripchat’s own routes: the
 <a href="https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules">report users and models article</a>
 or the
 <a href="https://support.stripchat.com/hc/en-us/articles/4410740283281-Someone-is-harassing-me-what-should-I-do">harassment article</a>.

@@ -11,7 +11,9 @@ layout: default
       <div class="opener__copy">
         <p class="opener__kicker">Find things</p>
         <h1 class="opener__title">{{ page.title }}</h1>
-        <p class="opener__lede">{{ page.subtitle }}</p>
+        {% if page.subtitle %}
+          <p class="opener__lede">{{ page.subtitle }}</p>
+        {% endif %}
       </div>
     </div>
   </header>

@@ -1383,6 +1383,7 @@
 
   .badge--18 {
     display: inline-grid;
+    flex: none;
     place-items: center;
     background: var(--accent-bg);
     color: var(--accent-ink);
@@ -2052,6 +2053,15 @@
     margin-right: 0.5rem;
     accent-color: var(--accent);
     vertical-align: -0.08em;
+  }
+
+  .prose--guide > p,
+  .prose--guide > ul,
+  .prose--guide > ol,
+  .prose--guide > blockquote,
+  .prose--guide > h2,
+  .prose--guide > h3 {
+    max-width: 40rem;
   }
 
   .prose--guide > p:first-of-type::first-letter {
@@ -2878,7 +2888,7 @@
     list-style: none;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
   }
 
   .topic-card {
@@ -3172,6 +3182,10 @@
     content: "–";
   }
 
+  .prose .faq__body p {
+    margin-block: 0;
+  }
+
   .faq__body {
     display: grid;
     gap: 0.6rem;
@@ -3327,7 +3341,7 @@
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    white-space: nowrap;
+    white-space: normal;
     color: var(--ink-3);
     border-bottom-color: var(--line-strong);
   }
@@ -3937,7 +3951,7 @@
   .lead-story__body {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     gap: var(--space-s);
     padding: var(--space-xl);
   }
@@ -4167,12 +4181,6 @@
     color: var(--ink-3);
   }
 
-  .cover__meta span + span::before {
-    content: "·";
-    margin-inline-end: 1.1rem;
-    color: var(--accent);
-  }
-
   .cover__title {
     font-family: var(--font-display);
     font-weight: 400;
@@ -4238,7 +4246,7 @@
      engraved motif and the guide number printed on it. */
   .plates {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
     gap: 0;
     margin: 0;
     padding: 0;
@@ -4594,12 +4602,6 @@
   }
 
   @media (max-width: 40rem) {
-    /* the interpunct separator reads as a stray bullet when the meta line
-       wraps on a phone */
-    .cover__meta span + span::before {
-      content: none;
-    }
-
     .cover__meta {
       gap: 0.25rem 1rem;
     }
@@ -6847,6 +6849,7 @@
   .lead-story__art {
     position: relative;
     min-height: 18rem;
+    max-height: 32rem;
     padding: 0;
     overflow: hidden;
     background: var(--surface-2);
@@ -7005,10 +7008,6 @@
   .site-footer__issue {
     padding-block: 0.6rem;
     font-family: var(--font-mono);
-  }
-
-  .site-footer__issue > :last-child {
-    margin-inline-start: auto;
   }
 
   /* ══════════════════════════════════════════════════════════════════════════
@@ -11091,7 +11090,9 @@ a:hover .bento__cta {
 
 @media (max-width: 47.99rem) {
   .opener__meta > [aria-hidden="true"],
-  .guide-hero__top > [aria-hidden="true"] {
+  .guide-hero__top > [aria-hidden="true"],
+  .guide-hero__meta > [aria-hidden="true"],
+  .guide-trust__actions > [aria-hidden="true"] {
     display: none;
   }
 }
@@ -11686,7 +11687,7 @@ a:hover .topic-card__name,
 
 /* ── Header: editorial masthead nav + reliable mega hover ─────────────── */
 
-@media (max-width: 70rem) {
+@media (max-width: 74.99rem) {
   .nav {
     display: none;
   }
@@ -11706,7 +11707,7 @@ a:hover .topic-card__name,
   }
 }
 
-@media (min-width: 70.0625rem) {
+@media (min-width: 75rem) {
   .drawer {
     display: none;
   }
@@ -12027,7 +12028,7 @@ h1.chapter__title,
   white-space: nowrap;
 }
 
-@media (min-width: 70.0625rem) {
+@media (min-width: 75rem) {
   .mega {
     max-height: calc(100dvh - var(--header-h));
     overflow-y: auto;
@@ -12429,7 +12430,8 @@ h1.chapter__title,
 
 @media (max-width: 40rem) {
   .article__art-img {
-    height: 16rem;
+    height: clamp(17rem, 56vw, 20rem);
+    object-position: 50% 12%;
   }
 }
 
@@ -12800,9 +12802,33 @@ h1.chapter__title,
 
 @media (min-width: 52rem) {
   .profile__intro {
-    grid-template-columns: minmax(0, 1fr) 21rem;
+    grid-template-columns: minmax(0, 46rem) minmax(18rem, 21rem);
+    justify-content: space-between;
     gap: clamp(2rem, 4vw, 4rem);
     align-items: start;
+  }
+
+  .profile__facts {
+    position: sticky;
+    top: calc(var(--header-h) + var(--space-m));
+  }
+}
+
+@media (max-width: 51.99rem) {
+  .profile__bio {
+    grid-row: 2;
+  }
+
+  .profile__facts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-row: 1;
+    gap: 0 1rem;
+  }
+
+  .profile__facts > div {
+    padding-block: 0.4rem;
+    border-block-end: 0;
   }
 }
 
@@ -12837,7 +12863,7 @@ h1.chapter__title,
 .myclub-feature__title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 1.6rem + 3vw, 4rem);
+  font-size: clamp(2rem, 1.55rem + 1.7vw, 2.75rem);
   font-weight: 400;
   line-height: 0.94;
   letter-spacing: -0.03em;
@@ -13098,6 +13124,50 @@ h1.chapter__title,
   }
 }
 
+/* ── Corrections log: readable on a phone ────────────────────────────── */
+
+@media (max-width: 47.99rem) {
+  .prose .table-wrap[data-cols="3"] table {
+    display: block;
+    min-width: 0;
+  }
+
+  .prose .table-wrap[data-cols="3"] thead {
+    display: none;
+  }
+
+  .prose .table-wrap[data-cols="3"] tr {
+    display: block;
+    padding-block: 0.75rem;
+    border-block-end: 2px solid var(--line-strong);
+  }
+
+  .prose .table-wrap[data-cols="3"] td {
+    display: block;
+    width: auto;
+    padding: 0.15rem 0;
+    border: 0;
+  }
+
+  .prose .table-wrap[data-cols="3"] td:nth-child(2)::before,
+  .prose .table-wrap[data-cols="3"] td:nth-child(3)::before {
+    display: block;
+    color: var(--ink-3);
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .prose .table-wrap[data-cols="3"] td:nth-child(2)::before {
+    content: "What was wrong";
+  }
+
+  .prose .table-wrap[data-cols="3"] td:nth-child(3)::before {
+    content: "What changed";
+  }
+}
+
 /* ── Guides mega: tabbed pathway panel ─────────────────────────────── */
 
 .mega--guides {
@@ -13110,7 +13180,7 @@ h1.chapter__title,
 
 .guides-mega {
   display: grid;
-  grid-template-columns: 13rem minmax(0, 1fr);
+  grid-template-columns: 16rem minmax(0, 1fr);
   gap: var(--space-m) var(--space-l);
   align-items: start;
 }
@@ -13167,7 +13237,7 @@ h1.chapter__title,
   font-family: var(--font-mono);
   font-size: var(--step--2);
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   text-transform: uppercase;
   color: var(--ink-3);
 }
@@ -13297,18 +13367,6 @@ h1.chapter__title,
   transition:
     background-color 0.16s ease,
     border-color 0.16s ease;
-}
-
-.ref-card:nth-child(4n + 2) {
-  border-block-start-color: var(--lilac);
-}
-
-.ref-card:nth-child(4n + 3) {
-  border-block-start-color: var(--butter);
-}
-
-.ref-card:nth-child(4n + 4) {
-  border-block-start-color: var(--coral);
 }
 
 .ref-card:hover,

@@ -4,6 +4,7 @@ title: "Editorial standards"
 subtitle: "Who writes this, how the research works, and who pays for it. Nobody."
 description: "How Mandy's House is written: official documentation first, dated sources, clear claim labels, no ads or sponsors, and a public corrections log."
 permalink: /editorial/
+toc: true
 eyebrow: "Standards"
 next_steps:
   - label: "Corrections log"

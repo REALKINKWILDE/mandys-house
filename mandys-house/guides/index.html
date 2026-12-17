@@ -36,7 +36,7 @@ permalink: /guides/
   href="{{ '/assets/css/hubs.css?v=' | append: site.asset_version | relative_url }}"
 >
 <main id="main">
-  <header class="opener">
+  <header class="opener opener--curriculum">
     <div class="wrap opener__inner">
       <div class="opener__copy">
         <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
@@ -53,6 +53,15 @@ permalink: /guides/
           never broadcast; skip to whichever level describes where you actually are. Every guide is
           standalone, but they're sequenced so nothing assumes a jump.
         </p>
+        <div class="hero__actions">
+          <a class="btn btn--accent" href="{{ '/guides/starter/' | relative_url }}">
+            Start at the beginning<span class="sr-only">: Starter, the first level</span>
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </a>
+          <a class="btn btn--ghost" href="#find-your-starting-point">Find your starting point</a>
+        </div>
       </div>
       <figure class="opener__photo">
         {%-
@@ -99,7 +108,7 @@ permalink: /guides/
           <h3 class="router__ask">I’ve never broadcast</h3>
           <p class="router__go">
             <a class="router__link" href="{{ r_never.url | relative_url }}">
-              <span class="router__step">Start with guide 01</span>
+              <span class="router__step">Starter · guide 01</span>
               <span class="router__name">{{ r_never.title }}</span>
               <span class="router__meta">{{ r_never.reading_time }} min read · Starter</span>
             </a>
@@ -110,7 +119,7 @@ permalink: /guides/
           <p class="router__go">
             <a class="router__link" href="{{ r_approved.url | relative_url }}">
               <span class="router__step"
-                >Start with guide {{ r_approved.order | prepend: '0' | slice: -2, 2 -}}
+                >Starter · guide {{ r_approved.order | prepend: '0' | slice: -2, 2 -}}
               </span>
               <span class="router__name">{{ r_approved.title }}</span>
               <span class="router__meta">{{ r_approved.reading_time }} min read · Starter</span>
@@ -129,7 +138,7 @@ permalink: /guides/
           <h3 class="router__ask">I’ve streamed a month or more</h3>
           <p class="router__go">
             <a class="router__link" href="{{ r_month.url | relative_url }}">
-              <span class="router__step">Start with guide 01</span>
+              <span class="router__step">Intermediate · guide 01</span>
               <span class="router__name">{{ r_month.title }}</span>
               <span class="router__meta">{{ r_month.reading_time }} min read · Intermediate</span>
             </a>

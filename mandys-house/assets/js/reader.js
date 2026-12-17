@@ -247,9 +247,6 @@
     for (i = 0; i < list.length; i += 1) {
       if (list[i].o > guide.o && !isRead(list[i].key)) return list[i];
     }
-    for (i = 0; i < list.length; i += 1) {
-      if (!isRead(list[i].key)) return list[i];
-    }
     return null;
   }
 
@@ -483,6 +480,11 @@
         }
         writeJson(CHECKLIST_KEY, stored);
         paint();
+      });
+      entry.item.addEventListener("click", function (event) {
+        if (event.target.closest && event.target.closest("input, a, button, label")) return;
+        entry.input.checked = !entry.input.checked;
+        entry.input.dispatchEvent(new Event("change", { bubbles: true }));
       });
     });
 

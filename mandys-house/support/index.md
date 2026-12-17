@@ -5,6 +5,13 @@ subtitle: "Free to read, forever. Here is how to help."
 description: "Mandy's House has no ads, sponsors, affiliate links or paywall. Here is how to help: share a guide, send a correction, or follow the RSS feed."
 permalink: /support/
 eyebrow: "Support"
+next_steps:
+  - label: "Community"
+    url: "/community/"
+    note: "The Telegram channel and the Reddit community."
+  - label: "Editorial standards"
+    url: "/editorial/"
+    note: "Why there are no ads or sponsors."
 ---
 This site has no ads, no sponsors, no affiliate links and no email capture. Nothing is
 behind a paywall, and there is no "premium" tier. That is deliberate: the advice is not

@@ -4,6 +4,8 @@ title: "Corrections"
 subtitle: "What we got wrong, when we found it, and what changed."
 description: "The public corrections log for Mandy's House: dated entries for every confirmed error, what changed, and how to report a correction."
 permalink: /corrections/
+wide: true
+prose_class: prose--wide
 eyebrow: "Standards"
 next_steps:
   - label: "Editorial standards"

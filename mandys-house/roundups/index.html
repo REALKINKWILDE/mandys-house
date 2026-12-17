@@ -5,6 +5,10 @@ description: "Monthly Mandy’s House roundups: the best Stripchat model guides 
 permalink: /roundups/
 ---
 {%- assign roundups = site.posts | where: 'category', 'Roundup' | sort: 'month' %}
+{%- assign covered = 0 -%}
+{%- for r in roundups -%}
+  {%- assign covered = covered | plus: r.article_count -%}
+{%- endfor %}
 
 <main id="main" class="page">
   {%- comment -%}
@@ -32,7 +36,7 @@ permalink: /roundups/
         <p class="opener__meta">
           <span>{{ roundups.size }} published</span>
           <span aria-hidden="true">·</span>
-          <span>A new one at the start of each month</span>
+          <span>Collected here month by month</span>
         </p>
       </div>
       <figure class="opener__photo">
@@ -55,8 +59,9 @@ permalink: /roundups/
       <li>
         <strong>{{ roundups.size }}</strong><span>published</span>
       </li>
-      <li><strong>12</strong><span>months planned</span></li>
-      <li><strong>365</strong><span>articles covered</span></li>
+      <li>
+        <strong>{{ covered }}</strong><span>articles covered</span>
+      </li>
     </ul>
 
     <ol class="month-grid" role="list">
@@ -91,7 +96,7 @@ permalink: /roundups/
 
     <div class="callout mt-xl">
       <strong>Prefer everything as it lands?</strong>
-      The <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a> carries each article the day it's
+      The <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a> carries each article the day it’s
       published — roundups included.
     </div>
   </div>

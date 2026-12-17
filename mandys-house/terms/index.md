@@ -4,7 +4,15 @@ title: "Terms & disclaimer"
 subtitle: "The boring page that keeps everyone honest."
 description: "Terms of use for Mandy’s House: educational content only, 18+, no legal or financial advice, accuracy caveats."
 permalink: /terms/
+toc: true
 eyebrow: "Legal"
+next_steps:
+  - label: "Privacy"
+    url: "/privacy/"
+    note: "What this site does and does not record."
+  - label: "Editorial standards"
+    url: "/editorial/"
+    note: "How claims are sourced and corrected."
 ---
 ## Who this is for
 

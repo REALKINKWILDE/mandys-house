@@ -37,6 +37,29 @@
   .docs__layout {
     padding-block-start: var(--space-s);
   }
+
+  .docs__sidebar {
+    display: contents;
+  }
+
+  .docs__sidebar .level-switch {
+    order: 0;
+  }
+
+  .docs__main {
+    order: 1;
+    min-width: 0;
+  }
+
+  .docs__sidebar .docs__drawer {
+    order: 2;
+  }
+}
+
+@media (max-width: 48rem) {
+  .guide-hero__num {
+    display: none;
+  }
 }
 
 /* ── small button that reads as a link ─────────────────────────────────── */
@@ -260,6 +283,42 @@
   cursor: pointer;
 }
 
+.prose .task-list-item {
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+
+.prose .task-list-item-checkbox {
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+}
+
+.checklist-bar,
+.guide-trust,
+.reader-finish {
+  border-inline-start-color: var(--level-tone, var(--accent));
+}
+
+.checklist-bar {
+  padding-block: var(--space-2xs);
+}
+
+@media (max-width: 47.99rem) {
+  .checklist-bar {
+    flex-wrap: nowrap;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .checklist-bar__meter {
+    display: none;
+  }
+
+  .prose .task-list-item-checkbox {
+    inline-size: 1.5rem;
+    block-size: 1.5rem;
+  }
+}
+
 .tasklist-count {
   margin-inline-start: 0.6rem;
   font-family: var(--font-mono);
@@ -289,7 +348,7 @@
   font-family: var(--font-mono);
   font-size: var(--step--2);
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--accent);
 }
@@ -297,7 +356,7 @@
 .reader-continue__title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: var(--step-2);
+  font-size: var(--step-3);
   line-height: 1.1;
 }
 

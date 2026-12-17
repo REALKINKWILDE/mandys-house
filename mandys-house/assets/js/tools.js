@@ -130,17 +130,39 @@
     var usdRegion = usdOut.closest(".tool-out");
     var shareRegion = shareOut.closest(".tool-out");
 
+    var syncing = false;
+
     function renderTokens() {
+      if (tokensInput.value.trim() === "") {
+        setText(tokensOut, "\u2014");
+        setText(tokensNote, "Enter a token amount.");
+        return 0;
+      }
       var tokens = nonNegative(tokensInput.value);
       var value = tokens * TOKEN_USD;
       setText(tokensOut, usd(value));
       setText(tokensNote, count(tokens) + " \u00d7 USD 0.05 = " + usd(value));
+      if (!syncing) {
+        syncing = true;
+        usdInput.value = value.toFixed(2);
+        syncing = false;
+      }
       return value;
     }
 
     function renderUsd() {
+      if (usdInput.value.trim() === "") {
+        setText(usdOut, "\u2014");
+        setText(usdNote, "Enter a USD amount.");
+        return;
+      }
       var dollars = nonNegative(usdInput.value);
       var rawTokens = dollars / TOKEN_USD;
+      if (!syncing) {
+        syncing = true;
+        tokensInput.value = String(Math.round(rawTokens));
+        syncing = false;
+      }
       var shown = count(rawTokens);
       setText(usdOut, shown + (rawTokens === 1 ? " token" : " tokens"));
 

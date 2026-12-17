@@ -1,17 +1,29 @@
 ---
 layout: page
 title: "About Mandy’s House"
-subtitle: "Who is behind it, how the guides are made, and what we won't do."
+subtitle: "Who is behind it, how the guides are made, and what we won’t do."
 description: "Who runs Mandy's House, why it exists, and how the guides are written. Started by KINKWILDE, a former cam model, with input from working Stripchat models."
 permalink: /about/
+toc: true
 eyebrow: "About"
 portrait: /assets/images/lifestyle/model-studio.jpg
-portrait_alt: "Illustration: a model in a lilac suit seated between potted plants, representing the calm, domestic style of the house."
-portrait_caption: "Calm, plain and private."
+portrait_alt: "Stock photograph: a model in a lilac suit seated between potted plants, representing the calm, domestic style of the house. Not a member of the team."
+portrait_caption: "Stock photograph, not the founder. See terms."
 meta:
   - "Founded 2025"
   - "By a former cam model"
   - "Stripchat + My.Club, kept separate"
+next_steps:
+  - label: "Editorial standards"
+    url: "/editorial/"
+    note: "How the guides are researched, labelled and funded."
+  - label: "Corrections log"
+    url: "/corrections/"
+    note: "What we got wrong, when we found it and what changed."
+  - label: "Contact"
+    url: "/contact/"
+    note: "Email, the form, and what to include."
+
 ---
 
 <p class="standfirst">Mandy’s House exists for one reason: to keep people safe while
