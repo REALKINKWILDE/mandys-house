@@ -261,6 +261,53 @@
     });
   });
 
+  /* ── 2a-2. Guides mega tabs: hover/click/keyboard switch the panel ── */
+  doc.querySelectorAll("[data-guides-mega]").forEach(function (root) {
+    var tabs = Array.prototype.slice.call(root.querySelectorAll('[role="tab"]'));
+    var panels = Array.prototype.slice.call(root.querySelectorAll('[role="tabpanel"]'));
+    if (!tabs.length) return;
+    var activate = function (tab, moveFocus) {
+      tabs.forEach(function (item) {
+        var selected = item === tab;
+        item.setAttribute("aria-selected", selected ? "true" : "false");
+        item.tabIndex = selected ? 0 : -1;
+      });
+      panels.forEach(function (panel) {
+        if (panel.id === tab.getAttribute("aria-controls")) {
+          panel.removeAttribute("hidden");
+        } else {
+          panel.setAttribute("hidden", "");
+        }
+      });
+      if (moveFocus) tab.focus();
+    };
+    tabs.forEach(function (tab, index) {
+      tab.addEventListener("click", function () {
+        activate(tab, true);
+      });
+      tab.addEventListener("pointerenter", function (event) {
+        if (event.pointerType === "touch") return;
+        if (tab.getAttribute("aria-selected") !== "true") activate(tab, false);
+      });
+      tab.addEventListener("keydown", function (event) {
+        var target = null;
+        if (event.key === "ArrowDown" || event.key === "ArrowRight") {
+          target = tabs[(index + 1) % tabs.length];
+        } else if (event.key === "ArrowUp" || event.key === "ArrowLeft") {
+          target = tabs[(index - 1 + tabs.length) % tabs.length];
+        } else if (event.key === "Home") {
+          target = tabs[0];
+        } else if (event.key === "End") {
+          target = tabs[tabs.length - 1];
+        }
+        if (target) {
+          event.preventDefault();
+          activate(target, true);
+        }
+      });
+    });
+  });
+
   /* ── 2b. Dismiss mega menus with Escape ───────────────────
      Hover/focus content must be dismissible without moving the
      pointer (WCAG 1.4.13). Escape hides the panel and blurs the
