@@ -102,7 +102,7 @@ Each script is a starting point, so rewrite it in your own words and keep the le
 
 That reply works because the Request Menu holds only work you are happy to deliver. A request you resent is a refund waiting to happen. My.Club refunds a purchased request automatically if you miss the delivery period. The menu is not the place to test your limits ([ways to earn on My.Club]({{ '/guides/myclub/myclub-earning-features/' | relative_url }})).
 
-## Reading the numbers
+## Reading the sent, read and bought numbers
 
 Every mass message gives you 4 numbers: sent, read, bought and revenue. Read them in that order, because each one explains the next.
 

@@ -236,7 +236,7 @@ Keep one of each for a month. A new hook every week is not a hook.
 
 A short clip can carry the same visual hook. You can [share your niche on social platforms]({{ '/guides/intermediate/content-social-funnel/' | relative_url }}) with the same words.
 
-## Keep it consistent
+## Keep the persona consistent everywhere
 
 - Use the same name, colours and tone on Stripchat and on your other accounts.
 - Use the words a viewer would search in your bio and your Topic.

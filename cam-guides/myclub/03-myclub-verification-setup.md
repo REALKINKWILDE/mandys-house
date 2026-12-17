@@ -75,7 +75,7 @@ My.Club sends an email with the rejection reason. Read the reason, fix that spec
 
 Do not create a second creator account after a rejection. A rejection can be fixed inside the same account, and My.Club permits one verified creator account per person.
 
-## Common rejection reasons
+## Common document and post rejection reasons
 
 - **The identity does not match.** The name and date of birth must match your document. My.Club's rules state this requirement.
 - **Photos are missing or unclear.** Read the list beside the upload field.

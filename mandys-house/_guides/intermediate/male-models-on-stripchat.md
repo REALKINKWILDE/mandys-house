@@ -71,13 +71,15 @@ That rule sets the standard for every line. List only activities you would happi
 
 My Show's Activities is a separate list. Stripchat says the activities you select there appear in your Private menu, and in your profile. Select them honestly, because the list helps a viewer decide whether to stay.
 
-## Fields that decide who finds you
+## Profile fields that decide who finds you
 
 Body type, hair and interests come from your profile, and viewers can search by interest.
 
 - **Interests** are selected under My Profile, then My Information, then Interests.
 - **Custom Tags** describe the current show. Up to 7 per stream, each up to 25 characters, letters, numbers and spaces only, in any language.
 - **Special categories** such as BDSM need a sample video through Stream Specifics first.
+
+## The New Model Promotion
 
 The New Model Promotion gives a new model up to 30 days and 80 streaming hours in the New Models category, with a NEW badge. Stripchat says it ends when either limit is reached. Treat the hours as a starting window, not a target to exhaust.
 

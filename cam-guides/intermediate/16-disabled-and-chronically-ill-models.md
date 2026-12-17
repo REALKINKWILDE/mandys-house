@@ -94,7 +94,7 @@ If you do say something, keep it short, factual and on your own terms. Our recom
 
 Do not make medical claims about yourself, and do not give medical advice to viewers. If a viewer pushes for details, one sentence and a change of subject is enough. If a viewer is cruel about your body or abilities, block, mute or report.
 
-## Our recommendations in one place
+## Our 5 recommendations to set up first
 
 These are our suggestions, not platform rules.
 

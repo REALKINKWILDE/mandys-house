@@ -244,3 +244,7 @@ Tested on 390 / 1440 / dark / light:
 Prose + build checks run:
 Maintenance/date update:
 ```
+
+## Guide contents band check
+
+Every guide needs at least three descriptive `##` sections so the "On this page" band is never empty. Keep the band open on desktop; it may fold on narrow phones only. `npm run check` runs `check_guide_tocs` and fails on a missing band, fewer than three entries, or a band closed by default.

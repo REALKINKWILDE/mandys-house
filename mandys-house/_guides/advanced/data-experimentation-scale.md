@@ -101,7 +101,7 @@ You do not need business-intelligence software. You need a file you will still o
 
 The [financial management guide]({{ '/guides/intermediate/financial-management/' | relative_url }}) shows how to turn the same rows into monthly profit.
 
-## Other things change at the same time
+## Season, contests and other changes
 
 In practice, several things change at once: season, holidays, platform updates, a collaborator, your own energy.
 

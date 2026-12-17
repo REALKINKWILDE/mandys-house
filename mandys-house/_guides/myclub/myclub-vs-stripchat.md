@@ -18,7 +18,7 @@ next_review: 2027-03-17
 ---
 My.Club and Stripchat are separate platforms with separate accounts, separate payouts and separate rules. A creator can link the two, and the link copies documents and content if you choose that option. The link does not move your audience, your balance or your followers. My.Club's Terms name Warmtech Ltd, a company registered in Cyprus, as its operator, and Stripchat is its own platform. This page sets the two side by side, so a new reader can tell which rule applies where. [What My.Club is for Stripchat models]({{ '/guides/myclub/what-is-myclub-for-stripchat-models/' | relative_url }}) covers the platform in more detail.
 
-## Side by side
+## My.Club and Stripchat side by side
 
 | Question | My.Club | Stripchat |
 | --- | --- | --- |

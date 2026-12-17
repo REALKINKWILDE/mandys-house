@@ -128,7 +128,7 @@ Put these numbers at the top of the sheet, so you read them before any detail, a
 - Returning viewers, counted by name.
 - Hours live, so you know how much the week can prove.
 
-## Retention
+## Track retention and churn
 
 Retention answers whether the same people come back, and churn is the share of members who cancel each month. The starter guide shows how to [measure returning viewers]({{ '/guides/starter/retention-community/' | relative_url }}), and [advanced retention engineering]({{ '/guides/advanced/retention-engineering/' | relative_url }}) keeps the 5 numbers that show whether growth is real.
 

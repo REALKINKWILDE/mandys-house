@@ -124,7 +124,7 @@ A call shows your face, your voice and your room in real time. Treat it as the m
 - **Keep your contact details out of the room.** Your name, your job and your city belong nowhere in the call.
 - **Stop when you need to.** A call that turns rude, threatening or rule-breaking can end at once, and My.Club lets you restrict, block and report a user.
 
-## Pause the feature
+## Pausing or turning off video calls
 
 My.Club's Help Centre describes how to enable video calls and calls them off by default. The article used for this guide gives no pause or disable steps. Open the Video Calls tab in Account Settings and look for the switch.
 

@@ -111,7 +111,7 @@ The connection never needs a password from another person. You enter your My.Clu
 
 You can change the display name and the email address in Account Settings. My.Club cannot change a username yet, so choose it with care. Our guide to [accounts, devices and your trail]({{ '/guides/staying-safe/online/accounts-devices-trail/' | relative_url }}) covers the same habits on Stripchat.
 
-## If something goes wrong
+## If something goes wrong: 5 problems and fixes
 
 Most of these have a fix in the account or in My.Club's Help Centre. If My.Club restricts or closes the account, use My.Club's own support route. For Stripchat-side warnings, blocks and document rejections, the [warnings, blocks and appeals pack]({{ '/resources/account-appeals/' | relative_url }}) lists the appeal route for each action.
 

@@ -119,7 +119,7 @@ A category is a promise about the content. Stripchat's seasonal articles say the
 - **Do not select the category for an unrelated stream.** Stripchat can remove a model from a category, and the appeal article lists removal among appealable decisions.
 - **Switch between themed and regular streams** when the theme would be false. The Easter and World Tournament articles allow this.
 
-## Other special categories
+## Theme categories: BDSM and VTubers
 
 Not every category on the list is seasonal. Two theme categories show how specific the requirements can be.
 

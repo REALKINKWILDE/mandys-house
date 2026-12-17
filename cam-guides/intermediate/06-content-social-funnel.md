@@ -25,7 +25,7 @@ You see other models' best posts, not their quiet weeks. You are seeing someone'
 
 If your streams are quiet, the first fixes are the room, the schedule and the profile, not more posting. The [getting discovered guide]({{ '/guides/starter/getting-discovered/' | relative_url }}) covers the visibility that lives on the platform itself.
 
-## The funnel
+## How the social funnel works
 
 ```text
 Awareness (social content) → Interest (profile, teaser) → Click to Stripchat → Convert
@@ -93,7 +93,7 @@ One input becomes several outputs in half an hour. If you edit for 2 hours, you 
 - Keep your look consistent, so people recognise you on another platform.
 - Do not post the same contact details again and again in a short window. Stripchat's Community Guidelines treat repeated contact sharing as spam, and offering shows outside the platform is a violation.
 
-## Link-in-bio
+## Build a link-in-bio page
 
 A link-in-bio page sends a visitor to your room, your Fan Club and your social accounts. Put the most important link first. Test the page on a phone. Check it once a month. Stripchat's Community Guidelines allow you to share your own social accounts and link-in-bio page. They do not allow advertising other cam platforms, payment services or subscription sites. If you run a My.Club club, you can [share a My.Club club link]({{ '/guides/myclub/myclub-promotion-referrals/' | relative_url }}) on the same page.
 

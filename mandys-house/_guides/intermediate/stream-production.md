@@ -45,7 +45,7 @@ Spend money in this order too. A new camera will not fix poor sound.
 
 [Add these checks to your launch plan]({{ '/guides/starter/30-day-launch-plan/' | relative_url }}) before you start buying gear.
 
-## Audio
+## Set up clean audio
 
 - Use a USB microphone or a wired headset instead of the laptop's built-in microphone.
 - Set the gain so loud speech stays below clipping. Record 30 seconds and listen back on headphones.
@@ -56,7 +56,7 @@ Spend money in this order too. A new camera will not fix poor sound.
 
 Before you open the room, say "hello" and watch the level meter. If the meter does not move, the microphone is muted or the wrong input is selected.
 
-## Lighting
+## Light your face from the front
 
 - Put the key light in front of you and slightly above eye level.
 - Add fill light from a second lamp to soften the shadow side.
@@ -66,7 +66,7 @@ Before you open the room, say "hello" and watch the level meter. If the meter do
 
 {% include figures/studio-light.html caption="Side view of a basic setup. The key light sits between you and the camera, slightly above eye level; a window behind you turns you into a silhouette." %}
 
-## Camera
+## Put the camera at eye level
 
 - Put the camera at eye level. A stack of books works as a stand.
 - Frame for your brand. Close-up chat and a full-body show need different positions.
