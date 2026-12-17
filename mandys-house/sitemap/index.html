@@ -47,6 +47,15 @@ permalink: /sitemap/
           <span aria-hidden="true">·</span>
           <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
         </p>
+        <ul class="sitemap__jumps" role="list" aria-label="Jump to a section">
+          <li><a href="#sm-start">Start here</a></li>
+          <li><a href="#sm-journal">Journal</a></li>
+          <li><a href="#sm-roundups">Roundups</a></li>
+          <li><a href="#sm-resources">Resources</a></li>
+          <li><a href="#sm-site">Site</a></li>
+          <li><a href="#sm-guides">Guides</a></li>
+          <li><a href="#sm-all">Articles</a></li>
+        </ul>
       </div>
     </div>
   </header>
@@ -55,7 +64,7 @@ permalink: /sitemap/
     <div class="sitemap">
       <section class="sitemap__section" aria-labelledby="sm-start">
         <h2 class="sitemap__title" id="sm-start">
-          Start here <span class="sitemap__count">5</span>
+          Start here <span class="sitemap__count">6</span>
         </h2>
         <ul class="sitemap__list">
           <li>
@@ -116,7 +125,7 @@ permalink: /sitemap/
 
       <section class="sitemap__section" aria-labelledby="sm-resources">
         <h2 class="sitemap__title" id="sm-resources">
-          Resources <span class="sitemap__count">4</span>
+          Resources <span class="sitemap__count">5</span>
         </h2>
         <ul class="sitemap__list">
           <li><a href="{{ '/resources/' | relative_url }}">Resources hub</a></li>
@@ -130,7 +139,7 @@ permalink: /sitemap/
       </section>
 
       <section class="sitemap__section" aria-labelledby="sm-site">
-        <h2 class="sitemap__title" id="sm-site">Site <span class="sitemap__count">9</span></h2>
+        <h2 class="sitemap__title" id="sm-site">Site <span class="sitemap__count">10</span></h2>
         <ul class="sitemap__list">
           <li><a href="{{ '/' | relative_url }}">Home</a></li>
           <li><a href="{{ '/about/' | relative_url }}">About</a></li>
@@ -154,7 +163,7 @@ permalink: /sitemap/
           {%- for key in levels %}
             {%- assign items = guides | where: 'level', key | sort: 'order' -%}
             {%- assign lvl = site.data.levels | where: 'key', key | first %}
-            <div class="sitemap__level">
+            <div class="sitemap__level" data-cat="{{ key }}">
               <h3>
                 <a href="{{ '/guides/' | append: key | append: '/' | relative_url }}">
                   {{- lvl.name | default: key | capitalize -}}
@@ -171,7 +180,7 @@ permalink: /sitemap/
             </div>
           {%- endfor %}
           {%- if myclub.size > 0 %}
-            <div class="sitemap__level">
+            <div class="sitemap__level" data-cat="myclub">
               <h3>
                 <a href="{{ '/guides/myclub/' | relative_url }}">My.Club</a>
                 <span>{{ myclub.size }}</span>
@@ -194,22 +203,31 @@ permalink: /sitemap/
         </h2>
 
         <details class="sitemap__fold">
-          <summary>Show all {{ live_posts.size }} articles, newest first</summary>
-          {%- assign by_year = live_posts | group_by_exp: 'p', 'p.date | date: "%Y"' %}
-          {%- for year in by_year %}
-            <h3 class="sitemap__year">{{ year.name }}</h3>
-            {%- assign by_month = year.items | group_by_exp: 'p', 'p.date | date: "%B"' %}
-            {%- for month in by_month %}
-              <p class="sitemap__month">{{ month.name }}</p>
-              <ul class="sitemap__list">
-                {%- for p in month.items %}
-                  <li>
-                    <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
-                  </li>
+          <summary>
+            <span class="sitemap__fold-title">Show all {{ live_posts.size }} articles</span>
+            <span class="sitemap__fold-hint">Newest first</span>
+          </summary>
+          <div class="sitemap__archive">
+            {%- assign by_year = live_posts | group_by_exp: 'p', 'p.date | date: "%Y"' %}
+            {%- for year in by_year %}
+              <h3 class="sitemap__year">{{ year.name }}</h3>
+              <div class="sitemap__months">
+                {%- assign by_month = year.items | group_by_exp: 'p', 'p.date | date: "%B"' %}
+                {%- for month in by_month %}
+                  <div class="sitemap__month-block">
+                    <p class="sitemap__month">{{ month.name }}</p>
+                    <ul class="sitemap__list">
+                      {%- for p in month.items %}
+                        <li>
+                          <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+                        </li>
+                      {%- endfor %}
+                    </ul>
+                  </div>
                 {%- endfor %}
-              </ul>
+              </div>
             {%- endfor %}
-          {%- endfor %}
+          </div>
         </details>
       </section>
     </div>
