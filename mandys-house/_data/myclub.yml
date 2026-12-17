@@ -1,17 +1,18 @@
 # The My.Club pathway.
 #
 # A dedicated parallel pathway for the My.Club platform, which models can connect
-# to a Stripchat account. Ten guides in a single sequence; no stages, because the
+# to a Stripchat account. Fifteen guides in a single sequence; no stages, because the
 # order follows the setup and earning decisions a model makes.
 key: myclub
 name: My.Club
 kicker: Platform pathway
 hint: Add a subscription club beside your Stripchat work.
 blurb: >-
-  A ten-guide pathway for adding My.Club to your income while keeping control:
-  connect it to Stripchat, verify, import content, set prices, get paid, use the
-  Digital Twin, and keep the rules straight.
-note: Start with guide 1, then connect your account.
+  A fifteen-guide pathway for adding My.Club to your income while keeping control:
+  connect it to Stripchat, verify, import content, set prices, get paid and keep the
+  rules straight. Then run your first 30 days, keep members, test prices, take video
+  calls and compare both platforms.
+note: Start with guide 1, then connect your account. Guides 11 to 15 are the playbooks.
 image: model-sparkle
 image_alt: "Illustration: a model in a sparkling outfit, showing a styled look for a subscription club profile."
-updated: 2026-12-16
+updated: 2026-12-17

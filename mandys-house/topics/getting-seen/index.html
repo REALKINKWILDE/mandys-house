@@ -1,0 +1,355 @@
+---
+layout: default
+title: "Getting Seen on Stripchat: Start Here"
+description: "How viewers find your Stripchat room: discovery, tags, thumbnails, your profile, StripScore and outside traffic, with the guides and posts that explain them."
+permalink: /topics/getting-seen/
+guide_urls:
+  - /guides/starter/getting-discovered/
+  - /guides/starter/understanding-stripscore/
+  - /guides/starter/build-your-profile/
+  - /guides/intermediate/stream-production/
+  - /guides/intermediate/persona-brand-positioning/
+  - /guides/intermediate/content-social-funnel/
+series_urls:
+  - /news/seo-marketing-part-1-how-discovery-works-on-stripchat/
+  - /news/seo-marketing-part-2-choosing-keywords-viewers-actually-sear/
+  - /news/seo-marketing-part-3-writing-a-bio-that-ranks-and-converts/
+  - /news/seo-marketing-part-4-tags-topics-and-categories-done-right/
+  - /news/seo-marketing-part-5-building-a-link-in-bio-that-clicks/
+  - /news/seo-marketing-part-6-social-platform-playbooks/
+  - /news/seo-marketing-part-7-repurposing-one-shoot-into-ten-posts/
+  - /news/seo-marketing-part-8-content-calendars-that-don-t-burn-you-o/
+  - /news/seo-marketing-part-9-measuring-what-marketing-actually-works/
+  - /news/seo-marketing-part-10-collaborations-as-a-discovery-channel/
+  - /news/seo-marketing-part-11-avoiding-shadowban-and-spam-traps/
+  - /news/seo-marketing-part-12-the-90-day-seo-action-plan/
+journal_urls:
+  - /news/the-anatomy-of-a-high-click-profile-photo/
+  - /news/choosing-a-stage-name-that-s-searchable/
+  - /news/the-profile-refresh-checklist/
+  - /news/why-i-m-live-posts-underperform/
+  - /news/how-to-use-the-new-model-window-properly/
+  - /news/the-7-profile-fields-that-move-stripscore-most/
+  - /news/stripscore-vs-strippoints-vs-contests-what-s-the-difference/
+---
+{%- assign guide_count = 0 -%}
+{%- for u in page.guide_urls -%}
+  {%- assign g = site.guides | where: 'url', u | first -%}
+  {%- if g -%}
+    {%- assign guide_count = guide_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign journal_count = 0 -%}
+{%- for u in page.series_urls -%}
+  {%- assign p = site.posts | where: 'url', u | first -%}
+  {%- if p -%}
+    {%- assign journal_count = journal_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- for u in page.journal_urls -%}
+  {%- assign p = site.posts | where: 'url', u | first -%}
+  {%- if p -%}
+    {%- assign journal_count = journal_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign start_guide = site.guides | where: 'url', page.guide_urls[0] | first -%}
+
+<link rel="stylesheet" href="{{ '/assets/css/topics.css' | relative_url }}">
+<main id="main" class="page topic-hub">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/topics/' | relative_url }}">Topics</a></li>
+            <li aria-current="page">Getting seen</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Topic · Getting seen</p>
+        <h1 class="opener__title">Getting Seen on Stripchat: Start Here</h1>
+        <p class="opener__lede">
+          Getting seen is the work of being findable on Stripchat: appearing in the right tag and
+          Topic lists, having a thumbnail worth a click, and giving the people who find you a reason
+          to stay. This hub gathers the guides and journal articles on discovery, tags, your
+          profile, StripScore and the outside traffic that feeds a room.
+        </p>
+        <p class="opener__meta">
+          <span>{{ guide_count }} guides</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ journal_count }} journal articles</span>
+          <span aria-hidden="true">·</span>
+          <span>Tools and reference</span>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap page__body">
+    {%- if start_guide %}
+      <aside class="callout topic-start" aria-labelledby="seen-start-title">
+        <p class="pin" id="seen-start-title">Start here</p>
+        <strong>
+          <a href="{{ start_guide.url | relative_url }}">{{ start_guide.title }}</a>
+        </strong>
+        <p class="topic-start__why">
+          The strategy guide: the four steps from seen to remembered, how tags and Topics work, and
+          what to do at zero viewers.
+        </p>
+      </aside>
+    {%- endif %}
+
+    <p class="topic-intro">
+      Discovery on Stripchat happens in four steps: a viewer sees you, clicks you, stays a while and
+      remembers you. Each step has its own levers. The thumbnail and name decide the click; tags,
+      Topics and the profile fields decide whether you are findable; stream quality and a steady
+      schedule decide whether a viewer stays; and Favorites, the Feed and social posts bring people
+      back. The guides below cover those levers in the order they matter for a new room, and the
+      journal series at the bottom is the week-by-week version.
+    </p>
+
+    <section class="section" aria-labelledby="seen-guides-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">The guides</p>
+          <h2 class="chapter__title" id="seen-guides-title">Discovery, then what supports it</h2>
+          <p class="chapter__lede">
+            Six guides, in the order that builds on the last. Each one stands alone if you only need
+            the part you are missing.
+          </p>
+        </div>
+      </header>
+
+      <ol class="ix">
+        {%- for u in page.guide_urls -%}
+          {%- assign g = site.guides | where: 'url', u | first -%}
+          {%- if g %}
+            <li class="ix__row">
+              <a class="ix__link" href="{{ g.url | relative_url }}">
+                <span class="ix__num" aria-hidden="true">
+                  {{- forloop.index | prepend: '0' | slice: -2, 2 -}}
+                </span>
+                <span class="ix__body">
+                  <span class="ix__title">{{ g.title }}</span>
+                  <span class="ix__desc">{{ g.description }}</span>
+                  <span class="ix__meta">
+                    <span>{{ g.reading_time }} min read</span>
+                    {%- if g.subtitle %}
+                      <span aria-hidden="true">·</span>
+                      <span>{{ g.subtitle }}</span>
+                    {%- endif %}
+                  </span>
+                </span>
+                <span class="ix__go" aria-hidden="true">
+                  <svg class="icon" focusable="false">
+                    <use href="#i-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="seen-series-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">From the journal</p>
+          <h2 class="chapter__title" id="seen-series-title">The SEO &amp; Marketing series</h2>
+          <p class="chapter__lede">
+            Twelve short articles that walk through discovery, keywords, tags, social playbooks,
+            measurement and a 90-day plan, in order.
+          </p>
+        </div>
+      </header>
+
+      <ol class="related__list">
+        {%- for u in page.series_urls -%}
+          {%- assign p = site.posts | where: 'url', u | first -%}
+          {%- if p %}
+            <li>
+              <a href="{{ p.url | relative_url }}">
+                <span class="related__name">{{ p.title }}</span>
+                <time datetime="{{ p.date | date_to_xmlschema }}">
+                  {{- p.date | date: '%-d %b %Y' -}}
+                </time>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="seen-journal-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">More from the journal</p>
+          <h2 class="chapter__title" id="seen-journal-title">One idea at a time</h2>
+          <p class="chapter__lede">
+            Shorter pieces on the parts of discovery that come up most: the profile photo, the name,
+            the profile fields, the New Model window and what being live actually does. Browse the
+            full
+            <a href="{{ '/news/category/seo-and-marketing/' | relative_url }}"
+              >SEO &amp; Marketing archive</a
+            >.
+          </p>
+        </div>
+      </header>
+
+      <ol class="related__list">
+        {%- for u in page.journal_urls -%}
+          {%- assign p = site.posts | where: 'url', u | first -%}
+          {%- if p %}
+            <li>
+              <a href="{{ p.url | relative_url }}">
+                <span class="related__name">{{ p.title }}</span>
+                <time datetime="{{ p.date | date_to_xmlschema }}">
+                  {{- p.date | date: '%-d %b %Y' -}}
+                </time>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="seen-questions-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Short answers</p>
+          <h2 class="chapter__title" id="seen-questions-title">Questions this topic answers</h2>
+        </div>
+      </header>
+
+      <div class="topic-qa">
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">How do viewers find a Stripchat room?</h3>
+          <p class="topic-qa__a">
+            Discovery has four steps: a viewer sees you in a category, tag list, the New Models
+            category, Favorites or a social post; they click on your picture and name; they stay a
+            while; and they remember you. Stripchat says a higher StripScore can improve your
+            position in those lists.
+            <a href="{{ '/guides/starter/getting-discovered/' | relative_url }}"
+              >Get Seen on Stripchat</a
+            >
+            covers each step.
+          </p>
+        </div>
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">How many tags can you use on Stripchat?</h3>
+          <p class="topic-qa__a">
+            Up to seven custom tags per stream, each up to 25 characters, using letters, numbers and
+            spaces only. Pick the ones that describe the show you are actually doing: inaccurate
+            tags bring clicks that leave again. A well-described Topic and Tip Menu are also listed
+            StripScore factors.
+          </p>
+        </div>
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">Does taking a day off hurt your StripScore?</h3>
+          <p class="topic-qa__a">
+            No. Stripchat says days off carry no penalty. Its published description gives revenue
+            roughly 50 to 80% of StripScore, so a shorter stream that earns can beat a longer one
+            that does not. Silent hours do not help, and no outside score estimate is your real
+            score.
+            <a href="{{ '/guides/starter/understanding-stripscore/' | relative_url }}"
+              >How StripScore works</a
+            >
+            sets out the listed factors.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="seen-tools-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Tools and reference</p>
+          <h2 class="chapter__title" id="seen-tools-title">Look these up while you work</h2>
+        </div>
+      </header>
+
+      <ul class="resource-grid">
+        <li>
+          <a class="resource-card" href="{{ '/resources/glossary/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-book"></use>
+            </svg>
+            <h3>Glossary</h3>
+            <p>StripScore, tags, Topics and StripPoints defined in plain English.</p>
+            <span class="resource-card__go">
+              Open the glossary
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/resources/first-week/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-shield"></use>
+            </svg>
+            <h3>First-week checklist</h3>
+            <p>A printable list that starts with the profile, the Topic and the first stream.</p>
+            <span class="resource-card__go">
+              Open the checklist
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/guides/starter/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-spark"></use>
+            </svg>
+            <h3>Starter guides</h3>
+            <p>The 14 starter guides in reading order, from how the platform works to payout.</p>
+            <span class="resource-card__go">
+              Open the starter guides
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <nav class="topic-more" aria-label="Other topics">
+      <span class="topic-more__label">Other topics</span>
+      <ul class="topic-more__list">
+        <li><a href="{{ '/topics/pricing-money/' | relative_url }}">Pricing and money</a></li>
+        <li><a href="{{ '/topics/privacy-safety/' | relative_url }}">Privacy and safety</a></li>
+        <li><a href="{{ '/topics/first-30-days/' | relative_url }}">Your first 30 days</a></li>
+      </ul>
+    </nav>
+    <p class="topic-back">
+      <a href="{{ '/topics/' | relative_url }}">All four topics</a>
+    </p>
+  </div>
+
+  {%- capture topic_items -%}
+    {%- assign pos = 0 -%}
+    {%- for u in page.guide_urls -%}
+      {%- assign g = site.guides | where: 'url', u | first -%}
+      {%- if g -%}
+        {%- assign pos = pos | plus: 1 -%}
+        {%- if pos > 1 -%},{%- endif -%}
+        {"@type": "ListItem", "position": {{ pos }}, "name": {{ g.title | jsonify }}, "url": {{ g.url | absolute_url | jsonify }}}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": {{ page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "numberOfItems": {{ pos | jsonify }},
+      "itemListElement": [{{ topic_items }}]
+    }
+  </script>
+</main>

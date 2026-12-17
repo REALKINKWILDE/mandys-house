@@ -1,0 +1,333 @@
+---
+layout: default
+title: "Your First 30 Days on Stripchat: Start Here"
+description: "Your first 30 days on Stripchat, in order: sign-up and verification, profile, pricing, first broadcast, the New Model window and your first payout."
+permalink: /topics/first-30-days/
+guide_urls:
+  - /guides/starter/how-stripchat-works/
+  - /guides/starter/signup-verification-security/
+  - /guides/starter/build-your-profile/
+  - /guides/starter/tokens-pricing-tip-menu/
+  - /guides/starter/first-broadcast/
+  - /guides/starter/understanding-stripscore/
+  - /guides/starter/30-day-launch-plan/
+  - /guides/starter/money-payouts-burnout/
+journal_urls:
+  - /news/your-first-week-checklist-from-approval-to-first-stream/
+  - /news/how-to-use-the-new-model-window-properly/
+  - /news/why-your-first-stream-should-be-short-and-what-to-do-in-it/
+  - /news/setting-your-first-goal-and-a-realistic-amount/
+  - /news/how-to-pick-a-schedule-you-can-actually-keep/
+  - /news/the-7-profile-fields-that-move-stripscore-most/
+  - /news/the-one-sentence-bio-formula-that-clarifies-your-offer/
+  - /news/reading-your-earnings-page-for-the-first-time/
+  - /news/your-first-fan-club-tier-what-to-include/
+  - /news/the-honest-truth-about-month-one-income/
+  - /news/month-one-what-to-change-next/
+  - /news/a-30-minute-weekly-review-ritual/
+  - /roundups/foundations-and-quick-wins/
+---
+{%- assign guide_count = 0 -%}
+{%- for u in page.guide_urls -%}
+  {%- assign g = site.guides | where: 'url', u | first -%}
+  {%- if g -%}
+    {%- assign guide_count = guide_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign journal_count = 0 -%}
+{%- for u in page.journal_urls -%}
+  {%- assign p = site.posts | where: 'url', u | first -%}
+  {%- if p -%}
+    {%- assign journal_count = journal_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign start_guide = site.guides | where: 'url', page.guide_urls[0] | first -%}
+
+<link rel="stylesheet" href="{{ '/assets/css/topics.css' | relative_url }}">
+<main id="main" class="page topic-hub">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/topics/' | relative_url }}">Topics</a></li>
+            <li aria-current="page">Your first 30 days</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Topic · Your first 30 days</p>
+        <h1 class="opener__title">Your First 30 Days on Stripchat: Start Here</h1>
+        <p class="opener__lede">
+          Your first 30 days on Stripchat have a known shape: sign up and verify, complete the
+          profile, set your prices, go live, use the New Model window and collect a first payout.
+          This hub puts the guides for that route in order, with the journal articles that show each
+          step in practice.
+        </p>
+        <p class="opener__meta">
+          <span>{{ guide_count }} guides</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ journal_count }} journal articles</span>
+          <span aria-hidden="true">·</span>
+          <span>Checklists and tools</span>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap page__body">
+    {%- if start_guide %}
+      <aside class="callout topic-start" aria-labelledby="start-start-title">
+        <p class="pin" id="start-start-title">Start here</p>
+        <strong>
+          <a href="{{ start_guide.url | relative_url }}">{{ start_guide.title }}</a>
+        </strong>
+        <p class="topic-start__why">
+          Begin before you create an account: what Stripchat is, who can join, what a token is worth
+          and how a room flows.
+        </p>
+      </aside>
+    {%- endif %}
+
+    <p class="topic-intro">
+      The first month is not a test of how much you earn. It is the month you finish the setup,
+      learn what a quiet room feels like, and find a schedule you can keep. Stripchat's new-model
+      promotion runs for up to 30 days and 80 streaming hours, so the order you do things in
+      matters: an unfinished profile wastes the window. Follow the guides below from sign-up to
+      first payout, use the first-week checklist as you go, and read the journal posts when you want
+      the short version of a single step.
+    </p>
+
+    <section class="section" aria-labelledby="start-guides-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">The guides</p>
+          <h2 class="chapter__title" id="start-guides-title">Sign-up to first payout, in order</h2>
+          <p class="chapter__lede">
+            Eight guides that follow the first month: the platform, the account, the profile, the
+            prices, the first stream, the promotion, the plan and the payout.
+          </p>
+        </div>
+      </header>
+
+      <ol class="ix">
+        {%- for u in page.guide_urls -%}
+          {%- assign g = site.guides | where: 'url', u | first -%}
+          {%- if g %}
+            <li class="ix__row">
+              <a class="ix__link" href="{{ g.url | relative_url }}">
+                <span class="ix__num" aria-hidden="true">
+                  {{- forloop.index | prepend: '0' | slice: -2, 2 -}}
+                </span>
+                <span class="ix__body">
+                  <span class="ix__title">{{ g.title }}</span>
+                  <span class="ix__desc">{{ g.description }}</span>
+                  <span class="ix__meta">
+                    <span>{{ g.reading_time }} min read</span>
+                    {%- if g.subtitle %}
+                      <span aria-hidden="true">·</span>
+                      <span>{{ g.subtitle }}</span>
+                    {%- endif %}
+                  </span>
+                </span>
+                <span class="ix__go" aria-hidden="true">
+                  <svg class="icon" focusable="false">
+                    <use href="#i-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="start-journal-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">From the journal</p>
+          <h2 class="chapter__title" id="start-journal-title">
+            The first month, one step at a time
+          </h2>
+          <p class="chapter__lede">
+            Shorter pieces written through the first month of a Stripchat account: the first week,
+            the New Model window, a first Goal, a schedule, the first earnings page and the weekly
+            review. Browse the full
+            <a href="{{ '/news/category/tips-and-tricks/' | relative_url }}"
+              >Tips &amp; Tricks archive</a
+            >.
+          </p>
+        </div>
+      </header>
+
+      <ol class="related__list">
+        {%- for u in page.journal_urls -%}
+          {%- assign p = site.posts | where: 'url', u | first -%}
+          {%- if p %}
+            <li>
+              <a href="{{ p.url | relative_url }}">
+                <span class="related__name">{{ p.title }}</span>
+                <time datetime="{{ p.date | date_to_xmlschema }}">
+                  {{- p.date | date: '%-d %b %Y' -}}
+                </time>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="start-questions-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Short answers</p>
+          <h2 class="chapter__title" id="start-questions-title">Questions this topic answers</h2>
+        </div>
+      </header>
+
+      <div class="topic-qa">
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">How does the Stripchat new-model promotion work?</h3>
+          <p class="topic-qa__a">
+            It lasts up to 30 days and includes 80 streaming hours, whichever limit comes first. The
+            window starts after your first successful broadcast, which begins with 15 free minutes;
+            once you have streamed 15 minutes you receive an initial StripScore of 125 points.
+            <a href="{{ '/guides/starter/understanding-stripscore/' | relative_url }}"
+              >How StripScore works</a
+            >
+            has the details.
+          </p>
+        </div>
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">How much can a new model earn in month one?</h3>
+          <p class="topic-qa__a">
+            There is no single number. Stripchat says earnings depend on skill, effort and
+            consistency, and first streams are often quiet. Track revenue per hour rather than a
+            viewer count, and treat month one as the month you finish the setup.
+            <a href="{{ '/guides/starter/money-payouts-burnout/' | relative_url }}"
+              >Money, Payouts, Taxes &amp; Burnout</a
+            >
+            shows how the income arrives.
+          </p>
+        </div>
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">What should you do before your first stream?</h3>
+          <p class="topic-qa__a">
+            Finish verification and wait for approval, turn on two-factor authentication, complete
+            the profile with a described Tip Menu, then check the camera, microphone and connection.
+            The first stream is for learning, not earning, so keep it short and use the opening
+            script in
+            <a href="{{ '/guides/starter/first-broadcast/' | relative_url }}"
+              >the first-broadcast guide</a
+            >.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="start-tools-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Tools and reference</p>
+          <h2 class="chapter__title" id="start-tools-title">Keep these open in week one</h2>
+        </div>
+      </header>
+
+      <ul class="resource-grid">
+        <li>
+          <a class="resource-card" href="{{ '/resources/first-week/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-shield"></use>
+            </svg>
+            <h3>First-week checklist</h3>
+            <p>A printable day-by-day list for the week you get approved.</p>
+            <span class="resource-card__go">
+              Open the checklist
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/guides/starter/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-book"></use>
+            </svg>
+            <h3>Starter guides</h3>
+            <p>The full 14-guide starter sequence if you want every detail behind the plan.</p>
+            <span class="resource-card__go">
+              Open the starter guides
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/tools/token-calculator/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-spark"></use>
+            </svg>
+            <h3>Token calculator</h3>
+            <p>What your first token prices are worth in US dollars.</p>
+            <span class="resource-card__go">
+              Open the calculator
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/resources/glossary/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-search"></use>
+            </svg>
+            <h3>Glossary</h3>
+            <p>StripScore, StripPoints, tokens and the rest, defined in plain English.</p>
+            <span class="resource-card__go">
+              Open the glossary
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <nav class="topic-more" aria-label="Other topics">
+      <span class="topic-more__label">Other topics</span>
+      <ul class="topic-more__list">
+        <li><a href="{{ '/topics/getting-seen/' | relative_url }}">Getting seen</a></li>
+        <li><a href="{{ '/topics/pricing-money/' | relative_url }}">Pricing and money</a></li>
+        <li><a href="{{ '/topics/privacy-safety/' | relative_url }}">Privacy and safety</a></li>
+      </ul>
+    </nav>
+    <p class="topic-back">
+      <a href="{{ '/topics/' | relative_url }}">All four topics</a>
+    </p>
+  </div>
+
+  {%- capture topic_items -%}
+    {%- assign pos = 0 -%}
+    {%- for u in page.guide_urls -%}
+      {%- assign g = site.guides | where: 'url', u | first -%}
+      {%- if g -%}
+        {%- assign pos = pos | plus: 1 -%}
+        {%- if pos > 1 -%},{%- endif -%}
+        {"@type": "ListItem", "position": {{ pos }}, "name": {{ g.title | jsonify }}, "url": {{ g.url | absolute_url | jsonify }}}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": {{ page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "numberOfItems": {{ pos | jsonify }},
+      "itemListElement": [{{ topic_items }}]
+    }
+  </script>
+</main>

@@ -63,7 +63,7 @@
                 >
                   <span class="mega__feature-kicker">Platform pathway</span>
                   <strong>My.Club</strong>
-                  <span>Ten guides to connect, verify, earn and get paid.</span>
+                  <span>Fifteen guides to connect, verify, earn and get paid.</span>
                 </a>
                 <a
                   class="mega__feature mega__feature--alt"
@@ -211,6 +211,7 @@
                   <p class="mega__kicker">Find things</p>
                   <ul class="mega__list">
                     <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
+                    <li><a href="{{ '/topics/' | relative_url }}">Topics</a></li>
                     <li><a href="{{ '/news/archive/' | relative_url }}">Everything by date</a></li>
                     <li><a href="{{ '/roundups/' | relative_url }}">Monthly roundups</a></li>
                   </ul>
@@ -219,7 +220,10 @@
                   <p class="mega__kicker">About</p>
                   <ul class="mega__list">
                     <li><a href="{{ '/about/' | relative_url }}">Who writes this</a></li>
-                    <li><a href="{{ '/about/#editorial' | relative_url }}">Editorial policy</a></li>
+                    <li>
+                      <a href="{{ '/editorial/' | relative_url }}">Editorial standards</a>
+                    </li>
+                    <li><a href="{{ '/corrections/' | relative_url }}">Corrections</a></li>
                     <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
                   </ul>
                 </div>
@@ -239,15 +243,60 @@
           >
         </li>
 
-        <li class="nav__item">
+        {%- comment -%} ── About mega ────────────────────────────────── {%- endcomment -%}
+        <li class="nav__item nav__item--mega">
           <a
             class="nav__link"
             href="{{ '/about/' | relative_url }}"
-            {% if page.url == '/about/' %}
+            {% if page.url contains '/about'
+              or page.url contains '/editorial'
+              or page.url contains '/corrections'
+              or page.url contains '/updates'
+              or page.url contains '/community'
+            %}
               aria-current="page"
             {% endif %}
-            >About</a
           >
+            About
+            <svg class="icon icon--xs nav__caret" aria-hidden="true">
+              <use href="#i-chevron"></use>
+            </svg>
+          </a>
+          <div class="mega">
+            <div class="wrap mega__inner">
+              <div class="mega__grid mega__grid--three">
+                <div class="mega__col">
+                  <p class="mega__kicker">The house</p>
+                  <ul class="mega__list">
+                    <li><a href="{{ '/about/' | relative_url }}">Who writes this</a></li>
+                    <li>
+                      <a href="{{ '/about/stephen/' | relative_url }}">Stephen’s profile</a>
+                    </li>
+                    <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+                    <li><a href="{{ '/support/' | relative_url }}">Ways to help</a></li>
+                  </ul>
+                </div>
+                <div class="mega__col">
+                  <p class="mega__kicker">Standards</p>
+                  <ul class="mega__list">
+                    <li>
+                      <a href="{{ '/editorial/' | relative_url }}">Editorial standards</a>
+                    </li>
+                    <li><a href="{{ '/corrections/' | relative_url }}">Corrections</a></li>
+                    <li><a href="{{ '/updates/' | relative_url }}">Updates</a></li>
+                  </ul>
+                </div>
+                <div class="mega__col">
+                  <p class="mega__kicker">Take part</p>
+                  <ul class="mega__list">
+                    <li><a href="{{ '/community/' | relative_url }}">Community</a></li>
+                    <li><a href="{{ '/topics/' | relative_url }}">Topics</a></li>
+                    <li><a href="{{ '/search/' | relative_url }}">Search the site</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
         </li>
       </ul>
     </nav>
@@ -441,6 +490,13 @@
               <ul class="mn-list" id="mn-elsewhere" data-mn-panel>
                 <li><a href="{{ '/guidebook/' | relative_url }}">The guidebook</a></li>
                 <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+                <li>
+                  <a href="{{ '/editorial/' | relative_url }}">Editorial standards</a>
+                </li>
+                <li><a href="{{ '/corrections/' | relative_url }}">Corrections</a></li>
+                <li><a href="{{ '/updates/' | relative_url }}">Updates</a></li>
+                <li><a href="{{ '/community/' | relative_url }}">Community</a></li>
+                <li><a href="{{ '/topics/' | relative_url }}">Topics</a></li>
                 <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
               </ul>
             </div>

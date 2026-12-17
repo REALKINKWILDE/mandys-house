@@ -4,7 +4,7 @@ level: starter
 order: 1
 subtitle: "Understand the platform before you create an account."
 description: "What Stripchat is, who can join, what a token is worth and how a room flows. Read this before you create a model account."
-reading_time: 8
+reading_time: 9
 related:
   - signup-verification-security
   - equipment-tech-setup
@@ -74,6 +74,16 @@ You do not need every route on day one: start with tips, a described Tip Menu, o
 
 My.Club is a separate platform with its own account, rules and payouts. [What My.Club is and how it sits beside Stripchat]({{ '/guides/myclub/what-is-myclub-for-stripchat-models/' | relative_url }}) explains how the two fit together.
 
+## Interactive toys, extensions and Flirting Mode
+
+Stripchat lists interactive toys as an earning route, and the platform also supplies an extension library and a non-nude public mode.
+
+- **Interactive toys** connect in My Show Controls, in the Interactive Toys panel. Stripchat supports Lovense and Kiiroo toys, and the toy reacts to tips at the vibration level and reaction time you set. Stripchat prohibits fake toys and advertising a toy that is disconnected or not working, and a breach can bring a temporary suspension.
+- **Extensions** sit in the Extensions tab of the broadcasting page, in the Extensions Library. You install one, then enable its switch for your room. The library includes the Welcome Bot, Tip Reaction Bot, Announcement Bot, Wheel of Fortune, Polls, Reactions and the Battleship game. Stripchat describes these as tools to engage viewers, not as a guarantee of higher earnings.
+- **Flirting Mode** is a non-nude public mode, switched on at My Profile > Flirting Mode. Nudity and sexual activity are then allowed only in Private, Group, Ticket and Spying shows, private messages, and profile, Feed and custom-panel photos and videos. Stripchat says the stream quality should be at least 720p, and interactive toys are allowed only off camera and with no sexual action. Stripchat disables the mode if you break its rules.
+
+The [upsell ladder]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows how to price a toy control or a game on the Tip Menu. [Chat moderation]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) covers a room that gets busy.
+
 ## How a room flows
 
 A broadcast starts in a public room, where anyone can enter, read the chat and watch.
@@ -138,4 +148,7 @@ Your first step is to [create your account and pass age verification]({{ '/guide
 - Stripchat Help Centre — [What is Stripchat and is it free to use](https://support.stripchat.com/hc/en-us/articles/4410728046481-What-is-Stripchat-and-is-it-free-to-use) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Account Holder](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) and [How to add a second Model to the account](https://support.stripchat.com/hc/en-us/articles/4410740218257-How-to-add-a-second-Model-to-the-account) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Stripchat Private show](https://support.stripchat.com/hc/en-us/articles/4410740312721-What-is-Stripchat-Private-show) (checked 17 December 2026).
+- Stripchat Help Centre — [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) and [Use of interactive toys](https://support.stripchat.com/hc/en-us/articles/4410734295825-Use-of-interactive-toys) (checked 17 December 2026).
+- Stripchat Help Centre — [Flirting Mode Rules](https://support.stripchat.com/hc/en-us/articles/8290754598673-Flirting-Mode-Rules) (checked 17 December 2026).
+- Stripchat Help Centre — [Wheel of Fortune for models](https://support.stripchat.com/hc/en-us/articles/4410727882897-Wheel-of-Fortune-for-models), [What are polls?](https://support.stripchat.com/hc/en-us/articles/4410727836945-What-are-polls) and [Reactions extension for models](https://support.stripchat.com/hc/en-us/articles/4410734137873-Reactions-extension-for-models) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

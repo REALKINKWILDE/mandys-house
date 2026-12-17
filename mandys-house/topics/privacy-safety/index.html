@@ -1,0 +1,324 @@
+---
+layout: default
+title: "Stripchat Privacy and Safety: Start Here"
+description: "Privacy and safety for Stripchat models: legal basics, doxxing and leaks, accounts and devices, opsec, and meeting people in person safely."
+permalink: /topics/privacy-safety/
+guide_urls:
+  - /guides/starter/legal-privacy-safety/
+  - /guides/staying-safe/online/accounts-devices-trail/
+  - /guides/staying-safe/online/doxxing-harassment-and-leaks/
+  - /guides/staying-safe/online/opsec-as-a-system/
+  - /guides/staying-safe/in-person/meeting-someone-for-the-first-time/
+  - /guides/staying-safe/in-person/collaborating-in-person/
+  - /guides/staying-safe/in-person/touring-events-and-scale/
+  - /guides/intermediate/collaborations-cross-promo/
+  - /guides/intermediate/chat-moderation/
+journal_urls:
+  - /news/privacy-settings-to-lock-before-day-one/
+  - /news/when-to-say-no-scripts-for-awkward-requests/
+  - /news/handling-leaks-of-your-teasers/
+  - /news/collaborating-on-content-safely/
+  - /news/your-first-collaboration-how-to-prepare/
+---
+{%- assign guide_count = 0 -%}
+{%- for u in page.guide_urls -%}
+  {%- assign g = site.guides | where: 'url', u | first -%}
+  {%- if g -%}
+    {%- assign guide_count = guide_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign journal_count = 0 -%}
+{%- for u in page.journal_urls -%}
+  {%- assign p = site.posts | where: 'url', u | first -%}
+  {%- if p -%}
+    {%- assign journal_count = journal_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign start_guide = site.guides | where: 'url', page.guide_urls[0] | first -%}
+
+<link rel="stylesheet" href="{{ '/assets/css/topics.css' | relative_url }}">
+<main id="main" class="page topic-hub">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/topics/' | relative_url }}">Topics</a></li>
+            <li aria-current="page">Privacy and safety</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Topic · Privacy and safety</p>
+        <h1 class="opener__title">Stripchat Privacy and Safety: Start Here</h1>
+        <p class="opener__lede">
+          Privacy and safety is keeping your legal identity, your accounts and the rest of your life
+          separate from your stage name, and knowing what to do when something goes wrong. This hub
+          gathers the guides and journal posts on legal basics, doxxing and leaks, account security,
+          opsec and meeting people in person.
+        </p>
+        <p class="opener__meta">
+          <span>{{ guide_count }} guides</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ journal_count }} journal articles</span>
+          <span aria-hidden="true">·</span>
+          <span>Reference and checklists</span>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap page__body">
+    {%- if start_guide %}
+      <aside class="callout topic-start" aria-labelledby="safety-start-title">
+        <p class="pin" id="safety-start-title">Start here</p>
+        <strong>
+          <a href="{{ start_guide.url | relative_url }}">{{ start_guide.title }}</a>
+        </strong>
+        <p class="topic-start__why">
+          The legal and privacy foundations: age and consent rules, separating your identities,
+          leaks, tax records and boundaries in the room.
+        </p>
+      </aside>
+    {%- endif %}
+
+    <p class="topic-intro">
+      Nothing here promises complete anonymity. A viewer can screenshot anything you show, a VPN can
+      bypass a country block, and a leak can happen in week one. What you can control is how hard
+      the link to your real name is to find, how quickly an account is secured, and what you do in
+      the first 48 hours after a leak. The guides run from the legal and privacy foundations to
+      accounts, devices and opsec, then to meeting someone in person. Read the foundations first;
+      the rest is reference you can come back to when you need it.
+    </p>
+
+    <section class="section" aria-labelledby="safety-guides-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">The guides</p>
+          <h2 class="chapter__title" id="safety-guides-title">Online first, then in person</h2>
+          <p class="chapter__lede">
+            Nine guides: the foundations, the online pathway, the in-person pathway, then the
+            collaboration and moderation guides that keep other people safe too.
+          </p>
+        </div>
+      </header>
+
+      <ol class="ix">
+        {%- for u in page.guide_urls -%}
+          {%- assign g = site.guides | where: 'url', u | first -%}
+          {%- if g %}
+            <li class="ix__row">
+              <a class="ix__link" href="{{ g.url | relative_url }}">
+                <span class="ix__num" aria-hidden="true">
+                  {{- forloop.index | prepend: '0' | slice: -2, 2 -}}
+                </span>
+                <span class="ix__body">
+                  <span class="ix__title">{{ g.title }}</span>
+                  <span class="ix__desc">{{ g.description }}</span>
+                  <span class="ix__meta">
+                    <span>{{ g.reading_time }} min read</span>
+                    {%- if g.subtitle %}
+                      <span aria-hidden="true">·</span>
+                      <span>{{ g.subtitle }}</span>
+                    {%- endif %}
+                  </span>
+                </span>
+                <span class="ix__go" aria-hidden="true">
+                  <svg class="icon" focusable="false">
+                    <use href="#i-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="safety-journal-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">From the journal</p>
+          <h2 class="chapter__title" id="safety-journal-title">Settings, boundaries and leaks</h2>
+          <p class="chapter__lede">
+            Short pieces on the privacy settings to lock before day one, boundary scripts, what to
+            do when teasers leak, and collaborating without giving away more than you meant to.
+          </p>
+        </div>
+      </header>
+
+      <ol class="related__list">
+        {%- for u in page.journal_urls -%}
+          {%- assign p = site.posts | where: 'url', u | first -%}
+          {%- if p %}
+            <li>
+              <a href="{{ p.url | relative_url }}">
+                <span class="related__name">{{ p.title }}</span>
+                <time datetime="{{ p.date | date_to_xmlschema }}">
+                  {{- p.date | date: '%-d %b %Y' -}}
+                </time>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="safety-questions-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Short answers</p>
+          <h2 class="chapter__title" id="safety-questions-title">Questions this topic answers</h2>
+        </div>
+      </header>
+
+      <div class="topic-qa">
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">Can you geo-block a country on Stripchat?</h3>
+          <p class="topic-qa__a">
+            Yes. Settings and Privacy lets you hide your profile from countries and regions, and it
+            costs traffic: Stripchat warns a block may reduce the traffic in your room. A block is a
+            visibility control, not anonymity, because Stripchat says a VPN can bypass it.
+            <a href="{{ '/guides/starter/legal-privacy-safety/' | relative_url }}"
+              >Cam safety, privacy and legal basics</a
+            >
+            covers the limits.
+          </p>
+        </div>
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">What do I do if someone records my stream?</h3>
+          <p class="topic-qa__a">
+            Do not pay anyone who threatens to share it: payment invites a second demand and does
+            not buy deletion. If you know where the content is, use the DMCA Protection field in
+            Settings and Privacy and write down the link and date.
+            <a
+              href="{{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}"
+              >Doxxing, harassment and leaks</a
+            >
+            sets out the first 48 hours.
+          </p>
+        </div>
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">Can you accept payment outside Stripchat?</h3>
+          <p class="topic-qa__a">
+            No. Stripchat does not allow payments other than tokens for platform activity, and shows
+            outside the platform, including other streaming and subscription sites, are not allowed.
+            The violation is complete once someone shares or accepts the details, so keep offers and
+            tips on the platform.
+            <a href="{{ '/guides/starter/legal-privacy-safety/' | relative_url }}"
+              >The rules that end accounts</a
+            >
+            are listed in the foundations guide.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="safety-tools-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Tools and reference</p>
+          <h2 class="chapter__title" id="safety-tools-title">Check these before you go live</h2>
+        </div>
+      </header>
+
+      <ul class="resource-grid">
+        <li>
+          <a class="resource-card" href="{{ '/resources/first-week/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-shield"></use>
+            </svg>
+            <h3>First-week checklist</h3>
+            <p>
+              Work email, 2FA, geoblocking, the room check and the rules reading, before day one.
+            </p>
+            <span class="resource-card__go">
+              Open the checklist
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/resources/glossary/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-book"></use>
+            </svg>
+            <h3>Glossary</h3>
+            <p>Geoblock, doxxing, chargeback and the other terms these guides use.</p>
+            <span class="resource-card__go">
+              Open the glossary
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/guides/staying-safe/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-spark"></use>
+            </svg>
+            <h3>Staying safe track</h3>
+            <p>Both safety pathways, online and in person, with their three stages each.</p>
+            <span class="resource-card__go">
+              Open the safety track
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/resources/faq/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-search"></use>
+            </svg>
+            <h3>FAQ</h3>
+            <p>Short answers on money, safety, equipment and getting seen.</p>
+            <span class="resource-card__go">
+              Open the FAQ
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <nav class="topic-more" aria-label="Other topics">
+      <span class="topic-more__label">Other topics</span>
+      <ul class="topic-more__list">
+        <li><a href="{{ '/topics/getting-seen/' | relative_url }}">Getting seen</a></li>
+        <li><a href="{{ '/topics/pricing-money/' | relative_url }}">Pricing and money</a></li>
+        <li><a href="{{ '/topics/first-30-days/' | relative_url }}">Your first 30 days</a></li>
+      </ul>
+    </nav>
+    <p class="topic-back">
+      <a href="{{ '/topics/' | relative_url }}">All four topics</a>
+    </p>
+  </div>
+
+  {%- capture topic_items -%}
+    {%- assign pos = 0 -%}
+    {%- for u in page.guide_urls -%}
+      {%- assign g = site.guides | where: 'url', u | first -%}
+      {%- if g -%}
+        {%- assign pos = pos | plus: 1 -%}
+        {%- if pos > 1 -%},{%- endif -%}
+        {"@type": "ListItem", "position": {{ pos }}, "name": {{ g.title | jsonify }}, "url": {{ g.url | absolute_url | jsonify }}}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": {{ page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "numberOfItems": {{ pos | jsonify }},
+      "itemListElement": [{{ topic_items }}]
+    }
+  </script>
+</main>

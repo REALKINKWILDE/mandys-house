@@ -60,6 +60,8 @@ help below matter more.</p>
 This is not a charity and not a full-time income. Any support covers costs first, then buys
 research time for harder guides.
 
+{% include testimonial.html %}
+
 ## A note on what I will not take
 
 No payment for coverage, placement, reviews or links. No affiliate deals. No sponsored

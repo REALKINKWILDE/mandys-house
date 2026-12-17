@@ -18,6 +18,17 @@ module MandysHouse
     # Never cache the worker itself, or the manifest describing what to cache.
     SKIP_FILES = ["sw.js", "precache.json"].freeze
 
+    # Pages a reader never needs offline, so warming them is pure bandwidth:
+    #   * paginated archives (`/news/page/2/`, `/news/category/*/page/2/`) —
+    #     the same posts are already in the cache under their own URLs;
+    #   * the search page (140 KB of HTML, useless without JS and its index);
+    #   * the 404, thank-you and offline shells. `/offline/` is the fallback
+    #     the worker itself serves, and `sw.js` has it in its core list.
+    SKIP_PAGE_FILES = ["404.html", "search/index.html", "thanks/index.html",
+                       "offline/index.html"].freeze
+    SKIP_PAGE_PREFIXES = ["search/", "thanks/", "offline/"].freeze
+    PAGINATION = %r{(?:\A|/)page/\d+/\z}.freeze
+
     ASSET_EXTENSIONS = %w[.css .js .webmanifest .svg .png .ico .woff2].freeze
     ASSET_PREFIXES = ["assets/images/", "assets/icons/", "assets/img/"].freeze
 
@@ -33,6 +44,13 @@ module MandysHouse
         ASSET_PREFIXES.any? { |prefix| relative.start_with?(prefix) }
     end
 
+    def self.skip_page?(relative)
+      return true if SKIP_PAGE_FILES.include?(relative)
+      return true if SKIP_PAGE_PREFIXES.any? { |prefix| relative.start_with?(prefix) }
+
+      PAGINATION.match?(url_for(relative))
+    end
+
     def self.collect(destination)
       pages = []
       assets = []
@@ -45,6 +63,8 @@ module MandysHouse
         next if SKIP_PREFIXES.any? { |prefix| relative.start_with?(prefix) }
 
         if relative.end_with?(".html")
+          next if skip_page?(relative)
+
           pages << url_for(relative)
         elsif asset?(relative)
           assets << relative

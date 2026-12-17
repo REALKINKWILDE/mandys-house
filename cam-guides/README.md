@@ -70,9 +70,9 @@ operations, legal/tax for scale, and long-term sustainability.
 
 ### My.Club — [myclub](myclub/)
 A parallel pathway for the My.Club platform, which connects to a Stripchat account.
-Ten guides cover connecting accounts, verification, importing content, earning features,
+Fifteen guides cover connecting accounts, verification, importing content, earning features,
 payouts, the Digital Twin, promotion, rules and studio accounts.
-→ [Index](myclub/README.md) · 10 guides
+→ [Index](myclub/README.md) · 15 guides
 
 ## Roadmap
 

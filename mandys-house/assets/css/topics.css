@@ -1,0 +1,105 @@
+/* Topic hubs (/topics/) and the "Read the guide behind this" block on journal posts. */
+
+.topic-intro {
+  max-width: 68ch;
+  margin-block-end: var(--space-xl);
+  font-size: var(--step-0);
+  line-height: 1.65;
+}
+
+.topic-start {
+  margin-block-end: var(--space-xl);
+}
+
+.topic-start__why {
+  margin-block-start: var(--space-2xs);
+  font-size: var(--step--1);
+  line-height: 1.55;
+}
+
+.topic-hub .ix {
+  margin-block-end: var(--space-l);
+}
+
+.topic-qa {
+  display: grid;
+  gap: var(--space-m);
+  max-width: 68ch;
+}
+
+.topic-qa__item {
+  padding-block-start: var(--space-m);
+  border-block-start: 1px solid var(--line);
+}
+
+.topic-qa__item:first-child {
+  padding-block-start: 0;
+  border-block-start: 0;
+}
+
+.topic-qa__q {
+  font-size: var(--step-1);
+  line-height: 1.25;
+}
+
+.topic-qa__a {
+  margin-block-start: 0.4rem;
+  font-size: var(--step-0);
+  line-height: 1.6;
+}
+
+.topic-more {
+  display: grid;
+  gap: var(--space-2xs);
+  margin-block-start: var(--space-xl);
+  padding-block-start: var(--space-m);
+  border-block-start: 1px solid var(--line);
+}
+
+.topic-more__label {
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.topic-more__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem var(--space-m);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.topic-back {
+  margin-block-start: var(--space-s);
+  font-size: var(--step--1);
+}
+
+/* Tool and reference cards on the hubs sit below a section heading. */
+.resource-card h3 {
+  margin: 0;
+  font-size: var(--step-1);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.12em;
+}
+
+/* Four topic cards read better as two rows than three plus one. */
+@media (min-width: 62.01rem) {
+  .topic-index .resource-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* The in-body guide block on journal posts. */
+.post-guide {
+  margin-block-start: var(--space-xl);
+}
+
+.post-guide__note {
+  margin-block-start: var(--space-2xs);
+  font-size: var(--step--1);
+}

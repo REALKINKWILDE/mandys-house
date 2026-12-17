@@ -11,7 +11,7 @@ related:
   - myclub-earning-features
   - myclub-rules-privacy
   - what-is-myclub-for-stripchat-models
-  - myclub-import-content
+  - myclub-video-calls
 date: 2026-12-17
 ---
 My.Club builds an AI copy of your profile called the Digital Twin. The Twin answers fan messages and offers your media for sale. Your notes, your voice recording and your photos supply everything the Twin knows.

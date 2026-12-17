@@ -10,7 +10,7 @@ layout: guide-myclub
 related:
   - myclub-verification-setup
   - signup-verification-security
-  - money-payouts-burnout
+  - your-first-30-days-on-myclub
   - myclub-promotion-referrals
 date: 2026-12-17
 ---
@@ -111,7 +111,7 @@ My.Club's blog, "Making your first posts on My.Club", gives this advice (checked
 
 The blog was published in July 2023. The Help Centre sets no minimum, so the blog numbers are advice, not a rule. Start with the lower pace, then raise it when your week allows.
 
-A teaser post brings a visitor to the club page, and the page offers a membership. A member then sees a secret post, a message, the Request Menu or a tip. Our guide to [the content and social funnel]({{ '/guides/intermediate/content-social-funnel/' | relative_url }}) explains the order.
+A teaser post brings a visitor to the club page, and the page offers a membership. A member then sees a secret post, a message, the Request Menu or a tip. Our guide to [the content and social funnel]({{ '/guides/intermediate/content-social-funnel/' | relative_url }}) explains the order. For a day-by-day version of the first month, use [Your First 30 Days on My.Club]({{ '/guides/myclub/your-first-30-days-on-myclub/' | relative_url }}).
 
 ## Common myths
 

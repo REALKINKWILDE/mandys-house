@@ -4,11 +4,15 @@
 
 const { spawn } = require("child_process");
 const fs = require("fs");
+const http = require("http");
+const https = require("https");
 const os = require("os");
 const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..");
-const SITE = path.join(ROOT, "_site");
+const SITE = process.env.MH_SITE
+  ? path.resolve(process.env.MH_SITE)
+  : path.join(ROOT, "_site");
 const PORT = 8144;
 const DEBUG = 9334;
 const ORIGIN = `http://localhost:${PORT}`;
@@ -31,21 +35,81 @@ let cleanup = () => {};
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+/* A single HTTP request on its own socket (no keep-alive pool), always reading
+   the body to completion. The global fetch() in Node runs on undici, whose
+   connection pool intermittently throws ERR_ASSERTION when the short-lived
+   `http.server` process it is talking to is killed or restarted mid-run — a
+   known flake in CI. node:http with `agent: false` has neither a pool to
+   assert about nor an unconsumed body to collect, so the retry loop below is
+   only for a server that is not listening yet. */
+function request(url, options = {}, timeoutMs = 5000) {
+  return new Promise((resolve, reject) => {
+    const target = new URL(url);
+    const lib = target.protocol === "https:" ? https : http;
+    const req = lib.request(
+      target,
+      {
+        method: options.method || "GET",
+        agent: false,
+        headers: { Connection: "close", Accept: "*/*" },
+      },
+      (res) => {
+        const chunks = [];
+        res.on("data", (chunk) => chunks.push(chunk));
+        res.on("error", reject);
+        res.on("end", () => {
+          const status = res.statusCode || 0;
+          resolve({
+            ok: status >= 200 && status < 300,
+            status,
+            body: Buffer.concat(chunks).toString("utf8"),
+          });
+        });
+      }
+    );
+    req.setTimeout(timeoutMs, () =>
+      req.destroy(new Error(`request timed out after ${timeoutMs}ms`))
+    );
+    req.on("error", reject);
+    req.end();
+  });
+}
+
 async function waitFor(url, options = {}, timeoutMs = 20000) {
   const deadline = Date.now() + timeoutMs;
   let lastError;
+  let attempt = 0;
   while (Date.now() < deadline) {
+    attempt += 1;
     try {
-      const response = await fetch(url, options);
+      const response = await request(url, options);
       if (response.ok) return response;
       lastError = new Error(`HTTP ${response.status}`);
     } catch (err) {
       lastError = err;
     }
-    await sleep(250);
+    await sleep(Math.min(1000, 150 * attempt) + Math.floor(Math.random() * 100));
   }
   throw new Error(
     `Timed out waiting for ${url}: ${lastError && lastError.message}`
+  );
+}
+
+async function waitForJson(url, options = {}, timeoutMs = 20000) {
+  const deadline = Date.now() + timeoutMs;
+  let lastError;
+  while (Date.now() < deadline) {
+    try {
+      const response = await request(url, options);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return JSON.parse(response.body);
+    } catch (err) {
+      lastError = err;
+    }
+    await sleep(300);
+  }
+  throw new Error(
+    `Timed out waiting for JSON at ${url}: ${lastError && lastError.message}`
   );
 }
 
@@ -114,12 +178,10 @@ const evaluate = async (send, expression) => {
   await waitFor(`${ORIGIN}/`);
   await waitFor(`http://127.0.0.1:${DEBUG}/json/version`);
 
-  const target = await (
-    await waitFor(
-      `http://127.0.0.1:${DEBUG}/json/new?${encodeURIComponent(ORIGIN + "/")}`,
-      { method: "PUT" }
-    )
-  ).json();
+  const target = await waitForJson(
+    `http://127.0.0.1:${DEBUG}/json/new?${encodeURIComponent(ORIGIN + "/")}`,
+    { method: "PUT" }
+  );
   const { send, ws } = await connect(target.webSocketDebuggerUrl);
   await send("Page.enable");
   await send("Runtime.enable");
@@ -164,6 +226,32 @@ const evaluate = async (send, expression) => {
   }
   if (!warmed) {
     throw new Error("Service worker did not finish pre-caching the site");
+  }
+
+  // The warm-up must not spend bandwidth on paginated archives, the search
+  // page, the 404/thanks shells or anything outside the site's reading pages.
+  // (/offline/ is in the worker's core list on purpose, as the fallback.)
+  const cachedPaths = JSON.parse(
+    await evaluate(
+      send,
+      `(async()=>{const ks=await caches.keys();const c=await caches.open(ks[0]);return JSON.stringify((await c.keys()).map(k=>new URL(k.url).pathname))})()`
+    )
+  );
+  const unwanted = cachedPaths.filter(
+    (p) =>
+      /(^|\/)page\/\d+\/?$/.test(p) ||
+      /^\/(search|thanks)(\/|$)/.test(p) ||
+      /(^|\/)404\.html$/.test(p)
+  );
+  console.log(
+    "PRECACHE  :",
+    cachedPaths.length + " entries",
+    unwanted.length ? "UNEXPECTED " + JSON.stringify(unwanted) : "(none excluded pages cached)"
+  );
+  if (unwanted.length) {
+    throw new Error(
+      "Precache warm-up cached pages that should be skipped: " + unwanted.join(", ")
+    );
   }
 
   // Hard offline: the origin is gone, not merely throttled.

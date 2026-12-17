@@ -1,0 +1,380 @@
+---
+layout: default
+title: "Stripchat Pricing and Money: Start Here"
+description: "Stripchat pricing and money for models: what tokens are worth, tip menu pricing, private shows, Fan Club tiers, payouts, records and tax reserves."
+permalink: /topics/pricing-money/
+guide_urls:
+  - /guides/starter/tokens-pricing-tip-menu/
+  - /guides/intermediate/advanced-pricing/
+  - /guides/intermediate/offer-architecture/
+  - /guides/intermediate/fanclub-recurring-revenue/
+  - /guides/starter/money-payouts-burnout/
+  - /guides/intermediate/financial-management/
+  - /guides/advanced/legal-tax-compliance/
+  - /guides/advanced/business-model-strategy/
+series_urls:
+  - /news/pricing-psychology-part-1-anchoring-your-menu/
+  - /news/pricing-psychology-part-2-bundles-and-decoys/
+  - /news/pricing-psychology-part-3-goal-design-and-reward-framing/
+  - /news/pricing-psychology-part-4-private-show-pricing-per-minute/
+  - /news/pricing-psychology-part-5-fan-club-tier-economics/
+journal_urls:
+  - /news/the-economics-of-a-1-000-token-goal/
+  - /news/token-to-cash-pricing-with-real-money/
+  - /news/the-honest-truth-about-month-one-income/
+  - /news/reading-your-earnings-page-for-the-first-time/
+  - /news/your-first-fan-club-tier-what-to-include/
+  - /news/raising-prices-without-losing-regulars/
+  - /news/your-revenue-mix-target-for-month-three/
+  - /news/the-menu-audit-cutting-dead-items/
+  - /news/what-revenue-per-hour-really-means-for-your-rank/
+  - /news/your-first-chargeback-scare-what-to-know/
+  - /roundups/monetisation-and-pricing/
+---
+{%- assign guide_count = 0 -%}
+{%- for u in page.guide_urls -%}
+  {%- assign g = site.guides | where: 'url', u | first -%}
+  {%- if g -%}
+    {%- assign guide_count = guide_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign journal_count = 0 -%}
+{%- for u in page.series_urls -%}
+  {%- assign p = site.posts | where: 'url', u | first -%}
+  {%- if p -%}
+    {%- assign journal_count = journal_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- for u in page.journal_urls -%}
+  {%- assign p = site.posts | where: 'url', u | first -%}
+  {%- if p -%}
+    {%- assign journal_count = journal_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign start_guide = site.guides | where: 'url', page.guide_urls[0] | first -%}
+
+<link rel="stylesheet" href="{{ '/assets/css/topics.css' | relative_url }}">
+<main id="main" class="page topic-hub">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/topics/' | relative_url }}">Topics</a></li>
+            <li aria-current="page">Pricing and money</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Topic · Pricing and money</p>
+        <h1 class="opener__title">Stripchat Pricing and Money: Start Here</h1>
+        <p class="opener__lede">
+          Pricing and money is how tokens become income: what a token is worth, what you put on your
+          Tip Menu, how private shows and Fan Club tiers are priced, and how earnings reach your
+          bank account. This hub gathers the guides, journal posts and calculators for pricing a
+          Stripchat room and keeping the money straight.
+        </p>
+        <p class="opener__meta">
+          <span>{{ guide_count }} guides</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ journal_count }} journal articles</span>
+          <span aria-hidden="true">·</span>
+          <span>Calculators and reference</span>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap page__body">
+    {%- if start_guide %}
+      <aside class="callout topic-start" aria-labelledby="money-start-title">
+        <p class="pin" id="money-start-title">Start here</p>
+        <strong>
+          <a href="{{ start_guide.url | relative_url }}">{{ start_guide.title }}</a>
+        </strong>
+        <p class="topic-start__why">
+          The money basics: what a token is worth, how to build and price a Tip Menu, and how
+          private shows and the Fan Club fit beside it.
+        </p>
+      </aside>
+    {%- endif %}
+
+    <p class="topic-intro">
+      Every price on Stripchat starts from one fixed figure: a token is worth USD 0.05 to the model.
+      From there the decisions are yours. What to list on the Tip Menu, how to price a private show
+      per minute, whether a Fan Club tier fits your month, which payout method to use and how much
+      of your income to set aside for tax. The guides below take those decisions in order, from the
+      first menu to a tax reserve. The calculators do the arithmetic on your own numbers, and the
+      journal posts are the worked examples.
+    </p>
+
+    <section class="section" aria-labelledby="money-guides-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">The guides</p>
+          <h2 class="chapter__title" id="money-guides-title">From a token's value to a reserve</h2>
+          <p class="chapter__lede">
+            Eight guides: the money basics first, then pricing tests and offers, then payout,
+            records and the business side.
+          </p>
+        </div>
+      </header>
+
+      <ol class="ix">
+        {%- for u in page.guide_urls -%}
+          {%- assign g = site.guides | where: 'url', u | first -%}
+          {%- if g %}
+            <li class="ix__row">
+              <a class="ix__link" href="{{ g.url | relative_url }}">
+                <span class="ix__num" aria-hidden="true">
+                  {{- forloop.index | prepend: '0' | slice: -2, 2 -}}
+                </span>
+                <span class="ix__body">
+                  <span class="ix__title">{{ g.title }}</span>
+                  <span class="ix__desc">{{ g.description }}</span>
+                  <span class="ix__meta">
+                    <span>{{ g.reading_time }} min read</span>
+                    {%- if g.subtitle %}
+                      <span aria-hidden="true">·</span>
+                      <span>{{ g.subtitle }}</span>
+                    {%- endif %}
+                  </span>
+                </span>
+                <span class="ix__go" aria-hidden="true">
+                  <svg class="icon" focusable="false">
+                    <use href="#i-arrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="money-series-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">From the journal</p>
+          <h2 class="chapter__title" id="money-series-title">The Pricing Psychology series</h2>
+          <p class="chapter__lede">
+            Five articles on anchoring, bundles, goal design, private-show rates and Fan Club tiers:
+            the why behind the numbers on your menu.
+          </p>
+        </div>
+      </header>
+
+      <ol class="related__list">
+        {%- for u in page.series_urls -%}
+          {%- assign p = site.posts | where: 'url', u | first -%}
+          {%- if p %}
+            <li>
+              <a href="{{ p.url | relative_url }}">
+                <span class="related__name">{{ p.title }}</span>
+                <time datetime="{{ p.date | date_to_xmlschema }}">
+                  {{- p.date | date: '%-d %b %Y' -}}
+                </time>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="money-journal-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">More from the journal</p>
+          <h2 class="chapter__title" id="money-journal-title">Worked examples and price changes</h2>
+          <p class="chapter__lede">
+            Shorter pieces on token arithmetic, a first Fan Club tier, raising prices, the month
+            three revenue mix and keeping the records a chargeback asks for. Browse the full
+            <a href="{{ '/news/category/monetisation/' | relative_url }}">Monetisation archive</a>.
+          </p>
+        </div>
+      </header>
+
+      <ol class="related__list">
+        {%- for u in page.journal_urls -%}
+          {%- assign p = site.posts | where: 'url', u | first -%}
+          {%- if p %}
+            <li>
+              <a href="{{ p.url | relative_url }}">
+                <span class="related__name">{{ p.title }}</span>
+                <time datetime="{{ p.date | date_to_xmlschema }}">
+                  {{- p.date | date: '%-d %b %Y' -}}
+                </time>
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="money-questions-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Short answers</p>
+          <h2 class="chapter__title" id="money-questions-title">Questions this topic answers</h2>
+        </div>
+      </header>
+
+      <div class="topic-qa">
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">How much is a Stripchat token worth?</h3>
+          <p class="topic-qa__a">
+            One token is worth USD 0.05 to the model, the value Stripchat's Help Centre publishes. A
+            30-token menu item returns USD 1.50 before tax, currency conversion and payout fees.
+            That is not what the viewer paid, because token package prices differ, so set prices
+            from your own dollar figure.
+            <a href="{{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}"
+              >Tokens, Pricing &amp; Your Tip Menu</a
+            >
+            starts from that number.
+          </p>
+        </div>
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">How much is 1,000 tokens in cash?</h3>
+          <p class="topic-qa__a">
+            At USD 0.05 a token, 1,000 tokens returns USD 50 before tax and payout fees. Convert any
+            count with the
+            <a href="{{ '/tools/token-calculator/' | relative_url }}">token calculator</a>, or work
+            backwards from a monthly target to see how many tokens and hours it needs.
+          </p>
+        </div>
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">What should a private show cost per minute?</h3>
+          <p class="topic-qa__a">
+            Set a per-minute rate rather than a slightly larger tip, and look at what the rate
+            returns in dollars, not tokens. Change one price at a time and give it several sessions
+            before you judge it.
+            <a href="{{ '/guides/intermediate/advanced-pricing/' | relative_url }}"
+              >Pricing Tests: Tokens, Tip Menu, Private Shows</a
+            >
+            covers private shows, Goals and Fan Club tiers.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="money-tools-title">
+      <header class="chapter__head">
+        <div class="chapter__heading">
+          <p class="chapter__kicker">Tools and reference</p>
+          <h2 class="chapter__title" id="money-tools-title">Do the arithmetic on your numbers</h2>
+        </div>
+      </header>
+
+      <ul class="resource-grid">
+        <li>
+          <a class="resource-card" href="{{ '/tools/token-calculator/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-spark"></use>
+            </svg>
+            <h3>Token calculator</h3>
+            <p>Convert tokens to US dollars at the published USD 0.05 model value.</p>
+            <span class="resource-card__go">
+              Open the calculator
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/tools/revenue-per-hour/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-clock"></use>
+            </svg>
+            <h3>Revenue per hour</h3>
+            <p>Hours, tokens, a studio share and a tax reserve turned into a monthly range.</p>
+            <span class="resource-card__go">
+              Open the calculator
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/tools/tip-menu-builder/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-tag"></use>
+            </svg>
+            <h3>Tip Menu builder</h3>
+            <p>Start from a template, edit the items and prices, copy the result as text or CSV.</p>
+            <span class="resource-card__go">
+              Open the builder
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/resources/tip-menu-templates/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-book"></use>
+            </svg>
+            <h3>Tip menu templates</h3>
+            <p>Four complete menus priced in tokens, with a pricing ladder and worked examples.</p>
+            <span class="resource-card__go">
+              Open the templates
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/resources/glossary/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-search"></use>
+            </svg>
+            <h3>Glossary</h3>
+            <p>Tokens, StripPoints, Fan Club, chargeback and the rest, defined plainly.</p>
+            <span class="resource-card__go">
+              Open the glossary
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <nav class="topic-more" aria-label="Other topics">
+      <span class="topic-more__label">Other topics</span>
+      <ul class="topic-more__list">
+        <li><a href="{{ '/topics/getting-seen/' | relative_url }}">Getting seen</a></li>
+        <li><a href="{{ '/topics/privacy-safety/' | relative_url }}">Privacy and safety</a></li>
+        <li><a href="{{ '/topics/first-30-days/' | relative_url }}">Your first 30 days</a></li>
+      </ul>
+    </nav>
+    <p class="topic-back">
+      <a href="{{ '/topics/' | relative_url }}">All four topics</a>
+    </p>
+  </div>
+
+  {%- capture topic_items -%}
+    {%- assign pos = 0 -%}
+    {%- for u in page.guide_urls -%}
+      {%- assign g = site.guides | where: 'url', u | first -%}
+      {%- if g -%}
+        {%- assign pos = pos | plus: 1 -%}
+        {%- if pos > 1 -%},{%- endif -%}
+        {"@type": "ListItem", "position": {{ pos }}, "name": {{ g.title | jsonify }}, "url": {{ g.url | absolute_url | jsonify }}}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": {{ page.title | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "numberOfItems": {{ pos | jsonify }},
+      "itemListElement": [{{ topic_items }}]
+    }
+  </script>
+</main>

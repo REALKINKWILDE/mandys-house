@@ -3,8 +3,8 @@ title: "Longevity, Burnout & Career Sustainability"
 level: advanced
 order: 8
 subtitle: "The final advantage is still being here in five years."
-description: "Stay in the work: handle quiet periods, luck and comparison, spot burnout early, keep boundaries, and return after a slow stretch."
-reading_time: 7
+description: "Stay in the work: handle quiet periods, luck and comparison, spot burnout early, keep boundaries, and pace the work around your health and access needs."
+reading_time: 9
 related:
   - money-payouts-burnout
   - retention-community
@@ -34,9 +34,9 @@ What you control is smaller and steadier: be ready, be findable, be present, ret
 
 Comparing yourself with another model is natural. The comparison is not fair to you.
 
-- You are seeing someone's best day, not her whole month.
+- You are seeing someone's best day, not their whole month.
 - A post shows the highlight. The quiet weeks stay off the internet.
-- Her rank and her following say nothing about what you can build.
+- Their rank and their following say nothing about what you can build.
 - Different niches attract different audiences.
 
 Social comparison drains performers, and posts show highlights, not the whole picture.
@@ -74,6 +74,20 @@ Treat these signs as information about the system you built. You can change the 
 - **Do not add hours as the default fix for income.** Build other income first (A5–A6): content that keeps selling, better pricing, help.
 
 A marathon shift costs you the next day. It is okay to stop for tonight and return.
+
+## Pacing when your energy or access is different
+
+Some performers work with a chronic condition, a disability, limited energy, caring duties or a brain that finds long social shifts expensive. The same rule holds: pick a pace you can repeat and a setup you can keep. The points below are our recommendations, and each one names any official setting it uses.
+
+- **Treat the 6-hour shift as advice, not a rule.** Stripchat's traffic article recommends shifts of at least 6 hours. We recommend a shorter shift you can repeat when 6 hours is not available to you.
+- **Build the frame around the position you keep.** Set the camera, light and screen for the chair, bed or seat you actually use. Leave the setup in place between streams.
+- **Lower the chat load before you need to.** In My Show Controls, who can chat can be limited to registered users with verified email addresses, or to users who bought tokens. You can also hide Grey users' messages, filter up to 300 blocked words and phrases, and appoint Knights.
+- **Set a minimum duration.** A minimum duration on Private and Exclusive Private shows keeps the agreed tokens if a viewer ends the show early. Stripchat says it does not apply when there is a technical issue.
+- **Bank content on a good day.** You can record your public, Group, Ticket and Spy shows, up to 40 minutes per day. The clips give you something to post on a day you cannot stream.
+- **Use typed text as part of the room.** Custom panels hold text that stays on screen. Message Translation turns viewers' messages into your language, but it does not translate your replies.
+- **Decide what you disclose.** You choose what viewers learn about your health, access needs or care hours. We found no Stripchat article that requires you to disclose a condition. Check the current Community Guidelines before you rely on that.
+- **Keep the surroundings predictable.** The same light, sound and background each stream lowers the effort of starting. Batch photos, messages and admin into one block on another day.
+- **Plan around the hours you control.** Carer rotas, treatment days and transport decide some weeks. Publish hours through the Broadcast Schedule that you can keep in a bad week.
 
 ## Boundaries as infrastructure
 
@@ -167,6 +181,7 @@ Write the answers down:
 - **Buffer:** months of expenses I am building toward.
 - **Return plan** for the week after a quiet stretch.
 - **Exit or sideways option**, if I need one.
+- **Access needs** I will plan around: setup, breaks, chat controls and what I disclose.
 
 ## Common mistakes
 
@@ -176,6 +191,7 @@ Write the answers down:
 - No financial buffer, so every slow month is a threat.
 - Treating the platform as the entire plan.
 - Damaging relationships on the way up.
+- Copying a full-time schedule from someone with different health, access or caring duties.
 
 ## Checklist
 
@@ -187,8 +203,17 @@ Write the answers down:
 - [ ] Financial buffer building.
 - [ ] Skills and income diversification plan.
 - [ ] Transition or exit option considered.
+- [ ] Access needs, breaks and disclosure choices written down.
 
 ## Sources
 
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (the no-penalty-for-days-off point; checked 17 December 2026).
 - Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).
+- Stripchat Help Centre — [How to get more traffic and become a successful Model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (the 6-hour shift suggestion; checked 17 December 2026).
+- Stripchat Help Centre — [Restricting the chat to specific users](https://support.stripchat.com/hc/en-us/articles/4410727792657-Restricting-the-chat-to-specific-users), [Hiding Grey users' messages](https://support.stripchat.com/hc/en-us/articles/4410727797777-Hiding-Grey-users-messages) and [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) (checked 17 December 2026).
+- Stripchat Help Centre — [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 17 December 2026).
+- Stripchat Help Centre — [What is minimum duration?](https://support.stripchat.com/hc/en-us/articles/4410734303377-What-is-minimum-duration) (checked 17 December 2026).
+- Stripchat Help Centre — [How to record your public shows and edit recordings?](https://support.stripchat.com/hc/en-us/articles/33839519850385-How-to-record-your-public-shows-and-edit-recordings) (checked 17 December 2026).
+- Stripchat Help Centre — [How to auto-translate messages in public and private chats?](https://support.stripchat.com/hc/en-us/articles/6709088572177-How-to-auto-translate-messages-in-public-and-private-chats) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

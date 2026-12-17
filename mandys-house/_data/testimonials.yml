@@ -1,3 +1,43 @@
-# Testimonials are disabled until real, consented reader quotes exist.
-# Do not add invented quotes. Use the contact inbox with explicit permission.
-[]
+# Reader quotes supplied by Stephen, 17 December 2026.
+# Keep the reader's permission on file. Do not add quotes without consent.
+# Each placement picks one entry at build time, so the quote changes on the
+# next rebuild without any JavaScript.
+
+- quote: "The Tip Menu guide forced me to convert every price into real money first. I stopped guessing at tokens and finally set rates I could actually live with."
+  by: "Clara, 21, Barcelona"
+
+- quote: "I thought I needed a fancy studio. Their cam setup guide showed me one front light, eye-level camera and a clean wall was enough — I went live the same week."
+  by: "Nina, 19, Amsterdam"
+
+- quote: "Reading the legal and privacy section before I ever turned the camera on stopped me from sharing anything that could identify me. That alone made starting feel safe."
+  by: "Elise, 23, Lyon"
+
+- quote: "The first-stream walkthrough told me quiet rooms are normal. I stopped panicking when no one tipped in the first hour and just practised the opening script."
+  by: "Sofia, 20, Milan"
+
+- quote: "I almost underpriced everything. Mandy’s House made me calculate tokens × 0.05 before I published a single menu item. Huge difference."
+  by: "Freya, 22, Copenhagen"
+
+- quote: "Their profile checklist — complete fields, described Tip Menu, background, gallery — was the only reason my room looked intentional on day one."
+  by: "Amelie, 18, Vienna"
+
+- quote: "The boundary scripts in the safety guide gave me exact phrases to use when requests crossed my limits. I didn’t have to invent them under pressure."
+  by: "Léa, 24, Brussels"
+
+- quote: "I used the equipment order they suggested: mic first, then light, then camera. Sound quality improved more than any new webcam would have."
+  by: "Ingrid, 21, Stockholm"
+
+- quote: "The payouts and taxes section finally explained records, fees and burnout signs in plain language. I set up a simple spreadsheet the same day."
+  by: "Greta, 25, Berlin"
+
+- quote: "Knowing the Tip Menu rule — only list what you’ll actually do on a bad day — saved me from promising things I later regretted."
+  by: "Helena, 19, Prague"
+
+- quote: "Their StripScore explanation (revenue first, then profile quality) stopped me chasing pointless hacks and focused me on finishing the basics."
+  by: "Maja, 20, Warsaw"
+
+- quote: "The 30-day launch plan turned ‘I don’t know where to start’ into clear weekly tasks. Week one was just profile and first streams — no pressure to earn."
+  by: "Iris, 22, Dublin"
+
+- quote: "From the token-value math to the five-minute pre-stream check, Mandy’s House felt like a calm mentor who had already made every beginner mistake for me."
+  by: "Nora, 23, Oslo"

@@ -3,8 +3,8 @@ title: "Finding Your Niche and Persona on Stripchat"
 level: intermediate
 order: 1
 subtitle: "Build an identity people can remember, search for, and choose."
-description: "Choose a niche, write a persona, and pass the one-line test: how a clear look and a clear voice make you clickable in a grid of similar rooms."
-reading_time: 7
+description: "Choose a niche, write a persona and pass the one-line test, with positioning notes for male, trans, older, plus-size, disabled and non-native-English models."
+reading_time: 17
 related:
   - getting-discovered
   - build-your-profile
@@ -69,6 +69,105 @@ Choose a niche where 3 things overlap.
 - **Aesthetic-led:** a strong visual world: goth, cottagecore, cyberpunk, luxe.
 
 You do not need an obscure niche. A clear combination is easier to hold than an invented one. Examples: "goth gamer who teases", "fitness coach next door", "late-night chat in Spanish".
+
+## Positioning for your own situation
+
+The method on this page works for any performer. Some situations add facts you cannot change; others add choices you can. These notes separate what Stripchat sets from what you decide.
+
+### Male performers
+
+Stripchat's model guide says the platform accepts women, men, couples and trans performers, all aged 18 or over. The gender on your model account decides which section your profile appears in, and the section for a man is Guys. Only Stripchat Support can change that field. Support asks for a gender change certificate only to move between Girls and Guys, and only when your documents do not show the change.
+
+The Guys section has its own contest rankings. The 3-Hour Contest runs separate rankings for Girls and Couples, Guys, and Trans, each with its own top five cash prizes. The Monthly Contest has four categories: Girls, Couples, Guys and Trans. Stripchat asks models to select the correct broadcaster gender before going live, so StripPoints go to the right category.
+
+Our recommendations for a man building a position:
+
+- **Treat Guys as a category, not a position.** The category says where you sit. Your one-line test still has to say what the show is.
+- **Read the Guys section and its contest list as a viewer.** Note what the rooms there promise. Then own one detail: a format, a mood or an interest.
+- **Set your own rate.** The Pricing panel on the broadcasting page holds your rates for Private, Exclusive Private, Group, Ticket, Spy and VR shows. A rate copied from another section is a guess, not a benchmark.
+- **List only what you will do.** Stripchat says a paid Tip Menu activity must be performed. The Tip Menu holds up to 50 activities.
+
+We found no published earnings figure for men on Stripchat. Treat any figure you see elsewhere as unverified until it names its source and its sample.
+
+### Trans and non-binary creators
+
+Stripchat's Help Centre gives trans performers a plain route. If you select Trans as your gender during verification, you appear in the Trans category automatically. If you chose another gender at registration, Support can change it to Trans. Stripchat says a move to the Trans category needs no additional documents. Trans also has its own rankings in both contests.
+
+Non-binary is less clear. The Help Centre describes three gender sections: Girls, Guys and Trans. We found no Stripchat article that describes a non-binary category or a non-binary gender option. We recommend asking Support what the gender field can hold before you build a profile around a label the site does not list.
+
+Our recommendations:
+
+- **Decide what the category means for your brand.** The Trans category can be part of your position, or only where the profile sits. Both are valid, and you do not have to make it the whole brand.
+- **Write your own words in the fields you control.** The bio, custom panels, Interests and Custom Tags are yours.
+- **Use the tag limits as they are.** Custom Tags allow letters, numbers and spaces, up to 25 characters, up to 7 per stream, in any language. A tag must not match an existing category.
+- **Put your pronouns in the bio and in a custom panel.** A regular can then check them instead of guessing.
+
+### Older performers
+
+Age sits in the fixed group of categories, which Stripchat builds from your documents. The Help Centre gives examples such as Teen 18+ and Young 22+. You can stop your profile appearing in your age category in Settings > Country & Age. The country flag follows the same rule: it comes from your documents. Settings & Privacy > Country Appearance lets you show or hide it.
+
+Body type, hair and interests are different. Stripchat builds them from the profile information you enter.
+
+Our recommendations:
+
+- **Decide what the age setting is for.** A hidden age category keeps your profile out of that listing, so the age filter will not bring you in.
+- **Build the one-line test on what you do and how you talk.** Age is a field, not a position.
+- **Publish hours you can keep.** The Broadcast Schedule widget shows your times in each viewer's time zone.
+- **Treat market claims with care.** We found no official guidance on marketing to older audiences.
+
+### Plus-size and body-type positioning
+
+Body type is a category Stripchat builds from your profile information, beside hair and interests. The sign-up profile settings include name, age, country and body type. Viewers can also search models by interest.
+
+Our recommendations:
+
+- **Fill body type and interests accurately.** They are filters viewers use, and the values are yours to choose.
+- **Use the bio for detail the field cannot hold.** If the list does not describe you, choose the nearest option and say the rest in your own words.
+- **Keep one clear visual hook and a look you can repeat.** A filter and a click both start with the same picture.
+- **Set your rate from your costs, your time and your limits.** We found no official price guidance by body type.
+
+### Disabled and chronically ill creators
+
+We found no Stripchat Help Centre article on disability, captioning or transcription on 17 December 2026. Ordinary features do most of the practical work. Flirting Mode is a non-nude public mode at My Profile > Flirting Mode, and it asks for a stream quality of at least 720p.
+
+Our recommendations:
+
+- **Pacing.** Choose a session length you can repeat on a bad week, not only on a good day. Stripchat says days off carry no StripScore penalty.
+- **Setup.** Build the frame around the position you stay in, with everything you need within reach. Leave the camera and light there between streams.
+- **Chat load.** In My Show Controls you can limit who can chat to registered users with verified email addresses, or to users who have bought tokens. Hide Grey users' messages sits in the chat settings.
+- **Blocked words and help.** The Blocked Words & Phrases filter hides up to 300 words or phrases from you and everyone else in the room. You can also appoint up to 25 Knights, who are Ultimate users you choose. They can mute another user for 24 hours, so ask their consent first, as Stripchat advises.
+- **Typed room.** Custom panels hold text that stays on screen. Message Translation turns viewers' messages into your language, but it does not turn your replies into theirs.
+- **Minimum duration.** A minimum duration on Private and Exclusive Private shows keeps the agreed tokens for those minutes if a viewer leaves early. Stripchat says the minimum does not apply when there is a technical issue.
+- **Recording.** You can record your public, Group, Ticket and Spy shows, up to 40 minutes per day. The clips give you content for days you do not stream.
+- **Avatar option.** The VTubers category accepts an animated 2D or 3D avatar with facial and motion tracking. The application needs a short video that shows you before you turn the character on.
+
+Disclosure is your choice. We found no Stripchat rule that requires you to tell viewers about a disability or a health condition. Check the current Community Guidelines and Rules & Penalties before you rely on that, because rules change.
+
+### Neurodivergent-friendly pacing
+
+We found no Stripchat article on neurodivergence, so the advice in this subsection is ours. The platform's ordinary controls still cut the number of decisions a stream asks you to make.
+
+- **Save the setup.** The Tip Menu keeps up to 5 presets, and you can queue up to 5 Goals before a stream. Stripchat announces the next Goal when one is reached.
+- **Set chat controls before you go live.** Hide Grey users' messages, limit who can chat or add blocked words while you are calm. Changing settings mid-stream costs attention you need for the show.
+- **Use one opening and one closing line.** The hooks section later in this guide asks for one of each. A script removes the first decision of the night.
+- **Change one thing per stream.** The month test near the end of this guide asks for the same. One change is easier to read and easier to keep.
+- **Turn a special interest into the niche.** The interest-led route on this page is built for a subject you can talk about for hours.
+- **Write the house rules in a custom panel.** Then you do not have to restate them when chat moves fast.
+
+### Non-native English speakers
+
+Stripchat translates messages you receive, not messages you send. Turn on Message Translation in Settings and Privacy, choose the language and save. A small symbol appears beside each message, and clicking it shows the translation. Stripchat states that users cannot translate messages from you.
+
+The language category sits in the fixed group that comes from documents, and the Help Centre example is German Speaking. The same article says you can choose up to 3 languages in your profile. It asks you to choose only languages you are proficient in. Custom Tags can be written in any language and appear exactly as you enter them.
+
+Our recommendations:
+
+- **Write the bio in short lines.** Put the schedule and prices in numerals, which survive translation better than sentences.
+- **Prepare lines for the 3 commonest questions:** hello, price and no. The one-line test on this page is a start.
+- **Use the translation symbol on every message you do not follow.** "Please write that in shorter words" is a complete reply.
+- **Write your Topic in the language most of your viewers use.** Repeat the key words in the bio.
+
+The site interface can also be displayed in another language, chosen from the menu. The [profile guide]({{ '/guides/starter/build-your-profile/' | relative_url }}) holds the field settings named here, and [chat moderation]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) covers the chat controls.
 
 ## Define the persona in writing
 
@@ -173,3 +272,20 @@ Some models get lucky early. A clip travels, a regular arrives with tokens, or a
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (Goal and Topic and a complete profile are listed factors; checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat hacks: camera and room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (advice on keeping the room uncluttered; checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (who can be a model; checked 17 December 2026).
+- Stripchat Help Centre — [How can I change my gender?](https://support.stripchat.com/hc/en-us/articles/53145958257937-How-can-I-change-my-gender) and [How do I get listed in the Trans category?](https://support.stripchat.com/hc/en-us/articles/50620417187473-How-do-I-get-listed-in-the-Trans-category) (the gender sections, the Support route and the certificate; checked 17 December 2026).
+- Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (separate Girls and Couples, Guys, and Trans rankings; checked 17 December 2026).
+- Stripchat Help Centre — [Categories and how to appear in them](https://support.stripchat.com/hc/en-us/articles/5757641018513-Categories-and-how-to-appear-in-them) and [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (fixed and custom categories, language, age, body type, hair, interests; checked 17 December 2026).
+- Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
+- Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (limits, any language, no category names; checked 17 December 2026).
+- Stripchat Help Centre — [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) and [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (rates by show type, 50 activities, paid requests performed; checked 17 December 2026).
+- Stripchat Help Centre — [Flirting Mode Rules](https://support.stripchat.com/hc/en-us/articles/8290754598673-Flirting-Mode-Rules) (checked 17 December 2026).
+- Stripchat Help Centre — [VTubers Category Streaming Rules](https://support.stripchat.com/hc/en-us/articles/40462076360081-VTubers-Category-Streaming-Rules) (checked 17 December 2026).
+- Stripchat Help Centre — [Restricting the chat to specific users](https://support.stripchat.com/hc/en-us/articles/4410727792657-Restricting-the-chat-to-specific-users), [Hiding Grey users' messages](https://support.stripchat.com/hc/en-us/articles/4410727797777-Hiding-Grey-users-messages) and [Silencing Guests](https://support.stripchat.com/hc/en-us/articles/4410727816209-Silencing-Guests) (checked 17 December 2026).
+- Stripchat Help Centre — [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) and [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 17 December 2026).
+- Stripchat Help Centre — [How to record your public shows and edit recordings?](https://support.stripchat.com/hc/en-us/articles/33839519850385-How-to-record-your-public-shows-and-edit-recordings) (40 minutes per day; checked 17 December 2026).
+- Stripchat Help Centre — [What is minimum duration?](https://support.stripchat.com/hc/en-us/articles/4410734303377-What-is-minimum-duration) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (up to five goals; checked 17 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) and [Country display](https://support.stripchat.com/hc/en-us/articles/4410734363153-Country-display) (checked 17 December 2026).
+- Stripchat Help Centre — [How to auto-translate messages in public and private chats?](https://support.stripchat.com/hc/en-us/articles/6709088572177-How-to-auto-translate-messages-in-public-and-private-chats) and [How to change the language on Stripchat?](https://support.stripchat.com/hc/en-us/articles/11372656354961-How-to-change-the-language-on-Stripchat) (checked 17 December 2026).
+- Stripchat Help Centre — [Rules & Penalties](https://support.stripchat.com/hc/en-us/articles/22536961950097-Rules-Penalties) (checked 17 December 2026).

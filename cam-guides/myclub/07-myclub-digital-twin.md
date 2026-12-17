@@ -5,7 +5,7 @@ related:
   - myclub-earning-features
   - myclub-rules-privacy
   - what-is-myclub-for-stripchat-models
-  - myclub-import-content
+  - myclub-video-calls
 date: 2026-12-17
 ---
 # 7. Digital Twin and AI Tools on My.Club

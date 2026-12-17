@@ -79,6 +79,15 @@
     paintPictures();
   }
 
+  /* The skip link targets #main. A browser moves focus to a fragment target
+     only when it is focusable — Safari and older AT otherwise leave focus on
+     <body> and the next Tab restarts from the header. tabindex="-1" makes it
+     programmatically focusable with no layout or tab-order change. */
+  var skipTarget = doc.getElementById("main");
+  if (skipTarget && !skipTarget.hasAttribute("tabindex")) {
+    skipTarget.setAttribute("tabindex", "-1");
+  }
+
   /* ── 2. Mobile drawer: full-screen panel + accordions ────
      The panel, the expanders and the close control are all native
      <details>/<summary>, so the menu works with JavaScript off. This
@@ -1067,7 +1076,8 @@
       var text = caption ? caption.textContent.replace(/\s+/g, " ").trim() : "";
 
       if (thumb) {
-        lbImg.src = thumb.getAttribute("src") || trigger.getAttribute("href") || "";
+        lbImg.src =
+          thumb.currentSrc || thumb.getAttribute("src") || trigger.getAttribute("href") || "";
         lbImg.alt = thumb.getAttribute("alt") || "";
         var width = thumb.getAttribute("width");
         var height = thumb.getAttribute("height");
@@ -1442,10 +1452,14 @@
 
           /* Ask the worker to cache the rest of the site in the background, so
              a single visit is enough to read everything offline. Skipped on
-             metered or very slow connections. */
+             metered, slow (2g/3g) or low-memory devices: a phone on a weak
+             connection has better uses for several megabytes than warming
+             every guide. Pages the reader actually opens are still cached by
+             the fetch handler. */
           var connection = navigator.connection || {};
-          var frugal =
-            connection.saveData === true || /(^|-)2g$/.test(connection.effectiveType || "");
+          var slow = /(^|-)(2g|3g)$/.test(connection.effectiveType || "");
+          var lowMemory = typeof navigator.deviceMemory === "number" && navigator.deviceMemory < 4;
+          var frugal = connection.saveData === true || slow || lowMemory;
           if (!frugal) {
             var warm = function () {
               /* register() resolves before the worker activates, so wait for

@@ -1,6 +1,10 @@
 ---
 layout: default
 ---
+{%- assign guide_anchor = site.data.article_guides[page.category_slug] | first -%}
+{%- if guide_anchor %}
+  <link rel="stylesheet" href="{{ '/assets/css/topics.css' | relative_url }}">
+{%- endif %}
 <div class="progress" aria-hidden="true"><span class="progress__bar" data-progress></span></div>
 
 <main id="main">
@@ -83,6 +87,18 @@ layout: default
       <div class="article__body">
         <div class="prose prose--article">
           {{ content }}
+          {%- if guide_anchor %}
+            <aside class="callout post-guide" aria-labelledby="post-guide-title">
+              <p class="pin" id="post-guide-title">Read the guide behind this</p>
+              <strong>
+                <a href="{{ guide_anchor.url | relative_url }}">{{ guide_anchor.title }}</a>
+              </strong>
+              <p class="post-guide__note">
+                This article is the short version. The full guide covers the rules, the numbers and
+                the sources behind it.
+              </p>
+            </aside>
+          {%- endif %}
         </div>
 
         <footer class="article__foot">
