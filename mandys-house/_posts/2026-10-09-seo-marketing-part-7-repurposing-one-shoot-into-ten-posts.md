@@ -5,6 +5,7 @@ updated: 2026-10-09
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 38
+series: "SEO & Marketing — Part 7"
 description: "Content does not fail because you are not creative. It fails because you are shooting something new every time you want to post."
 reading_time: 4
 layout: post

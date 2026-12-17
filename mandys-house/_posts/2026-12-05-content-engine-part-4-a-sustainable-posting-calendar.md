@@ -5,6 +5,7 @@ updated: 2026-12-05
 category: "Content"
 category_slug: content
 day: 95
+series: "Content Engine — Part 4"
 description: "A calendar built for your best week will fail. Build one for the tired Tuesday version of you, and it will still work three months from now."
 reading_time: 4
 layout: post

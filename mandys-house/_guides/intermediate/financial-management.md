@@ -11,6 +11,8 @@ related:
   - advanced-pricing
   - business-model-strategy
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 A payout that lands on Tuesday, rent due on the 1st, and a slow week in between is a cash-flow problem. The tax problem comes later. Strong weeks and empty weeks are normal in cam work, and records turn them into a business you can read.
 

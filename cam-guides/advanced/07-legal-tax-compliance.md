@@ -6,6 +6,8 @@ related:
   - studio-agency-operations
   - legal-privacy-safety
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 description: "How to choose a business structure, keep records, write contracts and hold a tax reserve as cam income grows, and when to pay for advice."
 ---
 # A7. Legal, Tax & Compliance for Scale

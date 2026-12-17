@@ -11,6 +11,8 @@ related:
   - offer-architecture
   - retention-engineering
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 A viewer who joins your Fan Club in January pays again in February, even if you take a week off. A tip ends with the stream, and a membership keeps its value while you rest. This guide covers the 3 tiers, the perks you can keep delivering, and the habits that hold a member past the first renewal.
 

@@ -7,6 +7,8 @@ related:
   - collaborating-in-person
   - touring-events-and-scale
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 # 1. Meeting someone from the internet for the first time
 

@@ -11,6 +11,8 @@ related:
   - converting-viewers
   - fanclub-recurring-revenue
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 A room with one price gives an interested viewer nowhere to go. A viewer who tips 20 tokens tonight has no way to spend 200 next month. An offer ladder fixes both problems, because each rung offers something different at a different price.
 

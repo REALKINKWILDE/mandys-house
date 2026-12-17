@@ -11,6 +11,8 @@ related:
   - legal-tax-compliance
   - streaming-with-other-people
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 Before you sign a studio or agency agreement, find out whose name is on the account and where the payout goes. Those two answers decide most of the rest.
 

@@ -11,6 +11,8 @@ related:
   - studio-agency-operations
   - collaborations-cross-promo
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 A couple account holds two approved people, and Stripchat pays it once. That single fact decides most of the business questions here. The account mechanics live in the [starter guide on streaming with other people]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}). This guide covers what to charge, how to split the money, and what happens if the relationship ends.
 

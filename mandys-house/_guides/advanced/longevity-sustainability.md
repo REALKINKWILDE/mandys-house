@@ -11,6 +11,8 @@ related:
   - lifecycle-conversion
   - business-model-strategy
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 Models who build a long career do not sprint hardest in the first year. They avoid burnout, keep boundaries that hold, and build options outside the room.
 

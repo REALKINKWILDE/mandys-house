@@ -11,6 +11,8 @@ related:
   - tokens-pricing-tip-menu
   - offer-architecture
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 Stripchat's model guide says the platform accepts women, men, couples and trans performers, all aged 18 or over. A man works in a section that already exists and already has viewers. This guide covers what the account decides, what the Pricing panel lets you set, and how to build a room you can keep.
 

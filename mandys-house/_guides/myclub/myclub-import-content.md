@@ -13,6 +13,8 @@ related:
   - myclub-promotion-referrals
   - myclub-digital-twin
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 A copy tool moves files, not your decisions about pricing, visibility or consent. An import can fill a club with 200 posts and still sell nothing, because a member needs a reason to join. Treat the copy as a first draft of your library, then review it before you promote the club.
 

@@ -1,0 +1,54 @@
+# Review cadence for the guide library.
+#
+# Every guide carries two ISO dates in its own front matter:
+#   reviewed:    the date a person last checked the guide against the platform
+#   next_review: the date it is due to be checked again
+# Both are authored per guide in cam-guides/**/*.md and copied into _guides/ by
+# _build/migrate.py. This file holds the policy behind those dates plus the
+# fallback used for guides whose front matter does not carry them yet.
+#
+# The classes describe how fast the facts move, not how hard the guide is:
+#   volatile  — money, fees, payouts, promotions, platform rules and security
+#               procedures; the platform can change these inside a quarter.
+#   standard  — craft and features that depend on how Stripchat or My.Club is
+#               currently built, priced or ranked.
+#   evergreen — practice, setup and career advice that ages with the reader,
+#               not with a release note.
+#
+# Dates below are worked from reviewed: 2026-12-17 (the full re-check recorded
+# on /updates/) by adding the class window in calendar months. Change a guide's
+# own reviewed/next_review when it is actually re-checked; leave this file for
+# the policy and the fallback only.
+reviewed: 2026-12-17
+default_class: standard
+classes:
+  volatile:
+    label: "Money, rules and platform terms"
+    months: 3
+    next_review: 2027-03-17
+  standard:
+    label: "Platform craft and features"
+    months: 4
+    next_review: 2027-04-17
+  evergreen:
+    label: "Practice, setup and career"
+    months: 6
+    next_review: 2027-06-17
+
+# Fallback for guides whose source front matter has no next_review yet (files
+# owned by another pass, including the new online safety guide). Keyed by guide
+# slug so the trust line still shows a real date instead of nothing. Each entry
+# mirrors the class that guide would be given; remove an entry once the guide's
+# own front matter carries reviewed/next_review. The fallback only applies while
+# the guide's reviewed date is still the bulk-check date above, so a guide that
+# is re-checked later and forgets next_review shows no next-review date rather
+# than a stale one.
+fallback:
+  reviewed: 2026-12-17
+  next_review:
+    legal-privacy-safety: 2027-03-17
+    streaming-with-other-people: 2027-04-17
+    non-nude-and-flirting-mode: 2027-03-17
+    myclub-earning-features: 2027-03-17
+    myclub-promotion-referrals: 2027-03-17
+    streaming-without-your-face: 2027-06-17

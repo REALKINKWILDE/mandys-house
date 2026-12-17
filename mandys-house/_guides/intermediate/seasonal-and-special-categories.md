@@ -11,6 +11,8 @@ related:
   - getting-discovered
   - offer-architecture
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 Stripchat places streams in categories so viewers can find what they want to watch. Country, language and age come from your documents. Body type, hair and interests come from your profile. A third group needs verification before you can use it. Those are the special and seasonal categories, and you apply for them through Stream Specifics.
 

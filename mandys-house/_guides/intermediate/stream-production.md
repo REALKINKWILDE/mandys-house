@@ -11,6 +11,8 @@ related:
   - analytics-experimentation
   - build-your-profile
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 We recommend you fix the sound before you buy a camera. Stripchat's StripScore article lists stream quality, a turned-on microphone and an uploaded background among its factors. This guide covers each part in the order a viewer notices a problem.
 

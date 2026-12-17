@@ -14,10 +14,18 @@
   (_build/modern_images.mjs); run it after adding or re-encoding a frame.
 
   Without JavaScript the `prefers-color-scheme` sources handle a visitor whose
-  system is set to dark. With JavaScript, `main.js` rewrites the `srcset` from
-  the data-light / data-dark attributes whenever the theme toggle is used, so
-  the manual switch produces exactly the same result — every source carries
-  both URLs in its own format.
+  system is set to dark, and the `<noscript>` wrapper lets them do that: a
+  browser with scripting on treats the wrapper's content as raw text, so the
+  picture is not parsed and no frame is requested while the parser walks the
+  page. The inline script right after the wrapper calls `mhActivatePicture()`
+  (defined in `_includes/head.html`), which parses the picture into an inert
+  `<template>`, sets the `srcset`/`src` from the data-light / data-dark
+  attributes for the effective theme — the saved theme, otherwise the OS —
+  and only then inserts it. A saved theme that differs from the system
+  preference therefore requests one frame, not two. The same painter runs on
+  the manual toggle and on a live OS change (`main.js`), so the manual switch
+  produces exactly the same result — every source carries both URLs in its own
+  format.
 
   Params:
     name          – stem in assets/images/lifestyle, without extension (required)
@@ -93,7 +101,14 @@
   mobile light. Within each frame the formats go newest first so a browser
   takes the best one it understands. Without JavaScript the media query does
   the choosing, so the two dark-media frames carry the dark URL in srcset;
-  data-light/data-dark always hold both grades for main.js.
+  data-light/data-dark always hold both grades for the painter.
+
+  The picture sits inside <noscript> so that with JavaScript on it is raw
+  text, not markup, and the browser cannot resolve the prefers-color-scheme
+  sources before the effective theme is known; the inline script after it
+  activates the picture via mhActivatePicture() in _includes/head.html. With
+  JavaScript off the <noscript> renders exactly this picture and the system
+  preference decides.
 {%- endcomment -%}
 {%- assign media_list = '(min-width: 48rem) and (prefers-color-scheme: dark)|(max-width: 47.99rem) and (prefers-color-scheme: dark)|(min-width: 48rem)|(max-width: 47.99rem)'
   | split: '|'
@@ -117,41 +132,46 @@
   | split: '|'
 -%}
 {%- assign formats = 'avif|webp|jpg' | split: '|' -%}
-<picture data-picture>
-  {%- for media in media_list -%}
-    {%- assign i = forloop.index0 -%}
-    {%- for fmt in formats -%}
-      {%- assign light_url = light_list[i] | append: '.' | append: fmt | relative_url -%}
-      {%- assign dark_url = dark_list[i] | append: '.' | append: fmt | relative_url -%}
-      {%- assign srcset_url = light_url -%}
-      {%- if i < 2 -%}
-        {%- assign srcset_url = dark_url -%}
-      {%- endif %}
-      <source
-        media="{{ media }}"
-        {%- unless fmt == 'jpg' %}
-          type="image/{{ fmt }}"
-        {%- endunless %}
-        srcset="{{ srcset_url }}"
-        data-light="{{ light_url }}"
-        data-dark="{{ dark_url }}"
-      >
+<noscript>
+  <picture data-picture>
+    {%- for media in media_list -%}
+      {%- assign i = forloop.index0 -%}
+      {%- for fmt in formats -%}
+        {%- assign light_url = light_list[i] | append: '.' | append: fmt | relative_url -%}
+        {%- assign dark_url = dark_list[i] | append: '.' | append: fmt | relative_url -%}
+        {%- assign srcset_url = light_url -%}
+        {%- if i < 2 -%}
+          {%- assign srcset_url = dark_url -%}
+        {%- endif -%}
+        <source
+          media="{{ media }}"
+          {%- unless fmt == 'jpg' %}
+            type="image/{{ fmt }}"
+          {%- endunless %}
+          srcset="{{ srcset_url }}"
+          data-light="{{ light_url }}"
+          data-dark="{{ dark_url }}"
+        >
+      {%- endfor -%}
     {%- endfor -%}
-  {%- endfor %}
-  <img
-    {%- if include.class %}
-      class="{{ include.class }}"
-    {% endif %}
-    src="{{ light_jpg }}"
-    data-light="{{ light_jpg }}"
-    data-dark="{{ dark_jpg }}"
-    alt="{{ include.alt }}"
-    width="{{ img_w }}"
-    height="{{ img_h }}"
-    loading="{{ img_loading }}"
-    decoding="async"
-    {%- if include.fetchpriority %}
-      fetchpriority="{{ include.fetchpriority }}"
-    {% endif %}
-  >
-</picture>
+    <img
+      {%- if include.class %}
+        class="{{ include.class }}"
+      {% endif %}
+      src="{{ light_jpg }}"
+      data-light="{{ light_jpg }}"
+      data-dark="{{ dark_jpg }}"
+      alt="{{ include.alt }}"
+      width="{{ img_w }}"
+      height="{{ img_h }}"
+      loading="{{ img_loading }}"
+      decoding="async"
+      {%- if include.fetchpriority %}
+        fetchpriority="{{ include.fetchpriority }}"
+      {% endif %}
+    >
+  </picture>
+</noscript>
+<script>
+  mhActivatePicture();
+</script>

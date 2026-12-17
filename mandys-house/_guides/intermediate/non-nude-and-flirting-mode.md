@@ -4,7 +4,7 @@ level: intermediate
 order: 13
 subtitle: "Run a public room without nudity, and keep the paid options clear."
 description: "Turn on Flirting Mode, follow its public show rules, check the 720p requirement, and build a non-nude menu with prices you set yourself."
-reading_time: 10
+reading_time: 11
 related:
   - interactive-toys-and-extensions
   - seasonal-and-special-categories
@@ -111,6 +111,8 @@ Stripchat runs a VTuber category for streams that use an animated 2D or 3D avata
 - **The application needs a short video** that shows you without the character, then switches the avatar on. Still images and static overlays are rejected.
 - **Facial verification can be requested** at any time.
 - **Streaming without the character** in this category is prohibited.
+
+The [guide to streaming without showing your face]({{ '/guides/staying-safe/online/streaming-without-your-face/' | relative_url }}) covers framing, masks, the VTuber sample video and what an avatar does not hide.
 
 The VTuber category and Flirting Mode are separate. The articles checked here do not describe how the two work together, so read both current pages before you rely on them in one stream. The [seasonal and special categories guide]({{ '/guides/intermediate/seasonal-and-special-categories/' | relative_url }}) covers the Stream Specifics application in detail.
 

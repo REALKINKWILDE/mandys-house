@@ -6,6 +6,17 @@ revenue per hour and keeps viewers." Each guide adds one system.
 Assume Level 1 is done: approved, set up, streaming, profile complete, basic menu and
 pricing, understands StripScore.
 
+The level is **one sequence of 18 guides in two halves**: ten core systems every room
+needs, then eight guides for special situations. The grouping is presentational
+(`groups` in `mandys-house/_data/levels.yml`); it changes nothing about the order or the
+generated guides, and the same two headings appear in the header menu, the level hub and
+the guidebook.
+
+## Core systems (01–10)
+
+The engine: who you are, what you sell, what you charge, how you deliver it and how you
+read the result.
+
 | # | Guide | System it builds |
 |---|-------|------------------|
 | 1 | Persona, Niche & Brand Positioning | A clear, defensible identity |
@@ -18,6 +29,14 @@ pricing, understands StripScore.
 | 8 | Fan Club & Recurring Revenue | Predictable, compounding income |
 | 9 | Collaborations & Cross-Promotion | Borrowed audiences, done safely |
 | 10 | Financial Management & Reinvestment | A sustainable money engine |
+
+## Special situations (11–18)
+
+Feature and identity layers. Read the one that matches your room; each points back into
+the core systems.
+
+| # | Guide | What it covers |
+|---|-------|----------------|
 | 11 | Interactive Toys and Extensions on Stripchat | Paid interaction tools and games used safely |
 | 12 | Seasonal and Special Categories on Stripchat | Planning themed shows around official categories |
 | 13 | Non-Nude Shows and Flirting Mode on Stripchat | A non-nude offer, its rules and pricing |

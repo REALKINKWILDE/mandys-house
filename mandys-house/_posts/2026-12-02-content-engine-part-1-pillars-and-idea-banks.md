@@ -5,6 +5,7 @@ updated: 2026-12-02
 category: "Content"
 category_slug: content
 day: 92
+series: "Content Engine — Part 1"
 description: "Content plans often fail at the blank page. An idea bank fixes the blank page and content pillars fix the idea bank, so every post starts from a list."
 reading_time: 4
 layout: post

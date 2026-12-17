@@ -4,6 +4,8 @@ related:
   - signup-verification-security
   - opsec-as-a-system
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 description: "Secure the email, password, two-factor codes and devices behind your stage name. Check your room, uploads and logins for clues."
 ---
 # 1. Your accounts, devices and the trail you leave

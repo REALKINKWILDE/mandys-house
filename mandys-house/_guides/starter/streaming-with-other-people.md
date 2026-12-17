@@ -4,7 +4,7 @@ level: starter
 order: 3
 subtitle: "Decide before you add another person to the account."
 description: "How to stream with another person on Stripchat: add approved models, disclose who is on camera, and share the money as a couple."
-reading_time: 11
+reading_time: 10
 related:
   - first-broadcast
   - collaborating-in-person
@@ -36,7 +36,6 @@ A group show has paying viewers, while a group account holds several approved mo
 - **Content follows the same rule.** Stripchat prohibits uploading pictures or videos of a person without that person's consent and without that person's verification on the account where the content appears.
 - **Public places are risky.** Keep unregistered people out of frame when you stream from a public place. Stripchat says to stop the stream if the risk of an unregistered person appearing is high and you cannot control the room.
 - **Video calls have recording rules.** Stripchat prohibits recording during a Cam2Cam show without the consent of every participant. Recording a user requires that user's personal consent, and the chosen setting controls whether your shows can be recorded from the user side. The [private shows and Cam2Cam pack]({{ '/resources/private-shows-and-cam2cam/' | relative_url }}) lists the paid formats and their rules.
-- **Consent continues during the stream.** Verification confirms identity and platform consent for the account. Agree limits before the stream, and stop the segment without delay if someone withdraws consent.
 
 An accidental appearance still breaks the rule. Stripchat's penalty list includes a warning for the accidental depiction of a non-verified person. A guest who walks through the shot therefore leaves a record on your account.
 
@@ -50,7 +49,7 @@ A single-model account becomes a couple or group account automatically after a s
 2. **Add the person's documents in the account.** Use the documents area in the account settings, and let the new person supply their own photographs and details.
 3. **Wait for approval before anyone appears.** Do not let the second person on camera while documents are still in review, because the verification rule applies to every broadcast.
 4. **Check the approved people list.** Confirm that each person shows as approved on this account. Approval from another account does not count.
-5. **Set Current Show Persons before you start.** Open the broadcast preview, then the My Details tab, and check the My Show's Activities and Current Show Persons panels. After you click START SHOW, select the people who are streaming in the confirmation panel.
+5. **Set Current Show Persons before you start.** Open the broadcast preview, then the My Details tab, and check the Current Show Persons panel beside My Show's Activities. After you click START SHOW, select the people who are streaming in the confirmation panel.
 
 ## The Account Holder cannot be swapped
 
@@ -69,8 +68,6 @@ If you build a new account with a partner, the first person approved becomes the
 
 Stripchat requires a multi-person account to tell viewers who is broadcasting at the time. The help article warns that failing to disclose this can affect your placement in model categories and can lead to the account being blocked.
 
-- **Fill in Current Show Persons before the broadcast.** The panel sits on the My Details tab in the broadcast preview, beside My Show's Activities.
-- **Select the right people at START SHOW.** The confirmation panel lets you choose who is streaming for this session, so check the selection rather than accept the default.
 - **Keep the listing accurate during the stream.** If the person on camera changes, update the selection when you can and say clearly who is in the room. Do not wait for a viewer to ask.
 - **Do not let the listing mislead viewers.** A viewer should never believe a solo show is a couple show, or the reverse.
 
@@ -93,8 +90,7 @@ The [couples as a business guide]({{ '/guides/intermediate/couples-as-a-business
 Before the camera turns on, walk the frame and check what a viewer would see.
 
 - **Turn off video calls and televisions.** A screen showing an unregistered person counts as that person appearing on camera.
-- **Close the door.** A closed door stops a flatmate or family member from walking into a live frame.
-- **Check what is behind you.** Photos, letters, a screen saver and a monitor on standby can each identify someone who is not on the stream.
+- **Close the door and check what is behind you.** A closed door stops a flatmate or family member from walking into a live frame. Photos, letters, a screen saver and a monitor on standby can each identify someone who is not on the stream.
 
 ## Consent and boundaries on camera
 

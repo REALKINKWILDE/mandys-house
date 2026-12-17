@@ -6,6 +6,8 @@ related:
   - your-first-30-days-on-myclub
   - myclub-promotion-referrals
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 # 1. What Is My.Club for Stripchat Models?
 

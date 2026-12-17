@@ -11,6 +11,8 @@ related:
   - retention-engineering
   - retention-community
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 You can run 20 streams and still not know which change worked, and a small spreadsheet fixes that. This guide builds 1 table, a few numbers and a weekly review that takes about 20 minutes.
 

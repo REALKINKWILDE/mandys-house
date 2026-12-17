@@ -6,6 +6,8 @@ related:
   - longevity-sustainability
   - retention-community
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 # 13. Money, Payouts, Taxes & Burnout
 

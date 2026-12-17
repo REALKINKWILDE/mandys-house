@@ -5,6 +5,7 @@ updated: 2027-05-09
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 250
+series: "StripScore Deep Dive — Part 5"
 description: "Track the inputs you can see, not the number you cannot break apart. A 7-column weekly table, its sources, and a rule for reading 4 weeks of rows."
 reading_time: 4
 layout: post

@@ -7,6 +7,8 @@ related:
   - legal-tax-compliance
   - streaming-with-other-people
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 # A6. Studio & Agency Operations
 

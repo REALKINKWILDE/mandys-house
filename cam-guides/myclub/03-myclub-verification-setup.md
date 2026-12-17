@@ -6,6 +6,8 @@ related:
   - myclub-promotion-referrals
   - what-is-myclub-for-stripchat-models
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 # 3. Verify Your Identity and Set Up My.Club
 

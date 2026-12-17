@@ -11,6 +11,8 @@ related:
   - legal-tax-compliance
   - brand-content-scale
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 A guest spot with another model puts your name in front of that model's regular viewers in one evening. The same evening can also end with an argument about who may post the recording. A collaboration gives you viewers without paying for advertising, and it needs a checked partner, agreed limits and a written plan for any recording.
 

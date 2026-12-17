@@ -5,6 +5,7 @@ layout: default
 
 {%- assign path = site.data.myclub -%}
 {%- assign items = site.guides | where: 'track', 'myclub' | sort: 'order' -%}
+{%- assign updated = page.updated | default: page.reviewed | default: page.date -%}
 {%- assign prevg = false -%}
 {%- assign nextg = false -%}
 {%- assign total = items.size -%}
@@ -43,6 +44,12 @@ layout: default
           <span aria-hidden="true">·</span>
           <span>My.Club pathway</span>
         </p>
+        {%- comment -%}
+          Trust line in the hero, matching the other pathways: byline, review
+          date, next review and the standards page before the reader commits to
+          the article. The footer reads the same front matter.
+        {%- endcomment -%}
+        {% include guide-updated.html date=updated mode="compact" %}
       </div>
     </div>
   </section>
@@ -92,7 +99,6 @@ layout: default
         {{ content }}
       </div>
 
-      {%- assign updated = page.updated | default: page.date -%}
       {% include guide-updated.html date=updated %}
 
       {%- if page.related %}

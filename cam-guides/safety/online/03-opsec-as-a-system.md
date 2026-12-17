@@ -5,6 +5,8 @@ related:
   - legal-privacy-safety
   - chat-moderation
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 description: "Turn good habits into a system: four compartments, data minimisation, least privilege, a failure test and a one-page incident runbook."
 ---
 # 3. OpSec as a system

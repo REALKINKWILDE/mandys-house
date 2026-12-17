@@ -6,6 +6,8 @@ related:
   - legal-privacy-safety
   - accounts-devices-trail
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 # 9. My.Club Rules, Consent and Privacy
 

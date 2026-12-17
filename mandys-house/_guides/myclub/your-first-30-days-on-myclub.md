@@ -13,6 +13,8 @@ related:
   - 30-day-launch-plan
   - myclub-payouts-fees
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 Thirty days is long enough to learn the tools and short enough to stop if the work does not suit you. My.Club sets no deadline of its own, so we recommend using the first month for setup and habits rather than income. [What My.Club is and how it fits your week]({{ '/guides/myclub/what-is-myclub-for-stripchat-models/' | relative_url }}) covers the decision to start at all.
 

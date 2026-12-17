@@ -11,6 +11,8 @@ related:
   - equipment-tech-setup
   - chat-moderation
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 Most guides assume a performer who can sit up and talk. Many performers cannot, on some days or any day. This page covers the official settings that reduce effort, a pace you can repeat, and the choice about what you tell viewers. It is not medical advice. Labels below separate a platform rule from our recommendation.
 

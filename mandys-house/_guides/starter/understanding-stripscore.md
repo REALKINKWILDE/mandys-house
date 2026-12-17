@@ -11,6 +11,8 @@ related:
   - build-your-profile
   - money-payouts-burnout
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 Stripchat uses a score called **StripScore** to rank models, and it does not publish the full formula. The official article lists the factors and gives a rough weight for revenue. A low score is not a judgement on you. The score is a working number built from recent activity, and it can rise over time. Stripchat does not publish the lookback window. This guide explains what Stripchat publishes, what the score cannot tell you, and what you can change.
 

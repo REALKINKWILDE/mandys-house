@@ -1,8 +1,8 @@
-# Master Content Plan — Three Levels + My.Club pathway
+# Master Content Plan — Three Levels, staying safe, and the My.Club pathway
 
-The full curriculum: **Starter → Intermediate → Advanced**, plus a separate **My.Club**
-pathway. Each level has its own folder with a detailed plan and index. This page shows the
-whole arc and how the levels depend on each other.
+The full curriculum: **Starter → Intermediate → Advanced**, plus a parallel **staying-safe**
+track and a separate **My.Club** pathway. Each level has its own folder with a detailed plan
+and index. This page shows the whole arc and how the levels depend on each other.
 
 ## Level 1 — Starter (14 guides)
 *Never webcammed before. Get approved, set up, go live, understand the basics.*
@@ -25,7 +25,10 @@ whole arc and how the levels depend on each other.
 → `starter/README.md`, `starter/CONTENT-PLAN.md`
 
 ## Level 2 — Intermediate (18 guides)
-*You've streamed a little. Now build systems and lift revenue per hour.*
+*You've streamed a little. Now build systems and lift revenue per hour. One sequence in two
+halves: ten core systems, then eight special situations.*
+
+### Core systems (01–10)
 
 1. Persona, Niche & Brand Positioning
 2. Offer Architecture & the Upsell Ladder
@@ -37,6 +40,9 @@ whole arc and how the levels depend on each other.
 8. Fan Club & Recurring Revenue
 9. Collaborations & Cross-Promotion
 10. Financial Management & Reinvestment
+
+### Special situations (11–18)
+
 11. Interactive Toys and Extensions on Stripchat
 12. Seasonal and Special Categories on Stripchat
 13. Non-Nude Shows and Flirting Mode on Stripchat
@@ -45,6 +51,10 @@ whole arc and how the levels depend on each other.
 16. Disabled and Chronically Ill Models on Stripchat
 17. Goal Progression: Build Goals That Fill
 18. Goal Rewards and Scripts on Stripchat
+
+The split is presentational only (`groups` in `mandys-house/_data/levels.yml`): the level
+stays one sequence 01–18, and the two halves show in the header mega menu, the level hub
+and the guidebook.
 
 → `intermediate/README.md`, `intermediate/CONTENT-PLAN.md`
 
@@ -61,6 +71,25 @@ whole arc and how the levels depend on each other.
 8. Longevity, Burnout & Career Sustainability
 
 → `advanced/README.md`, `advanced/CONTENT-PLAN.md`
+
+## Parallel track — Staying safe (7 guides)
+*Outside the three levels: keep your accounts, money and body out of the story while you
+work. Two pathways, read in order within each.*
+
+Online (4):
+
+1. Your accounts, devices and the trail you leave
+2. Doxxing, harassment and leaks: the first 48 hours
+3. OpSec as a system
+4. Streaming without showing your face
+
+In person (3):
+
+1. Meeting someone from the internet for the first time
+2. Collaborating in person: consent, verification and shared space
+3. Touring, events and meeting people at scale
+
+→ `safety/README.md`, `safety/online/`, `safety/in-person/`
 
 ## Dedicated pathway — My.Club (15 guides)
 *Separate platform that connects to a Stripchat account. Read in order.*
@@ -87,9 +116,10 @@ whole arc and how the levels depend on each other.
 
 ```
 Level 1 (foundation)
-   └─ Level 2 (systems & revenue)
+   └─ Level 2 (systems & revenue; core systems, then special situations)
           └─ Level 3 (business & scale)
 
+Staying safe track (parallel; online 4, in person 3)
 My.Club pathway (parallel; separate platform connected to Stripchat)
 ```
 
@@ -100,6 +130,7 @@ neighbouring level so readers can move up or revisit fundamentals.
 
 - The three-level Stripchat curriculum is Stripchat only: no off-platform payments or other
   adult streaming sites.
+- The staying-safe track is separate from the three levels and never reorders them.
 - The My.Club pathway is separate and follows My.Club's own rules; never present it as
   owned by Stripchat.
 - 18+, consent, privacy.

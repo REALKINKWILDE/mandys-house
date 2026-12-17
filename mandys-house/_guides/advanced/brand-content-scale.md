@@ -11,6 +11,8 @@ related:
   - collaborations-cross-promo
   - studio-agency-operations
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 A content system produces a week of posts from one batch session, so you stop asking what to post each morning. Four parts keep it running: pillars, a batch session, a one-page style guide and a short scorecard.
 

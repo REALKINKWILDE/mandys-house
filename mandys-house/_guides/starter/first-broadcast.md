@@ -11,6 +11,8 @@ related:
   - how-stripchat-works
   - retention-community
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 You may feel awkward during your first broadcast, and viewers usually notice less than you expect. The aim is to finish the stream, learn the controls, and find a routine you can repeat. Treat the first few streams as practice with an audience, not as a performance review, because you are allowed to be new at this.
 

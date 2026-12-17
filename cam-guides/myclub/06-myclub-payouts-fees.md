@@ -6,6 +6,8 @@ related:
   - legal-tax-compliance
   - myclub-verification-setup
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 # 6. My.Club Payouts, Fees and Records
 

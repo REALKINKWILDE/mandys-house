@@ -5,6 +5,7 @@ updated: 2026-12-03
 category: "Content"
 category_slug: content
 day: 93
+series: "Content Engine — Part 2"
 description: "Batch shooting turns content into one hour on Sunday instead of a daily task. You shoot once, post for a week and stop thinking about it."
 reading_time: 4
 layout: post

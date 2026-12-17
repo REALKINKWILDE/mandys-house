@@ -6,6 +6,8 @@ related:
   - chat-moderation
   - opsec-as-a-system
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 # 2. Doxxing, harassment and leaks: the first 48 hours
 

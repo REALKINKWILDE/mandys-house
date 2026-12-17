@@ -11,6 +11,8 @@ related:
   - getting-discovered
   - 30-day-launch-plan
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 Stripchat's StripScore article lists stream quality and a microphone that is on during a broadcast among its ranking factors. Both are reachable with equipment you already own, and a phone will do. This guide prepares the room in the order that costs least.
 

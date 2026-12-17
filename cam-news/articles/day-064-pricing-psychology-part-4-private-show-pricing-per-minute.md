@@ -51,9 +51,7 @@ Stripchat's [Private menu](https://support.stripchat.com/hc/en-us/articles/44107
 
 ## The rating is part of the price
 
-Stripchat describes the [Private show rating](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) in specific terms. The rating becomes visible after at least 10 people have rated you. A viewer must spend at least 2 minutes in a Private show for the rating to count. A rating between 4 and 5 can place you in the Best for Privates category. That category uses votes from the past 6 months.
-
-Stripchat's [StripScore](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) article lists Private show rating among the factors behind the score. A rushed session rarely earns a high rating.
+Stripchat's [Private show rating](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) feeds your [StripScore](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it), and a rushed session rarely earns a high rating. [Why cheap privates hurt your rating](/news/why-cheap-privates-hurt-your-rating/) sets out how the rating is counted, the 6-month average and why a low rate works against it.
 
 ## Use the discount on purpose
 

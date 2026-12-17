@@ -11,6 +11,8 @@ related:
   - tokens-pricing-tip-menu
   - converting-viewers
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 A Goal is a visible target that viewers can tip toward. In the Goal you announce a public performance that you will put on when the token amount is reached. Stripchat's article on Goal and Topic gives the reason: users then have a reason to tip. The same article adds a condition that decides everything else on this page. "When the goal is reached, the promised show must start."
 

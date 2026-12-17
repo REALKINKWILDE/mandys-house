@@ -6,6 +6,8 @@ related:
   - legal-privacy-safety
   - equipment-tech-setup
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 # 2. Sign-Up, Age Verification & Account Security
 

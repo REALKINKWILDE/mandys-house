@@ -11,6 +11,8 @@ related:
   - tokens-pricing-tip-menu
   - understanding-stripscore
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 Follow the weeks in order, because each one assumes the work before it is finished. The goal for month one is a working system. You want a profile that explains your room, a schedule you can keep and numbers you understand. Income is not the measure yet. The [first 30 days topic hub]({{ '/topics/first-30-days/' | relative_url }}) collects this plan with the setup guides it builds on, and the other [topic hubs]({{ '/topics/' | relative_url }}) cover getting seen, pricing and safety.
 

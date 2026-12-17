@@ -7,6 +7,8 @@ related:
   - converting-viewers
   - fanclub-recurring-revenue
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 # I2. Upsell Ladder: Offers from Chat to Fan Club
 

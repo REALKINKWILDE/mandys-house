@@ -7,6 +7,8 @@ related:
   - financial-management
   - analytics-experimentation
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 # I3. Pricing Tests: Tokens, Tip Menu, Private Shows
 

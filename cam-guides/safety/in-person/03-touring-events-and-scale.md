@@ -6,6 +6,8 @@ related:
   - money-payouts-burnout
   - legal-tax-compliance
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 # 3. Touring, events and meeting people at scale
 

@@ -7,6 +7,8 @@ related:
   - tokens-pricing-tip-menu
   - converting-viewers
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 # I17. Goal Progression: Build Goals That Fill
 

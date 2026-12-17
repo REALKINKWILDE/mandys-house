@@ -7,6 +7,8 @@ related:
   - lifecycle-conversion
   - converting-viewers
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 # 12. Turning First-Time Viewers into Regulars
 

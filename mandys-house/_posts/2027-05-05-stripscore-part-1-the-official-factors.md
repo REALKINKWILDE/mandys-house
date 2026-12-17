@@ -5,6 +5,7 @@ updated: 2027-05-05
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 246
+series: "StripScore Deep Dive — Part 1"
 description: "What Stripchat publishes about StripScore: the 8 listed factors, the 50 to 80% revenue range, and the details the platform does not state."
 reading_time: 4
 layout: post

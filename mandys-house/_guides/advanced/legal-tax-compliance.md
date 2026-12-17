@@ -11,6 +11,8 @@ related:
   - studio-agency-operations
   - legal-privacy-safety
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 When income grows, informal arrangements become liabilities: an unwritten revenue split, a mixed bank account, an unpaid tax bill.
 

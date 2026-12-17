@@ -205,10 +205,13 @@ next_steps:
 <details class="faq__item">
   <summary>Do I have to show my face?</summary>
   <div class="faq__body">
-    <p>That's your call, and plenty of models build an audience without it. What matters
+    <p>That is your call, and plenty of models build an audience without it. What matters
     is that your profile is honest about what viewers will get, so the people who arrive
     are the ones who want <em>your</em> show. Misleading presentation produces bad
     reviews and chargebacks. The
+    <a href="{{ '/guides/staying-safe/online/streaming-without-your-face/' | relative_url }}">streaming
+    without showing your face guide</a> covers framing, masks, avatars and the VTuber
+    rules, and the
     <a href="{{ '/guides/starter/build-your-profile/' | relative_url }}">profile guide</a> covers
     how to describe your show honestly.</p>
   </div>

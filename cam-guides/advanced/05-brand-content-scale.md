@@ -7,6 +7,8 @@ related:
   - collaborations-cross-promo
   - studio-agency-operations
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 # A5. Brand & Content at Scale
 

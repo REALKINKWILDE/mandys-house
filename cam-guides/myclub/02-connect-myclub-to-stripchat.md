@@ -7,6 +7,8 @@ related:
   - myclub-rules-privacy
   - myclub-payouts-fees
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 # 2. Connect My.Club to Stripchat: Creator or Studio
 

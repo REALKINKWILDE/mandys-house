@@ -11,6 +11,8 @@ related:
   - financial-management
   - analytics-experimentation
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 Stripchat describes revenue as roughly 50 to 80% of StripScore ([how StripScore works]({{ '/guides/starter/understanding-stripscore/' | relative_url }})). Pricing is the decision you repeat most often, and it deserves more than one guess. This guide converts tokens into cash, sets price bands, and tests 1 change at a time. The starter guide covers [how to build the menu these prices sit on]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}).
 

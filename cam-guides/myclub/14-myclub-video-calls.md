@@ -7,6 +7,8 @@ related:
   - myclub-rules-privacy
   - myclub-fan-retention-messaging
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-03-17
 ---
 # 14. My.Club Video Calls: Pricing and Scripts
 

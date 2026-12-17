@@ -6,7 +6,22 @@
   content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cloud.umami.is; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://gateway.umami.is; manifest-src 'self'; worker-src 'self'; media-src 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://api.web3forms.com; base-uri 'self'"
 >
 
-<!-- Set the theme before first paint so there is no flash of the wrong scheme. -->
+<!--
+  Set the theme before first paint so there is no flash of the wrong scheme,
+  and expose the painter that activates every <picture data-picture> (see
+  _includes/picture.html).
+
+  Each photograph ships a light and a dark grade. The include wraps its
+  <picture> in a <noscript> and leaves a one-line inline script after it: the
+  markup inside a <noscript> is raw text when scripting is on, so it is never
+  parsed or requested while the parser walks the page. mhActivatePicture()
+  parses that markup into a <template> (inert, so nothing is fetched), sets
+  the srcset/src for the effective theme — saved theme first, otherwise the
+  OS — and only then inserts the picture. A saved theme that differs from the
+  system preference therefore requests one frame, not two. main.js calls the
+  same painter on a manual toggle or a live OS change, so the two paths cannot
+  drift apart.
+-->
 <script>
   document.documentElement.classList.remove('no-js');
   try {
@@ -15,6 +30,34 @@
       document.documentElement.setAttribute('data-theme', saved);
     }
   } catch (e) {}
+
+  /* Paint one <picture data-picture> for the effective theme. */
+  window.mhPaintPicture = function (picture, dark) {
+    if (!picture) return;
+    if (typeof dark !== 'boolean') {
+      var set = document.documentElement.getAttribute('data-theme');
+      dark = set ? set === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+    picture.querySelectorAll('source, img').forEach(function (node) {
+      var attr = node.nodeName === 'IMG' ? 'src' : 'srcset';
+      var url = node.getAttribute(dark ? 'data-dark' : 'data-light');
+      if (url && node.getAttribute(attr) !== url) node.setAttribute(attr, url);
+    });
+  };
+
+  /* Lift the picture out of the <noscript> before this script, paint it, insert it. */
+  window.mhActivatePicture = function () {
+    var script = document.currentScript;
+    var host = script && script.previousElementSibling;
+    if (!host || host.nodeName !== 'NOSCRIPT') return;
+    var frame = document.createElement('template');
+    frame.innerHTML = host.textContent;
+    var picture = frame.content.querySelector('picture[data-picture]');
+    if (!picture) return;
+    window.mhPaintPicture(picture);
+    host.parentNode.replaceChild(picture, host);
+    script.remove();
+  };
 </script>
 
 {%- if jekyll.environment == 'production' -%}

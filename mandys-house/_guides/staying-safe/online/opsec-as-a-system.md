@@ -14,6 +14,8 @@ related:
   - legal-privacy-safety
   - chat-moderation
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-04-17
 ---
 The first two guides in this pathway handle specific problems: set the locks, then manage the incident. This guide is about the structure underneath. The arrangement of identities, devices, money and people decides how much damage one mistake can cause.
 

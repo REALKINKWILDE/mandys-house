@@ -5,6 +5,7 @@ updated: 2026-10-10
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 39
+series: "SEO & Marketing — Part 8"
 description: "A content calendar is not a flex. It makes decisions in advance, so a tired Tuesday does not force you to invent a strategy from scratch."
 reading_time: 3
 layout: post

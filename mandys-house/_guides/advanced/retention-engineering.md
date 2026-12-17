@@ -11,6 +11,8 @@ related:
   - fanclub-recurring-revenue
   - analytics-experimentation
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 Example: add 10 members a month and lose 5 a month, and the club grows by 5 a month. After a year it holds 60 members. Lose 2 a month instead, and the same 10 new members give a club of 96 after a year.
 

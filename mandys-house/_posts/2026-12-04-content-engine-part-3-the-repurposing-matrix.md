@@ -5,6 +5,7 @@ updated: 2026-12-04
 category: "Content"
 category_slug: content
 day: 94
+series: "Content Engine — Part 3"
 description: "A matrix sounds formal for using the same photo twice. This is a practical repurposing system that turns one shoot into many posts without new shooting."
 reading_time: 4
 layout: post

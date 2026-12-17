@@ -11,6 +11,8 @@ related:
   - longevity-sustainability
   - getting-discovered
 date: 2026-12-17
+reviewed: 2026-12-17
+next_review: 2027-06-17
 ---
 A channel that earns from 5 sources by accident is harder to run than one that earns from 2 on purpose. At this level you run a channel rather than a single stream.
 
