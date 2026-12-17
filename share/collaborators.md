@@ -65,7 +65,7 @@ site that pays for work where it can and never asks anyone to prove who they are
 
 - Writes in the site's register: short sentences, plain English, no "unlock your potential".
 - Understands that **a rule is a rule only if the platform's own documentation says so**.
-- Willing to say "I don't know" and to be corrected in public (corrections log).
+- Willing to say "I don't know" and to be corrected in public, with the fix made at source.
 - For model reviewers: specific about what changed, rather than "looks good".
 - For strategists: can explain how they would get a site with no ad spend cited, without
   buying links or guest posts.
@@ -274,7 +274,7 @@ for people who write about this.
 7. "What's your rate, and what's included?"
 
 **Listen for:** clear sourcing habits; willingness to say "I don't know"; no grand claims about
-"understanding the industry" without evidence; comfort with a corrections log.
+"understanding the industry" without evidence; comfort with being corrected in public.
 
 **Paid test (always paid):** edit 300 words of an existing guide and write a 200-word section
 to a brief. Pay £40–60. Do not use spec work, free "trial articles" or competitions.
@@ -562,10 +562,11 @@ Six paragraphs are enough. Include:
    piece or reviewer credit, as agreed.
 6. **Confidentiality and privacy** — we won't publish personal details or contact details; they
    won't share unpublished drafts or internal material; either side can end it. Corrections
-   follow the public corrections log.
+   follow the site's published corrections policy: reported through the contact page and
+   fixed at source.
 
 No exclusivity, no non-compete, no "all rights worldwide in perpetuity". If a contributor
-wants their name removed later, we remove it and say so in the corrections log.
+wants their name removed later, we remove it and say so on the page where it appeared.
 
 ### 9.3 Consent record (keep private, one per person)
 

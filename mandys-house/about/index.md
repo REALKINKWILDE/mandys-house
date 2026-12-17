@@ -17,9 +17,9 @@ next_steps:
   - label: "Editorial standards"
     url: "/editorial/"
     note: "How the guides are researched, labelled and funded."
-  - label: "Corrections log"
-    url: "/corrections/"
-    note: "What we got wrong, when we found it and what changed."
+  - label: "Community"
+    url: "/community/"
+    note: "The Telegram channel and the Reddit community."
   - label: "Contact"
     url: "/contact/"
     note: "Email, the form, and what to include."
@@ -150,12 +150,11 @@ links on this site. If that ever changes, it will be disclosed on the page where
 in plain language, above the fold.
 
 **Corrections.** Platform rules, fees and features change. When something here is wrong, it
-gets fixed rather than quietly deleted, and every fix is recorded in the public
-[corrections log]({{ '/corrections/' | relative_url }}). Time-sensitive claims are dated, and
+gets fixed rather than quietly deleted. Time-sensitive claims are dated, and
 pieces about policy or platform changes carry a note telling you to verify the current details
 before acting on them. The full [editorial standards]({{ '/editorial/' | relative_url }})
-explain the research method and how we label rules and advice; the
-[updates log]({{ '/updates/' | relative_url }}) records what we re-checked.
+explain the research method, how we label rules and advice, and how to report a
+mistake.
 
 **Boundaries.** This site is educational, not legal, financial or medical advice. Tax and
 compliance rules depend on where you live; the guides tell you what to ask an accountant or
@@ -188,8 +187,7 @@ experience level.
 ## Say hello
 
 Corrections, disagreements and questions are all welcome — especially corrections. The
-[contact page]({{ '/contact/' | relative_url }}) has the details, the
-[corrections page]({{ '/corrections/' | relative_url }}) explains how a fix is logged, and the
+[contact page]({{ '/contact/' | relative_url }}) has the details, and the
 [community page]({{ '/community/' | relative_url }}) explains the Telegram channel and the
 Reddit community.
 

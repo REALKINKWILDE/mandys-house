@@ -255,8 +255,8 @@ three places respond, without getting the site banned anywhere.
 | **4 (days 22–30)** | Review and prune | 1. Look at Umami referrers and landing pages; look at channel joins. Treat small numbers as noise, not verdicts. 2. List which places replied, which removed a post, which ignored it. 3. Fix the page that got the most confusion or corrections. 4. Choose a steady monthly rhythm: one forum thread, 3 Reddit comments a week, 2 X posts a week, channel posts via the workflow, one journal share | No fake urgency, no "we're growing fast" claims | One-page review written; next month's three venues chosen |
 
 **Standing weekly rhythm after day 30:** answer questions in two communities (no link),
-post twice on X, let the channel post articles, check the subreddit once, log anything that
-needs a correction to `/corrections/`.
+post twice on X, let the channel post articles, check the subreddit once, report anything
+that needs a correction on `/contact/`.
 
 ---
 
@@ -422,4 +422,4 @@ is the **who to work with and how to pay them**.
   outreach approach that goes with this index.
 - Site pages that carry the rules for our own spaces: `/community/` (privacy, no
   soliciting, no off-platform payments), `/editorial/` (independence, corrections, no paid
-  placement), `/support/` (free ways to help, RSS), `/corrections/` (report a fix).
+  placement), `/support/` (free ways to help, RSS), `/contact/` (report a fix).

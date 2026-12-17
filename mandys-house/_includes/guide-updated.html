@@ -1,8 +1,8 @@
 {%- comment -%}
   Guide trust footer.
 
-  Byline, review date, next review date, source count and a corrections
-  address. The byline is the site author from _config.yml; the date is the
+  Byline, review date, next review date, source count and a way to report a
+  correction. The byline is the site author from _config.yml; the date is the
   guide's own `updated`, `reviewed` or `date` front matter (never the build
   date); the source count is the number of list items under the guide's own
   `## Sources` heading, counted from the rendered content passed in as
@@ -118,7 +118,7 @@
         {%- endif %}
       </p>
       <p class="guide-trust__actions">
-        <a href="{{ '/corrections/' | relative_url }}">Report a correction</a>
+        <a href="{{ '/contact/' | relative_url }}">Report a correction</a>
         <span aria-hidden="true">·</span>
         <a href="mailto:{{ trust_email }}?subject={{ trust_subject | uri_escape }}">
           Email a correction

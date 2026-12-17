@@ -6,9 +6,6 @@ description: "The Mandy's House Telegram channel and Reddit community: what they
 permalink: /community/
 eyebrow: "Community"
 next_steps:
-  - label: "Corrections"
-    url: "/corrections/"
-    note: "How to report an error, and the public log of fixes."
   - label: "Editorial standards"
     url: "/editorial/"
     note: "How the guides are researched, labelled and funded."
@@ -52,8 +49,8 @@ appear next to your stage name one day.
 - **Questions about a guide.** If a sentence is unclear, ask. A question that comes up often
   can become an article.
 - **Sources that changed.** If a platform page has moved or a rule has changed, say which page
-  and when you saw it. Corrections that need a fix belong on the
-  [corrections page]({{ '/corrections/' | relative_url }}) or by email, not in a public post.
+  and when you saw it. Corrections that need a fix belong by email or on the
+  [contact page]({{ '/contact/' | relative_url }}), not in a public post.
 - **What worked in your room.** Practical notes are welcome, as long as they contain no
   identifying details.
 - **Pointing someone to a guide.** Share the link and the part that helped.

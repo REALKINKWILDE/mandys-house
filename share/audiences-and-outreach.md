@@ -269,11 +269,10 @@ can also be a new model — so pick the one the conversation is actually about.
 ### 1.12 Researchers and writers
 
 - **Their problem:** they need dated, citable, independent sources. Most pages about platform
-  rules are undated affiliate copy. They need to know who funds the site and what it got
-  wrong.
-- **What to send them:** Editorial standards (<https://mandys.house/editorial/>), the
-  Corrections log (<https://mandys.house/corrections/>), Updates
-  (<https://mandys.house/updates/>) and Privacy (<https://mandys.house/privacy/>); then
+  rules are undated affiliate copy. They need to know who funds the site and how it handles
+  corrections.
+- **What to send them:** Editorial standards (<https://mandys.house/editorial/>) — method,
+  funding and the corrections policy — and Privacy (<https://mandys.house/privacy/>); then
   specific guides for their subject and each guide's dated Sources list.
 - **Where they gather:** LinkedIn, trade press (YNOT, XBIZ, AVN), newsletters and podcasts,
   academic and policy networks, and direct email. Personalise every message; one follow-up
@@ -309,7 +308,7 @@ Status checked 17 December 2026 unless marked otherwise. Anything "not read" is 
 | THE CAM FORUM (camforum.co.uk) | UK live-streaming forum with a Webcam Model's Forum board | Live. | Check whether it is model- or viewer-dominated before posting. Likely better for reading. |
 | Cam101 | Education community for models and studios | Live. | Possible collaborator for courses or webinars; see `collaborators.md`. |
 | Circle.Bar | Industry community directory and articles | Live. | Use its community list to find current spaces; verify each one before joining. |
-| YNOT, XBIZ, AVN | Trade press | Live. | Pitch the changelog or the method story, not the guides. One pitch, real news. |
+| YNOT, XBIZ, AVN | Trade press | Live. | Pitch the method story or a data-led finding, not the guides. One pitch, real news. |
 | CreatorConX | Industry event | Live. | Studio and agency contacts. Not a link-drop venue. |
 | Telegram @mandyshousechannel | The site's public channel | Exists and is public. Title "Mandy's House"; description still reads "Website BETA is live @ https://mandys.house". Showed 3 subscribers and 10 posts (newest 16 December 2026). | Fix the description, pin the start-here post. The workflow already posts new articles; add a manual note only when there is news. |
 | Telegram @mandyshousegroup | The site's public group | Exists and is public. Showed no members. | Link it as the channel's discussion group; seed the first questions; keep the rules visible. |
@@ -338,7 +337,7 @@ the safety track; do not claim an association or endorsement.
 | 9 | My.Club pathway | <https://mandys.house/guides/myclub/> | 15 guides on a second platform that most Stripchat guides ignore, including what the Help Centre and the blog disagree about. | Subscription-creator spaces, Telegram |
 | 10 | Topic hubs | <https://mandys.house/topics/> | "Grouped by the problem you have": getting seen, pricing and money, privacy and safety, first 30 days. | Any "where do I find…" question |
 | 11 | Journal series and daily feed | <https://mandys.house/news/>, <https://mandys.house/feed.xml>; SEO & Marketing parts 1–12; Pricing Psychology 1–5; Content Engine 1–4; monthly roundups 1–3 live | A new, dated item to share every day without inventing news. Series give a reason to post more than once. | X, Telegram, newsletter-less RSS |
-| 12 | Editorial standards, Corrections, Updates | <https://mandys.house/editorial/>, <https://mandys.house/corrections/>, <https://mandys.house/updates/> | The differentiator for sceptical readers, writers and press: methods, funding, a public errors log and dated platform checks. | Press, LinkedIn, researcher emails |
+| 12 | Editorial standards | <https://mandys.house/editorial/> | The differentiator for sceptical readers, writers and press: methods, funding, the corrections policy and dated platform checks. | Press, LinkedIn, researcher emails |
 | 13 | The guidebook | <https://mandys.house/guidebook/> | A visual map of all 53 guides. Good for "what is on this site?" | Own channel, email replies |
 | 14 | Tools hub | <https://mandys.house/tools/> | One link that covers all three browser-only tools and their honest limits. | Bios, replies |
 
@@ -346,7 +345,7 @@ Notes:
 
 - **Deep-link, don't home-link.** A message about payout timing goes to the money guide, not
   the home page. The home page answers "what is this", which is not the question in a thread.
-- **Every guide ends with a mailto share link and a correction link** (checked 17 December
+- **Every guide ends with a mailto share link and a correction link** (to `/contact/`, checked 17 December
   2026). A reader can pass a guide on without a tracker, which fits the privacy posture.
 - **Quote the dates.** "Checked 17 December 2026" is the site's best proof line; use it when
   the platform fact matters.
@@ -369,7 +368,7 @@ And **do not mention the ideas gallery**: `https://ideas.mandys.house/` does not
 - **"365 articles."** It sounds like a content farm. Say "a daily journal" and link a
   specific piece.
 - **"Honest, no hype" as a slogan.** Show instead: 309 help-centre pages read on one date, a
-  corrections log, sources with checked dates.
+  published corrections policy, sources with checked dates.
 - **A list of 53 links.** Pick the one page that answers the question.
 - **Tips or support.** There is no tip jar open; the support page asks people to share, send
   a correction or use RSS. Do not imply otherwise.
@@ -434,19 +433,18 @@ No link needed if you'd rather just note 0.05 and move on.
 **R3 — monthly note in the site's own subreddit** (r/mandyshouse, once it is confirmed).
 
 ```text
-What we re-checked on Stripchat this month — and what we got wrong
+What we re-checked on Stripchat this month
 
 Mandy's House is my site, so this is a house update rather than neutral news.
 
 - [Change or re-checked fact 1, with the official page and the date]
 - [Change or re-checked fact 2]
-- Corrections we logged this month: [link to /corrections/ if there are new entries]
 
-The dated log, with the official link for each item:
-https://mandys.house/updates/
+Each fact is sourced on the guide it affects, with the date we checked it:
+https://mandys.house/editorial/
 
-If a guide is wrong, the corrections page is the fastest route. We fix the page and record
-what changed.
+If a guide is wrong, send it in through https://mandys.house/contact/ and we fix the page at
+source.
 ```
 
 **R4 — a value submission for a community that allows resource posts** (only after reading
@@ -468,7 +466,7 @@ where they disagreed. A few that surprised me:
 - A completed Goal that is not performed counts as a violation, like a Tip Menu item that
   isn't delivered.
 
-What was wrong and what changed: https://mandys.house/corrections/
+How we handle corrections, and where the fixes landed: https://mandys.house/editorial/
 ```
 
 ### Telegram
@@ -599,18 +597,20 @@ official sources: https://mandys.house/guides/advanced/studio-agency-operations/
 ```text
 For anyone researching platform work or writing about webcam platforms:
 
-At Mandy's House, a free guide site I run, we keep three public records:
+At Mandy's House, a free guide site I run, the editorial page sets out how the work is done:
 
 • Editorial standards — how the guides are researched, how platform rules are separated from
   advice (Must / We recommend / You can), and who funds it (nobody: no ads, no affiliate
   links, no studio referrals).
-• Corrections — a public log of what we got wrong, with dates and what changed.
-• Updates — a dated log of platform changes we re-checked against the official help centres.
+• Corrections — how errors are reported, and the promise to fix the page at source rather
+  than quietly delete the sentence.
+• Dated sources — every guide carries its sources with the date we read them, and where two
+  official pages disagree we publish both and say so.
 
 The 17 December 2026 check read 309 Stripchat Help Centre pages and 90 My.Club pages. Where
 two official pages disagree — the Tip Menu limit is one — we publish both and say so.
 
-If you need a source that shows its dates and its errors:
+If you need a source that shows its dates and how it handles errors:
 https://mandys.house/editorial/
 ```
 
@@ -710,16 +710,17 @@ anonymity are both fine, and if you'd rather not reply, no problem.
 
 ```text
 Hi [name] — I read your piece on [topic] and [one specific, honest observation]. I run
-Mandy's House, a free guide site for Stripchat models. We keep a public log of platform
-changes checked against the official help centres: https://mandys.house/updates/
+Mandy's House, a free guide site for Stripchat models. Every platform fact we publish is
+dated against the official help centres, and the method is set out here:
+https://mandys.house/editorial/
 
 One thing your readers might find useful: two Stripchat Help Centre pages disagree on the Tip
 Menu limit (50 activities versus a counter showing 30). We publish both and tell readers to
 check their own counter: https://mandys.house/guides/starter/tokens-pricing-tip-menu/
 
-No ask beyond that. If you need a source that shows its dates and its corrections log, it's
-here: https://mandys.house/editorial/. And if something in those links is out of date, tell
-me and I'll fix it.
+No ask beyond that. If you need a source that shows its dates and how it handles
+corrections, it's here: https://mandys.house/editorial/. And if something in those links is
+out of date, tell me and I'll fix it.
 ```
 
 ### Press and studio email
@@ -745,8 +746,8 @@ Three findings that might be worth a line for your readers:
 • A studio-created account can only be detached by the studio; an account that was
   independent before joining can ask Support. The detach is desktop-only.
 
-The dated log with official links is here: https://mandys.house/updates/ and the corrections
-log here: https://mandys.house/corrections/
+The dated sources, with the official link for each claim, are on the guides themselves; the
+method, funding and corrections policy are here: https://mandys.house/editorial/
 
 If you'd like the full list or a comment, I'm at info@mandys.house. If it isn't for you, no
 follow-up from me.
@@ -821,7 +822,7 @@ twenty.
   settings, link @mandyshousegroup as the Discussion Group so Telegram adds comment buttons.
 - [ ] Put the community rules from <https://mandys.house/community/> in the group description
   and post them once in the group.
-- [ ] If r/mandyshouse exists, set its rules and post R3's welcome version. If it does not,
+- [ ] If r/mandyshouse exists, set its rules and post a short welcome note. If it does not,
   decide whether to create it or remove the link — an unmoderated or empty subreddit is a
   liability.
 - [ ] Put the site in the founder's Reddit and LinkedIn bios, with the word "I run it".
@@ -840,7 +841,7 @@ twenty.
 | --- | --- | --- | --- |
 | 1 | Mon 4 Jan | Own channels | Sign off pre-flight. Pin TG2. Post a one-line "we're doing outreach this month; tell us if we're wrong anywhere" note in the channel. |
 | 2 | Tue 5 Jan | Profiles | Update Reddit and LinkedIn bios; post LI2 (researchers) or a short "what this site is" post. |
-| 3 | Wed 6 Jan | r/mandyshouse | Post R3's welcome version; seed one question thread. Skip if the subreddit is not confirmed. |
+| 3 | Wed 6 Jan | r/mandyshouse | Post a short welcome note and seed one question thread. Skip if the subreddit is not confirmed. |
 | 4 | Thu 7 Jan | Reddit | Two substantive answers (R1 or R2 style). No links unless asked. |
 | 5 | Fri 8 Jan | Review | Weekly review #1: baseline numbers, log inputs, choose the four assets for next week. |
 | 6 | Sat 9 Jan | Prep | Draft next week's posts; make three Pinterest cards. Nothing published. |
@@ -857,7 +858,7 @@ twenty.
 | 17 | Wed 20 Jan | Press | Send P1 to three named trade reporters, personalised. |
 | 18 | Thu 21 Jan | Reddit + forum | Two answers; post F1 in a payout thread. |
 | 19 | Fri 22 Jan | Review | Weekly review #3. Drop any channel that removed posts or felt wrong. |
-| 20 | Sat 23 Jan | Prep | Draft the next /updates/ entry — only if there are real changes; no filler. |
+| 20 | Sat 23 Jan | Prep | Draft next week's writer emails (W1) and reviewer invites (C1); nothing published. |
 | 21 | Sun 24 Jan | — | Off. |
 | 22 | Mon 25 Jan | Email | Send W1 to three writers or researchers whose work you have read. |
 | 23 | Tue 26 Jan | Telegram + creators | TG1 if there is news; send C1 to two working models. |
@@ -890,9 +891,9 @@ Rules for the cadence:
 ### 4.4 Monthly rhythm
 
 - Read the month's Umami entry pages and pick what to repeat and what to stop.
-- Write an `/updates/` entry only if something real was re-checked or changed.
 - Send two or three personalised pitches (press, writer, studio, creator).
-- Refresh one guide or resource that a question showed to be unclear; log the correction.
+- Refresh one guide or resource that a question showed to be unclear; fix it at the source
+  and update the guide's checked date.
 - Re-read the rules of the communities you used. Rules change; log the date you read them.
 
 ---
@@ -917,7 +918,7 @@ the same discipline to the site's content.
 | TikTok, 15–30 s | One useful fact plus a page | Bio or comment, if allowed | Keep to arithmetic and checklists. Adult-work discussion is suppressed; low ceiling. |
 | "Term of the day" | Glossary | Glossary page | One term, one post, no link spam. |
 | Monthly digest | Roundups 1–3, journal series | Roundup URL | For the channel and the own subreddit. |
-| "What we got wrong" post | Corrections log | Corrections page | The trust post. Never invent an error to fill one. |
+| "How we research this" post | `/editorial/` | Editorial page | The trust post. Point at the method and the dated sources, not at a claim. |
 
 ### 5.2 A source map
 
@@ -940,8 +941,8 @@ the same discipline to the site's content.
   and what only the blog says" thread; include the UK availability caveat.
 - **Journal series** → each part is a post; chain the series with links to the previous part
   and to the matching guide. The 12 monthly roundups become monthly digests.
-- **Editorial, corrections and updates** → the monthly "what changed / what we got wrong"
-  post for the own channel; the basis for press pitches.
+- **Editorial standards** → the basis for press pitches and a short "how this site is
+  researched and funded" post for the own channel.
 
 ### 5.3 Rules
 
@@ -1006,7 +1007,7 @@ Two facts shape the plan:
 | Forums | Money and payouts guide; Tip Menu templates |
 | Discord | Tip Menu templates |
 | Creators | Persona guide |
-| Writers and press | `/updates/` and `/editorial/` |
+| Writers and press | `/editorial/` |
 | Pinterest | First-week checklist |
 | YouTube / TikTok | Token calculator |
 
@@ -1038,7 +1039,7 @@ press email — send the clean URL and let the publication link it properly.
 Use it weekly. It is more honest than a dashboard and it remembers the removals.
 
 **Optional events.** If you add events, use clean names with no personal data:
-`outbound-telegram`, `open-tool-token`, `copy-tip-menu`, `open-corrections`. Add the attribute
+`outbound-telegram`, `open-tool-token`, `copy-tip-menu`, `open-contact`. Add the attribute
 to the existing link or button. If you add them, add one sentence to
 <https://mandys.house/privacy/> saying that clicks on a few links are counted, still with no
 cookies. Do not add events that identify a person or a reader.
@@ -1078,7 +1079,7 @@ Lagging (the site's, monthly):
 | Tool use | `/tools/token-calculator/`, `/tools/revenue-per-hour/`, `/tools/tip-menu-builder/` pageviews | Leading indicator of usefulness. |
 | Corrections and questions received | Inbox and the log | The best trust signal the site has. Count them; log each. |
 | Own-channel growth | Telegram subscribers; r/mandyshouse members if confirmed | Slow and small at first. A start, not a verdict. |
-| Replies, citations and links | Manual monthly search; the log | New domains linking to a guide; a writer citing `/updates/`; a forum follow-up. |
+| Replies, citations and links | Manual monthly search; the log | New domains linking to a guide; a writer citing `/editorial/`; a forum follow-up. |
 
 Set the baseline in week 1, and only set numeric targets after four weeks of your own data.
 Do not import someone else's benchmark.
@@ -1128,6 +1129,6 @@ Checked 17 December 2026. None of these should be used in outreach until they ar
 
 Every other `mandys.house` URL in this playbook returned 200 on 17 December 2026: the guide
 hubs and every individual guide linked here, the three tools, the four topic hubs, the
-resources, `/editorial/`, `/corrections/`, `/updates/`, `/community/`, `/privacy/`,
+resources, `/editorial/`, `/contact/`, `/community/`, `/privacy/`,
 `/feed.xml`, the journal posts and the three live roundups. The only exceptions are the three
 pending resources and the items listed above.

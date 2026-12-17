@@ -6,9 +6,6 @@ description: "How to contact Mandy’s House: send a message through the form, e
 permalink: /contact/
 eyebrow: "Contact"
 next_steps:
-  - label: "Corrections log"
-    url: "/corrections/"
-    note: "Every confirmed error, dated."
   - label: "Editorial standards"
     url: "/editorial/"
     note: "Who writes this and how it is checked."
@@ -69,8 +66,7 @@ reply to every one.
 
 {% include contact-form.html %}
 
-Corrections are read before general email. I log every confirmed error in the
-[public corrections log]({{ '/corrections/' | relative_url }}).
+Corrections are read before general email. Confirmed errors are fixed at the source.
 
 ## What to write about
 
