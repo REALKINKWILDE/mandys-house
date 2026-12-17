@@ -67,6 +67,20 @@
 {%- assign seo_website_id = site.url | append: '/#website' -%}
 {%- assign seo_person_id = seo_person_url | append: '#person' -%}
 {%- assign seo_search_url = '/search/?q=' | absolute_url | append: '{search_term_string}' -%}
+{%- comment -%}
+  E-E-A-T properties for the two site-wide entities. Every value is already on
+  a visible page: the site description is the home/about copy, /editorial/ is
+  the publishing principles page, /corrections/ is the public corrections log,
+  the founder's role comes from _data/people.yml, and 2025 and the contact
+  address are on /about/ and /contact/. The logo is the raster brand tile
+  (512×512, opaque) rather than the SVG-only mark, because Google's
+  Organization guidance wants a crawlable raster image; the SVG stays in the
+  header and favicons.
+{%- endcomment -%}
+{%- assign seo_org_description = site.description | normalize_whitespace | strip -%}
+{%- assign seo_org_logo = '/assets/icons/icon-512.png' -%}
+{%- assign seo_person_data = site.data.people | where: 'key', 'stephen' | first -%}
+{%- assign seo_person_role = seo_person_data.role | default: '' -%}
 
 <title>{{ seo_title | escape }}</title>
 <meta name="generator" content="Jekyll v{{ jekyll.version }}">
@@ -121,9 +135,17 @@
     "@id": {{ seo_org_id | jsonify }},
     "name": {{ seo_site_title | jsonify }},
     "url": {{ site.url | append: '/' | jsonify }},
+    "description": {{ seo_org_description | jsonify }},
+    "foundingDate": "2025",
+    "email": "info@mandys.house",
+    "founder": {"@id": {{ seo_person_id | jsonify }}},
+    "publishingPrinciples": {{ '/editorial/' | absolute_url | jsonify }},
+    "correctionsPolicy": {{ '/corrections/' | absolute_url | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": {{ site.logo | absolute_url | jsonify }}
+      "url": {{ seo_org_logo | absolute_url | jsonify }},
+      "width": 512,
+      "height": 512
     },
     "sameAs": [
       {%- for link in site.social.links -%}
@@ -140,6 +162,11 @@
     "name": {{ site.author.display_name | default: site.author.name | jsonify }},
     "alternateName": {{ site.author.name | jsonify }},
     "url": {{ seo_person_url | jsonify }},
+    "description": {{ site.author.bio | jsonify }},
+    {%- if seo_person_role != '' %}
+    "jobTitle": {{ seo_person_role | jsonify }},
+    {%- endif %}
+    "worksFor": {"@id": {{ seo_org_id | jsonify }}},
     "sameAs": [
       {%- for link in site.author.sameAs -%}
         {{ link | jsonify }}{% unless forloop.last %},{% endunless %}

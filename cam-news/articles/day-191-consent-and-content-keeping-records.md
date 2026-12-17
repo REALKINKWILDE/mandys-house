@@ -13,25 +13,24 @@ Stripchat's Community Guidelines set out who may appear in a broadcast and in up
 
 ## The rule, in full
 
-- A model may not broadcast without passing identity verification (KYC) on the account the broadcast comes from.
-- Only people registered and verified on that specific account may appear in that account's broadcasts and content.
-- Verification on another account does not carry over.
+- A model must pass identity verification (KYC) on an account before broadcasting from that account.
+- Only people who are registered and verified on that specific account may appear in that account's broadcasts and content.
+- Verification on another account does not apply to this account.
 - Nobody may upload photos or videos of a person without that person's consent. The person must also be registered and verified on the account where the content appears.
-- Screens count as appearing. A video call, footage on a display or a photo on a screen falls under the same rule.
+- Screens count as appearing, so a video call, footage on a display or a photo on a screen falls under the same rule.
 - In a Group account, the Account Holder must be present on camera in every stream.
 
-The guidelines explain the logic: registration and verification are how Stripchat confirms consent. If a person is registered and verified on the account, the platform treats their participation as consensual. It does so unless there are clear signs of non-consensual filming or exploitation.
+The guidelines explain the logic: registration and verification are how Stripchat confirms consent. If a person is registered and verified on the account, the platform treats their participation as consensual. The platform does so unless there are clear signs of non-consensual filming or exploitation.
 
 ## The Account Holder
 
-An account with more than one registered person has one Account Holder. This is the lead model.
+An account with more than one registered person has one Account Holder, who is the lead model.
 
-- There can be only one per account.
-- Stripchat sets it automatically: the earliest registered model, or the first approved person on a new account.
-- The Account Holder cannot be changed.
-- The Account Holder must be present during all streams.
-- On independent accounts, payouts go only to the Account Holder. To pay someone else, the route is a studio account.
-- You can see who the Account Holder is in My documents.
+- An account can have only one Account Holder.
+- Stripchat sets the Account Holder automatically: the earliest registered model, or the first approved person on a new account.
+- You cannot change the Account Holder, and the Account Holder must be present during all streams.
+- On independent accounts, payouts go only to the Account Holder. If you want to pay someone else, use a studio account.
+- You can see the Account Holder in My documents.
 
 If you join an existing account as a second person, you join someone else's Account Holdership. Think about that before you agree.
 
@@ -42,18 +41,18 @@ Stripchat lets you remove the documents of people who are not the Account Holder
 - Independent model: open Documents, select Edit, find the person, then select Remove.
 - Studio-linked account: the studio does this through its studio profile, then My Models, then Edit and Remove.
 
-If a collaboration ends, the documents can come off the account.
+When a collaboration ends, you can remove the documents from the account.
 
 ## What to record
 
 For every shoot or collaboration, keep:
 
-- A written agreement. Messages are enough. Cover what is filmed, where it is published, what is excluded and how a takedown request works.
+- A written agreement. Messages are enough, so cover what is filmed, where the content is published, what is excluded and how a takedown request works.
 - Confirmation that each person was verified on this account, with a date.
 - The consent note for anything unusual.
 - The date and the places where the content was published.
 
-We recommend keeping these records for as long as the content exists, plus a year. Storage is cheap. Consent is hard to reconstruct 2 years later.
+We recommend keeping these records for as long as the content exists, plus 1 year, because consent is hard to reconstruct 2 years later.
 
 ## A simple record
 
@@ -68,25 +67,25 @@ Published: ______
 Takedown agreement: ______
 ```
 
-Six fields. It takes 30 seconds and answers most later questions.
+The record has 6 fields. It takes 30 seconds and answers most later questions.
 
 ## Cases that catch people
 
-- A friend in the background. Not verified on the account, so not permitted, even for a moment.
-- A video call on screen. Screens count.
-- Old content with a former collaborator. If they ask you to remove it now, the fair response is to remove it.
-- A joint account where one person leaves. The Account Holder cannot be removed, so the exit needs a plan.
-- Content made before verification. Consent does not replace the verification rule.
+- A friend in the background. The friend is not verified on the account, so the friend must not appear, even for a moment.
+- A video call on screen, because screens count as appearing.
+- Old content with a former collaborator. If the collaborator asks you to remove the content now, we recommend that you remove it.
+- A joint account where one person leaves. Nobody can remove the Account Holder, so plan the exit.
+- Content made before verification, because consent does not replace the verification rule.
 
 ## What a record does not cover
 
-A record does not give you permission to publish something later that was excluded from the agreement. It does not replace verification on the account. It also does not settle who owns a joint account or how its earnings are split.
+A record does not give you permission to publish content later that the agreement excluded. A record does not replace verification on the account. A record also does not settle who owns a joint account or how the earnings are split.
 
-Those points belong in the written agreement and, for a joint account, in local advice. A record shows what you agreed. It cannot create rights that were never agreed.
+Those points belong in the written agreement and, for a joint account, in local advice. A record shows what you agreed, but a record cannot create rights that nobody agreed.
 
 ## The legal side
 
-This article summarises Stripchat's published rules. It is not legal advice. Consent law varies by country, and some places ask for more than platform verification: written releases, age documents or specific notices. If you produce content with other people at any scale, ask for local advice once and build your records around it.
+This article summarises Stripchat's published rules, and the article is not legal advice. Consent law varies by country. Some places ask for more than platform verification, such as written releases, age documents or specific notices. If you produce content with other people at any scale, ask for local advice once and then build your records around that advice.
 
 ## Checklist
 

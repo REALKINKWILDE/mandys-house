@@ -10,77 +10,77 @@ status: "published"
 
 # Retention review: your numbers
 
-A month of retention work needs one page and one decision. Not a dashboard. Not a long plan. One page, 10 minutes, once a month.
+A month of retention work needs 1 page and 1 decision from you. The review is not a dashboard and not a long plan, because 1 page and 10 minutes once a month is enough.
 
-## The 5 numbers
+## The 5 numbers to record on the page
 
-Write these down and nothing else. Payers this month is the count from the Earnings page. Repeat payers is how many of them also paid last month. The repeat payer rate is number 2 divided by last month's payer count. Then count the returning viewers you can name, which is a real count of people you recognised. The last number is Fan Club renewals, if you run a Fan Club.
+Write these 5 numbers on the page and nothing else besides them. Payers this month is the count from the Earnings page, and repeat payers is how many of them also paid last month. The repeat payer rate is number 2 divided by last month's payer count. Then count the returning viewers you can name, which is a real count of people you recognised in chat. The last number is Fan Club renewals, if you run a Fan Club.
 
-That is the whole review. Everything else in this month's articles feeds these 5 numbers.
+That is the whole review, because everything else in this month's articles feeds these 5 numbers.
 
-## Why not more
+## Why the review uses 5 numbers only
 
-More numbers do not produce more decisions. A 15-row spreadsheet helps you avoid one question, which is whether the room is keeping people and what one thing should change. A review you can finish in 10 minutes is a review you will still run in month 6.
+More numbers do not produce more decisions. A 15-row spreadsheet helps you avoid 1 question, and the question is whether the room keeps people and what 1 thing can change. A review you can finish in 10 minutes is a review you will still run in month 6.
 
-## Where the numbers come from
+## Where the numbers come from on the site
 
-The payer count and the repeat payer count both come from the Paying Users tab. Filter to the current month, then count the rows. Fan Club renewals come from your subscriber list. Stripchat says these statistics update every 24 hours, so write the date next to each number.
+The payer count and the repeat payer count both come from the Paying Users tab. Filter the list to the current month, then count the rows in that month. Fan Club renewals come from your subscriber list, and Stripchat says these statistics update every 24 hours. Write the date next to each number on the page that month.
 
 ## Reading the 5 numbers
 
-- Repeat rate rising. Something works, so keep it.
-- Repeat rate flat. You are replacing people rather than keeping them.
-- Repeat rate falling. Check the schedule, the value and the mood in chat.
-- Named returning viewers up. The room is becoming a place.
-- Renewals up. The Fan Club perks are possible to deliver.
+- A rising repeat rate means something works, so keep doing the thing that works.
+- A flat repeat rate means you are replacing people rather than keeping people.
+- A falling repeat rate means check the schedule, the value and the mood in chat.
+- More named returning viewers means the room is becoming a place for people.
+- More renewals means the Fan Club perks are possible to deliver each month.
 
-Choose one reading. Do not make 5.
+Choose 1 reading from the 5 readings above, and do not make 5 readings at once.
 
-## Three questions from memory
+## Three questions from memory each month
 
-Numbers miss the human part, so answer these from memory. Who came back this month after time away? Who did you greet by name most often? Who did you fail to greet at all?
+Numbers miss the human part, so answer these 3 questions from your own memory. Who came back this month after time away from the room? Who did you greet by name most often? Who did you fail to greet at all?
 
-The third question usually tells you most. There is almost always a quiet person who comes every week and is never named.
+The third question usually tells you the most. There is almost always a quiet person who comes every week and is never named in chat.
 
-## Choose one change
+## Choose 1 change for the month
 
-Pick one item from last month's list of causes. Add or fix a ritual. Update the schedule panel. Deliver a Fan Club perk on a fixed date. Send one welcome-back message. Add blocked words for the phrase that keeps appearing in chat. Shorten a stream so the rhythm is sustainable.
+Pick 1 item from last month's list of causes and change 1 thing only this month. Add or fix a ritual, or update the schedule panel. Deliver a Fan Club perk on a fixed date, or send 1 welcome-back message. Add blocked words for the phrase that keeps appearing in chat, or shorten a stream so the rhythm is sustainable.
 
-One change. Run it for a month, then check whether the repeat rate moved. Do not change 2 things at once, because you will not know which one worked.
+One change is the rule for the month and for the review. Run the change for a month, then check whether the repeat rate moved. Do not change 2 things at once, because you will not know which change worked.
 
-## What to stop
+## What to stop doing this month
 
-- Chasing one lapsed viewer. It is not a plan, and it often reads badly.
-- Adding a tier or a perk when the free part of your room is the problem.
-- Comparing this month with December.
-- Reading the numbers every night. They change too slowly to help daily.
+- Stop chasing 1 lapsed viewer, because chasing is not a plan and it often reads badly.
+- Stop adding a tier or a perk when the free part of your room is the problem.
+- Stop comparing this month with December or with a holiday week.
+- Stop reading the numbers every night, because the numbers change too slowly to help daily.
 
-## If the rate falls
+## If the rate falls on the page
 
-A fall is not always a problem. Check 3 things before you change anything. Did you stream fewer nights? Did a regular tell you they were busy? Did you change the definition of "returned"? If any answer is yes, the rate may describe the month rather than the room.
+A fall is not always a problem, so check 3 things before you change anything in the room. Did you stream fewer nights? Did a regular tell you they were busy? Did you change the definition of "returned"? If any answer is yes, the rate may describe the month and not the room.
 
-## A realistic baseline
+## A realistic baseline for year 1
 
-A repeat rate below 50% is common in a first year, because a small audience has many one-time buyers. That is not a diagnosis.
+A repeat rate below 50% is common in a first year, because a small audience has many one-time buyers in it. That rate is not a diagnosis of your room.
 
-Direction over 3 months matters more than one month. A rate that moves from 35% to 45% over a quarter is real progress, even when both numbers look low.
+Direction over 3 months matters more than 1 month. A rate that moves from 35% to 45% over a quarter is real progress, even when both numbers look low.
 
 ## Once a year
 
-Lay 12 months side by side and ask 4 questions. Is the repeat rate higher than it was? Are there more regulars you can name? Is the room easier to run than it was? Is the rhythm sustainable?
+Lay 12 months side by side and ask 4 questions about the whole year. Is the repeat rate higher than it was? Are there more regulars you can name? Is the room easier to run than it was? Is the rhythm sustainable?
 
-If 3 of the 4 answers are yes, the account is healthy, whatever the income chart did.
+If 3 of the 4 answers are yes, the account is healthy, whatever the income chart did that year.
 
 ## Checklist
 
-- [ ] Five numbers recorded.
-- [ ] One reading chosen.
-- [ ] Three questions answered from memory.
-- [ ] One change chosen.
-- [ ] One habit stopped.
-- [ ] Three-month direction checked.
-- [ ] Next review date set.
-- [ ] No nightly number watching.
+- [ ] Five numbers recorded on 1 page with the date of each.
+- [ ] One reading chosen from the list of 5 readings.
+- [ ] Three questions answered from memory, honestly.
+- [ ] One change chosen for the next month and written down.
+- [ ] One habit stopped at the same time as the change.
+- [ ] Three-month direction checked before judging the rate.
+- [ ] Next review date set in the calendar for the same week.
+- [ ] No nightly watching of the numbers during this month.
 
 ## Sources
 

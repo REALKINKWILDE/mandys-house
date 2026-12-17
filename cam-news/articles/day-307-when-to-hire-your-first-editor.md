@@ -4,100 +4,89 @@ date: "2027-10-06"
 updated: "2027-10-06"
 category: "Business & Scaling"
 title: "When to hire your first editor"
-description: "Editing is usually the first task worth handing over. How to test whether you have a real bottleneck, what to delegate, and how to protect your privacy."
+description: "Editing is often the first task worth handing to someone else. Test whether editing is the real limit, decide what to delegate, and protect your privacy."
 status: "published"
 ---
 
 # When to hire your first editor
 
-Editing is usually the first task worth delegating. Editing is repetitive, it happens away from the live room, and it can be handed over with a clear brief. Editing is also the first place where hiring too early wastes money and hiring too late burns you out. Let a bottleneck drive the decision, not a feeling that you should be scaling.
+Editing is often the first task that a performer hands to someone else. The work repeats, it happens away from the live room, and you can explain the task in a short brief. Editing is also the first place where hiring too early costs money and hiring too late costs health.
 
-## The bottleneck test
+## Name the task that limits your output
 
-Name the constraint before you hire anyone. Ask:
+We recommend that you name the task that limits your output before you pay anyone. Ask 4 questions about your own week. Each question needs an honest answer.
 
-- What task stops me from doing the thing only I can do?
-- If this task vanished, would income or quality actually rise?
-- Is the task repeatable enough to describe in a document?
-- Can I afford the cost for 3 months without relying on growth?
+- Which task stops you from doing the work that only you can do?
+- If this task disappeared from your week, would your income or quality rise?
+- Can you describe the task in a document that another person could follow?
+- Can you pay the cost for 3 months without relying on growth?
 
-If editing is the answer to the first 2 questions, you have a case. If the answer is "I am tired", the fix may be hours rather than headcount.
+If the answer to the first 2 questions is editing, you have a reason to hire. If the honest answer is that you are tired, fewer hours may help more than a new contract.
 
-## Signs it is time
+## Signs that the time has come
 
-- Editing eats hours you would rather spend streaming or resting.
-- Raw footage builds up faster than you publish it.
-- Edits are rushed, inconsistent, or skipped on busy weeks.
-- Output is limited by editing capacity, not by recording capacity.
-- You can pay for it from an average month, not only from a peak.
+- Editing takes hours that you would rather spend streaming or resting.
+- Recorded footage builds up faster than you publish it each week.
+- Edits are rushed, inconsistent, or skipped completely when the week is busy.
+- Publishing is limited by editing capacity and not by recording capacity.
+- You can pay an editor from an average month, not only from a peak month.
 
-## What to delegate first
+## What to hand over first
 
-Start with the least sensitive and most repetitive work.
+Start with the work that repeats most often and deals with the least sensitive material.
 
-- Cutting short clips from longer recordings.
-- Captions and subtitles.
-- Thumbnails and simple graphics.
-- Formatting the same asset for different destinations.
-- Basic audio and colour cleanup.
+- Cutting short clips from longer recordings and choosing the best 3 moments.
+- Captions and subtitles for each clip, in the style that you use now.
+- Thumbnails and simple graphics that match the colours on your profile.
+- Formatting the same asset in different sizes for different pages or albums.
+- Basic audio and colour correction, such as removing background noise and fixing dark footage.
 
 ## What to keep
 
-- **Final approval.** Nothing publishes without your sign-off.
-- **Brand decisions.** Voice, boundaries, and visual identity stay yours.
-- **Anything sensitive.** Private material, identifiers, and account credentials.
+- Final approval, because nothing publishes without your sign-off on the file.
+- Brand decisions, including your voice, your boundaries, and your visual style.
+- Sensitive material such as private recordings, personal identifiers, and account access.
 
-## Hire in a controlled way
+## Hire in controlled steps
 
-1. Write a 1-page brief. State the output, the length, the style, and the deadline.
-2. Run a paid trial batch of 2 or 3 assets, not a whole month.
-3. Check the work against the brief, not against your taste in the moment.
-4. Agree terms in writing: scope, rate, turnaround, confidentiality, and who owns the output.
-5. Limit access. Share only what the task needs, with the smallest permission available.
+1. Write a 1-page brief that states the output, the length, the style, and the deadline.
+2. Pay for a trial batch of 2 or 3 assets instead of a whole month of work.
+3. Check the work against the brief rather than against your mood that day.
+4. Agree the terms in writing, including scope, rate, turnaround, confidentiality, and ownership.
+5. Limit access, and share only the files that the task needs.
 
-## The privacy question
+## Treat privacy as part of the decision
 
-An editor sees raw material, which is a real disclosure. Treat it as a privacy decision, not only a staffing one.
+An editor sees raw footage, so hiring an editor is also a privacy decision. We recommend that you use a written confidentiality agreement that fits your country. Prefer a named contractor with a record of past work over an account with no history. Do not give account passwords to anyone, and use the narrowest access that your tools allow. Agree in advance what happens to the files when the work ends.
 
-- Use a confidentiality agreement that fits your jurisdiction.
-- Prefer a named contractor over an anonymous marketplace account.
-- Do not hand over account passwords. Use scoped access where the tools allow it.
-- Agree in advance what happens to the files when the work ends.
+This article gives general information only, so a contract that works where you live needs a local professional.
 
-This is general guidance, not legal advice. For a contract that binds where you live, ask a local professional.
+## Measure the result after 1 month
 
-## Measure the decision
-
-After a month, compare:
-
-- Hours of your time recovered.
-- Volume published.
-- Quality, judged against the brief.
-- Net cost after the extra output.
-
-If the numbers do not improve, the problem was the brief, not the person.
+Compare the hours of your time that you recovered with the hours you spent managing the editor. Compare the volume that you published this month with last month's volume. Judge quality against the brief, and subtract the fee from the extra income. If the numbers do not improve, the brief was probably the problem and not the person.
 
 ## Common mistakes
 
-- Hiring before a bottleneck exists, which adds cost and coordination.
-- No brief, so the editor guesses and you rewrite everything.
-- Careless access, such as shared passwords and open drives.
-- No written terms, so disagreements become guesswork.
-- Judging one bad file as a bad hire. Use a trial batch and a clear standard.
+- Hiring before a limiting task exists, which adds cost and coordination work.
+- Writing no brief, so the editor guesses and you edit everything again.
+- Sharing passwords or open folders because a proper permission takes time.
+- Agreeing no terms in writing, so a disagreement becomes a guess.
+- Judging a hire on 1 weak file instead of a paid trial with a clear standard.
 
 ## Checklist
 
-- [ ] Bottleneck named and confirmed.
-- [ ] Affordability checked against the average month.
-- [ ] First tasks listed.
-- [ ] One-page brief written.
-- [ ] Paid trial batch agreed.
-- [ ] Written terms including confidentiality.
-- [ ] Access limited to what the task needs.
-- [ ] Results measured after one month.
+- [ ] The task that limits your output is named and confirmed in writing.
+- [ ] Affordability is checked against an average month and not a peak month.
+- [ ] The first tasks for the editor are listed in order of difficulty.
+- [ ] A 1-page brief states the output, the length, the style, and the deadline.
+- [ ] A paid trial batch of 2 or 3 assets is agreed before a longer contract.
+- [ ] Written terms cover scope, rate, confidentiality, and ownership of the files.
+- [ ] Access is limited to the files that the task needs.
+- [ ] Results are compared with last month after 1 month of work.
 
 ## Sources
 
-- Stripchat Help Centre — [How to record your public shows and edit recordings](https://support.stripchat.com/hc/en-us/articles/33839519850385-How-to-record-your-public-shows-and-edit-recordings) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre: [How to record your public shows and edit recordings](https://support.stripchat.com/hc/en-us/articles/33839519850385-How-to-record-your-public-shows-and-edit-recordings) explains recording and editing your shows (checked 17 December 2026).
+- Stripchat Help Centre: [Recording of public shows](https://support.stripchat.com/hc/en-us/articles/4410734202385-Recording-of-public-shows) explains the recording settings for public shows (checked 17 December 2026).
+- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) is the rule document to check before you describe any restriction (checked 17 December 2026).
+

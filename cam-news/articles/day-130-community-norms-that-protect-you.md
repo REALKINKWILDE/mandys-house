@@ -4,86 +4,82 @@ date: "2027-04-12"
 updated: "2027-04-12"
 category: "Retention"
 title: "Community norms that protect you"
-description: "A room takes its tone from small choices you make early. These are the norms and tools that keep a chat room safe and calm."
+description: "A chat room takes its tone from small choices you make early. These are the norms and the tools that keep a room safe and calm."
 status: "published"
 ---
 
 # Community norms that protect you
 
-A room takes its tone in the first few minutes. Small choices keep that tone. Models who last decide what their room is like, instead of finding out on a bad night.
+A chat room takes its tone in the first few minutes of a stream. Small choices keep that tone over many months, and models who last decide what the room is like instead of learning on a bad night.
 
-## State the norms
+## State the norms in writing
 
-You do not need a long rule list. You need 3 or 4 short sentences in a place people read:
+You do not need a long rule list, because 3 or 4 short sentences are enough. Put the sentences in places that people actually read.
 
 - In your Topic: "No personal questions." Or: "Be kind, or be quiet."
-- In a profile panel: the longer version.
+- In a profile panel: the longer version of the same rules.
 - At the start of a stream: "Same rules as always. Be decent, and no personal questions."
 
-Make the norms about behaviour, not about people. "No slurs, no personal questions, no demands on my time" describes a room. "No weirdos" describes a mood.
+Make the norms about behaviour rather than about people. "No slurs, no personal questions, no demands on my time" describes a room, while "no weirdos" describes a mood.
 
-## The tools and their jobs
+## The tools and the job of each tool
 
-Stripchat gives you more tools than many models use. It helps to know what each one does.
+Stripchat gives you more tools than many models use, and each tool has a clear job in the room.
 
-Ban and mute. You can use these from the chat, the user list, Messages or the earnings page. You can ban for 24 hours, 30 days or forever, and you choose a reason. Stripchat deletes all previous tips and comments from that user in the chat. You can unban or unmute later from Banned & Muted Users.
+Ban and mute. You can use these from the chat, the user list, Messages or the earnings page. You can ban for 24 hours, 30 days or forever, and you choose a reason from a list. Stripchat deletes all previous tips and comments from that user in the chat. You can unban or unmute later from Banned & Muted Users.
 
-Blocked Words & Phrases. You can add up to 300 words and phrases in any language. Stripchat hides messages with those words from you and from everyone else. The sender is not told.
+Blocked Words & Phrases. You can add up to 300 words and phrases in any language. Stripchat hides messages with those words from you and from everyone else, and the sender is not told. Use the filter for slurs, and also add your real name, your contact details, your city and your address.
 
-Use this for slurs. Also add your real name, your contact details, your city and your address.
+Hiding Grey users' messages. A switch in chat settings hides messages from users who have not bought tokens. Stripchat warns that the switch may reduce chat activity, so the switch is a trade and not a free win.
 
-Hiding Grey users' messages. A switch in chat settings hides messages from users who have not bought tokens. Stripchat warns that this may reduce chat activity. It is a trade, not a free win.
+Who can chat. Under My Show Controls, you can limit chat to users who have bought tokens or subscriptions. You can also limit chat to registered users with verified emails, and the Help Centre recommends the second option.
 
-Who can chat. Under My Show Controls, you can limit chat to users who have bought tokens or subscriptions. You can also limit it to registered users with verified emails. The Help Centre recommends the second option.
+Clear chat. This option removes messages from the room when the chat has become difficult to read.
 
-Clear chat. This removes messages from the room when the chat has become difficult to read.
+Report. You can report a message, a broadcast, content or a profile, and the Help Centre lists action times for each route. A message takes 5 to 15 minutes, a model or uploaded content takes 1 to 2 hours, and the report form takes 24 hours. The Help Centre also warns that too many reports in a short time can lead to penalties.
 
-Report. You can report a message, a broadcast, content or a profile. The Help Centre lists action times for each route.
+## Protect privacy and respect in the room
 
-A message takes 5 to 15 minutes. A model or uploaded content takes 1 to 2 hours. The report form takes 24 hours. The Help Centre also warns that too many reports in a short time can lead to penalties.
+Write these 3 norms down and apply them without exceptions.
 
-## Protect privacy and respect
+- No personal questions about where you live, about your family or about your day job.
+- No arrangements to meet, because Stripchat's guidelines do not allow in-person meetings through the platform.
+- No sharing of another viewer's details, including jokes at that viewer's expense.
 
-Write these norms down and apply them:
+A room where these norms hold feels safe, and a room where the norms are debated feels like work.
 
-- No personal questions about where you live, your family or your day job.
-- No arrangements to meet. Stripchat's guidelines do not allow you to arrange in-person meetings through the platform.
-- No sharing of another viewer's details, including jokes at their expense.
+## The first test of a norm
 
-A room where these norms hold feels safe. A room where they are debated feels like work.
+Someone will test the norms within a few weeks of the rule going up. Your response matters more than the rule itself.
 
-## The first test
+- Act early, because the first slur or the first "where do you live" is the moment to act.
+- Act briefly and do not give a lecture. Say "Not in here" and use mute.
+- Act the same way each time, because the response must not depend on the person or on the size of the tip.
 
-Someone will test the norms within a few weeks. Your response matters more than the rule.
+A rule that applies only to people you dislike is not a norm, because the rule is a preference.
 
-- Act early. The first slur or the first "where do you live" is the moment to act.
-- Act briefly. Do not give a lecture. Say "Not in here" and use mute.
-- Act the same way each time. The response should not depend on who the person is or how much they tip.
+## The administrator safety net
 
-A rule that applies only to people you dislike is not a norm. It is a preference.
+Administrators monitor Stripchat's site, and you can recognise them by a blue colour and an "Admin" note. In profiles and private messages, a small star follows their name, and administrators can visit a room at any time without warning.
 
-## The admin safety net
-
-Administrators monitor Stripchat's site. You can recognise them by a blue colour and an "Admin" note. In profiles and private messages, a small star follows their name. They can visit a room at any time without warning.
-
-One line from the Help Centre is worth remembering: an administrator will never ask for your password. Anyone who asks is not an administrator.
+One line from the Help Centre is worth remembering: an administrator will never ask for your password. Anyone who asks for your password is not an administrator.
 
 ## When the room is the problem
 
-A night can go badly. A group may attack one person, or someone may keep pushing a boundary. You can end the stream.
+A night can go badly, because a group may attack one person or one viewer may keep pushing a boundary. You can end the stream at any point during the night.
 
-You do not owe anyone an explanation. Stop the stream, clear the chat, and ban the accounts. You can start again next time.
+You do not owe anyone an explanation for ending a stream. Stop the stream, clear the chat, and ban the accounts involved. You can start again with the room on your next stream.
 
 ## Checklist
 
-- [ ] Three or four norms written down.
-- [ ] Norms visible in the Topic and in a panel.
+- [ ] Three or four norms written down in plain sentences.
+- [ ] Norms visible in the Topic and in a profile panel.
 - [ ] Blocked words include personal details, not only slurs.
-- [ ] Chat restriction chosen on purpose.
-- [ ] Ban and mute used early and each time.
-- [ ] Report route known and not overused.
-- [ ] Admin identification understood.
-- [ ] Permission to end a bad stream accepted.
+- [ ] Chat restriction chosen on purpose for the room size.
+- [ ] Ban and mute used early and at each test.
+- [ ] Report route known and not overused on small things.
+- [ ] Admin identification understood by you and by regulars.
+- [ ] Permission to end a bad stream accepted without guilt.
 
 ## Sources
 

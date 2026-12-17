@@ -9,55 +9,54 @@ description: "The earnings page shows four panels, a token history and a paying 
 reading_time: 4
 layout: post
 ---
-The earnings page has four panels, two tabs and more numbers than most new models expect.
-You can read the useful part in two minutes if you know what each panel measures.
+The earnings page has 4 panels, 2 tabs and more numbers than most new models expect. You
+can read the useful part in 2 minutes if you know what each panel measures.
 
 ## The conversion to remember
 
-Stripchat states that one token is worth USD 0.05 to the model. So 1,000 tokens is USD
+Stripchat states that 1 token is worth USD 0.05 to the model, so 1,000 tokens is USD 50.
+Convert a figure to money before you judge the figure, because a token number looks larger
+than the money it represents.
 
-50. Convert a figure to money before you judge it, because a token number looks larger
-than the amount behind it.
+## The 4 panels
 
-## The four panels
-
-- **My Rating:** your StripScore, with a progress bar toward the ideal value.
-- **Followers:** the total number of users who have you in their Favorites.
-- **Private Show Rating:** the average score from viewers, on a scale of 1 to 5, with the
+- My Rating: your StripScore, with a progress bar toward the ideal value.
+- Followers: the total number of users who have you in their Favorites.
+- Private Show Rating: the average score from viewers, on a scale of 1 to 5, with the
   number of votes.
-- **My Performance:** your average hourly income, based on the tokens you earned in your
-  last 30 hours of broadcasts.
+- My Performance: your average hourly income, based on the tokens you earned in your last
+  30 hours of broadcasts.
 
-## The two tabs
+## The 2 tabs
 
-"Tokens History" lists earnings by transaction. "Paying Users" lists them by viewer. It
-shows the source of each tip, such as a public tip, a private show or spy mode. It also
-shows the date of the last tip and the total. The second tab is the more useful one for
-planning, because it shows who returns.
+"Tokens History" lists earnings by transaction. "Paying Users" lists earnings by viewer.
+The "Paying Users" tab shows the source of each tip, such as a public tip, a private show or
+spy mode. The "Paying Users" tab also shows the date of the last tip and the total. The
+"Paying Users" tab is the more useful tab for planning, because the tab shows who returns.
 
 ## Payouts: check the current page
 
 Payouts follow a published schedule, and the details are worth checking rather than
 remembering.
 
-- Stripchat sends payouts every Tuesday. International Wire Transfer is sent every other
-  Tuesday.
+- Stripchat sends payouts every Tuesday. Stripchat sends International Wire Transfer every
+  other Tuesday.
 - A payout covers tokens earned from Monday 00:00 to Sunday 23:59 UTC.
-- If you change your payment settings on Monday or Tuesday, that week's payout is
-  cancelled and moves to the following week.
-- Minimums differ by method. Stripchat's current table ranges from no minimum for Yoursafe
-  to USD 500 for International Wire Transfer.
-- Delivery time differs too. Paxum, Cosmo Payment and Yoursafe arrive instantly, crypto
-  arrives within a few hours, and bank and card routes take business days.
+- If you change your payment settings on Monday or Tuesday, Stripchat cancels that week's
+  payout and moves the payment to the following week.
+- Minimum amounts differ by method. Some methods have no minimum, and other methods have a
+  minimum in the hundreds of USD.
+- Delivery time differs too. Some methods deliver within hours, and bank routes can take
+  business days.
 
-Payment Settings is the authority for what your account can use. Stripchat's help
-articles list the current methods, minimums and delivery times, and they can change.
+Payment Settings is the authority for what your account can use. Stripchat's help articles
+list the current methods, minimums and delivery times, and the list can change.
 
 ## Keep records
 
 You can download a payout report as a PDF from the Payment History page. Stripchat also
 offers self-billing invoices through Payment History. Keep the reports, because you will
-need them for your own records.
+need the reports for your own records.
 
 Stripchat states that models are not employees of the platform. Models declare their own
 earnings and file their own tax forms. Tax rules differ by country, so check official
@@ -65,23 +64,25 @@ local guidance or ask a qualified adviser.
 
 ## A quick reading order
 
-If you have two minutes, read the page in this order. Check income per hour first,
-because it is the figure that pays you. Check followers second, because they predict next
-week. Check the private show rating third, and look at the vote count beside it. Leave the
-total tokens until last, because it is the least useful number on the screen.
+If you have 2 minutes, read the page in this order. Check income per hour first, because
+income per hour is the figure that pays you. Check followers second, because followers
+predict next week. Check the private show rating third, and look at the vote count beside
+the rating. Leave the total tokens until last, because total tokens is the least useful
+number on the screen.
 
 ## Disputes and deductions
 
-Payment issues happen on every platform. Stripchat publishes how it handles them, and the
-detail matters.
+Payment issues happen on every platform. Stripchat publishes how the platform handles
+payment issues, and the detail matters.
 
 - Keep your records accurate enough to answer a question.
-- Never accept payment outside tokens for platform activity. Stripchat prohibits it.
+- Never accept payment outside tokens for platform activity. Stripchat prohibits other
+  payments.
 - Report suspicious behaviour through the platform's own channels.
 
 ## Turn the page into a decision
 
-Ask four questions:
+Ask 4 questions:
 
 1. What was my income per hour this week?
 2. Which offer earned the most?
@@ -90,25 +91,25 @@ Ask four questions:
 
 ## Build the habit
 
-Log four figures weekly in a simple sheet: hours, tokens, money, and money per hour. Five
-minutes a week turns a confusing page into something you can steer with.
+Log 4 figures weekly in a simple sheet: hours, tokens, money, and money per hour. 5
+minutes a week turns a confusing page into a record you can use.
 
 ## Common mistakes
 
-- Celebrating tokens without converting them.
+- Celebrating tokens without converting the tokens to money.
 - Ignoring the hourly figure.
 - Choosing a payout method whose minimum you never reach.
-- Panicking at one slow week without looking at four weeks.
+- Panicking at 1 slow week without looking at 4 weeks.
 - Guessing at payout dates instead of checking the current page.
 
 ## Checklist
 
-- [ ] Tokens converted to money.
-- [ ] Income per hour calculated.
-- [ ] Payout method and minimum confirmed in Payment Settings.
-- [ ] Deductions reviewed.
-- [ ] Weekly log started.
-- [ ] Payout report downloaded for my records.
+- [ ] Tokens are converted to money.
+- [ ] Income per hour is calculated.
+- [ ] The payout method and minimum are confirmed in Payment Settings.
+- [ ] Deductions are reviewed.
+- [ ] A weekly log is started.
+- [ ] A payout report is downloaded for my records.
 
 ## Sources
 

@@ -9,7 +9,7 @@ description: "The public show is free and the paid layers sit around it. How the
 reading_time: 4
 layout: post
 ---
-Most cam rooms work on the same model. The public show is free, and the paid layers sit around it. The structure explains many pricing decisions, so it is worth understanding.
+Most cam rooms work on the same model. The public show is free, and the paid layers sit around the public show. The structure explains many pricing decisions, so the structure is worth understanding.
 
 ## The layers
 
@@ -26,44 +26,44 @@ The free layer does real work. A viewer watches before spending, and the public 
 
 ## Where the money moves
 
-Imagine 100 viewers across one evening. Example: 90 never spend, 9 send a small tip, and 1 books a private show. Those numbers are illustrative, not a forecast.
+Imagine 100 viewers across one evening. Example: 90 viewers never spend, 9 viewers send a small tip, and 1 viewer books a private show. Those numbers are illustrative, not a forecast.
 
-A room with that pattern is working. The pattern also shows why "nobody tips" is often a description of the 90, not a failure of the 9. Most viewers watch for free, in every room on the platform.
+A room with that pattern is working. The pattern also shows why "nobody tips" is often a description of the 90 viewers and not a failure of the 9 viewers. Most viewers watch for free, in every room on the platform.
 
-Three levers can change the result:
+3 levers can change the result:
 
-- **Arrivals.** How many people find the room at all.
-- **Conversion.** What share of arrivals spend something.
-- **Value per payer.** How much each paying viewer spends.
+- Arrivals: how many people find the room at all.
+- Conversion: what share of arrivals spend something.
+- Value per payer: how much each paying viewer spends.
 
 Each lever needs different work. Discovery comes from your profile, your tags and your schedule. Conversion comes from your Tip Menu and your first minutes. Value per payer comes from your prices and your offers.
 
 ## The Tip Menu is the hinge
 
-Stripchat's Tip Menu is where free attention becomes paid attention. A viewer selects an activity and pays for it at the same moment. The Help Centre says you can add up to 50 custom activities and save up to 5 presets.
+Stripchat's Tip Menu is where free attention becomes paid attention, because a viewer selects an activity and pays for the activity at the same moment. The Help Centre says you can add up to 50 custom activities and save up to 5 presets.
 
-The Help Centre also states a rule you must know. Once a viewer pays for a Tip Menu item, you are obliged to perform it. The Community Guidelines treat a missing performance as a violation.
+The Help Centre also states a rule that you must know. Once a viewer pays for a Tip Menu item, you are obliged to perform the item. The Community Guidelines treat a missing performance as a violation.
 
-The rule should shape what you list. List only activities you are willing and able to perform, including on a slow night. If you cannot perform a paid item, the Guidelines give you 2 options: agree an alternative with the viewer, or refund. You can refund through the Earnings page within 20 minutes.
+The rule should shape what you list. List only activities that you are willing and able to perform, including on a slow night. If you cannot perform a paid item, the Guidelines give you 2 options: agree an alternative with the viewer, or refund the tokens. You can refund tokens through the Earnings page within 20 minutes.
 
 The menu also needs to be readable:
 
-- Describe each item so a stranger understands it.
+- Describe each item so that a stranger understands the item.
 - Keep the cheapest items easy to say yes to.
 - Make the expensive items clearly different, not just more of the same.
-- Check the menu on a phone screen, because many viewers use one.
+- Check the menu on a phone screen, because many viewers use a phone.
 
 ## Why freemium works, and where it strains
 
-Free viewing lets a viewer build a habit. A room with people in it also looks more active than an empty one. Both effects help you.
+Free viewing lets a viewer build a habit. A room with people in the room also looks more active than an empty room, and both effects help you.
 
-The strain comes from expectations. If an activity is free on Monday, it feels like a free activity on Friday. The first time you charge for something, a viewer may treat it as a loss rather than a price.
+The strain comes from expectations. If an activity is free on Monday, the activity feels like a free activity on Friday. The first time you charge for something, a viewer may treat the charge as a loss rather than a price.
 
-## Two lists worth writing
+## 2 lists worth writing
 
-Write a list of what is always free. A greeting, ordinary chat and your public album belong there. Keep that list stable and generous.
+Write a list of what is always free. A greeting, ordinary chat and your public album belong on that list, so keep the list stable and generous.
 
-Then write a list of what is never free. Your private show, your paid albums and custom requests belong there. Hold the second list even when a viewer asks politely.
+Then write a list of what is never free. Your private show, your paid albums and custom requests belong on that list, so hold the second list even when a viewer asks politely.
 
 Both lists stop you negotiating live. A quick look at your own notes answers the question faster than a conversation in chat.
 
@@ -84,13 +84,13 @@ If converters rise while tips stay flat, your prices may be too low. If views ri
 - [ ] Cheapest items easy to accept.
 - [ ] Every item safe and possible to perform.
 - [ ] Refund route known, within 20 minutes.
-- [ ] Converters counted, not only tips.
+- [ ] Converters counted as well as tips.
 - [ ] Repeat payers tracked.
 
 ## Sources
 
-- Stripchat Help Centre: [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
-- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre: [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
-- Stripchat Help Centre: [How to make money on Stripchat: ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
-- Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
+- Stripchat Help Centre — [How to make money on Stripchat: ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).

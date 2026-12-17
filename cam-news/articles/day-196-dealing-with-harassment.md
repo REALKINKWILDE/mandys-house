@@ -7,72 +7,68 @@ title: "Dealing with harassment"
 description: "Harassment in this work is common, and it is not a sign that you are doing something wrong. Here is how to handle it, protect your peace and keep records."
 status: "published"
 ---
-
 # Dealing with harassment
 
-Harassment in this work is common. It is not a sign that you did something wrong. What changes is how fast it stops, and that depends on tools and decisions, not on personality.
+Harassment in this work is common, and it is not a sign that you did something wrong. What changes is how fast the harassment stops, and that speed depends on tools and decisions.
 
 ## Name the pattern early
 
-The most useful skill is to spot the pattern before it grows:
+The most useful skill is to spot the pattern before the pattern grows:
 
 - Someone tests the same boundary again after a clear no.
 - Insults start as jokes, then become opinions, then become claims.
 - Several accounts send the same message at the same time.
 - Attention follows you to other sites, or to people around you.
-- Threats arrive, open or implied. Self-harm used as pressure counts.
+- Threats arrive, open or implied, and self-harm used as pressure counts.
 
 You do not have to decide whether the behaviour "counts" as harassment. Ask one question: do you want this person in your room? That decision is yours.
 
 ## The 4 tools, in order
 
-**1. Say it once.** Use one sentence: "That is not okay here. Stop." Do not debate. Most testing stops at this point, because most of it is a test.
+1. Say it once. Use one sentence: "That is not okay here. Stop." Do not debate, because most testing stops at this point.
+2. Mute or ban. You can mute or ban from chat, from the user list, from Messages or from the Earnings page. You pick a reason from the list that appears, and the durations are 24 hours, 30 days or forever. A ban removes that user's earlier tips and comments from the chat. You can undo a ban later from Banned & Muted Users.
+3. Filter the noise. Stripchat's [Blocked Words & Phrases filter](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) hides messages that contain words you choose. You can add up to 300 words or phrases, in any language, and the sender is not told. Use the filter for slurs, your real name, your address and your city.
+4. Report. You can report messages, broadcasts, photos, videos and profiles. The Help Centre gives rough action times. A message takes 5 to 15 minutes, a profile or uploaded content takes 1 to 2 hours, and the report form takes 24 hours. A person reviews each report.
 
-**2. Mute or ban.** You can mute or ban from chat, from the user list, from Messages, or from the Earnings page. The durations are 24 hours, 30 days or forever. You pick a reason from a list. A ban removes that user's earlier tips and comments from the chat. You can undo a ban later from Banned & Muted Users.
-
-**3. Filter the noise.** Stripchat's [Blocked Words & Phrases filter](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) hides messages that contain words you choose. You can add up to 300 words or phrases, in any language. The sender is not told. Use the filter for slurs, your real name, your address and your city.
-
-**4. Report.** You can report messages, broadcasts, photos, videos and profiles. The Help Centre gives rough action times. A message takes 5 to 15 minutes. A profile or uploaded content takes 1 to 2 hours. The report form takes 24 hours. A person reviews each report.
-
-The same Help Centre article adds two warnings. Sending many reports in a short time can lead to penalties, and you can report a maximum of 10 models per day. Reporting a model who is in your Favorites also removes that model from your Favorites.
+The same Help Centre article adds 2 warnings. Sending many reports in a short time can lead to penalties, and you can report a maximum of 10 models per day. Reporting a model who is in your Favorites also removes that model from your Favorites.
 
 ## Settings for the whole room
 
-Sometimes the problem is not one person. The room itself is too hot.
+Sometimes the problem is not one person, because the whole room is loud and hostile.
 
-- **Who can chat.** You can limit chat to users who bought tokens, or to registered users with a confirmed email address. The Help Centre recommends the second option.
-- **Hide Grey users' messages.** This quiets the room, but it may reduce chat activity.
-- **Clear chat.** Use this when the room has become unusable.
-- **End the stream.** This is always allowed. You owe nobody an explanation.
+- Who can chat. You can limit chat to users who bought tokens, or to registered users with a confirmed email address. The Help Centre recommends the second option.
+- Hide Grey users' messages. This option quiets the room, but it may reduce chat activity.
+- Clear chat. Use this option when the room has become unusable.
+- End the stream. You can always end the stream, and you owe nobody an explanation.
 
 ## When it leaves the platform
 
-If harassment involves threats, doxxing or contact in real life, treat it as a safety matter.
+If harassment involves threats, doxxing or contact in real life, treat the situation as a safety matter.
 
 - Keep records: screenshots, usernames, dates and the exact words.
 - Tell someone who can help you in practice.
-- Get local advice. Harassment, stalking and privacy laws differ by country, and in many places the police are the right route for a threat.
-- Secure your accounts: change passwords, check two-factor authentication, review connected apps.
+- Get local advice, because harassment, stalking and privacy laws differ by country. In many places the police are the right route for a threat.
+- Secure your accounts: change passwords, check two-factor authentication and review connected apps.
 - Publish less while it is happening.
 
-A platform report and a legal report are different things. You can use both. Do not assume that a platform action settles a criminal matter.
+A platform report and a legal report are different things, and you can use both. Do not assume that a platform action settles a criminal matter.
 
 ## What not to do
 
-- Do not argue in public. An argument gives the person an audience and a record.
-- Do not quote-post or shame with screenshots. It spreads the content and invites more people.
+- Do not argue in public, because an argument gives the person an audience and a record.
+- Do not quote-post or shame with screenshots, because the post spreads the content and invites more people.
 - Do not engage "to understand". You do not need to understand.
 - Do not delete your evidence to feel better.
-- Do not let one person's behaviour reshape your room. The block button exists for this reason.
+- Do not let one person's behaviour reshape your room. Use the block button for this reason.
 
 ## After it stops
 
-Harassment leaves a mark even when it ends.
+Harassment leaves a mark even when the harassment ends.
 
 - Change one thing that makes you feel safer: a setting, a schedule or a filter.
-- Tell a peer. Other people who do this work understand without a long explanation.
+- Tell a peer, because other people who do this work understand without a long explanation.
 - Take a night off if you need one. Stripchat states there is no penalty for days off.
-- If sleep or mood is affected for more than 2 weeks, get support. That is not an overreaction.
+- If sleep or mood is affected for more than 2 weeks, get support, because that is not an overreaction.
 
 ## Checklist
 

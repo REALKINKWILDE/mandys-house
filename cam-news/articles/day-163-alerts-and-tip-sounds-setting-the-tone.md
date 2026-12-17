@@ -10,79 +10,79 @@ status: "published"
 
 # Alerts and tip sounds: setting the tone
 
-A tip sound is the soundtrack of your room. Set well, it is a small reward that makes people want to hear it again. Set badly, it is a shock that drives out viewers who were enjoying the stream.
+A tip sound is the soundtrack of your room. Set well, the sound is a small reward that makes people want to hear the sound again. Set badly, the sound is a shock that drives out viewers who were enjoying the stream.
 
-## What an alert does
+## What an alert does in a room
 
-An alert does 3 jobs at once. It thanks the tipper in public and straight away. It shows everyone else that tipping is normal in the room. It also rewards the action with sound and movement.
+An alert does 3 jobs at once. The alert thanks the tipper in public and straight away, and the alert shows everyone else that tipping is normal in the room. The alert also rewards the action with sound and movement.
 
-The third job is why volume matters. A reward should feel good, and it should not make anyone jump.
+The third job is why volume matters, because a reward must feel good and must not make anyone jump.
 
-## The volume rule
+## The volume rule for every alert
 
-Use your speaking voice as the reference. An alert should be quieter than your normal voice.
+Use your speaking voice as the reference point, because an alert must be quieter than your normal voice.
 
-- If you flinch, it is too loud.
-- If it hides your voice, it is too loud.
-- If a viewer turns the volume down when it plays, it is too loud.
+- If you flinch when the alert plays, the alert is too loud.
+- If the alert hides your voice, the alert is too loud.
+- If a viewer turns the volume down when the alert plays, the alert is too loud.
 
-A common failure is a sound made for a phone speaker at full volume, played while someone is talking. It clips, and clipping is the one audio problem viewers will not accept.
+A common failure is a sound made for a phone speaker at full volume, played while someone is talking. The sound clips, and clipping is the audio problem that viewers will not accept.
 
-## Match the room
+## Match the sound to the room and show
 
-- A chatty, dry, funny room suits a short and slightly silly sound.
-- A high-energy room with games suits a quick, rhythmic sound.
+- A chatty, dry and funny room suits a short and slightly silly sound.
+- A high-energy room with games suits a quick and rhythmic sound.
 - A calm, late-night room suits a soft chime at low volume.
-- A themed room suits one sound family that fits the theme.
+- A themed room suits 1 sound family that fits the theme.
 
-What does not work is a song clip taken from commercial music. It is longer than you need, it brings a rights problem, and it arrives while someone is speaking.
+What does not work is a song clip taken from commercial music. The clip is longer than you need, the clip brings a rights problem, and the clip arrives while someone is speaking.
 
-## Keep the set small
+## Keep the set of sounds small
 
-Use 2 or 3 sounds at most. One for small tips, one for bigger tips, and one for the goal. Each sound should be under 1 second, and the same sound should mean the same thing every night.
+Use 2 or 3 sounds at most: 1 for small tips, 1 for bigger tips and 1 for the goal. Each sound must be under 1 second, and the same sound must mean the same thing every night.
 
 If you use your own files, use short clips that you have the right to use. Stripchat's background content rules say that uploaded content must not contain copyrighted content with watermarks.
 
-## How alerts reach the stream
+## How alerts reach the stream through OBS
 
-If alerts play through OBS, they arrive on the desktop audio channel, which is separate from your microphone channel.
+If alerts play through OBS, the alerts arrive on the desktop audio channel, which is separate from your microphone channel.
 
-Your microphone must not capture the alert from your speakers, or every tip will echo. Headphones solve that. Desktop audio also needs a sensible level in OBS, or alerts will be silent or deafening.
+Your microphone must not capture the alert from your speakers, or every tip will echo. Headphones solve that problem. Desktop audio also needs a sensible level in OBS, or alerts will be silent or deafening.
 
 Stripchat's OBS guide says that OBS captures desktop audio and the microphone by default. Check the Audio Mixer for activity, then select the right devices in Settings, then Audio.
 
-## What tips should not sound like
+## What a tip must not sound like at all
 
-A cash register sounds like extraction, and a slot machine sounds the same but louder. A siren is unpleasant. Anything that repeats without stopping will empty a room.
+A cash register sounds like extraction, and a slot machine sounds the same but louder. A siren is unpleasant, and anything that repeats without stopping will empty a room.
 
-## Accessibility
+## Accessibility for every viewer
 
-Do not rely on sound alone. If you can show the tip visually too, some viewers will see it while watching muted.
+Do not rely on sound alone. If you can show the tip visually too, some viewers will see the tip while watching muted.
 
 Avoid rapid flashing, because strobing visuals are a real hazard. Avoid sudden loud bursts as well, since people often listen in headphones at night.
 
-## When to change them
+## When to change the sounds again
 
-Change them when they annoy you, because you will hear them many times. Change them when they annoy the room, which you can spot when people lower the volume or complain. Change them when your format changes, because a game show needs different sounds from a reading hour.
+Change the sounds when the sounds annoy you, because you will hear the sounds many times. Change the sounds when the sounds annoy the room, which you can spot when people lower the volume or complain. Change the sounds when your format changes, because a game show needs different sounds from a reading hour.
 
-Otherwise leave them alone. Familiarity is the point.
+Otherwise leave the sounds alone, because familiarity is the point.
 
-## A 5-minute test
+## A 5-minute test of the alert volume
 
-Play the alert at your normal speaking volume, then speak over it. Ask whether you can still be heard. Then play it on a phone speaker and ask whether it hurt.
+Play the alert at your normal speaking volume, then speak over the alert. Ask whether you can still be heard. Then play the alert on a phone speaker and ask whether the sound hurt.
 
 Two yes or no answers, and the settings are decided.
 
 ## Checklist
 
-- [ ] Two or three sounds only.
-- [ ] Each one under a second.
-- [ ] Quieter than your speaking voice.
-- [ ] Desktop audio confirmed in the Audio Mixer.
+- [ ] Two or three sounds only in the whole set.
+- [ ] Each sound under 1 second long at full length.
+- [ ] Each sound quieter than your speaking voice.
+- [ ] Desktop audio confirmed in the OBS Audio Mixer.
 - [ ] Headphones used to prevent echo.
-- [ ] No commercial music clips.
-- [ ] Visual alert available for muted viewers.
-- [ ] No rapid flashing.
+- [ ] No commercial music clips used.
+- [ ] Visual alert available for viewers watching muted.
+- [ ] No rapid flashing or strobe in the visual alert.
 
 ## Sources
 

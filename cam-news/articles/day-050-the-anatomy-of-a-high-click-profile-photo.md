@@ -10,26 +10,37 @@ status: "published"
 
 # The anatomy of a high-click profile photo
 
-Your avatar is the smallest image you own and the one most people see first. It appears at thumbnail size, in a grid of other models, often on a phone. A photo that looks good at full size can disappear at that size.
+Your avatar is the smallest image you own and the 1 most people see first. The avatar
+appears at thumbnail size, in a grid of other models, often on a phone. A photo that looks
+good at full size can disappear at that size.
 
 ## The image rules come first
 
-Stripchat's [Profile and Cover image upload guidelines](https://support.stripchat.com/hc/en-us/articles/4410734448401-Profile-and-Cover-image-upload-guidelines) apply to every image you upload.
+Stripchat's
+[Profile and Cover image upload guidelines](https://support.stripchat.com/hc/en-us/articles/4410734448401-Profile-and-Cover-image-upload-guidelines)
+apply to every image you upload.
 
 - Your avatar must not contain nudity. All intimate body parts must be covered.
-- The image must represent the actual performer, or a body part of the performer. A stock photo does not qualify.
+- The image must show the actual performer, or a body part of the performer. A stock photo
+  does not qualify.
 - The image must not contain minors or prohibited content.
 - The image must not contain copyrighted content with watermarks or logos.
 - Your cover image follows the same rules and should not contain explicit nudity.
 
-Your cover image is the picture on your broadcast window while you are offline. Stripchat's [profile article](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) says you cannot start a broadcast without one. Upload it before you plan a first stream.
+Your cover image is the picture on your broadcast window while you are offline. Stripchat's
+[profile article](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile)
+says you cannot start a broadcast without a cover image, so upload the cover image before
+you plan a first stream.
 
 ## What reads at thumbnail size
 
-- **Contrast.** A face against a plain wall reads better than a face in a dim room. If the whole image is mid-grey, it blends into the grid.
-- **One subject.** Two people, three props and a busy room become a blur at thumbnail size.
-- **Space at the edges.** Thumbnails crop differently on different screens. Keep your face clear of the edge.
-- **A colour your niche does not use.** If most avatars in your category are warm and dim, a cooler and brighter image stands out.
+- Contrast. A face against a plain wall reads better than a face in a dim room. If the whole
+  image is mid-grey, the image blends into the grid.
+- 1 subject. 2 people, 3 props and a busy room become a blur at thumbnail size.
+- Space at the edges. Thumbnails crop differently on different screens, so keep your face
+  clear of the edge.
+- A colour your niche does not use. If most avatars in your category are warm and dim, a
+  cooler and brighter image stands out.
 
 ## What fails at thumbnail size
 
@@ -39,19 +50,19 @@ Your cover image is the picture on your broadcast window while you are offline. 
 - Heavy filters flatten contrast, which is the quality you need most.
 - A busy background competes with your face.
 
-## The two-minute test
+## The 2-minute test
 
 1. Upload the candidate photo.
 2. Open your profile on a phone in daylight.
 3. Look at the avatar from arm's length.
 4. Shrink a screenshot to 15% in an image viewer.
-5. If you cannot tell that it is you, choose another photo.
+5. If you cannot tell that the person is you, choose another photo.
 
-Do this before you commit to the image, not after a week of low clicks.
+Run this test before you commit to the image, not after a week of low clicks.
 
 ## Cropping and composition
 
-- Assume a square crop, then check that your face stays inside it.
+- Assume a square crop, then check that your face stays inside the crop.
 - Put your eyes in the upper third of the frame.
 - Keep your chin in the picture. A crop at the mouth makes a person look anonymous.
 - Remove empty space above your head.
@@ -59,32 +70,39 @@ Do this before you commit to the image, not after a week of low clicks.
 ## Taking the photo yourself
 
 - Face a window so the light falls on your face.
-- Put the camera at eye level, not below.
-- Stand two metres in front of a plain background.
-- Take 10 frames and keep one. The first frame is rarely the best.
+- Put the camera at eye level, not below eye level.
+- Stand 2 metres in front of a plain background.
+- Take 10 frames and keep 1. The first frame is rarely the best frame.
 
-No nudity in the avatar, even when the rest of your gallery is explicit. The guidelines are specific about this point.
+No nudity in the avatar, even when the rest of your gallery is explicit. The guidelines are
+specific about this point.
 
 ## When to change the photo
 
-Change the avatar when your look has changed a lot. Change it when the photo is more than a year old. Change it when it no longer matches the show you run. Avoid changing it every week. Recognition helps a viewer find you again after a gap.
+Change the avatar when your look has changed a lot. Change the avatar when the photo is more
+than a year old. Change the avatar when the photo no longer matches the show you run. Avoid
+changing the avatar every week, because recognition helps a viewer find you again after a
+gap.
 
-If you refresh the photo, refresh it on each platform in the same week. A matching image connects a clip on one site to a profile on another.
+If you refresh the photo, refresh the photo on each platform in the same week. A matching
+image connects a clip on 1 site to a profile on another.
 
 ## The rest of the profile header
 
-Stripchat says a background photo or video has a positive effect on StripScore. Add one, and keep the cover image current. Both sit beside the avatar, and both are reviewed under the same image guidelines.
+Stripchat says a background photo or video has a positive effect on StripScore. Add a
+background, and keep the cover image current. Both the background and the cover sit beside
+the avatar, and both are reviewed under the same image guidelines.
 
 ## Checklist
 
-- [ ] Avatar follows the image guidelines.
-- [ ] Face is readable at 64 pixels.
+- [ ] The avatar follows the image guidelines.
+- [ ] The face is readable at thumbnail size.
 - [ ] Contrast is high and the background is plain.
-- [ ] Crop works as a square.
-- [ ] Cover image uploaded and compliant.
-- [ ] Background photo or video added to the profile.
-- [ ] Same avatar used on each platform.
-- [ ] Photo changed only when there is a reason.
+- [ ] The crop works as a square.
+- [ ] The cover image is uploaded and compliant.
+- [ ] A background photo or video is added to the profile.
+- [ ] The same avatar is used on each platform.
+- [ ] The photo changes only when there is a reason.
 
 ## Sources
 

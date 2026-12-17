@@ -22,11 +22,66 @@
   Params:
     name          – stem in assets/images/lifestyle, without extension (required)
     alt           – alt text; pass "" for decorative frames (required)
-    width/height  – intrinsic size of the desktop frame (defaults 1400×1750)
+    width/height  – only used for a stem with no entry in the size table below
+                    (the table carries each desktop JPEG's real pixel size)
     class         – class for the <img>
     loading       – "lazy" (default) or "eager"
     fetchpriority – "high" for the one image above the fold
 {%- endcomment -%}
+{%- comment -%}
+  Intrinsic size of each desktop JPEG, measured from the file. Layouts pass a
+  width/height for the box they style, and 31 of those did not match the image
+  actually generated (model-red is 1400×1055, not 1400×1750; model-bw is
+  933×1400 portrait; heels is 880×1100). Containers set `aspect-ratio` today so
+  nothing shifts, but wrong attributes are a latent CLS bug the moment a
+  container loses its ratio. Keyed by the stem, so it covers every caller.
+{%- endcomment -%}
+{%- assign img_stem = include.name | split: '/' | last | remove: '.jpg' -%}
+{%- case img_stem -%}
+  {%- when 'accessories' -%}
+    {%- assign img_w = 900 -%}
+    {%- assign img_h = 1200 -%}
+  {%- when 'coffee' -%}
+    {%- assign img_w = 750 -%}
+    {%- assign img_h = 1000 -%}
+  {%- when 'desk' -%}
+    {%- assign img_w = 900 -%}
+    {%- assign img_h = 1200 -%}
+  {%- when 'heels' -%}
+    {%- assign img_w = 880 -%}
+    {%- assign img_h = 1100 -%}
+  {%- when 'heels-wide' -%}
+    {%- assign img_w = 1500 -%}
+    {%- assign img_h = 843 -%}
+  {%- when 'model-bw' -%}
+    {%- assign img_w = 933 -%}
+    {%- assign img_h = 1400 -%}
+  {%- when 'model-pink' -%}
+    {%- assign img_w = 1400 -%}
+    {%- assign img_h = 1400 -%}
+  {%- when 'model-red' -%}
+    {%- assign img_w = 1400 -%}
+    {%- assign img_h = 1055 -%}
+  {%- when 'model-sparkle' -%}
+    {%- assign img_w = 1400 -%}
+    {%- assign img_h = 934 -%}
+  {%- when 'model-studio' -%}
+    {%- assign img_w = 1400 -%}
+    {%- assign img_h = 932 -%}
+  {%- else -%}
+    {%- assign img_w = include.width | default: 1400 -%}
+    {%- assign img_h = include.height | default: 1750 -%}
+{%- endcase -%}
+{%- comment -%}
+  Every content image is lazy and async by default; only the one image above
+  the fold should pass loading="eager" with fetchpriority="high". If a caller
+  asks for high priority without overriding loading, eager is implied so the
+  image is never lazy and high-priority at the same time.
+{%- endcomment -%}
+{%- assign img_loading = include.loading | default: 'lazy' -%}
+{%- if include.fetchpriority == 'high' and include.loading == null -%}
+  {%- assign img_loading = 'eager' -%}
+{%- endif -%}
 {%- assign stem = '/assets/images/lifestyle/' | append: include.name -%}
 {%- assign light_mobile_stem = stem | append: '-mobile' -%}
 {%- assign dark_stem = stem | append: '-dark' -%}
@@ -91,9 +146,9 @@
     data-light="{{ light_jpg }}"
     data-dark="{{ dark_jpg }}"
     alt="{{ include.alt }}"
-    width="{{ include.width | default: 1400 }}"
-    height="{{ include.height | default: 1750 }}"
-    loading="{{ include.loading | default: 'lazy' }}"
+    width="{{ img_w }}"
+    height="{{ img_h }}"
+    loading="{{ img_loading }}"
     decoding="async"
     {%- if include.fetchpriority %}
       fetchpriority="{{ include.fetchpriority }}"

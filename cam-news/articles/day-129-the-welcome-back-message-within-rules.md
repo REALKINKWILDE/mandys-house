@@ -4,101 +4,105 @@ date: "2027-04-11"
 updated: "2027-04-11"
 category: "Retention"
 title: "The welcome-back message (within rules)"
-description: "A viewer who has not visited for a month may still return. A short, careful message can help. A careless one can end the relationship."
+description: "A viewer who has not visited for a month may still return. A short, careful message can help, and a careless message can end the relationship."
 status: "published"
 ---
 
 # The welcome-back message (within rules)
 
-A viewer who has not visited for a month is not gone permanently. People get busy. A short, careful message can bring them back. A careless message can make sure they never return.
+A viewer who has not visited for a month is not gone permanently, because people get busy. A short and careful message can bring the viewer back, but a careless message can make sure the viewer never returns.
 
-## Who you can reach
+## Who you can reach on Stripchat
 
-Start with the mechanics, because the platform limits who you can message:
+Start with the mechanics, because the platform limits who you can message.
 
-- Mass messages go to Fan Club subscribers and Friends only. There is a limit of one mass message per day. You cannot send 2 paid mass messages in a row.
-- Friends can send private messages, and you can message them. The other person must accept a Friend request first.
-- Followers are not a messaging list. They can see your profile when you go live if they added you to Favorites. They can also enable notifications.
+- Mass messages go to Fan Club subscribers and Friends only, with a limit of one mass message per day. You cannot send 2 paid mass messages in a row.
+- Friends can send private messages, and you can message Friends. The other person must accept a Friend request before you become Friends.
+- Followers are not a messaging list. Followers can see your profile when you go live if they added you to Favorites, and followers can enable notifications.
 
-One more limit matters. Stripchat says users can choose to receive private messages only from their Friends and Favorites. Check that a person can receive your message before you send it.
+One more limit matters for any message you send to a viewer. Stripchat says users can choose to receive private messages only from their Friends and Favorites. Check that the person can receive your message before you send the message.
 
 So the practical channel for a welcome-back message is your Friends list or your Fan Club.
 
-## What the rules say
+## What the rules say about contact details
 
 Stripchat's Community Guidelines treat repeated sharing of contact details as spam. You can share your own social media accounts and messaging platforms. You must not post the same contact details again and again in a short time.
 
-For a welcome-back message, that means:
+For a welcome-back message, the rule has 3 practical results.
 
 - Do not use the message to move a viewer off the platform.
 - Do not push your social accounts in a follow-up message.
-- Do not send the same message each week. One attempt, then wait.
+- Do not send the same message each week. Send one attempt, then wait.
 
-## The message
+## The message itself
 
-Keep it to 3 sentences or fewer:
+Keep the message to 3 sentences or fewer.
 
-> "Hello. I have not seen you for a while, and I hope you are well. I am live on Tuesdays and Saturdays as usual. There is no need to reply."
+> "Hello, I have not seen you for a while and I hope you are well. I am live on Tuesdays and Saturdays as usual, and there is no need to reply."
 
-Why this works:
+Three details make the message work well.
 
-- It notices the person without accusing them. It does not ask "where have you been".
-- It gives useful information: days and times.
-- It removes the duty to answer. That last sentence makes the message kind.
+- The message notices the person without accusing anyone, and the message never asks "where have you been".
+- The message gives useful information, such as the days and times you are live.
+- The message removes the duty to answer, and that last sentence makes the message kind.
 
-## What not to say
+## What not to say in the message
 
 - "I miss you" can read as pressure from someone running a business.
-- "Is everything okay?" can read as an accusation.
+- "Is everything okay?" can read as an accusation to the viewer.
 - "New album, 30% off" is an advert, not a welcome-back message.
 - "Did I do something wrong?" puts your worry on the viewer.
-- Any message with a countdown adds urgency. Urgency is a fast way to lose a viewer permanently.
+- Any message with a countdown adds urgency, and urgency is a fast way to lose a viewer permanently.
 
-## The personal version
+## The personal version of the message
 
-If the person was a true regular, a personal message is better than a template. Mention something specific: their project, their pet, or the topic they always asked about.
+If the person was a true regular, a personal message works better than a template. Mention something specific about the person, such as their project, their pet or the topic they always asked about.
 
-A specific detail shows that you remember the person. A template shows that you have a list.
+A specific detail shows that you remember the person, while a template shows that you have a list.
 
-## Timing
+## Timing of the message
 
-- Send the message 4 to 6 weeks after their last visit. Earlier feels like chasing. Later feels random.
-- Send it once. If there is no reply, that is the answer.
-- Do not send it during a promotion. The message will read as marketing.
+A message sent after 3 months can feel strange to a viewer who has moved on. A message sent after 2 weeks can feel like pressure, because the viewer has not had time to miss the room.
 
-## When not to message
+- Send the message 4 to 6 weeks after the last visit, because an early message looks like chasing. A later message looks random to the viewer.
+- Send the message once. If there is no reply, the silence is your answer.
+- Do not send the message during a promotion, because the message will read as marketing.
 
-- They asked you not to contact them.
-- They left after you set a boundary. A message reopens the subject.
-- You muted or banned them. The moderation decision stands.
-- You want to fill a quiet night. A message sent for that reason will read like an advert.
+## When not to send a message
 
-## The free alternative
+- The person asked you not to contact them.
+- The person left after you set a boundary, because a message reopens the subject.
+- You muted or banned the person, because the moderation decision stands.
+- You want to fill a quiet night, because a message sent for that reason will read like an advert.
 
-Sometimes a welcome-back message is not a message at all. It is a profile that still looks active:
+## The free alternative to a message
 
-- A current schedule panel.
-- A recent Feed post.
+Sometimes a welcome-back message is not a message at all, because the profile can still look active.
+
+- A current schedule panel on the profile.
+- A recent Feed post with a date on it.
 - The same weekly ritual, still running.
 
-A viewer who returns to a room that feels familiar may stay. A viewer who returns to a room that feels strange may leave again.
+A viewer who returns to a room that feels familiar may stay for the full stream. A viewer who returns to a room that feels strange may leave again in a minute.
+
+A current schedule panel and one recent Feed post cost you about 5 minutes a week. The same 5 minutes also help every new viewer who opens your profile for the first time.
 
 ## Keep your expectations low
 
-Some people will not reply. That is normal. You are not running a campaign. You are showing that you are still here.
+Some people will not reply, and silence is normal after a message. You are not running a campaign, because you are showing that you are still here.
 
-One reply from 10 messages is a good result. The person who returns is worth the 9 quiet messages.
+One reply from 10 messages is a good result, because the person who returns is worth the 9 quiet messages.
 
 ## Checklist
 
-- [ ] Channel confirmed: Friends and Fan Club only.
-- [ ] Mass message within the one-per-day limit.
-- [ ] The person can receive private messages.
-- [ ] Message is 3 sentences or fewer.
-- [ ] No duty to reply included.
-- [ ] No discount, countdown or guilt.
-- [ ] Sent once, 4 to 6 weeks after the last visit.
-- [ ] Schedule panel and Feed current as a backup.
+- [ ] Channel confirmed: Friends and Fan Club subscribers only, never Followers.
+- [ ] Mass message counted within the one-per-day limit for the account.
+- [ ] The person checked as able to receive private messages from you.
+- [ ] Message written at 3 sentences or fewer before you send the message.
+- [ ] No duty to reply included anywhere in the message for the viewer.
+- [ ] No discount, countdown or guilt in the message text you send.
+- [ ] Message sent once, 4 to 6 weeks after the last visit date.
+- [ ] Schedule panel and Feed current as a backup for the profile page.
 
 ## Sources
 

@@ -10,58 +10,75 @@ status: "published"
 
 # The teaser-to-profile funnel
 
-A teaser has one job: earn a click to your profile. A profile has one job: earn a click into your room. Many models improve neither, then wonder why a popular clip brought no income.
+A teaser has 1 job: earn a click to your profile. A profile has 1 job: earn a click into your
+room. Many models improve neither job, then wonder why a popular clip brought no income.
 
 ## The funnel
 
-A viewer moves through 5 steps: teaser, profile, room, conversation, tip. Each step loses people. That is not a flaw. It is arithmetic. Your job is to make each loss small, and to know which step is weakest right now.
+A viewer moves through 5 steps: teaser, profile, room, conversation, tip. Each step loses
+people, and the loss is not a flaw. The loss is arithmetic. Your job is to make each loss
+small, and to know which step is weakest right now.
 
 ## Stage 1: the teaser earns the click
 
-A teaser is not a trailer for your personality. It is evidence that something specific is happening.
+A teaser is not a trailer for your personality. A teaser is evidence that something specific
+is happening.
 
 What works:
 
-- **A moment, not a montage.** One thing happening, in the first second.
-- **Text on screen.** Many people watch with sound off.
-- **A face or a detail.** Recognition beats production value.
-- **A promise you keep.** If the clip shows a game, the stream should have the game.
+- A moment, not a montage: 1 thing happening, in the first second.
+- Text on screen, because many people watch with sound off.
+- A face or a detail, because recognition beats production value.
+- A promise you keep. If the clip shows a game, the stream should have the game.
 
 What fails:
 
-- **Long intro cards.** Nobody waits.
-- **A generic "come and see me".** It says nothing.
-- **Anything you would hate to see in a screenshot.** Once it is posted, assume it stays public.
+- Long intro cards, because nobody waits.
+- A generic "come and see me", because the phrase says nothing.
+- Anything you would hate to see in a screenshot. Once a clip is posted, assume the clip
+  stays public.
 
 ## Stage 2: the profile earns the stay
 
-The click lands on your profile, and you have about 4 seconds. This is where many funnels break. The teaser promised one thing and the profile describes another.
+The click lands on your profile, and you have about 4 seconds. Many funnels break at this
+point, because the teaser promised 1 thing and the profile describes another.
 
 Check these:
 
-- **Same name, same face, same mood.** A mismatch feels like a trick.
-- **An avatar that follows the image rules.** Non-nude, the real performer, no watermarks.
-- **A first panel that answers "what is this".** Not a wall of emoji.
-- **Something to browse.** Stripchat describes public galleries as what entertains visitors while you are offline or in a Private show. A profile with no photos is a closed shop.
-- **A sign of life.** A recent Feed post. Stripchat shows your posts and Fan Club updates in one tab on your profile. An empty tab looks abandoned.
-- **A visible schedule.** When will you keep the promise?
+- Same name, same face, same mood. A mismatch feels like a trick.
+- An avatar that follows the image rules: non-nude, the real performer, no watermarks.
+- A first panel that answers "what is this", not a wall of emoji.
+- Something to browse. Stripchat describes public galleries as what entertains visitors
+  while you are offline or in a Private show. A profile with no photos gives a visitor
+  nothing to do.
+- A sign of life. A recent Feed post helps, because Stripchat shows your posts and Fan Club
+  updates in 1 tab on your profile. An empty tab looks abandoned.
+- A visible schedule, so a visitor knows when you will keep the promise.
 
 ## Stage 3: the room earns the conversation
 
 The viewer clicks into the room. Now:
 
-- **The Topic says what is happening.** Not a price list, not a countdown. Just what this is.
-- **You acknowledge them.** A greeting within the first 30 seconds is worth more than any other action in the funnel.
-- **There is something to do.** Chat, a game, a question, a Goal. Silence in a room costs you viewers.
+- The Topic says what is happening: not a price list, not a countdown. The Topic says what
+  this is.
+- You acknowledge the viewer. A greeting within the first 30 seconds is worth more than any
+  other action in the funnel.
+- There is something to do: chat, a game, a question, a Goal. Silence in a room costs you
+  viewers.
 
 ## Stage 4: the conversation earns the tip
 
 Not a sales pitch. A reason:
 
-- Something specific is on offer, and it sits in the Tip Menu so the price is not a negotiation. Stripchat lets you list up to 50 activities and save up to 5 presets.
-- The item is one you would gladly perform. Stripchat's Community Guidelines say that by listing an item you agree in advance to perform it whenever it is paid. Not performing it is a violation.
-- A completed Goal must be performed too. Stripchat says the promised show must start when the Goal is reached, so set a Goal you are happy to deliver.
-- Other viewers can see that you respond to people. Public proof beats a private promise.
+- Something specific is on offer, and the offer sits in the Tip Menu so the price is not a
+  negotiation. Stripchat lets you list up to 50 activities and save up to 5 presets.
+- The item is one you would gladly perform. Stripchat's Community Guidelines say that by
+  listing an item you agree in advance to perform the item whenever someone pays. Not
+  performing the item is a violation.
+- A completed Goal must be performed too. Stripchat says the promised show must start when
+  the Goal is reached, so set a Goal you are happy to deliver.
+- Other viewers can see that you respond to people, and public proof beats a private
+  promise.
 
 ## Where the funnel leaks
 
@@ -69,25 +86,28 @@ Not a sales pitch. A reason:
 |---|---|---|
 | Teaser to profile | Many views on social, little profile traffic | A clearer, more specific hook |
 | Profile to room | Visitors arrive, nobody enters | Rewrite the first panel, add photos |
-| Room to conversation | People watch, nobody types | Greet by name, ask one question |
+| Room to conversation | People watch, nobody types | Greet by name, ask 1 question |
 | Conversation to tip | Friendly chat, no paying viewers | Put offers in the Tip Menu, not in chat |
 
-Fix one step at a time, or you will not know which change worked.
+Fix 1 step at a time, or you will not know which change worked.
 
 ## The compound effect
 
-Each stage makes the next one easier. A profile that holds visitors makes every future teaser worth more. A room that keeps people makes every profile visit worth more. That is why the plain work, such as a complete profile, a real gallery and a clear Topic, beats another round of posting.
+Each stage makes the next stage easier. A profile that holds visitors makes every future
+teaser worth more. A room that keeps people makes every profile visit worth more. The plain
+work, such as a complete profile, a real gallery and a clear Topic, beats another round of
+posting.
 
 ## Checklist
 
-- [ ] The teaser shows one specific moment.
-- [ ] Text on screen in the first second.
-- [ ] Name and photo consistent on every platform.
-- [ ] Public album with at least 6 images.
-- [ ] A Feed post from the last week.
-- [ ] Schedule visible on the profile.
-- [ ] A greeting within 30 seconds of arrival.
-- [ ] Every Tip Menu item is one you will perform.
+- [ ] The teaser shows 1 specific moment.
+- [ ] Text appears on screen in the first second.
+- [ ] Name and photo are consistent on every platform.
+- [ ] The public album holds at least 6 images.
+- [ ] A Feed post from the last week is visible.
+- [ ] The schedule is visible on the profile.
+- [ ] A greeting happens within 30 seconds of arrival.
+- [ ] Every Tip Menu item is one I will perform.
 
 ## Sources
 

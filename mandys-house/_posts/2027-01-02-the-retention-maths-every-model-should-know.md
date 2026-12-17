@@ -5,108 +5,86 @@ updated: 2027-01-02
 category: "Retention"
 category_slug: retention
 day: 123
-description: "Retention sounds like a polite word for being nice. It is simple arithmetic, and the arithmetic favours the viewer who already knows your room."
-reading_time: 4
+description: "Retention is arithmetic: count your repeat payers, estimate a return rate, and choose one habit that keeps viewers coming back."
+reading_time: 5
 layout: post
 ---
-Retention sounds like a corporate word for being nice. It is simple arithmetic. Keeping a viewer who already knows you usually costs less than finding a new one.
+Retention is a simple idea about cost, because a viewer who already knows your room is cheaper to keep than a stranger is to find.
 
 ## Two kinds of viewer
 
-Think about a viewer who has tipped you before. Then think about a stranger who has just arrived.
+A viewer who has tipped you before already knows 4 useful things about your room and about you. The viewer knows you are real, and the viewer knows the room is safe. The viewer knows the payment process works, and the viewer knows they like the room.
 
-The returning viewer already knows 4 things:
-
-- You are real, and the room is safe.
-- The payment process works.
-- They like the room.
-- You exist on a day they already remember.
-
-You do not need to persuade a returning viewer from zero. You must do that for every new viewer, every time.
+A stranger knows none of those 4 things, so you must earn that trust from zero with every new viewer. You must earn the same trust again with the next stranger who arrives in your room.
 
 ## A worked example
 
-This example is illustrative. It is not a benchmark or a forecast.
-
-Suppose 20 people tip in a month:
-
-- 4 are regulars, averaging 800 tokens each.
-- 16 are new, averaging 150 tokens each.
+Example: 20 people tip in one month, and 4 regulars tip an average of 800 tokens each. The other 16 viewers tip an average of 150 tokens each.
 
 | Group | People | Average | Total |
 |---|---|---|---|
 | Regulars | 4 | 800 tokens | 3,200 tokens |
 | New | 16 | 150 tokens | 2,400 tokens |
 
-At USD 0.05 per token, that is USD 160 from 4 regulars and USD 120 from 16 new viewers. USD 0.05 is Stripchat's stated token value for models. The figure is not take-home income, and it is not a forecast.
+At USD 0.05 per token, the 4 regulars produce USD 160 and the 16 new viewers produce USD 120. USD 0.05 is Stripchat's stated token value for models, so the result is a gross platform calculation. The result is not take-home income, and the result is not a forecast.
 
-Lose one regular at 800 tokens, and you need about 5 new viewers at 150 tokens to replace those tokens. That is the maths.
+Lose one regular at 800 tokens, and you need about 5 new viewers at 150 tokens to replace those tokens. The replacement costs 5 greetings, 5 first payments and 5 chances that the new viewer never returns.
 
-## Where to see it in your account
+## Where to see the numbers in your account
 
-Open the earnings page and look at the Paying Users tab. Stripchat lists your tip earnings for each user there. The list shows the source of the tip, the date of the last tip, and the total tokens.
+Open the earnings page and select the Paying Users tab, where Stripchat lists your tip earnings for each user. The list shows the source of the tip, the date of the last tip and the total tokens for each user.
 
-You can search for a username. You can also filter the page by period: the current month, one of the previous 4 months, or lifetime. Stripchat updates the statistics every 24 hours.
+You can search for a username, and you can filter the page by period. The filters cover the current month, the previous 4 months and lifetime, and Stripchat updates the statistics every 24 hours.
 
-Look for names that appear in more than one month. Those names are your returning viewers. The size of that group matters more than one good night.
+Look for names that appear in more than one month, because those names are your returning viewers. The size of that group matters more than one good night.
 
 ## What retention measures
 
-Retention is not a question about whether people like you. It has 3 simple measures:
+Retention is not a question about whether people like you, because the idea has 3 simple measures. The first measure is return rate: of the people who tipped this month, how many tipped last month too? The second measure is frequency: does a returning viewer visit each week, each month or twice a year? The third measure is recovery: when someone stops visiting for a month, do they return?
 
-- Return rate. Of the people who tipped this month, how many tipped last month too?
-- Frequency. Does a returning viewer visit each week, each month, or twice a year?
-- Recovery. When someone goes quiet for a month, do they return?
-
-Write the 3 numbers on the same page as your monthly review. They take 10 minutes to estimate, and they show a trend that a single month cannot.
+Write the 3 numbers on the same page as your monthly review, because the estimates take 10 minutes. A trend of 3 months shows more than a single month can show.
 
 ## Why returning viewers cost less
 
-Stripchat gives you a free way to reach people who already follow you. When a user adds you to Favorites, your profile appears at the top of their home page while you are live. They can also press "Notify when online" for an email and a push notification.
+Stripchat gives you a free way to reach people who already follow you, and Favorites is the main tool. When a user adds you to Favorites, your profile appears at the top of their home page while you are live. The same user can press "Notify when online" to receive an email and a push notification.
 
-Your posts also appear in their Feed. Feed posts can include plans, news and new content. Users can buy photos and videos directly from the Feed.
+Your posts also appear in the Feed of those users, and Feed posts can carry plans, news and new content. Users can buy photos and videos directly from the Feed.
 
-So the cost of keeping a returning viewer is not advertising. The cost is attention: remembering a name, greeting someone, and streaming when you said you would.
+So the cost of keeping a returning viewer is not advertising, because the real cost is attention. Attention means remembering a name, greeting someone and streaming when you said you would.
 
-## Three levers
+## Three changes to test
 
-- Reduce avoidable losses. People leave when they are forgotten or when a promise is broken. Those two causes are yours to fix.
-- Increase frequency. A weekly viewer visits more often than a monthly viewer. A named ritual at a fixed time gives people a reason to return.
-- Increase depth. A regular who joins your Fan Club or buys an album has a clearer reason to stay. The relationship has structure.
+Change one habit at a time, because you need to know which change helped. Reduce avoidable losses first, because people leave when you forget them or break a promise. Increase frequency next, because a weekly viewer visits more often than a monthly viewer. Increase depth last, because a regular who joins your Fan Club or buys an album has a clearer reason to stay.
 
-Try one lever at a time. If you change all 3 in the same month, you will not know which one helped.
+Try one change at a time. If you change all 3 habits in the same month, you will not know which change helped.
 
 ## What does not fix retention
 
-- More content. New posts bring new people. They do not make those people stay.
-- Discounts. A discount buys one visit. It does not build a habit.
-- Longer streams. More hours with the same people do not make the relationship stronger. They make you tired.
+- More content. New posts bring new people, but new posts do not make those people stay.
+- Discounts. A discount buys one visit, and a discount does not build a habit.
+- Longer streams. More hours with the same people do not make the relationship stronger, and more hours make you tired.
 
 ## Some losses are not yours
 
-People change jobs, move home, lose interest or lose their income. You cannot fix those causes. A healthy account loses people each month and gains others.
+People change jobs, move home, lose interest or lose income, and you cannot fix those causes. A healthy account loses people each month and gains others, because viewers have lives outside your room.
 
-The aim is not zero losses. The aim is fewer losses than new arrivals, and fewer avoidable losses than last month.
+The measure you watch is not zero losses. The measure is fewer losses than new arrivals, and fewer avoidable losses than last month.
 
 ## Start this week
 
-Open the Paying Users tab and answer 3 questions:
+Open the Paying Users tab and answer 3 questions about the people who tipped you this month. First, how many people tipped more than once? Second, who tipped last month and not this month? Third, of those people, how many did you greet by name on their last visit?
 
-1. How many people tipped more than once?
-2. Who tipped last month and not this month?
-3. Of those people, how many did you greet by name on their last visit?
-
-The third answer is usually the useful one.
+The third answer is usually the useful one, because a greeting is the cheapest retention tool you have.
 
 ## Checklist
 
-- [ ] Paying Users tab reviewed.
-- [ ] Repeat payers counted.
-- [ ] Return rate estimated.
-- [ ] One regular identified who has drifted.
-- [ ] One low-pressure contact planned.
+- [ ] Paying Users tab opened and read for the month.
+- [ ] Repeat payers counted from the same list.
+- [ ] Return rate estimated for the month.
+- [ ] One regular identified who has stopped visiting.
+- [ ] One low-pressure contact planned for that regular.
 - [ ] One ritual chosen to increase frequency.
-- [ ] Goal of zero losses dropped.
+- [ ] Target of zero losses dropped from the review.
 
 ## Sources
 

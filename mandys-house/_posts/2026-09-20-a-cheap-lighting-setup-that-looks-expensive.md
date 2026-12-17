@@ -6,11 +6,11 @@ category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 19
 description: "You do not need a studio to look professional. One light in front of your face, softened and matched in colour, changes how the whole room reads."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-You do not need a studio to look professional. One light placed with care beats a bright
-ceiling fixture, and it costs very little.
+You do not need a studio to look professional. 1 light placed with care beats a bright
+ceiling fixture, and the light costs very little.
 
 ## The one rule: light your face
 
@@ -18,31 +18,33 @@ Put your main light in front of you, slightly above eye level. If your only ligh
 behind you, from a window, a lamp or a screen, you become a silhouette. Face the light.
 Everything else is refinement.
 
-## A simple three-light setup
+## A simple 3-light setup
 
-- **Key light:** the main light, in front and slightly high. A ring light or a soft lamp.
-- **Fill light:** a dimmer light on the other side to soften shadows. Another lamp works,
-  and so does a white wall bouncing light back.
-- **Back light, optional:** a small light behind you to separate you from the background.
+- Key light: the main light, in front and slightly high. A ring light or a soft lamp
+  works.
+- Fill light: a dimmer light on the other side to soften shadows. Another lamp works, and
+  a white wall bouncing light back works too.
+- Back light, optional: a small light behind you to separate you from the background.
 
-Two cheap lamps and a window can do all of this.
+2 cheap lamps and a window can do all of this.
 
 ## Soft light beats hard light
 
-Direct, harsh light creates deep shadows and shows every texture. Three ways to soften it:
+Direct, harsh light creates deep shadows and shows every texture. 3 ways to soften the
+light:
 
 - Point a lamp at a white wall or the ceiling and let the light bounce back.
-- Put a lampshade on the bulb, or a sheet of thin white fabric in front of it.
+- Put a lampshade on the bulb, or a sheet of thin white fabric in front of the bulb.
 - Use a ring light, which spreads light evenly around the face.
 
 ## Match the colour temperature
 
-Do not mix warm yellow light with cool blue light in one shot. It looks amateur at once,
-even to a viewer who could not say why. Choose one temperature and keep every light
-consistent with it.
+Do not mix warm yellow light with cool blue light in one shot. Mixed colour temperatures
+look amateur at once, even to a viewer who could not say why. Choose 1 temperature and keep
+every light consistent with that temperature.
 
-If a window is part of the setup, close it at night or match your lamps to it during the
-day.
+If a window is part of the setup, close the curtain at night or match your lamps to the
+window during the day.
 
 ## Use the background
 
@@ -52,29 +54,29 @@ day.
   guidelines first.
 
 Stripchat's rules for background content say the image or video must show you or part of
-your body. It must not contain minors or prohibited content. It must not include a
-watermark or logo.
+your body. The image or video must not contain minors or prohibited content. The image or
+video must not include a watermark or logo.
 
-## A one-lamp starting point
+## A 1-lamp starting point
 
-If you have one lamp, put it in front of you and slightly to one side, at about the height
-of your forehead. Move it closer for a softer look, and further away for a sharper one.
-Point it at a white wall if the light is too hard on your face.
+If you have 1 lamp, put the lamp in front of you and slightly to one side, at about the
+height of your forehead. Move the lamp closer for a softer look, and further away for a
+sharper look. Point the lamp at a white wall if the light is too hard on your face.
 
-Turn off the ceiling light. One controlled lamp looks better than a bright room with no
+Turn off the ceiling light. 1 controlled lamp looks better than a bright room with no
 direction. Add a second lamp on the other side only when the shadows bother you.
 
-## Check it on camera
+## Check the light on camera
 
-Light looks different through a webcam than it does to your eye. Record a thirty-second
-test and watch it back. Adjust exposure, then check the frame on a phone, because that is
-how many viewers will see you. Do not make large changes in the middle of a stream.
+Light looks different through a webcam than light looks to your eye. Record a 30-second
+test and watch the test back. Adjust exposure, then check the frame on a phone, because
+many viewers will see you on a phone. Do not make large changes in the middle of a stream.
 
 ## What the platform asks for
 
-Stripchat's recommended equipment list asks for at least 4 Mbps upload and suggests a
-cable connection. The stream quality article also recommends OBS for the best picture, and
-it lists minimum computer specifications. None of that replaces a light in the right
+Stripchat's recommended equipment list asks for at least 4 Mbps upload and suggests a cable
+connection. The stream quality article also recommends OBS for the best picture, and the
+article lists minimum computer specifications. None of that replaces a light in the right
 place, but a stable connection lets the light do its work.
 
 ## Common mistakes
@@ -93,18 +95,18 @@ place, but a stable connection lets the light do its work.
 3. A fill lamp.
 4. An optional accent light.
 
-The total can be small. The visible difference is large. Treat lighting as a cost of the
-work, and buy it from the business rather than from next month's rent.
+Start with 1 lamp and add a second lamp only when the shadows bother you. Lighting is a
+cost of the work, so pay for the light from the work budget.
 
 ## Checklist
 
-- [ ] Key light in front and slightly above.
-- [ ] Fill light softening the shadows.
-- [ ] Diffused, not harsh.
-- [ ] One consistent colour temperature.
-- [ ] Tested on camera and on a phone.
-- [ ] Background tidy and intentional.
-- [ ] Background content rules checked if using an uploaded image.
+- [ ] The key light is in front and slightly above.
+- [ ] The fill light softens the shadows.
+- [ ] The light is diffused, not harsh.
+- [ ] 1 consistent colour temperature is used.
+- [ ] The frame is tested on camera and on a phone.
+- [ ] The background is tidy and intentional.
+- [ ] The background content rules are checked if I use an uploaded image.
 
 ## Sources
 

@@ -10,76 +10,101 @@ status: "published"
 
 # Hashtags: what works on adult-friendly platforms
 
-Hashtags are one platform's habit that many people treat as a general rule. Stripchat does not use them at all. Its equivalent is a keyword field. On social platforms, hashtags do one of two things: they help discovery, or they mark the account as a spammer. Knowing which is which saves effort.
+Hashtags are 1 platform's habit that many people treat as a general rule. Stripchat does not
+use hashtags at all, and the Stripchat equivalent is a keyword field. On social platforms,
+hashtags do 1 of 2 things: they help discovery, or they mark the account as a spammer.
+Knowing which is which saves effort.
 
 ## Stripchat does not use hashtags
 
-Stripchat uses Custom Tags, and they work differently:
+Stripchat uses Custom Tags, and Custom Tags work differently:
 
-- Added before you go live, up to 7 per stream.
-- Up to 25 characters, with letters, numbers and spaces only. No hash symbol, no emoji, no punctuation.
-- Created by you or chosen from suggestions. They must not copy an existing category or contain prohibited words.
-- Not translated. They appear exactly as you typed them.
-- Optional, but Stripchat says accurate tags help the right viewers find you.
+- You add tags before you start a broadcast, up to 7 per stream.
+- Tags use up to 25 characters, with letters, numbers and spaces only. No hash symbol, no
+  emoji, no punctuation.
+- You create the tag or choose the tag from suggestions. Tags must not copy an existing
+  category or contain prohibited words.
+- Tags are not translated. Tags appear exactly as you typed the tags.
+- Tags are optional, but Stripchat says accurate tags help the right viewers find you.
 
-So do not type a hash symbol into a tag field. Type the word. The field does the work that the hash symbol does elsewhere, and punctuation breaks the rule.
+So do not type a hash symbol into a tag field. Type the word. The field does the work that
+the hash symbol does elsewhere, and punctuation breaks the rule.
 
 Your Interests field is the same idea again: a fixed list of terms that viewers can search.
 
 ## On social platforms
 
-Hashtag behaviour differs by platform, and it changes. These principles hold up:
+Hashtag behaviour differs by platform, and the behaviour changes. The principles below hold
+up.
 
-**Use a few specific tags.** 3 to 5 relevant tags usually do better than 20 generic ones. A wall of tags signals an account that is selling something.
+### Use a few specific tags
 
-**Match the platform's culture.** If most people there do not use hashtags to be found, adding 5 looks wrong. Look at the top posts in your niche and count their tags. Copy the habit, not a theory.
+3 to 5 relevant tags usually do better than 20 generic tags, because a wall of tags signals
+an account that is selling something.
 
-**Avoid banned or adult-baiting tags.** Platforms remove tags and restrict accounts that use them. Check the platform's current guidance, not a list from a forum post.
+### Match the platform's culture
 
-**Do not paste the same block on every post.** Identical tag blocks look automated.
+If most people there do not use hashtags to be found, adding 5 looks wrong. Look at the top
+posts in your niche and count their tags. Copy the habit, not a theory.
+
+### Avoid banned or adult-baiting tags
+
+Platforms remove tags and restrict accounts that use the tags. Check the platform's current
+guidance, not a list from a forum post.
+
+### Do not paste the same block on every post
+
+Identical tag blocks look automated.
 
 ## Tags worth keeping
 
 A small reusable set for an adult creator usually covers:
 
-1. **Your name as a tag**, so people who half-remember you can find you.
-2. **Your niche**, 1 or 2 terms.
-3. **Your format**, such as "livestream", "cosplay" or "podcast".
-4. **Your location, only if you want it public.** Remember that it stays public.
+1. Your name as a tag, so people who half-remember you can find you.
+2. Your niche, with 1 or 2 terms.
+3. Your format, such as "livestream", "cosplay" or "podcast".
+4. Your location, only if you want the location public. Remember that the location stays
+   public.
 
-That is 4 tags. Most posts need 2 or 3 of them.
+The set is 4 tags, and most posts need 2 or 3 of the 4.
 
 ## What hashtags cannot do
 
-- **They cannot fix content nobody wants.** A better clip with no tags beats a dull clip with 30.
-- **They cannot override a policy.** If a platform restricts adult content, tags will not find a way around it.
-- **They cannot replace your bio.** People click from a tag to a profile, and the profile does the work.
-- **They cannot be measured well.** Most platforms do not give clean data per tag. If you cannot measure it, do not spend much time on it.
+- Hashtags cannot fix content nobody wants. A better clip with no tags beats a dull clip
+  with 30 tags.
+- Hashtags cannot override a policy. If a platform restricts adult content, tags will not
+  find a way around the policy.
+- Hashtags cannot replace your bio. People click from a tag to a profile, and the profile
+  does the work.
+- Hashtags cannot be measured well. Most platforms do not give clean data per tag, and
+  tracking unmeasurable tags wastes time.
 
 ## The cross-platform mistake
 
-Copying an Instagram hashtag habit to X, or a Reddit habit to TikTok, is a common waste of effort. Each platform's culture is different.
+Copying a visual-feed hashtag habit to a text-first network, or a community-forum habit to a
+short-video platform, is a common waste of effort. Each platform's culture is different.
 
 | Platform type | How hashtags work there |
 |---|---|
 | Text-first | Often decoration. Keywords in the sentence matter more. |
-| Visual feed | Still used for discovery, but fewer and more specific |
+| Visual feed | Still used for discovery, but fewer and more specific tags |
 | Community forum | Tags and flairs are structural, not marketing |
 | Video feed | Tags help sorting, but the first second does the work |
 | Stripchat | Not used. Use Custom Tags instead. |
 
 ## A practical rule
 
-Write the caption first. Then add tags that describe what is already in the post. If a tag needs an explanation, delete it.
+Write the caption first. Then add tags that describe what is already in the post. If a tag
+needs an explanation, delete the tag.
 
 ## Checklist
 
-- [ ] No hash symbols in Stripchat Custom Tags.
-- [ ] Up to 7 tags ready, within 25 characters, letters, numbers and spaces only.
-- [ ] Interests set from the platform's list.
+- [ ] No hash symbols appear in Stripchat Custom Tags.
+- [ ] Up to 7 tags are ready, within 25 characters, with letters, numbers and spaces only.
+- [ ] Interests are set from the platform's list.
 - [ ] Social posts use 3 to 5 specific tags, not 20.
 - [ ] The same tag block is not pasted on every post.
-- [ ] The platform's current tag policy checked.
+- [ ] The platform's current tag policy is checked.
 
 ## Sources
 

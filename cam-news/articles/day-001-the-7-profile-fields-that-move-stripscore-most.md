@@ -11,103 +11,103 @@ status: "published"
 # The 7 profile fields that move StripScore most
 
 Stripchat says revenue makes up roughly 50 to 80% of StripScore. Profile and broadcast
-factors make up the other 20 to 50%. Those factors are worth fixing first, because they
-do not depend on having an audience yet.
+factors make up the other 20 to 50%. You can fix those factors before you have an
+audience, so start there.
 
 ## What Stripchat says the score depends on
 
-The official article lists these inputs. A well-described Tip Menu. Stream quality. A
-microphone that is on during the broadcast. An uploaded background photo or video.
-Public photo albums and videos. A detailed Goal and Topic. A complete profile. The
-private show rating.
+The official Stripchat article lists 8 inputs, and you can check each one. The
+article names a well-described Tip Menu, stream quality, and a microphone that is on
+during the broadcast. Stripchat also lists an uploaded background photo or video, public
+photo albums and videos, and a detailed Goal and Topic. The last 2 inputs are a complete
+profile and your private show rating.
 
-Stripchat also states that the score does not fall when you take days off. That matters
-if you work part time. A steady rhythm helps over time, but rest is not punished.
+Stripchat states that the score does not fall when you take days off, so rest does not
+cost you points.
 
 ## 1. A complete profile
 
 Fill every field that applies to you, because Stripchat lists a complete profile as a
-factor. A complete profile also gives a viewer more to read when they open your page.
-The Broadcast Center shows how many profile steps are still open.
+score factor. A complete profile also gives a viewer more to read when they open your
+page. The Broadcast Center shows how many profile steps you have not finished yet.
 
 ## 2. A described Tip Menu
 
-Stripchat says the Tip Menu counts when it is well described. A price alone is not a
-description. Write what happens, how long it takes, and what the viewer gets.
+Stripchat counts the Tip Menu when you describe each item well. Write what happens,
+how long the activity takes, and what the viewer gets for the tokens.
 
 Example: "Spin the wheel, then I do the activity it lands on (30 tokens)" tells a viewer
 more than "Wheel, 30 tokens".
 
-Each item comes with a firm rule. Stripchat says you must perform an activity after
-someone tips for it. The Community Guidelines treat a menu item that is not performed as
-a violation. List only what you are happy to perform.
+Stripchat says you must perform an activity after someone pays for that Tip Menu item. The
+Community Guidelines treat an item you do not perform as a violation. List only activities
+you are willing to perform.
 
-Check each price against USD 0.05 per token, the value Stripchat states for models. An
-item at 30 tokens pays USD 1.50 before any deductions.
+Check each price at USD 0.05 per token, the value Stripchat states for models. Example:
+an item at 30 tokens pays USD 1.50 before any deduction. The USD 1.50 is not take-home income.
 
 ## 3. A Goal and a Topic
 
-Both are listed inputs, and viewers read both. The Topic describes the room and what
-happens in it, and the Goal names a public show with the token amount that pays for it.
+Stripchat lists both the Goal and the Topic as inputs, and viewers read both. The Topic
+describes your room and explains what happens in it. The Goal names a public show and the
+token amount that pays for the show.
 
-Stripchat says a completed Goal must be performed, so set a reward you can deliver. You
-can queue up to five Goals before you start a broadcast.
+Stripchat says you must perform a completed Goal. Set a reward you can deliver on a quiet
+day. You can queue up to 5 Goals before you start a broadcast.
 
 ## 4. A background photo or video
 
-An uploaded background photo or video is on the list. Read the background content
-guidelines before you upload. The content must show you or part of your body. It must
-not contain minors, prohibited content, or material with a watermark or logo. Stripchat
-says its moderation team reviews uploaded content within 12 hours.
+An uploaded background photo or video is on the list, so read the background content
+guidelines first. The content must show you or part of your body. The content must not
+include minors, prohibited material, or a watermark or logo. Stripchat says its moderation
+team reviews uploaded content within 12 hours.
 
 ## 5. A public gallery
 
-Stripchat lists public photo albums and videos among the score inputs. The gallery
-article states that you need at least one public album with 5 photos for a good
-StripScore. Add at least one
-video as well, because videos are a separate factor. Refresh the gallery when the
-content no longer looks like you.
+Stripchat lists public photo albums and videos among the score inputs. The gallery article
+says you need at least 1 public album with 5 photos for a good StripScore. Add at least 1
+video as well, because Stripchat counts video as a separate factor. Replace photos when
+the photos no longer look like you.
 
 ## 6. Microphone on
 
-A turned-on microphone is a named factor, so mute only when you need silence and tell
-the room why. Test the microphone before each stream, because a viewer who cannot hear
-you has little reason to stay.
+Stripchat names a microphone that is on during the broadcast as a factor. Mute the
+microphone only when you need silence, and tell the room why. Test the microphone before
+each stream, because a viewer who cannot hear you has little reason to stay.
 
 ## 7. Stream quality
 
-Stripchat names a good connection and a higher video resolution. The recommended
-equipment article asks for at least 4 Mbps upload and suggests a cable connection instead
-of WiFi. The site offers 864x480, 640x480 and 320x240 in the browser. OBS can send
-higher quality if your computer and connection carry it. Stable beats sharp.
+Stripchat names a good connection and a higher video resolution as quality factors. The
+recommended equipment article asks for at least 4 Mbps upload speed. The same article also suggests a cable
+connection instead of WiFi. The site offers 864x480, 640x480 and 320x240
+in the browser. OBS can send a higher resolution if your connection carries it.
+We recommend a stable image over a sharp one that freezes.
 
 ## The eighth input: private show rating
 
-A private show rating is also on the list. Stripchat shows the rating after at least 10
-people have rated your private shows. A vote counts after the viewer spends at least 2
-minutes in the session. A rating between 4 and 5 can place you in the Best for Privates
-category, which uses votes from the past 6 months.
+Stripchat also lists the private show rating among the score inputs. Stripchat shows your
+rating after at least 10 people have rated your private shows. A vote counts after the
+viewer spends at least 2 minutes in the session. A rating between 4 and 5 can place you in
+the Best for Privates category. Stripchat uses votes from the past 6 months for that
+category.
 
 ## Fix order for a new model
 
-- Complete the profile and add a public gallery.
-- Describe each Tip Menu item.
-- Set one Goal and write a Topic.
-- Upload a background photo or video.
-- Check the microphone and the connection.
-
-Do these before you look for more traffic, because a complete profile uses the viewers
-you already have and an empty profile loses them.
+- Complete every profile field, then add a public gallery with 5 photos and 1 video.
+- Describe each Tip Menu item, and remove any item you would not perform.
+- Set 1 Goal you can deliver, and write a Topic that describes the show.
+- Upload a background photo or video that follows the background content rules.
+- Check the microphone, the connection and your upload speed before you start.
 
 ## Checklist
 
-- [ ] Every profile field filled.
-- [ ] Tip Menu items described, and all performable.
-- [ ] Goal and Topic set.
-- [ ] Background uploaded.
-- [ ] Gallery populated, including a video.
-- [ ] Microphone tested and on.
-- [ ] Connection confirmed.
+- [ ] Every profile field that applies to you is filled.
+- [ ] Each Tip Menu item is described and performable.
+- [ ] 1 Goal and a Topic are set for the next broadcast.
+- [ ] A background photo or video is uploaded and approved.
+- [ ] The public gallery has 5 photos and at least 1 video.
+- [ ] The microphone is tested and on.
+- [ ] The upload speed and the connection are confirmed.
 
 ## Sources
 

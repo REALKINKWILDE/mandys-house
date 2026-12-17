@@ -6,99 +6,100 @@ category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 11
 description: "Stripchat says revenue is roughly 50 to 80% of StripScore, and its earnings page measures income per hour over your last 30 hours live. Here is the maths."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-Stripchat says revenue is the largest part of StripScore, at roughly 50 to 80%. It also
-shows your average hourly income on the earnings page, calculated from your last 30 hours
-of broadcasts. That number is worth understanding before you plan another week.
+Stripchat says revenue is the largest part of StripScore, at roughly 50 to 80%. The
+platform also shows your average hourly income on the earnings page, calculated from your
+last 30 hours of broadcasts. Understand the number before you plan another week.
 
 ## What the earnings page shows
 
-The "My Performance" panel displays your average hourly income. Stripchat calculates it
-from the tokens you earned in your last 30 hours of broadcasts and shows the token figure
-and the dollar equivalent.
+The "My Performance" panel displays your average hourly income. Stripchat calculates the
+figure from the tokens you earned in your last 30 hours of broadcasts. The panel shows the
+token figure and the dollar equivalent.
 
 The formula is short: tokens divided by hours, then multiplied by USD 0.05.
 
-Example: 30,000 tokens across 30 hours is 1,000 tokens per hour. At the stated token
-value of USD 0.05, that is USD 50 per hour before any deductions. This is an illustration,
+Example: 30,000 tokens across 30 hours is 1,000 tokens per hour. At the stated token value
+of USD 0.05, that is USD 50 per hour before any deductions. The figure is an illustration,
 not a forecast.
 
-## What it is, and what it is not
+## What the figure is, and what the figure is not
 
-- It is what you earn per hour live, not per viewer.
-- It is not total earnings. A long, quiet evening can earn less per hour than a short,
-  focused one.
-- It is not viewer count. A small room of engaged viewers can out-earn a large room of
-  people who never tip.
-- It is not take-home pay. Tokens convert to the model balance at USD 0.05, and payout
-  fees, minimums and your own tax position sit outside this figure.
+- The figure is what you earn per hour live, not per viewer.
+- The figure is not total earnings. A long, quiet evening can earn less per hour than a
+  short, focused evening.
+- The figure is not viewer count. A small room of engaged viewers can earn more than a
+  large room of people who never tip.
+- The figure is not take-home pay. Tokens convert to the model balance at USD 0.05, and
+  payout fees, minimums and your own tax position sit outside the figure.
 
-## Why it changes your plan
+## Why the figure changes your plan
 
 - A few higher-value interactions can beat chasing volume.
 - Pricing and offer design matter more than raw traffic.
-- Returning viewers raise hourly income without a single new face.
+- Returning viewers raise hourly income without a single new visitor.
 - Ending a dead session early is reasonable. Hours that earn nothing pull the average
   down.
 
 ## How to raise it
 
-1. **Rewrite the Tip Menu** with descriptions, tiers, and one higher item.
-2. **Add one private show option**, priced clearly above your menu items.
-3. **Set a Goal** so spending has a direction.
-4. **Convert better in the room:** greet, ask, suggest, invite.
-5. **Keep viewers:** a steady schedule and recognition bring people back.
+1. Rewrite the Tip Menu with descriptions, tiers and 1 higher item.
+2. Add 1 private show option, priced clearly above your menu items.
+3. Set a Goal so spending has a direction.
+4. Convert better in the room: greet, ask, suggest and invite.
+5. Keep viewers: a steady schedule and recognition bring people back.
 
-Each of these is a small change. Together they move the hourly figure more than an extra
-hour of streaming would.
+Each change is small. Together the changes move the hourly figure more than an extra hour
+of broadcasting would.
 
-## Measure it properly
+## Measure the figure properly
 
-Track money per hour live, not tokens in total. Normalising by hours is the only way to
+Track money per hour live, not tokens in total. Dividing by hours is the only way to
 compare a short session with a long one. Write the figure down weekly, next to the hours
-and the tokens, and read four weeks together before you change anything.
+and the tokens, and read 4 weeks together before you change anything.
 
 The earnings page also shows StripScore, followers, private show rating and income per
-hour in one place. Open it once a week at a set time, so the review becomes a habit rather
-than a reaction to one slow night.
+hour in 1 place. Open the page once a week at a set time, so the review becomes a habit
+rather than a reaction to 1 slow night.
 
 ## A worked example
 
-Example: three streams of two hours each, with 1,200 tokens earned across the week. That
-is 6 hours and 1,200 tokens, so 200 tokens per hour. At USD 0.05 per token, the week pays
-USD 10 per hour, or USD 60 in total before deductions.
+Example: 3 streams of 2 hours each, with 1,200 tokens earned across the week. The week is 6
+hours and 1,200 tokens, so 200 tokens per hour. At USD 0.05 per token, the week pays USD
+10 per hour, or USD 60 in total before deductions.
 
-Now compare a week with one six-hour stream that earned the same 1,200 tokens. The total
-is identical, and the hourly figure falls to USD 10 for six hours of work. The second week
-looks the same on a balance sheet and costs twice the time.
+Now compare 3 streams of 4 hours each that earn the same 1,200 tokens. The total is still
+USD 60, and the hourly figure falls to USD 5 for 12 hours of work. The second week looks
+the same on a balance sheet and costs twice the time.
 
 ## The caveat
 
-Revenue is the biggest part of the platform's description, not the whole of it. The other
-inputs include a complete profile and stream quality. They also include a microphone that
-is on, a public gallery, a detailed Goal and Topic, and the private show rating.
+Revenue is the biggest part of the platform's description, not the whole description. The
+other inputs include a complete profile and stream quality. The other inputs also include a
+microphone that is on, a public gallery, a detailed Goal and Topic, and the private show
+rating.
 
-Several of those are fixable today without an audience. A new model can improve the second
-part of the score while the first part is still small.
+Several of those inputs are fixable today without an audience. A new model can improve the
+second part of the score while the first part is still small.
 
 ## Common mistakes
 
 - Celebrating total tokens without checking the hourly figure.
-- Streaming long dead hours to feel visible.
+- Broadcasting long dead hours to feel visible.
 - Chasing headcount instead of viewers who tip.
 - Ignoring the quality factors you could fix in an afternoon.
-- Comparing a three-hour stream with a thirty-minute one.
+- Comparing a 3-hour stream with a 30-minute stream.
 
 ## Checklist
 
-- [ ] Tracking money per hour live.
-- [ ] Menu reviewed, with one higher item.
-- [ ] One private show option live.
-- [ ] Goal set.
-- [ ] Quality factors checked.
-- [ ] Weekly review booked.
+- [ ] Money per hour live is tracked weekly.
+- [ ] The Tip Menu is reviewed, with 1 higher item.
+- [ ] 1 private show option is live.
+- [ ] A Goal is set.
+- [ ] The quality factors are checked.
+- [ ] A weekly review is booked.
 
 ## Sources
 

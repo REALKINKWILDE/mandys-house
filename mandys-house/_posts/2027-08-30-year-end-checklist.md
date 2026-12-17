@@ -6,104 +6,86 @@ category: "Review & Planning"
 category_slug: review-and-planning
 day: 363
 description: "The last month of the year is the right time to finish the tasks you have avoided. Work through money, admin, security, content, profile, and people."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-The last month of the year is the right time to finish the tasks you have been avoiding. No single task is large on its own. Together they decide whether you start January with a clear desk or a backlog that follows you into February. Set aside one afternoon and treat it as a work appointment.
+The last month of the year is the right time to finish the tasks that you have been avoiding. No single task is large on its own, and together they decide whether you start January with clear records or with a backlog.
 
 ## Money
 
-- [ ] Payout reports downloaded for the full year.
-- [ ] Bank statements matched against each payout.
-- [ ] Tax set-aside checked against the year's income.
-- [ ] Expenses categorised and receipts collected.
-- [ ] Buffer balance recorded.
-- [ ] Reinvestment total for the year noted.
-- [ ] Payment settings reviewed and confirmed.
+- [ ] Payout reports are downloaded for every month of the year.
+- [ ] Bank statements are matched against each payout that arrived.
+- [ ] The tax amount you saved is checked against the year's income.
+- [ ] Expenses are categorised and the receipts are collected in 1 place.
+- [ ] The balance of your savings is recorded with the date.
+- [ ] The total spent on reinvestment is noted for the year.
+- [ ] Payment settings are reviewed and confirmed against your bank.
 
 Stripchat sends a payout report to your registered email as a PDF from Payment History. Pull every month before the year ends. If a total does not match the bank, write the reason beside it now rather than in April.
 
-## Admin
+## Admin and security
 
-- [ ] Contracts and agreements filed.
-- [ ] Invoices or receipts archived.
-- [ ] Subscriptions reviewed, with unused ones cancelled.
-- [ ] Records backed up in a second place.
-- [ ] Next year's filing dates written in the calendar.
+- [ ] Contracts and agreements are filed in 1 folder with a date.
+- [ ] Invoices and receipts are archived where you can find them next year.
+- [ ] Subscriptions are reviewed and the unused ones are cancelled.
+- [ ] Records are copied to a second place that you control.
+- [ ] Next year's filing dates are written in the calendar.
+- [ ] Two-factor authentication is confirmed on every account that offers it.
+- [ ] Passwords are updated where needed and stored in a password manager.
+- [ ] The recovery email and phone number are current on each account.
+- [ ] Access is reviewed, and removed for anyone who no longer needs it.
+- [ ] Old devices are wiped or secured before they are stored away.
 
-## Security
+Stripchat's Help Centre explains two-factor authentication in Settings and Privacy, and it takes a few minutes for each account. This is the cheapest item on the whole list and the one with the largest effect.
 
-- [ ] Two-factor authentication confirmed on every account.
-- [ ] Passwords updated where needed and stored safely.
-- [ ] Recovery email and phone number current.
-- [ ] Access reviewed, with anyone who no longer needs it removed.
-- [ ] Old devices wiped or secured.
+## Content and profile
 
-Stripchat's help centre explains two-factor authentication in Settings and Privacy, and it takes a few minutes per account. This is the cheapest item on the whole list and the one with the largest possible loss.
+- [ ] The gallery is refreshed with recent work and the room itself.
+- [ ] The Tip Menu is audited for willingness, price, and clear wording.
+- [ ] A small store of content is ready for the first weeks of January.
+- [ ] Scheduled posts are reviewed for dates and for mistakes.
+- [ ] Old assets are archived or deleted with the dates noted.
+- [ ] The bio is current and describes what you actually offer now.
+- [ ] The photo and the cover image are recent and inside the image rules.
+- [ ] Tags and category match what you offer and how you describe it.
+- [ ] Links work, and each one is permitted by the current rules.
+- [ ] Custom panels are checked for text that is no longer true.
 
-## Content
+The Tip Menu check is not only about price. Stripchat says that a model must perform an item once a viewer has paid for it. Anything that you would not want to do on a tired night belongs off the menu.
 
-- [ ] Gallery refreshed with recent work.
-- [ ] Tip Menu audited for willingness and price.
-- [ ] Content bank stocked for the first weeks of January.
-- [ ] Scheduled posts reviewed.
-- [ ] Old assets archived or deleted.
+## Health, people, and planning
 
-The Tip Menu check is not only about price. Stripchat says a model must perform an item once a viewer has paid for it. Anything you would not want to do on a tired night belongs off the menu.
+- [ ] Days off are planned for the first quarter of the year.
+- [ ] The hours maximum is written down again for the new year.
+- [ ] A sleep window is protected on each working day.
+- [ ] Voice and body basics are reviewed and booked into the week.
+- [ ] Support contacts and crisis lines are current in your phone.
+- [ ] Collaborators are reviewed for the year, with 3 rules written.
+- [ ] Moderators are thanked and briefed for the next month.
+- [ ] Editor or assistant terms are confirmed for next year.
+- [ ] Access is revoked for anyone who has already left the team.
+- [ ] The year is reviewed with real data and the lessons are written.
+- [ ] Next year's theme and first-quarter moves are chosen.
+- [ ] The one-page plan is updated with the new numbers.
 
-## Profile
-
-- [ ] Bio current and accurate.
-- [ ] Photo and cover image current.
-- [ ] Tags and category matching what you offer.
-- [ ] Links working and permitted.
-- [ ] Custom panels checked for stale text.
-
-## Health
-
-- [ ] Days off planned for the first quarter.
-- [ ] Hours ceiling written down again.
-- [ ] Sleep window protected.
-- [ ] Voice and body basics reviewed.
-- [ ] Support contacts current.
-
-This is general guidance and not medical advice, and it applies to the whole section above.
-
-## People
-
-- [ ] Collaborators reviewed for the year.
-- [ ] Moderators thanked and briefed.
-- [ ] Editor or assistant terms confirmed for next year.
-- [ ] Access revoked for anyone who has left.
-
-## Planning
-
-- [ ] Year reviewed with real data.
-- [ ] Lessons list written.
-- [ ] Next year's theme chosen.
-- [ ] First-quarter moves chosen.
-- [ ] One-page plan updated.
+This section gives general guidance and not medical advice.
 
 ## Protect the records you rely on
 
-Keep the filing pack, the payout reports, and the agreements in one folder with a second copy elsewhere. If a platform page changes, or an account is locked for a few days, your own copy still answers questions. You can show it to a bank, a landlord, or a tax office without waiting.
+Keep the filing pack, the payout reports, and the agreements in 1 folder, with a second copy somewhere else. If a platform page changes or an account is locked for a few days, your own copy still answers the question.
 
-## Do it in one sitting
-
-The list is designed for one afternoon rather than one month. Block the time, work from top to bottom, and do the quick items first. Anything that needs a professional goes into the calendar with a date rather than into a worry.
+The list is designed for 1 afternoon rather than 1 month. Block the time, work from top to bottom, and do the quick items first. Anything that needs a professional goes into the calendar with a date beside it.
 
 ## What to do with what you find
 
-A gap in your records is worth fixing now, not at tax time. A security issue is worth fixing today. A contract you do not understand is worth a conversation with someone qualified. A commitment you resent is worth a decision about whether it continues. A limit that slipped during the year is worth restating in your own words before the next busy month arrives.
+A gap in your records is worth fixing now and not at tax time. A security issue is worth fixing today, and a contract that you do not understand is worth a conversation with somebody qualified. A commitment that you regret is worth cancelling before the new year starts.
 
-## Mistakes to avoid
-
-Skipping security is the most expensive shortcut, because it is cheap and the loss is large. Leaving records until tax season makes January harder than it needs to be. Starting the year with no content bank means the first quiet week breaks your schedule. A year with no plan begins in reaction mode. Doing all of this in January means doing it while tired.
+Skipping security is the most expensive shortcut, because it is cheap now and the loss is large later. Leaving the records until tax season makes January harder than it needs to be. A year that starts with no ready content also starts with a gap.
 
 ## Sources
 
-- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
-- Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).
-- Stripchat Help Centre — [How can I set up my profile](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 17 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre: [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) explains how to request your payout report by email (checked 17 December 2026).
+- Stripchat Help Centre: [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) gives the current steps for account security (checked 17 December 2026).
+- Stripchat Help Centre: [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) states that models declare their own earnings and file their own returns (checked 17 December 2026).
+- Stripchat Help Centre: [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) explains the profile fields (checked 17 December 2026).
+- Stripchat Help Centre: [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) states that you must perform an activity after the Tip Menu payment (checked 17 December 2026).

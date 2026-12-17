@@ -9,74 +9,67 @@ status: "published"
 ---
 # Spotting scams in chat
 
-Most scams in chat use the same few moves. They look obvious once you know the shape. Ten minutes of reading can save money and a lot of trouble.
+Most scams in chat repeat a small set of patterns. The patterns are easy to learn, and reading the 5 examples below will help you recognise the next one faster.
 
 ## 1. A payment request outside the platform
 
-The message asks you to take payment by bank transfer, a gift card or another method. Stripchat's Community Guidelines list asking for, suggesting or accepting payment methods other than those the site offers as dishonest behaviour. The guidelines add that the violation is complete the moment the details are shared, whether or not money moves.
+The message asks you to accept payment by bank transfer, gift card or another method. Stripchat's Community Guidelines call this behaviour dishonest. The guidelines say the violation is complete when the sender shares the details, whether or not money moves. Stripchat's payment help page is also direct. Accepting payment for platform activity in any form other than tokens is prohibited, and Stripchat can ban the model who asks for it.
 
-Stripchat's payment help page is also direct. Accepting any payment other than tokens is strictly prohibited. A model who asks for it can be banned immediately.
-
-The rule protects you. Outside the system there is no record and no dispute process.
+The rule protects you. A payment outside the platform has no record and no dispute process.
 
 ## 2. A "verify your account here" link
 
-The message says your account will close unless you confirm it on another site, or upload documents there. Stripchat does not verify accounts through chat messages. Verification happens inside your account, after you sign up. Ignore the link.
+The message says your account will close unless you confirm it on another site. Some messages ask you to upload documents on that site. Stripchat does not verify accounts through chat messages. Verification happens inside your account after you register, so ignore the link.
 
 ## 3. Someone claiming to be staff
 
-The message claims to come from an administrator, then asks for your password or a login code. Stripchat's help article says an administrator will never ask for your password. It also describes how to recognise staff: a blue name colour, an "Admin" note, and a small star after the name in profiles and private messages.
+The message claims to come from an administrator, then asks for your password or a login code. Stripchat's help article says an administrator will never ask for your password. The article also lists ways to recognise staff. Staff show a blue name colour and an "Admin" note. A small star appears after the name in profiles and private messages.
 
 ## 4. A fake tip
 
-The message includes a screenshot of a transfer, or says a tip is pending. Stripchat's Community Guidelines list fake tipping as a violation. If tokens are not in your balance, no tip has arrived.
+The message includes a screenshot of a transfer, or it says a tip is pending. Stripchat's Community Guidelines list fake tipping as a violation. Check your token balance before you believe the message, because tokens that are not in your balance have not arrived.
 
-## 5. A long friendship that turns into a money request
+## 5. A long friendship that becomes a money request
 
-This one takes weeks. The person is warm and supportive, then a crisis appears: a medical bill, a blocked account, a request for a loan or a gift card. The relationship is the setup. The request is the point.
+This pattern takes weeks to develop. The person is warm and supportive for a long time. Then a crisis appears, such as a medical bill, a blocked account or a request for a loan. The friendliness is part of the method, and the money request is the purpose.
 
 ## Smaller cons
 
 - "I will tip you after you do it." The tip does not come.
-- "My friend wants to book you." Often a way to move the chat elsewhere.
-- "Send a photo to prove you are real." Often collected for reuse.
-- "I can bring you more viewers." A service, a fee and nothing else.
-- A prize message from an address that is not from Stripchat.
+- "My friend wants to book you." The message often leads to a request to chat elsewhere.
+- "Send a photo to prove you are real." The sender may use the photo later.
+- "I can bring you more viewers." The sender offers a service, takes a fee and delivers nothing.
+- A prize message from an address that is not a Stripchat address.
 
 ## Three questions
 
-Ask yourself:
+Ask 3 questions about every unusual message:
 
-1. Does this move me off the platform? Payment, chat, verification: if the next step is elsewhere, stop.
-2. Is there urgency? Real business does not expire in 4 minutes.
-3. Does it ask for credentials or documents? No real support conversation starts with a request for your password.
+1. Does the message ask you to move payment, chat or verification to another place? If the next step is off the platform, stop.
+2. Does the message create urgency? You can check any request before you answer.
+3. Does the message ask for credentials or documents? Stripchat support does not start a conversation with a password request.
 
-If a message fails any of these, treat it as hostile.
+If a message fails any of these questions, treat the message as hostile.
 
 ## What to do
 
-- Do not reply. A reply gives the sender information and encouragement.
-- Take a screenshot with the username visible.
-- Report it through the platform's report tools. Stripchat's report article gives stated action times. A message is reviewed in 5 to 15 minutes. A model profile or uploaded content takes 1 to 2 hours. The report form takes 24 hours.
+- Do not reply, because a reply tells the sender that the account is active.
+- Take a screenshot that shows the username.
+- Report the message through the platform's report tools. Stripchat's report article gives stated action times. A reported message is reviewed in 5 to 15 minutes. A report on a profile or uploaded content takes 1 to 2 hours. A report through the Report Form takes 24 hours.
 - Block or mute the account. Stripchat lets you ban a user for 24 hours, 30 days or permanently.
-- Warn the room in one line if other people may see the same message.
+- Tell the room in one sentence if other people may see the same message.
 
-Do not overreport. Stripchat warns that too many reports in a short time can lead to penalties. The report article states a limit of 10 models per day.
+Do not report everything. Stripchat warns that too many reports in a short time can lead to penalties. The report article states a limit of 10 models per day.
 
 ## The targeted version
 
-Some scams are personal. Someone who has watched you for months knows your schedule and your worries. Signs include:
+Some scams are personal. Someone who has watched you for months may know your schedule and your worries. Warning signs include knowing details that you never shared publicly, or offering help that you did not ask for. Other signs are anger when you set a boundary and pressure to move the chat to another app.
 
-- Knowing details you never shared publicly.
-- Offering help you did not ask for.
-- Becoming angry when you set a boundary.
-- Pushing to move the chat to another app.
+The method is the same in these cases. The sender seeks access, urgency and isolation.
 
-The mechanics are the same: access, urgency and isolation.
+## The rule that covers most cases
 
-## The rule that covers most of it
-
-Money moves only through the platform, and only in tokens. Tips, Tip Menu, Goals, albums and Fan Club all sit inside that rule. There are no transfers, gift cards, crypto payments or fees outside it.
+Money moves only through the platform, and only in tokens. Tips, Tip Menu, Goals, albums and Fan Club all use tokens. The platform does not allow transfers, gift cards, crypto payments or fees outside the token system.
 
 ## Checklist
 

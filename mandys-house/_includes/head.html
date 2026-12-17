@@ -175,8 +175,11 @@
   clicked anything, and hand that host and their DNS resolver a log of the
   visit.
 
-  The two woff2 files below are preloaded because they are needed for first
-  paint and the browser only discovers them once it has parsed the stylesheet.
+  One woff2 file is preloaded: Atkinson Hyperlegible 400, the body face that
+  paints the nav, lede and first paragraph. Literata (display serif, 86 KB,
+  heading-only, font-display: swap with a serif fallback) is not: a preload at
+  that size competes with the render-blocking CSS and the LCP image. Both are
+  found from main.css as soon as it applies.
   `crossorigin` is required on font preloads even same-origin, or the file is
   fetched twice.
 
@@ -192,20 +195,36 @@
   crossorigin
 >
 <link
-  rel="preload"
-  href="{{ '/assets/fonts/literata-var-normal.woff2' | relative_url }}"
-  as="font"
-  type="font/woff2"
-  crossorigin
->
-<link
   rel="stylesheet"
   href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.asset_version }}"
 >
-<link
-  rel="stylesheet"
-  href="{{ '/assets/css/reader.css' | relative_url }}?v={{ site.asset_version }}"
->
+{%- comment -%}
+  Reader layer. reader.css and reader.js only do work on pages that carry
+  reading progress, checklists or read ticks: the guide layouts and their
+  collection, journal posts and roundups, home, the level, pathway and hub
+  pages, the guidebook and the guides index. Any other page that renders
+  task-list checkboxes in its body needs them too, which the rendered `content`
+  check catches. Everywhere else they were two requests, about 7.7 KB gzip,
+  that found nothing to enhance, so they are linked only when needed. The
+  generic `[hidden]`, `.toc--band` and print rules they used to provide for
+  every page now live in main.css.
+{%- endcomment -%}
+{%- assign reader_asset_layouts = 'home,guide,guide-safety,guide-myclub,level,safety-hub,safety-pathway,myclub-hub,guidebook,post,roundup'
+  | split: ','
+-%}
+{%- assign reader_assets = false -%}
+{%- if reader_asset_layouts contains page.layout or page.url == '/guides/' -%}
+  {%- assign reader_assets = true -%}
+{%- endif -%}
+{%- if content contains 'task-list-item-checkbox' -%}
+  {%- assign reader_assets = true -%}
+{%- endif -%}
+{%- if reader_assets -%}
+  <link
+    rel="stylesheet"
+    href="{{ '/assets/css/reader.css' | relative_url }}?v={{ site.asset_version }}"
+  >
+{%- endif -%}
 {%- comment -%}
   Reader layer data. Pages that show reading progress (home, guides, level and
   pathway hubs, the guidebook, the guides index) get a compact index of every
@@ -223,7 +242,12 @@
     {%- endfor -%}]}
   </script>
 {%- endif -%}
-<script src="{{ '/assets/js/reader.js' | relative_url }}?v={{ site.asset_version }}" defer></script>
+{%- if reader_assets -%}
+  <script
+    src="{{ '/assets/js/reader.js' | relative_url }}?v={{ site.asset_version }}"
+    defer
+  ></script>
+{%- endif -%}
 <link
   rel="alternate"
   type="application/atom+xml"

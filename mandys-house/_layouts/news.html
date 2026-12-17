@@ -33,7 +33,11 @@ layout: default
           <span aria-hidden="true">·</span>
           <span>{{ paginator.total_posts }} articles</span>
           <span aria-hidden="true">·</span>
-          <a href="{{ '/news/categories/' | relative_url }}">Browse by topic</a>
+          <a href="{{ '/news/start-here/' | relative_url }}">Start here</a>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/news/categories/' | relative_url }}">Browse by thread</a>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/news/series/' | relative_url }}">Series</a>
           <span aria-hidden="true">·</span>
           <a href="{{ '/news/archive/' | relative_url }}">By date</a>
           <span aria-hidden="true">·</span>
@@ -59,6 +63,19 @@ layout: default
       </figure>
     </div>
   </header>
+
+  {%- if paginator.page == 1 %}
+    <div class="wrap mt-l">
+      <aside class="callout callout--next" aria-labelledby="news-start-title">
+        <p class="pin">New here?</p>
+        <strong id="news-start-title">Start with a reading path</strong>
+        The journal is one article a day. The
+        <a href="{{ '/news/start-here/' | relative_url }}">start here page</a>
+        groups live articles into five short paths: new models, a slow first month, growth and
+        retention, safety and boundaries, and platform knowledge.
+      </aside>
+    </div>
+  {%- endif %}
 
   {%- if paginator.page == 1 and lead %}
     <section class="lead-section" aria-label="Lead article">
@@ -93,7 +110,6 @@ layout: default
               alt=""
               width=1200
               height=900
-              loading="eager"
             %}
           </figure>
         </article>

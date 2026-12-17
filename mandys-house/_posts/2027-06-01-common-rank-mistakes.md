@@ -5,98 +5,108 @@ updated: 2027-06-01
 category: "StripScore & Discovery"
 category_slug: stripscore-and-discovery
 day: 273
-description: "Most accounts that cannot move the number are making one of eight common mistakes. Each one is fixable, and none needs the algorithm explained."
+description: "Most accounts that cannot move the number are making 1 of 8 common mistakes. Each mistake is fixable, and none needs the algorithm explained."
 reading_time: 4
 layout: post
 ---
-When models say the number will not move, one of 8 mistakes is usually behind it. Each mistake is
-common, each one is fixable, and none of them needs a theory about the algorithm.
+When models say that the number will not move, 1 of 8 mistakes is usually behind the
+problem. Each mistake is common, each mistake is fixable, and none of the mistakes needs
+a theory about the algorithm.
 
-## Eight mistakes
+## 8 mistakes
 
-1. Confusing total with hourly. Streaming 40 hours for the same total as 15 is not progress. Revenue
-   is the largest input to StripScore, and Stripchat describes hourly income as the most important
-   element over the long run. Fix: record tokens per hour every week.
+1. Confusing the total with the hourly figure wastes effort. Streaming 40 hours for the same total as
+   15 hours is not progress. Revenue is the largest input to StripScore, and Stripchat
+   describes hourly income as the most important element over the long run. The fix is
+   to record tokens per hour every week.
 
-2. Protecting a score that does not fall. Stripchat states that there are no penalties for taking
-   days off, and that your StripScore will not go down. Fix: take the day off, publish the schedule,
-   and keep the habit.
+2. Protecting a score that does not fall wastes rest. Stripchat states that there are no penalties
+   for taking days off, and that your StripScore will not go down. The fix is to take
+   the day off, publish the schedule, and keep the habit.
 
-3. Chasing tags. Custom Tags help viewers find your show. They are not on the published factor list.
-   Fix: use up to 7 accurate tags per stream, and spend your effort on other things.
+3. Chasing tags wastes time. Custom Tags help viewers find your show, but Custom Tags
+   are not on the published factor list. The fix is to use up to 7 accurate tags per stream and
+   spend your effort on other things.
 
-4. Leaving the free points unclaimed. Microphone, background, public album, described Tip Menu, Goal
-   and Topic, complete profile. Six items, all free, all published. Fix: spend 90 minutes once.
+4. Leaving the free points unclaimed costs you the easiest part of the score. The free
+   items are the microphone, the background,
+   the public album, a described Tip Menu, the Goal and Topic, and a complete profile.
+   That is 6 items, all free and all published. The fix is to spend 90 minutes once.
 
-5. Buying a camera to fix a connection. Stripchat describes stream quality in terms of connection
-   and resolution. A better camera captures more detail, which needs more bandwidth on a connection
-   that may already be struggling. Fix: cable first, resolution second, camera last.
+5. Buying a camera to fix a connection rarely helps. Stripchat describes stream quality in terms of
+   connection and resolution. A better camera captures more detail, which needs more
+   bandwidth on a connection that may already be struggling. The fix is cable first,
+   resolution second and camera last.
 
-6. Ignoring the private rating. It is on the published list, it affects the Best for Privates
-   category, and it is calculated over 6 months. Fix: plan the first 2 minutes of every private
-   show.
+6. Ignoring the private rating leaves 1 published factor unused. Private show rating is
+   on the published list, it affects
+   the Best for Privates category, and Stripchat calculates the rating over 6 months. The
+   fix is to plan the first 2 minutes of every private show.
 
-7. Reacting every week. A bad week produces a change, the change produces no clear result, and the
-   next week produces another change. After a month, you cannot tell what worked. Fix: 4 weeks
-   minimum, one variable.
+7. Reacting every week removes your chance to learn. A bad week produces a change, the change produces no clear
+   result, and the next week produces another change. After 1 month you cannot tell what
+   worked, so the fix is 4 weeks minimum and 1 variable.
 
-8. Comparing with a public number. Viewer counts and screenshots are the only visible figures. They
-   show peaks, not patterns, and they hide hours and costs. Fix: measure your own numbers, monthly.
+8. Comparing your room with a public number misleads you. Viewer counts and screenshots are the only
+   visible figures, and the figures show peaks rather than patterns. Public figures also
+   hide hours and costs. The fix is to measure your own numbers monthly.
 
 ## A ninth mistake
 
-Optimising a room that does not convert. If 100 people arrive and almost none enter, the problem is
-the profile, not the ranking. Score work cannot repair a first panel that does not interest anyone.
+The ninth mistake is working on a room that does not convert. If 100 people arrive and
+almost nobody enters, the problem is the profile rather than the ranking. Score work
+cannot repair a first panel that does not interest anyone.
 
-Fix: check the path from profile view to room entry before you do any discovery work.
+The fix is to check the path from profile view to room entry before you do any
+discovery work.
 
 ## Why these mistakes persist
 
-The mistakes feel like progress. Buying a camera feels active, and a weekly change feels like
-control.
+The mistakes feel like progress, because buying a camera feels active and a weekly
+change feels like control.
 
-They are also widely discussed. People debate tags endlessly and rarely discuss microphones, so the
-noisy topic gets the attention.
+People debate tags endlessly and rarely discuss microphones, so the noisy topic gets the attention.
 
-The real fixes are dull. Cutting a slot, raising a price, greeting people by name. Dull work is
-harder to start and easier to keep.
+The real fixes are dull: cutting a slot, raising a price, greeting people by name. Dull
+work is harder to start and easier to keep.
 
 ## A quick audit
 
 Score yourself honestly:
 
-- [ ] I know my tokens per hour from last week.
-- [ ] I took a day off in the last month without guilt.
-- [ ] My Custom Tags are accurate and match the show.
+- [ ] You know your tokens per hour from last week.
+- [ ] You took a day off in the last month without guilt.
+- [ ] Your Custom Tags are accurate and match the show.
 - [ ] All 6 free factors are in place.
-- [ ] My connection is wired where possible.
-- [ ] I protect the first 2 minutes of private shows.
-- [ ] I have not changed anything in the last fortnight.
-- [ ] I have not compared myself with a screenshot this month.
+- [ ] Your connection is wired where possible.
+- [ ] You protect the first 2 minutes of private shows.
+- [ ] You have not changed anything in the last fortnight.
+- [ ] You have not compared yourself with a screenshot this month.
 
 Fewer than 6 ticks means the empty boxes are your plan for the next month.
 
-## The one to fix today
+## The 1 to fix today
 
-If you only do one thing after reading this, check the microphone. It is free, it takes 2 minutes,
-and it is the factor most often lost by accident. A muted microphone costs you a published point and
-a room full of people who cannot hear you.
+If you only do 1 thing after reading this article, check the microphone. The check is
+free, the check takes 2 minutes, and the microphone is the factor most often lost by
+accident. A muted microphone costs you a published factor and a room of people who
+cannot hear you.
 
-The second cheapest fix is a public album with 5 photos. Between the two, you cover 2 published
-factors in under an hour.
+The second cheapest fix is a public album with 5 photos. Between the 2 fixes, you cover
+2 published factors in under 1 hour.
 
 ## Common mistakes about mistakes
 
-- Adding a new strategy instead of fixing the old one.
-- Treating a published factor as optional because it feels small.
-- Assuming a high follower count means the room converts.
-- Changing 5 things in one week and calling it a fresh start.
+- Adding a new strategy instead of fixing the old strategy.
+- Treating a published factor as optional because the factor feels small.
+- Assuming that a high follower count means the room converts.
+- Changing 5 things in 1 week and calling the change a fresh start.
 
 ## Checklist
 
 - [ ] Hourly figure recorded each week.
 - [ ] Days off taken without worry.
-- [ ] Tags accurate, not over-managed.
+- [ ] Tags accurate and not over-managed.
 - [ ] Free factors complete.
 - [ ] Connection checked before any camera purchase.
 - [ ] Private show opening planned.

@@ -9,6 +9,11 @@ sitemap: false
   Standalone pages: home, about, contact, support, resources, legal, guidebook.
   Excluded: anything with `sitemap: false` or `noindex`, and every non-HTML output
   (feeds, this file, robots.txt, the manifest). Guides and journal have their own maps.
+
+  lastmod: the page's own `updated` (or `date`) when its front matter sets one
+  — the December resource pages do. Every other page is assembled from the
+  shared header, footer and nav templates and is rebuilt on each deploy, so the
+  build time is its real modification date. No URL in this map is left undated.
 {%- endcomment -%}
 {%- assign pages = site.pages | sort: "url" %}
 {%- for p in pages %}
@@ -16,8 +21,11 @@ sitemap: false
   {%- if p.sitemap == false or p.noindex %}{% continue %}{% endif %}
   {%- if ext == 'xml' or ext == 'webmanifest' or ext == 'txt' or ext == 'json' %}{% continue %}{% endif %}
   {%- if p.url contains '/guides/' or p.url contains '/news/' or p.url contains '/roundups/' %}{% continue %}{% endif %}
+  {%- assign p_updated = p.updated | default: p.date %}
+  {%- assign p_lastmod = p_updated | default: site.time %}
   <url>
     <loc>{{ p.url | absolute_url }}</loc>
+    <lastmod>{{ p_lastmod | date_to_xmlschema }}</lastmod>
   </url>
 {%- endfor %}
 </urlset>

@@ -9,46 +9,69 @@ description: "Know where viewers come from before you change anything. Two machi
 reading_time: 4
 layout: post
 ---
-Viewers arrive by two routes. One is inside Stripchat: the model list, search, categories and your own profile. The other is outside: social posts, clips and other people's audiences. This series covers both routes. Part 1 is the map.
+Viewers arrive by 2 routes. 1 route is inside Stripchat: the model list, search, categories
+and your own profile. The other route is outside: social posts, clips and other people's
+audiences. The series covers both routes, and Part 1 is the map.
 
 ## The inside route
 
 Stripchat's Help Centre describes the visible inputs:
 
-- **Index placement.** Your position in the model list depends partly on StripScore. Stripchat says revenue makes up roughly 50–80% of StripScore, with profile and broadcast factors in the rest.
-- **Search and Interests.** Viewers can search for models, including by interest. You choose interests under My Profile, then My Information. Those tags are visible on your profile and searchable.
-- **Custom Tags.** Before you go live you can add up to 7 tags of up to 25 characters. Stripchat says accurate tags help the right viewers find you. Tags are optional. They must not contain prohibited words or copy an existing category.
-- **Your Topic.** A short text field that tells viewers what is happening in the room now.
-- **Profile and background.** Stripchat states that a background photo or video helps your StripScore. A complete profile helps it too.
-- **Public albums.** Stripchat lists public photo and video albums as a StripScore factor.
-- **Feed.** New posts and new content appear in the Feed of users who have you in their Favorites.
-- **Followers.** Users can add you to Favorites and switch on "Notify when online".
-- **The new model window.** Stripchat gives new accounts a "NEW" badge and a place in the New Models category. The window lasts up to 30 days and 80 streaming hours, and ends when either limit is reached.
+- Index placement: your position in the model list depends partly on StripScore. Stripchat
+  says revenue makes up roughly 50 to 80% of StripScore, with profile and broadcast factors
+  in the rest.
+- Search and Interests: viewers can search for models, including by interest. You choose
+  interests under My Profile, then My Information. The interest tags are visible on your
+  profile and searchable.
+- Custom Tags: before you start a broadcast you can add up to 7 tags of up to 25
+  characters. Stripchat says accurate tags help the right viewers find you. Tags are
+  optional, and tags must not contain prohibited words or copy an existing category.
+- Your Topic: a short text field that tells viewers what is happening in the room now.
+- Profile and background: Stripchat states that a background photo or video helps your
+  StripScore. A complete profile helps the score too.
+- Public albums: Stripchat lists public photo and video albums as a StripScore factor.
+- Feed: new posts and new content appear in the Feed of users who have you in their
+  Favorites.
+- Followers: users can add you to Favorites and switch on "Notify when online".
+- The new model window: Stripchat gives new accounts a "NEW" badge and a place in the New
+  Models category. The window lasts up to 30 days and 80 streaming hours, and the window
+  ends when either limit is reached.
 
-None of these guarantees traffic. They are inputs that Stripchat documents. What you do with them is the craft.
+None of these inputs guarantees traffic. They are inputs that Stripchat documents. What you
+do with the inputs is the craft.
 
 ## The outside route
 
-- **Social platforms** such as X, Reddit, Instagram, TikTok, YouTube and Discord create awareness.
-- **A link-in-bio page** turns scattered attention into one clear destination.
-- **Collaborations** borrow another person's audience for an evening.
-- **Clips and teasers** keep working while you sleep.
+- Social platforms, community forums and video sites create awareness.
+- A link-in-bio page turns scattered attention into 1 clear destination.
+- Collaborations borrow another person's audience for an evening.
+- Clips and teasers keep working while you sleep.
 
-## Two routes, one destination
+## Two routes, 1 destination
 
-Inside Stripchat, a viewer finds you through the index, search or your Topic, then opens your profile, then walks into the room. Outside Stripchat, a viewer sees a post, opens your profile, then walks into the room.
+Inside Stripchat, a viewer finds you through the index, search or your Topic. The viewer
+opens your profile, then enters the room. Outside Stripchat, a viewer sees a post, opens
+your profile, then enters the room.
 
-Both routes end on your profile. Your profile is the bottleneck for both. Fix it once, and every channel improves.
+Both routes end on your profile, and your profile is the bottleneck for both routes. Fix the
+profile once, and every channel improves.
 
 ## A compliance line to know early
 
-Stripchat's Help Centre says promoting other companies or brands on Stripchat is strictly prohibited. It also says models should focus on Stripchat's members while they perform. That does not stop you keeping a social presence. It does mean your room should point inward, not out at somebody else's product.
+Stripchat's Help Centre says promoting other companies or brands on Stripchat is strictly
+prohibited. The Help Centre also says models should focus on Stripchat's members while they
+perform. The rule does not stop you keeping a social presence. The rule does mean your room
+should point inward, not out at somebody else's product.
 
-The Community Guidelines add detail. You may share your own social accounts and your link-in-bio page. You may not advertise other cam platforms, payment services or subscription sites. Check the current page before you add any link or sponsorship to your profile.
+The Community Guidelines add detail. You may share your own social accounts and your
+link-in-bio page. You may not advertise other cam platforms, payment services or
+subscription sites. Check the current page before you add any link or sponsorship to your
+profile.
 
 ## Where to focus first
 
-For a new model, the inside basics come first. They cost nothing and they build on each other:
+For a new model, the inside basics come first. The inside basics cost nothing and they
+build on each other:
 
 1. Complete your profile information.
 2. Set your Interests.
@@ -57,24 +80,27 @@ For a new model, the inside basics come first. They cost nothing and they build 
 5. Upload a public album and a cover image.
 6. Keep the stream times you posted.
 
-Build the outside route second. Once your profile holds visitors, extra traffic is worth having. Extra traffic on a weak profile leaves again.
+Build the outside route second. Once your profile holds visitors, extra traffic is worth
+having. Extra traffic on a weak profile leaves again.
 
 ## The mistake to avoid
 
-Chasing outside reach before the profile is ready, then deciding that marketing does not work. Usually the marketing worked. The profile did not.
+Chasing outside reach before the profile is ready, then deciding that marketing does not
+work. Usually the marketing worked and the profile did not.
 
 ## What comes next
 
-Part 2 covers words: how to choose keywords that match what viewers search, without stuffing your bio.
+Part 2 covers words: how to choose keywords that match what viewers search, without
+stuffing your bio.
 
 ## Checklist
 
-- [ ] Both routes written down where you can see them.
-- [ ] Interests set.
-- [ ] Custom Tags prepared before the next stream.
-- [ ] Topic written, not left blank.
-- [ ] Public album uploaded.
-- [ ] No other company promoted in your room.
+- [ ] Both routes are written down where I can see them.
+- [ ] Interests are set.
+- [ ] Custom Tags are prepared before the next stream.
+- [ ] The Topic is written, not left blank.
+- [ ] A public album is uploaded.
+- [ ] No other company is promoted in my room.
 
 ## Sources
 

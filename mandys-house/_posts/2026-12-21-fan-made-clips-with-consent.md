@@ -5,74 +5,74 @@ updated: 2026-12-21
 category: "Content"
 category_slug: content
 day: 111
-description: "Fans record things. Some do it to keep, some to share, some because they are making a fan edit and genuinely think you will like it."
+description: "Fans record things. Some keep a copy, some share it, and some make a fan edit because they think you will like it."
 reading_time: 4
 layout: post
 ---
-Fans record things. Some record to keep a copy, some to share it, and some because they are making a fan edit that they think you will like. You cannot control all of it, but you can decide what you permit and say clearly what you do not.
+Fans record things. Some record to keep a copy, and some record to share the clip. Some record because they are making a fan edit that they think you will like. You cannot control all of it, and you can decide what you permit and say clearly what you do not permit.
 
 ## What the platform says about recording
 
-There are two separate mechanisms here, and models often mix them up.
+Two separate mechanisms exist here, and models often mix them up.
 
-**Your own recordings** are created by you, from your account, and published by you.
+Your own recordings are created by you, from your account, and published by you.
 
-**Recording on the user side** is controlled by product settings, and Stripchat's Community Guidelines state that you decide whether your shows can be recorded. That is a setting rather than a negotiation.
+Recording on the user side is controlled by product settings. Stripchat's Community Guidelines state that you decide whether your shows can be recorded. That control is a setting rather than a negotiation.
 
-There is also a firm rule about video calls. Recording by any party during a Cam2Cam show, which is a two-way video call, requires the consent of all participants.
+There is also a firm rule about video calls. Recording by any party during a Cam2Cam show, which is a two-way video call, needs the consent of all participants.
 
 One rule also works in your favour. Copying, reproducing, distributing or publishing platform content on third-party sites without authorisation is expressly prohibited.
 
 ## The three kinds of fan clip
 
-**1. A private recording they keep** is governed by your recording setting. If you have enabled recording, they can record, and that is the deal you chose.
+A private recording that a fan keeps is governed by your recording setting. If you have enabled recording, a viewer can record, and that permission is the arrangement you chose.
 
-**2. A repost of your content** usually breaks the rule above. Handle it through the DMCA route rather than in a public argument.
+A repost of your content usually breaks the rule above. Handle a repost through the DMCA route rather than in a public argument.
 
-**3. A genuine fan edit** happens when someone cuts a compilation, adds captions or makes a meme. Such edits are often flattering, often badly judged and occasionally very good.
+A fan edit happens when someone cuts a compilation, adds captions or makes a meme. Such edits are often flattering, often badly judged and occasionally very good.
 
-The third kind deserves the most thought, because it can be a gift or a problem depending on the terms you set.
+The third kind deserves the most thought, because a fan edit can be helpful or a problem depending on the terms you set.
 
 ## Deciding your policy
 
-Write the policy once in a note, and it stops being a decision you make under pressure.
+Write the policy once in a note, and the policy stops being a decision you make under pressure.
 
-- **Do I allow recording at all?** Check your settings and make them match your answer.
-- **Do I allow reposts with credit?** If yes, say where they may go, and ask people to check first for anything else.
-- **Do I allow edits?** A compilation or a meme is a different thing from a re-upload with a new title.
-- **Do I allow reposts that earn money?** For most models the answer is no.
-- **How do people ask?** Name one route, such as a direct message, an email address or a form.
+- Do I allow recording at all? Check your settings and make the settings match your answer.
+- Do I allow reposts with credit? If yes, say where reposts may go, and ask people to check first for anything else.
+- Do I allow edits? A compilation or a meme is a different thing from a re-upload with a new title.
+- Do I allow reposts that earn money? For most models the answer is no.
+- How do people ask? Name 1 route, such as a direct message, an email address or a form.
 
 ## Granting permission well
 
-If you decide to say yes, say it specifically:
+If you decide to say yes, say yes specifically:
 
-> "You can post that clip on your account with credit and a link. Please do not edit the caption or add a watermark. If I ask you to take it down, please do so within 24 hours."
+> "You can post that clip on your account with credit and a link. Please do not edit the caption or add a watermark. If I ask you to take the clip down, please do so within 24 hours."
 
-Four elements make that message work: where the clip may go, the credit, what may not change, and how permission ends. That is a licence rather than a favour between friends, and it protects both people.
+Four elements make that message work: where the clip may go, the credit, what may not change, and how permission ends. That agreement is a licence rather than a favour between friends, and the agreement protects both people.
 
 ## Revoking permission
 
-You can change your mind, and a good fan will accept that.
+You can change your mind, and a good fan will accept the change.
 
-> "Hello. I would rather that clip was not up any more. Could you take it down today? Thank you for asking in the first place."
+> "Hello. I would rather that clip was not online any more. Could you take it down today? Thank you for asking in the first place."
 
-If they refuse, stop negotiating and use the platform's tools instead. An argument in public gives the post more reach than it deserves.
+If the fan refuses, stop negotiating and use the platform's tools instead. An argument in public gives the post more reach than the post deserves.
 
-## The flattery trap
+## Pressure to agree
 
-Attention feels good, and it is easy to grant broad permission in the moment. Two guards help here.
+Attention feels good, and it is easy to grant broad permission in the moment. Two safeguards help here.
 
-- **Never grant permission you would not grant in writing on a bad day.** If the answer depends on your mood, the answer is no until you think again.
-- **Never trade permission for money or gifts.** Stripchat prohibits accepting any payment other than tokens for platform activity, and outside the platform the trade creates a relationship you did not intend.
+- Never grant permission you would not grant in writing on a bad day. If the answer depends on your mood, the answer is no until you think again.
+- Never trade permission for money or gifts. Stripchat prohibits accepting any payment other than tokens for platform activity, and outside the platform the trade creates a relationship you did not intend.
 
-## When a fan clip is actually useful
+## When a fan clip is useful
 
-A fan edit done properly gives you distribution for free.
+A fan edit done properly gives you distribution at no cost.
 
-- **It reaches an audience** that you do not have yet.
-- **It is made by someone** who already likes you.
-- **It costs you nothing** beyond writing one reply.
+- The edit reaches an audience that you do not have yet.
+- The edit is made by someone who already likes you.
+- The edit costs you nothing beyond writing 1 reply.
 
 The conditions are credit, no monetisation, a caption that does not mislead, and a clear route for takedown.
 
@@ -80,25 +80,25 @@ The conditions are credit, no monetisation, a caption that does not mislead, and
 
 Work through these steps in order.
 
-1. **Screenshot the post** with the URL visible in the image.
-2. **Ask once,** politely and in writing, for the post to come down.
-3. **If the request is ignored,** submit the URL through the DMCA Protection route in Settings and Privacy.
-4. **Do not comment** on the post or rally an audience against the person who made it.
-5. **Tell someone** you trust, because a repost is upsetting more often than people expect.
+1. Screenshot the post with the URL visible in the image.
+2. Ask once, politely and in writing, for the post to come down.
+3. If the request is ignored, submit the URL through the DMCA Protection route in Settings and Privacy.
+4. Do not comment on the post or encourage an audience against the person who made the post.
+5. Tell someone you trust, because a repost is upsetting more often than people expect.
 
 ## Checklist
 
 - [ ] The recording setting matches your actual policy.
 - [ ] A written policy covers recording, reposts, edits, monetisation and how to ask.
-- [ ] Licence wording is prepared and saved somewhere you can find it.
-- [ ] Takedown wording is prepared for the day you need it.
-- [ ] The DMCA Protection route is saved.
-- [ ] No permission is ever granted in exchange for payment.
-- [ ] No public arguments are started with people who repost.
+- [ ] Licence wording prepared and saved somewhere you can find it.
+- [ ] Takedown wording prepared for the day you need it.
+- [ ] The DMCA Protection route saved.
+- [ ] No permission ever granted in exchange for payment.
+- [ ] No public arguments started with people who repost.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (checked 17 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
+- [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines). Stripchat Help Centre, checked 17 December 2026.
+- [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites). Stripchat Help Centre, checked 17 December 2026.
+- [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows). Stripchat Help Centre, checked 17 December 2026.
+- [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens). Stripchat Help Centre, checked 17 December 2026.

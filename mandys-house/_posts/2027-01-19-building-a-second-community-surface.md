@@ -6,105 +6,101 @@ category: "Retention"
 category_slug: retention
 day: 140
 description: "A group chat or channel you control can keep a community close between streams. It can also become a second job. Here is how to run one safely."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-A second place for your community can keep people close between streams. It can also become a second job, a moderation problem and a rule risk at the same time.
+A second place for your community can keep people close between streams, but the same place can become a second job. A second place can also become a moderation problem and a rule risk at the same time.
 
 ## The rule first
 
-Stripchat's Community Guidelines set the line. The rule is more open than some models expect.
+Stripchat's Community Guidelines set the line for this question, and the rule is more open than some models expect. You can share your own social media accounts, messaging platforms and your link-in-bio page.
 
-You can share your own social media accounts, messaging platforms and your link-in-bio page.
-
-You must not:
+You must not do 5 things with the second place.
 
 - Advertise other live-streaming platforms, payment services or content subscription services.
 - Offer or arrange shows outside the platform.
-- Share malicious links.
+- Share malicious links with anyone in the group.
 - Run an account whose main purpose is to lead users off the platform.
-- Share the same contact details again and again in a short time. The guidelines treat that as spam.
+- Share the same contact details again and again in a short time, because the guidelines treat that as spam.
 
-Two more rules apply. You must not arrange in-person meetings through Stripchat. You must not ask for or accept payment methods other than those the site offers. Stripchat treats the second rule as dishonest behaviour, and the violation is complete when the details are shared.
+Two more rules apply to the second place. You must not arrange in-person meetings through Stripchat, and you must not ask for or accept payment methods other than those the site offers. Stripchat treats the second rule as dishonest behaviour, and the violation is complete when the details are shared.
 
-A second place for your community is allowed. It must not become a way around the platform.
+A second place for your community is allowed, but the second place must not become a way around the platform.
 
-## What it is good for
+## What a second place is good for
 
-- Contact between streams. People can talk when you are offline.
+- Contact between streams, because people can talk when you are offline.
 - Announcements that do not depend on any feed.
-- A reason to return to the stream.
-- Help from regulars. They can welcome newcomers.
+- A reason to return to the stream at the next scheduled time.
+- Help from regulars, because regulars can welcome newcomers to the group.
 
-## What it is not good for
+## What a second place is not good for
 
-- Selling. Paid platform activity stays on the platform and uses tokens.
-- Moving people away for content. That breaks the rules.
-- Replacing the room. If the group chat becomes the main event, the stream loses.
-- A job with no end. It will become one if you do not plan limits.
+- Selling, because paid platform activity stays on the platform and uses tokens.
+- Moving people away for content, because that movement breaks the rules.
+- Replacing the room, because the stream loses if the group chat becomes the main event.
+- A job with no end, because the second place will become one job if you do not plan limits.
 
-## Choose the place
+## Choose the place with 3 questions
 
-Ask 3 questions:
-
-- Where is your audience already? Ask them. A place nobody joins is worse than no place.
-- How much moderation does it need? A group chat needs someone present. A channel for announcements does not.
-- Can you leave? If the service closes or you stop, can you tell people? A place you control is safer.
+- Where is your audience already? Ask them, because a place nobody joins is worse than no place.
+- How much moderation does the place need? A group chat needs someone present, while a channel for announcements does not.
+- Can you leave the place? A place you control is safer if the service closes or you stop.
 
 For most models, a simple channel for announcements is better than a full group at first.
 
-## Keep it sustainable
+## Keep the second place sustainable
 
-- State when you read messages. "I read this on Sundays" is a limit, not rudeness.
-- Appoint moderators for calm, not for enthusiasm. Give them written rules.
-- Pin one short list of rules about behaviour.
-- Close rooms you do not use. An empty room looks abandoned.
-- Do not promise to be available around the clock. You will break that promise within a week.
+- State when you read messages. "I read this on Sundays" is a limit and not rudeness.
+- Appoint moderators for calm and not for enthusiasm, and give them written rules.
+- Pin one short list of rules about behaviour in the group.
+- Close rooms you do not use, because an empty room looks abandoned.
+- Do not promise to be available around the clock, because you will break that promise within a week.
 
 ## Stay within the rules
 
-- Never post a payment request in the group. No bank details and no wishlists that work as payment.
-- Never arrange a meeting. Not even "maybe at an event" in a private message.
-- Share your link once in a pinned message. Do not repeat it in every chat.
-- Do not advertise other platforms. Not a cam site and not a subscription site.
-- Read the current guidelines before you add a new place. They can change.
+- Never post a payment request in the group, and no bank details or wishlists that work as payment.
+- Never arrange a meeting, not even a "maybe at an event" message in a private chat.
+- Share your link once in a pinned message, and do not repeat the link in every chat.
+- Do not advertise other platforms, whether a cam site or a subscription site.
+- Read the current guidelines before you add a new place, because the rules can change.
 
-## Protect privacy
+## Protect privacy in the second place
 
-- Use a separate name. Do not link your personal accounts.
-- Control invites. Open links attract scrapers. Approve people before they join.
-- Do not post details that identify you. Ask members not to post them either.
-- Assume screenshots. Someone can share anything you say there.
+- Use a separate name, and do not link your personal accounts to the place.
+- Control invites, because open links attract scrapers. Approve people before they join.
+- Do not post details that identify you, and ask members not to post those details either.
+- Assume screenshots, because someone can share anything you say in the place.
 
-## When to close it
+## When to close the second place
 
-- It costs more than it gives back.
-- It causes stress rather than support.
+- The place costs more than the place gives back to you.
+- The place causes stress rather than support.
 - Moderation takes your streaming hours.
-- It has moved into content or payment that belongs on the platform.
+- The place has moved into content or payment that belongs on the platform.
 
-Closing a place is not a failure. Announce it once, pin the notice for 2 weeks, then archive it.
+Closing a place is not a failure. Announce the closure once, pin the notice for 2 weeks, then archive the place.
 
 ## Test the idea first
 
-Ask 3 questions:
+Ask 3 questions before you open anything at all.
 
-1. Have at least 10 people asked for this?
-2. Can I give it 2 hours a week and no more?
-3. Does it add to the room, or replace it?
+1. Have at least 10 people asked for this place?
+2. Can I give the place 2 hours a week and no more?
+3. Does the place add to the room, or replace the room?
 
-If any answer is no, wait. The room is the community. A second place is an extra.
+If any answer is no, wait, because the room is the community and a second place is an extra.
 
 ## Checklist
 
 - [ ] You have confirmed that sharing your own social accounts is allowed.
-- [ ] No other platforms advertised.
-- [ ] No payment outside tokens.
-- [ ] No meeting arrangements.
-- [ ] Link posted once, not repeatedly.
-- [ ] Reading hours stated.
-- [ ] Moderators appointed with written rules.
-- [ ] Closing rules decided in advance.
+- [ ] No other platforms advertised anywhere in the group.
+- [ ] No payment outside tokens asked for or accepted.
+- [ ] No meeting arrangements made through the group.
+- [ ] Link posted once in a pinned message, not repeatedly.
+- [ ] Reading hours stated for members of the group.
+- [ ] Moderators appointed with written rules for them.
+- [ ] Closing rules decided in advance of any problem.
 
 ## Sources
 

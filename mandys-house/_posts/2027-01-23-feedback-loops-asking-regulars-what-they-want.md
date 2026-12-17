@@ -6,104 +6,106 @@ category: "Retention"
 category_slug: retention
 day: 144
 description: "You can guess what your viewers want, or you can ask. Asking is cheap, it makes people feel involved, and it often gives one useful surprise a month."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
-You can guess what your audience wants, or you can ask. Asking is cheap. It makes people feel involved, and it often gives you one useful surprise each month.
+You can guess what your audience wants, or you can ask the audience directly. Asking is cheap to do, and asking makes people feel involved in the room. A good question often gives you one useful surprise each month, and the surprise is usually small and easy to act on.
 
-## Four ways to ask
+## Four ways to ask the room a useful question
 
-1. In the room, live. "Would you rather the ritual moved to Saturday or stayed on Thursday?" The answers are public, which invites a discussion.
-2. On the Feed. A post with one question reaches users who have you in Favorites. Nobody needs to be present at the time. People often give a better answer because they have thought about it.
-3. In a poll. Stripchat's Polls extension lets registered users choose between 2 and 5 options. A poll can run for up to 10 minutes. The result is anonymous, and Stripchat announces it in the chat when the time ends.
-4. By direct message to 2 or 3 people. Example: "You have been here a long time. What would you change if you could?" This often gives the most useful answers, because people speak more freely in private.
+1. In the room, live. Example: "Would you rather the ritual moved to Saturday or stayed on Thursday?" The answers are public, and public answers invite a discussion in the room.
+2. On the Feed. A post with 1 question reaches users who have you in Favorites, and nobody needs to be present at the time. People often give a better answer because they have thought about the question.
+3. In a poll. Stripchat's Polls extension lets registered users choose between 2 and 5 options, and a poll can run for up to 10 minutes. The result is anonymous, and Stripchat announces the result in the chat when the time ends.
+4. By direct message to 2 or 3 people. Example: "You have been here a long time, so what would you change if you could?" Direct messages often give the most useful answers, because people speak more freely in private.
 
-For private messages, check that the person can receive them. Stripchat says users can choose to receive private messages only from Friends and Favorites.
+For private messages, check that the person can receive your message. Stripchat says users can choose to receive private messages only from Friends and Favorites.
 
-## Ask about the room
+## Ask about the room and the show format, not about you
 
-Good questions are about the room, not about you:
+Good questions are about the room and about the format of the show itself.
 
-- What should we call the ritual?
-- Would you rather the stream started 1 hour earlier?
-- Which segment should return?
-- Is there anything that makes the room less comfortable?
+- What name do you want for the weekly ritual?
+- Would you rather the stream started 1 hour earlier in the evening?
+- Which segment of the show would you bring back?
+- Is there anything in the room that makes people less comfortable?
 
-Poor questions cannot be answered well:
+Poor questions cannot be answered well, because the question asks for a verdict on you as a person.
 
-- Do you like me?
-- What would make you tip more?
-- Am I boring?
+- Do you like me as a model?
+- What would make you tip more tokens?
+- Am I boring to watch?
 
-The second set gives you either flattery or silence.
+The second set of 3 questions gives you either flattery or silence.
 
-## Handle complaints well
+## Handle complaints well when they arrive in chat
 
-When someone complains, avoid 3 common answers:
+When someone complains in the room, avoid 3 common answers.
 
-- Defending yourself. "We have to do it that way because..." You have just refused a useful comment.
-- Agreeing to everything. One person's wish is not a rule for the room. Changing the room for one viewer can lose the other 9.
-- Saying nothing. A short reply costs nothing: "That is fair. I will think about it."
+- Do not defend yourself, because "we have to do it that way because..." refuses a useful comment.
+- Do not agree to everything, because 1 person's wish is not a rule for the room. Changing the room for 1 viewer can lose the other 9.
+- Do not say nothing, because a short reply costs nothing. Example: "That is fair, and I will think about it."
 
-The usual good answer is: thank the person, think about it, decide, and explain.
+The usual good answer has 4 parts: thank the person, think about the comment, decide, and explain the decision.
 
-## Do not ask too often
+## Do not ask the room too often in one month
 
-Feedback has limits:
+Feedback has 3 limits that you need to respect.
 
-- Too many questions feel like a survey. You are a person, not a form.
-- Asking suggests you will act. Every question can feel like a duty.
-- The loudest person who answers may not speak for the room.
+- Too many questions feel like a survey, because you are a person in a room and not a form in a survey.
+- Asking suggests you will act on the answer, and every question can feel like a duty.
+- The loudest person who answers may not speak for the rest of the room.
 
 Once a month is enough for a question to the whole room. Direct check-ins with 2 people can happen once a quarter.
 
-## The quiet majority
+## The quiet majority who never answer the question at all
 
-The people who answer are not all the people who watch. Answers tend to come from:
+The people who answer are not all the people who watch the room. Answers tend to come from 3 groups.
 
-- The most active viewers.
-- The most opinionated viewers.
-- The people with the most time.
+- The most active viewers in the room each week.
+- The most opinionated viewers in the public chat.
+- The people with the most free time in the evening.
 
-Use the answers carefully. If 9 people answer and 7 want one thing, that is useful. It is not 900 people.
+Use the answers carefully, because 9 answers are not a survey of the audience. If 9 people answer and 7 want one thing, the answer is useful for 9 people. The answer is not 900 people.
 
-## Show that you listened
+## Show the room that you listened to the answers
 
-The loop works only if people see the result. After you act, say so:
+The loop works only if people see the result, so say the result out loud after you act on it. Example message:
 
-> "You said you wanted the ritual earlier, so it moves to 19:00 from Thursday. Thank you for the idea."
+> "You said you wanted the ritual earlier, so it moves to 19:00 on Thursday. Thank you for the idea."
 
-That sentence can matter more than the change. It shows that speaking up in your room has an effect.
+That sentence can matter more than the change itself, because the sentence shows that speaking up in your room has an effect.
 
-## When to ignore feedback
+## When to ignore feedback on purpose
 
-- When it conflicts with your limits. The room does not vote on your boundaries.
-- When it is about another viewer. "Can you ban X?" is a moderation decision, not a poll.
-- When it would break the rules. For example, a request to move paid activity off the platform.
-- When it comes from one person again and again. Repeated pressure is not a group view.
+Some feedback goes past the room and into your privacy.
 
-## The monthly habit
+- Ignore a request that conflicts with your limits, because the room does not vote on your boundaries.
+- Ignore feedback about another viewer, because a question like "can you ban X?" is a moderation decision and not a poll.
+- Ignore feedback that would break the platform rules, such as a request to move paid activity off the platform.
+- Ignore repeated pressure from 1 person in private, because repeated pressure is not a group view.
 
-Set aside 10 minutes once a month:
+## The monthly habit takes about 10 minutes
 
-1. Pick one question.
-2. Ask it in the room and on the Feed, or run a poll.
-3. Count answers by person, not by message volume.
+Reserve 10 minutes once a month for the whole loop.
+
+1. Pick one question for the month.
+2. Ask the question in the room and on the Feed, or run a poll.
+3. Count answers by person and not by message volume.
 4. Decide, and say what you decided.
 5. Note the decision for your next review.
 
-That is a feedback loop. It is not a survey. It is one question and a visible answer.
+That is a feedback loop and not a survey, because the loop is one question and 1 visible answer.
 
 ## Checklist
 
-- [ ] One question chosen this month.
+- [ ] One question chosen for this month and written down.
 - [ ] Question asked in the room and on the Feed, or in a poll.
-- [ ] Answers counted by person.
-- [ ] Complaints thanked, not argued with.
-- [ ] Decision made and explained.
-- [ ] Boundaries left out of the process.
-- [ ] No more than one room-wide question a month.
-- [ ] Change announced back to the room.
+- [ ] Answers counted by person and not by message volume in chat.
+- [ ] Complaints thanked for the comment, not argued with in the room.
+- [ ] Decision made and explained to the room on the next stream.
+- [ ] Boundaries left out of the process entirely and at all times.
+- [ ] No more than one room-wide question a month, and no survey.
+- [ ] Change announced back to the room afterwards, with the reason.
 
 ## Sources
 

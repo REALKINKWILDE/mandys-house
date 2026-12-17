@@ -9,105 +9,103 @@ description: "A good stream is not enough on its own. People return when a room 
 reading_time: 4
 layout: post
 ---
-A viewer may enjoy a stream and still not return. People return when the room feels like a place where they belong. That feeling is not mysterious. It comes from 4 ordinary things, and all 4 cost nothing.
+A viewer may enjoy a stream and still not return the next week. People return when the room feels like a place where they belong, and that feeling is not mysterious. The feeling comes from 4 ordinary things, and all 4 cost nothing.
 
-## Four ingredients
+## The four ingredients of belonging in a room
 
-- Recognition. Someone knows the person is there. A name, a greeting, or a remembered detail.
-- Contribution. The person can add something. A joke, an answer, or a small running idea.
-- Ritual. Something happens on a schedule, in a known shape, so people can expect it.
+- Recognition. Someone knows the person is there, through a name, a greeting or a remembered detail.
+- Contribution. The person can add something to the room, such as a joke, an answer or a small running idea.
+- Ritual. Something happens on a schedule and in a known shape, so people can expect the event each week.
 - Fairness. The rules apply to everyone, including the people who spend the most.
 
-If you remove one, the feeling weakens:
+If you remove one ingredient, the feeling weakens in a specific way.
 
-- Recognition without fairness becomes favouritism.
-- Contribution without ritual becomes noise.
-- Ritual without contribution becomes a show to watch.
-- Fairness without recognition becomes a well-run queue.
+- Recognition without fairness becomes favouritism towards a few people.
+- Contribution without ritual becomes noise in a busy chat.
+- Ritual without contribution becomes a show that people only watch.
+- Fairness without recognition becomes a well-run queue with no warmth.
 
-## Why it matters
+## Why belonging matters for retention
 
-Belonging is one reason a viewer returns. A viewer who feels part of a room may:
+Belonging is one reason a viewer returns, and the reason shows in 3 behaviours.
 
-- Return without a reminder.
-- Defend the room in chat.
-- Stay through a quiet month, because leaving would mean leaving a group.
+- The viewer returns to the room without a reminder from you.
+- The viewer defends the room in chat when a stranger attacks the room.
+- The viewer stays through a quiet month, because leaving the room would mean leaving a group.
 
-These are reasons from practice, not a promise. You cannot control another person. You can make the room easy to belong to.
+These examples come from practice and are not a promise, because you cannot control another person. You can only make the room easy to belong to.
 
-## Build recognition
+## Build recognition in small ways
 
-- Say the name when someone arrives, if the room allows it.
-- Notice a return. "I have not seen you since the biscuit episode."
-- Remember one thing. A job, a pet or a project.
+- Say the name when someone arrives in the room, if the size of the room allows it.
+- Notice a return with a specific line. Example: "I have not seen you since the biscuit episode."
+- Remember one thing about the person, such as a job, a pet or a project.
 - Thank the specific thing. "Thanks for the song request" is better than "thanks for the tips".
 
-You do not need a special memory. A note on your phone with 5 names and one detail each is enough to start.
+You do not need a special memory for this work. A note on your phone with 5 names and one detail each is enough to start.
 
-## Build contribution
+## Build contribution in the chat
 
-Give people something to do that does not cost tokens:
+Give people something to do that does not cost tokens.
 
-- Ask a question that has a real answer.
+- Ask a question that has a real answer and more than one possible answer.
 - Start a small running idea that anyone can join.
-- Let someone choose the next song, round or topic. Use a paid menu item if it is a priced choice, or offer it free if it is not.
-- Quote a viewer's joke back later. Remembering a joke shows that you listened.
+- Let someone choose the next song, round or topic. Use a paid menu item if the choice is priced, or offer the choice free if it is not.
+- Quote a viewer's joke back later, because remembering a joke shows that you listened.
 
-## Build ritual
+## Build a ritual around the room and the week
 
-A ritual belongs to the room, not only to you. "It is Thursday" is something the room says.
+A ritual belongs to the room and not only to you, because "it is Thursday" is something the room says. A weekly slot with a name and a shape gives people a reason to plan their week.
 
-A weekly slot with a name and a shape gives people a reason to plan. Keep the same format. A small ritual that happens each week does more than a large event that happens once.
+Keep the same format each week, because a small ritual that happens every week does more than a large event that happens once.
 
-## Build fairness
+## Build fairness under pressure
 
-Fairness is the first thing lost under pressure:
+Fairness is the first thing lost under pressure, so protect fairness on purpose.
 
 - Take requests in order, or use a priced option that anyone can buy.
-- Apply the same rule to the top tipper and to a newcomer.
-- Make any role visible and explained. Do not create a secret group with special rights.
+- Apply the same rule to the top tipper and to a newcomer in the room.
+- Make any role visible and explained, and do not create a secret group with special rights.
 
-A newcomer notices quickly whether the room has favourites. If the answer is yes and they are not one, they may leave.
+A newcomer notices quickly whether the room has favourites. If the room has favourites and the newcomer is not one of them, the newcomer may leave.
 
 ## The insider language problem
 
-Every community develops private jokes. That is healthy until it becomes a wall.
-
-Watch for these signs:
+Every community develops private jokes, and private jokes are healthy until they become a wall. Watch for these 3 signs in chat.
 
 - Regulars mock newcomers for not knowing the joke.
 - Regulars answer questions with "you had to be there".
 - The chat becomes a private conversation with an audience.
 
-Do not ban private jokes. Explain them once, warmly. Make sure at least one person welcomes each newcomer. A regular who welcomes people is worth a lot to the room.
+Do not ban private jokes, because a ban punishes the wrong people. Explain the joke once and warmly, and make sure at least one regular welcomes each newcomer. A regular who welcomes people is worth a lot to the room.
 
 ## What belonging is not
 
-- It is not exclusivity. "Only real fans" is a wall, not a community.
-- It is not spending. The biggest tipper is not always the person who belongs most.
-- It is not your friendship. You are the host, not a member of a private group chat.
-- It is not permanent. A community weakens if nobody cares for it. That is normal.
+- Belonging is not exclusivity, because "only real fans" is a wall and not a community.
+- Belonging is not spending, because the biggest tipper is not always the person who belongs most to the room.
+- Belonging is not your friendship, because you are the host and not a member of a private group chat.
+- Belonging is not permanent, because a community weakens if nobody cares for it.
 
-## A simple test
+## A simple test for the room and the newcomer
 
-Watch a newcomer's first 5 minutes.
+Watch the first 5 minutes of a newcomer's visit to the room.
 
-- Did anyone say their name?
-- Did anything make sense?
-- Did they have something to do?
+- Did anyone say the newcomer's name?
+- Did anything in the chat make sense to a stranger?
+- Did the newcomer have something to do while the stream continued?
 
-If the answer is no to all 3, the room is not a community yet. It is a stream with regular viewers. That is a more fragile thing.
+If the answer is no to all 3 of those questions, the room is not a community yet. The room is a stream with regular viewers, and that is a more fragile thing.
 
 ## Checklist
 
-- [ ] Names used consistently.
-- [ ] Returns noticed.
-- [ ] A question or idea that invites contribution.
-- [ ] Ritual treated as a shared appointment.
-- [ ] Rules applied equally.
-- [ ] Private jokes explained once.
-- [ ] A newcomer's first 5 minutes checked.
-- [ ] No exclusive language.
+- [ ] Names used consistently when people arrive in the room.
+- [ ] Returns noticed with a specific line and not a generic hello.
+- [ ] A question or idea that invites contribution from quiet viewers.
+- [ ] Ritual treated as a shared appointment by the whole room.
+- [ ] Rules applied equally to tippers and to newcomers.
+- [ ] Private jokes explained once and warmly to newcomers.
+- [ ] A newcomer's first 5 minutes checked during a stream.
+- [ ] No exclusive language used about "real" fans.
 
 ## Sources
 

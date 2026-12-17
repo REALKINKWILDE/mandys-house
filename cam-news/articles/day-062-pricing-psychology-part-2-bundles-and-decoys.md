@@ -5,87 +5,89 @@ updated: "2027-02-03"
 category: "Monetisation"
 series: "Pricing Psychology — Part 2"
 title: "Pricing Psychology 2: bundles and decoys"
-description: "Bundles work when they are honest and easy to read. Learn how to group 2 or 3 items at a price that suits you, and why decoys backfire."
+description: "Bundles work when they are honest and easy to read. Group 2 or 3 items at a price that suits you, and see why a decoy option costs viewer trust."
 status: "published"
 ---
 
 # Pricing Psychology Part 2: Bundles and decoys
 
-Bundling means selling 2 or 3 things together for a price that is clearly better than buying them separately. It can be useful for you and for the viewer. The decoy version of the same idea is not useful, and the line between the two is worth knowing.
+A bundle sells 2 or 3 things together for a price that is clearly better than buying them separately. A bundle can help you and help the viewer. A decoy is a different idea, and a decoy uses up menu space and viewer trust.
 
-## Why bundles work
+## Why a bundle can help
 
-1. **The viewer does not have to choose.** One option at a clear price is a decision they can make in a second.
-2. **The total feels smaller than the sum.** 150 tokens for 3 things reads better than 3 separate prices of 60.
-3. **You batch your own work.** One request, one block of time, fewer interruptions.
+- A viewer makes 1 decision instead of 3, because a clear price makes that decision fast.
+- The total price is smaller than the sum of the separate prices. Example: 150 tokens for 3 items reads better than 3 separate prices of 60 tokens.
+- You do one block of work, because 1 request and 1 block of time means fewer interruptions.
 
-None of that needs to mislead anybody. That is the whole test.
+None of these reasons needs to mislead anybody, and that check is the whole test.
 
-## What a good bundle looks like
+## What a good bundle contains
 
-- 2 or 3 items, not 6. Past 3, a bundle becomes a menu again.
-- Related items that naturally happen together.
-- A saving the viewer can see without arithmetic.
-- A duration you can honour. A paid Tip Menu item must be performed, so the time is part of the offer.
+- 2 or 3 items, not 6. Above 3 items, a bundle becomes a menu again.
+- Items that naturally happen together.
+- A saving the viewer can see without a calculator.
+- A duration you can honour. Stripchat's Tip Menu article says you must perform an activity after you receive the Tip Menu payment, so the time is part of the offer.
 - Prices in tokens, with the maths clear at USD 0.05 per token.
 
-Example, not a recommendation: if your items cost 40, 50 and 60 tokens, a 120-token bundle is a modest saving. A 200-token bundle is not a bundle.
+We recommend listing only activities you are willing and able to perform. The Community Guidelines add that listing an item means you agree in advance to perform it whenever a viewer pays for it.
 
-## The decoy, and why to avoid it
+Example: your 3 items cost 40, 50 and 60 tokens separately, which is 150 tokens. A 120-token bundle saves the viewer 30 tokens. A 200-token bundle costs more than the separate items, so that price is not a bundle.
 
-A decoy is an option that exists only to make another option look good. Usually it is a worse-value item placed next to the one you want chosen. The classic version is "1 photo for 200 tokens, or 10 photos for 220 tokens". Nobody buys the first one.
+## What a decoy is
 
-A decoy can work for a short time. It also does three other things.
+A decoy is an option that exists only to make another option seem better value. The common form is a worse-value item placed next to the item you want a viewer to choose. Example: "1 photo for 200 tokens, or 10 photos for 220 tokens". Few viewers choose the first option.
 
-- **It uses menu space** on something you never plan to perform.
-- **It teaches viewers to distrust your prices.** One fake option makes every price suspect.
-- **It sits against the platform rule.** The Community Guidelines list not performing an item from your Tip Menu as a violation. A decoy is a line you hope nobody picks.
+A decoy can sell the second option for a short time, but a decoy also causes 3 problems.
 
-If you want a bundle to look good, make the bundle good.
+- A decoy uses menu space for an item you never plan to perform.
+- A decoy teaches viewers to distrust your prices, because 1 fake option makes every price suspect.
+- A decoy conflicts with the platform rule. Stripchat's Community Guidelines list not performing an item from your public or private Tip Menu as a violation. A decoy is an item you hope nobody chooses.
 
-## Where bundling fits on Stripchat
+If you want a bundle to sell, make the bundle a good offer.
 
-**Tip Menu.** Bundles can be single entries with a clear description.
+## Where bundles fit on Stripchat
 
-**Gallery albums.** Stripchat lets you price photo albums and video galleries from 1 to 9,999 tokens. A full set at a higher price beside a highlights album at a lower price is a real choice, because both are real products.
+Tip Menu. A bundle can be a single entry with a clear description, which keeps the menu short. Stripchat's Tip Menu article says you can add up to 50 activities, each with its own token price.
 
-**Fan Club tiers.** Stripchat offers 3 tiers. Higher tiers should contain more rather than cost more. A top tier with nothing extra is a decoy by another name.
+Gallery albums. Stripchat lets you price photo albums and video galleries from 1 to 9,999 tokens. A full set at a higher price beside a smaller album at a lower price gives viewers a real choice. Both albums are real products.
 
-**Private shows.** A longer booking can be a bundle of time. Take care not to discount so far that a short booking looks unreasonable.
+Fan Club tiers. Stripchat offers 3 tiers: Soldier, Lord and Prince. A higher tier should contain more than a lower tier, not only cost more. We recommend giving every tier at least one benefit that the lower tier does not include.
 
-## The three-question test
+Private shows. A longer booking can be a bundle of time. Take care not to discount so far that a short booking looks unreasonable.
 
-1. **Would I be happy if someone bought this?** If the honest answer is "I hope not", it is a decoy. Remove it.
-2. **Can I deliver it in the time it suggests?** If not, the price is a lie about duration.
-3. **Is the saving clear without a calculator?** If the viewer has to do sums, they will not.
+## Three questions before you add a bundle
 
-## Get the wording right
+1. Would you be happy if a viewer bought this bundle? If your honest answer is "I hope not", remove the entry.
+2. Can you deliver the bundle in the time it states? If not, the price promises time you will not give.
+3. Is the saving clear without a calculator, or does the viewer need to do sums?
 
-- **Weak:** "Bundle: 3 things".
-- **Better:** "Bundle: three songs, two requests, one story. 20 minutes, 120 tokens."
+## Write the description clearly
 
-Specific, time-bounded and honest about what is included. It also protects you, because a clear description is what you perform against.
+- Weak: "Bundle: 3 things".
+- Clear: "Bundle: three songs, two requests, one story. 20 minutes, 120 tokens."
 
-## Test it
+Name what is included, how long it takes and the price. A clear description is also the promise you must keep.
 
-Add one bundle. Leave everything else alone for 2 weeks. Watch 3 things. Note how often it is taken compared with its parts. Note whether it raises average tokens per request. Note whether it fills your whole stream.
+## Test one bundle
 
-If a bundle takes over the room, that is a scheduling problem rather than a pricing win. If it does not earn its menu space, cut it. A short menu of things people buy beats a long menu of clever structures.
+Add 1 bundle and leave the rest of the menu alone for 2 weeks. Note how often viewers choose the bundle compared with its parts. Note whether the bundle raises the average tokens per request.
+
+Note also whether the bundle fills your whole stream. If the bundle takes all of your stream time, you have a scheduling problem, not a pricing success. Remove the bundle if it does not earn its menu space. A short menu of items viewers buy works better than a long menu of complex offers.
 
 ## Checklist
 
 - [ ] One bundle added, no more.
-- [ ] The saving is real and visible.
+- [ ] The saving is real and visible without a calculator.
 - [ ] The duration is honest.
 - [ ] No option exists only to be rejected.
 - [ ] The description names exactly what is included.
-- [ ] Two-week test, one change only.
-- [ ] Removed if it does not earn its space.
+- [ ] Two-week test with one change only.
+- [ ] The bundle removed if it does not earn its space.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).
-- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
+- [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu). Stripchat Help Centre, checked 17 December 2026.
+- [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines). Stripchat Help Centre, checked 17 December 2026.
+- [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery). Stripchat Help Centre, checked 17 December 2026.
+- [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club). Stripchat Help Centre, checked 17 December 2026.
+- [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models). Stripchat Help Centre, checked 17 December 2026.

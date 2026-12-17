@@ -10,77 +10,79 @@ status: "published"
 
 # How to end a stream so people come back
 
-Most models plan the opening and improvise the ending. The last five minutes are where a
-good session becomes a returning viewer, and a clear ending costs nothing.
+Most models plan the opening and improvise the ending. The last 5 minutes are where a good
+session becomes a returning viewer, and a clear ending costs nothing.
 
 ## Give a warning
 
 Announce the end a few minutes early, because "last few minutes" lets people tip, say
-goodbye or ask a question. It also prevents the abrupt cut that makes a room feel abandoned.
+goodbye or ask a question. A warning also prevents the abrupt cut that makes a room feel
+abandoned.
 
 ## Thank people by name
 
 - Use names where you can.
-- Thank big tippers and small ones in the same tone.
-- Thank the silent viewers too. "Thanks for watching" lands better than most models
-  expect.
+- Thank big tippers and small tippers in the same tone.
+- Thank the silent viewers too, with a simple "Thanks for watching".
 
 ## Say when you are next live
 
-This is the most useful sentence of the stream. "I am live again on Thursday at 21:00"
-gives someone a time and a reason. Without it, you rely on them remembering you exist.
+The next-stream line is the most useful sentence of the stream. "I am live again on
+Thursday at 21:00" gives someone a time and a reason. Without the line, you rely on the
+viewer remembering that you exist.
 
-Your Broadcast Schedule supports that sentence. Publish your hours in your profile, and
-Stripchat shows them in each viewer's time zone. Viewers can also choose "Notify when
+Your Broadcast Schedule supports the line. Publish your hours in your profile, and
+Stripchat shows the hours in each viewer's time zone. Viewers can also choose "Notify when
 online" to receive an email and a push notification.
 
 ## Stop while the room still has energy
 
-Do not drag a quiet stream for an extra hour in hope. Ending while the mood is still
-decent leaves a better memory, and it protects the next stream. Set the end time before
-you start, and keep it.
+Do not extend a quiet stream for an extra hour in hope of a late arrival. Ending while the
+mood is still decent leaves a better memory, and a clean ending protects the next stream.
+Set the end time before you start, and keep the end time.
 
-This is not a rule about short streams. A four-hour session can end cleanly at hour four.
-The point is that you decide the finish, not the clock.
+The end time is not a rule about short streams. A 4-hour session can end cleanly at hour
+4. You decide the finish, not the clock.
 
 ## Close the broadcast properly
 
 - Say goodbye in words.
 - Stop the broadcast from the controls.
 - Do not leave viewers on a frozen frame.
-- If you use OBS, remember that closing the browser does not stop the broadcast. End it
-  in the Broadcast Center.
+- If you use OBS, remember that closing the browser does not stop the broadcast. End the
+  broadcast in the Broadcast Center.
 
 ## A closing script
+
+> I have to stop here for tonight. Thank you for being here, especially the people who
+> said hello.
 >
-> That is all the time I have tonight. Thank you for being here, especially the people who said hello.
->
-> I am back on Thursday at 21:00 my time, and the schedule is in my profile. Follow me or tap the notify button so you know when I go live.
+> I am back on Thursday at 21:00 my time, and the schedule is in my profile. Follow me or
+> tap the notify button so you know when I start a broadcast.
 >
 > Goodnight, and take care of yourself.
 
-Change the words to your own. The three parts are the same every time: warn, thank,
-return. The schedule line matters most, because it turns a goodbye into a plan.
+Change the words to your own. The 3 parts are the same every time: warn, thank, return.
+The schedule line matters most, because the schedule line turns a goodbye into a plan.
 
-## During the stream
+## Before the end
 
-A good ending starts earlier than the last five minutes. If a viewer arrives late, they
-miss nothing important when you recap the Goal once. If you plan to end at a set time,
-mention it when you start, so nobody is surprised.
+A good ending starts earlier than the last 5 minutes. If a viewer arrives late, the viewer
+misses nothing important when you recap the Goal once. If you plan to end at a set time,
+mention the end time when you start, so nobody is surprised.
 
 ## After the stream
 
-- Note one thing that worked and one thing to fix.
+- Note 1 thing that worked and 1 thing to fix.
 - Check the figures that matter: income per hour, follows and messages.
-- Post a short thank-you to Feed if you want, because followers see it.
-- If you use social accounts for work, a quick message costs a minute and keeps the
-  thread warm.
+- Post a short thank-you to Feed if you want, because followers see the post.
+- If you use social accounts for work, a quick message costs a minute and keeps in contact.
 
 ## Make the ending part of the plan
 
 Decide the finish time when you plan the stream, and tell the room at the start. If the
 session is going well, you can still finish on time and tell people you will stay longer
-next week. That promise is easier to keep than an extra hour nobody planned for.
+next week. A promise about next week is easier to keep than an extra hour nobody planned.
 
 ## Common mistakes
 
@@ -94,18 +96,18 @@ next week. That promise is easier to keep than an extra hour nobody planned for.
 ## What to do if the room is empty at the end
 
 If nobody is left, close the stream properly anyway. Say the closing line, stop the
-broadcast, and then write your note for the next one. An empty room at the end of a quiet
-evening is not a failure. The habit of ending well is what makes the next stream easier to
+broadcast, and then write your note for the next stream. An empty room at the end of a
+quiet evening is not a failure. The habit of ending well makes the next stream easier to
 begin.
 
 ## Checklist
 
-- [ ] A two-minute warning given.
-- [ ] People thanked by name.
-- [ ] Next stream time announced.
-- [ ] Broadcast stopped from the controls.
-- [ ] Quick review done.
-- [ ] Optional Feed post or social message, within the rules.
+- [ ] A 2-minute warning is given.
+- [ ] People are thanked by name.
+- [ ] The next stream time is announced.
+- [ ] The broadcast is stopped from the controls.
+- [ ] A quick review is done.
+- [ ] An optional Feed post or social message follows the rules.
 
 ## Sources
 

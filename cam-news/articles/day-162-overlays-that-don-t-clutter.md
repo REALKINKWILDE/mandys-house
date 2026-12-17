@@ -10,86 +10,86 @@ status: "published"
 
 # Overlays that don't clutter
 
-An overlay is anything drawn on top of your camera picture. It can be a name, a schedule, a border or an alert box. Used well, an overlay makes a stream feel deliberate. Used badly, it makes the room look like a form with a person behind it.
+An overlay is anything drawn on top of your camera picture, such as a name, a schedule, a border or an alert box. Used well, an overlay makes a stream feel deliberate. Used badly, the overlay makes the room look like a form with a person behind it.
 
 ## One test for every overlay
 
-Does it give the viewer something they need, or does it give you something to look at?
+Ask 1 question about each overlay. Does the overlay give the viewer something the viewer needs, or does the overlay give you something to check?
 
-That question removes most of the overlays people add. A countdown to your next stream is information. A decorative border is a preference, and 6 decorative borders are a problem.
+That question removes most of the overlays that people add. A countdown to your next stream is information, while a decorative border is only a preference. Six decorative borders are a problem.
 
-## What earns its space
+## What earns its space on screen
 
-Your name or handle, kept small and consistent, is useful for a screenshot that travels. One schedule line in the corner answers the most common question before anyone asks it.
+Your name or handle, kept small and consistent, is useful for a screenshot that travels to another site or app. One schedule line in the corner answers the most common question before anyone asks the question.
 
-If you run goals, add one goal bar or counter and no more. A break label belongs on the break scene, where it also has a rules purpose.
+If you run goals, add 1 goal bar or counter to the frame and no more. A break label belongs on the break scene, where the label also has a rules purpose.
 
-That is 4 possible elements, and most streams need 2.
+That is 4 possible elements in total, and most streams need 2 of the 4 elements.
 
-## Placement
+## Placement of each element on the frame
 
-- Avoid the bottom edge, where player controls and chat can sit.
-- Avoid the top edge, where headers and notifications can appear.
-- Keep everything inside a safe margin on all 4 sides.
-- Never cover your face.
+- Avoid the bottom edge, where the player controls and the chat can sit on screen.
+- Avoid the top edge, where page headers and notifications can appear.
+- Keep everything inside a safe margin on all 4 sides of the frame.
+- Never cover your face with an overlay.
 - Put the important element at the top left or bottom left, where reading often starts.
 
-## Legibility
+## Legibility of the text at small sizes
 
 - Use high contrast, such as white text with a dark outline or a solid bar behind it.
-- Use one font, and use the same font on your thumbnails.
+- Use 1 font on the overlay, and use the same font on your thumbnails.
 - Make the text large enough to read on a phone at arm's length.
-- Keep each element to 6 words or fewer.
+- Keep each element to 6 words or fewer on the screen.
 - Avoid thin letter weights, which disappear when the video is compressed.
 
-That last point catches people. Text that looks crisp in OBS turns grey after encoding. Judge overlays on the stream, not in the preview.
+The last point catches people out. Text that looks crisp in OBS turns grey after encoding, so judge overlays on the stream and not in the preview.
 
-Text tucked into a corner is also easier to ignore than text across the middle of the frame, where it competes with your face.
+Text tucked into a corner is also easier to ignore than text across the middle of the frame, where the text competes with your face.
 
-## The cost of each source
+## The computer cost of each source
 
-Every source in a scene uses a little computer power. Browser sources cost most, because they render a web page inside OBS. Image and text sources cost little. Animated overlays are small in file size and large in attention.
+Every source in a scene uses a little computer power during the stream. Browser sources cost the most, because a browser source renders a web page inside OBS. Image sources and text sources cost little, while animated overlays are small in file size and large in attention.
 
 If your processor is already busy, overlays are the first thing to remove rather than the last.
 
-## A small, deliberate set
+## A small and deliberate set of 4 elements
 
-- Handle, small, top left, for recognition.
+- Handle, small, top left, for recognition in screenshots.
 - Schedule, small, bottom left, to answer the common question.
-- Goal bar, one line, top centre, only if you run goals.
-- Break text, large, centre, only on the break scene.
+- Goal bar, 1 line, top centre, but only if you run goals.
+- Break text, large, centre, but only on the break scene.
 
-4 elements, and one of them appears only while you are on a break. If you cannot decide, keep the handle and the schedule and remove the rest.
+That is 4 elements, and 1 of them appears only while you are on a break. If you cannot decide, keep the handle and the schedule and remove the rest.
 
-## What to remove
+## What to remove from the frame first
 
-- Social handles for accounts you do not maintain.
-- An 18+ badge, since the platform already states that.
-- Follower counters, which invite comparison and add nothing.
-- Scrolling text, which nobody reads.
-- Animated mascots, which charm for one stream and then simply move.
-- Anything that covers chat.
+- Social handles for accounts that you do not maintain.
+- An 18+ badge, because the platform already states that the site is for verified adults.
+- Follower counters, which invite comparison and add nothing to the show.
+- Scrolling text, which nobody reads on a stream.
+- Animated mascots, which charm for 1 stream and then simply move.
+- Anything that covers the chat.
 
-## Keep it the same
+## Keep the set the same all quarter
 
-Overlays are recognition tools, so changing them every week resets the recognition. Keep the same set for at least a quarter. If you change something, change one thing. A full redesign is a new identity, and identities should not change monthly.
+Overlays are recognition tools, so changing the overlays every week resets the recognition you built. Keep the same set for at least a quarter of a year. If you change something, change 1 thing only, because a full redesign is a new identity.
 
-## A quarterly review
+## A quarterly review of overlays
 
-Once a quarter, hide every overlay and look at the plain picture. What do you miss? Keep that. What do you not notice? Remove it.
+Once a quarter, hide every overlay and check the plain picture on the stream. What do you miss when the overlays are gone? Keep that element. What do you not notice at all? Remove that element.
 
-That is the whole review, and it takes 3 minutes.
+That is the whole review, and the review takes 3 minutes.
 
 ## Checklist
 
-- [ ] Every overlay answers a viewer need.
-- [ ] Nothing covers the face or the platform controls.
-- [ ] Text judged on the compressed stream, not the preview.
-- [ ] One font, matching the thumbnails.
-- [ ] Six words maximum per element.
-- [ ] Browser sources minimised.
-- [ ] Decoration removed.
-- [ ] Quarterly hide-everything review scheduled.
+- [ ] Every overlay answers a real need for the viewer.
+- [ ] Nothing covers the face or the player controls on screen.
+- [ ] Text judged on the compressed stream, and not in the OBS preview.
+- [ ] One font used, and the same font as the thumbnails.
+- [ ] Six words maximum on each element of the overlay.
+- [ ] Browser sources minimised in each scene of the show.
+- [ ] Decoration removed from the frame and from the scenes.
+- [ ] Quarterly hide-everything review scheduled in the calendar.
 
 ## Sources
 

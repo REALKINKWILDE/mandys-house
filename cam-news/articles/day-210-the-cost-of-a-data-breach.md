@@ -7,32 +7,27 @@ status: "published"
 title: "The cost of a data breach"
 description: "You will probably be in a data breach at some point. What decides the damage is not the breach but whether your passwords worked anywhere else."
 ---
-
 # The cost of a data breach
 
-You will probably be in a data breach at some point. Almost everyone is. The damage depends less on the breach itself than on whether your accounts could be opened with the same details elsewhere.
+You will probably be in a data breach at some point, because almost everyone is. The damage depends less on the breach itself than on whether your accounts could be opened with the same details elsewhere.
 
 ## What leaks
 
-Breaches expose different things, and each carries a different risk.
+Breaches expose different things, and each item carries a different risk.
 
-**Email addresses.** The most common item. Leaked addresses make phishing easier.
+- Email addresses, which are the most common item. Leaked addresses make phishing easier.
+- Passwords, which are often stored scrambled and sometimes not. A stolen password from an old site can be cracked and reused.
+- Personal details such as names, addresses and phone numbers. These details are the raw material for doxxing.
+- Payment information, which is usually replaced by a token and sometimes stored in full.
+- Message history, which is the most damaging item and the least discussed.
 
-**Passwords.** Often stored scrambled, sometimes not. A stolen password from an old site can be cracked and reused.
-
-**Personal details.** Names, addresses and phone numbers. This is the raw material for doxxing.
-
-**Payment information.** Usually replaced by a token, sometimes stored in full.
-
-**Message history.** The most damaging, and the least discussed.
-
-For this work, personal details and message history matter most. Both can connect a stage identity to a real one.
+For this work, personal details and message history matter most, because both can connect a stage identity to a real one.
 
 ## The multiplier: reused passwords
 
-Suppose you use the same password on a forum, in a shop and on your platform email. A breach at the smallest of those 3 is a breach of all 3. Attackers do not need to target you. They try leaked details across many services automatically.
+Suppose you use the same password on a forum, in a shop and on your platform email. A breach at the smallest of those 3 sites is a breach of all 3 accounts. Attackers do not need to target you, because attackers try leaked details across many services automatically.
 
-That is why every security guide asks for unique passwords. It is not fussiness. It is the whole mechanism.
+That is why every security guide asks for unique passwords. The request is not fussiness, because reuse is the whole mechanism.
 
 ## The second multiplier: linked identities
 
@@ -45,15 +40,11 @@ Each link carries one breach further.
 
 ## What to do now, in order
 
-**1. Set up a password manager.** It creates and stores unique passwords. This fixes the first multiplier for good.
-
-**2. Turn on two-factor authentication (2FA) everywhere**, starting with email. Stripchat's 2FA uses an authenticator app. The Help Centre says the app issues codes on one device, and more than 10 wrong codes lock the account for 30 minutes.
-
-**3. Use one email address per purpose.** Work, personal, shopping. Three addresses limit the damage.
-
-**4. Check for breaches every 3 months.** Search your email addresses in a breach notification service, then change the password on anything flagged.
-
-**5. Store recovery codes offline.** Do not keep them on the same device.
+1. Start a password manager. The manager creates and stores unique passwords, which fixes the first multiplier for good.
+2. Turn on two-factor authentication (2FA) everywhere, starting with email. Stripchat's 2FA uses an authenticator app. The Help Centre says the app issues codes on one device, and more than 10 wrong codes lock the account for 30 minutes.
+3. Use one email address per purpose: work, personal and shopping. Three addresses limit the damage.
+4. Check for breaches every 3 months. Search your email addresses in a breach notification service, then change the password on anything flagged.
+5. Store recovery codes offline, not on the same device.
 
 ## The phishing that follows
 
@@ -61,35 +52,35 @@ After a breach, expect targeted messages:
 
 - "Your account was compromised. Click here to secure it."
 - "We noticed a login from a new device."
-- Friendly greetings that use your real name, because the sender has it.
+- Friendly greetings that use your real name, because the sender has your real name.
 
-The rule is simple: open the service yourself. Never follow a security link from an email, however convincing it looks.
+The rule is simple: open the service yourself, and never follow a security link from an email, however convincing the email looks.
 
-For Stripchat, remember that the platform sends security changes through its own pages and your verified email address. Treat any message that asks for your password as a scam. A real member of staff will never need your password.
+For Stripchat, remember that the platform sends security changes through its own pages and your verified email address. Treat any message that asks for your password as a scam, because a real member of staff will never need your password.
 
 ## If it happens to you
 
-1. **Change the password** on the affected service, and anywhere you reused it.
-2. **Switch on 2FA, or check that it is still on.**
-3. **Review connected apps** and remove anything unfamiliar.
-4. **Check forwarding rules** in your email. Attackers often add one.
-5. **Check payment settings** if the breached service held any.
-6. **Tell the people who need to know**, if personal data is involved.
-7. **Watch for phishing** in the following weeks.
+1. Change the password on the affected service, and anywhere you reused the password.
+2. Switch on 2FA, or check that 2FA is still on.
+3. Review connected apps and remove anything unfamiliar.
+4. Check forwarding rules in your email, because attackers often add a forwarding rule.
+5. Check payment settings if the breached service held any.
+6. Tell the people who need to know, if personal data is involved.
+7. Watch for phishing in the following weeks.
 
 ## The slow risk
 
-Some stolen data is not used at once. It is sold, resold and used years later. A breach today can produce a targeted message in 3 years. That is one more reason to use unique passwords and keep identities apart, rather than doing a one-off clean-up.
+Some stolen data is not used at once. Stolen data is sold, resold and used years later, so a breach today can produce a targeted message in 3 years. That delay is one more reason to use unique passwords and keep identities apart.
 
 ## What you cannot control
 
 - Whether a service you use gets breached.
-- Whether it stored your data properly.
-- Whether it tells you at all.
+- Whether the service stored your data properly.
+- Whether the service tells you at all.
 
-What you can control is whether the leaked data is useful. Does that password open anything else? Does that email address lead to your real name?
+What you can control is whether the leaked data is useful to an attacker. Does that password open anything else? Does that email address lead to your real name?
 
-That is the whole strategy. Assume a breach, and make each one small.
+The strategy is simple: assume a breach, and make each breach small.
 
 ## Checklist
 

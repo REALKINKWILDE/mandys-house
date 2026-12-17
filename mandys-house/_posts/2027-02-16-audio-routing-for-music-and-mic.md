@@ -9,64 +9,64 @@ description: "Your voice and the rest of the sound need separate channels. With 
 reading_time: 3
 layout: post
 ---
-A stream has 2 sound sources. One is your voice, and the other is everything else, such as music, alerts and video. They need different treatment. With correct routing the room sounds like a place, and with poor routing every alert echoes while the music buries your voice.
+A stream has 2 sound sources, and 1 source is your voice while the other is everything else. The other sounds include music, alerts and any video you play, and the 2 sources need different treatment. With correct routing the room sounds like a place, and with poor routing every alert echoes while the music buries your voice.
 
-## The 2 channels
+## The 2 channels in OBS
 
-Stripchat's OBS guide describes the default. OBS captures desktop audio and the microphone. Check the Audio Mixer for activity, and if the wrong device is captured, go to Settings, then Audio, and select the right one.
+Stripchat's OBS guide describes the default behaviour of the software. OBS captures desktop audio and the microphone, so check the Audio Mixer for activity. If the wrong device is captured, go to Settings, then Audio, and select the right device.
 
 The microphone channel carries your voice and nothing else. The desktop audio channel carries everything the computer plays, including music, alerts and video.
 
-Keep the 2 channels separate. If you mix them into one track, you cannot fix one without changing the other.
+Keep the 2 channels separate, because if you mix them into 1 track you cannot fix 1 without changing the other.
 
-## The 3 rules
+## The 3 rules for a mix
 
-Voice sits above everything. If you cannot be heard over the music, the music is too loud, not slightly loud.
+Voice sits above everything, and if you cannot be heard over the music the music is too loud. The fix is not a slightly lower music level, because the music needs to sit clearly below the voice.
 
-Alerts sit below your voice. Alerts travel on the desktop audio channel, so the level of the whole channel matters.
+Alerts sit below your voice. Alerts travel on the desktop audio channel, so the level of the whole channel matters for every alert.
 
-Nothing echoes. If the microphone can hear your speakers, every sound plays twice. Headphones solve that completely, and they are not optional if you run music and alerts.
+Nothing echoes. If the microphone can hear your speakers, every sound plays twice, and headphones solve that completely. Headphones are not optional when you run music and alerts.
 
-## Ducking, simply
+## Ducking in simple terms
 
-Ducking means lowering the music while you speak. Some software does it automatically, and OBS can do it with a compressor filter that is linked to the microphone.
+Ducking means lowering the music while you speak. Some software does the lowering automatically, and OBS can do the same job with a compressor filter linked to the microphone.
 
-For most streams, a simpler approach works better. Set the music low enough that you never need ducking. A music bed at a level you can forget is the right level.
+For most streams, a simpler approach works better than automatic ducking. Set the music low enough that you never need ducking, because a music bed at a level you can forget is the right level.
 
-## Music and rights
+## Music and the rights question
 
-Commercial music in a stream is a licensing question. It can lead to muted or removed recordings on other sites, and it can create a problem when you make clips later.
+Commercial music in a stream is a licensing question. Commercial music can lead to muted or removed recordings on other sites, and the same music can create a problem when you make clips later.
 
-Stripchat's background content rules say that uploaded photos and videos must not contain copyrighted content with watermarks. Copyright rules also vary by country, so we recommend music that you have the right to use. Royalty-free libraries cost little. A quiet room needs no music at all, and silence makes conversation easier to hear.
+Stripchat's background content rules say that uploaded photos and videos must not contain copyrighted content with watermarks. Copyright rules also vary by country, so we recommend music that you have the right to use. Royalty-free libraries cost little, and a quiet room needs no music at all. Silence also makes conversation easier to hear.
 
-If you are unsure, assume that popular music is not safe to reuse in content you publish.
+If you are unsure about a track, assume that popular music is not safe to reuse in content you publish.
 
 ## The monitoring trap
 
-If you monitor through speakers, the microphone hears them and every sound is doubled. The delay between the 2 copies makes the room sound like a tunnel. Turning the microphone down fixes the echo and loses your voice.
+If you monitor through speakers, the microphone hears the speakers and every sound is doubled. The delay between the 2 copies makes the room sound like a tunnel, and turning the microphone down fixes the echo but loses your voice.
 
-Use headphones. A wired pair is simpler, because wireless audio adds delay that makes monitoring confusing. Cheap earbuds are enough.
+Use headphones instead. A wired pair is simpler than a wireless pair, because wireless audio adds delay that makes monitoring confusing, and cheap earbuds are enough.
 
-## Recording separately
+## Recording the tracks separately
 
-If you publish clips, record with separate audio tracks so you can remove the music later without losing your voice. OBS supports more than one track, and learning the setting once makes every future clip easier. Name the tracks so you can find your voice track quickly when you edit.
+If you publish clips, record with separate audio tracks so you can remove the music later without losing your voice. OBS supports more than 1 track, and learning the setting once makes every future clip easier to edit. Name the tracks so you can find your voice track quickly when you edit.
 
-## What not to do
+## What not to do with audio routing
 
 - Play music and alerts at full volume on the same output.
 - Fill silence with music at a volume that forces you to shout.
-- Run a playlist you have not checked for adverts or sudden loud tracks.
-- Assume nobody will notice the rights question.
+- Run a playlist that you have not checked for adverts or sudden loud tracks.
+- Assume that nobody will notice the rights question about a track.
 
-Routing is dull, and it is the difference between a room that sounds professional and a room that echoes. It takes 10 minutes to set and about 30 seconds to check. Two channels, one rule each, headphones, and music you have the right to use.
+Routing is dull work, and routing is the difference between a room that sounds professional and a room that echoes. The work takes 10 minutes to set and about 30 seconds to check. It needs 2 channels, 1 rule each, headphones, and music you have the right to use.
 
 ## Checklist
 
 - [ ] Microphone and desktop audio on separate channels.
 - [ ] Correct devices selected in Settings, then Audio.
-- [ ] Music below voice, and alerts below music.
-- [ ] Headphones in use.
-- [ ] Royalty-free or licensed music only.
+- [ ] Music below voice, and alerts below the music.
+- [ ] Headphones in use instead of speakers.
+- [ ] Royalty-free or licensed music only, with no watermarks.
 - [ ] Playlist checked for adverts and volume spikes.
 - [ ] Separate tracks considered for future clips.
 - [ ] Thirty-second audio check before each stream.

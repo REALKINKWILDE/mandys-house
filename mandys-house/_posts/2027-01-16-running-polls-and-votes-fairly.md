@@ -6,103 +6,99 @@ category: "Retention"
 category_slug: retention
 day: 137
 description: "Stripchat's Polls extension lets quiet viewers take part without typing. Here is how to run a poll that stays fair and keeps its result."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
-Polls give quiet viewers an easy way to take part. Stripchat has a Polls extension for this. The tool is simple. Fairness depends on how you use it.
+Polls give quiet viewers an easy way to take part without typing, and Stripchat has a Polls extension for this purpose. The tool is simple to use, but fairness depends on how you use the tool.
 
 ## What the Polls extension does
 
-Stripchat's Help Centre says Polls is an extension you add to your room. You can ask a question and let the audience vote.
+Stripchat's Help Centre says Polls is an extension that you add to your room, and you can ask a question and let the audience vote.
 
-To install it, open the Extensions tab on your broadcasting page. Find Polls in the Extensions Library, choose "Install", then "OK".
+To install the extension, open the Extensions tab on your broadcasting page and find Polls in the Extensions Library. Choose "Install", then choose "OK".
 
-To start a poll during a show, click the joystick next to the message input. Open Games & Fun, then Polls. You then set:
+To start a poll during a show, click the joystick next to the message input and open Games & Fun, then Polls. You then set 3 things.
 
-- The question.
-- Between 2 and 5 response options.
-- The duration. A poll can run for up to 10 minutes.
+- The question that the room will answer during the poll.
+- Between 2 and 5 response options for the question.
+- The duration of the poll. A poll can run for up to 10 minutes.
 
-You can also set a price for voting, which makes it a paid poll. Only registered users can vote. The results are anonymous. When the time is up, Stripchat announces the result in the chat.
+You can also set a price for voting, which makes the poll a paid poll. Only registered users can vote, the results are anonymous, and Stripchat announces the result in the chat when the time is up.
 
-## Why polls help
+## Why polls help a quiet room
 
-- They invite a reply from people who do not normally type.
-- They create a small shared result.
-- They show you what the room wants.
-- They make a choice visible, so nobody feels that you decided alone.
+- Polls invite a reply from people who do not normally type in chat.
+- Polls create a small shared result that the room can discuss afterwards.
+- Polls show you what the room wants, without asking 1 viewer at a time.
+- Polls make a choice visible, so nobody feels that you decided alone.
 
-That last point helps in a room with big tippers. A public vote is a clear way to settle "what happens next" without making one person the problem.
+The last point helps in a room with big tippers. A public vote is a clear way to settle "what happens next" without making 1 person the problem.
 
 ## Write a fair question
 
-A poll is only useful if the question is clear.
+A poll is only useful if the question is clear, so apply 5 rules when you write the question.
 
-- Ask one thing. "Which outfit for the next hour: A or B?"
-- Use 2 options, or 3 at most. Five options split the vote.
-- Keep the wording neutral. Do not describe one option as "the good one".
+- Ask one thing only. Example: "Which outfit for the next hour, A or B?"
+- Use 2 options, or 3 at most, because 5 options split the vote.
+- Keep the wording neutral, and do not describe one option as "the good one".
 - Set a time that everyone can see. Ten minutes is the maximum.
-- Do not offer an option you would refuse to perform.
+- Do not offer an option that you would refuse to perform.
 
-If you set a price for voting, the result is a paid promise. Treat the winning option like a Tip Menu item. Stripchat says a model must perform a Tip Menu item once a user pays for it. Do not add a paid poll option that you hope will lose.
+If you set a price for voting, the result is a paid promise, so treat the winning option like a Tip Menu item. Stripchat says a model must perform a Tip Menu item once a user pays for the item. Do not add a paid poll option that you hope will lose.
 
-## Who can vote
+## Who can vote in a poll
 
-Only registered users can vote. Guests cannot take part, so say that in the room before you start.
+Only registered users can vote, because guests cannot take part in a poll. Say that in the room before you start the poll.
 
-The results are anonymous, so you will not see who chose which option. That is good for shy viewers. It also means you cannot check whether one person voted with several accounts.
+The results are anonymous, so you will not see who chose which option. The anonymity is good for shy viewers, and the anonymity also means you cannot check whether 1 person voted with several accounts.
 
-A paid poll has a further limit. People who cannot or do not want to spend tokens cannot vote. That is a choice about your room, not a fact about the room's wishes. If you use a paid poll, say that the vote is weighted by spending.
+A paid poll has a further limit, because people who do not want to spend tokens cannot vote. That limit is a choice about your room and not a fact about the room's wishes. If you use a paid poll, say that the vote is weighted by spending.
 
-## Fairness rules
+## Fairness rules for every poll
 
-- Say the rules before the poll starts. Example: "One vote per account. It closes in 5 minutes."
-- Close it on time. Do not add minutes because the result looks wrong.
-- Honour the result. The first time you ignore a poll, later polls stop working as a way to choose.
-- Do not use a poll for a decision that is yours alone. Your limits are not a ballot.
-- Do not use a poll about a person. "Should Sam stay?" is a way to bully someone with numbers.
-- Do not use a poll when the room has 3 people. Ask them directly.
+- Say the rules before the poll starts. Example: "One vote per account, and the poll closes in 5 minutes."
+- Close the poll on time, and do not add minutes because the result looks wrong.
+- Honour the result, because the first time you ignore a poll, later polls stop working.
+- Do not use a poll for a decision that is yours alone, because your limits are not a ballot.
+- Do not use a poll about a person, because a vote on a person is a way to bully someone with numbers.
+- Do not use a poll when the room has 3 people, because you can ask 3 people directly.
 
-## Chat votes
+## Chat votes without the extension
 
-You can also run a vote in the chat without the extension. The risks are different.
+You can also run a vote in the chat without the extension, and the risks of a chat vote are different.
 
-- One person can type many times. Count names, not messages, and say so.
-- A loud group can sound like a majority. Read the names back as the tally.
-- Set a clear end point. "Voting closes when the song ends."
-- Read the tally aloud so people can check it.
+- One person can type many times, so count names and not messages, and say so.
+- A loud group can sound like a majority, so read the names back as the tally.
+- Set a clear end point. Example: "Voting closes when the song ends."
+- Read the tally aloud, so people in the room can check the count.
 
-A chat vote is fast and informal. A Polls vote is cleaner and shows one vote per registered user.
+A chat vote is fast and informal, while a Polls vote is cleaner and shows 1 vote per registered user.
 
 ## If the vote is a tie
 
-Decide the rule before you need it. You can run a second, shorter poll. You can flip a coin on stream. You can choose the cheaper or quicker option.
+Decide the tie rule before you need the rule. You can run a second and shorter poll, or flip a coin on stream, or choose the cheaper option.
 
-Any rule works if you state it first. A rule invented after the result looks unfair.
+Any rule works if you state the rule first, because a rule invented after the result looks unfair.
 
-## Use the result
+## Use the result of the poll
 
-Do the thing that won. Then write down the question and the result in your notes.
+Do the thing that won, then write the question and the result in your notes. After a few weeks you have a record of what the room actually chose, and the record is more reliable than memory. You tend to remember the loud people and not the quiet majority.
 
-After a few weeks, you have a record of what the room actually chose. That record is more reliable than memory. You tend to remember the loud people, not the quiet majority.
+## Keep the poll human
 
-## Keep it human
-
-A poll is a small act of taking part. A viewer who votes once may type later. A viewer who types may return.
-
-The value is not only the answer. It is the act of asking.
+A poll is a small act of taking part, and a viewer who votes once may type later. The value is not only the answer, because the value is the act of asking.
 
 ## Checklist
 
-- [ ] Polls extension installed.
-- [ ] Question is clear and neutral.
-- [ ] Between 2 and 5 options.
+- [ ] Polls extension installed on the broadcasting page.
+- [ ] Question written clearly and neutrally before you start.
+- [ ] Between 2 and 5 options offered to the room.
 - [ ] Duration set, with 10 minutes as the maximum.
-- [ ] The room knows only registered users can vote.
-- [ ] Paid poll options are all ones I would perform.
-- [ ] Result honoured and poll closed on time.
-- [ ] Tie rule decided in advance.
-- [ ] Result noted for future planning.
+- [ ] The room told that only registered users can vote.
+- [ ] Paid poll options are all ones you would perform.
+- [ ] Result honoured and the poll closed on time.
+- [ ] Tie rule decided in advance of the poll.
+- [ ] Result noted down for future planning.
 
 ## Sources
 

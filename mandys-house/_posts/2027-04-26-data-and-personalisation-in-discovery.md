@@ -9,7 +9,7 @@ description: "Stripchat describes StripScore as a mix of revenue and profile fac
 reading_time: 4
 layout: post
 ---
-Platforms personalise what viewers see, and almost none explains the method. The gap leaves two options. You can guess at the system, or you can work on the inputs the platform publishes. The second option is smaller and far more useful.
+Platforms personalise what viewers see, and almost none explains the method. The gap leaves 2 options: you can guess at the system, or you can work on the inputs that the platform publishes. The second option is smaller and far more useful.
 
 ## What Stripchat documents
 
@@ -17,20 +17,20 @@ Stripchat describes StripScore as an indicator that helps a model rank higher. T
 
 The platform also lists the inputs:
 
-- How much you earn.
-- How complete your profile is.
-- Your broadcast settings.
-- A well-described Tip Menu.
-- Stream quality, meaning connection and resolution.
-- A microphone that is on during the broadcast.
-- An uploaded background photo or video.
-- Public photo albums and videos.
-- A detailed Goal and Topic.
-- Your private show rating.
+- how much you earn.
+- how complete your profile is.
+- your broadcast settings.
+- a well-described Tip Menu.
+- stream quality, meaning connection and resolution.
+- a microphone that is on during the broadcast.
+- an uploaded background photo or video.
+- public photo albums and videos.
+- a detailed Goal and Topic.
+- your private show rating.
 
-On the mix, the platform says revenue accounts for roughly 50 to 80 per cent of the score. Other factors account for 20 to 50 per cent. It also says your score can rise over time if you follow the guidance and perform consistently.
+On the mix, the platform says revenue accounts for roughly 50 to 80% of the score, while other factors account for 20 to 50%. The platform also says your score can rise over time if you follow the guidance and perform consistently.
 
-Read that as a platform description rather than an independent test. No outside party has measured how much one action moves the number.
+Read that description as a platform description rather than an independent test, because no outside party has measured how much one action moves the number.
 
 ## What is not documented
 
@@ -41,9 +41,9 @@ Read that as a platform description rather than an independent test. No outside 
 
 Anyone who states those things with confidence is inferring from one account, and that account is not yours.
 
-The gap does not make the published factors useless. They are the only part worth planning around. A factor you can check on your own account is a factor you can improve this week.
+The gap does not make the published factors useless, because the published factors are the only part worth planning around. A factor that you can check on your own account is a factor that you can improve this week.
 
-Stripchat also says your score can rise over time if you follow its guidance and perform consistently. Slow and steady is the shape of this system, which suits work you can repeat.
+Stripchat also says your score can rise over time if you follow its guidance and perform consistently. Slow and steady is the shape of this system, which suits work that you can repeat.
 
 ## What to work on instead
 
@@ -60,35 +60,35 @@ If revenue is the largest part, the levers are mostly money levers: pricing, con
 | Stream quality | Medium | Yes |
 | Private show rating | Medium | Yes |
 
-Seven of those 8 items cost nothing but attention. All 8 appear on the platform's own list, which makes them the most reliable advice available.
+7 of those 8 items cost nothing but attention. All 8 items appear on the platform's own list, which makes the 8 items the most reliable advice available.
 
 ## Being findable by description
 
 Viewers can search and filter, so ranking well is only half the job. Being easy to describe is the other half.
 
-- **Interests**, which appear on your profile and can be searched.
-- **Custom Tags**, up to 7 per stream, each up to 25 characters, using letters, numbers and spaces.
-- **Your Topic**, which should say what is happening in the room during this stream.
-- **Your profile image**, which needs to work at thumbnail size.
+- Interests, which appear on your profile and can be searched.
+- Custom Tags, up to 7 per stream, each up to 25 characters, using letters, numbers and spaces.
+- Your Topic, which should say what is happening in the room during this stream.
+- Your profile image, which needs to work at thumbnail size.
 
 The profile image is the most under-rated item on the list. In a grid of small pictures, contrast and a face are easier to notice than detail.
 
 ## What to stop doing
 
-- **Adding tags to chase the algorithm.** The effort belongs in your prices and your room.
-- **Changing tags every night.** With a small number of viewers, you cannot tell a real change from noise.
-- **Reading a quiet night as a penalty.** Quiet nights usually follow the hour, the season or the content.
-- **Trusting one screenshot as proof.** A single afternoon proves nothing about a system you cannot see.
+- Adding tags to chase the ranking system, because the effort belongs in your prices and your room.
+- Changing tags every night, because with a small number of viewers you cannot tell a real change from noise.
+- Reading a quiet night as a penalty, because quiet nights usually follow the hour, the season or the content.
+- Trusting one screenshot as proof, because a single afternoon proves nothing about a system that you cannot see.
 
-## Three numbers to track
+## 3 numbers to track
 
 Once a month, write down:
 
-- **Profile clicks** from your own channels.
-- **Followers** gained, which Stripchat shows as users who have you in Favorites.
-- **Repeat payers**, which is your retention.
+- profile clicks from your own channels.
+- followers gained, which Stripchat shows as users who have you in Favorites.
+- repeat payers, which is your retention.
 
-Those 3 numbers belong to you. Internal placement is not visible, so a theory built on it cannot be checked.
+Those 3 numbers belong to you. Internal placement is not visible, so a theory built on internal placement cannot be checked.
 
 ## Checklist
 
@@ -103,7 +103,7 @@ Those 3 numbers belong to you. Internal placement is not visible, so a theory bu
 
 ## Sources
 
-- Stripchat Help Centre: [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
-- Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
-- Stripchat Help Centre: [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
-- Stripchat Help Centre: [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
+- Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 17 December 2026).

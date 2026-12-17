@@ -10,50 +10,50 @@ status: "published"
 
 # Managing big tippers without losing the room
 
-A generous viewer can quietly empty a room. The viewer rarely means it: attention moves to the person spending, and the chat goes quiet. Viewers who were about to tip decide that the conversation is not for them.
+A generous viewer can quietly empty a room. The viewer rarely intends it: attention moves to the person who is spending, and the chat goes quiet. Viewers who were about to tip decide that the conversation is not for them.
 
 ## How a room loses its energy
 
 1. A big tipper arrives and receives a warm greeting.
-2. The viewer requests something, and it runs long.
-3. The viewer requests something else immediately, so the stream becomes a Private show with an audience.
-4. The chat slows down, and a new arrival sees two people talking and leaves.
+2. The viewer makes a request, and the request runs long.
+3. The viewer makes another request immediately, so the stream becomes a Private show with an audience.
+4. The chat slows down, and a new arrival sees 2 people talking and leaves.
 
-Nobody did anything wrong, yet the room still lost. Every viewer should feel that the room is a shared space rather than a queue or somebody else's private session. That feeling converts quiet viewers, so protect it even when it costs a request.
+Nobody did anything wrong, and the room still lost viewers. Every viewer should feel that the room is a shared space rather than a queue or someone else's private session. The feeling of a shared space converts quiet viewers, so protect the feeling even when it costs you a request.
 
 ## Five ways to hold the room
 
-Timebox a request out loud. "Ten minutes on this, then we go back to chat" makes the limit a structure rather than a rejection, and it tells the room what is happening.
+Timebox a request aloud. Say: "Ten minutes on this, then we go back to chat." The limit becomes a structure rather than a rejection. The time limit also tells the room what is happening.
 
-Talk to the audience while a request runs. Asking Sam how the job interview went tells the room that it still exists.
+Talk to the audience while a request runs. Asking Sam how the job interview went tells the room that the room still exists.
 
-Rotate attention after a long request: greet two new arrivals by name, because that costs nothing and resets the room.
+Rotate attention after a long request. Greet 2 new arrivals by name, because a greeting costs nothing and resets the room.
 
-Give the big tipper a role other than customer. A named shout-out or a mention before the request starts gives recognition without monopoly. Status is often what the viewer wants more than minutes.
+Give the big tipper a role other than customer. A mention by name before the request starts gives recognition without a monopoly over the stream. Status is often what the viewer wants more than minutes.
 
-Use the settings that already exist. You set the King threshold at 0, 10, 50, 100, 500 tokens or a custom amount, and you can change it only while offline. You also choose whether the Top Tippers list is visible to everyone, and you can mute or block.
+Use the settings that already exist. You set the King threshold at 0, 10, 50, 100, 500 tokens or a custom amount. You can change the threshold only while you are offline. You also choose whether the Top Tippers list is visible to everyone, and you can mute or block a viewer.
 
 ## What not to do with a big tipper
 
-- Do not ignore the big tipper to protect the room, because that is rude and they will notice.
-- Do not let a viewer set your schedule, because "stay another two hours" is a request, not an instruction.
-- Do not let a viewer moderate, because control over the room is yours.
-- Do not discuss other viewers with a big tipper, because favouritism gossip damages a room.
+- Do not ignore the big tipper to protect the room, because the viewer will notice.
+- Do not let a viewer set your schedule, because "stay another 2 hours" is a request, not an instruction.
+- Do not let a viewer moderate the room, because control over the room is yours.
+- Do not discuss other viewers with a big tipper, because one viewer's private information is not conversation material.
 - Do not let a viewer buy access to your life outside the platform, because your boundaries are not on the menu.
 
-## The public leaderboard question
+## The public Top Tippers list
 
-A visible Top Tippers list is a useful tool and a social risk. When one number is enormous, the rest of the list reads as not enough.
+A visible Top Tippers list is a useful tool and a social risk. When 1 number is enormous, the rest of the list reads as not enough.
 
-Show the list during busy streams only, when it has depth. Thank the middle of the list often, because "three of you have tipped every week this month" lands better than another thank-you to the top. Do not read the list aloud in rank order, which turns a thank-you into a scoreboard.
+Show the list during busy streams only, when the list has depth. Thank the middle of the list often, because "three of you have tipped every week this month" works better than another thank-you to the top. Do not read the list aloud in rank order, because reading the list turns a thank-you into a ranking.
 
 ## When a request runs too long
 
-A request that is not on your Tip Menu is yours to accept or refuse. You can shorten it, delay it, or say no before any tokens change hands.
+A request that is not on your Tip Menu is yours to accept or refuse. You can shorten the request, delay the request, or say no before any tokens change hands.
 
-A Tip Menu item is different. Stripchat's Community Guidelines say that listing an item means you agree in advance to perform it whenever it is paid for. If a big tipper buys a long menu item, you owe that item rather than a shorter version.
+A Tip Menu item is different. Stripchat's Community Guidelines say that listing an item means you agree in advance to perform it whenever a viewer pays for it. If a big tipper buys a long menu item, you owe that full item rather than a shorter version.
 
-If you cannot perform a paid item, the guidelines give you two routes: agree an alternative with the viewer, or refund. If the viewer does not accept the alternative, refund. The Help Centre lets you refund tokens within 20 minutes from the Earnings page, so nobody is trapped. Use that refund when you cannot perform the item, not to undo a sale you regret.
+If you cannot perform a paid item, the guidelines give you 2 routes: agree an alternative with the viewer, or refund. If the viewer does not accept the alternative, refund. The Help Centre lets you refund tokens within 20 minutes from the Earnings page, so nobody is left without an option. Use that refund when you cannot perform the item, not to undo a sale you regret.
 
 ## Scripts you can use
 
@@ -67,26 +67,26 @@ To decline a request outside the menu: "That is not something I do."
 
 ## Protecting yourself and your limits
 
-The menu is your first boundary, so list only items you would be glad to perform on a bad night. A short, honest menu leaves nothing for a big tipper to buy that you dread.
+The Tip Menu is your first boundary, so list only items you would be glad to perform on a bad night. A short, honest menu leaves nothing for a big tipper to buy that you dread.
 
-Limits do not have a price, and no tip or longer subscription changes them. Payment for platform activity is tokens only, and the Help Centre says other payment methods are prohibited. Private contact outside the platform is your decision, and it needs the same boundaries.
+Limits do not have a price, and no tip or longer subscription changes a limit. Payment for platform activity is tokens only, and the Help Centre says other payment methods are prohibited. Private contact outside the platform is your decision, and that decision needs the same boundaries.
 
 Mute, block and report are available, and using them is not an overreaction. A single generous viewer can leave at any time, while a hundred welcome viewers do not all leave together.
 
 ## Checklist
 
-- [ ] Long requests are timeboxed out loud.
+- [ ] Long requests are timeboxed aloud.
 - [ ] Attention is rotated after every long request.
 - [ ] New arrivals are greeted by name.
-- [ ] King threshold is set, and leaderboard visibility is a deliberate choice.
+- [ ] King threshold is set, and Top Tippers visibility is a deliberate choice.
 - [ ] An alternative-or-refund script is ready for a paid item.
 - [ ] Boundaries are stated once, plainly, when tested.
 - [ ] Mute and block are used without hesitation when needed.
 
 ## Sources
 
-- Stripchat Help Centre — [Kings and top tippers in your room](https://support.stripchat.com/hc/en-us/articles/4410734421393-Kings-and-top-tippers-in-your-room) (checked 17 December 2026).
-- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
+- [Kings and top tippers in your room](https://support.stripchat.com/hc/en-us/articles/4410734421393-Kings-and-top-tippers-in-your-room). Stripchat Help Centre, checked 17 December 2026.
+- [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers). Stripchat Help Centre, checked 17 December 2026.
+- [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens). Stripchat Help Centre, checked 17 December 2026.
+- [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu). Stripchat Help Centre, checked 17 December 2026.
+- [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows". Stripchat Help Centre, checked 17 December 2026.

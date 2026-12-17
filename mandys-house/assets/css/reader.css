@@ -8,37 +8,8 @@
    and the only rules that apply are the print tidy-ups and compact chrome.
    ========================================================================== */
 
-[hidden] {
-  display: none !important;
-}
-
-/* ── compact contents band ────────────────────────────────────────────────
-   The band is a <details> that ships open (the no-JS fallback). A tiny inline
-   script in the guide layouts folds it before first paint so the first
-   paragraph moves up by roughly 250px on desktop. The summary keeps a 44px
-   target; the section links are unchanged, so every #anchor still resolves. */
-
-.toc--band {
-  padding-block: var(--space-2xs);
-}
-
-.toc--band > summary.toc__title {
-  min-height: 2.75rem;
-  margin-block-end: 0;
-}
-
-.toc--band[open] {
-  padding-block: var(--space-xs) var(--space-m);
-}
-
-.toc--band[open] > summary.toc__title {
-  margin-block-end: var(--space-2xs);
-  border-block-end: var(--border-w) solid var(--line);
-}
-
-.toc--band .toc__list {
-  margin-block-start: var(--space-2xs);
-}
+/* The generic `[hidden]`, `.toc--band` and shared print rules live in
+   main.css; this file is only linked where the reader layer runs. */
 
 /* ── compact mobile level switch ──────────────────────────────────────────
    Three stacked full-width buttons cost about 130px above the article on a
@@ -370,22 +341,6 @@
 }
 
 @media print {
-  @page {
-    margin: 18mm 16mm;
-  }
-
-  .toc--band,
-  .reader-finish,
-  .checklist-bar,
-  .reader-continue,
-  .guide-pager,
-  .guide-pager__hub,
-  .related,
-  .guide-refs,
-  [data-enhance] {
-    display: none !important;
-  }
-
   .print-only {
     display: block !important;
   }

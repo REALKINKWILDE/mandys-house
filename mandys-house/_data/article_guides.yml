@@ -85,3 +85,333 @@ review-and-planning:
     url: "/guides/intermediate/analytics-experimentation/"
   - title: "Money, Payouts, Taxes & Burnout"
     url: "/guides/starter/money-payouts-burnout/"
+
+# ── Per-article guide ───────────────────────────────────────────────
+# Keyed by journal post slug (the URL under /news/<slug>/). The post
+# callout ("Read the guide behind this") and the guide page "From the
+# journal" list both read this map, so one explicit mapping serves both
+# directions. A post's own `guide:` front matter (slug or /guides/ URL)
+# wins when present; this map is the fallback that covers every live
+# post without touching the article sources. Keep URLs site-relative.
+by_post:
+  the-7-profile-fields-that-move-stripscore-most:
+    url: "/guides/starter/understanding-stripscore/"
+    title: "How to Rank Higher on Stripchat: StripScore"
+  your-first-week-checklist-from-approval-to-first-stream:
+    url: "/guides/starter/30-day-launch-plan/"
+    title: "Your First Month on Stripchat: 30-Day Plan"
+  why-your-first-stream-should-be-short-and-what-to-do-in-it:
+    url: "/guides/starter/first-broadcast/"
+    title: "Your First Stream on Stripchat: Step by Step"
+  the-5-minute-pre-stream-test-that-prevents-disasters:
+    url: "/guides/starter/equipment-tech-setup/"
+    title: "Cam Setup: Camera, Light and Microphone"
+  how-to-greet-lurkers-without-scaring-them-off:
+    url: "/guides/starter/converting-viewers/"
+    title: "Stripchat Tips: Turning Viewers into Paying Fans"
+  the-one-sentence-bio-formula-that-clarifies-your-offer:
+    url: "/guides/starter/build-your-profile/"
+    title: "Build a Stripchat Profile That Gets You Found"
+  tip-menu-mistakes-that-quietly-cost-you-money:
+    url: "/guides/starter/tokens-pricing-tip-menu/"
+    title: "Tokens, Pricing & Your Tip Menu"
+  setting-your-first-goal-and-a-realistic-amount:
+    url: "/guides/intermediate/goal-progression/"
+    title: "Goal Progression: Build Goals That Fill"
+  how-to-pick-a-schedule-you-can-actually-keep:
+    url: "/guides/starter/30-day-launch-plan/"
+    title: "Your First Month on Stripchat: 30-Day Plan"
+  stripscore-vs-strippoints-vs-contests-what-s-the-difference:
+    url: "/guides/starter/understanding-stripscore/"
+    title: "How to Rank Higher on Stripchat: StripScore"
+  what-revenue-per-hour-really-means-for-your-rank:
+    url: "/guides/starter/understanding-stripscore/"
+    title: "How to Rank Higher on Stripchat: StripScore"
+  a-beginner-s-guide-to-private-shows:
+    url: "/guides/intermediate/advanced-pricing/"
+    title: "Pricing Tests: Tokens, Tip Menu, Private Shows"
+  when-to-say-no-scripts-for-awkward-requests:
+    url: "/guides/intermediate/chat-moderation/"
+    title: "Hosting Chat: Moderation and a Quiet Room"
+  your-first-fan-club-tier-what-to-include:
+    url: "/guides/intermediate/fanclub-recurring-revenue/"
+    title: "Fan Club: Build Subscription Income That Renews"
+  the-gallery-checklist-5-photos-1-video:
+    url: "/guides/starter/build-your-profile/"
+    title: "Build a Stripchat Profile That Gets You Found"
+  how-to-use-the-new-model-window-properly:
+    url: "/guides/starter/getting-discovered/"
+    title: "Get Seen on Stripchat: Tags, Thumbnails, Search"
+  reading-your-earnings-page-for-the-first-time:
+    url: "/guides/intermediate/analytics-experimentation/"
+    title: "Cam Analytics: A 20-Minute Weekly Review"
+  why-audio-matters-more-than-your-camera:
+    url: "/guides/starter/equipment-tech-setup/"
+    title: "Cam Setup: Camera, Light and Microphone"
+  a-cheap-lighting-setup-that-looks-expensive:
+    url: "/guides/starter/equipment-tech-setup/"
+    title: "Cam Setup: Camera, Light and Microphone"
+  how-to-end-a-stream-so-people-come-back:
+    url: "/guides/starter/retention-community/"
+    title: "Turning First-Time Viewers into Regulars"
+  the-three-metrics-to-check-after-every-stream:
+    url: "/guides/intermediate/analytics-experimentation/"
+    title: "Cam Analytics: A 20-Minute Weekly Review"
+  building-a-7-day-content-starter-pack:
+    url: "/guides/advanced/brand-content-scale/"
+    title: "Content Pipeline: Batching and a Style Guide"
+  your-first-chargeback-scare-what-to-know:
+    url: "/guides/starter/money-payouts-burnout/"
+    title: "Money, Payouts, Taxes & Burnout"
+  privacy-settings-to-lock-before-day-one:
+    url: "/guides/starter/legal-privacy-safety/"
+    title: "Cam Safety, Privacy and Legal Basics"
+  followers-friends-and-fans-the-difference:
+    url: "/guides/starter/retention-community/"
+    title: "Turning First-Time Viewers into Regulars"
+  how-contests-actually-work-and-how-to-enter:
+    url: "/guides/starter/understanding-stripscore/"
+    title: "How to Rank Higher on Stripchat: StripScore"
+  why-multistreaming-can-hurt-your-quality:
+    url: "/guides/starter/how-stripchat-works/"
+    title: "How Stripchat Works (and What It Really Takes)"
+  your-first-collaboration-how-to-prepare:
+    url: "/guides/intermediate/collaborations-cross-promo/"
+    title: "Collaborations: Partner, Terms and Safety"
+  the-honest-truth-about-month-one-income:
+    url: "/guides/starter/money-payouts-burnout/"
+    title: "Money, Payouts, Taxes & Burnout"
+  a-30-minute-weekly-review-ritual:
+    url: "/guides/intermediate/analytics-experimentation/"
+    title: "Cam Analytics: A 20-Minute Weekly Review"
+  month-one-what-to-change-next:
+    url: "/guides/starter/30-day-launch-plan/"
+    title: "Your First Month on Stripchat: 30-Day Plan"
+  seo-marketing-part-1-how-discovery-works-on-stripchat:
+    url: "/guides/starter/getting-discovered/"
+    title: "Get Seen on Stripchat: Tags, Thumbnails, Search"
+  seo-marketing-part-2-choosing-keywords-viewers-actually-sear:
+    url: "/guides/starter/getting-discovered/"
+    title: "Get Seen on Stripchat: Tags, Thumbnails, Search"
+  seo-marketing-part-3-writing-a-bio-that-ranks-and-converts:
+    url: "/guides/starter/build-your-profile/"
+    title: "Build a Stripchat Profile That Gets You Found"
+  seo-marketing-part-4-tags-topics-and-categories-done-right:
+    url: "/guides/starter/getting-discovered/"
+    title: "Get Seen on Stripchat: Tags, Thumbnails, Search"
+  seo-marketing-part-5-building-a-link-in-bio-that-clicks:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  seo-marketing-part-6-social-platform-playbooks:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  seo-marketing-part-7-repurposing-one-shoot-into-ten-posts:
+    url: "/guides/advanced/brand-content-scale/"
+    title: "Content Pipeline: Batching and a Style Guide"
+  seo-marketing-part-8-content-calendars-that-don-t-burn-you-o:
+    url: "/guides/advanced/brand-content-scale/"
+    title: "Content Pipeline: Batching and a Style Guide"
+  seo-marketing-part-9-measuring-what-marketing-actually-works:
+    url: "/guides/intermediate/analytics-experimentation/"
+    title: "Cam Analytics: A 20-Minute Weekly Review"
+  seo-marketing-part-10-collaborations-as-a-discovery-channel:
+    url: "/guides/intermediate/collaborations-cross-promo/"
+    title: "Collaborations: Partner, Terms and Safety"
+  seo-marketing-part-11-avoiding-shadowban-and-spam-traps:
+    url: "/guides/starter/getting-discovered/"
+    title: "Get Seen on Stripchat: Tags, Thumbnails, Search"
+  seo-marketing-part-12-the-90-day-seo-action-plan:
+    url: "/guides/starter/getting-discovered/"
+    title: "Get Seen on Stripchat: Tags, Thumbnails, Search"
+  why-i-m-live-posts-underperform:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  the-teaser-to-profile-funnel:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  choosing-a-stage-name-that-s-searchable:
+    url: "/guides/starter/build-your-profile/"
+    title: "Build a Stripchat Profile That Gets You Found"
+  hashtags-what-works-on-adult-friendly-platforms:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  building-an-email-list-within-the-rules:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  when-to-post-vs-when-to-go-live:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  the-anatomy-of-a-high-click-profile-photo:
+    url: "/guides/starter/build-your-profile/"
+    title: "Build a Stripchat Profile That Gets You Found"
+  cross-promotion-etiquette-with-other-models:
+    url: "/guides/intermediate/collaborations-cross-promo/"
+    title: "Collaborations: Partner, Terms and Safety"
+  how-to-ask-for-the-follow-without-begging:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  social-proof-using-milestones-honestly:
+    url: "/guides/starter/converting-viewers/"
+    title: "Stripchat Tips: Turning Viewers into Paying Fans"
+  reddit-finding-your-niche-communities:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  x-twitter-threads-that-convert:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  analytics-for-social-five-numbers-that-matter:
+    url: "/guides/intermediate/analytics-experimentation/"
+    title: "Cam Analytics: A 20-Minute Weekly Review"
+  refresh-your-profile-every-quarter:
+    url: "/guides/starter/build-your-profile/"
+    title: "Build a Stripchat Profile That Gets You Found"
+  seasonal-marketing-holidays-and-events:
+    url: "/guides/intermediate/seasonal-and-special-categories/"
+    title: "Seasonal and Special Categories on Stripchat"
+  the-long-tail-evergreen-content-that-keeps-giving:
+    url: "/guides/advanced/brand-content-scale/"
+    title: "Content Pipeline: Batching and a Style Guide"
+  the-profile-refresh-checklist:
+    url: "/guides/starter/build-your-profile/"
+    title: "Build a Stripchat Profile That Gets You Found"
+  pricing-psychology-part-1-anchoring-your-menu:
+    url: "/guides/starter/tokens-pricing-tip-menu/"
+    title: "Tokens, Pricing & Your Tip Menu"
+  pricing-psychology-part-2-bundles-and-decoys:
+    url: "/guides/intermediate/offer-architecture/"
+    title: "Upsell Ladder: Offers from Chat to Fan Club"
+  pricing-psychology-part-3-goal-design-and-reward-framing:
+    url: "/guides/intermediate/goal-progression/"
+    title: "Goal Progression: Build Goals That Fill"
+  pricing-psychology-part-4-private-show-pricing-per-minute:
+    url: "/guides/intermediate/advanced-pricing/"
+    title: "Pricing Tests: Tokens, Tip Menu, Private Shows"
+  pricing-psychology-part-5-fan-club-tier-economics:
+    url: "/guides/intermediate/fanclub-recurring-revenue/"
+    title: "Fan Club: Build Subscription Income That Renews"
+  raising-prices-without-losing-regulars:
+    url: "/guides/intermediate/advanced-pricing/"
+    title: "Pricing Tests: Tokens, Tip Menu, Private Shows"
+  the-3-tier-menu-that-fits-any-niche:
+    url: "/guides/starter/tokens-pricing-tip-menu/"
+    title: "Tokens, Pricing & Your Tip Menu"
+  why-cheap-privates-hurt-your-rating:
+    url: "/guides/intermediate/advanced-pricing/"
+    title: "Pricing Tests: Tokens, Tip Menu, Private Shows"
+  upselling-after-a-good-moment:
+    url: "/guides/intermediate/offer-architecture/"
+    title: "Upsell Ladder: Offers from Chat to Fan Club"
+  the-economics-of-a-1-000-token-goal:
+    url: "/guides/intermediate/goal-progression/"
+    title: "Goal Progression: Build Goals That Fill"
+  paid-albums-pricing-and-packaging:
+    url: "/guides/intermediate/offer-architecture/"
+    title: "Upsell Ladder: Offers from Chat to Fan Club"
+  custom-content-pricing-your-time:
+    url: "/guides/intermediate/advanced-pricing/"
+    title: "Pricing Tests: Tokens, Tip Menu, Private Shows"
+  group-vs-ticket-shows-which-to-run:
+    url: "/guides/intermediate/offer-architecture/"
+    title: "Upsell Ladder: Offers from Chat to Fan Club"
+  offline-tips-and-epic-goals:
+    url: "/guides/intermediate/goal-progression/"
+    title: "Goal Progression: Build Goals That Fill"
+  referral-income-worth-it-or-not:
+    url: "/guides/advanced/business-model-strategy/"
+    title: "Cam Business Model: Revenue Mix and Strategy"
+  the-psychology-of-round-numbers:
+    url: "/guides/intermediate/advanced-pricing/"
+    title: "Pricing Tests: Tokens, Tip Menu, Private Shows"
+  discounts-that-don-t-devalue-you:
+    url: "/guides/intermediate/advanced-pricing/"
+    title: "Pricing Tests: Tokens, Tip Menu, Private Shows"
+  when-to-run-a-sale-and-when-not-to:
+    url: "/guides/intermediate/advanced-pricing/"
+    title: "Pricing Tests: Tokens, Tip Menu, Private Shows"
+  building-a-whale-worthy-vip-experience:
+    url: "/guides/advanced/retention-engineering/"
+    title: "Retention Systems: Regulars, VIPs and Renewals"
+  managing-big-tippers-without-losing-the-room:
+    url: "/guides/advanced/retention-engineering/"
+    title: "Retention Systems: Regulars, VIPs and Renewals"
+  the-hidden-cost-of-free-requests:
+    url: "/guides/starter/tokens-pricing-tip-menu/"
+    title: "Tokens, Pricing & Your Tip Menu"
+  token-to-cash-pricing-with-real-money:
+    url: "/guides/starter/money-payouts-burnout/"
+    title: "Money, Payouts, Taxes & Burnout"
+  testing-one-price-change-at-a-time:
+    url: "/guides/advanced/data-experimentation-scale/"
+    title: "Test One Change at a Time: Track Your Numbers"
+  the-menu-audit-cutting-dead-items:
+    url: "/guides/starter/tokens-pricing-tip-menu/"
+    title: "Tokens, Pricing & Your Tip Menu"
+  subscription-vs-one-off-the-trade-off:
+    url: "/guides/intermediate/fanclub-recurring-revenue/"
+    title: "Fan Club: Build Subscription Income That Renews"
+  seasonal-pricing-experiments:
+    url: "/guides/intermediate/advanced-pricing/"
+    title: "Pricing Tests: Tokens, Tip Menu, Private Shows"
+  why-tip-for-tip-gimmicks-fade:
+    url: "/guides/starter/tokens-pricing-tip-menu/"
+    title: "Tokens, Pricing & Your Tip Menu"
+  the-ethics-of-urgency-and-scarcity:
+    url: "/guides/intermediate/advanced-pricing/"
+    title: "Pricing Tests: Tokens, Tip Menu, Private Shows"
+  reading-demand-signals-from-chat:
+    url: "/guides/intermediate/analytics-experimentation/"
+    title: "Cam Analytics: A 20-Minute Weekly Review"
+  your-revenue-mix-target-for-month-three:
+    url: "/guides/advanced/business-model-strategy/"
+    title: "Cam Business Model: Revenue Mix and Strategy"
+  monetisation-review-what-to-change:
+    url: "/guides/advanced/business-model-strategy/"
+    title: "Cam Business Model: Revenue Mix and Strategy"
+  content-engine-part-1-pillars-and-idea-banks:
+    url: "/guides/advanced/brand-content-scale/"
+    title: "Content Pipeline: Batching and a Style Guide"
+  content-engine-part-2-batch-shooting-for-a-week:
+    url: "/guides/advanced/brand-content-scale/"
+    title: "Content Pipeline: Batching and a Style Guide"
+  content-engine-part-3-the-repurposing-matrix:
+    url: "/guides/advanced/brand-content-scale/"
+    title: "Content Pipeline: Batching and a Style Guide"
+  content-engine-part-4-a-sustainable-posting-calendar:
+    url: "/guides/advanced/brand-content-scale/"
+    title: "Content Pipeline: Batching and a Style Guide"
+  the-80-20-rule-for-promo-vs-value:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  clips-vs-stills-what-converts:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  writing-captions-that-get-clicks:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  your-visual-identity-across-platforms:
+    url: "/guides/intermediate/persona-brand-positioning/"
+    title: "Finding Your Niche and Persona on Stripchat"
+  behind-the-scenes-content-that-builds-trust:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  handling-leaks-of-your-teasers:
+    url: "/guides/staying-safe/online/doxxing-harassment-and-leaks/"
+    title: "Doxxing, harassment and leaks: the first 48 hours"
+  collaborating-on-content-safely:
+    url: "/guides/intermediate/collaborations-cross-promo/"
+    title: "Collaborations: Partner, Terms and Safety"
+  the-teaser-length-that-works:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  scheduling-tools-for-creators:
+    url: "/guides/advanced/brand-content-scale/"
+    title: "Content Pipeline: Batching and a Style Guide"
+  cross-posting-without-looking-lazy:
+    url: "/guides/intermediate/content-social-funnel/"
+    title: "Content Marketing & the Social Funnel"
+  building-a-content-bank-for-slow-weeks:
+    url: "/guides/advanced/brand-content-scale/"
+    title: "Content Pipeline: Batching and a Style Guide"
+  seasonal-content-ideas:
+    url: "/guides/intermediate/seasonal-and-special-categories/"
+    title: "Seasonal and Special Categories on Stripchat"

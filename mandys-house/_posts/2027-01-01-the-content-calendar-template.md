@@ -6,10 +6,10 @@ category: "Content"
 category_slug: content
 day: 122
 description: "One page holds the month: pillars, stream days, batch sessions and the weekly review. Copy it, print it, or retype it in a note."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-Everything from this month fits on one page. This is that page. Copy it, print it, or retype it in a note. The format matters less than the habit of filling it in.
+Everything from this month fits on 1 page. This article gives you that page. Copy the page, print the page, or retype the page in a note. The format matters less than the habit of filling the page in.
 
 ## The monthly page
 
@@ -24,16 +24,16 @@ STREAMS:  Tue ___  Thu ___  Sat ___
 BIG THING THIS MONTH: ____________________
 ```
 
-Four pillars, 3 stream slots, and one big thing. If you cannot name the big thing, the month may be a maintenance month. That is fine, and it is useful to know in advance.
+Four pillars, 3 stream slots and 1 large item. If you cannot name the large item, the month may be a maintenance month. A maintenance month is fine, and it is useful to know in advance.
 
 ## The weekly grid
 
 | | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |---|---|---|---|---|---|---|---|
-| **Stream** | | yes | | yes | | yes | |
-| **Post** | | teaser | | teaser | | teaser and post | batch |
-| **Pillar** | | | | | | | |
-| **Asset** | | | | | | | |
+| Stream | | yes | | yes | | yes | |
+| Post | | teaser | | teaser | | teaser and post | batch |
+| Pillar | | | | | | | |
+| Asset | | | | | | | |
 
 Three rows are enough for most months. If you need 5 rows, the week is probably too full.
 
@@ -49,7 +49,7 @@ Extras:     __________
 Upload by:  __________
 ```
 
-The "upload by" line is the one people forget. Stripchat checks uploaded content before it appears on the site. Stripchat says Feed content has priority and is reviewed faster than the rest. Background content can take up to 12 hours to review. Plan the upload date with that delay in mind, not after it.
+The "upload by" line is the line people forget. Stripchat checks uploaded content before the content appears on the site. Stripchat says Feed content has priority and is reviewed faster than the rest. Stripchat says background content can take up to 12 hours to review. Plan the upload date with that delay in mind, not after the delay.
 
 ## The bank tracker
 
@@ -60,7 +60,7 @@ BANK (keep 6 items)
 Dated: __________   Review date: +8 weeks
 ```
 
-Six items, dated, with a review date. When you use one, replace it at the next batch session. The bank is what protects a bad week.
+Six items, dated, with a review date. When you use 1 item, replace the item at the next batch session. The bank is what protects a bad week.
 
 ## The weekly review
 
@@ -74,7 +74,7 @@ Followers:         ___
 One thing to change: ____________________
 ```
 
-Five lines are enough. Do not build a dashboard. The point is to look once a week and change one thing.
+Five lines are enough. Do not build a dashboard. The point is to look once a week and change 1 thing.
 
 ## The monthly review
 
@@ -90,27 +90,40 @@ Skipped 3 times or more:       __________
 One change for next month:     ____________________
 ```
 
-Use the Followers panel on the earnings page for the follower number. It counts the users who have you in their Favorites. Stripchat updates earnings statistics every 24 hours, so check the day after a stream.
+Use the Followers panel on the earnings page for the follower number, because the panel counts the users who have you in their Favorites. Stripchat updates earnings statistics every 24 hours, so check the day after a stream.
+
+## What each field means
+
+Each field asks for a decision you would otherwise make later. A decision made on a quiet Sunday is usually better than a decision made at 21:00 before a stream.
+
+- Month and pillars: the month name and the 2 to 4 themes you will post about.
+- Stream slots: the evenings you plan to go live, written as days and times.
+- Large item: the 1 project for the month, such as an album or a themed week.
+- Batch session: the date, the looks and the shot list for the next photo session.
+- Bank tracker: the 6 reserve items, the date each item was made and the review date.
+- Weekly review: 5 lines that take 10 minutes and tell you whether the week worked.
+
+If a field does not apply to your month, write "none" rather than leaving the field blank. A blank field is easy to ignore, and a written "none" is a decision.
 
 ## How to use it each week
 
-- Fill it in on Sunday, not every day.
+- Fill the page in on Sunday, not every day.
 - Leave 2 slots empty. Something always happens.
-- Plan only what you can batch. If it is not in a batch session, leave it out of the month.
-- Do not edit it mid-week unless something real changed. Constant editing delays the work.
-- Keep it private unless someone is helping you plan.
+- Plan only what you can batch. If an item is not in a batch session, leave the item out of the month.
+- Do not edit the page mid-week unless something real changed. Constant editing delays the work.
+- Keep the page private unless someone is helping you plan.
 
 ## Why a template helps
 
-A blank page is the most expensive thing in content work. A template does not make you organised. It makes the next decision cheap enough that you make it.
+A blank page costs the most time in content work. A template does not make you organised. A template makes the next decision cheap enough that you make the decision.
 
-A template also helps when motivation is low. You do not need to invent the month. You open the page, see the next empty line, and fill it.
+A template also helps when motivation is low. You do not need to invent the month. You open the page, see the next empty line, and fill the line.
 
-A filled template also shows you the month at a glance. You can see whether the pillars are balanced. You can see whether one stream day carries too much. You can see an empty bank before it becomes an empty week.
+A filled template also shows you the month at a glance. You can see whether the pillars are balanced. You can see whether 1 stream day carries too much. You can see an empty bank before the bank becomes an empty week.
 
 ## The one-page printout
 
-If you print one thing from this month, print this:
+If you print 1 thing from this month, print this page:
 
 ```text
 PILLARS:  ______  ______  ______  ______
@@ -120,14 +133,14 @@ BANK:     ______  ______  ______  ______  ______  ______
 REVIEW:   Sunday, 10 minutes
 ```
 
-Keep it where you work. A note on a phone works as well as paper. The tool does not matter. Filling it in does.
+Keep the page where you work. A note on a phone works as well as paper. The tool does not matter. Filling the page in does.
 
 ## Checklist
 
 - [ ] Monthly page filled in.
 - [ ] Four pillars named.
 - [ ] Stream slots marked.
-- [ ] One big thing chosen.
+- [ ] One large item chosen.
 - [ ] Weekly grid drawn.
 - [ ] Batch session booked.
 - [ ] Upload deadline set before the post date.
@@ -136,7 +149,7 @@ Keep it where you work. A note on a phone works as well as paper. The tool does 
 
 ## Sources
 
-- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 17 December 2026).
-- Stripchat Help Centre — [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
-- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
+- [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site). Stripchat Help Centre, checked 17 December 2026.
+- [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines). Stripchat Help Centre, checked 17 December 2026.
+- [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed). Stripchat Help Centre, checked 17 December 2026.
+- [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels). Stripchat Help Centre, checked 17 December 2026.

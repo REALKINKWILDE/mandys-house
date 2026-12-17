@@ -10,31 +10,89 @@ sitemap: false
   the My.Club pathway, plus their hub pages. A guide's lastmod is its
   `updated` date when the source sets one, otherwise its publish `date`;
   the generator only emits `date` unless the guide has been revised.
+
+  A hub's lastmod is the most recent guide it lists, because the hub is
+  regenerated whenever one of its guides changes. That gives the eight hub
+  URLs a date instead of leaving them out.
 {%- endcomment -%}
+{%- assign guides = site.guides | sort: "url" -%}
+{%- assign library_epoch = 0 -%}
+{%- assign library_lastmod = site.time -%}
+{%- for g in guides -%}
+  {%- assign g_updated = g.updated | default: g.date -%}
+  {%- if g_updated -%}
+    {%- assign g_epoch = g_updated | date: '%s' | plus: 0 -%}
+    {%- if g_epoch > library_epoch -%}{%- assign library_epoch = g_epoch -%}{%- assign library_lastmod = g_updated -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
   <url>
     <loc>{{ '/guides/' | absolute_url }}</loc>
+    <lastmod>{{ library_lastmod | date_to_xmlschema }}</lastmod>
   </url>
-{%- for lvl in site.data.levels %}
+{%- for lvl in site.data.levels -%}
+  {%- assign hub_guides = guides | where: 'level', lvl.key -%}
+  {%- assign hub_epoch = 0 -%}
+  {%- assign hub_lastmod = library_lastmod -%}
+  {%- for g in hub_guides -%}
+    {%- assign g_updated = g.updated | default: g.date -%}
+    {%- if g_updated -%}
+      {%- assign g_epoch = g_updated | date: '%s' | plus: 0 -%}
+      {%- if g_epoch > hub_epoch -%}{%- assign hub_epoch = g_epoch -%}{%- assign hub_lastmod = g_updated -%}{%- endif -%}
+    {%- endif -%}
+  {%- endfor %}
   <url>
     <loc>{{ '/guides/' | append: lvl.key | append: '/' | absolute_url }}</loc>
+    <lastmod>{{ hub_lastmod | date_to_xmlschema }}</lastmod>
   </url>
-{%- endfor %}
+{%- endfor -%}
 {%- comment -%} the safety track is a parallel branch, so its hub and pathway pages
    are listed explicitly before the collection loop {%- endcomment -%}
+{%- assign safety_guides = guides | where: 'track', 'safety' -%}
+{%- assign safety_epoch = 0 -%}
+{%- assign safety_lastmod = library_lastmod -%}
+{%- for g in safety_guides -%}
+  {%- assign g_updated = g.updated | default: g.date -%}
+  {%- if g_updated -%}
+    {%- assign g_epoch = g_updated | date: '%s' | plus: 0 -%}
+    {%- if g_epoch > safety_epoch -%}{%- assign safety_epoch = g_epoch -%}{%- assign safety_lastmod = g_updated -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor %}
   <url>
     <loc>{{ '/guides/staying-safe/' | absolute_url }}</loc>
+    <lastmod>{{ safety_lastmod | date_to_xmlschema }}</lastmod>
   </url>
-{%- for p in site.data.safety.paths %}
+{%- for p in site.data.safety.paths -%}
+  {%- assign path_guides = safety_guides | where: 'pathway', p.key -%}
+  {%- assign path_epoch = 0 -%}
+  {%- assign path_lastmod = safety_lastmod -%}
+  {%- for g in path_guides -%}
+    {%- assign g_updated = g.updated | default: g.date -%}
+    {%- if g_updated -%}
+      {%- assign g_epoch = g_updated | date: '%s' | plus: 0 -%}
+      {%- if g_epoch > path_epoch -%}{%- assign path_epoch = g_epoch -%}{%- assign path_lastmod = g_updated -%}{%- endif -%}
+    {%- endif -%}
+  {%- endfor %}
   <url>
     <loc>{{ '/guides/staying-safe/' | append: p.key | append: '/' | absolute_url }}</loc>
+    <lastmod>{{ path_lastmod | date_to_xmlschema }}</lastmod>
   </url>
-{%- endfor %}
+{%- endfor -%}
 {%- comment -%} the My.Club pathway is also a parallel branch; its hub is listed here
    and its guides are picked up by the collection loop below {%- endcomment -%}
+{%- assign myclub_guides = guides | where: 'track', 'myclub' %}
+{%- assign myclub_epoch = 0 -%}
+{%- assign myclub_lastmod = library_lastmod -%}
+{%- for g in myclub_guides -%}
+  {%- assign g_updated = g.updated | default: g.date -%}
+  {%- if g_updated -%}
+    {%- assign g_epoch = g_updated | date: '%s' | plus: 0 -%}
+    {%- if g_epoch > myclub_epoch -%}{%- assign myclub_epoch = g_epoch -%}{%- assign myclub_lastmod = g_updated -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor %}
   <url>
     <loc>{{ '/guides/myclub/' | absolute_url }}</loc>
+    <lastmod>{{ myclub_lastmod | date_to_xmlschema }}</lastmod>
   </url>
-{%- assign guides = site.guides | sort: "url" %}
 {%- for g in guides %}
   {%- if g.sitemap == false or g.noindex %}{% continue %}{% endif %}
   <url>

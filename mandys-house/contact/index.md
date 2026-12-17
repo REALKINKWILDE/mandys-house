@@ -12,8 +12,18 @@ eyebrow: "Contact"
   • The contact form posts to Web3Forms via `_data/contact.yml`; it is a normal
     HTML POST, so it works without JavaScript and redirects to `/thanks/`.
 -->
-The fastest way to reach me is email. I read everything and I reply to most things,
-usually within a few days.
+<p class="callout"><strong>If you are dealing with a leak, a threat or a stalker:</strong>
+do not send identifying details by email. Start with the
+<a href="{{ '/resources/takedown-and-leaks/' | relative_url }}">takedown and leak response
+pack</a>. For a report, use Stripchat's own routes: the
+<a href="https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules">report users and models article</a>
+or the
+<a href="https://support.stripchat.com/hc/en-us/articles/4410740283281-Someone-is-harassing-me-what-should-I-do">harassment article</a>.
+If you are in immediate danger, call your local emergency number first. This site is
+not a crisis service.</p>
+
+The fastest way to reach me is email. I read every message, but I cannot promise a
+reply to every one.
 
 <div class="contact-card">
   <p class="contact-card__label">Email</p>
@@ -49,6 +59,9 @@ usually within a few days.
 
 {% include contact-form.html %}
 
+Corrections are read before general email. I log every confirmed error in the
+[public corrections log]({{ '/corrections/' | relative_url }}).
+
 ## What to write about
 
 - **A correction.** If a guide states something wrong about how Stripchat works, tell me
@@ -63,5 +76,6 @@ usually within a few days.
 ## What I can't help with
 
 I can't help with account bans, verification disputes or payment problems — those need
-Stripchat support directly, and I have no influence over them. I also can't give legal,
-tax or medical advice; the guides point you at the right professionals instead.
+[Stripchat support](https://support.stripchat.com/hc/en-us) directly, and I have no
+influence over them. I also can't give legal, tax or medical advice; the guides point
+you at the right professionals instead.

@@ -4,91 +4,96 @@ date: "2027-09-05"
 updated: "2027-09-05"
 category: "Mindset & Health"
 title: "Camming and your sleep"
-description: "Night work is harder on sleep than a day job. Here is what helps: a wind-down window, a stable wake time, less light and one recovery day you protect."
+description: "Night work is harder on sleep than a day job. What helps: a preparation window, a stable wake time, less light, and 1 recovery day you protect."
 status: "published"
 ---
 
 # Camming and your sleep
 
-Night work and sleep are not natural allies. The job often happens when you would otherwise be
-winding down, and the wind-down is the first thing to go. This article is about protecting sleep
-without pretending the schedule is easy.
+Night work and sleep often work against each other. The job often happens when you would
+otherwise be preparing for sleep, so preparation for sleep is the first thing to lose.
+This article covers how to protect sleep without pretending that the schedule is easy.
 
 ## Why this work is hard on sleep
 
-- Timing. Evening and late-night hours are when many viewers are free, so they are when many models
-  work.
-- Arousal. Performing means talking, reading chat and managing a room. It is not a quiet activity
-  you can step out of and fall asleep after.
-- Screens. Bright light at close range, at the hour when your body expects darkness.
-- Irregularity. Different nights, different lengths, and changes with the season.
+- Timing, because evening and late-night hours are when many viewers are free, so those hours are when many models work.
+- Mental alertness, because performing means talking, reading chat and managing a room. Performing is not a quiet activity, and you cannot fall asleep straight after it.
+- Screens, because bright light at close range arrives at the hour when your body expects darkness.
+- Irregularity, because different nights have different lengths, and the season changes the evenings.
 
-None of that is a character flaw. It is a feature of the work, which means sleep has to be planned
-rather than assumed.
+None of those points is a character flaw. Those points are features of the work, which
+means sleep has to be planned rather than assumed.
 
 ## What helps
 
-A wind-down window of 30 to 60 minutes between ending the stream and getting into bed. Not
-optional, and not spent on your phone.
+A preparation window of 30 to 60 minutes between ending the stream and getting into bed
+is not optional. The window is not a time for your phone, and the charger can stay
+outside the bedroom if you can manage that.
 
-A consistent wake time matters more than a consistent bedtime, because the body responds to morning
-light. If your bedtime moves, try to keep the wake time steady.
+A consistent wake time matters more than a consistent bedtime, because the body responds
+to morning light. If your bedtime moves, try to keep the wake time steady.
 
-Light matters. Dim the room in the last hour of the stream if you can, and avoid bright screens
-afterwards. A lamp instead of an overhead light is a small change that many people find helps.
+Light matters. Dim the room in the last hour of the stream if you can, and avoid bright
+screens after the stream. A lamp rather than an overhead light is a small change that
+many people find helps.
 
-Separate the spaces if you can. Streaming in the room you sleep in makes the switch harder. If you
-have only one room, change something at the end of the night. Lighting, bedding or a shower can all
-make the space feel different.
+Separate the spaces if you can. Streaming in the room where you sleep makes the switch
+harder. If you have only 1 room, change something at the end of the night.
+Lighting, bedding or a shower can all make the space feel different.
 
-Caffeine stays in the body for hours. If you use it during a stream, move your last one earlier on
-stream nights.
+Caffeine stays in the body for hours. If you use caffeine during a stream, move your last
+drink earlier on stream nights.
 
 ## A schedule you can keep
 
-Stripchat states that there are no penalties for taking days off, and that your StripScore will not
-go down. That matters here: you can protect a recovery day without worrying about ranking.
+Stripchat states that there are no penalties for taking days off, and that your
+StripScore will not go down. That matters here: you can protect a recovery day without
+worrying about ranking.
 
-What a day off costs is familiarity. That is why the answer is a published schedule rather than an
-improvised week. Two protected nights beat five nights that move every week. The Broadcast Schedule
-on your profile helps you and your viewers keep the same plan.
+What a day off costs is familiarity. That cost is why the answer is a published schedule
+rather than an improvised week. Write the recovery day in your calendar, so the day is a
+plan rather than a hope. 2 protected nights serve you better than 5 nights that
+move every week. The Broadcast Schedule on your profile helps you and your viewers keep
+the same plan.
 
 ## What does not help
 
-- Catching up at weekends. You cannot repay a week of short sleep with one long lie-in.
-- Alcohol as a wind-down. It makes sleep lighter and more broken in the second half of the night.
-- Screens in bed. The temptation is enormous and the effect on sleep is well known.
-- Longer streams to make up for a bad week. They make the next week harder.
+- Making up sleep at weekends does not work, because you cannot repay a week of short sleep with 1 long lie-in.
+- Alcohol as a sleep aid makes sleep lighter and more broken in the second half of the night.
+- Screens in bed are tempting, and the effect on sleep is well known.
+- Longer streams that try to replace a bad week make the next week harder.
 
 ## When it is more than a schedule problem
 
-If you have trouble sleeping most nights, or wake repeatedly, treat it as a health question rather
-than a productivity one. The same applies if you feel unrefreshed for weeks despite reasonable
-hours. Talk to a doctor or
-a qualified health professional. Nothing in this article is medical advice, and sleep problems
-often have treatable causes that a schedule change will not fix.
+If you have trouble sleeping most nights, or if you wake repeatedly, treat the problem as
+a health question rather than a productivity question. The same applies if you feel
+unrefreshed for weeks despite reasonable hours. Talk to a doctor or a qualified health
+professional. Nothing in this article is medical advice, and sleep problems often have
+treatable causes that a schedule change will not fix.
 
 ## Common mistakes
 
 - Ending a stream and going straight to bed.
 - Moving the wake time every day to fit the night before.
 - Using a late stream as a reason to skip meals or water.
-- Deciding to work one more hour when you are already past your stop time.
+- Deciding to work 1 more hour when you are already past your stop time.
 - Treating tiredness as a normal cost of the job rather than a signal.
 
 ## The trade
 
-Night work is part of the job. A perfect routine is not required. You need enough sleep to be a
-person on camera, which means protecting the window after a stream and defending one recovery day.
+Night work is part of the job, and a perfect routine is not required. You need enough
+sleep to be a person on camera, which means protecting the window after a stream and
+defending 1 recovery day. Rest is part of doing the job well, and a tired stream rarely
+serves anyone.
 
 ## Checklist
 
-- [ ] Wind-down window protected.
+- [ ] Preparation window protected.
 - [ ] Wake time kept stable.
 - [ ] Room dimmed before the end of the stream.
 - [ ] Work space and sleep space separated where possible.
 - [ ] Last caffeine moved earlier on stream nights.
-- [ ] One recovery day protected.
+- [ ] 1 recovery day protected.
 - [ ] No alcohol used as a sleep aid.
 - [ ] A doctor consulted if poor sleep continues.
 

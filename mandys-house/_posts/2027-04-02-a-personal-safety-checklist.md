@@ -5,17 +5,15 @@ updated: 2027-04-02
 category: "Safety & Legal"
 category_slug: safety-and-legal
 day: 213
-description: "Everything in this month compresses into one page. Not because the detail was unnecessary — because a list you actually use beats a guide you meant to re-read."
+description: "Every check from this month on one page. Five sections, 25 items and a 30-minute review every three months for your privacy and safety."
 reading_time: 3
 layout: post
 ---
-All of this month's safety work fits on one page. The detail still matters. A list you actually use beats a guide you meant to re-read.
+All of this month's safety work fits on one page. The detail still matters, but a list you use is more useful than a guide you plan to re-read.
 
 ## The 5 sections
 
-**Identity. Digital. Financial. Physical. Emotional.**
-
-Each section has 5 items. That makes 25 checks, once every 3 months, in about 30 minutes.
+The 5 sections are identity, digital, financial, physical and emotional. Each section has 5 items, which makes 25 checks in about 30 minutes, once every 3 months.
 
 ## Identity
 
@@ -31,12 +29,12 @@ Each section has 5 items. That makes 25 checks, once every 3 months, in about 30
 - [ ] Unique passwords in a manager.
 - [ ] Metadata removed from everything you upload.
 - [ ] Nothing identifying visible in your set or on your screens.
-- [ ] Connected apps reviewed, with unused ones removed.
+- [ ] Connected apps reviewed, with unused apps removed.
 
 ## Financial
 
 - [ ] Payment accepted only in tokens, for platform activity.
-- [ ] Payout method checked every month. It is the one you set.
+- [ ] Payout method checked every month. The method is the one you set.
 - [ ] Payout report downloaded every month.
 - [ ] Off-platform requests refused without debate.
 - [ ] Bookkeeping current, with receipts.
@@ -55,52 +53,52 @@ Each section has 5 items. That makes 25 checks, once every 3 months, in about 30
 - [ ] Reply window stated in public.
 - [ ] One part of your life that is not content.
 - [ ] A peer you can talk to.
-- [ ] Boundary scripts practised, not only written.
+- [ ] Boundary scripts practised aloud, not only written.
 
 ## The platform controls
 
-These sit outside the 5 sections, because they serve all of them:
+These controls sit outside the 5 sections, because the controls serve all 5 sections:
 
-- [ ] **Geo-blocking** list current, and worth the traffic cost.
-- [ ] **Blocked words** include your real name, your address and your city. The limit is 300 entries.
-- [ ] **Chat restriction** set the way you intended.
-- [ ] **Banned and muted** list reviewed.
-- [ ] **Report routes** known, with rough action times.
+- [ ] Geo-blocking list current, and worth the traffic cost.
+- [ ] Blocked words include your real name, your address and your city. The limit is 300 entries.
+- [ ] Chat restriction set the way you intended.
+- [ ] Banned and muted list reviewed.
+- [ ] Report routes known, with rough action times.
 
-## What "done" looks like
+## What a good result looks like
 
-You are not aiming for zero risk. You are aiming for 5 things:
+You are not aiming for zero risk. You are aiming for 5 results:
 
-- **No obvious gap.** Nothing that a lazy search would find.
-- **No reused password.** Nothing that one breach would open.
-- **No unprotected payment.** Nothing outside the token system.
-- **No identifiable room.** Nothing in frame that locates you.
-- **No shared load.** Someone knows what you are doing.
+- No obvious gap, meaning nothing that a simple search would find.
+- No reused password, meaning nothing that one breach would open.
+- No unprotected payment, meaning nothing outside the token system.
+- No identifiable room, meaning nothing in frame that locates you.
+- No shared load, because someone knows what you are doing.
 
 If all 5 are true, the setup is sound.
 
 ## Once a year, add
 
-- **A full re-read of the Community Guidelines**, because they change.
-- **A rehearsal** of your emergency plan.
-- **A tax review**, if you have not had one.
-- **One professional conversation**, legal, financial or health, whichever is most overdue.
+- A full re-read of the Community Guidelines, because the Guidelines change.
+- A rehearsal of your emergency plan.
+- A tax review, if you have not had one.
+- One professional conversation about law, money or health, whichever is most overdue.
 
 ## How to run the list
 
-Print it, or copy it into a note you open on your phone. Work through one section at a time, so the list does not become a wall of tasks.
+Print the list, or copy the list into a note you open on your phone. Work through one section at a time, so the list does not feel too large.
 
 Set a date for the next review before you start. Book 30 minutes, and pick a time when you are not tired.
 
-If a check fails, write one line about it: what the gap is, and when you will close it. A gap with a date is a plan. A gap without a date is a hope.
+If a check fails, write one line about the gap: what the gap is, and when you will close the gap. A gap with a date is a plan, while a gap without a date is a hope.
 
-Some items you will choose to leave open. Write that down too. The list is there to make the choice visible, not to make every answer "yes".
+Some items you will choose to leave open, so write that down too. The list makes the choice visible, and the list does not require every answer to be "yes".
 
 ## A note on checklists
 
-A checklist covers the things you already know and would otherwise skip. It is not a substitute for judgement, and it cannot cover everything.
+A checklist covers the things you already know and would otherwise skip. A checklist is not a substitute for judgement, and a checklist cannot cover everything.
 
-What a checklist does is make the basics automatic. When something genuinely new happens, you are not also trying to remember whether you turned on two-factor authentication.
+The value of a checklist is that the basics become automatic. When something new happens, you are not also trying to remember whether you turned on two-factor authentication.
 
 ## Checklist of checklists
 

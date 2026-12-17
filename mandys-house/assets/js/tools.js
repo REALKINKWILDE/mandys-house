@@ -55,6 +55,59 @@
     if (el) el.textContent = text;
   }
 
+  /* ── live output regions ───────────────────────────────── */
+
+  /* The output blocks carry aria-live="polite" in the markup and every
+     keystroke rewrites them, so a screen reader queued the whole label +
+     value + note block once per character typed. The visible values still
+     update on every input; on load the per-output regions are silenced and
+     replaced by one sr-only status node per tool, which announces a short
+     "label: value" summary once typing pauses (or immediately for a discrete
+     change such as a checkbox). */
+  function createAnnouncer(root) {
+    var regions = root.querySelectorAll(".tool-out[aria-live], [aria-live].tool-headline__value");
+    Array.prototype.forEach.call(regions, function (el) {
+      el.removeAttribute("aria-live");
+    });
+
+    var node = doc.createElement("p");
+    node.className = "sr-only";
+    node.setAttribute("role", "status");
+    node.setAttribute("aria-live", "polite");
+    node.setAttribute("data-tool-live", "");
+    root.appendChild(node);
+
+    var timer = null;
+
+    function describe(el) {
+      if (!el) return "";
+      var labelEl = el.querySelector(".tool-out__label");
+      if (!labelEl) {
+        var prev = el.previousElementSibling;
+        if (prev && prev.classList.contains("tool-out__label")) labelEl = prev;
+      }
+      var valueEl = el.querySelector(".tool-out__value") || el;
+      var label = labelEl ? labelEl.textContent.replace(/\s+/g, " ").trim() : "";
+      var value = valueEl.textContent.replace(/\s+/g, " ").trim();
+      if (!value) return "";
+      return label ? label + ": " + value : value;
+    }
+
+    return function announce(el, immediate) {
+      if (!el) return;
+      clearTimeout(timer);
+      var say = function () {
+        var text = describe(el);
+        if (text) node.textContent = text;
+      };
+      if (immediate) {
+        say();
+      } else {
+        timer = setTimeout(say, 600);
+      }
+    };
+  }
+
   /* ── 1. Token calculator ───────────────────────────────── */
 
   function initTokenCalc() {
@@ -72,6 +125,10 @@
     var shareInput = root.querySelector("[data-tok-share]");
     var shareOut = root.querySelector("[data-tok-share-out]");
     var shareNote = root.querySelector("[data-tok-share-note]");
+    var announce = createAnnouncer(root);
+    var tokensRegion = tokensOut.closest(".tool-out");
+    var usdRegion = usdOut.closest(".tool-out");
+    var shareRegion = shareOut.closest(".tool-out");
 
     function renderTokens() {
       var tokens = nonNegative(tokensInput.value);
@@ -140,12 +197,22 @@
       renderShare();
     }
 
-    tokensInput.addEventListener("input", renderAll);
-    usdInput.addEventListener("input", renderUsd);
-    shareInput.addEventListener("input", renderShare);
+    tokensInput.addEventListener("input", function () {
+      renderAll();
+      announce(tokensRegion);
+    });
+    usdInput.addEventListener("input", function () {
+      renderUsd();
+      announce(usdRegion);
+    });
+    shareInput.addEventListener("input", function () {
+      renderShare();
+      announce(shareRegion);
+    });
     shareToggle.addEventListener("change", function () {
       shareFields.hidden = !shareToggle.checked;
       renderShare();
+      announce(shareRegion, true);
     });
 
     if (shareFields) shareFields.hidden = !shareToggle.checked;
@@ -168,6 +235,7 @@
     var hourlyNote = root.querySelector("[data-net-hourly-note]");
     var studioPctEl = root.querySelector("[data-net-studio-pct]");
     var taxPctEl = root.querySelector("[data-net-tax-pct]");
+    var announce = createAnnouncer(root);
 
     var WEEKS_LOW = 4;
     var WEEKS_HIGH = 4.33;
@@ -252,11 +320,15 @@
       input.addEventListener("change", function () {
         input.value = String(clamp(nonNegative(input.value), 0, max));
         render();
+        announce(rangeEl, true);
       });
     }
 
     [hoursInput, tphInput, studioInput, taxInput].forEach(function (input) {
-      input.addEventListener("input", render);
+      input.addEventListener("input", function () {
+        render();
+        announce(rangeEl);
+      });
     });
 
     tidy(hoursInput, 168);
@@ -357,6 +429,8 @@
     var copyCsvBtn = root.querySelector("[data-tip-copy-csv]");
     var printBtn = root.querySelector("[data-tip-print]");
     var happyEl = root.querySelector("[data-tip-happy]");
+    var announce = createAnnouncer(root);
+    var totalRegion = totalTokensEl.closest(".tool-out");
 
     var items = [];
     var nextId = 1;
@@ -601,9 +675,11 @@
         var remove = row.querySelector("[data-tip-remove]");
         if (remove) remove.setAttribute("aria-label", "Remove " + displayName(item));
         renderTotals();
+        announce(totalRegion);
       } else if (target.hasAttribute("data-tip-price")) {
         item.tokens = Math.max(0, Math.round(num(target.value) || 0));
         renderTotals();
+        announce(totalRegion);
       }
     });
 
@@ -619,10 +695,12 @@
         row.classList.toggle("is-off", !item.included);
         resetHappy();
         renderTotals();
+        announce(totalRegion, true);
       } else if (target.hasAttribute("data-tip-price")) {
         item.tokens = Math.max(0, Math.round(num(target.value) || 0));
         target.value = String(item.tokens);
         renderTotals();
+        announce(totalRegion, true);
       }
     });
 

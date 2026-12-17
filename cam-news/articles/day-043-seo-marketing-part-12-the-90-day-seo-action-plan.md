@@ -11,46 +11,62 @@ status: "published"
 
 # SEO & Marketing Part 12: The 90-day SEO action plan
 
-The last 11 parts hold a lot of advice. This is the version you can run: 3 blocks of 30 days, each with one job. Do not start block 2 early. Do not skip block 1 because it feels dull.
+The last 11 parts hold a lot of advice. The plan below is the version you can run: 3 blocks
+of 30 days, each with 1 job. Do not start block 2 early. Do not skip block 1 because block 1
+feels dull.
 
 ## Block 1, days 1 to 30: foundations
 
-**The job: make the profile worth the visit.**
+The job for block 1 is to make the profile worth the visit.
 
-You are not trying to grow yet. You are making sure that when someone arrives, they understand you in 4 seconds and find something to click.
+You are not trying to grow yet. You are making sure that when someone arrives, the visitor
+understands you in 4 seconds and finds something to click.
 
 Weekly actions:
 
-- **Week 1.** Complete every profile panel. Set your Interests. Upload a cover image and an avatar that meet the image rules. Add a background, which Stripchat says helps your StripScore.
-- **Week 2.** Write the first panel using the four-second test. Publish your stream times with the Broadcast Schedule. Upload a public album with 6 to 10 photos.
-- **Week 3.** Build a set of 7 tags. Write a Topic you can adapt in 90 seconds. Set a Tip Menu you would be happy to perform. Stripchat requires you to perform any item you list.
-- **Week 4.** Review your earnings page. Note StripScore, Followers and average hourly income as a baseline, not a judgment.
+- Week 1. Complete every profile panel. Set your Interests. Upload a cover image and an
+  avatar that meet the image rules. Add a background, which Stripchat says helps your
+  StripScore.
+- Week 2. Write the first panel using the 4-second test. Publish your stream times with the
+  Broadcast Schedule. Upload a public album with 6 to 10 photos.
+- Week 3. Build a set of 7 tags. Write a Topic you can adapt in 90 seconds. Set a Tip Menu
+  you would be happy to perform. Stripchat requires you to perform any item you list.
+- Week 4. Review your earnings page. Note StripScore, Followers and average hourly income as
+  a baseline, not a judgment.
 
-**Do not** start social accounts this month unless you already have them.
+Do not start social accounts this month unless you already have accounts.
 
-**Exit test:** a stranger can tell what you do, when you are live, and what to click.
+Exit test: a stranger can tell what you do, when you are live, and what to click.
 
 ## Block 2, days 31 to 60: the content engine
 
-**The job: produce steadily without wrecking yourself.**
+The job for block 2 is to produce steadily without wrecking yourself.
 
-- **Week 5.** Choose 2 social platforms and read their current adult-content rules. Use the same handle on both.
-- **Week 6.** Build the link-in-bio page: one main button, a status line, at most 3 secondary links, and a campaign tag for each channel.
-- **Week 7.** Run the first repurposing session. Capture 6 to 8 assets. Map 10 outputs before you edit.
-- **Week 8.** Set the weekly batch session. Choose a posting pace you can hold in a bad week. Prepare 3 evergreen buffer posts.
+- Week 5. Choose 2 social platforms and read the current adult-content rules. Use the same
+  handle on both.
+- Week 6. Build the link-in-bio page: 1 main button, a status line, at most 3 secondary
+  links, and a campaign tag for each channel.
+- Week 7. Run the first repurposing session. Capture 6 to 8 assets. Map 10 outputs before you
+  edit.
+- Week 8. Set the weekly batch session. Choose a posting pace you can hold in a bad week.
+  Prepare 3 evergreen buffer posts.
 
-**Exit test:** a weekly routine that takes under 2 hours outside streaming.
+Exit test: a weekly routine that takes under 2 hours outside streaming.
 
 ## Block 3, days 61 to 90: optimisation
 
-**The job: find the one thing that works, and do more of it.**
+The job for block 3 is to find the 1 thing that works, and do more of that thing.
 
-- **Week 9.** First proper measurement pass. Use the 5 numbers, and 8 weeks of history where you have it. Name one strong channel and one weak one.
-- **Week 10.** Run one controlled test: a new tag set, a new Topic pattern, or a new post time. Change one thing only.
-- **Week 11.** Collaboration outreach. Send 2 specific proposals. Each one names the idea and says what the other model gets.
-- **Week 12.** Cut. Remove the channel that produced nothing, the panel nobody read, the format you dread. Keep what survived.
+- Week 9. First proper measurement pass. Use the 5 numbers, and 8 weeks of history where you
+  have history. Name 1 strong channel and 1 weak channel.
+- Week 10. Run 1 controlled test: a new tag set, a new Topic pattern, or a new post time.
+  Change 1 thing only.
+- Week 11. Collaboration outreach. Send 2 specific proposals. Each proposal names the idea
+  and says what the other model gets.
+- Week 12. Cut. Remove the channel that produced nothing, the panel nobody read, the format
+  you dread. Keep what survived.
 
-**Exit test:** you can say in one sentence what brings people to your profile.
+Exit test: you can say in 1 sentence what brings people to your profile.
 
 ## The weekly rhythm
 
@@ -58,38 +74,43 @@ Weekly actions:
 |---|---|---|
 | Sunday | Plan streams and angles | 30 min |
 | Sunday | Pick and schedule assets | 30 min |
-| Stream days | Show up, log the numbers | as booked |
+| Stream days | Arrive, log the numbers | as booked |
 | Friday | Five-number check | 10 min |
 | Month end | Full review | 20 min |
 
 ## What progress looks like at day 90
 
-Not a number. Three signs:
+Not a number. 3 signs:
 
-1. **Some viewers tip without being asked twice.**
-2. **The same names come back.**
-3. **Your routine is sustainable.** You could run another 90 days like this.
+1. Some viewers tip without being asked twice.
+2. The same names come back.
+3. Your routine is sustainable. You could run another 90 days like this.
 
-If all 3 are true, growth is a matter of time and small changes. If only the third is true, you built the system and nobody has found it yet. If only the first two are true, you are working too hard. Fix the hours before the tactics.
+If all 3 signs are true, growth is a matter of time and small changes. If only the 3rd sign
+is true, you built the system and nobody has found the system yet. If only the first 2 signs
+are true, you are working too hard. Fix the hours before the tactics.
 
 ## What not to do in 90 days
 
-- Rebuild the profile 3 times. Two versions, compared, beat five unmeasured ones.
-- Add a third platform before the first two are steady.
-- Buy a course that promises a system. You already have the platform's own documentation, free.
+- Rebuild the profile 3 times. 2 versions, compared, beat 5 unmeasured versions.
+- Add a 3rd platform before the first 2 are steady.
+- Buy a course that promises a system. You already have the platform's own documentation,
+  free.
 - Judge yourself against models with 3 years of history.
 
 ## The only lasting advantage
 
-Everyone gets the same tags, the same profile fields and the same search box. The difference is that most people set them once and never look again. Ninety days of small, measured changes puts you ahead of many people who started at the same time. That is the whole plan.
+Everyone gets the same tags, the same profile fields and the same search box. The difference
+is that most people set the fields once and never look again. 90 days of small, measured
+changes puts you ahead of many people who started at the same time. The plan stops there.
 
 ## Checklist
 
-- [ ] Block 1 exit test passed.
-- [ ] Block 2 exit test passed.
-- [ ] Block 3 exit test passed.
-- [ ] Weekly rhythm in your calendar.
-- [ ] One sentence written: what brings people to your profile.
+- [ ] Block 1 exit test is passed.
+- [ ] Block 2 exit test is passed.
+- [ ] Block 3 exit test is passed.
+- [ ] The weekly rhythm is in my calendar.
+- [ ] 1 sentence is written: what brings people to my profile.
 
 ## Sources
 

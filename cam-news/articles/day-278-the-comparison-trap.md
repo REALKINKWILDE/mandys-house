@@ -4,91 +4,99 @@ date: "2027-09-07"
 updated: "2027-09-07"
 category: "Mindset & Health"
 title: "The comparison trap"
-description: "Comparing your room with someone else's is unfair by design: you see one number and none of the hours behind it. Here is how to compare with your own baseline."
+description: "Comparing your room with someone else's is unfair by design: you see 1 number and none of the hours behind it. How to compare with your own baseline."
 status: "published"
 ---
 
 # The comparison trap
 
-Comparing your room with another model's is a quick way to feel bad about work you are doing well.
-It is also unfair by design, because the numbers you can see tell you almost nothing about the
-person behind them.
+Comparing your room with another model's room is a quick way to feel bad about work that
+you are doing well. The comparison is also unfair by design, because the numbers you can
+see tell you almost nothing about the person behind the numbers.
 
 ## What you can see and what you cannot
 
-Visible: viewer counts, follower totals, a screenshot of a good night, a busy room at 21:00.
+The visible figures are viewer counts, follower totals, a screenshot of a good night and a
+busy room at 21:00.
 
-Invisible: that model's hours, prices, costs, history, health, audience, country, support, whether
-anyone helps them, and whether last month was worse.
+The invisible facts include that model's hours, prices, costs, history, health, audience,
+country, support, whether anyone helps them, and whether last month was worse.
 
-You are comparing one visible number across two invisible situations. The answer you reach will be
-wrong, and it usually points against you.
+You are comparing 1 visible number across 2 invisible situations. The answer you reach will
+be wrong, and the answer usually points against you.
 
 ## The peak problem
 
-Public numbers are peaks. Nobody posts a screenshot of a Tuesday with 11 viewers and no tips.
+Public numbers are peaks, because nobody posts a screenshot of a Tuesday with 11 viewers
+and no tips.
 
-A screenshot is a moment, not a pattern. A follower total is the result of years. A busy room at
-21:00 says nothing about the same room at 15:00.
+A screenshot is a moment rather than a pattern. A follower total is the result of years.
+A busy room at 21:00 says nothing about the same room at 15:00. What you see is the part
+that somebody chose to show you.
 
-Even if every screenshot were honest, and most are, the comparison is still unfair. You would be
-comparing the best moments of someone else's year with an ordinary night of yours.
+Even if every screenshot were honest, and most screenshots are honest, the comparison is
+still unfair. You would compare the best moments of someone else's year with an ordinary
+night of your own.
 
 ## What to compare instead
 
-Your own baseline: 4 weeks ago, 3 months ago, a year ago. Those are the only figures measured under
-the same conditions as yours.
+Compare with your own baseline: 4 weeks ago, 3 months ago, 1 year ago. Those figures are
+the only figures measured under the same conditions as yours.
 
-Three numbers are enough:
+3 numbers are enough:
 
-- Tokens per hour, taken from the earnings page and its last 30 broadcast hours.
-- Repeat payers: of last month's payers, how many returned.
-- Named regulars: a count, not a score.
+- Tokens per hour, taken from the Earnings page and its last 30 broadcast hours.
+- Repeat payers, which is the number of last month's payers who returned.
+- Named regulars, which is a count rather than a score.
 
-Those move slowly and honestly, and they describe your business.
+Those 3 move slowly and honestly, and the 3 describe your business.
 
 ## What comparison does to decisions
 
-Comparison is unpleasant, and it also changes what you choose to do.
+Comparison is unpleasant, and comparison also changes what you choose to do. Neither effect
+improves a room.
 
-It pushes toward escalation: more hours, more extreme content, more of whatever the other model
-appears to be doing.
+Comparison pushes toward escalation: more hours, more extreme content, and more of whatever
+the other model appears to be doing.
 
-It pushes away from the dull work that actually builds a room: prices, retention and consistency.
+Comparison pushes away from the dull work that actually builds a room: prices, retention
+and consistency.
 
-It spoils measurement. You start optimising for the numbers people can see rather than the ones
-that pay.
+Comparison spoils measurement, because you start working for the numbers that people can
+see rather than the numbers that pay.
 
-Comparison also makes a normal night feel like a bad one. A quiet Tuesday in your room has not
-changed because another room was busy. The only thing that changed is what you looked at.
+Comparison also makes a normal night feel like a bad night. A quiet Tuesday in your room
+has not changed because another room was busy, and the only thing that changed is what you
+looked at.
 
-## Five rules
+## 5 rules
 
-1. Mute, do not argue. If an account makes you feel worse, unfollow it. That is managing your
-   inputs, not weakness.
-2. No numbers before bed. The 01:00 check is the worst version of this habit.
-3. Compare monthly, not nightly. One review, on a schedule.
-4. Ask a test question: what would I do differently? If the answer is nothing, the comparison was
-   entertainment.
-5. Remember the base rate. Most accounts are small and most nights are quiet. Having a quiet night
-   does not make you an outlier.
+1. Mute rather than argue. If an account makes you feel worse, unfollow the account, because
+   the action manages your inputs rather than showing weakness.
+2. No numbers before bed, because the 01:00 check is the worst version of this habit.
+3. Compare monthly rather than nightly, with 1 review on a schedule.
+4. Ask a test question: what would you do differently? If the answer is nothing, the
+   comparison was entertainment.
+5. Remember the base rate. Most accounts are small and most nights are quiet, so a quiet
+   night does not make you an outlier.
 
-## The top of the ladder
+## The top of the range
 
-The models you compare yourself with are comparing themselves with someone else. The person at the
-top of your range is looking at the person above them. That may be another platform, or a version of
-their own income that no longer exists.
+The models you compare yourself with are comparing themselves with somebody else. The
+person at the top of your range is looking at the person above them. That person may be on
+another platform, or may be a version of their own income that no longer exists.
 
-There is no level where comparison stops being possible. The only way out is to change what you
-compare.
+There is no level where comparison stops being possible. The only way out is to change what
+you compare.
 
 ## The useful question
 
-You are not competing with the visible top of a distribution. You are running a small business in
-a specific niche, at specific hours, for a specific audience, with a specific amount of energy.
+You are not competing with the visible top of a distribution. You are running a small
+business in a specific niche, at specific hours, for a specific audience, with a specific
+amount of energy.
 
-The question is not "am I as good as them". The question is "is this better than it was 3 months
-ago, and can I keep doing it".
+The question is not "am I as good as them". The question is "is this better than it was 3
+months ago, and can I keep doing it".
 
 ## Common mistakes
 
@@ -96,18 +104,18 @@ ago, and can I keep doing it".
 - Reading a follower total as a measure of income.
 - Checking numbers in bed.
 - Copying a tactic from a room whose costs you cannot see.
-- Treating one quiet night as evidence about your future.
+- Treating 1 quiet night as evidence about your future.
 
 ## Checklist
 
-- [ ] My own baseline chosen for comparison.
+- [ ] Your own baseline chosen for comparison.
 - [ ] Tokens per hour tracked.
 - [ ] Repeat payers tracked.
 - [ ] Named regulars counted.
-- [ ] Accounts that make me feel worse muted.
+- [ ] Accounts that make you feel worse muted.
 - [ ] No number checking before bed.
-- [ ] Monthly review in the calendar.
-- [ ] The test question asked.
+- [ ] Monthly review booked in your calendar.
+- [ ] The test question asked at each review.
 
 ## Sources
 

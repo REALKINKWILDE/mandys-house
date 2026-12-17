@@ -9,107 +9,107 @@ description: "A better camera rarely fixes a weak stream. Spend on the connectio
 reading_time: 4
 layout: post
 ---
-Gear talk usually centres on the camera. The camera is rarely what holds a stream back. Here is an order of spending that follows how viewers react.
+Gear talk usually centres on the camera, and the camera is rarely the thing that holds a stream back over a month. This article gives an order of spending that follows how viewers react to a stream.
 
 ## The order of returns
 
 | Order | Spend | Reason |
-| --- | --- | --- |
+|---|---|---|
 | 1. Connection | Low | Nothing else works on a bad line |
 | 2. Microphone | Low to moderate | Sound is what viewers forgive least |
 | 3. Lighting | Low | Fixes most "bad camera" complaints |
 | 4. Camera | Moderate to high | A real gain, but last |
 | 5. Extras | Varies | Only after the first 4 |
 
-Why this order? Viewers leave when the sound is bad. They tolerate a soft image. They notice a stutter.
+The order follows what viewers notice, because viewers leave when the sound is bad. Viewers tolerate a soft image, and viewers notice a stutter at once.
 
 Stripchat's quality article makes the same point about the camera: a good webcam does not help without a good internet connection.
 
 ## What premium gear buys
 
-- Manual control over exposure, white balance and focus. This is the largest real benefit.
-- Better low-light performance, with less noise in a dim room.
-- Build quality that survives being moved.
-- Sharper optics with less distortion at the edges.
+- Manual control over exposure, white balance and focus, which is the largest real benefit.
+- Better low-light performance, with much less noise in a dim room.
+- Build quality that survives being moved between rooms and desks.
+- Sharper optics, with less distortion at the edges of the frame.
 
-What it does not buy:
+A premium price does not buy these 4 things at all.
 
-- A better connection.
-- Better audio. A camera microphone is not a microphone.
-- A better room. Echo and clutter stay.
+- A better connection to the internet.
+- Better audio, because a camera microphone is not a microphone.
+- A better room, because the echo and the clutter stay as they are.
 - More viewers.
 
-## Spec traps
+## Spec traps in a product page
 
-- 4K. You send a compressed stream. The browser options top out at 864 × 480, and OBS reaches 1080p.
-- High megapixel counts. Those matter for still photos, not for video.
-- "Streaming ready". The phrase has no definition.
-- Bundled ring lights. Often the weakest light in the room.
-- Autofocus at streaming distance. It often hunts more than a fixed focus.
+- 4K, because you send a compressed stream. The browser options top out at 864 × 480, and OBS reaches 1080p.
+- High megapixel counts, because those numbers matter for still photos and not for video.
+- "Streaming ready", because the phrase has no definition at all.
+- Bundled ring lights, which are often the weakest light in the room.
+- Autofocus at streaming distance, because autofocus often hunts more than a fixed focus.
 
 ## The budget build that works
 
 - A phone or a mid-range webcam.
-- One large, soft light. A window, a softbox or a lamp behind a white sheet all count.
+- 1 large and soft light, because a window, a softbox or a lamp behind a white sheet all count as 1.
 - A USB microphone on a stand, close to your mouth.
-- A cable to the router.
-- A plain wall.
+- A cable from the computer to the router.
+- A plain wall behind you, with nothing moving on it.
 
-That setup makes a good stream. Everything else is refinement.
+That setup makes a good stream, and everything else on the list is refinement.
 
-You do not need a full studio to start. A window, a phone and a quiet room cover the first month. A cheap light and a microphone on a stand do more for a first stream than a flagship camera.
+You do not need a full studio to start, because a window, a phone and a quiet room cover the first month. A cheap light and a microphone on a stand do more for a first stream than a flagship camera.
 
 ## The premium build worth paying for
 
-Once the basics are solid:
+Once the basics are solid, spend the extra money in this order.
 
 1. A camera with manual controls and good low-light performance.
-2. A better microphone, matched to the room.
-3. A second light for separation.
-4. A second camera, if your shows need one.
-5. Acoustic treatment, if the room is hard.
+2. A better microphone, matched to the size and the shape of the room.
+3. A 2nd light for separation from the background wall.
+4. A 2nd camera, if your shows really need 1 more angle.
+5. Acoustic treatment, if the room is hard to tame with soft furniture.
 
-Each step is a real gain, in that order.
+Each step is a real gain, and each step works best in that order.
 
 ## What the platform's guide offers
 
-Stripchat's camera and room guide lists cameras, microphones and lights at several budgets, including lower-cost options. Its stream quality article also lists technical minimums for a computer. These include Windows 10, an Intel Core i5 or AMD Ryzen processor, 8 GB of RAM and an SSD, or better.
+Stripchat's camera and room guide lists cameras, microphones and lights at several budgets, including lower-cost options. The stream quality article also lists technical minimums for a computer. The minimums include Windows 10, an Intel Core i5 or AMD Ryzen processor, 8 GB of RAM and an SSD, or better.
 
-Read those lists as examples of what works. The platform describes compatibility and quality. It does not promise that any item improves your income.
+Read those lists as examples of what works for other models, because the platform describes compatibility and quality. The platform does not promise that any item improves your income.
 
-## The common mistake
+## The common mistake with gear
 
-People upgrade the visible thing. A camera has a logo. A cable does not. So the camera gets bought, the stream still stutters, and the gear gets blamed.
+People upgrade the visible thing, because a camera has a logo and a cable does not. So the camera gets bought, the stream still stutters, and the gear gets blamed.
 
-The invisible changes do most of the work: a wired connection, a microphone closer to your mouth, a softer light.
+The invisible changes do most of the work: a wired connection, a microphone closer to your mouth and a softer light.
 
-## A worked example
+## A worked example of the order
 
 Example: a model streams with a phone in a dim room and a working hand-me-down webcam. Viewers mention that the picture is grainy and the sound is far away.
 
-The first change is a light near the camera, at face height. The second is a microphone on a stand, close to the mouth. Both cost less than a new camera, and both address a complaint.
+The first change is a light near the camera at face height. The 2nd change is a microphone on a stand close to the mouth. Both changes cost less than a new camera, and both changes address a complaint from viewers.
 
-A camera would improve sharpness. It would not fix the dim room or the distance from the microphone.
+A camera would improve sharpness, and a camera would not fix the dim room or the distance from the microphone at all.
 
 ## Spend where the fault is
 
-- If viewers mention the sound, buy a microphone or move the one you have.
-- If the image is grainy, add light.
-- If the stream stutters, use a cable.
+- If viewers mention the sound, buy a microphone or move the 1 you have.
+- If the image is grainy, add light near the camera.
+- If the stream stutters, use a cable to the router.
 - If the image is soft but stable, consider a camera.
 
-One change at a time, tested before the next. Test each change for a week before you judge it, and return an item that did not help.
+Make 1 change at a time and test the change before the next 1. Test each change for a week before you judge the change, and return an item that did not help.
 
 ## Checklist
 
-- [ ] Fault identified before spending.
-- [ ] Connection ruled out.
-- [ ] Audio fixed or confirmed.
-- [ ] Lighting improved before camera.
-- [ ] Spec traps ignored.
-- [ ] Manual controls prioritised over megapixels.
-- [ ] One change at a time.
-- [ ] Platform lists treated as examples.
+- [ ] Fault identified from viewer comments before spending.
+- [ ] Connection ruled out with a wired test.
+- [ ] Audio fixed or confirmed with a recording.
+- [ ] Lighting improved before any camera purchase.
+- [ ] Spec traps ignored on the product page.
+- [ ] Manual controls prioritised over megapixel counts.
+- [ ] One change at a time, tested for a week.
+- [ ] Platform lists treated as examples and not requirements.
 
 ## Sources
 

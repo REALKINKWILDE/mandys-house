@@ -10,71 +10,71 @@ status: "published"
 
 # How to use the New Model window properly
 
-New profiles receive a New Model Promotion. It is one of the few free advantages a new
-model gets. Most of its value is lost when the profile is unfinished at the start.
+New profiles receive a New Model Promotion. The promotion is 1 of the few free advantages a
+new model gets. Most of the value is lost when the profile is unfinished at the start.
 
 ## What the promotion is
 
 Stripchat's current article describes the promotion as up to 30 days and a total of 80
-streaming hours. It ends automatically when the 80-hour limit is reached or when the
-30-day period ends, whichever comes first.
+streaming hours. The promotion ends automatically when the 80-hour limit is reached or
+when the 30-day period ends, whichever comes first.
 
 During the promotion you receive a "NEW" badge on your stream thumbnail and placement in
 the New Models category. Stripchat says these perks improve visibility and help you reach
-more potential viewers, so the profile should be ready to receive them.
+more potential viewers, so the profile should be ready to receive those viewers.
 
-The clock starts after your first successful broadcast. Stripchat gives you 15 free
-minutes at the start of that first stream to finish your setup. Once you have streamed
-for 15 minutes, the account receives an initial StripScore of 125, and the 30-day period
-begins.
+The clock starts after your first successful broadcast. Stripchat gives you 15 free minutes
+at the start of that first stream to finish your setup. Once you have streamed for 15
+minutes, the account receives an initial StripScore of 125, and the 30-day period begins.
 
-## What it is not
+## What the promotion is not
 
-- It is a promotion, not a guaranteed boost, and not a promise of placement.
+- The promotion is not a guaranteed boost, and the promotion is not a promise of placement.
 - The 80 hours are a ceiling, not a target.
-- It is not a separate audience. The viewers who arrive are ordinary viewers who may or
-  may not return.
-- It does not change the rules. The Tip Menu and Goal rules still apply during the
-  promotion.
+- The promotion is not a separate audience. The viewers who arrive are ordinary viewers who
+  may or may not return.
+- The promotion does not change the rules. The Tip Menu and Goal rules still apply during
+  the promotion.
 
-Stripchat's article encourages models to use all 80 hours before the 30 days end, but we
-do not recommend chasing the ceiling. Long shifts to reach a number are a bad trade for
-your health, and a tired stream converts worse than a rested one. Work the hours you can
+Stripchat's article encourages models to use all 80 hours before the 30 days end, but we do
+not recommend chasing the ceiling. Long shifts to reach a number are a bad trade for your
+health, and a tired stream converts worse than a rested one. Work the hours you can
 sustain.
 
-## Prepare before you go live
+## Prepare before you start broadcasting
 
-Do not spend the promotion on a skeleton profile. Finish these first:
+Do not spend the promotion on a skeleton profile. Finish these tasks first:
 
 - A complete bio and every profile field.
 - A described Tip Menu, with only items you will perform.
 - A Goal and a Topic.
 - A background photo or video.
-- A public gallery with 5 photos and at least one video.
+- A public gallery with 5 photos and at least 1 video.
 - A schedule published in your profile.
-- One private show option and one Fan Club tier prepared.
+- 1 private show option and 1 Fan Club tier prepared.
 
-The Broadcast Center lists any remaining profile steps, so check it before the first
+The Broadcast Center lists any remaining profile steps, so check the list before the first
 broadcast rather than during the second week.
 
 ## Turn extra viewers into followers
 
-Extra viewers help only if some of them stay:
+Extra viewers help only if some of those viewers stay:
 
 - Greet everyone who speaks.
-- Ask for the follow. It is the cheapest commitment available and it brings people back.
+- Ask for the follow. The follow is the cheapest commitment available, and the follow
+  brings people back.
 - Keep the Tip Menu visible and easy to read.
 - Use the Goal to give spending a direction.
 - End each stream with the next time you are live.
 
 ## Be steady rather than heroic
 
-Stream on the schedule you published. A viewer who sees you twice is more likely to
-follow than one who sees you once and never again.
+Broadcast on the schedule you published. A viewer who sees you twice is more likely to
+follow than a viewer who sees you once and never again.
 
-Two solid sessions a week are easier to keep than five exhausting ones followed by a
-fortnight away. Stripchat says the score rises over time when you follow its guidelines
-and perform consistently. It also states that days off do not lower the score.
+2 solid sessions a week are easier to keep than 5 exhausting sessions followed by 2 weeks
+away. Stripchat says the score rises over time when you follow its guidelines and perform
+consistently. Stripchat also states that days off do not lower the score.
 
 ## Measure during and after
 
@@ -83,12 +83,12 @@ and perform consistently. It also states that days off do not lower the score.
 - Income per hour.
 - Conversations you remember.
 
-Compare the weeks after the promotion with the weeks inside it. If nothing carried over,
-the extra views were not the problem. The profile or the offer was.
+Compare the weeks after the promotion with the weeks inside the promotion. If nothing
+carried over, the extra views were not the problem. The profile or the offer was.
 
 ## Common mistakes
 
-- Streaming before the profile is finished.
+- Broadcasting before the profile is finished.
 - Irregular hours throughout the promotion.
 - No request to follow.
 - No schedule, so new viewers cannot find you again.
@@ -97,18 +97,18 @@ the extra views were not the problem. The profile or the offer was.
 
 ## After the promotion
 
-The badge disappears and ordinary streaming resumes. The models who benefit most used
-the window to build a small audience and a habit. When the promotion ends, the profile,
-the gallery and the schedule are what remain.
+The badge disappears and ordinary streaming resumes. The models who benefit most used the
+window to build a small audience and a habit. When the promotion ends, the profile, the
+gallery and the schedule are what remain.
 
 ## Checklist
 
-- [ ] Profile fully complete before the first broadcast.
-- [ ] Schedule steady during the promotion.
-- [ ] A request to follow in place.
-- [ ] Menu and Goal ready.
-- [ ] Return viewers measured afterwards.
-- [ ] Hours worked at a sustainable pace.
+- [ ] The profile is fully complete before the first broadcast.
+- [ ] The schedule is steady during the promotion.
+- [ ] A request to follow is in place.
+- [ ] The Tip Menu and the Goal are ready.
+- [ ] Return viewers are measured afterwards.
+- [ ] Hours are worked at a sustainable pace.
 
 ## Sources
 

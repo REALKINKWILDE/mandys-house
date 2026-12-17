@@ -9,17 +9,26 @@ description: "Impressions and likes feel like progress but do not pay you. Track
 reading_time: 4
 layout: post
 ---
-Each platform shows you a dashboard of impressions, reach, likes, saves and shares. Most of these numbers feel like progress. None of them pay you. Five numbers connect a post to income. Track those and ignore the rest.
+Each platform shows you a dashboard of impressions, reach, likes, saves and shares. Most of
+these numbers feel like progress. None of these numbers pay you. 5 numbers connect a post to
+income, so track those 5 and ignore the rest.
 
-## The five
+## The 5
 
-1. **Profile clicks.** How many people left the platform to look at your profile. This is the only reach number that shows someone moved toward you.
-2. **Follows.** People who asked to be told when you are live. Not likes. Follows.
-3. **Stream entries.** How many followers clicked into your room. The gap between this number and the one before it is your profile conversion.
-4. **Paying users.** The number of people who tipped, not the amount. The Earnings page has a Paying Users tab. It shows each user's tips by source, the date of the last tip and the total tokens.
-5. **Repeat pays.** How many of last week's tippers tipped again. This is retention. It decides whether you have a business or a run of good luck.
+1. Profile clicks: how many people left the platform to look at your profile. Profile clicks
+   are the only reach number that shows someone moved toward you.
+2. Follows: people who asked to be told when you are live. Not likes. Follows.
+3. Stream entries: how many followers clicked into your room. The gap between stream entries
+   and follows is your profile conversion.
+4. Paying users: the number of people who tipped, not the amount. The Earnings page has a
+   Paying Users tab. The tab shows each user's tips by source, the date of the last tip and
+   the total tokens.
+5. Repeat pays: how many of last week's tippers tipped again. Repeat pays measure retention,
+   and retention decides whether you have a business or a run of good luck.
 
-Every other number is a diagnostic, not a target. A high impression count with no clicks tells you that the post reached people who did not care. That is worth knowing, but it is not a result.
+Every other number is a diagnostic, not a target. A high impression count with no clicks
+tells you that the post reached people who did not care. The fact is worth knowing, but the
+fact is not a result.
 
 ## Where each number comes from
 
@@ -27,66 +36,78 @@ Every other number is a diagnostic, not a target. A high impression count with n
 |---|---|
 | Profile clicks | Your link-in-bio analytics, with a tracking parameter on each channel |
 | Follows | Your follower count, recorded each week |
-| Stream entries | Viewer count 10 minutes after you go live |
+| Stream entries | Viewer count 10 minutes after you start a broadcast |
 | Paying users | Earnings page, Paying Users tab |
 | Repeat pays | The same tab, sorted by the date of the last tip |
 
-Stripchat says its earning statistics update every 24 hours. Expect a daily figure, not a live one. Work weekly, not hourly.
+Stripchat says its earning statistics update every 24 hours. Expect a daily figure, not a
+live figure, and work weekly rather than hourly.
 
 ## The ratios that show the problem
 
-- **Click rate** = profile clicks ÷ impressions. A low rate means the post did not attract clicks.
-- **Follow rate** = follows ÷ profile clicks. A low rate means the profile did not persuade.
-- **Entry rate** = stream entries ÷ follows. A low rate means the timing or the Topic.
-- **Tip rate** = paying users ÷ stream entries. A low rate means the room or the offer.
-- **Return rate** = repeat pays ÷ paying users. A low rate points at the experience, not the marketing.
+- Click rate = profile clicks divided by impressions. A low rate means the post did not
+  attract clicks.
+- Follow rate = follows divided by profile clicks. A low rate means the profile did not
+  persuade.
+- Entry rate = stream entries divided by follows. A low rate means the timing or the Topic.
+- Tip rate = paying users divided by stream entries. A low rate means the room or the offer.
+- Return rate = repeat pays divided by paying users. A low rate points at the experience,
+  not the marketing.
 
-Each ratio points at one stage. Fixing the wrong stage wastes months.
+Each ratio points at 1 stage, and fixing the wrong stage wastes months.
 
-## One tab, five columns
+## 1 tab, 5 columns
 
-Use one spreadsheet with 5 columns and one row per week. That is enough. Eight weeks of 5 columns will tell you more than an analytics tool.
+Use 1 spreadsheet with 5 columns and 1 row per week. 8 weeks of 5 columns will tell you more
+than an analytics tool.
 
 | Week | Clicks | Follows | Entries | Payers | Repeats |
 |---|---|---|---|---|---|
 | W1 | 42 | 11 | 6 | 2 | 0 |
 | W2 | 55 | 14 | 9 | 3 | 1 |
 
-These numbers are examples, not benchmarks. Yours will differ, and a small number is not a verdict.
+The numbers above are examples, not benchmarks. Your numbers will differ, and a small number
+is not a verdict.
 
 ## What to do with the result
 
-The ratio with the lowest score is your bottleneck. Change one thing that touches it, then wait 2 weeks before you read the numbers again.
+The ratio with the lowest score is your bottleneck. Change 1 thing that touches the ratio,
+then wait 2 weeks before you read the numbers again.
 
-If the click rate is low, rewrite the hook or the image on your posts. If the follow rate is low, rewrite the first panel of your profile. If the entry rate is low, check whether your Topic and your usual hour match what you promised. If the return rate is low, look at the room, the welcome and the request you make at the end of a stream.
+If the click rate is low, rewrite the hook or the image on your posts. If the follow rate is
+low, rewrite the first panel of your profile. If the entry rate is low, check whether your
+Topic and your usual hour match what you promised. If the return rate is low, look at the
+room, the welcome and the request you make at the end of a stream.
 
 ## Reading a flat week
 
 Before you conclude anything, check 4 things:
 
-- **Was it a holiday?** Seasonality is real.
-- **Did you change something?** If you changed 3 things, you cannot attribute the result.
-- **Were you live as often?** Hours are the denominator.
-- **Did you post less?** Traffic follows posting after a delay.
+- Was it a holiday? Seasonality is real.
+- Did you change something? If you changed 3 things, you cannot attribute the result.
+- Were you live as often? Hours are the denominator.
+- Did you post less? Traffic follows posting after a delay.
 
 Only after those 4 checks is "the plan is not working" a fair conclusion.
 
 ## Platform numbers are not income
 
-Impressions rise when a platform shows a post to more people. That is not your doing and it is not your income. A post can get 50,000 impressions and 3 clicks. The 3 clicks are the truth.
+Impressions rise when a platform shows a post to more people. The rise is not your doing and not your income. A post can get 50,000 impressions and 3 clicks. The 3 clicks are the
+truth.
 
 ## A monthly note
 
-Once a month, write 3 sentences: what grew, what did not, and one thing you will test next month. The value is in the writing, not the length.
+Once a month, write 3 sentences: what grew, what did not grow, and 1 thing you will test
+next month. The value is in the writing, not the length.
 
 ## Checklist
 
-- [ ] 5 columns in a spreadsheet, one row per week.
+- [ ] 5 columns in a spreadsheet, with 1 row per week.
 - [ ] A tracking parameter on every channel.
-- [ ] Ratios worked out, not totals alone.
-- [ ] One stage identified as the bottleneck.
-- [ ] Platform impressions not treated as success.
-- [ ] Three-sentence monthly note written.
+- [ ] Ratios are worked out, not totals alone.
+- [ ] 1 stage is identified as the bottleneck.
+- [ ] Platform impressions are not treated as success.
+- [ ] A 3-sentence monthly note is written.
 
 ## Sources
 

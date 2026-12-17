@@ -5,103 +5,114 @@ updated: 2027-05-04
 category: "Industry Updates"
 category_slug: industry-updates
 day: 245
-description: "Positioning answers one question: what are you, next to the other rooms a viewer could open? How to choose a sentence and put it in five places."
-reading_time: 3
+description: "Positioning means you are the obvious answer for one viewer. Choose one sentence, test it in 4 seconds, then repeat it in 5 places."
+reading_time: 4
 layout: post
 ---
-Positioning is a marketing word for a simple question. What are you, compared with the alternatives a viewer could choose instead? A vague answer makes every other decision harder.
+Positioning is a marketing word for a simple question: what are you, compared with
+the other rooms a viewer could open instead? A vague answer makes every other
+decision harder.
 
-## The alternatives a viewer has
-
-- **Another room**, with somebody similar to you.
-- **Nothing**, which is more common than models expect.
-- **A cheaper version** of the same thing, if your offer is hard to describe.
-
-Positioning means being the obvious answer for one specific person on one specific evening.
+A viewer who opens Stripchat has 3 alternatives to your room. Another room may
+show somebody similar to you, and many rooms look alike at a glance. Nothing at
+all may hold the viewer's attention, and that happens more often than models
+expect. A cheaper version of the same show may
+look better to a viewer when your offer is hard to describe. Positioning means you
+are the obvious answer for 1 person on 1 evening.
 
 ## A sentence you can use
 
-One sentence, 3 parts:
+Write 1 sentence with 3 parts: who the show is for, what the show is, and what
+makes the show different.
 
 > For [who], I am the [what] who [distinctive thing].
 
-Examples, deliberately different:
+The examples below are illustrative, and they are deliberately different from each
+other:
 
-- "For people who want company at midnight, I am the chat stream where nobody has to perform."
+- "For people who want company at midnight, I am the chat stream where nobody has
+  to perform."
 - "For people who like games, I am the room where the loser does the dare."
 - "For people who like quiet, I am the slow Sunday stream with tea and no demands."
 
-None of those mentions a body type, and each one suggests an audience.
+None of these examples names a body type, and each one points at an audience.
 
-## Why it is hard
+## Why the sentence is hard to write
 
-- **A position excludes people.** "Everyone" is not a position.
-- **A position needs specifics.** Being specific feels risky when you want to be liked.
-- **A first attempt will be wrong.** Correction comes from trying it, not from waiting for inspiration.
+A position excludes people, because "everyone" is not a position. A position needs
+specifics, and specifics feel risky to a model who wants to be liked most. Your first attempt will be wrong, and you correct the sentence by testing it rather
+than waiting for inspiration.
 
-Most accounts do not have a positioning problem. They have a decision they have not made.
+Most accounts do not have a positioning problem, because the owner has a decision
+to make, and the 4 inputs below help with that decision.
 
-## Four inputs to use
+## 4 inputs to use
 
-1. **What you actually do.** Your format, your strengths and your habits.
-2. **What your room responds to.** The parts of a stream that get people talking.
-3. **What is uncrowded.** Not "no competition", just less identical competition.
-4. **What you can sustain.** A position you cannot hold for 6 months is a costume.
+- What you do in a typical show, including your format, your strengths and your habits.
+- What your room responds to, meaning the parts of a show that start conversation.
+- What is less crowded, meaning less identical competition rather than no competition at all.
+- What you can hold for 6 months, because a position you cannot hold will fail.
 
-## Price is part of the message
+## Your price is part of the message
 
-A price tells a viewer what kind of room this is, whether you intend it or not.
+A price tells a viewer what kind of room you run, whether you plan that message or
+not. A very low price tells a viewer to expect a bargain, and a bargain brings
+volume. A middle price tells a viewer to expect an ordinary room. A high price with
+a clear reason tells a viewer to expect a specific room. The price works only when
+the viewer can see the reason.
 
-- **Very low** reads as a bargain, which brings volume.
-- **Middle** reads as ordinary.
-- **High with a clear reason** reads as specific, and works when the reason is visible.
+The common mistake is a high price with no visible reason, and the second mistake
+is a low price inside expensive presentation. Both mistakes leave a viewer unsure
+about what they buy.
 
-The common mistake is a high price with nothing to explain it. The second mistake is a cut-price offer wrapped in luxury presentation. Both confuse a viewer about what they are buying.
+## 5 places that show your position
 
-## Five places that show your position
+- The first custom panel on your profile, which holds a title, a description and an image.
+- Your Topic, which describes the room during a broadcast.
+- Your tags and interests, which help a viewer who searches for something specific.
+- Your album themes, which show what your gallery contains.
+- Your weekly segment, which is the part a regular viewer returns for.
 
-- **The first panel of your profile.** Custom panels carry a title, a description and an image, and they are what a viewer sees first.
-- **Your Topic**, which describes the room during a stream.
-- **Your tags and interests**, which help a viewer searching for something specific.
-- **Your album themes**, which show what your content is about.
-- **Your weekly segment**, which is the thing a regular comes back for.
+All 5 places must say the same thing in different words, because a mixed message
+confuses a viewer. A profile that promises quiet company and a
+show that opens with a loud game loses both audiences. Choose 1 promise, then make
+the panel, the Topic and the segment repeat it.
 
-Five places, saying the same thing in different ways.
+## The 4-second test
 
-If those 5 disagree, a viewer gets a mixed message. A profile that promises quiet company and a show that opens with a loud game loses both audiences. Pick one promise, then make the profile, the Topic and the segment say it.
-
-## The four-second test
-
-Show somebody your profile for 4 seconds. Then ask 3 questions:
+Show your profile to another person for 4 seconds, then ask 3 questions.
 
 1. What does this person do?
-2. Who is it for?
-3. Why would somebody choose this room over another?
+2. Who is the show for?
+3. Why would a viewer choose this room?
 
-If the person cannot answer, your position is not visible. An invisible position is harder to fix than a wrong one, because a wrong one can be changed.
+If the person cannot answer, your position is not visible. An invisible position is
+harder to fix than a wrong one. You can change a sentence that exists, then ask
+the same person again.
 
 ## What positioning is not
 
-- **Not a slogan.** A position describes what is actually there.
-- **Not a costume.** A position has to survive a tired Tuesday.
-- **Not permanent.** Review it once a year, or when your room changes.
-- **Not permission to be unkind.** "For people who like bluntness" is not a licence to be rude.
+- Positioning is not a slogan, because a position describes what is actually there.
+- Positioning is not a costume, because a position must still be true on a tired evening.
+- Positioning is not permanent, so review it once a year or when your room changes.
+- Positioning is not permission to be unkind, and "for people who like bluntness"
+  does not allow rudeness.
 
 ## Checklist
 
-- [ ] Positioning sentence written.
+- [ ] Positioning sentence written, and readable in one pass.
 - [ ] Audience named, rather than "everyone".
-- [ ] Distinctive thing visible in the profile.
-- [ ] Price consistent with the position.
-- [ ] Topic reflects it on each stream.
-- [ ] Tags and interests support it.
-- [ ] Weekly segment expresses it.
+- [ ] Distinctive thing visible on the first screen of the profile.
+- [ ] Price consistent with the position the profile states.
+- [ ] Topic reflects the position on every stream.
+- [ ] Tags and interests support the position.
+- [ ] Weekly segment expresses the position in one sentence.
 - [ ] Four-second test passed with a stranger.
 
 ## Sources
 
-- Stripchat Help Centre: [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 17 December 2026).
-- Stripchat Help Centre: [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
-- Stripchat Help Centre: [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
-- Stripchat Help Centre: [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 17 December 2026).
-- Stripchat Help Centre: [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 17 December 2026).
+- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
+- Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 17 December 2026).
+- Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).

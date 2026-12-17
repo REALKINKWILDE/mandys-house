@@ -10,7 +10,9 @@ status: "published"
 
 # Your first collaboration: how to prepare
 
-A collaboration can introduce you to a new audience quickly. It can also go badly wrong if you skip the preparation. Most of that preparation is about consent and clear terms, not about cameras.
+A collaboration can introduce you to a new audience quickly, and a collaboration can also
+go badly wrong if you skip the preparation. Most of the preparation is about consent and
+clear terms, not about cameras.
 
 ## Choose the right partner
 
@@ -21,45 +23,58 @@ A collaboration can introduce you to a new audience quickly. It can also go badl
 
 ## Check the account before you commit
 
-Stripchat's rules are specific here. Only people registered and verified on an account may appear in that account's broadcasts. Verification on another account does not carry over. A group account holds 2 to 6 approved people.
+Stripchat's rules are specific here. Only people registered and verified on an account may
+appear in that account's broadcasts. Verification on another account does not carry over. A
+group account holds 2 to 6 approved people.
 
-So the question is not whether your partner is verified somewhere. The question is whether you will both be verified on the account you stream from.
+The question is not whether your partner is verified somewhere. The question is whether you
+will both be verified on the account you broadcast from.
 
 - Decide whose account you will use, or whether you need a group account.
-- Upload the documents for every person who will appear. Stripchat approves each person before they can broadcast.
-- Remember the Account Holder. On a group account, Stripchat requires the Account Holder to be on camera during every stream.
-- Read the current [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) for rules on recording, in-person meetings and contact outside the platform.
+- Upload the documents for every person who will appear. Stripchat approves each person
+  before that person can broadcast.
+- Remember the Account Holder. On a group account, Stripchat requires the Account Holder to
+  be on camera during every stream.
+- Read the current
+  [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines)
+  for rules on recording, in-person meetings and contact outside the platform.
 
 ## Agree the terms in writing
 
 A short message or document is enough. Cover:
 
-- **Format:** a joint show, a guest spot, or cross-promotion.
-- **Schedule:** the date, the start time and the length.
-- **Limits:** what each of you will and will not do. Say it plainly.
-- **Promotion:** who posts what, where, and when.
-- **Money:** any split, and how the platform pays it. Stripchat pays the Account Holder, so agree how a share reaches the other person without moving payments off the platform.
-- **Recording:** who may record, and where a recording may be posted.
-- **Exit:** how either of you ends the stream if something feels wrong.
+- Format: a joint show, a guest spot, or cross-promotion.
+- Schedule: the date, the start time and the length.
+- Limits: what each of you will and will not do. Say the limits plainly.
+- Promotion: who posts what, where, and when.
+- Money: any split, and how the platform pays the split. Stripchat pays the Account Holder,
+  so agree how a share reaches the other person without moving payments off the platform.
+- Recording: who may record, and where a recording may be posted.
+- Exit: how either of you ends the stream if something feels wrong.
 
-## Set the show up correctly
+## Set the broadcast details correctly
 
-Stripchat asks you to tell viewers who is on camera. In the broadcast preview, open "My Details" and use the "Current Show Persons" panel. You can also choose the person or people who are streaming when you press "START SHOW".
+Stripchat asks you to tell viewers who is on camera. In the broadcast preview, open "My
+Details" and find the panel that lists the people on camera for the current show. You can also choose the person or people
+who are streaming when you press "START SHOW".
 
-Stripchat states that not telling viewers may affect where your stream is placed, and may lead to the account being blocked. This is a platform rule, not a style choice.
+Stripchat states that not telling viewers may affect where your stream is placed, and may
+lead to the account being blocked. The disclosure is a platform rule, not a style choice.
 
 ## Test the technical side
 
 - Test audio and video together before the day, if you can.
-- Agree one setup that works in both rooms.
-- Agree a stop signal. One word or one gesture ends anything live, with no discussion.
+- Agree 1 setup that works in both rooms.
+- Agree a stop signal. 1 word or 1 gesture ends anything live, with no discussion.
 
 ## Stay safe
 
 - Keep payments on the platform. Stripchat prohibits payment in any form other than tokens.
 - Do not arrange in-person meetings through the platform.
-- Do not ask for personal details you do not need. A collaborator you met last week does not need your home address.
-- If a partner pushes your limits, end the stream. You do not have to work with them again.
+- Do not ask for personal details you do not need. A collaborator you met last week does not
+  need your home address.
+- If a partner pushes your limits, end the stream. You do not have to work with that
+  partner again.
 
 ## Common mistakes
 
@@ -67,17 +82,17 @@ Stripchat states that not telling viewers may affect where your stream is placed
 - Limits discussed in vague terms and tested live.
 - Assuming a partner's verification covers your account.
 - Forgetting the "Current Show Persons" panel.
-- Not promoting the collab to your own audience, which wastes half of it.
+- Not promoting the collab to your own audience, which wastes half of the work.
 
 ## Checklist
 
-- [ ] Partner checked, and both of you verified on the account you will use.
-- [ ] Limits agreed in advance.
-- [ ] Terms written down, including money and recordings.
-- [ ] Current Show Persons set before you go live.
-- [ ] Audio and video tested.
-- [ ] Stop signal agreed.
-- [ ] Promotion plan ready.
+- [ ] I checked the partner, and both of us are verified on the account we will use.
+- [ ] Limits are agreed in advance.
+- [ ] Terms are written down, including money and recordings.
+- [ ] The on-camera list is set before we start.
+- [ ] Audio and video are tested.
+- [ ] A stop signal is agreed.
+- [ ] The promotion plan is ready.
 
 ## Sources
 
