@@ -24,95 +24,265 @@
               <use href="#i-chevron"></use>
             </svg>
           </a>
-          <div class="mega">
-            <div class="wrap mega__inner">
-              {%- assign myclub_count = site.guides | where: 'track', 'myclub' | size %}
-              {%- assign safety_count = site.guides | where: 'track', 'safety' | size %}
-              <div class="mega__grid">
-                {%- for lvl in site.data.levels %}
-                  {%- assign items = site.guides | where: 'level', lvl.key | sort: 'order' %}
-                  <div class="mega__col">
-                    <p class="mega__kicker">{{ lvl.kicker }}</p>
-                    <p class="mega__title">
-                      <a href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}">
-                        {{- lvl.name -}}
-                      </a>
-                    </p>
-                    <p class="mega__hint">{{ lvl.hint }}</p>
-                    {%- if lvl.groups.size > 0 %}
-                      {%- comment -%}
-                        A level with `groups` (Intermediate) lists every guide,
-                        split into named halves with the order ranges so the
-                        grouping is announced, not just implied by position.
-                      {%- endcomment -%}
-                      {%- for grp in lvl.groups %}
-                        {%- assign offset = grp.start | minus: 1 %}
-                        {%- assign length = grp.stop | minus: grp.start | plus: 1 %}
-                        {%- assign group_items = items | slice: offset, length %}
-                        {%- capture group_id %}mega-{{ lvl.key }}-{{ grp.key }}{% endcapture %}
-                        <p
-                          class="mega__kicker{% unless forloop.first %} mt-l{% endunless %}"
-                          id="{{ group_id }}"
+          <div class="mega mega--guides">
+            <div class="wrap mega__inner mega__inner--guides">
+              {%- assign myclub_guides = site.guides | where: 'track', 'myclub' | sort: 'order' -%}
+              {%- assign safety_guides = site.guides | where: 'track', 'safety' | sort: 'order' -%}
+              <div class="guides-mega" data-guides-mega>
+                <div
+                  class="guides-mega__rail"
+                  role="tablist"
+                  aria-label="Guide pathways"
+                  aria-orientation="vertical"
+                >
+                  {%- assign tab_first = true -%}
+                  {%- for lvl in site.data.levels -%}
+                    {%- assign items = site.guides | where: 'level', lvl.key | sort: 'order' -%}
+                    {%- if lvl.groups.size > 0 -%}
+                      {%- for grp in lvl.groups -%}
+                        {%- assign panel_id = lvl.key | append: '-' | append: grp.key -%}
+                        {%- assign offset = grp.start | minus: 1 -%}
+                        {%- assign length = grp.stop | minus: grp.start | plus: 1 -%}
+                        <button
+                          type="button"
+                          class="guides-mega__tab"
+                          role="tab"
+                          id="guides-tab-{{ panel_id }}"
+                          aria-controls="guides-panel-{{ panel_id }}"
+                          aria-selected="{% if tab_first %}true{% else %}false{% endif %}"
+                          tabindex="{% if tab_first %}0{% else %}-1{% endif %}"
                         >
-                          {{ grp.label }} · {{ grp.range }}
-                        </p>
-                        <ul class="mega__list" aria-labelledby="{{ group_id }}">
-                          {%- for g in group_items %}
+                          <span>
+                            <span class="guides-mega__tab-kicker">{{ lvl.name }}</span>
+                            {{ grp.label }}
+                          </span>
+                          <span class="guides-mega__tab-count">{{ length }}</span>
+                        </button>
+                        {%- assign tab_first = false -%}
+                      {%- endfor -%}
+                    {%- else -%}
+                      <button
+                        type="button"
+                        class="guides-mega__tab"
+                        role="tab"
+                        id="guides-tab-{{ lvl.key }}"
+                        aria-controls="guides-panel-{{ lvl.key }}"
+                        aria-selected="{% if tab_first %}true{% else %}false{% endif %}"
+                        tabindex="{% if tab_first %}0{% else %}-1{% endif %}"
+                      >
+                        <span>
+                          <span class="guides-mega__tab-kicker">{{ lvl.kicker }}</span>
+                          {{ lvl.name }}
+                        </span>
+                        <span class="guides-mega__tab-count">{{ items.size }}</span>
+                      </button>
+                      {%- assign tab_first = false -%}
+                    {%- endif -%}
+                  {%- endfor -%}
+                  <button
+                    type="button"
+                    class="guides-mega__tab"
+                    role="tab"
+                    id="guides-tab-myclub"
+                    aria-controls="guides-panel-myclub"
+                    aria-selected="false"
+                    tabindex="-1"
+                  >
+                    <span>
+                      <span class="guides-mega__tab-kicker">Platform pathway</span>
+                      My.Club
+                    </span>
+                    <span class="guides-mega__tab-count">{{ myclub_guides.size }}</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="guides-mega__tab"
+                    role="tab"
+                    id="guides-tab-safety"
+                    aria-controls="guides-panel-safety"
+                    aria-selected="false"
+                    tabindex="-1"
+                  >
+                    <span>
+                      <span class="guides-mega__tab-kicker">Parallel track</span>
+                      Staying safe
+                    </span>
+                    <span class="guides-mega__tab-count">{{ safety_guides.size }}</span>
+                  </button>
+                </div>
+
+                <div class="guides-mega__panels">
+                  {%- assign panel_first = true -%}
+                  {%- for lvl in site.data.levels -%}
+                    {%- assign items = site.guides | where: 'level', lvl.key | sort: 'order' -%}
+                    {%- if lvl.groups.size > 0 -%}
+                      {%- for grp in lvl.groups -%}
+                        {%- assign panel_id = lvl.key | append: '-' | append: grp.key -%}
+                        {%- assign offset = grp.start | minus: 1 -%}
+                        {%- assign length = grp.stop | minus: grp.start | plus: 1 -%}
+                        {%- assign group_items = items | slice: offset, length -%}
+                        <div
+                          class="guides-mega__panel"
+                          role="tabpanel"
+                          id="guides-panel-{{ panel_id }}"
+                          aria-labelledby="guides-tab-{{ panel_id }}"
+                          tabindex="0"
+                          {% unless panel_first %}
+                            hidden
+                          {% endunless %}
+                        >
+                          <div class="guides-mega__panel-head">
+                            <div>
+                              <p class="mega__kicker">
+                                {{ lvl.name }}
+                                <span aria-hidden="true">·</span> {{ grp.range }}
+                              </p>
+                              <p class="mega__title">
+                                <a href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}">
+                                  {{ grp.label }}
+                                </a>
+                              </p>
+                              <p class="mega__hint">{{ grp.blurb }}</p>
+                            </div>
+                            <a
+                              class="mega__more"
+                              href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}"
+                            >
+                              All {{ items.size }} guides
+                              <svg class="icon icon--xs" aria-hidden="true">
+                                <use href="#i-arrow"></use>
+                              </svg>
+                            </a>
+                          </div>
+                          <ul class="mega__list guides-mega__list">
+                            {%- for g in group_items -%}
+                              <li>
+                                <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                              </li>
+                            {%- endfor -%}
+                          </ul>
+                        </div>
+                        {%- assign panel_first = false -%}
+                      {%- endfor -%}
+                    {%- else -%}
+                      <div
+                        class="guides-mega__panel"
+                        role="tabpanel"
+                        id="guides-panel-{{ lvl.key }}"
+                        aria-labelledby="guides-tab-{{ lvl.key }}"
+                        tabindex="0"
+                        {% unless panel_first %}
+                          hidden
+                        {% endunless %}
+                      >
+                        <div class="guides-mega__panel-head">
+                          <div>
+                            <p class="mega__kicker">{{ lvl.kicker }}</p>
+                            <p class="mega__title">
+                              <a href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}">
+                                {{ lvl.name }}
+                              </a>
+                            </p>
+                            <p class="mega__hint">{{ lvl.hint }}</p>
+                          </div>
+                          <a
+                            class="mega__more"
+                            href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}"
+                          >
+                            All {{ items.size }} guides
+                            <svg class="icon icon--xs" aria-hidden="true">
+                              <use href="#i-arrow"></use>
+                            </svg>
+                          </a>
+                        </div>
+                        <ul class="mega__list guides-mega__list">
+                          {%- for g in items -%}
                             <li>
                               <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
                             </li>
-                          {%- endfor %}
+                          {%- endfor -%}
                         </ul>
-                      {%- endfor %}
-                    {%- else %}
-                      <ul class="mega__list">
-                        {%- for g in items limit: 6 %}
-                          <li>
-                            <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
-                          </li>
-                        {%- endfor %}
-                      </ul>
-                    {%- endif %}
-                    <a
-                      class="mega__more"
-                      href="{{ '/guides/' | append: lvl.key | append: '/' | relative_url }}"
-                    >
-                      All {{ items.size }} guides
-                      <svg class="icon icon--xs" aria-hidden="true">
-                        <use href="#i-arrow"></use>
-                      </svg>
-                    </a>
+                      </div>
+                      {%- assign panel_first = false -%}
+                    {%- endif -%}
+                  {%- endfor -%}
+                  <div
+                    class="guides-mega__panel"
+                    role="tabpanel"
+                    id="guides-panel-myclub"
+                    aria-labelledby="guides-tab-myclub"
+                    tabindex="0"
+                    hidden
+                  >
+                    <div class="guides-mega__panel-head">
+                      <div>
+                        <p class="mega__kicker">Platform pathway</p>
+                        <p class="mega__title">
+                          <a href="{{ '/guides/myclub/' | relative_url }}">My.Club</a>
+                        </p>
+                        <p class="mega__hint">
+                          Connect, verify, earn and get paid on the separate My.Club platform.
+                        </p>
+                      </div>
+                      <a class="mega__more" href="{{ '/guides/myclub/' | relative_url }}">
+                        All {{ myclub_guides.size }} guides
+                        <svg class="icon icon--xs" aria-hidden="true">
+                          <use href="#i-arrow"></use>
+                        </svg>
+                      </a>
+                    </div>
+                    <ul class="mega__list guides-mega__list">
+                      {%- for g in myclub_guides -%}
+                        <li>
+                          <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                        </li>
+                      {%- endfor -%}
+                    </ul>
                   </div>
-                {%- endfor %}
-              </div>
-              <div class="mega__features">
-                <a
-                  class="mega__feature mega__feature--alt"
-                  href="{{ '/guides/myclub/' | relative_url }}"
-                >
-                  <span class="mega__feature-kicker">Platform pathway</span>
-                  <strong>My.Club</strong>
-                  <span>{{ myclub_count }} guides to connect, verify, earn and get paid.</span>
-                </a>
-                <a
-                  class="mega__feature mega__feature--alt"
-                  href="{{ '/guides/staying-safe/' | relative_url }}"
-                >
-                  <span class="mega__feature-kicker">Parallel track</span>
-                  <strong>Staying safe</strong>
-                  <span>
-                    {{- safety_count }} guides across online and in-person safety, including
-                    streaming without showing your face.
-                  </span>
-                </a>
-                <a
-                  class="mega__feature"
-                  href="{{ '/guides/starter/30-day-launch-plan/' | relative_url }}"
-                >
-                  <span class="mega__feature-kicker">Capstone</span>
-                  <strong>The 30-day launch plan</strong>
-                  <span>Every starter guide, sequenced into four weeks.</span>
-                </a>
+                  <div
+                    class="guides-mega__panel"
+                    role="tabpanel"
+                    id="guides-panel-safety"
+                    aria-labelledby="guides-tab-safety"
+                    tabindex="0"
+                    hidden
+                  >
+                    <div class="guides-mega__panel-head">
+                      <div>
+                        <p class="mega__kicker">Parallel track</p>
+                        <p class="mega__title">
+                          <a href="{{ '/guides/staying-safe/' | relative_url }}">Staying safe</a>
+                        </p>
+                        <p class="mega__hint">
+                          Online and in-person safety, including streaming without showing your
+                          face.
+                        </p>
+                      </div>
+                      <a class="mega__more" href="{{ '/guides/staying-safe/' | relative_url }}">
+                        All {{ safety_guides.size }} guides
+                        <svg class="icon icon--xs" aria-hidden="true">
+                          <use href="#i-arrow"></use>
+                        </svg>
+                      </a>
+                    </div>
+                    <ul class="mega__list guides-mega__list">
+                      {%- for g in safety_guides -%}
+                        <li>
+                          <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                        </li>
+                      {%- endfor -%}
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="guides-mega__foot">
+                  <a href="{{ '/guides/starter/30-day-launch-plan/' | relative_url }}"
+                    >30-day launch plan</a
+                  >
+                  <a href="{{ '/guides/' | relative_url }}">All guides</a>
+                  <a href="{{ '/topics/' | relative_url }}">Browse by problem</a>
+                  <a href="{{ '/tools/' | relative_url }}">Tools</a>
+                </div>
               </div>
             </div>
           </div>
