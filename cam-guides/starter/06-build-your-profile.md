@@ -1,6 +1,6 @@
 ---
 title: "Build a Stripchat Profile That Gets You Found"
-description: "Build a profile with a clear bio, a described Tip Menu, and an avatar and cover within the rules. A clear thumbnail helps a viewer choose your room."
+description: "Build a profile with a clear bio, a described Tip Menu, an avatar within the rules, and the identity fields you set yourself."
 related:
   - getting-discovered
   - stream-production
@@ -38,6 +38,8 @@ Each field is easier to write after the ones above it, so complete the list befo
 6. **Publish the schedule** with the hours you will actually keep.
 7. **Upload an avatar and cover** that follow the image rules below.
 
+Some fields come from your documents, and some can only be changed by Support. Check the identity fields section below as you work through the list.
+
 ## Write the bio
 
 A viewer reads the first lines of your bio before deciding whether to enter. Write those lines first, in this structure:
@@ -56,6 +58,53 @@ After the first draft, cut the bio by a third. Keep the details a viewer can che
 - **Keep it current:** "Back soon" gives no reason to return.
 
 You can [choose a niche and write your persona]({{ '/guides/intermediate/persona-brand-positioning/' | relative_url }}) before you draft the bio.
+
+## Identity fields: what you set and what Stripchat sets
+
+Some profile fields are yours to fill. Others come from your identity documents or from Support. The difference matters, because only one group can be edited in My Profile.
+
+| Field | Where it comes from | What you can do |
+| --- | --- | --- |
+| Gender and main section | The gender on your model account | Only Support can change it, in the Support chat. A certificate is requested only to move between Girls and Guys. |
+| Country flag | The Account Holder's identity document | Show or hide it in Settings & Privacy > Country Appearance. You cannot change it by hand. |
+| Age category | Your identity documents | Hide your profile from the age category in Settings > Country & Age. |
+| Language | The language category uses your documents. You choose up to 3 languages in your profile. | Choose only languages you speak well. |
+| Body type and hair | Profile information you enter | Edit them in My Profile > My Information. |
+| Interests | You choose from the list | My Profile > My Information > Interests, then Choose and Done. Viewers can search by interest. |
+| Custom Tags | You enter them before a stream | Up to 7 tags of up to 25 characters each. |
+| Stream Specifics | You apply with a sample video | Apply with a sample video of at least 30 seconds. |
+
+Stripchat's Help Centre describes three gender sections: Girls, Guys and Trans. We found no article that describes a non-binary category or a non-binary gender option. If that matters to you, ask Support what the field can hold before you fill in the rest of the profile.
+
+## Interests, Custom Tags and Stream Specifics
+
+These 3 fields do different jobs. Interests describe you, Custom Tags describe tonight's show, and Stream Specifics unlocks a category you apply for.
+
+### Interests
+
+Interests are a category based on profile information, and a viewer can search models by interest. Open My Profile, then My Information. In the last row, select Choose beside Interests, pick your tags and hit Done. Choose interests that describe you and the show you run, because a viewer who searches by a tag expects to find it.
+
+### Custom Tags
+
+Custom Tags are short labels you enter just before you go live. They describe the show in front of you, so they can change every night. Stripchat allows up to 7 tags per stream, each up to 25 characters, with letters, numbers and spaces only. Special characters, emojis, prohibited words and names that match existing categories are not allowed. You can write tags in any language, and they are not translated. The [getting discovered guide]({{ '/guides/starter/getting-discovered/' | relative_url }}) shows how to test them.
+
+### Stream Specifics
+
+Stream Specifics is where you apply for a special category, and where you select the approved tag before the show. Go to the broadcasting page, then My Details, then Stream Specifics. The application needs a sample video in MP4, MOV or MPEG format, with H.264 and sound. It must be at least 30 seconds, and 1.5 to 2 GB maximum. Stripchat says your face must be visible in the sample video. The list includes ASMR, BDSM, Tattoos, Piercing, Pregnant, Video games, VTuber and seasonal categories such as Halloween.
+
+## Accessible profile choices
+
+An accessible profile is easy to read on a small screen, in a second language or with a screen reader. These points are our recommendations. None of them is a platform rule.
+
+- **Put important facts in text.** A cover image can show a mood. It cannot tell a screen reader your schedule. Write the schedule, the prices and your languages in the bio or a custom panel.
+- **Write short lines.** One idea per line reads better on a phone and translates more cleanly.
+- **Name how you like to chat.** "Typed chat welcome" or "I read slowly in English" saves you and the viewer time.
+- **Write your limits in words.** A limit in the bio is easier to respect than one a viewer has to guess.
+- **Name your pronouns.** A viewer can check them in the bio instead of asking in chat.
+- **Avoid capitals and walls of text.** Long unbroken blocks are hard to read and hard to translate.
+- **Mention Flirting Mode if you use it.** Stripchat places a Flirting Mode profile in the Flirting category and asks for a stream quality of at least 720p.
+
+The [persona guide]({{ '/guides/intermediate/persona-brand-positioning/' | relative_url }}) adds positioning notes for male, trans and non-binary, older, plus-size, disabled and non-native-English performers.
 
 ## Avatar and cover images
 
@@ -150,6 +199,10 @@ When the profile is ready, [run your first broadcast]({{ '/guides/starter/first-
 - [ ] Schedule posted and accurate.
 - [ ] Social links added, with no personal detail.
 - [ ] Every profile field completed.
+- [ ] Identity fields checked: gender, country, age, language, body type, interests.
+- [ ] Custom Tags ready for the first stream.
+- [ ] Stream Specifics applied, if I want a special category.
+- [ ] Bio reads well on a phone and in translation.
 
 ## Sources
 
@@ -160,3 +213,9 @@ When the profile is ready, [run your first broadcast]({{ '/guides/starter/first-
 - Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) and [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Categories and how to appear in them](https://support.stripchat.com/hc/en-us/articles/5757641018513-Categories-and-how-to-appear-in-them) (fixed and custom categories, languages and the age category; checked 17 December 2026).
+- Stripchat Help Centre — [How can I change my gender?](https://support.stripchat.com/hc/en-us/articles/53145958257937-How-can-I-change-my-gender) and [How do I get listed in the Trans category?](https://support.stripchat.com/hc/en-us/articles/50620417187473-How-do-I-get-listed-in-the-Trans-category) (checked 17 December 2026).
+- Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
+- Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Stream Specifics?](https://support.stripchat.com/hc/en-us/articles/4410734287889-What-are-Stream-Specifics) (checked 17 December 2026).
+- Stripchat Help Centre — [Country display](https://support.stripchat.com/hc/en-us/articles/4410734363153-Country-display), [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) and [Flirting Mode Rules](https://support.stripchat.com/hc/en-us/articles/8290754598673-Flirting-Mode-Rules) (checked 17 December 2026).

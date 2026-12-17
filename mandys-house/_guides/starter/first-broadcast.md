@@ -4,7 +4,7 @@ level: starter
 order: 8
 subtitle: "The first stream is for learning, not earning."
 description: "What your first stream is really like, an opening script, a 10-minute routine for a quiet room, and what to do when nobody comes in."
-reading_time: 10
+reading_time: 13
 related:
   - getting-discovered
   - converting-viewers
@@ -148,6 +148,29 @@ If low mood lasts for days, talk to someone you trust, a doctor, or a support se
 
 If an item has no price yet, [set prices for a tip or Tip Menu item]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) before your next stream.
 
+## Private, exclusive, spy and Cam2Cam
+
+A viewer can ask for a paid show at any point, and the formats differ in price, privacy and who can watch.
+
+- **Private.** 1 viewer pays your per-minute rate, between 8 and 150 tokens per minute. Other viewers may spy if you allow spying.
+- **Exclusive Private.** 1 viewer pays 8 to 150 tokens per minute and gets the extra activities you define. The show has a Cam2Cam option, and no one can spy.
+- **Cam2Cam.** The viewer turns on a camera and microphone so you see and hear each other, at 8 to 250 tokens per minute. No one can spy.
+- **Spy.** A viewer with tokens watches a Private for 15 seconds free, then pays 4 to 60 tokens per minute to continue. Spies cannot chat.
+
+A minimum duration, set on the Pricing panel, applies to a Private or an Exclusive Private show. Either person can stop the show, and it stops when the viewer's tokens run out. The [pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) lists the limits, and the [upsell ladder]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows where paid time sits above the Tip Menu.
+
+## Recordings and consent
+
+Recording is a setting you control, and it has 2 sides: viewers who record you, and recordings you make yourself.
+
+- **Viewer recordings** are switched on in My Show Controls under Record Show, with a price per minute. The camera icon beside a username shows who is recording, the recording stops for everyone when a Private starts, and the top quality is 720p.
+- **Nobody can download a recording.** Stripchat says neither you nor a viewer can download a recording or save it to a device.
+- **Your own recordings** can cover public, Group, Ticket and Spy shows, with 40 minutes in total per day. A 24-hour countdown starts when you save the first recording, and you have 5.5 hours to decide whether to keep it. You can trim, rename, add a cover, sell the recording, or upload it to the Fan Club.
+- **A Private or Exclusive Private recording** needs the Record Show switch on. In an Exclusive Private show, only the viewer can keep a copy, and the viewer can record even when you keep none.
+- **Consent comes first.** Every person on camera must be 18 or older, verified and consenting. Stripchat requires the consent of every participant in a video call before recording.
+
+Stripchat's Community Guidelines remain the authority on recording. The [safety guide]({{ '/guides/starter/legal-privacy-safety/' | relative_url }}) covers consent, leaks and takedown, and the [upsell ladder]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) covers selling your own recordings.
+
 ## When a viewer asks for something you will not do
 
 - **"Not tonight" is a complete answer**, and you do not owe a reason or an apology.
@@ -195,4 +218,7 @@ A strong first night predicts little about month 3, and a quiet first night pred
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
 - Stripchat Help Centre — [How to get more traffic and become a successful Model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Stripchat Private show](https://support.stripchat.com/hc/en-us/articles/4410740312721-What-is-Stripchat-Private-show), [What is an Exclusive Private show](https://support.stripchat.com/hc/en-us/articles/4410740151057-What-is-an-Exclusive-Private-show), [What is Stripchat c2c (Cam2Cam) show](https://support.stripchat.com/hc/en-us/articles/4410727983121-What-is-Stripchat-c2c-Cam2Cam-show) and [What is the Spy show](https://support.stripchat.com/hc/en-us/articles/4410740305809-What-is-the-Spy-show) (checked 17 December 2026).
+- Stripchat Help Centre — [What is minimum duration](https://support.stripchat.com/hc/en-us/articles/4410734303377-What-is-minimum-duration) (checked 17 December 2026).
+- Stripchat Help Centre — [How to allow users to record your public shows?](https://support.stripchat.com/hc/en-us/articles/4410740160785-How-to-allow-users-to-record-your-public-shows), [How to record your public shows and edit recordings?](https://support.stripchat.com/hc/en-us/articles/33839519850385-How-to-record-your-public-shows-and-edit-recordings) and [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (video call recording rule; checked 17 December 2026).

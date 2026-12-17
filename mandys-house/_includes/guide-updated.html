@@ -26,6 +26,10 @@
   {%- assign trust_profile = site.author.profile | default: '/about/stephen/' -%}
   {%- assign trust_email = site.data.contact.email | default: 'info@mandys.house' -%}
   {%- assign trust_subject = 'Correction: ' | append: page.title -%}
+  {%- assign share_subject = page.title | append: ' — Mandy’s House' -%}
+  {%- assign share_url = page.url | absolute_url -%}
+  {%- assign share_body = 'I thought this guide might help: ' | append: share_url -%}
+  {%- assign trust_telegram = site.data.social | where: 'name', 'Telegram' | first -%}
   <footer class="guide-trust" aria-label="About this guide">
     <p class="guide-trust__byline">
       By <a href="{{ trust_profile | relative_url }}">{{ trust_name }}</a>, founder
@@ -43,8 +47,10 @@
       {%- endif %}
     </p>
     <p class="guide-trust__actions">
+      <a href="{{ '/corrections/' | relative_url }}">Report a correction</a>
+      <span aria-hidden="true">·</span>
       <a href="mailto:{{ trust_email }}?subject={{ trust_subject | uri_escape }}">
-        Report a correction
+        Email a correction
       </a>
       <span aria-hidden="true">·</span>
       <button
@@ -56,6 +62,23 @@
       >
         Print this page
       </button>
+    </p>
+    <p class="guide-trust__actions">
+      <a
+        href="mailto:?subject={{ share_subject | uri_escape }}&amp;body={{ share_body | uri_escape }}"
+      >
+        Share this guide
+      </a>
+      {%- if trust_telegram %}
+        <span aria-hidden="true">·</span>
+        <span>New articles:</span>
+        <a href="{{ trust_telegram.url }}" rel="noopener" target="_blank">Telegram</a>
+      {%- else %}
+        <span aria-hidden="true">·</span>
+        <span>New articles:</span>
+      {%- endif %}
+      <span aria-hidden="true">·</span>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a>
     </p>
   </footer>
 {%- endif -%}

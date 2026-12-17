@@ -103,6 +103,26 @@ Together the evening is 413 tokens, or USD 20.65 before tax, payout fees and cur
 
 Start with one of these, and set the price as a clear step above your menu prices rather than a slightly larger tip. Check the per-minute number in USD before you publish it, because a rate that looks small in tokens adds up over 20 minutes.
 
+## Limits for Private, Exclusive Private, Spy and Cam2Cam
+
+Stripchat sets an outer price range for each paid show type, and the rate inside that range is yours.
+
+| Show type | Official range | Key rule |
+| --- | --- | --- |
+| Private | 8 to 150 tokens per minute | 1 viewer, and spies may watch if you allow spying |
+| Exclusive Private | 8 to 150 tokens per minute | Extra activities you define, and a Cam2Cam option |
+| Cam2Cam | 8 to 250 tokens per minute | The viewer turns on a camera and microphone, and no one spies |
+| Spy | 4 to 60 tokens per minute | Watch only, and no chat |
+
+- **Spying starts with 15 free seconds.** A viewer with tokens can spy once for 15 seconds, then pays your spy rate to continue. Spies cannot chat, and you see who is spying after the free period ends.
+- **Some shows cannot be spied on.** Stripchat does not allow spying on Cam2Cam or Exclusive Private shows.
+- **Set the spy rate in Settings and Privacy**, under Spying Pricing. You can also turn spying off in that panel.
+- **Do not leave the camera during Spy mode.** Stripchat blocks a model who uses Spy mode while away from the camera for 7 days without warning.
+- **Set a minimum duration on the Pricing panel** for Private, Exclusive Private or both. A viewer who leaves early still pays for the minimum, but the rule does not apply to technical problems.
+- **Your Private show rating appears after 10 ratings**, and a viewer must stay at least 2 minutes to rate. A rating between 4 and 5 can place you in Best for Privates, over a 6-month window.
+
+Refund rules limit what a viewer can claim. A complaint must arrive within 48 hours, and a Private or Exclusive Private longer than 5 minutes is not fully refundable. Spying is not covered by the refund policy. The [pricing guide]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) covers how to choose a rate inside these ranges.
+
 ## Fan Club
 
 Stripchat's ways-to-earn article lists the Fan Club as an earning route. A Fan Club is a subscription with tiers you define, and it gives you income that does not depend on every new session. [How the Fan Club works]({{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}) covers the tiers, the perks and how renewal works.
@@ -141,3 +161,7 @@ Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewe
 - Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
 - Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) and [What is Epic goal](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (checked 17 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Stripchat Private show](https://support.stripchat.com/hc/en-us/articles/4410740312721-What-is-Stripchat-Private-show) and [What is an Exclusive Private show](https://support.stripchat.com/hc/en-us/articles/4410740151057-What-is-an-Exclusive-Private-show) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Stripchat c2c (Cam2Cam) show](https://support.stripchat.com/hc/en-us/articles/4410727983121-What-is-Stripchat-c2c-Cam2Cam-show) and [What is Stripchat Spy mode and how to use it](https://support.stripchat.com/hc/en-us/articles/4410734311441-What-is-Stripchat-Spy-mode-and-how-to-use-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Spy show](https://support.stripchat.com/hc/en-us/articles/4410740305809-What-is-the-Spy-show) and [What is minimum duration](https://support.stripchat.com/hc/en-us/articles/4410734303377-What-is-minimum-duration) (checked 17 December 2026).
+- Stripchat Help Centre — [What's Private show rating and how to get it](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) and [Tokens Refund Policy](https://support.stripchat.com/hc/en-us/articles/12809525558417-Tokens-Refund-Policy) (checked 17 December 2026).

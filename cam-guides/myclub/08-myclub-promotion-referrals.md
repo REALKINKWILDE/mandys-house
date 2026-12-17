@@ -4,8 +4,8 @@ description: "How to share your My.Club club link, trial links, teaser posts and
 related:
   - myclub-earning-features
   - getting-discovered
-  - content-social-funnel
-  - myclub-verification-setup
+  - myclub-pricing-bundles-tests
+  - your-first-30-days-on-myclub
 date: 2026-12-17
 ---
 # 8. Promoting Your My.Club: Links and Referrals

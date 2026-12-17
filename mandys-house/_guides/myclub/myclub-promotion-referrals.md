@@ -10,8 +10,8 @@ layout: guide-myclub
 related:
   - myclub-earning-features
   - getting-discovered
-  - content-social-funnel
-  - myclub-verification-setup
+  - myclub-pricing-bundles-tests
+  - your-first-30-days-on-myclub
 date: 2026-12-17
 ---
 My.Club's Help Centre answers the new-member question with sharing. The new-members article lists the club link, trial links, single post or story links and the Discover section. Separate Help Centre articles cover the X announcement, Social Links and the Referral Program. Each tool has limits, and none of them guarantees a member. A fan moves through 4 steps: teaser, club page, membership, first post. Each step needs one clear next action.

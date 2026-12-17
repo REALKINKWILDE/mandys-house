@@ -110,6 +110,81 @@ permalink: /resources/
         </a>
       </li>
       <li>
+        <a
+          class="resource-card"
+          href="{{ '/resources/private-shows-and-cam2cam/' | relative_url }}"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-tag"></use>
+          </svg>
+          <h2>Private shows and Cam2Cam</h2>
+          <p>
+            Private, Exclusive Private, Spy and Cam2Cam: price ranges, minimum duration, ratings and
+            consent in one table.
+          </p>
+          <span class="resource-card__go"
+            >Open the reference
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="resource-card" href="{{ '/resources/recordings-and-consent/' | relative_url }}">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-shield"></use>
+          </svg>
+          <h2>Recordings and consent</h2>
+          <p>
+            Who can record, what the Record Show switch does, the 40-minute daily limit and the
+            takedown route.
+          </p>
+          <span class="resource-card__go"
+            >Open the guide
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="resource-card" href="{{ '/resources/account-appeals/' | relative_url }}">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-book"></use>
+          </svg>
+          <h2>Account appeals</h2>
+          <p>
+            Warnings, mutes, suspensions and bans: where each appeal goes, and how to fix rejected
+            documents.
+          </p>
+          <span class="resource-card__go"
+            >Open the reference
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="resource-card" href="{{ '/resources/stream-troubleshooting/' | relative_url }}">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-spark"></use>
+          </svg>
+          <h2>Stream troubleshooting</h2>
+          <p>
+            A decision tree for no picture, black screen, no sound, echo, blur, stutter, OBS and
+            mobile.
+          </p>
+          <span class="resource-card__go"
+            >Open the decision tree
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+      </li>
+      <li>
         <a class="resource-card" href="{{ '/tools/' | relative_url }}">
           <svg class="icon" aria-hidden="true">
             <use href="#i-spark"></use>
@@ -160,5 +235,7 @@ permalink: /resources/
         {%- endfor %}
       </ol>
     </section>
+
+    {% include testimonial.html %}
   </div>
 </main>

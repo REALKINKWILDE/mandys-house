@@ -4,7 +4,7 @@ level: starter
 order: 5
 subtitle: "Check the basics once, then stop thinking about them."
 description: "You do not need a studio. A camera, microphone, and front light are enough. Check the equipment, connection, and settings before your first stream."
-reading_time: 7
+reading_time: 8
 related:
   - first-broadcast
   - stream-production
@@ -105,6 +105,20 @@ Stripchat also lists an audio bitrate of 128 kbps and a sample rate of 48,000 Hz
 - **Keep the broadcast page in the foreground**, because browser policies can freeze a page that sits in a background tab.
 - **Restart the stream after 1 to 2 hours** on Android, and check the connection, the battery and the device temperature.
 
+### Plasma Streaming
+
+Plasma Streaming is Stripchat's mobile app for broadcasting, and Stripchat describes it as external streaming software like OBS.
+
+- **Check the device first.** Stripchat recommends an iPhone 12 or newer with iOS 18 or later, or an Android device on Android 10 or above.
+- **Install it from your phone's app store**, then open the Broadcast Center in your phone browser. The Get the App panel sits at the bottom, and Get Started opens the app with your profile filled in. A laptop can show a QR code instead.
+- **Set the quality before you go live.** Presets run from 480p at 30 fps to 1080p at 60 fps. You can choose portrait or landscape, with a 3:4 or 16:9 frame. High Quality at 720p and 30 fps is the default.
+- **Choose Full HD only on a fast, stable connection**, because Stripchat says the higher preset needs more bandwidth.
+- **Use the Live tab** to start and stop, mute the microphone, or switch cameras. The Browse tab holds a built-in browser, and the Profile tab stores your streaming profiles.
+- **Keep the stream in view** with picture-in-picture, which moves the broadcast into a floating window when you change tabs or leave the app.
+- **Connect a Lovense toy in the built-in browser**, after you pair the toy in the Lovense Connect app.
+
+The app is an option, not a requirement, and browser streaming from a phone works without it.
+
 ## Background
 
 Stripchat lists an uploaded background photo or video among its StripScore factors, and a background makes the room look deliberate.
@@ -148,6 +162,7 @@ You can [add the setup check to your launch plan]({{ '/guides/starter/30-day-lau
 - Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat is not working: how to fix internal server error](https://support.stripchat.com/hc/en-us/articles/12808665606929-Stripchat-is-not-working-how-to-fix-internal-server-error) (checked 17 December 2026).
 - Stripchat Help Centre — [How to properly set up your mobile broadcasting](https://support.stripchat.com/hc/en-us/articles/33602991770129-How-to-properly-set-up-your-mobile-broadcasting) (checked 17 December 2026).
+- Stripchat Help Centre — [How to set up Plasma Streaming](https://support.stripchat.com/hc/en-us/articles/37851042194833-How-to-set-up-Plasma-Streaming) and [Can I use my mobile device to broadcast?](https://support.stripchat.com/hc/en-us/articles/4410727737745-Can-I-use-my-mobile-device-to-broadcast) (checked 17 December 2026).
 - Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 17 December 2026).
 - Stripchat Help Centre — [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).

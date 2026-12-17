@@ -91,6 +91,24 @@ Set limits before a viewer asks, and publish them as room rules.
 - **Broadcasting while asleep** is not allowed, along with any depiction of an unconscious person in the frame.
 - **Penalties escalate** from a warning to a mute of up to 30 days, a temporary suspension and a permanent ban. Non-verified broadcasting, non-authentic documents and any matter involving minors can bring an immediate ban.
 
+## If your account is warned, blocked or restricted
+
+Stripchat sends an email when it takes certain negative actions on an account. That email carries a link to the appeal form.
+
+| Action | How to appeal |
+| --- | --- |
+| Temporary or permanent account block | Use the link in the email |
+| Content rejection | Use the link in the email |
+| Removal from a category such as BDSM or Flirting Mode | Use the link in the email |
+| A report you filed that ended with no action | Use the link in the email |
+| Warning or rejected document | Use the Contact Support button at the bottom of the appeal article |
+
+- **Read the email first.** A block notice states the reason and either the date the block ends or that the ban is permanent. Stripchat says it may be unable to share internal information or evidence.
+- **Give detail in the appeal.** Stripchat asks for detailed information, and the same procedure applies to user, model and studio accounts.
+- **Rejected documents** show the reason in the Documents menu. Correct the problem, re-upload the documents, and Stripchat reviews the account again within 24 hours.
+- **A new account does not replace a blocked one.** Stripchat rejects an active model account automatically when a new account is verified, and a permanent block can stop approval on any new account.
+- **Read the current article before you send an appeal**, because the list of eligible actions can change.
+
 ## Checklist
 
 - [ ] Every person on camera is 18 or older, verified and consenting.
@@ -116,3 +134,7 @@ Set limits before a viewer asks, and publish them as room rules.
 - Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
 - Stripchat Help Centre — [Someone is harassing me, what should I do?](https://support.stripchat.com/hc/en-us/articles/4410740283281-Someone-is-harassing-me-what-should-I-do) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 17 December 2026).
+- Stripchat Help Centre — [How to submit an appeal](https://support.stripchat.com/hc/en-us/articles/15413983450769-How-to-submit-an-appeal) (checked 17 December 2026).
+- Stripchat Help Centre — [Why is my model account blocked?](https://support.stripchat.com/hc/en-us/articles/4410727840145-Why-is-my-model-account-blocked) (checked 17 December 2026).
+- Stripchat Help Centre — [What to do in case of rejected documents](https://support.stripchat.com/hc/en-us/articles/4410727755281-What-to-do-in-case-of-rejected-documents) (checked 17 December 2026).
+- Stripchat Help Centre — [Working in a studio and as an individual model at the same time](https://support.stripchat.com/hc/en-us/articles/4410727850385-Working-in-a-studio-and-as-an-individual-model-at-the-same-time) (checked 17 December 2026).

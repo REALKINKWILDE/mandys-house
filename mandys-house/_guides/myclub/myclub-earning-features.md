@@ -11,7 +11,7 @@ related:
   - what-is-myclub-for-stripchat-models
   - myclub-digital-twin
   - tokens-pricing-tip-menu
-  - myclub-promotion-referrals
+  - myclub-pricing-bundles-tests
 date: 2026-12-17
 ---
 You choose which My.Club earning features to use. You can run a club on a membership fee alone. You can add paid posts, messages, tips, calls or a Request Menu later. Add 1 feature when you have time to operate it well.

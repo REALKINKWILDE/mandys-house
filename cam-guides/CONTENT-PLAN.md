@@ -54,7 +54,7 @@ whole arc and how the levels depend on each other.
 
 → `advanced/README.md`, `advanced/CONTENT-PLAN.md`
 
-## Dedicated pathway — My.Club (10 guides)
+## Dedicated pathway — My.Club (15 guides)
 *Separate platform that connects to a Stripchat account. Read in order.*
 
 1. My.Club for Stripchat Models: What It Is and How It Fits

@@ -11961,6 +11961,15 @@ body:has(:focus-visible) .to-top:focus-visible {
     --surface: #fff;
     --ink: #000;
     --ink-2: #222;
+
+    /* Muted text, rules, links and gold accents print as plain dark ink on
+       white. Without these the screen palette survives: captions and footnotes
+       print plum (#5c4053), links keep the accent colour, and borders keep a
+       pale pink that disappears on paper. */
+    --ink-3: #333;
+    --line: #bbb;
+    --accent: #000;
+    --gold: #333;
   }
 
   .site-header,

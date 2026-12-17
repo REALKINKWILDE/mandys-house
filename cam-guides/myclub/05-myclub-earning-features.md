@@ -4,7 +4,7 @@ related:
   - what-is-myclub-for-stripchat-models
   - myclub-digital-twin
   - tokens-pricing-tip-menu
-  - myclub-promotion-referrals
+  - myclub-pricing-bundles-tests
 date: 2026-12-17
 ---
 # 5. Ways to Earn on My.Club

@@ -93,6 +93,18 @@ async function fill(cache, paths, batch) {
   await Promise.all(Array.from({ length: batch }, worker));
 }
 
+/* Pages that are never worth warming: paginated archives, the search page,
+   the 404/thanks shells and the offline fallback (which the install step
+   already caches, and which this worker serves itself). `precache.json` no
+   longer lists them, but a manifest cached by an older worker might. */
+const SKIP_WARM = /(?:^|\/)page\/\d+\/?$|^(?:search|thanks|offline)\/?$|^404\.html$/;
+
+const warmable = (paths) =>
+  (paths || []).filter((path) => {
+    const clean = String(path).split(/[?#]/)[0];
+    return !SKIP_WARM.test(clean);
+  });
+
 async function warm() {
   const cache = await caches.open(VERSION);
   if (await cache.match(WARMED)) return;
@@ -106,8 +118,8 @@ async function warm() {
     return;
   }
 
-  await fill(cache, manifest.pages || [], 4);
-  await fill(cache, manifest.assets || [], 3);
+  await fill(cache, warmable(manifest.pages), 4);
+  await fill(cache, warmable(manifest.assets), 3);
 
   if (await cache.match(WARMED)) return;
   await cache.put(WARMED, new Response("ok", { status: 200 }));

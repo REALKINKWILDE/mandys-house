@@ -4,7 +4,7 @@ level: intermediate
 order: 4
 subtitle: "Build a picture and a sound that hold up, and a stream that does not fail."
 description: "What viewers see before they click: light on the face, camera angle, framing, phone limits, microphone checks and the camera check before you go live."
-reading_time: 7
+reading_time: 9
 related:
   - equipment-tech-setup
   - first-broadcast
@@ -118,16 +118,66 @@ Stripchat supports broadcasting from a browser. Its model guide also describes a
 
 If viewers report buffering, lower the bitrate or the resolution. A plain stream that runs smoothly is easier to watch than a sharp stream that stops. A minimum requirement is not the same as a recommendation.
 
-## Quick fixes
+## Troubleshooting decision tree
 
-| Symptom | Likely cause | Fix |
-|---|---|---|
-| Buffering | Connection or bitrate | Use a cable, lower the bitrate, close other apps |
-| Echo | Speakers feeding the microphone | Wear headphones; remove duplicate audio sources |
-| Washed out | Overexposure | Lower exposure, add fill light |
-| Blurry | Focus hunting or a dirty lens | Lock focus, clean the lens, add light |
-| No alerts | Wrong source or permissions | Add the browser source again, check permissions |
-| No sound | Microphone muted or wrong input | Select the microphone, unmute, watch the meter |
+Start with the symptom, work through the checks in order, and stop when the stream works. Each branch comes from Stripchat's technical articles.
+
+### No picture, or the camera is blocked
+
+1. Read the message. Camera Access Denied or a black screen points to a permission or a device conflict.
+2. Allow the camera and microphone for stripchat.com in your browser settings.
+3. Close other apps that may hold the camera, such as OBS, a splitter or a video call.
+4. Update the browser, clear cache and cookies, then restart the browser and the device.
+5. Check the selected device, because a splitter set to a different camera gives a black feed.
+
+**Fix:** reload the page and start the broadcast again. If the feed is blank, stop, wait 2 minutes, refresh with F5 and restart.
+
+### Sound is missing, or viewers cannot hear you
+
+1. Confirm the microphone is connected and powered on.
+2. Confirm it is not muted, in the browser and in the system sound settings.
+3. Confirm the browser has permission to use the microphone.
+4. Select the correct input, then watch the level meter while you say hello.
+5. Update the microphone drivers if the meter stays still.
+
+**Fix:** record 30 seconds and listen back on headphones before you go live.
+
+### The picture lags, stutters or drops
+
+1. Use a cable instead of WiFi, because Stripchat says WiFi may not be stable enough.
+2. Run the speed test at speedtest.stripchat.com and check that the upload speed meets the requirement.
+3. Close programs and browser tabs, because a loaded processor causes lag.
+4. Turn off a free VPN, proxy or adblock extension; with a paid VPN, try another location.
+5. Update the browser and clear cache and cookies weekly.
+6. In OBS, check the settings below before you lower anything else.
+
+| OBS setting | Official value |
+| --- | --- |
+| Resolution | Maximum 1080p |
+| Keyframe interval | 2 to 5 seconds |
+| Bitrate | Up to 4 Mbps |
+| Frame rate | 24 to 30 fps |
+| Audio bitrate and sample rate | 128 kbps (CBR preferred) and 48,000 Hz |
+
+**Fix:** lower the bitrate or resolution until the stream holds. A stable plain stream is easier to watch than a sharp stream that stops.
+
+### The image is blurry, soft or pixelated
+
+1. Add light before you change a camera setting.
+2. Clean the lens and lock focus if the app allows it.
+3. Match the capture software resolution to the setting on Stripchat, because a mismatch distorts the picture.
+4. Adjust camera settings in small steps, because Stripchat says large changes cause a soft image.
+
+**Fix:** test the new setting in the preview for 30 seconds before you go live.
+
+### The picture freezes or viewers report buffering
+
+1. Check whether Low Latency mode is on, because it cuts delay to 0.5 seconds and can add buffering.
+2. Turn Low Latency off if the picture keeps stopping.
+3. Close heavy downloads, cloud sync and other browser windows.
+4. Restart the stream once, then test the connection.
+
+**Fix:** if 2 attempts fail, stop the broadcast. We recommend switching to a second device or connection rather than restarting again and again.
 
 ## Common mistakes
 
@@ -154,3 +204,8 @@ If viewers report buffering, lower the bitrate or the resolution. A plain stream
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (stream quality, turned-on microphone and uploaded background are listed factors; checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat hacks: camera and room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (messy rooms, phone streaming and connection advice; checked 17 December 2026).
 - Stripchat Help Centre — [Profile and cover image upload guidelines](https://support.stripchat.com/hc/en-us/articles/4410734448401-Profile-and-Cover-image-upload-guidelines) (cover image rules; checked 17 December 2026).
+- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (video, sound, interruptions and OBS settings; checked 17 December 2026).
+- Stripchat Help Centre — [How to fix webcam issues](https://support.stripchat.com/hc/en-us/articles/4410727684625-How-to-fix-webcam-issues) and [Camera access denied error](https://support.stripchat.com/hc/en-us/articles/4410734263057-Camera-access-denied-error) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I fix sound issues?](https://support.stripchat.com/hc/en-us/articles/4410734493329-How-can-I-fix-sound-issues) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat speedtest: fix streaming issues](https://support.stripchat.com/hc/en-us/articles/4410734166801-Stripchat-speedtest-fix-streaming-issues) and [How can I view a stream in low latency?](https://support.stripchat.com/hc/en-us/articles/4410727912081-How-can-I-view-a-stream-in-low-latency) (checked 17 December 2026).
+- Stripchat Help Centre — [Broadcast Resolution options](https://support.stripchat.com/hc/en-us/articles/4410740211729-Broadcast-Resolution-options) (checked 17 December 2026).

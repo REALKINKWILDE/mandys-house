@@ -57,6 +57,42 @@ Paid albums and recordings earn while you are offline, so keep some public conte
 
 The Fan Club turns a regular viewer into monthly income from tiers you set. The aim is a small base that renews because the perks are real, not the largest possible member count. The [Fan Club guide covers tiers, perks and renewal]({{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}).
 
+## Interactive toys, extensions and Flirting Mode
+
+These 3 tools change what a rung can offer, and each has a rule that limits how you present it.
+
+### Interactive toys
+
+Lovense and Kiiroo toys connect in the Interactive Toys panel of the broadcasting page. You set the reaction time and vibration level, and the toy responds to tips. Kiiroo also lets a viewer with a compatible toy sync to yours at a distance, though it offers only 1 vibration option.
+
+- **Price toy control as a menu item** at the mid tier, because it is repeatable and easy to describe.
+- **Full Toy Control** is available only if you enable it in your Lovense toy settings. It then joins the low, medium and high levels in the Lovense Toy tab, in public and Private shows.
+- **Never fake it.** Stripchat prohibits fake interactive toys and advertising a toy that is disconnected or not working. A breach can bring a temporary suspension.
+
+### Extensions
+
+Extensions live in the Extensions Library on the broadcasting page. You install one, enable its switch, and it appears in the room.
+
+- **Welcome Bot** sends a custom message to new visitors and takes up to 6 messages, one per user type. It does not message users in invisible mode.
+- **Tip Reaction Bot** thanks tippers and each new King, and it skips anonymous tips.
+- **Announcement Bot** sends recurring messages about the Tip Menu, the toy, or Private and Exclusive Private shows.
+- **Wheel of Fortune** lets you build up to 3 wheels with 4 to 20 activities and a price per spin.
+- **Polls** takes 2 to 5 options, runs for up to 10 minutes, and can charge for a vote. Only registered users can vote, and results are anonymous.
+- **Reactions** lets viewers send paid animated reactions, and **Battleship** lets users with tokens take a shot at a prize.
+
+Stripchat describes extensions as tools to engage viewers. It does not present them as a guarantee of income. We recommend testing 1 on a quiet stream and keeping the ones your room uses.
+
+### Flirting Mode
+
+Flirting Mode is the platform's non-nude public mode, switched on at My Profile > Flirting Mode. Nudity and sexual activity are then limited to Private, Group, Ticket and Spying shows, private messages, and profile, Feed and custom-panel photos and videos.
+
+- Your stream quality should be at least 720p, so check the preset before you go live.
+- Interactive toys are allowed only if the toy stays off camera and no sexual action is shown.
+- The room appears in the Flirting category, which changes who finds you.
+- Stripchat disables the mode if you break its rules, so a non-nude menu must match it.
+
+A ladder that depends on a non-nude public room needs the Flirting Mode rules first. The [Tip Menu guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) covers the price side, and [chat moderation]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) covers a room that gets busy.
+
 ## The Tip Menu rule that limits every rung
 
 The rule and what follows from it are in [the Tip Menu rule new models miss]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}). Three practical points apply to every rung:
@@ -150,3 +186,8 @@ These are options to adapt, not a sequence to finish in one week. Let the ladder
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Feed?](https://support.stripchat.com/hc/en-us/articles/4410727958801-What-is-Feed) (checked 17 December 2026).
 - Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 17 December 2026).
+- Stripchat Help Centre — [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (Extensions and Interactive Toys panels; checked 17 December 2026).
+- Stripchat Help Centre — [Use of interactive toys](https://support.stripchat.com/hc/en-us/articles/4410734295825-Use-of-interactive-toys) and [How to connect my Kiiroo interactive toy](https://support.stripchat.com/hc/en-us/articles/4410734300177-How-to-connect-my-Kiiroo-interactive-toy) (checked 17 December 2026).
+- Stripchat Help Centre — [How to enable full Lovense control in my room](https://support.stripchat.com/hc/en-us/articles/11335225813521-How-to-enable-full-Lovense-control-in-my-room) (checked 17 December 2026).
+- Stripchat Help Centre — [Flirting Mode Rules](https://support.stripchat.com/hc/en-us/articles/8290754598673-Flirting-Mode-Rules) (checked 17 December 2026).
+- Stripchat Help Centre — [Wheel of Fortune for models](https://support.stripchat.com/hc/en-us/articles/4410727882897-Wheel-of-Fortune-for-models), [What are polls?](https://support.stripchat.com/hc/en-us/articles/4410727836945-What-are-polls) and [Reactions extension for models](https://support.stripchat.com/hc/en-us/articles/4410734137873-Reactions-extension-for-models) (checked 17 December 2026).

@@ -32,7 +32,7 @@ something they didn't want because a stranger had tipped well. People treating a
 schedule as a salary and a bad month as a personal failure.
 
 The information that should have caught those things was either vague ("just be consistent!")
-or written by someone selling something. So I started Mandy’s House just over a year ago to
+or written by someone selling something. So I started Mandy’s House in 2025 to
 be the resource I wished existed — safety first, no hype, no invented earnings, and honest
 about how much effort this work takes.
 
@@ -89,8 +89,8 @@ a leak, or a person who will not take no for an answer.
 ## Meet who runs Mandy’s House
 
 Each profile below says what that person does here, what they write about, and how to
-reach them. Model contributors who write anonymously are credited in the guides
-themselves, not here.
+reach them. Working models who help check the guides stay anonymous. Their names and
+stage names are not published here or in the guides.
 
 {% include people.html %}
 
@@ -134,9 +134,12 @@ links on this site. If that ever changes, it will be disclosed on the page where
 in plain language, above the fold.
 
 **Corrections.** Platform rules, fees and features change. When something here is wrong, it
-gets fixed rather than quietly deleted. Time-sensitive claims are dated, and pieces about
-policy or platform changes carry a note telling you to verify the current details before
-acting on them.
+gets fixed rather than quietly deleted, and every fix is recorded in the public
+[corrections log]({{ '/corrections/' | relative_url }}). Time-sensitive claims are dated, and
+pieces about policy or platform changes carry a note telling you to verify the current details
+before acting on them. The full [editorial standards]({{ '/editorial/' | relative_url }})
+explain the research method and how we label rules and advice; the
+[updates log]({{ '/updates/' | relative_url }}) records what we re-checked.
 
 **Boundaries.** This site is educational, not legal, financial or medical advice. Tax and
 compliance rules depend on where you live; the guides tell you what to ask an accountant or
@@ -160,16 +163,19 @@ It is also not a place to find explicit content. There are no images or clips he
 Adults, 18 and over, who are considering or already doing this work on Stripchat — and who
 would rather read the manual than learn everything the hard way.
 
-The project started with a focus on keeping women safe, because that is where the worst of
-the harm lands and where the least reliable advice circulates. The guides are written for
-anyone doing the work: solo performers, couples, trans and non-binary models, and people of
-every experience level.
+The project started with a focus on women's safety. The guides are written for anyone doing
+the work: solo performers, couples, trans and non-binary models, and people of every
+experience level.
 
+{% include testimonial.html %}
 
 ## Say hello
 
 Corrections, disagreements and questions are all welcome — especially corrections. The
-[contact page]({{ '/contact/' | relative_url }}) has the details.
+[contact page]({{ '/contact/' | relative_url }}) has the details, the
+[corrections page]({{ '/corrections/' | relative_url }}) explains how a fix is logged, and the
+[community page]({{ '/community/' | relative_url }}) explains the Telegram channel and the
+Reddit community.
 
 <p class="signature">— Stephen “KINK” Wilde</p>
 

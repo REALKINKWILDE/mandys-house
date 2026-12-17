@@ -1,8 +1,10 @@
 # My.Club Guides — a dedicated pathway
 
-A **10-part pathway** for adding My.Club beside the Stripchat work. Read in order:
+A **15-part pathway** for adding My.Club beside the Stripchat work. Read in order:
 the first guides decide what the platform is and how an account connects, then setup,
-content import, earning, payouts, the Digital Twin, promotion, rules and studios.
+content import, earning, payouts, the Digital Twin, promotion, rules and studios. The
+last 5 turn the features into playbooks: a first month, retention and messaging,
+pricing tests, video calls and a comparison with Stripchat.
 
 My.Club is a separate platform from Stripchat. These guides explain the documented
 connection, the setup checks and the limits. They do not replace My.Club's own help
@@ -22,6 +24,11 @@ Start with [CONTENT-PLAN.md](CONTENT-PLAN.md) for the guide map and sources.
 8. [Promoting Your My.Club: Stripchat Links, Trial Links, Referrals and Socials](08-myclub-promotion-referrals.md)
 9. [Rules, Consent, Privacy and Keeping Your My.Club Account Safe](09-myclub-rules-privacy.md)
 10. [Studio and Agency Path: Managing My.Club Accounts](10-myclub-studio-agency.md)
+11. [Your First 30 Days on My.Club](11-your-first-30-days-on-myclub.md)
+12. [My.Club Fan Retention and Messaging](12-myclub-fan-retention-messaging.md)
+13. [My.Club Pricing: Membership, Bundles and Tests](13-myclub-pricing-bundles-tests.md)
+14. [My.Club Video Calls: Price, Packs, Schedule and Scripts](14-myclub-video-calls.md)
+15. [My.Club vs Stripchat: Two Platforms, One Connection](15-myclub-vs-stripchat.md)
 
 ## Ground rules baked into every guide
 
@@ -47,4 +54,4 @@ Follow the repository editorial rules in `cam-guides/README.md` and the writing 
 
 Educational content only, not legal, tax or financial advice. My.Club's features, payout
 methods, fees and rules can change. Verify current details in your My.Club account and
-at Help Centre: https://help.my.club/ (checked 16 December 2026).
+at Help Centre: https://help.my.club/ (checked 17 December 2026).
