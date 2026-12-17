@@ -416,8 +416,11 @@
     bar.appendChild(count);
     bar.appendChild(meter);
     bar.appendChild(actions);
-    var host = heading || firstList;
-    host.parentNode.insertBefore(bar, host);
+    if (heading) {
+      heading.parentNode.insertBefore(bar, heading.nextSibling);
+    } else {
+      firstList.parentNode.insertBefore(bar, firstList);
+    }
 
     /* Print-only header: name, address, printed date and count. */
     var printHead = doc.createElement("div");
@@ -449,7 +452,7 @@
         while (sectionHead && !/^H[23]$/.test(sectionHead.tagName)) {
           sectionHead = sectionHead.previousElementSibling;
         }
-        if (!sectionHead) return;
+        if (!sectionHead || sectionHead === heading) return;
         var inputs = list.querySelectorAll("input.task-list-item-checkbox");
         var done = 0;
         inputs.forEach(function (input) {
