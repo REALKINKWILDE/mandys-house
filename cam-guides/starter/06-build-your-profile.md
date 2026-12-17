@@ -1,97 +1,141 @@
 ---
-title: "Build a Profile That Gets You Found"
-description: "Build a profile that gets found and converts: a clear bio, a described Tip Menu, a Goal and Topic, a gallery, a background, and an honest schedule."
+title: "Build a Stripchat Profile That Gets You Found"
+description: "Build a profile with a clear bio, a described Tip Menu, and an avatar and cover within the rules. A clear thumbnail helps a viewer choose your room."
 related:
   - getting-discovered
+  - stream-production
   - persona-brand-positioning
-  - first-broadcast
-date: 2026-12-15
+  - 30-day-launch-plan
+date: 2026-12-17
 ---
-# 6. Build a Profile That Gets You Found (No Themes Needed)
+# 6. Build a Stripchat Profile That Gets You Found
 
 *Phase: FOLLOW · Use the built-in profile fields, not custom themes.*
 
-Stripchat's StripScore article lists several profile factors. They include **profile completeness**, a **described Tip Menu**, a **Goal and Topic**, a **background photo or video**, and **public photo albums and videos**. You can set every one of them with the built-in profile fields. You do not need custom panel themes or CSS, and those themes may not be available to you.
+Stripchat's StripScore article lists profile factors, including **profile completeness**, a **described Tip Menu**, a **Goal and Topic**, and a **background photo or video**. It also lists **public photo albums and videos**. You can set every factor with the built-in fields, and you do not need custom themes or CSS. This guide covers the fields, the image rules, and the parts of the profile that a viewer sees first.
 
 ## What the profile does
 
-The profile does two jobs. It supplies the part of StripScore that does not depend on revenue, which a new model can improve before any audience arrives. The profile also gives a curious viewer a reason to enter the room. A viewer who reads the bio and leaves is a viewer you did not win.
+A new model can prepare every listed factor before an audience arrives. The profile also gives a curious viewer a reason to open your room. Every field is free to change later, so treat the first version as a draft. If you do not have an account yet, read [how Stripchat works]({{ '/guides/starter/how-stripchat-works/' | relative_url }}) first.
+
+## What a viewer sees first
+
+A viewer browsing the site sees a small card with your name, your Topic and one image. While you are offline, that card shows your cover image. The bio, Tip Menu and gallery sit inside the profile page, and many viewers never open that page.
+
+Write for the card first, and ask what a stranger can learn from the card alone. If the answer is "a person in a dark room", the first picture needs work. Then write for the profile page, with a clear show, findable prices and a real schedule.
 
 ## Fill the profile fields in this order
 
-Each field below is easier to write after the fields above it. Complete the list before you stream.
+Each field is easier to write after the ones above it, so complete the list before you stream. The [Social links](#social-links) section covers the last field. You can [finish the profile before day one]({{ '/guides/starter/30-day-launch-plan/' | relative_url }}) with one pass through this list.
 
 {:.steps}
 
-1. **Write the bio** with what the show is, in words a viewer would use.
-2. **Build the Tip Menu** with described activities and prices ([pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
-3. **Set the Goal and Topic** for the broadcast, not once for all time.
-4. **Upload a background** photo or video that fits the show and has little clutter.
-5. **Fill the gallery** with public photos and at least one video.
+1. **Write the bio** with what the show is, in viewer words.
+2. **Build the Tip Menu** with described activities and prices ([how to price the Tip Menu]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
+3. **Set the Goal and Topic** for each broadcast, not once for all time.
+4. **Upload a background** that fits the show and has little clutter.
+5. **Fill the gallery** with public photos, and add video if you have it.
 6. **Publish the schedule** with the hours you will actually keep.
-7. **Add social links** that contain no personal information.
+7. **Upload an avatar and cover** that follow the image rules below.
 
 ## Write the bio
 
-A viewer reads the first lines of your bio before deciding whether to enter. Write those lines first.
+A viewer reads the first lines of your bio before deciding whether to enter. Write those lines first, in this structure:
 
-A structure that works:
+- **Opening line:** one specific promise and some personality.
+- **Who you are:** your niche, your style, and the languages you speak.
+- **What a show includes:** 2 or 3 details, such as games, chat style or energy.
+- **Schedule:** days, times, and time zone.
+- **One call to action:** follow, join the Fan Club, or request a private show.
 
-- **Opening line.** One specific promise and a piece of personality.
-- **Who you are.** Your niche, your style, and the languages you speak.
-- **What a show includes.** 2 or 3 concrete details, such as games, chat style, or energy.
-- **Schedule.** Days, times, and time zone.
-- **One call to action.** Follow, join the Fan Club, or request a private show.
+After the first draft, cut the bio by a third. Keep the details a viewer can check against the show:
 
-After the first draft, cut the bio by a third.
+- **Be specific:** "Gamer who chats through the boring parts" is clearer than "welcome to my room".
+- **Use viewer words:** if your show is cosplay, gaming or late-night chat, say so.
+- **Use one main call to action:** competing links split attention.
+- **Keep it current:** "Back soon" gives no reason to return.
 
-- **Be specific.** "Gamer who chats through the boring parts" tells a viewer more than "welcome to my room".
-- **Use the words viewers search for.** If your show is cosplay, gaming, or late-night chat, write that plainly.
-- **Do not stuff keywords.** Keyword stuffing reads as spam and attracts viewers who leave.
-- **Use one main call to action.** Competing links split attention.
-- **Keep the bio current.** A bio that says "back soon" gives a viewer no reason to return.
+You can [choose a niche and write your persona]({{ '/guides/intermediate/persona-brand-positioning/' | relative_url }}) before you draft the bio.
+
+## Avatar and cover images
+
+Two images work while you are offline: your avatar and your cover image. Stripchat's guidelines are short, and they are rules you must follow.
+
+- **Avatar:** the image should not contain nudity, and all intimate parts should be covered. It must show the actual performer. It must not contain minors, prohibited content or a copyrighted watermark.
+- **Cover image:** the broadcast window shows it while you are offline. It must show the actual performer, without explicit nudity, with intimate parts covered and no watermark.
+- **Size limits:** both images are JPG or PNG files under 10 MB. The cover is 400x400 to 2000x2000 pixels, and the avatar is 200x200 to 800x800 pixels.
+
+Pick a cover that works as a first impression: your face, good light, one mood. Stripchat does not allow an image that breaks these rules.
+
+## Pick a thumbnail that works in a grid
+
+A viewer scrolls a grid of rooms, and many of those rooms show nudity. Nudity is common there, so it does not make one room easy to recognise. A room that is easy to click and good to watch stands out more.
+
+Stripchat's articles describe the uploaded cover image, and the promo article mentions a "NEW" badge on the thumbnail. Your camera decides what the live picture shows, so treat the live picture as a thumbnail test. The pattern in busy rooms points to a few things:
+
+- **Face visible, eyes to camera,** at least sometimes.
+- **Light on your face,** not behind you.
+- **A clean background:** no laundry, wires or cups in shot.
+- **Head and shoulders in frame,** not a ceiling angle or a tiny figure.
+- **One thing that reads at small size:** a colour, a prop, a cushion.
+- **A clear mood or activity,** and steady framing.
+
+Avoid what reads as an empty room: slumping, a phone glowing on your face, a ceiling view, an empty chair, a messy bed. Check your room in the grid while logged out, on a phone, at the size a viewer sees it.
+
+## Why a viewer clicks
+
+A viewer looks at the picture and the name before reading the bio. The viewer then checks 3 things: whether someone is here, whether this is for them, and whether anything is happening.
+
+- **Someone is here,** because a lit face and open eyes answer the first question.
+- **This is for me,** because your name, Topic and tags say who the show is for ([tags, Topics and search]({{ '/guides/starter/getting-discovered/' | relative_url }})).
+- **Something is happening,** because a Goal, a visible activity or a clear menu item gives a reason to enter now.
+- **This looks like my kind of room,** because light and background do that work before a word is read ([sound, light and camera]({{ '/guides/intermediate/stream-production/' | relative_url }})).
+
+Nudity alone answers none of those questions, and a room that looks active and specific is easier to click.
 
 ## The gallery
 
-The gallery works while you are offline. A visitor judges the gallery when your room is dark.
+The gallery works while you are offline, and a visitor can read it while your room is dark.
 
-- Stripchat's gallery article says you need at least 1 public album with 5 photos for a good StripScore. Check the current article for the exact wording.
-- **Add a video as well.** A visitor who sees photos and a video has more reason to follow.
+- Stripchat's gallery article says you need at least 1 public album with 5 photos for a good StripScore.
+- **Public photos and video both count:** Stripchat's StripScore article lists public photo albums and videos as a factor, so add video if you have it.
 - Keep images **recent and consistent** with the room a viewer will see on the stream.
-- **Treat gallery images as public.** A viewer can screenshot them. Do not include anything that identifies where you live. Remove location metadata before you upload original files.
+- **Treat gallery images as public:** do not include anything that identifies where you live, and remove location metadata before you upload original files.
+
+Good photos do not need a studio or an expensive camera. Viewers are drawn to a wide range of body types. Every body type has an audience, and confidence on camera matters. Your gallery can look like you, and you are allowed to be new at this.
 
 ## Goal and Topic
 
-Both fields are listed StripScore factors, and both help a viewer decide.
+Both are listed StripScore factors, and both help a viewer decide.
 
-- **Goal.** A visible target that viewers can tip toward. A Goal you can reach in one session is easier to understand than an aspirational number.
-- **Topic.** What the show is about, in the words a viewer would search: niche, language, and show type.
+- **Goal:** a visible target viewers can tip toward. A Goal you can reach in one session is easier to understand than an aspirational number.
+- **Topic:** what the show is about, in the words a viewer would search: niche, language, and show type.
 
 ## Schedule
 
-Post your real schedule and keep it accurate. Followers can be told when you go live. The reminder works only when the times you post are real. A schedule you abandon is worse than no schedule, because it teaches viewers not to trust the times. Predictable hours also help viewers return ([retention guide]({{ '/guides/starter/retention-community/' | relative_url }})).
+Post your real schedule and keep it accurate. Followers can be told when you go live, and the reminder works only when the times are real. A schedule you abandon is worse than no schedule, because it teaches viewers not to trust the times. Predictable hours also help viewers return ([turning first-time viewers into regulars]({{ '/guides/starter/retention-community/' | relative_url }})).
+
+Stripchat's Broadcast Schedule widget sits on your profile. You choose the days and time slots, then save and publish them. Check the time zone before you publish.
 
 ## Social links
 
-Links to your social accounts are allowed. The following items are not:
+Links to your social accounts are allowed, but the following items are not:
 
 - Personal information: real name, phone number, email address, or home address.
-- Other adult streaming sites or alternative payment services. Stripchat's Community Guidelines prohibit this promotion.
-- Anything that contradicts what your profile promises. Check that every link matches the show your bio describes.
+- Other adult streaming sites, alternative payment services or subscription sites. Stripchat's Community Guidelines prohibit this promotion; the section on [platform rules that end accounts]({{ '/guides/starter/legal-privacy-safety/' | relative_url }}) has the full list.
+- Anything that contradicts what your profile promises. Every link should match your bio.
 
 ## The new-model promotion
 
-Stripchat's current Help Center article describes the promotion as **up to 30 days and 80 streaming hours**. The promotion ends when you reach either limit. The same article says the promotion starts after your first successful broadcast. After 15 minutes of streaming, the account receives an initial StripScore of 125 points, and the 30-day window starts.
+The promotion starts after your first successful broadcast, so finish the profile first. Do not chase the maximum hours: Stripchat's StripScore article says rest days do not lower the score.
 
-- **Finish the profile before your first broadcast.** The promotion starts after that broadcast, so a half-built page wastes the opening days.
-- **Do not chase the hours.** The 80-hour limit is a ceiling, not a target. Stripchat's article tells new models to use all 80 hours. We do not recommend streaming to exhaustion to reach that total. Stripchat's StripScore article also says that rest days do not reduce StripScore.
+When the profile is ready, [run your first broadcast]({{ '/guides/starter/first-broadcast/' | relative_url }}). The first broadcast includes 15 free minutes, and the 30-day window starts after 15 live minutes. The current limits and numbers are in [the new-model promotion, in numbers]({{ '/guides/starter/understanding-stripscore/' | relative_url }}).
 
 ## Common profile mistakes
 
 - Half-finished: no bio, a vague Tip Menu, and no Goal or Topic.
-- A gallery with one old photo.
-- A bio that describes a personality instead of a show.
-- A schedule that was never real.
+- A bio that describes a personality instead of a show, or a schedule that was never real.
+- An avatar or cover image that breaks the image rules, or one that shows an empty room.
 - Links that break, or that point to a prohibited site.
 
 ## Checklist
@@ -100,14 +144,19 @@ Stripchat's current Help Center article describes the promotion as **up to 30 da
 - [ ] Tip Menu fully described and priced.
 - [ ] Goal and Topic set.
 - [ ] Background uploaded.
-- [ ] Gallery: recent public photos plus a video.
+- [ ] Avatar and cover uploaded, within the rules and size limits.
+- [ ] Live picture checked in the grid while logged out.
+- [ ] Gallery: recent public photos, with a 5-photo album and video if I have it.
 - [ ] Schedule posted and accurate.
 - [ ] Social links added, with no personal detail.
 - [ ] Every profile field completed.
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [What is a promo period for new models](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 3 December 2026).
-- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What is a promo period for new models](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 17 December 2026).
+- Stripchat Help Centre — [Profile and Cover image upload guidelines](https://support.stripchat.com/hc/en-us/articles/4410734448401-Profile-and-Cover-image-upload-guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 17 December 2026).
+- Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) and [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

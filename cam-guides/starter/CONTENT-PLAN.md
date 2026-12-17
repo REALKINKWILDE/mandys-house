@@ -67,7 +67,7 @@ upload speed, OBS, resolution, and background. Practical budgets.
 **Sources:** support "How does Stripchat work"; `../../stripchat-academy/try-mobile-streaming-and-use-obs.md`
 
 ### 6. Build a Profile That Gets You Found (No Themes Needed)
-Bio, described Tip Menu, Goal + Topic, gallery (5+ photos, 1+ video), schedule,
+Bio, described Tip Menu, Goal + Topic, gallery (1+ public album with 5 photos; video optional), schedule,
 social links. Ties directly to StripScore completeness.
 **Sources:** `../../stripchat-bio-themes/reference/NOTES.md`, `why-your-profile-needs-a-gallery.md`, `how-to-make-the-most-of-the-new-tag.md`; `../../webcam-bio-seo/GUIDE.md`
 

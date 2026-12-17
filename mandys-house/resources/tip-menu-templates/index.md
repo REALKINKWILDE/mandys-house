@@ -239,12 +239,13 @@ as any other item.
    nude, add one rung from the slow ladder at a time and raise the old row for the same act.
 
 When you are ready to test prices rather than set them, read
-[Advanced pricing]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) and
-[Offer architecture]({{ '/guides/intermediate/offer-architecture/' | relative_url }}).
+[Advanced pricing]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}).
 
 ## Where a menu stops
 
 The menu is rung two of the offer ladder. Rungs three to five — private shows, content and
 the Fan Club — are priced separately, and
 [the offer architecture guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }})
-explains how to keep them from competing with each other.
+explains how to keep them from competing with each other. The
+[Fan Club guide]({{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}) covers
+the subscription rung in detail.

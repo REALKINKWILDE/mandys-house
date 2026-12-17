@@ -530,8 +530,8 @@ Liquid so they inherit `url` and `baseurl`:
 | File | Contents |
 |---|---|
 | `sitemap-pages.xml` | Standalone pages: home, about, contact, support, resources, legal |
-| `sitemap-guides.xml` | 48 guides plus the guides index, three level hubs, the staying-safe hub and pathways, and the My.Club hub |
-| `sitemap-journal.xml` | Articles, roundups, news index + pagination, category pages, archive |
+| `sitemap-guides.xml` | Every guide in `_guides/`, plus the guides index, three level hubs, the staying-safe hub and pathways, and the My.Club hub |
+| `sitemap-journal.xml` | Published articles and roundups, the news index, category pages, the topics index, archive and roundups index (paginated URLs are deliberately excluded) |
 | `sitemap-images.xml` | Optional — only linked once `_data/images.yml` has entries |
 
 This replaced the `jekyll-sitemap` plugin, for three reasons:
@@ -545,12 +545,15 @@ This replaced the `jekyll-sitemap` plugin, for three reasons:
 
 What the generated files do instead:
 
-- **`lastmod` only on posts**, and it's the publish date — accurate, because published
-  articles aren't edited afterwards. Pages and guides carry none, since Jekyll has no
-  reliable modification time without a plugin, and a wrong `lastmod` is worse than none.
+- **`lastmod` only on posts and guides.** It is the `updated` date where a source sets
+  one (guides take `updated:` in their front matter; articles already carry a shifted
+  `updated`), otherwise the publish date. Pages carry none, since Jekyll has no reliable
+  modification time without a plugin, and a wrong `lastmod` is worse than none. Guides
+  carry `date` alone until their source adds `updated:`.
 - **No `changefreq` or `priority`** — Google has stated it ignores both.
 - **`sitemap: false` or `noindex`** in front matter excludes a page (used by `404.html`,
-  `offline/`, `search/`, `thanks/`, the feeds and the manifest).
+  `offline/`, `search/`, `thanks/`, the feeds and the manifest), and the guides and
+  journal loops apply the same guard to collection items and category pages.
 - **Sorted output**, so diffs stay stable between builds.
 
 ### About news and image sitemaps
@@ -572,7 +575,7 @@ that every `<loc>` resolves to a built file.
 ### The human-readable page
 
 `/sitemap/` is the HTML counterpart — same structure, written for people. It lists every
-section, all 48 guides (numbered by level and pathway), the topics that actually have published
+section, every guide (numbered by level and pathway), the topics that actually have published
 articles, the live roundups, resources and site pages, and an **expandable list of every
 article**, grouped by month.
 
@@ -594,7 +597,7 @@ python3 _build/make_pages.py          # rebuild news/category/<slug>/ pages + fe
 Before writing anything, `migrate.py` validates every guide source under `cam-guides/`:
 exactly one leading H1, a valid level/pathway and contiguous filename order, required
 front matter (`description` 110–165 chars, `related` slugs that resolve, ISO `date`;
-optional `title`), no unknown front-matter keys, no duplicate slugs/orders and no orphan
+optional `title` and `updated`), no unknown front-matter keys, no duplicate slugs/orders and no orphan
 guide files. It also validates article categories against `cam-news/tracker.json`.
 
 `migrate.py` shifts every date, rewrites cross-links to site URLs, strips duplicate H1s

@@ -10,7 +10,22 @@
   directly below already offers those two. A slug that no longer resolves is
   skipped rather than breaking the build.
 {%- endcomment -%}
+{%- assign related_count = 0 -%}
 {%- if include.items -%}
+  {%- comment -%}
+    Count what will actually render before opening the section, so a guide whose
+    related list is entirely prev/next skips does not leave an empty heading.
+  {%- endcomment -%}
+  {%- for slug in include.items -%}
+    {%- assign guide = site.guides | where: 'slug', slug | first -%}
+    {%- if guide -%}
+      {%- unless guide.url == include.skip or guide.url == include.skip2 -%}
+        {%- assign related_count = related_count | plus: 1 -%}
+      {%- endunless -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- if related_count > 0 -%}
   <section class="related related--guides" aria-labelledby="related-guides-title">
     <h2 class="related__title" id="related-guides-title">Related guides</h2>
     <ul class="related__list">

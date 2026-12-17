@@ -28,7 +28,17 @@
 
 {% include seo.html %}
 {%- if page.collection == 'guides' or page.layout == 'post' or page.layout == 'roundup' -%}
-  <meta property="article:section" content="{{ page.category | default: page.level | escape }}">
+  {%- assign meta_article_section = page.category | default: page.level -%}
+  {%- unless meta_article_section and meta_article_section != '' -%}
+    {%- if page.track == 'safety' -%}
+      {%- assign meta_article_section = 'Staying safe' -%}
+    {%- elsif page.track == 'myclub' -%}
+      {%- assign meta_article_section = 'My.Club' -%}
+    {%- endif -%}
+  {%- endunless -%}
+  {%- if meta_article_section and meta_article_section != '' %}
+    <meta property="article:section" content="{{ meta_article_section | escape }}">
+  {%- endif -%}
 {%- endif %}
 
 {%- comment -%}

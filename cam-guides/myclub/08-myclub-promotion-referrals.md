@@ -1,24 +1,24 @@
 ---
 title: "Promoting Your My.Club: Links and Referrals"
-description: "How to share your My.Club club link, create capped free trial links, announce posts on X, use the Referral Program, and promote without spam."
+description: "How to share your My.Club club link, trial links, teaser posts and personal page, announce posts on X, use referrals and grow at a steady pace."
 related:
   - myclub-earning-features
-  - myclub-digital-twin
-  - myclub-rules-privacy
   - getting-discovered
-date: 2026-12-16
+  - content-social-funnel
+  - myclub-verification-setup
+date: 2026-12-17
 ---
-# 8. Promoting Your My.Club
+# 8. Promoting Your My.Club: Links and Referrals
 
 *Pathway: My.Club · Share the club without spamming, guessing, or breaking platform rules.*
 
-My.Club's help centre answers the new-member question with sharing, and lists the tools for that work. The tools are the club link, free trial links and links to single posts and stories. The list also includes an announcement on X, the social links block and the Referral Program. Each tool has limits, and none of them guarantees a member.
+My.Club's Help Centre answers the new-member question with sharing. The new-members article lists the club link, trial links, single post or story links and the Discover section. Separate Help Centre articles cover the X announcement, Social Links and the Referral Program. Each tool has limits, and none of them guarantees a member. A fan moves through 4 steps: teaser, club page, membership, first post. Each step needs one clear next action.
 
 ## Copy your club link
 
 Your club link is the first tool in My.Club's article on new members. The article says you can share the link anywhere outside the platform. Open your profile page or **Account Settings**, click **Share**, then click the link you want to share.
 
-We recommend testing the link in a private browser window on a phone before you post it. A link that opens for you can still fail for a fan elsewhere. My.Club also lets you hide your profile from selected countries, and those fans cannot see the club at all ([guide 9]({{ '/guides/myclub/myclub-rules-privacy/' | relative_url }})).
+We recommend testing the link in a private browser window on a phone before you post it. A link that opens for you can still fail for a fan elsewhere. My.Club also lets you hide your profile from selected countries, and those fans cannot see the club at all. The [My.Club rules, consent and privacy guide]({{ '/guides/myclub/myclub-rules-privacy/' | relative_url }}) covers country blocks.
 
 ## Create a free trial link
 
@@ -32,26 +32,44 @@ A trial link lets a fan join your club at no cost for a short period. You contro
 4. **Click Create Link** to confirm the settings.
 5. **Click Copy Link** to copy the link, or the trash can icon to delete it.
 
-The same form sits beside your first price settings, which [guide 3]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}) describes. A link you publish on a public profile can meet many people in one day. Set the cap to a number you can watch, and set an expiry date so an old link stops working.
+The same form sits beside your first price settings, which the [verification and club setup guide]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}) describes. Set the cap to a number you can watch, and set an expiry date so an old link stops working.
 
-A trial has no fee, but it opens your club to people who do not pay. My.Club describes the trial as a way to show fans why your content is worth paying for. Keep your strongest work outside the trial window, and check what a trial member can see before you share.
+A trial opens your club to people who do not pay. Keep your strongest work outside the trial window, and check what a trial member can see.
 
 ## Share one post or one story
 
 You can share a single item instead of the whole club. A single teaser post shows a fan the kind of work you sell without opening the full feed.
 
 - **Post:** open the post, click the three dots, then click **Copy Post Link**.
-- **Story:** open the story, click **More** at the bottom, then click **Share**. My.Club copies the link to the clipboard.
+- **Story:** open the story, click **More** at the bottom, then click **Share**. My.Club copies the link to the clipboard. A story is a slideshow or a short video up to 30 seconds. A teaser story is visible to anyone on the internet.
 
-Both links lead to one item on My.Club. Use a single-item link when a teaser is the reason for the post. Use the club link when you want the membership itself.
+Use a single-item link when a teaser is the reason for the post. Use the club link when you want the membership.
+
+## Publish a teaser post
+
+A teaser post is visible to anyone on the internet, including visitors without an account. My.Club says teasers turn browsers into members. Treat that as the platform's aim, not a promise.
+
+Click **Create**, then choose **Teaser Post**. You can pin a teaser to the top of your feed, so it is the first item a visitor sees. My.Club says the best teasers appear on the Discover page.
+
+My.Club rules say teaser posts, stories, profile photos and cover photos must not contain nudity.
+
+We recommend 2 or 3 teasers before you share the club. Each needs one clear photo, one sentence about the club, and one next step.
+
+## Use the Discover page and hashtags
+
+My.Club's Help Centre describes a **Discover** page with three parts: Posts, Hashtags and Special Requests. The same article says featured posts come from publishing content, adding hashtags and enabling your Request Menu. My.Club gives no ranking formula and no promise of placement.
+
+My.Club's article asks creators to add hashtags, but gives no list of successful tags. We recommend 3 to 5 tags per post, written as words a fan would type. Reuse the same tags each week.
+
+My.Club publishes no traffic figure for Discover. Build your plan on links you share yourself, and treat Discover as extra.
 
 ## Announce each post on X
 
-**Account Settings** has an **Announce on Twitter (X)** toggle. Enable it, and My.Club opens a window that asks you to authorize your X account. After that, My.Club announces each new post to your X audience.
+**Account Settings** has an **Announce on Twitter (X)** toggle. Enable it, and My.Club opens a window that asks you to authorise your X account. After that, My.Club announces each new post to your X audience.
 
-The help centre describes one toggle for the whole account. It describes no choice for each post, so enable the toggle only if you want every post announced. When you stop wanting the announcements, click **Unlink Twitter** in the same place.
+The Help Centre describes one toggle for the whole account. It describes no choice for each post, so enable the toggle only if you want every post announced. When you stop wanting the announcements, click **Unlink Twitter** in the same place.
 
-X sets its own rules for adult content, pictures and links. Check the current X rules before you connect the accounts, because a rule change on X is outside My.Club's control.
+X sets its own rules for adult content, pictures and links. Check the current X rules before you connect the accounts.
 
 ## Add links under your profile photo
 
@@ -59,21 +77,45 @@ The **Social Links** block sits under the **Account** tab in Account Settings. A
 
 Read My.Club's rules before you add another platform. The rules prohibit advertising other content subscription websites, sites that offer alternative payment methods, and fundraising sites. The prohibition covers links, text, logos, photos and video. If you are unsure whether a link belongs in Social Links, ask help@my.club before you publish it.
 
-A link in this block is not the same thing as the Stripchat connection. The flow in [guide 2]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}) joins the two accounts and can copy documents and content. A Social Links entry adds a visible link and nothing more.
+A link in this block is not the same thing as the Stripchat connection. The flow in the [guide on connecting My.Club to Stripchat]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}) joins the two accounts and can copy documents and content. A Social Links entry adds a visible link only.
 
-## Use My.Club's own pages
+## Build a Personal Page
 
-My.Club's help centre describes a **Discover** page with three parts: Posts, Hashtags and Special Requests. The same article says featured posts come from publishing content, adding hashtags and enabling your Request Menu. Those are the stated ingredients. My.Club gives no ranking formula and no promise of placement.
+My.Club says a Personal Page holds links to your profiles on other platforms, plus widgets that lead to parts of your club. Open it from your profile photo at the top right, then click **Personal Page**.
 
-Teaser posts are a separate tool. My.Club makes teaser posts visible to anyone on the internet, including people without an account. A visitor who follows your link can read a teaser post before joining.
+The page has 4 tabs. **Links & Widgets** holds your links and interactive widgets. **Customization** sets the avatar and page style. **Domain** connects your own domain name. **Statistics** shows views and clicks.
 
-A third-party review (WeFangirls, checked 16 December 2026) lists My.Club as having no internal traffic. That note looks dated, because the help centre now describes Discover. The same review also lists payout methods that My.Club has since replaced. Treat the review's details with caution and the help centre as the better source. Build your plan on links you share yourself, and treat Discover as extra.
+You can publish the page once your domain is approved. My.Club says a custom domain may make links easier to share. Each platform still sets its own rules for adult links, so check them first.
+
+We recommend 3 to 5 links, one clear club button, and a domain in your creator name. The [guide on accounts, devices and traces]({{ '/guides/staying-safe/online/accounts-devices-trail/' | relative_url }}) covers keeping work and private life apart.
+
+## Tag and mention other creators
+
+My.Club lets you tag a creator in a post or a story, and mention a creator in a caption or a comment. Use a tag when the content shows another person, and a mention in any other case.
+
+To mention, click **@mention**, type the name or username, then click **Mention**. To tag, attach the media, click **Tag Creators**, then the plus icon, then type the name.
+
+The name becomes a clickable link to that profile, and the creator gets a notification. You must connect with a creator first before you post content that features them.
+
+Ask before you tag or mention. My.Club rules also prohibit advertising your club inside another creator's space. The [guide on collaborations and cross-promotion]({{ '/guides/intermediate/collaborations-cross-promo/' | relative_url }}) covers a fair trade.
+
+## Join My.Club campaigns and competitions
+
+My.Club's blog describes 2 routes that cost nothing (not in the Help Centre; re-check before relying on it). Both are My.Club's own promotional claims, not a promise of traffic.
+
+The blog describes an option in Account Settings to allow your content in promotional campaigns, which the Help Centre does not document. My.Club may then use your photos or videos in advertising or on its blog. Check the current wording in your account first, because a permission covers every file you allow.
+
+The blog also asks creators to mention @mydotclub in a post and keep the account public, so My.Club can reshare it. The Help Centre describes neither request.
+
+My.Club also runs competitions and announces them on its social accounts. The Help Centre says winners are announced on My.Club social media. Winners then email help@my.club from the address linked to the account. My.Club pays the money within 30 days to your My.Club balance.
+
+The Help Centre article describes no entry fee. If anyone asks you for money or a password to enter a competition, stop and report it to help@my.club.
 
 ## Invite other creators through the Referral Program
 
 The Referral Program pays you when another creator earns on My.Club. Open **Statistics** from your profile icon, then open the **Referral program** tab. The page holds your referral link, a copy button and figures for referrals and generated income.
 
-My.Club pays 10% of its own revenue share from what a referred creator earns. The help article says that amount equals 2% of the referred creator's revenue. With the 80% share described in [guide 5]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}), the example works like this.
+My.Club pays 10% of its own revenue share from what a referred creator earns. The help article says that amount equals 2% of the referred creator's revenue. With the 80% share described in the [guide on ways to earn on My.Club]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}), the example works like this.
 
 Example: a referred creator earns USD 100. My.Club keeps 20%, which is USD 20. You receive 10% of that USD 20, which is USD 2. The referred creator still keeps USD 80.
 
@@ -83,19 +125,19 @@ The referral article was last updated in June 2024, so check the figures in your
 
 A club link works only where people are allowed to see it. We recommend a small set of places you can maintain, rather than an account on every platform.
 
-- **Check the rules first.** Each platform and community sets its own rules for adult links, self-promotion and repeated posting. Read those rules before your first post.
+- **Check the rules first.** Each platform and community sets its own rules for adult links and repeated posting. Read them before your first post.
 - **Post the teaser, not the paid content.** One image or clip invites a click. A full set removes the reason to join.
 - **Write to people, not at them.** Reply to comments and answer genuine questions. Do not send your link to strangers in direct messages.
-- **Keep one handle.** The same name, photo and tone across accounts helps a fan recognise you and find the club again ([getting discovered]({{ '/guides/starter/getting-discovered/' | relative_url }})).
-- **Stay out of other creators' spaces.** My.Club's rules prohibit advertising your club in another creator's club and prohibit spam. The rule also covers links in comment sections and group chats.
+- **Keep one handle.** The same name, photo and tone across accounts helps a fan recognise you and find the club again ([how to get discovered]({{ '/guides/starter/getting-discovered/' | relative_url }})).
+- **Stay out of other creators' spaces.** My.Club's rules prohibit advertising your club in another creator's club and prohibit spam. The rule covers links in comments and group chats.
 
-My.Club's rules also prohibit using the platform to collect usernames or email addresses for unsolicited messages. Ask for permission before you message a fan on another platform, and stop when a fan says no.
+My.Club's rules also prohibit collecting usernames or email addresses for unsolicited messages. Ask first, and stop when a fan says no.
 
 ## Keep My.Club links off Stripchat
 
-Stripchat's Community Guidelines name advertising other live-streaming platforms and content subscription services as a violation. The guidelines also say you can share your own social accounts, messaging platforms and your link-in-bio page. The same paragraph says you cannot advertise other cam platforms, payment services or subscription sites (checked 16 December 2026).
+Stripchat's Community Guidelines name advertising other live-streaming platforms and content subscription services as a violation. The guidelines also say you can share your own social accounts, messaging platforms and your link-in-bio page. The same paragraph says you cannot advertise other cam platforms, payment services or subscription sites (checked 17 December 2026).
 
-Stripchat does not name My.Club in that list. It does name subscription services, so treat a My.Club link in your Stripchat room or chat as a risk to your Stripchat account. Put the club link on your own social accounts and your link-in-bio page instead. [Getting discovered]({{ '/guides/starter/getting-discovered/' | relative_url }}) covers the same rule for Stripchat viewers.
+Stripchat does not name My.Club in that list. It does name subscription services, so treat a My.Club link in your Stripchat room or chat as a risk to your Stripchat account. Put the club link on your own social accounts and your link-in-bio page instead.
 
 ## Do not buy followers or members
 
@@ -103,31 +145,73 @@ Bought followers, bought members and bot comments make your numbers unusable. A 
 
 ## Do not expect guaranteed traffic
 
-My.Club publishes no traffic figure for any of these tools. The help centre describes how each tool works, and promises no member count, ranking or income. Prepare for slow growth from sharing. Keep a simple record each week: the place you posted, the link you used, and your member count.
+My.Club publishes no traffic figure for any of these tools, and promises no member count, ranking or income.
 
-One more route runs without you. The Digital Twin chats with visitors and offers membership to non-subscribers ([guide 7]({{ '/guides/myclub/myclub-digital-twin/' | relative_url }})). Treat the Twin as another route with no promised result, like the rest.
+One more route runs without you. The [guide on the Digital Twin and AI tools]({{ '/guides/myclub/myclub-digital-twin/' | relative_url }}) explains how the Twin chats with visitors and offers membership to non-subscribers. Treat the Twin as another route with no promised result.
+
+## Set realistic expectations for growth
+
+Member counts move in steps, not a smooth line. A week with no new members can happen at the start. A fan may see your link several times before joining.
+
+Some creators grow quickly because they already had an audience, because a larger account shared their link, or because one clip travelled. Their first month is not yours. Someone else's fast growth is not a verdict on your content, your prices or your looks.
+
+Slow starts are normal: slow months, waiting for regulars, and income that arrives in waves. My.Club publishes no figures for member growth. A slow period is not proof that you failed or that your content is wrong. You are allowed to be new at this.
+
+[Content and social funnel]({{ '/guides/intermediate/content-social-funnel/' | relative_url }}) maps where joins come from, and [retention and community]({{ '/guides/starter/retention-community/' | relative_url }}) covers what keeps them.
+
+## A simple weekly promotion routine
+
+A routine you can repeat beats a burst of posting followed by silence. We recommend about 20 minutes a day.
+
+- **Monday:** choose one teaser for the week.
+- **Tuesday:** share its link on one platform that allows adult links.
+- **Wednesday:** reply to comments. No link unless someone asks.
+- **Thursday:** publish one new teaser, and check the trial link cap.
+- **Friday:** post once around a stream, pointing to the club.
+- **Weekend:** note where you posted and the member count.
+
+A rest day belongs in the routine. You do not need to post every day, and a quiet week is allowed.
+
+Change one thing each week, not five. A platform that hides your link will show up in your numbers. One teaser a week is easier to sustain if you [build a content pipeline]({{ '/guides/advanced/brand-content-scale/' | relative_url }}) from each shoot.
+
+## When nobody clicks
+
+- **Test the link.** Open it on a phone, in a private window, logged out.
+- **Check the rule.** Some communities hide adult links, so your post reaches almost nobody.
+- **Check the landing page.** A teaser invites a click. A paywall does not.
+- **Check the time.** Post when your audience is awake.
+- **Ask one peer** for a plain opinion, not a fan or a friend who will flatter you.
+- **Give it 4 weeks.** Then change one element: the teaser, the timing or the place.
+
+No single post explains a quiet week. Look at the month, then adjust. Keep notes on what worked. Try a different time of day before a bigger change, and keep a short log to [track which post brings visits]({{ '/guides/intermediate/analytics-experimentation/' | relative_url }}).
 
 ## Checklist
 
 - [ ] Club link copied from Share and opened on a phone.
 - [ ] Trial link has a user cap, an expiry date and a trial of 7 days or less.
-- [ ] Two or more teaser posts published before you promote.
-- [ ] X announcement enabled only if you want every post announced.
+- [ ] Two or more teaser posts published and pinned, and safe for work.
+- [ ] Personal Page has a domain, a few links and one clear club button.
+- [ ] Tags and mentions agreed with the other creator first.
 - [ ] Social Links saved, with My.Club's rules checked first.
+- [ ] X announcement enabled only if you want every post announced.
 - [ ] Referral link copied, and described to creators as 2% of their revenue.
 - [ ] Every place you post allows adult links and self-promotion.
+- [ ] Weekly routine written and kept.
+- [ ] One thing changed at a time, judged over 4 weeks.
 - [ ] No club promotion inside another creator's club, and no unsolicited messages.
 - [ ] No My.Club link in your Stripchat room or chat.
 
 ## Sources
 
-- My.Club Help Centre — [How do I get new members for my club?](https://help.my.club/hc/en-us/articles/4405392112657-How-do-I-get-new-members-for-my-club) (checked 16 December 2026).
-- My.Club Help Centre — [How to create free trial links?](https://help.my.club/hc/en-us/articles/10905639728145-How-to-create-free-trial-links) (checked 16 December 2026).
-- My.Club Help Centre — [Is there a Referral Program?](https://help.my.club/hc/en-us/articles/4406497629201-Is-there-a-Referral-Program) (checked 16 December 2026).
-- My.Club Help Centre — [How does "Announce on Twitter (X)" work?](https://help.my.club/hc/en-us/articles/4411047815057-How-does-Announce-on-Twitter-X-work) (checked 16 December 2026).
-- My.Club Help Centre — [How can I add links to my social media to my My.Club profile?](https://help.my.club/hc/en-us/articles/16991872940689-How-can-I-add-links-to-my-social-media-to-my-My-Club-profile) (checked 16 December 2026).
-- My.Club Help Centre — [What are Teaser Posts and why do I need them?](https://help.my.club/hc/en-us/articles/16984587015185-What-are-Teaser-Posts-and-why-do-I-need-them) (checked 16 December 2026).
-- My.Club Help Centre — [My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) (checked 16 December 2026).
-- My.Club — [Monetization guide](https://my.club/guide) (checked 16 December 2026).
-- WeFangirls — [My.Club review](https://www.wefangirls.com/reviews/myclub) (third-party review, checked 16 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 16 December 2026).
+- My.Club Help Centre — [How do I get new members for my club?](https://help.my.club/hc/en-us/articles/4405392112657-How-do-I-get-new-members-for-my-club) (checked 17 December 2026).
+- My.Club Help Centre — [How to create free trial links?](https://help.my.club/hc/en-us/articles/10905639728145-How-to-create-free-trial-links) (checked 17 December 2026).
+- My.Club Help Centre — [Is there a Referral Program?](https://help.my.club/hc/en-us/articles/4406497629201-Is-there-a-Referral-Program) (checked 17 December 2026).
+- My.Club Help Centre — [How does "Announce on Twitter (X)" work?](https://help.my.club/hc/en-us/articles/4411047815057-How-does-Announce-on-Twitter-X-work) (checked 17 December 2026).
+- My.Club Help Centre — [How can I add links to my social media to my My.Club profile?](https://help.my.club/hc/en-us/articles/16991872940689-How-can-I-add-links-to-my-social-media-to-my-My-Club-profile) (checked 17 December 2026).
+- My.Club Help Centre — [What are Teaser Posts and why do I need them?](https://help.my.club/hc/en-us/articles/16984587015185-What-are-Teaser-Posts-and-why-do-I-need-them) (checked 17 December 2026).
+- My.Club Help Centre — [My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) (checked 17 December 2026).
+- My.Club Help Centre — [What is a personal page and how to create it?](https://help.my.club/hc/en-us/articles/16991795794961-What-is-a-personal-page-and-how-to-create-it) (checked 17 December 2026).
+- My.Club Help Centre — [How can I promote my account by mentioning/tagging other creators?](https://help.my.club/hc/en-us/articles/11063559975825-How-can-I-promote-my-account-by-mentioning-tagging-other-creators) (checked 17 December 2026).
+- My.Club Help Centre — [How do I claim my prize if I win a competition?](https://help.my.club/hc/en-us/articles/24007499701265-How-do-I-claim-my-prize-if-I-win-a-competition) (checked 17 December 2026).
+- My.Club Blog — [Ways to be promoted on My.Club socials and get more traffic](https://my.club/blog/ways-to-be-promoted-on-my-club-socials-and-get-more-traffic/) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

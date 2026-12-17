@@ -1,111 +1,153 @@
 ---
-title: "Equipment & Tech Setup"
+title: "Cam Setup: Camera, Light and Microphone"
 level: starter
 order: 5
 subtitle: "Check the basics once, then stop thinking about them."
 description: "You do not need a studio. A camera, microphone, and front light are enough. Check the equipment, connection, and settings before your first stream."
-reading_time: 4
+reading_time: 7
 related:
   - first-broadcast
   - stream-production
+  - getting-discovered
   - 30-day-launch-plan
-date: 2026-12-15
+date: 2026-12-17
 ---
-A viewer notices a dark image or bad sound before anything else. Stripchat's StripScore article also lists stream quality and a microphone that is on during a broadcast among its factors. You can meet both standards with equipment you already own.
+Stripchat's StripScore article lists stream quality and a microphone that is on during a broadcast among its ranking factors. Both are reachable with equipment you already own, and a phone will do. This guide prepares the room in the order that costs least.
+
+## What a viewer sees first
+
+A viewer sees the picture and hears the sound before reading chat. Four things decide that first impression.
+
+- **Light on your face**, because a window or lamp in front of you shows your face. A window behind you turns it into a silhouette.
+- **Framing at eye level**, so the viewer looks at your face rather than your ceiling.
+- **A tidy background**, by clearing the room behind you or uploading a background that fits the show.
+- **The microphone on**, so check the mute state before you start the broadcast.
+
+Your live room also shows a preview image in the grid, so make the live picture one you would click. Camera, audio and light are covered below, and [tags, thumbnails and search]({{ '/guides/starter/getting-discovered/' | relative_url }}) covers the cover image.
 
 ## Prepare the setup in this order
 
-Work through the list below before your first broadcast. Each step is easier after the step before it.
+Work through the list before your first broadcast, because each step is easier after the step before it. You need an approved account first, so [create the account]({{ '/guides/starter/signup-verification-security/' | relative_url }}) before you buy anything.
 
 {:.steps}
 
-1. **Position the camera** at eye level, with the framing you want ([camera](#camera)).
-2. **Connect the microphone** to the computer or phone ([audio](#audio)).
-3. **Record 30 seconds** and listen back to hear what a viewer will hear ([audio](#audio)).
-4. **Light your face** from the front, then check the result on camera ([light](#light)).
-5. **Prepare the background.** Upload one photo or video, or clear the room behind you ([background](#background)).
-6. **Check the connection and the computer.** Use a wired connection, run a speed test, and close other apps ([connection and computer](#connection-and-computer)).
-7. **Run the five-minute check** in the [first-broadcast guide]({{ '/guides/starter/first-broadcast/' | relative_url }}) before you go live.
+1. **Connect the microphone** to the computer or the phone ([audio](#audio)).
+2. **Record 30 seconds** and listen back to hear what a viewer hears ([audio](#audio)).
+3. **Light your face** from the front, then check the result on camera ([light](#light)).
+4. **Position the camera** at eye level, with the framing you want ([camera](#camera)).
+5. **Prepare the background**, by uploading a file or clearing the room ([background](#background)).
+6. **Check the connection and the computer**, with a cable, a speed test and closed apps ([connection and computer](#connection-and-computer)).
+7. **Run the five-minute check** before you start the broadcast ([the list below](#the-five-minute-check)).
+
+When you spend money, audio comes first: [fix the sound before you buy a camera]({{ '/guides/intermediate/stream-production/' | relative_url }}).
 
 ## The minimum that works
 
-- A **phone or laptop** you already own, with a clean camera lens.
-- A **microphone**. A wired headset usually sounds better than the built-in laptop microphone.
+- **A phone or laptop you already own**, with a clean camera lens.
+- **A microphone**, because a wired headset usually sounds better than the built-in laptop microphone.
 - **One light in front of you**, even a window.
-- A **wired connection** if you can use one.
-- A **background** that you are happy for strangers to see.
+- **A wired connection** where you can use one.
+- **A background** that you are happy for strangers to see.
 
-This list is enough for your first stream. Upgrade the item that limits you most. Do not buy an item because a gear list recommends it.
+That list is enough for a first stream, and a better camera will not fix a weak connection. Upgrade the item that limits you most, and do not buy an item because a gear list recommends it.
 
 ## Camera
 
-- **Start with what you have.** A recent phone or webcam is enough for a first stream.
-- **Put the camera at eye level.** A laptop on a desk makes you look down at the viewer. A stack of books under the laptop fixes the angle.
-- **Frame the shot on purpose.** Include your head and shoulders, or the part of the room your show needs. Keep the untidy side of the room out of frame.
-- **Resolution:** 720p and 1080p are common targets. Stripchat's technical article gives guidance for setup. Check the current article before you treat any number as a requirement. The article presents some figures as minimums and others as recommendations.
+- **Start with what you have**, because a recent phone or webcam is enough for a first stream.
+- **Put the camera at eye level**, because a laptop on a desk makes you look down at the viewer. A stack of books under the laptop fixes the angle.
+- **Frame the shot on purpose**, including your head and shoulders, or the part of the room your show needs.
+- **Target 720p where you can**, because Stripchat's setup guidance says 720p is a must for some special categories.
 
 ## Audio
 
-A viewer can forgive a soft image more easily than bad sound. The fix is usually cheap.
+A viewer forgives a soft image more easily than bad sound, and the fix is usually cheap.
 
-- Use a **wired headset or USB microphone** instead of the laptop microphone.
-- **Test before each stream.** Record 30 seconds and listen to the recording.
-- **Keep the microphone on and unmuted during the broadcast.** Stripchat lists a microphone that is on among its StripScore factors. Silence also makes a room feel empty.
-- **Move the microphone close to you** and lower the gain. Do not shout across the room.
+- **Use a wired headset or a USB microphone** instead of the laptop microphone.
+- **Record 30 seconds and listen back** before every stream, because a microphone hears a different room from the one you hear.
+- **Keep the microphone on and unmuted** during the broadcast, because Stripchat lists a turned-on microphone among its StripScore factors.
 
 ## Light
 
-- **Put the light in front of you.** A window behind you turns your face into a silhouette.
-- A **ring light or soft lamp at face height** is enough to start.
-- Avoid one harsh bulb overhead. It casts shadows under the eyes.
-- **Check the light on camera.** Your eyes adjust better than the camera does.
+- **Put the light in front of you**, because a window behind you turns your face into a silhouette.
+- **A ring light or soft lamp at face height** is enough to start.
+- **Avoid one harsh bulb overhead**, because it casts shadows under the eyes.
+- **Check the light on camera**, because your eyes adjust better than the camera does.
 
 {% include figures/studio-light.html caption="Side view of a basic setup. The light sits between you and the camera; move it behind you and you become a silhouette." %}
 
 ## Connection and computer
 
-- **Prefer a wired connection.** A wired connection is more stable than WiFi. If you must use WiFi, sit near the router and remove other devices from the network.
-- **Run a speed test** before you set a schedule. Run another test if the stream stutters.
-- **Check Stripchat's technical requirements for your setup.** Stripchat's model platform guide covers connection and hardware. Its figures can change and can mix minimum requirements with recommendations. Read the current article.
-- **Close what you are not using.** Close extra browser windows, downloads, backups, and cloud sync.
-- A modest computer is enough. A computer running many other tasks during a stream is not.
+- **Prefer a wired connection**, because a cable is more stable than WiFi.
+- **Check the numbers.** Stripchat's camera and room article recommends at least 4 Mbps upload for an SD broadcast and 10 Mbps for HD.
+- **Run the connection test** at speedtest.stripchat.com before you set a schedule. The mobile broadcasting article gives its own figures for phone streaming.
+- **Expect different figures for the computer.** Stripchat's help pages give minimums from a dual-core processor with 4 GB of memory to a quad-core processor with 8 GB. Read the current page for your setup.
+- **Close what you are not using**, including extra browser windows, downloads, backups and cloud sync.
+- **Test on the device you will use**, because a laptop that streams well on mains power can struggle on battery power.
 
-## Encoder and settings (optional)
+## Encoder and settings (OBS)
 
-Stripchat supports broadcasting from a web browser. An encoder such as OBS is optional. Stripchat's technical article recommends OBS for higher video and audio quality.
+Stripchat supports broadcasting from a web browser, and OBS is optional. If you use OBS, match the canvas, the bitrate and the scenes before you add overlays. Keep the stream key private, because Stripchat asks you to treat it as a password.
 
-If you use OBS:
+| Resolution | Video bitrate | Audio bitrate | FPS |
+| --- | --- | --- | --- |
+| 640 x 480 | 600 to 1000 kbps | 96 kbps | 24 to 30 |
+| 1280 x 720 | 1500 to 2500 kbps | 96 kbps | 24 to 30 |
+| 1920 x 1080 | 3000 to 6000 kbps | 96 kbps | 24 to 30 |
 
-- **Match the canvas and output resolution** to the resolution you broadcast at. A mismatch stretches or blurs the image.
-- **Set a bitrate your upload connection can hold.** A steady image looks better than a high bitrate that keeps dropping.
-- **Build one simple scene** before you add extra sources.
+Stripchat also lists an audio bitrate of 128 kbps and a sample rate of 48,000 Hz.
+
+## Streaming from a phone
+
+- **Check the device list and the browser first**, because mobile broadcasting is not supported on every phone. The article names the browser for each system.
+- **Rotate the phone before you start**, because the image cannot rotate after the broadcast begins. Hold the phone horizontally for a widescreen picture.
+- **Keep the battery above 50%**, and keep a strong mobile signal for the length of the stream.
+- **Check the mobile speeds.** Stripchat's mobile broadcasting article asks for at least 4 Mbps upload and download for 720p. For 1080p, the same article asks for at least 7 Mbps download and 4 Mbps upload. It also lists ping under 200 ms and jitter under 4 ms.
+- **Keep the broadcast page in the foreground**, because browser policies can freeze a page that sits in a background tab.
+- **Restart the stream after 1 to 2 hours** on Android, and check the connection, the battery and the device temperature.
 
 ## Background
 
-Stripchat lists an uploaded background photo or video among its StripScore factors. A background also makes the room look deliberate. Choose something that fits your show and has little clutter. Do not show a bedroom with laundry on the floor and letters on the bed.
+Stripchat lists an uploaded background photo or video among its StripScore factors, and a background makes the room look deliberate.
+
+- **Choose one that fits the show**, with little clutter and nothing that identifies your address.
+- **Read the content rules**, because Stripchat's background guidelines require the content to show the actual performer. The rules also exclude minors, prohibited content and watermarked copyright material.
+- **Allow time for review**, because Stripchat says moderation checks background content and can take up to 12 hours.
 
 ## Quick troubleshooting
 
 | Symptom | Usual cause | Fix |
-|---|---|---|
-| Stuttering or buffering | Unstable connection or a bitrate that is too high | Use a wired connection, close apps, lower the bitrate |
-| Soft or blurry image | Low light or strong compression | Add light first, then adjust settings slowly |
-| Stretched or pixelated image | Resolution mismatch | Match the encoder and platform settings |
+| --- | --- | --- |
+| Stuttering or buffering | Unstable connection, or a bitrate that is too high | Use a cable, close apps, lower the bitrate |
+| Soft or blurry image | Low light, or heavy compression | Add light first, then adjust settings slowly |
 | Viewers cannot hear you | Wrong input device, or a muted microphone | Select the microphone again and check the mute state |
-| Black or blank feed | No camera source selected | Select the camera again and restart the broadcast |
+| Camera access denied, or a black screen | Browser permission, or another app holding the camera | Allow the camera and microphone, close other camera apps, reload the page |
+
+For echo, washed-out images, focus and alert sources, use the quick fixes in the stream production guide.
+
+## The five-minute check
+
+Before every broadcast, run [the five-minute check in the first-broadcast guide]({{ '/guides/starter/first-broadcast/' | relative_url }}).
 
 ## Checklist
 
+- [ ] Approved account before any purchase.
 - [ ] Camera at eye level and framed deliberately.
 - [ ] External microphone connected and tested.
 - [ ] Light in front, not behind.
-- [ ] Wired connection; speed tested.
+- [ ] Wired connection, with the speed test passed.
 - [ ] Unnecessary apps closed.
-- [ ] Encoder resolution and bitrate match (if used).
-- [ ] Background uploaded.
-- [ ] Microphone confirmed on before going live.
+- [ ] Encoder resolution and bitrate matched, if used.
+- [ ] Background uploaded and inside the content rules.
+
+You can [add the setup check to your launch plan]({{ '/guides/starter/30-day-launch-plan/' | relative_url }}) and repeat it before every stream.
 
 ## Sources
 
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
+- Stripchat Help Centre — [Recommended equipment](https://support.stripchat.com/hc/en-us/articles/4410727728657-Recommended-equipment) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat hacks: camera & room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat is not working: how to fix internal server error](https://support.stripchat.com/hc/en-us/articles/12808665606929-Stripchat-is-not-working-how-to-fix-internal-server-error) (checked 17 December 2026).
+- Stripchat Help Centre — [How to properly set up your mobile broadcasting](https://support.stripchat.com/hc/en-us/articles/33602991770129-How-to-properly-set-up-your-mobile-broadcasting) (checked 17 December 2026).
+- Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 17 December 2026).
+- Stripchat Help Centre — [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).

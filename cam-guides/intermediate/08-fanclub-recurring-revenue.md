@@ -1,43 +1,32 @@
 ---
-description: "Design Fan Club tiers you can deliver every month, welcome new members in the first week, and track churn so recurring income holds."
+title: "Fan Club: Build Subscription Income That Renews"
+description: "Design Fan Club tiers you can deliver every month, welcome new members in week 1, and count lapsed members so recurring income holds."
 related:
-  - tokens-pricing-tip-menu
   - retention-community
   - lifecycle-conversion
-date: 2026-12-15
+  - offer-architecture
+  - retention-engineering
+date: 2026-12-17
 ---
 # I8. Fan Club & Recurring Revenue
 
 *Level 2 · Build subscription income that does not restart from zero.*
 
-A viewer who joins your Fan Club in January pays again in February, even if you take a week
-off. A tip ends with the stream.
-
-This guide covers the 3 tiers, what to promise in each one, and how to keep members
-renewing.
+A viewer who joins your Fan Club in January pays again in February, even if you take a week off. A tip ends with the stream, and a membership keeps its value while you rest. This guide covers the 3 tiers, the perks you can keep delivering, and the habits that hold a member past the first renewal.
 
 ## How the Fan Club works
 
-The Fan Club has 3 tiers: **Soldier**, **Lord** and **Prince**. You choose the perks in each
-tier, and you set the price (Stripchat Help Centre, checked 8 December 2026).
+Stripchat describes the Fan Club as a paid subscription with 3 tiers: Soldier, Lord and Prince. You choose the benefits in each tier, and the platform leaves that choice to you. You set the price from the suggested values or enter your own figure, and you can change a price at any time.
 
-You can pick a price from the suggested values or enter your own. You can change a price
-at any time.
+A member pays monthly, or upfront for 3, 6 or 12 months. For each payment you receive tokens based on the tier price you set. Stripchat's article for viewers says a subscription renews each month unless the member cancels it, so a renewal is the member's decision rather than yours.
 
-A member pays monthly, or upfront for 3, 6 or 12 months. For each payment, you receive
-tokens based on the tier price you set.
+Every member gets a badge in your room and private messaging with you. Two further extras are optional. You can switch on discounts for your Tip Menu and private shows, and you can share exclusive Fan Club photos and videos. Models can add custom perks as well, and the viewer article names free spying on private shows as one example when a model allows spying. Check your Fan Club settings for the current options before you plan prices.
 
-Stripchat gives every member a badge in your room and private messaging with you. You can
-switch on discounts for your Tip Menu and Private Shows. You can share exclusive Fan Club
-photos and videos.
+If you suspend your Fan Club, existing subscribers keep their membership until they cancel it themselves. Suspending the club stops new members, and it does not cancel the promises you already made.
 
-Those extras are optional. Check your Fan Club settings for the current options before you
-plan prices.
+## Set 3 tiers you can deliver
 
-## Build tiers you can deliver
-
-Make the middle tier the best value. A member choosing between the middle tier and the
-cheapest tier should see a clear reason to pay more.
+Make the middle tier the best value, because a member comparing 2 prices should see a clear reason to pay more. Keep the top tier below the price of 1 private show, or a member may book the private show and let the membership end.
 
 | Tier | Role | Example perks |
 |---|---|---|
@@ -45,110 +34,122 @@ cheapest tier should see a clear reason to pay more.
 | Lord | Best value | Everything in Soldier, plus exclusive photos and short clips |
 | Prince | Top support | Everything in Lord, plus early access and a monthly custom |
 
-These are example prices, per month:
+These are example prices, per month.
 
 | Tier | Tokens per month | Value at USD 0.05 per token |
-| --- | ---: | ---: |
+|---|---:|---:|
 | Soldier | 200 | USD 10 |
 | Lord | 500 | USD 25 |
 | Prince | 900 | USD 45 |
 
-Stripchat states that 1 token is worth USD 0.05 for a model. The value column multiplies
-the token price by USD 0.05. It is a platform calculation, not an income forecast.
+Stripchat states that 1 token is worth USD 0.05 for a model, so the value column multiplies the token price by USD 0.05. That column is a platform calculation, not an income forecast, and your own numbers will differ.
 
-We recommend keeping the top tier below the price of one private show. A member who must
-choose between renewing and booking a private show may book the private show, and the
-monthly payment stops.
+List only perks you can deliver every month, with time off included. A small club that renews is worth more than a large club that disappoints in week 3. If a tier promises a monthly album, the promise holds in the month you take a holiday.
 
-List only perks you can deliver every month, with time off included. A small club that
-renews is worth more than a large club that disappoints in week 3.
+The Fan Club sits above your Tip Menu and private shows. The [offer architecture guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows where the recurring rung belongs in the full ladder.
 
 ## Perks that do not add hours
 
-- **Attention at set times:** replies in one or two windows a week, a shout-out on stream,
-  a members-only segment.
-- **Content:** exclusive photos or clips, behind-the-scenes posts, one monthly album.
-- **Early access:** a show or a clip before other viewers see it.
-- **A say:** polls on outfits, show themes or the next goal.
-- **Identity:** the tier badge, a nickname, a place in the members' chat.
-- **A standing discount:** on private shows or albums.
+- **Attention at set times.** Replies in 1 or 2 windows a week, a shout-out on stream, a members-only segment you already planned.
+- **Content you already make.** Exclusive photos or clips, behind-the-scenes posts, 1 monthly album.
+- **Recordings.** Stripchat lets you record public, group, ticket and spy shows, with a limit of 40 minutes per day in total.
+- **Early access.** A clip or a show announcement that members see before other viewers.
+- **A say.** Polls on outfits, show themes or the next Goal.
+- **Identity.** The tier badge, a nickname, a place in the members' chat.
+- **A standing discount.** On private shows or albums, if you switch discounts on.
 
-A perk that needs you available at any hour is not a perk. It is a promise you will break.
+A perk that needs you available at any hour is not a perk, because it is a promise you will break. Before you publish a tier, ask what the perk costs in hours and whether you would still deliver it in a slow month.
 
 ## Welcome a new member in week 1
 
-We recommend treating the first 2 weeks as the test of a new membership. Run the same 4
-steps for every new member.
+We recommend treating the first 2 weeks as the test of a new membership. Run the same 4 steps for every new member, so nobody waits for a reply.
 
 {:.steps}
 
-1. **Welcome the member by name**, on stream if you are live.
-2. **List what the tier includes** and when each item arrives.
+1. **Welcome the member by name**, on stream if you are live and in a private message if you are not.
+2. **List what the tier includes**, and say when each item arrives.
 3. **Deliver the first perk within 2 days**, so the membership has something behind it.
-4. **State the schedule**, such as how often you post and when you read Fan Club
-   messages.
+4. **State the schedule**, such as how often you post and when you read Fan Club messages.
 
-Save the wording, so every new member gets the same clear answer.
+Save the wording, so every new member gets the same clear answer. Point members at the Fan Club & Feed tab on your profile, where your posts and Fan Club updates sit together.
+
+## Reach members without adding a shift
+
+Stripchat's mass message feature sends 1 message to a large group. The only groups available are Fan Club subscribers and Friends, so a mass message reaches your members and your Friends. You can send 1 mass message per day, and a paid message cannot follow a paid message.
+
+- Send 1 free message a week with the next post or show time, so members know the club is active.
+- Attach photos or videos to a paid message, up to 5 items, and set the price a viewer pays to open them.
+- Remember that a paid message reaches Friends as well as members, so price it for both groups.
+- Use Feed for public posts, because Feed shows new albums and contest wins to followers, and users can tip there.
+
+## Mention the Fan Club at the right moment
+
+Tell viewers about the Fan Club when they show interest. The moment after a private show, after a Goal fills, or when a viewer asks how to see more works well.
+
+- In your bio and Topic, in 1 sentence.
+- In a Feed post when you add a perk, because Feed reaches the followers who already watch you.
+- As an offer with a reason. Example: "If you liked that clip, members get the full set this week."
+- Once, at the end of a good moment, without pressure.
+
+The [retention and community guide]({{ '/guides/starter/retention-community/' | relative_url }}) covers regular contact through the week. The [viewer stages guide]({{ '/guides/advanced/lifecycle-conversion/' | relative_url }}) shows which viewers to ask at which stage.
+
+## Price for renewal
+
+We recommend testing a lower price before you raise a price. A member who renews at a modest price often pays more over a year. Change 1 price at a time and wait 2 full renewal cycles before you judge the result. Members need time to notice a change, and 1 lost renewal tells you little.
+
+Stripchat lets you change a Fan Club price at any time, which makes a test easy to run. That same freedom makes an impulsive change easy, so write the date and the reason beside every change. The [pricing guide]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) shows how to run the comparison and what to measure.
+
+Example: 40 members on the 500-token tier pay 40 × 500 = 20,000 tokens a month. At 600 tokens, 34 members would match that income. Losing 7 members cancels the gain, so a price rise needs a plan for the renewals it may cost.
 
 ## Keep members past the first renewal
 
-Count your members on the first day of each month. Compare the number with the month
-before, so a slow decline shows up early.
+Count your members on the first day of each month, so a slow decline becomes visible early.
 
 - **Deliver on schedule.** A missed post gives a member a reason to cancel.
 - **Announce changes first.** Say when a content drop moves or a perk changes.
 - **Welcome lapsed members back** with no guilt and no lecture.
 - **Refresh 1 perk per quarter**, so long-term members see something new.
 - **Remind members once before a subscription ends.** Say what the next month includes.
+- **Keep the inbox inside a window.** Answer Fan Club messages at set times rather than all day.
 
-## Mention it at the right moment
+The [retention engineering guide]({{ '/guides/advanced/retention-engineering/' | relative_url }}) covers cohorts and VIP rules, which help once your member list grows past a few dozen.
 
-Tell viewers about the Fan Club when they show interest. The moment after a private show,
-after a goal fills, or when a viewer asks how to see more works well.
-
-- In your bio and Topic, in one sentence.
-- On your social accounts and your link-in-bio.
-- As an offer with a reason: "if you liked that clip, members get the full set".
-
-## Price for renewal
-
-We recommend testing a lower price before you push a price up.
-
-Change one price at a time. Wait 2 full renewal cycles before you judge the result, because
-your members need time to notice a change.
-
-## Measure 4 numbers
+## Count 4 numbers
 
 - **New members per week.**
-- **Lapsed members per month.** Churn rate = members who did not renew ÷ members due to
-  renew.
+- **Lapsed members per month.** Churn rate = members who did not renew divided by members due to renew.
 - **Approximate recurring income:** members × tier price in tokens.
 - **Perk use:** do members open the posts and use the discounts?
 
-Example: 40 members on the 500-token tier gives 40 × 500 = 20,000 tokens a month. At
-Stripchat's stated value of USD 0.05 per token, that is 20,000 × USD 0.05 = USD 1,000 of
-token value. Use your own numbers and treat the result as a plan.
+Example: 40 members on the 500-token tier gives 40 × 500 = 20,000 tokens a month. At Stripchat's stated value of USD 0.05 per token, that is 20,000 × USD 0.05 = USD 1,000 of token value. Use your own numbers and treat the result as a plan.
+
+A quiet month is not proof that the club failed. Check the 4 numbers before you change a perk or a price, because a small club with steady renewals is a result worth keeping.
 
 ## Common mistakes
 
-- Promising perks you cannot deliver every month.
+- Promising perks you cannot deliver every month, including in your holiday month.
 - No welcome message, so a new member hears nothing for a week.
 - Launching the Fan Club, then never mentioning it again.
 - A price above the value the tier delivers.
 - Never changing a perk, so long-term members see nothing new.
 - Chasing new members while the ones about to renew go unnoticed.
+- A paid mass message sent without a plan, on a day when a free message would do.
 
 ## Checklist
 
 - [ ] Tiers designed; the middle tier is the best value.
 - [ ] Every perk is deliverable every month, including time off.
 - [ ] Welcome message written and saved.
-- [ ] Promotion plan for room, bio and social accounts.
+- [ ] Mass message plan set for the week.
+- [ ] Promotion plan for room, bio and Feed.
 - [ ] Churn counted each month.
 - [ ] One perk refresh scheduled.
 
 ## Sources
 
-- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 8 December 2026).
-- Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 3 December 2026).
-- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Stripchat Fan Club and how does it work?](https://support.stripchat.com/hc/en-us/articles/4410734539665-What-is-Stripchat-Fan-Club-and-how-does-it-work) (checked 17 December 2026).
+- Stripchat Help Centre — [What are mass messages](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
+- Stripchat Help Centre — [How to record your public shows and edit recordings](https://support.stripchat.com/hc/en-us/articles/33839519850385-How-to-record-your-public-shows-and-edit-recordings) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Feed?](https://support.stripchat.com/hc/en-us/articles/4410727958801-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

@@ -178,7 +178,7 @@ const evaluate = async (send, expression) => {
     `document.title + " | " + ((document.querySelector("h1") || {}).textContent || "")`
   );
   console.log("OFFLINE WARM:", warm);
-  if (!warm || !warm.includes("Retention Engineering")) {
+  if (!warm || !warm.includes("Retention")) {
     throw new Error("Offline warm page was not served by the service worker: " + warm);
   }
 

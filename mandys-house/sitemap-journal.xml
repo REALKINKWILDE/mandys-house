@@ -28,16 +28,20 @@ sitemap: false
   </url>
 {%- for c in site.data.categories %}
   {%- assign cposts = site.posts | where: 'category_slug', c.slug %}
-  {%- if cposts.size > 0 %}
+  {%- assign cpage_url = '/news/category/' | append: c.slug | append: '/' %}
+  {%- assign cpage = site.pages | where: 'url', cpage_url | first %}
+  {%- if cposts.size > 0 and cpage.sitemap != false and cpage.noindex != true %}
   <url>
-    <loc>{{ '/news/category/' | append: c.slug | append: '/' | absolute_url }}</loc>
+    <loc>{{ cpage_url | absolute_url }}</loc>
   </url>
   {%- endif %}
 {%- endfor %}
 {%- for p in site.posts %}
+  {%- if p.sitemap == false or p.noindex %}{% continue %}{% endif %}
   <url>
     <loc>{{ p.url | absolute_url }}</loc>
-    <lastmod>{{ p.date | date_to_xmlschema }}</lastmod>
+    {%- assign p_updated = p.updated | default: p.date %}
+    <lastmod>{{ p_updated | date_to_xmlschema }}</lastmod>
   </url>
 {%- endfor %}
 </urlset>

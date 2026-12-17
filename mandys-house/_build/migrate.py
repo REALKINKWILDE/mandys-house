@@ -180,8 +180,8 @@ def parse_source(path):
 
     Front matter is optional: sources without it keep the old behaviour where
     title and subtitle come from the leading H1 and italic line. Supported
-    keys are title, description, related (list) and date. Parsing is kept
-    deliberately small so the build needs no third-party YAML package.
+    keys are title, description, related (list), date and updated. Parsing is
+    kept deliberately small so the build needs no third-party YAML package.
     """
     raw = open(path, encoding="utf-8").read()
     meta = {}
@@ -234,6 +234,8 @@ def meta_tail(meta):
             lines.append("  - %s" % slug)
     if meta.get("date"):
         lines.append("date: %s" % meta["date"])
+    if meta.get("updated"):
+        lines.append("updated: %s" % meta["updated"])
     return lines
 
 
@@ -651,7 +653,7 @@ def compare_outputs(staged, current):
     return changed, added, removed
 
 
-GUIDE_META_KEYS = {"title", "description", "related", "date"}
+GUIDE_META_KEYS = {"title", "description", "related", "date", "updated"}
 GUIDE_DESC_MIN = 110
 GUIDE_DESC_MAX = 165
 GUIDE_FILENAME = re.compile(r"^(\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$")
@@ -773,6 +775,25 @@ def validate_guides():
                     dt.date.fromisoformat(date)
                 except ValueError:
                     errors.append("%s: invalid date %r" % (rel, date))
+
+            updated = meta.get("updated")
+            if updated is not None:
+                if not isinstance(updated, str) or not re.match(r"^\d{4}-\d{2}-\d{2}$", updated):
+                    errors.append("%s: invalid updated date (use YYYY-MM-DD)" % rel)
+                else:
+                    try:
+                        dt.date.fromisoformat(updated)
+                    except ValueError:
+                        errors.append("%s: invalid updated date %r" % (rel, updated))
+                    else:
+                        if (
+                            isinstance(date, str)
+                            and re.match(r"^\d{4}-\d{2}-\d{2}$", date)
+                            and updated < date
+                        ):
+                            errors.append(
+                                "%s: updated date %s predates date %s" % (rel, updated, date)
+                            )
 
             related = meta.get("related")
             if not isinstance(related, list) or not related:

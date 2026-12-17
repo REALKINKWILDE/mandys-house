@@ -28,6 +28,9 @@ into whatever you already use.
 
 ## Day 2 — profile
 
+Day 2 is the [profile guide]({{ '/guides/starter/build-your-profile/' | relative_url }}) in
+miniature: the bio, the Topic and the gallery each have a section there.
+
 - [ ] Write a one-sentence bio that says what your show is.
 - [ ] Set a Topic.
 - [ ] Upload a profile picture that looks like the room you'll actually stream from.
@@ -35,6 +38,10 @@ into whatever you already use.
 - [ ] Add at least five photos and one short video to your gallery.
 
 ## Day 3 — pricing
+
+The [pricing and tip menu guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})
+explains why each line is priced that way, and the
+[tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) give you menus to copy.
 
 - [ ] Build a tip menu with **actions**, not just prices.
 - [ ] Set a private-show rate per minute you won't resent.
@@ -52,6 +59,9 @@ into whatever you already use.
 
 ## Day 5 — first broadcast
 
+The [first broadcast walkthrough]({{ '/guides/starter/first-broadcast/' | relative_url }}) is
+the long version of today, including an opening script.
+
 - [ ] Broadcast for **30–45 minutes**, not four hours.
 - [ ] Greet people by name as they arrive.
 - [ ] Keep the mic on and talk even when it's quiet.
@@ -59,6 +69,10 @@ into whatever you already use.
 - [ ] Write down three things that felt awkward.
 
 ## Day 6 — review
+
+If the three numbers are flat, the
+[discovery guide]({{ '/guides/starter/getting-discovered/' | relative_url }}) covers tags,
+thumbnails and search.
 
 - [ ] Check the three numbers: viewers, tippers, revenue per hour.
 - [ ] Note which part of the stream people actually stayed for.

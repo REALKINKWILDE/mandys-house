@@ -2,7 +2,7 @@
 layout: page
 title: "Stripchat FAQ for new models"
 subtitle: "Short answers to the things that come up first."
-description: "FAQ for people starting on Stripchat: earnings, hours, safety, payouts, getting seen and what to expect in month one."
+description: "Straight answers to the questions new Stripchat models ask most: earnings, hours, safety, payouts, tax, equipment, getting seen and what month one is really like."
 permalink: /resources/faq/
 eyebrow: "FAQ"
 wide: true
@@ -40,7 +40,9 @@ prose_class: prose--wide
     <p>That's your call, and plenty of models build an audience without it. What matters
     is that your profile is honest about what viewers will get, so the people who arrive
     are the ones who want <em>your</em> show. Misleading presentation produces bad
-    reviews and chargebacks.</p>
+    reviews and chargebacks. The
+    <a href="{{ '/guides/starter/build-your-profile/' | relative_url }}">profile guide</a> covers
+    how to describe your show honestly.</p>
   </div>
 </details>
 
@@ -109,7 +111,9 @@ prose_class: prose--wide
   <div class="faq__body">
     <p>Always, and without apologising. "Not my thing — here's what I do instead" is a
     complete sentence. Models who enforce boundaries cleanly keep rooms longer than models
-    who get talked into things they resent.</p>
+    who get talked into things they resent. The
+    <a href="{{ '/guides/intermediate/chat-moderation/' | relative_url }}">chat moderation guide</a>
+    has scripts for saying no once and moving on.</p>
   </div>
 </details>
 
@@ -118,7 +122,9 @@ prose_class: prose--wide
   <div class="faq__body">
     <p>Not to start. Multistreaming sounds efficient and usually costs you quality and
     chat attention. Get one platform working before you split your focus — everything on
-    this site assumes Stripchat only.</p>
+    this site assumes Stripchat only. Read
+    <a href="{{ '/guides/starter/how-stripchat-works/' | relative_url }}">how Stripchat works</a>
+    before you add another platform.</p>
   </div>
 </details>
 
@@ -139,7 +145,9 @@ prose_class: prose--wide
   <div class="faq__body">
     <p>Longer than the people selling courses imply, and less long than it feels in week
     two. Give it a full quarter of consistent, reviewed sessions before you judge the
-    results — and judge revenue per hour, not one bad night.</p>
+    results — and judge revenue per hour, not one bad night. The
+    <a href="{{ '/guides/starter/30-day-launch-plan/' | relative_url }}">30-day launch plan</a>
+    gives the first month a structure you can review.</p>
   </div>
 </details>
 

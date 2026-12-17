@@ -1,16 +1,31 @@
 ---
-description: "A four-week launch plan for a new Stripchat model: finish the profile, run the first streams, test one change a week, and review your numbers."
+title: "Your First Month on Stripchat: 30-Day Plan"
+description: "A realistic four-week launch plan: finish the profile, run your first streams, handle a quiet room with no viewers, track each week, and keep going past week 2."
 related:
   - first-broadcast
   - build-your-profile
   - tokens-pricing-tip-menu
-date: 2026-12-15
+  - understanding-stripscore
+date: 2026-12-17
 ---
-# 14. Your 30-Day Launch Plan (Capstone)
+# 14. Your First Month on Stripchat: 30-Day Plan
 
 *Phase: END · Guides 1–13, arranged into four weeks.*
 
-Follow the weeks in order. Each week assumes the work before it is finished. The goal for month one is a working system: a profile that explains your room, a schedule you can keep, and numbers you understand. Income is not the measure at this stage.
+Follow the weeks in order, because each one assumes the work before it is finished. The goal for month one is a working system. You want a profile that explains your room, a schedule you can keep and numbers you understand. Income is not the measure yet.
+
+## What month one looks like
+
+Plan for a quiet start: models commonly report 0 to 10 viewers in the first weeks, and month one often earns little. That is a cold room, an untrained score and an unfinished routine. A cold room is not proof that you are unattractive or bad at this.
+
+Month one often looks like this: quiet rooms, slow chat and income that arrives in waves. You are allowed to be new at this.
+
+Some models get lucky early: a clip travels, a regular arrives with tokens, and a good slot opens. Others take months. Both are normal, and luck is not a measure of beauty or effort.
+
+- **Normal looks like this**: a few viewers, slow chat, one small tip, a stream that ends on zero, and all four are ordinary.
+- **The score needs time**: Stripchat says your StripScore rises over time if you follow the listed factors consistently.
+- **Luck is uneven**: one model finds a generous regular in week 1 and another waits a season. Neither says anything about beauty or worth.
+- **Week 2 is often the hardest**: the new badge is still on and the novelty has gone. Do not judge the work in that week. Decide whether to stop only after 8 weeks, with 8 weeks of data.
 
 ## Before day one (once)
 
@@ -32,13 +47,13 @@ Follow the weeks in order. Each week assumes the work before it is finished. The
 - [ ] Fan Club tiers and perks defined.
 - [ ] Social accounts and link-in-bio page live; 2 or 3 teasers posted ([discovery guide]({{ '/guides/starter/getting-discovered/' | relative_url }})).
 
-**Do not stream yet.** Stripchat's Help Centre says the New Model Promotion starts after your first successful broadcast. Stripchat currently describes the promotion as up to 30 days and 80 streaming hours, and it ends when either limit is reached first. The clock starts on that first broadcast, so finish the profile, the Tip Menu and the schedule before you begin. Do not treat the 80 hours as a target to use up.
+Do not stream yet, because Stripchat's Help Centre says the New Model Promotion starts after your first successful broadcast. Your first broadcast includes 15 free minutes, and the 30-day window starts after 15 live minutes. Finish the profile, the Tip Menu and the schedule before you begin. The current limits and the starting score are in [how the new-model promotion works]({{ '/guides/starter/understanding-stripscore/' | relative_url }}). Week 1 is also the time to [plan the social funnel]({{ '/guides/intermediate/content-social-funnel/' | relative_url }}) that brings visitors to the room.
 
 ## Week 2 — First streams
 
 **Goal:** get comfortable live and learn the controls.
 
-- [ ] If someone else will appear on camera, complete the checks in [guide 3: Streaming With Other People]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) first.
+- [ ] If someone else will appear on camera, complete the checks in [how streaming with other people works]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) first.
 - [ ] Run 3 or 4 short streams at your posted times ([first-broadcast guide]({{ '/guides/starter/first-broadcast/' | relative_url }})).
 - [ ] Greet each arrival by name, and keep talking when the room is quiet.
 - [ ] Practise the flow: greet, ask, recommend, invite, deliver ([conversion guide]({{ '/guides/starter/converting-viewers/' | relative_url }})).
@@ -46,19 +61,23 @@ Follow the weeks in order. Each week assumes the work before it is finished. The
 - [ ] End each stream with the time of your next one.
 - [ ] Write 1 improvement after each stream.
 
-**Measure the week by streams finished,** not by takings. You are learning the controls.
+Measure the week by streams finished, not by takings, because you are learning the controls. A slow day does not mean you have failed.
+
+### If the room stays quiet in week 2
+
+Change one thing, then run 2 more streams before you judge it, because lighting and framing matter too ([stream production]({{ '/guides/intermediate/stream-production/' | relative_url }})). Work through the [quiet-week diagnostic table]({{ '/guides/intermediate/analytics-experimentation/' | relative_url }}) before you change more than one thing.
 
 ## Week 3 — Test 1 change
 
-**Goal:** find out whether one change moves revenue per hour.
+**Goal:** check whether one change moves revenue per hour.
 
 - [ ] Keep the schedule, and add 1 recurring segment ([retention guide]({{ '/guides/starter/retention-community/' | relative_url }})).
-- [ ] Change 1 price, such as one menu item or a Goal amount. Compare revenue per hour over a similar set of streams ([pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
-- [ ] Post 3 to 5 teasers this week ([discovery guide]({{ '/guides/starter/getting-discovered/' | relative_url }})).
+- [ ] Change 1 price, such as one menu item or a Goal amount. Compare revenue per hour over a similar set of streams.
+- [ ] Post 3 to 5 teasers this week.
 - [ ] Check which topics and teasers brought follows.
 - [ ] Greet regulars by name, and mention the Fan Club once per stream.
 
-**Measure the week with a before and after** for the one change.
+Measure the week with a before and after for the one change you made.
 
 ## Week 4 — Keep what works
 
@@ -67,14 +86,27 @@ Follow the weeks in order. Each week assumes the work before it is finished. The
 - [ ] Hold the same schedule, and add one "regulars' moment".
 - [ ] Promote the Fan Club with the perks you actually deliver.
 - [ ] Calculate weekly revenue per hour, returning viewers, and follows.
-- [ ] Check the factors in [guide 9: Understanding StripScore & Ranking]({{ '/guides/starter/understanding-stripscore/' | relative_url }}), and fix the weakest one.
+- [ ] Check the factors Stripchat lists, and fix the weakest one.
 - [ ] Plan month 2: 1 experiment for growth and 1 improvement to retention.
 
-**Measure the week by returning viewers** and by a completed review.
+Measure the week by returning viewers and by a completed review. Week 4 is a good moment to [plan your revenue after month one]({{ '/guides/advanced/business-model-strategy/' | relative_url }}).
+
+## Track inputs, not only results
+
+Results take weeks to move, but inputs move today and you control them.
+
+| Input | Target for month one |
+| --- | --- |
+| Streams finished | The number you planned |
+| Starts on schedule | Most of them |
+| Feed or social posts | 3 to 5 a week |
+| Tests run | 1 a week |
+
+Record them beside your results each week, so that a bad week shows whether the problem was the work or the luck.
 
 ## The weekly scoreboard
 
-Fill in this table each week. Four rows of honest numbers tell you more than a dashboard.
+Fill in this table each week, because 4 rows of honest numbers tell you more than a dashboard.
 
 | Week | Hours live | Tokens | Revenue/hr | Follows | Returning viewers | One change |
 |---|---|---|---|---|---|---|
@@ -86,17 +118,26 @@ Fill in this table each week. Four rows of honest numbers tell you more than a d
 ## Rules to never break
 
 - Use Stripchat only. Do not make off-platform arrangements, and do not accept payment other than tokens.
-- Do not promote other adult streaming sites or payment services.
+- Do not promote other adult streaming sites, payment services or subscription sites.
 - Everyone on camera must be 18 or older, verified, and consenting, every time.
 - Do not put personal information on your profile or social accounts.
-- Take your days off. Stripchat's StripScore article states that days off carry no penalty.
+- Take your days off, because Stripchat's StripScore article states that days off carry no penalty.
 
 ## After month one
 
-After 4 weeks you will know 4 things. You will know which schedule you can hold, which menu items sell, and what a private show converts like. You will also know whether your sound and picture hold up. Then repeat the loop each month. Change 1 variable, measure it, and keep what works. Drop anything you kept only because a guide told you to.
+After 4 weeks you will know which schedule you can hold, which menu items sell, and what a private show converts like. You will also know whether your sound and picture hold up. Then repeat the loop each month: change 1 variable, measure it, and keep what works. Drop anything you kept only because a guide told you to. If money is a real problem, a backup plan is sensible, and that is not failure. To [pace yourself past month one]({{ '/guides/advanced/longevity-sustainability/' | relative_url }}), plan rest before the next 4 weeks start.
+
+## Checklist
+
+- [ ] All 4 weeks complete, or reviewed honestly if one was missed.
+- [ ] Schedule held for at least 3 of the 4 weeks.
+- [ ] One test run, judged on revenue per hour.
+- [ ] Inputs recorded beside results every week.
+- [ ] One change chosen for month 2.
+- [ ] A plan for a quiet week that does not add hours.
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [What is a promo period for new models](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What is a promo period for new models](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

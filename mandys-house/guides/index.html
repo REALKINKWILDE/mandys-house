@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Guides"
-description: "Starter, intermediate and advanced guides for Stripchat models, plus a dedicated My.Club pathway and a staying-safe track."
+title: "Stripchat guides in reading order"
+description: "Stripchat guides in reading order: starter, intermediate and advanced levels for new models, plus the My.Club pathway and the staying-safe track."
 permalink: /guides/
 ---
 {%- assign all_guides = site.guides | where_exp: 'g', 'g.level != nil' %}
@@ -19,7 +19,7 @@ permalink: /guides/
           </ol>
         </nav>
         <p class="opener__kicker">The curriculum</p>
-        <h1 class="opener__title">Every guide, in reading order</h1>
+        <h1 class="opener__title">Every Stripchat guide, in reading order</h1>
         <p class="opener__lede">
           {{ all_guides.size }} Stripchat guides, plus a separate safety track and a My.Club
           pathway. Start at the beginning if you have never broadcast; skip to whichever level
@@ -185,11 +185,11 @@ permalink: /guides/
 
     <aside class="callout">
       <strong>Not sure where you fit?</strong>
-      If you have never broadcast, start at
-      <a href="{{ '/guides/starter/how-stripchat-works/' | relative_url }}">guide 1</a>. If you've
-      streamed for a month or more, the
+      If you have never broadcast, start with
+      <a href="{{ '/guides/starter/how-stripchat-works/' | relative_url }}">How Stripchat Works</a>.
+      If you've streamed for a month or more,
       <a href="{{ '/guides/intermediate/persona-brand-positioning/' | relative_url }}"
-        >intermediate series</a
+        >Finding Your Niche and Persona</a
       >
       will save you the guesswork.
     </aside>

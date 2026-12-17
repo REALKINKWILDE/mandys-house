@@ -51,7 +51,9 @@ layout: default
           <span class="article__dateline-set">
             <span>{{ page.reading_time }} min read</span>
             <span aria-hidden="true">·</span>
-            <span>Mandy’s House</span>
+            <a href="{{ site.author.profile | default: '/about/stephen/' | relative_url }}"
+              >Mandy’s House</a
+            >
           </span>
         </p>
       </div>

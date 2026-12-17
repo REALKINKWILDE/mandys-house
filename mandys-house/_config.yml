@@ -97,7 +97,6 @@ kramdown:
 
 # ── Plugins (official + well-maintained) ───────────────────
 plugins:
-  - jekyll-seo-tag
   - jekyll-feed
   - jekyll-redirect-from
   - jekyll-paginate-v2
@@ -106,11 +105,12 @@ plugins:
 social:
   name: "Mandy’s House"
   # Emitted as `sameAs` in the site's structured data, which is how a search
-  # engine ties this domain to the accounts that speak for it.
+  # engine ties this domain to the accounts that speak for it. Brand accounts
+  # only: the founder's personal profile belongs on the Person entity
+  # (`author.sameAs`), not on the Organization.
   links:
     - "https://t.me/mandyshousechannel"
     - "https://www.reddit.com/r/mandyshouse/"
-    - "https://stripchat.com/user/kinkwilde"
 
 logo: /assets/img/logo.svg
 image: /assets/img/og.png
@@ -146,11 +146,6 @@ ui:
 
   # One-line notice above the header. Leave the string empty to remove the bar.
   notice: "This website is still under construction, so pages and guides may change."
-
-# ── Defaults for the SEO tag ───────────────────────────────
-seo:
-  type: WebSite
-  name: "Mandy’s House"
 
 # ── Journal photography ────────────────────────────────────────────────────
 # One canonical list, indexed by the article's edition number. The listing
