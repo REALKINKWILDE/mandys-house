@@ -416,11 +416,9 @@
     bar.appendChild(count);
     bar.appendChild(meter);
     bar.appendChild(actions);
-    if (heading) {
-      heading.parentNode.insertBefore(bar, heading.nextSibling);
-    } else {
-      firstList.parentNode.insertBefore(bar, firstList);
-    }
+    var lists = prose.querySelectorAll("ul.task-list, ol.task-list");
+    var lastList = lists.length ? lists[lists.length - 1] : firstList;
+    lastList.parentNode.insertBefore(bar, lastList.nextSibling);
 
     /* Print-only header: name, address, printed date and count. */
     var printHead = doc.createElement("div");
