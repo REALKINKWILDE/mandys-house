@@ -86,6 +86,10 @@ Read this list and mark each:
 - [ ] I have not promoted a third-party brand in my room or profile.
 - [ ] My records are current enough to file tax later.
 
+One box is worth acting on today. If any menu item is one you would not be glad to perform
+on a bad night, remove it now. By listing an item you agree in advance to perform it whenever
+it is paid, and the Community Guidelines list not performing a paid menu item as a violation.
+
 Any unticked box is next month's work, before anything new.
 
 ## The tax and records reminder
@@ -129,6 +133,7 @@ without changing your mind.
 ## Sources
 
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 3 December 2026).
 - Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 3 December 2026).

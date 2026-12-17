@@ -4,7 +4,7 @@ level: starter
 order: 6
 subtitle: "Use the built-in profile fields, not custom themes."
 description: "Build a profile with a clear bio, a described Tip Menu, an avatar within the rules, and the identity fields you set yourself."
-reading_time: 12
+reading_time: 13
 related:
   - getting-discovered
   - stream-production
@@ -39,6 +39,8 @@ Each field is easier to write after the ones above it, so complete the list befo
 7. **Upload an avatar and cover** that follow the image rules below.
 
 Some fields come from your documents, and some can only be changed by Support. Check the identity fields section below as you work through the list.
+
+Step 2 is a promise as well as a price list. Stripchat treats a paid Tip Menu item that you do not perform as a violation. List only activities you would happily perform ([the Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
 
 ## Write the bio
 
@@ -191,6 +193,7 @@ When the profile is ready, [run your first broadcast]({{ '/guides/starter/first-
 
 - [ ] Bio: opening line, niche, show, schedule, one call to action.
 - [ ] Tip Menu fully described and priced.
+- [ ] Every item on my Tip Menu is one I would happily perform.
 - [ ] Goal and Topic set.
 - [ ] Background uploaded.
 - [ ] Avatar and cover uploaded, within the rules and size limits.
@@ -212,7 +215,7 @@ When the profile is ready, [run your first broadcast]({{ '/guides/starter/first-
 - Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 17 December 2026).
 - Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) and [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).
 - Stripchat Help Centre — [Categories and how to appear in them](https://support.stripchat.com/hc/en-us/articles/5757641018513-Categories-and-how-to-appear-in-them) (fixed and custom categories, languages and the age category; checked 17 December 2026).
 - Stripchat Help Centre — [How can I change my gender?](https://support.stripchat.com/hc/en-us/articles/53145958257937-How-can-I-change-my-gender) and [How do I get listed in the Trans category?](https://support.stripchat.com/hc/en-us/articles/50620417187473-How-do-I-get-listed-in-the-Trans-category) (checked 17 December 2026).
 - Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).

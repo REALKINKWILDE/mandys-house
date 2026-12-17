@@ -47,7 +47,9 @@ question with an easy answer.
 thing you would do with an audience.
 
 **Use the low-energy menu.** A shorter, gentler set of offers for nights when you are tired. It is a real
-tool, and having it prepared is the point.
+tool, and having it prepared is the point. Check it before you go live. By listing an item you agree in
+advance to perform it whenever a viewer pays, so remove anything you could not happily deliver while
+tired. The low-energy menu is shorter, not weaker on that promise.
 
 **End early, cleanly.** "That's me for tonight — back Thursday as usual." A short night is not a failure;
 a resentful three hours is.
@@ -92,5 +94,7 @@ other reasons.
 ## Sources
 
 - Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
 - Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).

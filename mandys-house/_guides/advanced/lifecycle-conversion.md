@@ -4,7 +4,7 @@ level: advanced
 order: 2
 subtitle: "Meet each viewer where they are, then move them one step."
 description: "Write offers and messages for each viewer stage, from first visit to lapsed member, and move each viewer one step at a time."
-reading_time: 7
+reading_time: 8
 related:
   - converting-viewers
   - retention-community
@@ -50,7 +50,7 @@ The [converting viewers guide]({{ '/guides/starter/converting-viewers/' | relati
 - **Member or VIP:** recognition, early access, and a say in the next show.
 - **Lapsed:** a welcome back with no guilt attached.
 
-Paid offers create an obligation. [The Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) covers what you must do with a paid request. A private show rating appears after 10 ratings ([how StripScore lists it]({{ '/guides/starter/understanding-stripscore/' | relative_url }})).
+Paid offers create an obligation. Stripchat's Tip Menu article says a model must perform an item once a viewer pays for it. Listing an item is an agreement in advance, so list only activities you are happy to do and could deliver on a low-energy day. Not performing a paid item is a violation. The [offer architecture guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) covers the rule and the refund route. The [starter Tip Menu guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) covers the basics. A private show rating appears after 10 ratings ([how StripScore lists it]({{ '/guides/starter/understanding-stripscore/' | relative_url }})).
 
 ## Turn a returning lurker into a first buyer
 
@@ -60,7 +60,7 @@ You can switch Personal Offers on in My Details. An active offer gives the viewe
 
 Read the counters in the Personal Offers panel. They show how many offers were shown and how many were activated. A low activation count is a fact about the offer, not about your worth. The [analytics guide]({{ '/guides/intermediate/analytics-experimentation/' | relative_url }}) shows how to compare one month with the next. Check the counters once a month, and change one thing at a time.
 
-Prepare one small paid step first. A clear Tip Menu with prices you will honour does that work. Stripchat's Tip Menu article says you can list up to 50 activities and save 5 presets.
+Prepare one small paid step first. A clear Tip Menu with prices you will honour, and items you are happy to perform, does that work. Stripchat's Tip Menu article says you can list up to 50 activities and save 5 presets.
 
 ## Messages for each stage
 
@@ -159,4 +159,4 @@ The step that already converts is the comfortable place to work. The largest dro
 - Stripchat Help Centre — [What is Stripchat Fan Club and how does it work](https://support.stripchat.com/hc/en-us/articles/4410734539665-What-is-Stripchat-Fan-Club-and-how-does-it-work) (checked 17 December 2026).
 - Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
 - Stripchat Help Centre — [Private show rating and how to get it](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (not performing a paid Tip Menu item is a violation; checked 17 December 2026).

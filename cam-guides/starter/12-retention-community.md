@@ -100,7 +100,7 @@ Retention work can fill every hour you give it. Set the end of the stream before
 
 - Close the stream with the same words each time, and stop answering messages at a set point.
 - Take the days off you scheduled, because Stripchat's StripScore article states that days off carry no penalty.
-- Decline a request you do not want, because a short "not tonight" costs less than resentment and 2 weeks away.
+- Decline a request outside your Tip Menu, because a short "not tonight" costs less than resentment and 2 weeks away.
 - Keep friends, sleep and interests outside the work.
 
 You are allowed to stop for tonight and return.

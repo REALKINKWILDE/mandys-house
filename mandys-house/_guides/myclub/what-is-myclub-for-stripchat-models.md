@@ -53,7 +53,7 @@ My.Club's Help Centre lists 9 creator income streams. The list covers membership
 
 ## How much of the money you keep
 
-Creators keep 80% of membership fees, tips and content sold through Messages, and My.Club publishes no rate for the other 6 income sources. Check the current terms before you price one of those 6 features.
+Creators keep 80% of membership fees, tips and content sold through Messages, and the 80% share applies only where My.Club names it. For the other 6 income sources, check the current terms before you price one of them.
 
 The 80% figure is a share, not a take-home amount, because payout fees, minimums and tax come after it.
 

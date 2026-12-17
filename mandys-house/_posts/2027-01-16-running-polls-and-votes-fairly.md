@@ -6,7 +6,7 @@ category: "Retention"
 category_slug: retention
 day: 137
 description: "Polls are one of the cheapest ways to make a room feel like a group rather than an audience. Here is how to run votes fairly and keep them fun."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 Polls are one of the cheapest ways to make a room feel like a group rather than an audience. On
@@ -33,7 +33,10 @@ settle "what happens next" without anyone being the villain.
 
 **3. The Tip Menu vote.**
 Two or three options, each a menu item. The vote costs tokens, which means it is a genuine
-preference rather than a free opinion. Use this when the outcome is work for you.
+preference rather than a free opinion. Use this when every option is work you would be glad
+to do, because each one is a menu item. Whichever option is paid for must be performed; the
+Community Guidelines list not performing a paid menu item as a violation. Do not put an
+option on the ballot that you are hoping will lose.
 
 **4. The Feed poll.**
 Post two options on the Feed, which reaches users who have you in their Favorites, and count
@@ -105,10 +108,12 @@ The value is not the answer. It is the act of asking.
 - [ ] Result honoured.
 - [ ] Poll closed.
 - [ ] Tie rule decided in advance.
+- [ ] Every Tip Menu vote option is one I would be glad to perform.
 - [ ] Results noted for future planning.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
 - Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 3 December 2026).

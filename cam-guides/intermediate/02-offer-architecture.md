@@ -39,7 +39,7 @@ No viewer buys every rung, so make each rung obvious, affordable and worth takin
 
 ### Rungs 1 and 2: tips and menu items
 
-Keep these easy to buy, with a low price and a description that tells the viewer what happens next. These small sales build the habit of spending on you. The Tip Menu article says you can add up to 50 custom activities, while the Broadcasting overview page says up to 30. Check the counter in My Show Controls before you build a menu longer than 30. A 30-item menu is easy to write and hard to buy from, so we recommend 12 to 18 items.
+Keep these easy to buy, with a low price and a description that tells the viewer what happens next. These small sales build the habit of spending on you. The Tip Menu article says you can add up to 50 custom activities, while the Broadcasting overview page says up to 30. Check the counter in My Show Controls before you build a menu longer than 30. A 30-item menu is easy to write and hard to buy from, so we recommend 12 to 18 items you are happy to perform.
 
 Once you see where viewers pause, the pricing guide shows how to test prices and set the menu in bands. Change 1 band at a time, then watch the number of purchases and the revenue per hour.
 
@@ -95,13 +95,18 @@ A ladder that depends on a non-nude public room needs the Flirting Mode rules fi
 
 ## The Tip Menu rule that limits every rung
 
-The rule and what follows from it are in [the Tip Menu rule new models miss]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}). Three practical points apply to every rung:
+Stripchat's Tip Menu article says a model is obliged to perform an activity after a viewer pays for it through the Tip Menu. The Community Guidelines list not performing items from your public or private tip menu as a violation. The guidelines also say that by listing an item you agree in advance to perform it whenever it is paid for.
 
-- Offer only what you are willing and able to do, including on a bad day.
-- If you cannot perform a tipped item, agree an alternative with the viewer or refund the tokens.
-- Use the platform's refund tool, not a private arrangement.
+That rule is a design constraint for every rung, not a warning to add at the end. We recommend you list only activities you are genuinely happy to perform and could deliver on a bad or low-energy day. Never list an activity you dread, resent, or would avoid.
 
-Stripchat lets you refund tokens received in the last 20 minutes from your Earnings page. A transaction older than 20 minutes cannot be refunded, so answer a request you cannot fill while the window is open. Accepting payment other than tokens for platform activity is prohibited, and a missed item settled by transfer breaks that rule too.
+- **Build each rung from that list.** Rungs 1 and 2 hold small items you will always deliver. Higher rungs hold formats you can describe and perform for the whole booked time.
+- **Do not let a price overrule your limits.** A high token price does not make a disliked activity easier to perform. An anchor at 100 tokens must be an activity you would gladly do at 10.
+- **If you cannot perform a tipped item, agree an alternative or refund.** The Community Guidelines give 2 options: agree an alternative with the viewer, or refund. If the viewer does not accept the alternative, refund. Stripchat lets you refund tokens received in the last 20 minutes from your Earnings page. A transaction older than 20 minutes cannot be refunded, so answer a request you cannot fill while the window is open.
+- **Use the platform's refund tool, not a private arrangement.** Accepting payment other than tokens for platform activity is prohibited. A missed item settled by transfer breaks that rule too.
+
+Requests outside the menu are a different case. The Community Guidelines say you choose whether to accept or refuse one. You are never obliged to take on a request you do not want to perform. Once you say yes and the viewer pays, it becomes a commitment.
+
+Stripchat's Chargeback protection article also lists a model's refusal or inability to deliver a promised show among the exceptions where Stripchat may deduct tokens. The Tokens Refund Policy says a tip is refundable only when the model and the viewer agreed the exact request and the token amount. Write each item clearly, so the agreement is easy to check. The same policy accepts a complaint within 48 hours, so a refund request can arrive after the 20-minute refund window has closed.
 
 A short menu you can always honour is worth more than a long menu you dread.
 
@@ -146,7 +151,7 @@ The starter guide on [turning viewers into paying fans]({{ '/guides/starter/conv
 |---|---|---|
 | Free rung | conversation and the public show | you go live |
 | Tips | greeting by name, song choice, a small request | your first week |
-| Tip Menu | wheel, dare, toy control, an extended request | you have descriptions written |
+| Tip Menu | wheel, dare, toy control, an extended request | you have descriptions written for items you are happy to perform |
 | Private show | per-minute rate, described before it starts | viewers ask for time alone |
 | Album | one paid set, mentioned in the room | you hold 1 finished set |
 | Fan Club | 3 tiers with perks you can deliver every month | you can deliver monthly perks |
@@ -161,13 +166,13 @@ These are options to adapt, not a sequence to finish in one week. Let the ladder
 - Offers with no description, which create doubt.
 - Leaving out the recurring rung.
 - Settling a missed menu item off the platform, which breaks the rules.
-- Listing an item at a price you would only accept in a good mood.
+- Listing an item you would perform only in a good mood, or would resent on a low-energy day.
 
 ## Checklist
 
 - [ ] Ladder mapped from free chat to recurring income.
 - [ ] Each rung has a price and a description.
-- [ ] Every offer is one I will actually perform.
+- [ ] Every menu item is one I would happily perform on a bad day.
 - [ ] Refund route found on my Earnings page.
 - [ ] One bundle defined with a price a viewer can work out.
 - [ ] Private show described, with expectations stated.
@@ -178,8 +183,10 @@ These are options to adapt, not a sequence to finish in one week. Let the ladder
 
 - Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (up to 50 custom activities; checked 17 December 2026).
 - Stripchat Help Centre — [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (Tip Menu counter shows up to 30 custom options; checked 17 December 2026).
-- Stripchat Help Centre — [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (not performing a paid Tip Menu item is a violation; agree an alternative or refund; checked 17 December 2026).
 - Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
+- Stripchat Help Centre — [Tokens Refund Policy](https://support.stripchat.com/hc/en-us/articles/12809525558417-Tokens-Refund-Policy) (48-hour complaint window, and tips refundable only with a clear agreement on the exact request and amount; checked 17 December 2026).
+- Stripchat Help Centre — [Chargeback protection](https://support.stripchat.com/hc/en-us/articles/4410727783569-Chargeback-protection) (exceptions include a model's refusal or inability to deliver a promised show; checked 17 December 2026).
 - Stripchat Help Centre — [How to use Personal Offers](https://support.stripchat.com/hc/en-us/articles/32545004774289-How-to-use-Personal-Offers) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Stripchat Ticket show?](https://support.stripchat.com/hc/en-us/articles/4410734542609-What-is-Stripchat-Ticket-show) (checked 17 December 2026).
 - Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).

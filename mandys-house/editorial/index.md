@@ -89,8 +89,8 @@ and no influence on what gets written. The [support page]({{ '/support/' | relat
 lists the free ways to help. Any change to funding will be disclosed on the page where it
 appears, in plain language.
 
-We do not publish invented earnings figures, star ratings, reader counts or testimonials from
-people we cannot verify. Where there is no evidence, we say so rather than filling the gap.
+We do not publish invented quotes, ratings or reader counts, or testimonials from people we
+cannot verify. Where there is no evidence, we say so rather than filling the gap.
 
 ## Corrections
 

@@ -22,8 +22,9 @@ They are not neutral. An unbought item:
 - **Dilutes attention.** Every extra line makes the good line harder to find.
 - **Signals confusion.** A menu that tries to be everything reads as a menu that knows
   nothing.
-- **Creates obligations you forgot.** A tipped item is expected to be performed. An item you
-  have not thought about in six months is a small trap.
+- **Creates obligations you forgot.** A tipped item must be performed; the Community
+  Guidelines list not performing one as a violation. An item you have not thought about in
+  six months is a small trap.
 - **Misleads about your range.** People infer what you do from what you list.
 
 Stripchat allows up to **50 activities**, which is a technical maximum, not a target. Most
@@ -136,6 +137,7 @@ attached.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
 - Stripchat Help Centre — [What is the Private menu?](https://support.stripchat.com/hc/en-us/articles/4410727717265-What-is-the-Private-menu) (checked 3 December 2026).

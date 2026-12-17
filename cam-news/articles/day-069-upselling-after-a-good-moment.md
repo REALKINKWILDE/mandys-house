@@ -71,8 +71,8 @@ The pattern: **the upsell extends the pleasure they just had**. It does not swit
 
 The single biggest improvement to upselling is not a better line — it is a clearer menu.
 Stripchat's Tip Menu is interactive: users select an activity and pay at the same time, and
-you are expected to perform what was paid for. That means the menu can carry the ask so you
-do not have to.
+you must perform what was paid for. That means the menu can carry the ask so you do not have
+to.
 
 A well-built menu lets you say "it's on the menu" and move on. No negotiation, no awkward
 price conversation, no pressure. The menu is the salesperson; you are the host.
@@ -93,7 +93,10 @@ Each is one sentence, names the thing, and stops.
 
 A few honesty rules that protect you:
 
-- **Only offer what you will perform.** A menu item is a commitment.
+- **Only offer what you would be glad to perform.** A menu item is a commitment. The
+  Community Guidelines say that by listing an item you agree in advance to perform it
+  whenever it is paid, and that not performing it is a violation. An upsell that points at a
+  line you dread is a trap you set for yourself.
 - **Only offer what exists.** "The album" must be published, not planned.
 - **Do not invent scarcity.** If the offer will be there tomorrow, do not say it will not.
 - **Do not promise escalation.** "And then it gets wild" is a claim about the future that
@@ -121,6 +124,7 @@ costs nothing and compounds for years.
 - [ ] Upsell only after a moment has fully landed.
 - [ ] One sentence, one specific thing.
 - [ ] Never offer what you will not perform.
+- [ ] Every item I upsell is one I would be glad to perform on a bad night.
 - [ ] No uninvited private-message selling.
 - [ ] Menu carries the price, not you.
 - [ ] Five ready-made lines written down.
@@ -128,6 +132,7 @@ costs nothing and compounds for years.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 3 December 2026).
 - Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 3 December 2026).

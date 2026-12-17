@@ -108,11 +108,14 @@ creates a habit. The habit is worth more.
 Urgency cuts both ways. A viewer may tell you the offer expires, or that they will only tip
 if you do something now. That is their urgency, not yours.
 
-- **You can decline.** No deadline obliges you.
-- **You can wait.** "I'll do that on Saturday" is a complete answer.
-- **You can refund.** Stripchat's Help Centre describes refunding tokens to a viewer within
-  20 minutes from the Earnings page. That button removes the trap of feeling committed to
-  something you no longer want to do.
+- **A request outside the menu, you can decline.** No deadline obliges you.
+- **A paid menu item is already a promise.** If you listed it, the Community Guidelines say
+  you agreed to perform it whenever it is paid. Deferring to a stated time — "I'll do that on
+  Saturday" — is fine. Dropping it is not.
+- **If you cannot perform a paid item,** agree an alternative with the user or refund. If the
+  user does not accept the alternative, refund within **20 minutes** from the Earnings page.
+- **The cleanest fix is at the menu.** A line you would perform on a bad night is never a
+  trap, however hard a viewer pushes.
 
 ## The long view
 
@@ -127,11 +130,13 @@ of fake ones gives you a room that checks.
 - [ ] Discount windows treated as windows, not suggestions.
 - [ ] No "only tonight" unless it is only tonight.
 - [ ] Real limits named instead of invented ones.
-- [ ] Refund route known and used when needed.
+- [ ] Menu lists only items I would perform on a bad night.
+- [ ] Alternative-or-refund route known.
 - [ ] Anticipation built through schedule, not countdowns.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
 - Stripchat Help Centre — [How to set a temporary discount on Private shows?](https://support.stripchat.com/hc/en-us/articles/11750390801553-How-to-set-a-temporary-discount-on-Private-shows) (checked 3 December 2026).
-- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 3 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).

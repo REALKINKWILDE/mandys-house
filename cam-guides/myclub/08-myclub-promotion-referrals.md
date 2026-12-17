@@ -57,13 +57,13 @@ We recommend 2 or 3 teasers before you share the club. Each needs one clear phot
 
 ## Use the Discover page and hashtags
 
-My.Club's Help Centre describes a **Discover** page with three parts: Posts, Hashtags and Special Requests. The same article says featured posts come from publishing content, adding hashtags and enabling your Request Menu. My.Club gives no ranking formula and no promise of placement.
+My.Club's Help Centre describes a **Discover** page with three parts: Posts, Hashtags and Special Requests. The same article says featured posts come from publishing content, adding hashtags and enabling your Request Menu. Treat Discover placement as extra, not a promise. If you enable the Request Menu for discovery, list only requests you are happy to deliver. My.Club refunds a purchased request automatically if you miss its delivery period ([ways to earn on My.Club]({{ '/guides/myclub/myclub-earning-features/' | relative_url }})).
 
 My.Club's blog adds how the 2 tabs work. The New tab updates in real time, and the Top tab updates once a day. The blog also says more teaser posts during the day give a teaser more chances in both tabs. Treat that as My.Club's description of its own page, not a ranking formula.
 
-My.Club's article asks creators to add hashtags, but gives no list of successful tags. We recommend 3 to 5 tags per post, written as words a fan would type. Reuse the same tags each week.
+My.Club's article asks creators to add hashtags. We recommend 3 to 5 tags per post, written as words a fan would type. Reuse the same tags each week.
 
-My.Club publishes no traffic figure for Discover. Build your plan on links you share yourself, and treat Discover as extra.
+Build your plan on links you share yourself, and treat Discover as extra.
 
 ## Announce each post on X
 
@@ -149,7 +149,7 @@ Bought followers, bought members and bot comments make your numbers unusable. A 
 
 ## Do not expect guaranteed traffic
 
-My.Club publishes no traffic figure for any of these tools, and promises no member count, ranking or income.
+No tool here promises a member count, ranking or income.
 
 One more route runs without you. The [guide on the Digital Twin and AI tools]({{ '/guides/myclub/myclub-digital-twin/' | relative_url }}) explains how the Twin chats with visitors and offers membership to non-subscribers. Treat the Twin as another route with no promised result.
 
@@ -159,7 +159,7 @@ Member counts move in steps, not a smooth line. A week with no new members can h
 
 Some creators grow quickly because they already had an audience, because a larger account shared their link, or because one clip travelled. Their first month is not yours. Someone else's fast growth is not a verdict on your content, your prices or your looks.
 
-Slow starts are normal: slow months, waiting for regulars, and income that arrives in waves. My.Club publishes no figures for member growth. A slow period is not proof that you failed or that your content is wrong. You are allowed to be new at this.
+Slow starts are normal: slow months, waiting for regulars, and income that arrives in waves. A slow period is not proof that you failed or that your content is wrong. You are allowed to be new at this.
 
 [Content and social funnel]({{ '/guides/intermediate/content-social-funnel/' | relative_url }}) maps where joins come from, and [retention and community]({{ '/guides/starter/retention-community/' | relative_url }}) covers what keeps them.
 

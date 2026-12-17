@@ -6,7 +6,7 @@ category: "Monetisation"
 category_slug: monetisation
 day: 80
 description: "One big tipper can empty a room without meaning to. How to reward big spenders and still keep the rest of the chat talking and tipping."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
 A generous viewer can quietly hollow out a room. It is not their fault and it is rarely
@@ -80,21 +80,34 @@ Ways to keep it healthy:
 
 ## When a request is too long
 
-You are allowed to decline, shorten, or defer. Scripts:
+A request that is **not** on your Tip Menu is yours to accept or refuse. You can shorten it,
+move it later, or say no before any tokens change hands.
 
-- **Shorten:** "That's a twenty-minute thing and we've got ten — want the short version now,
-  or save it for Saturday?"
-- **Defer:** "I'll do that at the end of the stream so everyone can see it."
-- **Decline:** "That's not something I do. Happy to refund you for it."
+A Tip Menu item is different. Stripchat's Community Guidelines say that by listing an item,
+you agree in advance to perform it whenever it is paid for. If a big tipper buys a long menu
+item, you owe them that item, not a shorter version of it.
 
-The refund route matters: Stripchat's Help Centre describes refunding tokens to a viewer
-within **20 minutes** from the Earnings page. Knowing that button exists makes declining much
-easier, because nobody is trapped.
+If you genuinely cannot perform a paid item, the guidelines give you two routes: agree an
+alternative with the user, or refund. If the user does not accept the alternative, refund.
+The Help Centre lets you refund tokens to a viewer within **20 minutes** from the Earnings
+page, so nobody is trapped. That refund is for the times you cannot perform, not a way to
+undo a sale you regret.
+
+Scripts:
+
+- **Shorten, before payment:** "That's a twenty-minute thing and we've got ten — want the
+  short version instead, or save it for Saturday?"
+- **Defer a paid item:** "I'll do that at the end of the stream so everyone can see it."
+- **Cannot perform a paid item:** "I can't do that after all. I can offer you X instead, or
+  refund your tokens."
+- **Decline a request that is not on the menu:** "That's not something I do."
 
 ## Protecting yourself
 
 Big tippers can become pressure. Keep these lines intact:
 
+- **The menu is the first boundary.** Only list items you would be glad to perform on a
+  bad night. A short, honest menu leaves nothing for a big tipper to buy that you dread.
 - **Limits do not have a price.** Not higher tips, not longer subscriptions.
 - **No off-platform payment** for platform activity — the Help Centre is explicit that this
   is prohibited.
@@ -114,13 +127,14 @@ second.
 - [ ] Attention rotated after every long request.
 - [ ] New arrivals greeted by name.
 - [ ] King threshold set; leaderboard visibility chosen deliberately.
-- [ ] Decline and refund scripts ready.
+- [ ] Alternative-or-refund script ready for a paid item.
 - [ ] Boundaries stated once, plainly, when tested.
 - [ ] Mute and block used without hesitation when needed.
 
 ## Sources
 
 - Stripchat Help Centre — [Kings and top tippers in your room](https://support.stripchat.com/hc/en-us/articles/4410734421393-Kings-and-top-tippers-in-your-room) (checked 3 December 2026).
-- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 3 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
 - Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).

@@ -42,8 +42,15 @@ miniature: the bio, the Topic and the gallery each have a section there.
 The [pricing and tip menu guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})
 explains why each line is priced that way, and the
 [tip menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) give you menus to copy.
+The rule to read first: Stripchat's
+[Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines)
+say that by listing an item you agree in advance to perform it whenever it is paid for, and
+that not performing an item from your Tip Menu is a violation (checked 17 December 2026).
 
-- [ ] Build a tip menu with **actions**, not just prices.
+- [ ] Build a Tip Menu with **actions**, not just prices, using only items you are happy to
+  perform.
+- [ ] Run every Tip Menu row through the happy-to-do test: could I deliver this on a bad day?
+  Delete any row you would dread.
 - [ ] Set a private-show rate per minute you won't resent.
 - [ ] Decide your group and ticket show prices.
 - [ ] Set a first Goal that's genuinely reachable in one session.

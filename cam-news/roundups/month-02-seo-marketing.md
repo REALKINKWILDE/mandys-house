@@ -65,10 +65,15 @@ Carry forward: a profile that tells the truth in searchable words, seven Custom 
 actually use, and one social funnel you can sustain. Next month turns attention into
 revenue — pricing, menu structure and the offers that make a regular out of a visitor.
 
+When you build that menu, remember what it is: a list of promises. By listing an item you
+agree in advance to perform it whenever it is paid, and not performing it is a violation in
+Stripchat's Community Guidelines. List only what you would be glad to perform on a bad day.
+
 ## Sources
 
 - Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
 - Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 3 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
 - Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).

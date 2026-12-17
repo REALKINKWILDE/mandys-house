@@ -60,8 +60,8 @@ decision made in a bad week.
 
 Common claims, and what to do with them:
 
-**"Top models earn X."** That is the top of a wide distribution. Ask for the median, which nobody
-publishes.
+**"Top models earn X."** That is the top of a wide distribution. Ask what a typical month looks like
+for a model at your hours, and how the figure was calculated.
 
 **"Our models keep 80%."** Ask of what, before or after which costs, and whether it applies to all
 packages. Compare the structure, not the headline.
@@ -98,8 +98,8 @@ A move with a larger audience and worse terms can be better. Neither can be know
 ## The honest summary
 
 Platforms compete on structure and features, and they market on outliers. The rational approach is to
-read the documents, browse the rooms, understand the switching cost, and treat any "we pay more" claim
-as unverified until you have seen the mechanism behind it.
+read the documents, browse the rooms, understand the switching cost, and check any "we pay more" claim
+against the payout structure before you commit.
 
 ## Checklist
 

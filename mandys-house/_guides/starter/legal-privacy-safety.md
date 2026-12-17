@@ -19,7 +19,7 @@ Two kinds of risk sit beside this work: legal and financial exposure, and person
 Every person on camera must be 18 or older, verified on the account and consenting. Stripchat treats verification as the record of that consent, and the rule applies to every session rather than once.
 
 - **Every person on camera** must be registered and verified on the specific account, as Stripchat's Community Guidelines require.
-- **Consent during the session** stays with you at all times, and you can decline a request for any reason. A voluntary tip does not buy an activity that is not on your Tip Menu. A Tip Menu payment makes the listed activity a commitment, so list only what you will always do.
+- **Consent during the session** stays with you at all times, and you can decline any request outside your Tip Menu. A voluntary tip does not buy an activity that is not on your Tip Menu. A paid Tip Menu item must be performed, so list only activities you would happily perform ([the Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
 - **Recording of public shows** is a setting you control, with a per-minute price that viewers pay. You can see which viewers record from a camera icon beside the name. The recording stops when a private show starts, and nobody can download the file.
 - **Recording during a video call** is not allowed without the consent of every person in the call. Recording a user needs that user's personal consent. Your settings decide whether your shows can be recorded from the user side.
 - **Pictures and videos of a person** cannot be uploaded without that person's consent and verification on the account. The same rule covers a gallery upload or an image you send in a message.
@@ -76,8 +76,8 @@ Set limits before a viewer asks, and publish them as room rules.
 - **House rules** belong in writing and in public, because a stated limit is easier to enforce.
 - **Block, mute and ban** tools sit beside each message. Stripchat lists bans of 24 hours, 30 days or forever, and a block can cover every account that person holds.
 - **The Blocked Words and Phrases filter** hides messages containing phrases you choose, in any language.
-- **A Tip Menu item** becomes a promise once a viewer pays for it, so price only what you will do.
-- **Ending the session** is always available, because no payment makes a bad interaction worth continuing.
+- **A Tip Menu item** becomes a promise once a viewer pays for it, so list only what you would happily perform.
+- **Ending the session** is always available, because no payment makes a bad interaction worth continuing. If you end before a paid item, agree a different item or refund within 20 minutes.
 - **A request outside the menu** is yours to refuse. The guidelines say you are never required to accept one.
 - **The report tools** handle abuse. Stripchat quotes 5 to 15 minutes for a message report and 1 to 2 hours for a profile or an upload. Overreporting can lead to penalties.
 
@@ -116,6 +116,7 @@ Stripchat sends an email when it takes certain negative actions on an account. T
 - [ ] Room and uploads checked for identifying details and metadata.
 - [ ] Country flag and country blocking reviewed, with the limits understood.
 - [ ] House rules written and posted.
+- [ ] Every item on my Tip Menu is one I would happily perform.
 - [ ] Takedown route located before I need it.
 - [ ] Earnings record started and receipts kept.
 - [ ] Local tax guidance or an adviser identified.
@@ -124,7 +125,7 @@ Stripchat sends an email when it takes certain negative actions on an account. T
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).
 - Stripchat Help Centre — [Rules & Penalties](https://support.stripchat.com/hc/en-us/articles/22536961950097-Rules-Penalties) (checked 17 December 2026).
 - Stripchat Help Centre — [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).
 - Stripchat Help Centre — [How to allow users to record your public shows?](https://support.stripchat.com/hc/en-us/articles/4410740160785-How-to-allow-users-to-record-your-public-shows) (checked 17 December 2026).

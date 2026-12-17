@@ -36,9 +36,14 @@ Different activities carry different effort and different value:
 - **Custom content** — production time, editing, and delivery.
 - **Subscriptions** — recurring access, priced for retention rather than per interaction.
 
-Stripchat lets you set your own prices, and the Tip Menu documentation notes that once a viewer pays for
-a listed item, the model is expected to perform it. That makes pricing and boundaries the same decision.
-Never price something you are not willing to do.
+Stripchat lets you set your own prices, and its Community Guidelines are clear about what a listing means.
+By listing an item, you agree in advance to perform it whenever a viewer pays for it. Not performing a
+listed item is a violation. If you cannot perform it, the Guidelines give two options: agree an alternative
+with the viewer, or refund.
+
+That makes pricing and boundaries the same decision. We recommend listing only activities you would be glad
+to perform on a good day and could still deliver on a bad one. If you dread an item at the current price,
+raise it or remove it. Never list something you would only do for more money.
 
 ## Three pricing errors
 
@@ -109,6 +114,7 @@ safe.
 ## Sources
 
 - Stripchat Help Centre — [How can I set my prices](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).

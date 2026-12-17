@@ -77,12 +77,14 @@ Give it four weeks before judging, unless the drop is catastrophic.
 
 ## Keep the menu honest
 
-Stripchat's Tip Menu documentation says a paid item is expected to be performed. A higher price does not
+A listed item is a commitment. The Community Guidelines say that by listing an item you agree in advance
+to perform it whenever a viewer pays. Not performing a listed item is a violation. A higher price does not
 make an unwanted act acceptable.
 
-- Remove anything you will not do, regardless of price.
-- Reprice only what you are willing to continue.
+- Remove anything you would not be glad to perform, regardless of price.
+- Reprice only what you are happy to continue, including on a bad day.
 - Rewrite descriptions so the new price is clear.
+- If you cannot perform a tipped item, agree an alternative with the viewer or refund.
 
 ## Record the change
 
@@ -111,6 +113,7 @@ interpret the data.
 ## Sources
 
 - Stripchat Help Centre — [How can I set my prices](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
 - Stripchat Help Centre — [How much do Stripchat models make: earnings per hour](https://support.stripchat.com/hc/en-us/articles/5790317503889-How-much-do-Stripchat-models-make-earnings-per-hour) (checked 3 December 2026).

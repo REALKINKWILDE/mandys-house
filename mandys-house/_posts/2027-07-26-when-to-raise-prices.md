@@ -91,9 +91,11 @@ promotions should never cross it.
 
 ## The platform mechanics
 
-Stripchat lets you set your own prices, and the Tip Menu documentation notes that a paid item is expected
-to be performed. Before changing a price, check that the item is still something you are willing to do at
-the new rate. A higher price does not make an unwanted act acceptable.
+Stripchat lets you set your own prices, but a listed item is a commitment. By listing it, you agree in
+advance to perform it whenever a viewer pays. Not performing a listed item is a violation. Before you
+raise a price, check that you would still be glad to perform the item at the new rate, on a bad day as
+well as a good one. A higher price does not make an unwanted act acceptable. If you cannot perform a
+tipped item, agree an alternative with the viewer or refund.
 
 ## Common mistakes
 
@@ -117,6 +119,7 @@ the new rate. A higher price does not make an unwanted act acceptable.
 ## Sources
 
 - Stripchat Help Centre — [How can I set my prices](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
 - Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).

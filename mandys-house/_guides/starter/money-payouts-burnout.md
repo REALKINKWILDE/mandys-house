@@ -96,7 +96,7 @@ Boundaries are part of the job, not a luxury, so write them before you stream wh
 - **Contact.** You do not owe free chat or messages after the stream.
 - **Payment.** Tokens only, through the platform, because anything else risks your account.
 - **Personal details.** Do not share your real name, address, phone number or workplace. The rules behind this are in [legal and tax compliance]({{ '/guides/advanced/legal-tax-compliance/' | relative_url }}).
-- **What happens on camera.** You can refuse any act, at any point, even after saying yes to the idea.
+- **What happens on camera.** Your consent stays with you, so you can stop any act at any point, even after you agreed to it. If you stop before a paid Tip Menu item, agree a different item with the viewer or refund within 20 minutes. [The Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) explains both options.
 
 A boundary stated once, kindly, is easier than one enforced in anger. Say it in your bio, say it in the room, and repeat it without apology.
 
@@ -134,6 +134,7 @@ My.Club is a separate platform that connects to a Stripchat account. Read [what 
 - [ ] Days off scheduled and protected.
 - [ ] Warning signs of burnout written down and visible.
 - [ ] Boundaries written down: time, requests, contact, payment, details.
+- [ ] Every item on my Tip Menu is one I would happily perform.
 - [ ] One reset routine and one person to talk to.
 - [ ] Local support contact noted.
 
@@ -145,3 +146,4 @@ My.Club is a separate platform that connects to a Stripchat account. Read [what 
 - Stripchat Help Centre — [Payment status](https://support.stripchat.com/hc/en-us/articles/53134719668625-Payment-status) (checked 17 December 2026).
 - Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).

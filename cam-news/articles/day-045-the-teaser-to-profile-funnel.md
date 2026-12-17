@@ -75,8 +75,9 @@ Not a pitch. A reason:
 
 - Something specific is being offered, and it is in the Tip Menu so the price is not a
   negotiation.
-- The menu item is one you will genuinely perform — Stripchat's Tip Menu guidance says a
-  paid activity is expected to be performed.
+- The menu item is one you would gladly perform. Stripchat's Community Guidelines say that by
+  listing an item you agree in advance to perform it whenever it is paid, and that not
+  performing it is a violation.
 - The viewer can see other people getting a response. Public proof beats private promises.
 
 ## Where the funnel usually leaks
@@ -112,5 +113,6 @@ posting.
 - Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 3 December 2026).
 - Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
 - Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 3 December 2026).

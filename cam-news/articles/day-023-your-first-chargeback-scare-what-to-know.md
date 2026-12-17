@@ -35,7 +35,11 @@ What you can rely on:
 
 - **Never accept off-platform payment** for platform activity. It's prohibited, it voids
   any protection you might have had, and it's the exact pattern fraud relies on.
-- **Deliver what your menu says.** Clear descriptions are your evidence.
+- **Deliver what your menu says.** A paid Tip Menu item must be performed; the Community
+  Guidelines list not performing one as a violation. Clear descriptions are your evidence.
+- **Use the official route if you cannot perform.** Agree an alternative with the user, or
+  refund. If the user does not accept the alternative, refund. That keeps a broken promise
+  from becoming a dispute.
 - **Report suspicious approaches** — someone offering to "help" with payments, or asking
   you to refund privately.
 
@@ -76,4 +80,7 @@ defence isn't a trick — it's clarity, consistency, and staying on-platform.
 ## Sources
 
 - Stripchat Help Centre — [Non-token payments](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
+- Stripchat Help Centre — [Chargeback protection](https://support.stripchat.com/hc/en-us/articles/4410727783569-Chargeback-protection) (checked 17 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
 - Stripchat Help Centre — [Payment methods and options](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (checked 3 December 2026).

@@ -40,6 +40,7 @@ Some models get lucky early: a clip travels, a regular arrives with tokens, and 
 
 - [ ] Bio written: who you are, your niche, your show, your schedule, 1 call to action ([profile guide]({{ '/guides/starter/build-your-profile/' | relative_url }})).
 - [ ] Tip Menu built in tiers, with every item described ([pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
+- [ ] Every item on my Tip Menu is one I would happily perform.
 - [ ] Goal and Topic set.
 - [ ] Background uploaded; gallery filled.
 - [ ] Schedule posted, at times you can hold.
@@ -118,6 +119,7 @@ Fill in this table each week, because 4 rows of honest numbers tell you more tha
 ## Rules to never break
 
 - Use Stripchat only. Do not make off-platform arrangements, and do not accept payment other than tokens.
+- Perform every Tip Menu item a viewer pays for. If you cannot, agree a different item or refund within 20 minutes ([the Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
 - Do not promote other adult streaming sites, payment services or subscription sites.
 - Everyone on camera must be 18 or older, verified, and consenting, every time.
 - Do not put personal information on your profile or social accounts.
@@ -140,4 +142,4 @@ After 4 weeks you will know which schedule you can hold, which menu items sell, 
 
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
 - Stripchat Help Centre — [What is a promo period for new models](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).

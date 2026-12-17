@@ -54,6 +54,10 @@ Handing over a studio follows a formal process. Stripchat asks the owner to cont
 
 Stripchat publishes separate help pages on the Account Holder and on detaching or moving an account. Other pages cover working as a studio model and an independent model at the same time. Read the pages that match your situation, because they describe how account control and money move. If a second person appears on camera, [register the models on your account]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) before the broadcast.
 
+## Who sets the Tip Menu
+
+A studio can run the account, but the Tip Menu rule still falls on the model. Stripchat's Tip Menu article says a model must perform an activity after a viewer pays for it through the Tip Menu. A studio that lists an item the model dreads creates a paid obligation she must meet or break. We recommend the model writes the list of activities she is happy to perform, and the studio builds the menu only from that list. A monthly revenue target is not consent. If a studio insists on an item you would avoid, treat that as a boundary issue and a contract issue. The [offer architecture guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) sets out the rule and the refund route.
+
 ## Get 5 answers in writing
 
 - **Who is the account holder?** Whose name is on the account, and who can change its settings?
@@ -173,6 +177,7 @@ The Studio Rules set duties for a studio too. A studio must verify the age of ev
 - Stripchat Help Centre — [What is Account Holder](https://support.stripchat.com/hc/en-us/articles/26434900325649-What-is-Account-Holder) (checked 17 December 2026).
 - Stripchat Help Centre — [What is a Studio account](https://support.stripchat.com/hc/en-us/articles/4410728040337-What-is-a-Studio-account) (checked 17 December 2026).
 - Stripchat Help Centre — [Studio Rules](https://support.stripchat.com/hc/en-us/articles/19410761348113-Studio-Rules) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [How to detach my model account from a Studio](https://support.stripchat.com/hc/en-us/articles/12674203404305-How-to-detach-my-model-account-from-a-Studio) (checked 17 December 2026).
 - Stripchat Help Centre — [How to detach my model account from a blocked Studio](https://support.stripchat.com/hc/en-us/articles/12674007413137-How-to-detach-my-model-account-from-a-blocked-Studio) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I transfer my model account to another studio](https://support.stripchat.com/hc/en-us/articles/35302672288785-How-can-I-transfer-my-model-account-to-another-studio) (checked 17 December 2026).

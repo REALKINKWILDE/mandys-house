@@ -117,6 +117,9 @@ suggestions.
 - [ ] Spy mode price set deliberately (or turned off).
 - [ ] Discount timing decided in advance, not reactively.
 - [ ] Private menu lists only what you will perform.
+- [ ] Private menu items are ones I would be glad to perform on a bad night. A tipped
+      private menu item must be performed, and not performing it is a violation in the
+      Community Guidelines.
 - [ ] Rating watched monthly.
 - [ ] Rate reviewed monthly, changed rarely.
 - [ ] Any raise announced in advance.
@@ -128,3 +131,4 @@ suggestions.
 - Stripchat Help Centre — [How to set a temporary discount on Private shows?](https://support.stripchat.com/hc/en-us/articles/11750390801553-How-to-set-a-temporary-discount-on-Private-shows) (checked 3 December 2026).
 - Stripchat Help Centre — [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 3 December 2026).
 - Stripchat Help Centre — [What is the Private menu?](https://support.stripchat.com/hc/en-us/articles/4410727717265-What-is-the-Private-menu) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).

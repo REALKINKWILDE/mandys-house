@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Stripchat Tip Menu builder"
-description: "Build a Stripchat tip menu from four worked templates: tick the items you will deliver, edit token prices, add your own and copy text or CSV."
+description: "Build a Stripchat Tip Menu you can deliver: pick a template, keep only items you are happy to perform, edit token prices and copy text or CSV."
 permalink: /tools/tip-menu-builder/
 ---
 <link rel="stylesheet" href="{{ '/assets/css/tools.css' | relative_url }}">
@@ -20,7 +20,7 @@ permalink: /tools/tip-menu-builder/
         <p class="opener__kicker">Tool</p>
         <h1 class="opener__title">Tip Menu builder</h1>
         <p class="opener__lede">
-          Start from one of the four worked templates, keep only what you will actually perform,
+          Start from one of the four worked templates, keep only the items you are happy to perform,
           edit the prices and copy the finished menu as text or CSV.
         </p>
       </div>
@@ -32,10 +32,21 @@ permalink: /tools/tip-menu-builder/
       <div class="tool-main tool-print-hide">
         <section class="tool-panel" aria-labelledby="tip-build-title">
           <h2 class="tool-panel__title" id="tip-build-title">Build your menu</h2>
-          <p class="tool-hint">
+
+          <div class="tool-warn" data-tip-rule>
+            <strong>Every item you list, you must perform when paid</strong>
+            <p>
+              Stripchat's Community Guidelines say that by listing an item you agree in advance to
+              perform it whenever it is paid for. Not performing an item from your Tip Menu is a
+              violation. Add only activities you are happy to do and could deliver on a bad day. If
+              you would dread it on a bad day, remove it.
+            </p>
+          </div>
+
+          <p class="tool-hint" id="tip-list-guidance">
             Prices are in tokens. Changes stay in this page until you copy or print the menu;
-            nothing is saved. A paid Tip Menu item is an obligation to perform it, so delete
-            anything you would resent on a bad day.
+            nothing is saved. Tick only the rows you are happy to perform. Untick or delete anything
+            you would dread, even when a template suggests it.
           </p>
 
           <div class="tool-field">
@@ -49,7 +60,9 @@ permalink: /tools/tip-menu-builder/
             </select>
             <p class="tool-hint" id="tip-template-hint">
               Choosing a template replaces the current list, including custom items. You can edit
-              every name and price afterwards.
+              every name and price afterwards. Templates are starting points only: delete any row
+              you would not happily perform. The template prices are examples to adapt, not standard
+              rates.
             </p>
           </div>
 
@@ -60,11 +73,15 @@ permalink: /tools/tip-menu-builder/
               <span>Tokens</span>
               <span></span>
             </div>
-            <ul class="tip-list" data-tip-list></ul>
+            <ul class="tip-list" data-tip-list aria-describedby="tip-list-guidance"></ul>
           </div>
 
           <form class="tip-add" data-tip-add novalidate>
             <h3 class="tip-add__title">Add your own item</h3>
+            <p class="tool-hint">
+              Add only activities you are happy to perform on a bad day. If you would dread it,
+              leave it off the menu.
+            </p>
             <div class="tip-add__row">
               <div class="tool-field">
                 <label for="tip-custom-name">Activity</label>
@@ -92,6 +109,11 @@ permalink: /tools/tip-menu-builder/
             <div class="tool-actions">
               <button class="btn btn--ghost btn--sm" type="submit">Add to menu</button>
             </div>
+            <p class="tool-warn">
+              <strong>Adding an item is a promise</strong>
+              Once a viewer pays for a menu item, Stripchat expects you to perform it. Add only what
+              you are happy to do; if you would dread it, remove it.
+            </p>
             <p class="tool-error" data-tip-add-error role="alert"></p>
           </form>
 
@@ -119,6 +141,22 @@ permalink: /tools/tip-menu-builder/
           <p class="tool-hint" data-tip-count>0 of 0 items included.</p>
           <p class="tool-warn" data-tip-limit hidden></p>
 
+          <div class="tool-check">
+            <input
+              type="checkbox"
+              id="tip-happy"
+              data-tip-happy
+              aria-describedby="tip-happy-hint"
+            >
+            <label for="tip-happy"
+              >Every item on this menu is something I am happy to perform</label
+            >
+          </div>
+          <p class="tool-hint" id="tip-happy-hint">
+            Tick this box before you copy or print. It is not saved. It clears when you load a
+            template or change which items are included.
+          </p>
+
           <div class="tool-actions">
             <button class="btn btn--accent btn--sm" type="button" data-tip-copy-text>
               Copy menu text
@@ -139,10 +177,13 @@ permalink: /tools/tip-menu-builder/
         <div class="callout tool-print-hide">
           <strong>A paid item is an obligation</strong>
           <p>
-            Once a viewer pays for a Tip Menu item, Stripchat expects you to perform it. List only
-            what you will do on a bad day. If you cannot deliver, refund within 20 minutes from
-            Earnings: open the three-dot menu and choose Refund Tokens to User. After 20 minutes a
-            refund is not possible, and paying outside the platform is not an alternative.
+            Stripchat's Community Guidelines say that by listing an item you agree in advance to
+            perform it whenever it is paid for, and that not performing an item from your Tip Menu
+            is a violation. List only what you are happy to perform and could deliver on a bad day;
+            remove anything you would dread. If you cannot deliver, agree an alternative with the
+            viewer or refund within 20 minutes from Earnings: open the three-dot menu and choose
+            Refund Tokens to User. After 20 minutes a refund is not possible, and paying outside the
+            platform is not an alternative.
           </p>
         </div>
 
@@ -163,9 +204,9 @@ permalink: /tools/tip-menu-builder/
           <h2 class="tool-panel__title">What this does not do</h2>
           <p>
             This builder does not paste the menu into Stripchat, check the platform's content rules
-            or decide what you should sell. It does not save anything to your device or send
-            anything to a server. You still check the menu in My Show Controls before your next
-            stream.
+            or decide what you should sell. Only you can decide what you are happy to perform. It
+            does not save anything to your device or send anything to a server. You still check the
+            menu in My Show Controls before your next stream.
           </p>
         </section>
 
@@ -177,7 +218,16 @@ permalink: /tools/tip-menu-builder/
                 href="https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu"
                 >Stripchat Help Centre — What is the Tip Menu</a
               >
-              (up to 50 custom activities; checked 17 December 2026).
+              (up to 50 custom activities, and "you are obliged to perform the activity once you
+              have been tipped for it"; checked 17 December 2026).
+            </li>
+            <li>
+              <a
+                href="https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines"
+                >Stripchat Community Guidelines — Menus, goals, and agreed shows</a
+              >
+              (listing an item means you agree in advance to perform it whenever it is paid for; not
+              performing an item from your Tip Menu is a violation; checked 17 December 2026).
             </li>
             <li>
               <a

@@ -6,7 +6,7 @@ category: "Industry Updates"
 category_slug: industry-updates
 day: 224
 description: "Almost every cam room is freemium: the public show is free, and money comes from the layers around it. That is not a trend."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 Almost every cam room is freemium: the public show is free, and money comes from the layers around it.
@@ -80,14 +80,16 @@ Write both lists down. It stops the negotiation happening live.
 ## The menu is the hinge
 
 Stripchat's Tip Menu is where the free-to-paid transition actually happens: an interactive list,
-priced in tokens, where a user selects an activity and pays at the same time — and a tipped item is
-expected to be performed.
+priced in tokens, where a user selects an activity and pays at the same time. By listing an item, you
+agree in advance to perform it whenever it is paid for. Not performing a listed item is a violation.
 
 That means:
 
 - **The menu must be visible and legible.** A menu nobody can read converts nobody.
 - **The cheap end must be genuinely easy.** The first tip should require no thought.
 - **The expensive end must be genuinely different.** Not more of the same.
+- **Every item must be one you would be glad to perform**, even on a slow night. A menu is a promise,
+  not a wish list.
 
 ## The error people make
 
@@ -119,7 +121,8 @@ are rising, your profile is the bottleneck.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [How to make money on Stripchat: ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 3 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
 - Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).

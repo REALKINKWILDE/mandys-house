@@ -4,7 +4,7 @@ level: advanced
 order: 7
 subtitle: "Protect the business as it grows."
 description: "How to choose a business structure, keep records, write contracts and hold a tax reserve as cam income grows, and when to pay for advice."
-reading_time: 8
+reading_time: 9
 related:
   - financial-management
   - money-payouts-burnout
@@ -59,7 +59,7 @@ Your payments history holds the primary record. Stripchat's help page on payout 
 - Keep records for as long as the law where you live requires. Most countries ask for several years.
 - Records answer more than tax questions. They answer a chargeback query or a due-diligence question from a partner.
 
-Stripchat says it protects models from chargebacks, with 2 exceptions: fraud, and a complaint about a show the model promised and did not deliver. Keep notes on unusual tips and unusual requests, and report suspicious activity to support.
+Stripchat says it protects models from chargebacks, with 2 exceptions: fraud, and a complaint that the model refused or could not deliver a promised show. A paid Tip Menu item is a promise. Stripchat's Tip Menu article says a model must perform it. A skipped item can be both a rule violation and a chargeback exception. List only activities you are happy to perform. If you cannot deliver, agree an alternative or refund inside the 20-minute window ([the Tip Menu rule]({{ '/guides/intermediate/offer-architecture/' | relative_url }})). Keep notes on unusual tips and unusual requests, and report suspicious activity to support.
 
 The starter guide on [getting paid and keeping records from day one]({{ '/guides/starter/money-payouts-burnout/' | relative_url }}) covers the first payout.
 
@@ -172,6 +172,8 @@ Ask for a fixed price and a short written summary. A good adviser will also tell
 - Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).
 - Stripchat Help Centre — [Payment methods and frequency](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (checked 17 December 2026).
 - Stripchat Help Centre — [Chargeback protection](https://support.stripchat.com/hc/en-us/articles/4410727783569-Chargeback-protection) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (20-minute refund window; checked 17 December 2026).
 - Stripchat Help Centre — [How to take down my content that is used on other sites](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Account Holder](https://support.stripchat.com/hc/en-us/articles/26434900325649-What-is-Account-Holder) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

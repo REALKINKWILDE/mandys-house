@@ -70,7 +70,7 @@ Week 2 has 4 jobs, and none of them needs a sale.
 
 Week 3 adds paid items, and a small number is enough because each item creates work.
 
-- **Add 3 Request Menu items.** Open Account Settings → Request Menu and click + Add Request, then give each item a scope, a length and a delivery period. A purchased request is refunded automatically if you cannot deliver it inside that period. My.Club's blog says you have 24 hours to accept or decline a request. A decline with a reason does not lower your completion rate.
+- **Add 3 Request Menu items.** Open Account Settings → Request Menu and click + Add Request, then give each item a scope, a length and a delivery period. A purchased request is refunded automatically if you cannot deliver it inside that period. List only requests you would be happy to make on a bad week. My.Club's blog says you have 24 hours to accept or decline a request. A decline with a reason does not lower your completion rate.
 - **Publish 1 secret post.** A secret post stays locked for everyone by default, and each buyer pays for it alone. Write what the buyer receives in the caption before you set the price.
 - **Send 1 paid mass message to your members.** One price applies to every recipient, and a message can carry up to 15 photos or videos. Open the Mass Messages tab afterwards to read the sent, read and bought figures.
 - **Add 1 video-call slot, if you can hold it.** Set a per-minute price, check the minute packs, add a schedule and then click Save & Activate. Our guide to [video calls, packs and scripts]({{ '/guides/myclub/myclub-video-calls/' | relative_url }}) has a pricing worksheet.
@@ -120,6 +120,7 @@ Your week 1 number is a baseline rather than a verdict. A monthly review compare
 - [ ] Web app installed and notifications on.
 - [ ] Week 2 habit done: 2 or 3 posts, stories, 1 free mass message, 1 Statistics visit.
 - [ ] Week 3 offers added: 3 Request Menu items, 1 secret post, 1 paid mass message.
+- [ ] Every Request Menu item is one I would happily deliver on a low-energy day.
 - [ ] Scoreboard filled for 4 weeks.
 - [ ] Payout method, minimum and fee confirmed, and 1 ledger row written.
 - [ ] Next month planned in Content Planner, with 1 thing chosen to change.

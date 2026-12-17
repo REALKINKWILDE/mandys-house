@@ -102,7 +102,8 @@ Use the platform's stream-quality guidance and your own error log rather than im
 ## Compliance belongs in QC
 
 - Check content and promotion against the current Community Guidelines.
-- Check that menu items are ones you will perform.
+- Check that menu items are ones you would be glad to perform on any night. A tipped item must be
+  performed; not performing a listed item is a violation.
 - Check that no off-platform payment is being requested or implied.
 - Check privacy: no identifying details in frame, files, or metadata.
 
@@ -133,4 +134,5 @@ A quality process that ignores compliance is not quality control.
 - Stripchat Help Centre — [How can I get the best stream quality](https://support.stripchat.com/hc/en-us/articles/4410740124561-How-can-I-get-the-best-stream-quality) (checked 3 December 2026).
 - Stripchat Help Centre — [Broadcast resolution options](https://support.stripchat.com/hc/en-us/articles/4410740211729-Broadcast-Resolution-options) (checked 3 December 2026).
 - Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).

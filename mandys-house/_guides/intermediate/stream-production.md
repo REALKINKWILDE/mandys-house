@@ -112,7 +112,7 @@ Stripchat supports broadcasting from a browser. Its model guide also describes a
 - Use a wired connection where you can, and close heavy applications: other browsers, downloads, cloud sync, backups.
 - Leave headroom. A machine at 95% load before you start will fail at the worst moment.
 - Have a fallback: a phone, a second device, a second connection. Know how to switch.
-- Run a 60-second test before each stream: video, audio, alerts, and the prices on your Tip Menu.
+- Run a 60-second test before each stream: video, audio, alerts, and the prices on your Tip Menu. Check also that each listed item is one you will perform, because a paid item must be performed.
 
 ## Match quality to your connection
 

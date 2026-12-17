@@ -70,13 +70,16 @@ Friction is usually a wording problem, not a pricing problem.
 
 ## Check every offer against your willingness
 
-Stripchat's Tip Menu documentation says a paid item is expected to be performed. That makes this audit a
-boundary audit as well as a commercial one.
+Stripchat's Community Guidelines treat a Tip Menu item as a promise. By listing it, you agree in advance
+to perform it whenever a viewer pays. Not performing it is a violation. That makes this audit a boundary
+audit as well as a commercial one.
 
-- Remove anything you dread.
+- Remove anything you dread or would avoid on a tired night.
+- List only what you would be glad to perform, not what looks good on the ladder.
 - Reprice anything that feels underpaid.
 - Rewrite anything ambiguous.
 - Add anything you enjoy that viewers already ask for.
+- If you cannot perform a tipped item, agree an alternative with the viewer or refund.
 
 An offer ladder you resent is not sustainable, however well it converts.
 
@@ -131,7 +134,8 @@ Run it for a month and compare conversion and revenue.
 ## Sources
 
 - Stripchat Help Centre — [How to make money on Stripchat: ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 3 December 2026).
 - Stripchat Help Centre — [What is the Private menu](https://support.stripchat.com/hc/en-us/articles/4410727717265-What-is-the-Private-menu) (checked 3 December 2026).
 - Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 3 December 2026).

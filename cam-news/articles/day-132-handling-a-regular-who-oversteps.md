@@ -74,9 +74,13 @@ for everything else:
 - **Off-platform payment for platform activity is prohibited.** Stripchat's guidelines list
   asking for, suggesting or accepting other payment methods as dishonest behaviour — and note
   the violation is complete the moment the details are shared, whether or not money moves.
-- **A refund exists.** If someone paid for something you cannot or will not deliver, you can
-  refund tokens to the viewer within 20 minutes from the Earnings page. That button defuses
-  most entitlement conversations.
+- **A refund exists, for when you cannot perform.** If someone paid for something you cannot
+  perform, the Community Guidelines give you two routes: agree an alternative with the user,
+  or refund. If the user does not accept the alternative, refund tokens to the viewer within
+  20 minutes from the Earnings page. That button defuses most entitlement conversations. It
+  is not an exit from a menu item you simply no longer feel like doing.
+- **The menu is where a boundary is set.** A line you would be glad to perform on a bad night
+  cannot be used against you later.
 
 ## The quiet version
 
@@ -112,7 +116,8 @@ easier.
 - [ ] Boundary sentence prepared.
 - [ ] No over-explaining.
 - [ ] Escalation order known: restate, name, mute, ban, report.
-- [ ] Refund route known.
+- [ ] Refund and alternative route known.
+- [ ] Menu is a list of things I would perform on a bad night.
 - [ ] No off-platform payment, ever.
 - [ ] Records kept if it escalates.
 - [ ] Room told nothing about the individual.
@@ -120,7 +125,8 @@ easier.
 
 ## Sources
 
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
 - Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 3 December 2026).
-- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 3 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 3 December 2026).

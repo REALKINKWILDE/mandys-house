@@ -6,7 +6,7 @@ category: "Safety & Legal"
 category_slug: safety-and-legal
 day: 187
 description: "A chargeback is when a cardholder disputes a payment and the money is pulled back. In most industries, that cost lands on the seller."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 A chargeback is when a cardholder disputes a payment and the money is pulled back. In most
@@ -61,6 +61,10 @@ Use it when:
 - A request was misunderstood.
 - A tip was sent to the wrong stream.
 
+When you cannot perform a tipped item, the Community Guidelines give two options: agree an alternative
+with the viewer, or refund. If the viewer does not accept the alternative, refund. The refund is for
+the day you cannot deliver, not for an item you listed and then changed your mind about.
+
 Twenty minutes is short. Know where the button is before you need it — under pressure, people look
 for it and find it late.
 
@@ -109,6 +113,7 @@ Precise questions get precise answers.
 ## Sources
 
 - Stripchat Help Centre — [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 3 December 2026).
-- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 3 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).
 - Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 3 December 2026).

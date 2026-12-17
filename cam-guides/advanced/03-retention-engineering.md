@@ -41,7 +41,7 @@ Write the entry rule before you choose the people. An entry rule can be a token 
 
 Write the rules in one place, so a viewer who meets the rule knows what to expect. Keep VIP treatment within the platform rules, and do not post a public ranking of other viewers. A ranked list tells everyone else exactly where they stand. Measure whether big spenders are a small or large share of your income. Either way, this is the group where a mistake costs most.
 
-Review the list each quarter. A viewer can stop spending after a life change, and a quiet member should not keep a VIP promise you can no longer keep. Tell the person plainly, and offer a simpler way to stay in touch. You can also leave the place open and invite the person back when the number recovers.
+Review the list each quarter. A viewer can stop spending after a life change, and a quiet member should not keep a VIP promise you can no longer keep. Tell the person plainly, and offer a simpler way to stay in touch. You can also leave the place open and invite the person back when the number recovers. If a promise was paid through the Tip Menu, it is also a platform obligation. Stripchat requires a paid item to be performed ([the Tip Menu rule]({{ '/guides/intermediate/offer-architecture/' | relative_url }})).
 
 ## Give the community a home
 
@@ -144,4 +144,5 @@ Keep the 5 numbers in one place, and read them on the same day each month. A mon
 - Stripchat Help Centre — [What are mass messages](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
 - Stripchat Help Centre — [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 17 December 2026).
 - Stripchat Help Centre — [StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

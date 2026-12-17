@@ -4,7 +4,7 @@ level: intermediate
 order: 3
 subtitle: "Set prices from the numbers, then let testing adjust them."
 description: "Set prices from tokens and cash values, test one change at a time, and check private shows, Goals and Fan Club tiers against clear numbers."
-reading_time: 7
+reading_time: 8
 related:
   - tokens-pricing-tip-menu
   - offer-architecture
@@ -50,6 +50,8 @@ The Tip Menu article sets no price range, so the menu is where your own judgemen
 | Premium | long private show, bundle | 400 to 1,000 |
 
 If nothing sits between 100 and 1,000 tokens, that gap is where an interested viewer has no step to take. The offer ladder guide places these bands in order, from free chat to recurring income.
+
+A price band does not change the Tip Menu rule. Stripchat requires you to perform an item once a viewer pays for it. An anchor or premium band must hold an activity you are happy to perform, not one you would only accept for the money. The [offer ladder guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) sets out the rule and the refund route.
 
 ## Test one price at a time
 
@@ -123,6 +125,7 @@ We recommend reviewing these 4 numbers weekly in your own record, because the pl
 - [ ] Prices converted to cash before deciding.
 - [ ] Official limits checked for each offer.
 - [ ] Menu tiered, with one real anchor.
+- [ ] Every menu item is one I would happily perform on a bad day.
 - [ ] Middle tier designed as the best value.
 - [ ] Minimum duration decided for private shows.
 - [ ] Goals tied to rewards I can deliver, and rotated.
@@ -132,6 +135,7 @@ We recommend reviewing these 4 numbers weekly in your own record, because the pl
 
 - Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
 - Stripchat Help Centre — [Payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [What is minimum duration?](https://support.stripchat.com/hc/en-us/articles/4410734303377-What-is-minimum-duration) (checked 17 December 2026).
 - Stripchat Help Centre — [How to set a temporary discount on Private shows](https://support.stripchat.com/hc/en-us/articles/11750390801553-How-to-set-a-temporary-discount-on-Private-shows) (checked 17 December 2026).
 - Stripchat Help Centre — [How to use Personal Offers](https://support.stripchat.com/hc/en-us/articles/32545004774289-How-to-use-Personal-Offers) (checked 17 December 2026).

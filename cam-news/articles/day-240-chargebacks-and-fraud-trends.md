@@ -38,7 +38,8 @@ these, but the *experience* still happened, and the person may try again.
 
 **The "refund me or I'll dispute" request.** Pressure dressed as a customer-service complaint. You can
 refund within 20 minutes from the Earnings page, but you are not obliged to refund something you
-delivered.
+delivered. If you could not perform a tipped item, the Community Guidelines give two options: agree an
+alternative with the viewer, or refund.
 
 **Account takeover attempts.** Attacking the account rather than the payment. Covered in Month 7's
 payment-safety article.
@@ -97,6 +98,6 @@ someone who already took your money.
 ## Sources
 
 - Stripchat Help Centre — [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 3 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 3 December 2026).

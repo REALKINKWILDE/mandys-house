@@ -5,7 +5,7 @@ pathway: myclub
 order: 13
 subtitle: "Price the access, bundle the extra work, then test 1 change at a time."
 description: "How to price a My.Club membership, add 3, 6 and 12-month plans, bundle secret posts and mass messages, and test one change over two billing cycles."
-reading_time: 9
+reading_time: 10
 layout: guide-myclub
 related:
   - myclub-earning-features
@@ -20,7 +20,7 @@ On My.Club you price access, not single items. A member pays for a month, a quar
 
 My.Club's Help Centre says a membership fee covers 1, 3, 6 or 12 months, and that those plans renew for that period. A member on a monthly plan decides again in 30 days. A member on a 12-month plan has already decided for a year.
 
-Creators keep 80% of membership fees, tips and content sold through messages. My.Club publishes no rate for the other features, so a Request Menu price or a video-call price has no published share. [Payout methods, minimums and fees]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) covers what leaves the balance after the share.
+Creators keep 80% of membership fees, tips and content sold through messages. The 80% share applies only where My.Club names it. For a Request Menu price or a video-call price, check the current terms. [Payout methods, minimums and fees]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) covers what leaves the balance after the share.
 
 ## Set the monthly price
 
@@ -52,9 +52,11 @@ Three My.Club features sell a bundle. Give each one 1 clear item, 1 price and 1 
 
 - **Secret post.** One locked post that each buyer purchases alone. My.Club sets it so members can also see it by default, and a setting lets you change that. Sell 1 clear item, such as a full video, and write what the buyer receives in the caption.
 - **Mass message.** One message to a group at 1 price for every recipient, with up to 15 photos or videos attached. A message built from 1 shoot becomes a natural bundle, because the fan sees the set as a whole. Our guide to [fan retention and messaging]({{ '/guides/myclub/myclub-fan-retention-messaging/' | relative_url }}) covers the audience and the send.
-- **Request Menu.** Up to 10 made-to-order items on your profile. Each item needs a scope, a delivery period and a price. If you cannot deliver inside the period, My.Club refunds the buyer automatically, so a tight deadline costs you the sale.
+- **Request Menu.** Up to 10 made-to-order items on your profile. Each item needs a scope, a delivery period and a price. If you cannot deliver inside the period, My.Club refunds the buyer automatically, so a tight deadline costs you the sale. List only requests you are happy to deliver on a low-energy day, because a request you resent becomes a refund.
 
 My.Club's blog adds 2 details the Help Centre does not state. You have 24 hours to accept or decline a request, and a decline with a reason does not lower your completion rate. The blog also says the completed-request percentage shows on your Request Menu, where fans can read it.
+
+Request Menu is not a Stripchat Tip Menu. A Stripchat Tip Menu lists activities for a live show, and Stripchat requires you to perform a paid item. A My.Club Request Menu sells a made-to-order item with a delivery period, and a purchased request is refunded automatically if you miss it. The [offer ladder guide for a Stripchat room]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) covers the Stripchat rule. The same test works for both menus: would you be glad to deliver this item on a bad day?
 
 ## Official Request Menu examples
 
@@ -67,7 +69,7 @@ My.Club's public homepage shows 4 example requests with prices and rough deliver
 | Custom video written by the fan | USD 99 | About 1 day |
 | Top-tier special request | USD 199 | About 1 day |
 
-The pattern shows how a menu can work. A small item brings a first order, a photo set sits in the middle, and a custom video sits above it. Copy the shape rather than the figures, because your time, your limits and your share are different. My.Club publishes no share rate for Request Menu sales, so ask help@my.club before you plan around those prices.
+The pattern shows how a menu can work. A small item brings a first order, a photo set sits in the middle, and a custom video sits above it. Copy the shape rather than the figures, because your time, your limits and your share are different. The 80% share covers membership fees, tips and message sales. Ask help@my.club about the share for Request Menu sales before you plan around those prices.
 
 ## Trials, read honestly
 
@@ -97,7 +99,7 @@ These numbers are illustrative. They show the arithmetic rather than a forecast,
 
 **Example 1: the monthly price.** USD 10 a month with 6 members is USD 60 gross, and 80% of that is USD 48 before payout fees and tax. USD 12 a month reaches the same USD 60 with 5 members, because 5 × 12 = 60. That is the trade: 1 member fewer at the higher price matches the same gross.
 
-**Example 2: the mass message bundle.** 9 items from 1 shoot at USD 12, sent to 40 followers. If 6 of them buy, the gross is 6 × 12 = USD 72. The published share of 80% makes that USD 57.60 before payout fees. The same 9 items make 1 secret post if you prefer a single price for everyone.
+**Example 2: the mass message bundle.** 9 items from 1 shoot at USD 12, sent to 40 followers. If 6 of them buy, the gross is 6 × 12 = USD 72. The 80% share My.Club names for message sales makes that USD 57.60 before payout fees. The same 9 items make 1 secret post if you prefer a single price for everyone.
 
 **Example 3: the Request Menu item.** A USD 99 custom video takes about a day, by My.Club's own time estimate on the homepage. A USD 10 monthly membership pays the same gross over 10 months. The comparison helps you decide whether a day belongs in custom work or in the club's regular posts, and it does not settle the share.
 
@@ -117,10 +119,10 @@ Keep 1 row for every price you set or test. The row is what turns a feeling abou
 
 - **Pricing from a busy week.** A price set on your best energy becomes a debt in a tired month.
 - **Adding every plan on day 1.** Each plan is a promise, and 4 promises at once are hard to read.
-- **Selling a request you cannot deliver.** My.Club refunds the buyer and you lose the sale and the trust.
+- **Selling a request you cannot deliver, or would resent making.** My.Club refunds the buyer, and you lose the sale and the trust.
 - **Changing price, content and cadence together.** Then no result tells you which change worked.
 - **Reading 1 cycle as the answer.** Two cycles is the minimum for a price reading.
-- **Applying 80% to every feature.** The published share covers membership, tips and message sales only.
+- **Applying 80% to every feature.** The 80% share covers membership, tips and message sales only.
 
 ## Checklist
 
@@ -129,6 +131,7 @@ Keep 1 row for every price you set or test. The row is what turns a feeling abou
 - [ ] Monthly price set with a written reason beside it.
 - [ ] Every plan I added saved with Save & Activate.
 - [ ] 1 price and 1 delivery period on the secret post, the mass message and each Request Menu item.
+- [ ] Only Request Menu items I would happily deliver on a low-energy day are listed.
 - [ ] Request Menu examples checked for shape rather than copied as figures.
 - [ ] 1 trial link live, with a cap, a 7-day trial and an expiry date.
 - [ ] Trial claims compared with Paying Users after the window.

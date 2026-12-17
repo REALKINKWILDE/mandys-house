@@ -68,6 +68,8 @@ Write the test before you change anything. A test designed after the result is a
 
 Small samples lie. One big night looks like a breakthrough, and one dead night looks like failure. Both happen without any change at all. For price changes, the [pricing guide]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) shows how to test one price at a time.
 
+A price test changes the price, not the obligation. Do not test a higher price on an item you would resent performing, because Stripchat requires a paid Tip Menu item to be performed. Test price on work you are happy to deliver ([the Tip Menu rule]({{ '/guides/intermediate/offer-architecture/' | relative_url }})).
+
 Choose the sample before you start. Three similar streams is a minimum for a first read, and 6 is better for a small change. If the gap between your best and worst night is wider than the gap the change produced, you cannot separate a gain from noise.
 
 ## Keep an experiment log
@@ -137,6 +139,7 @@ Each review fits on one page. Write the 3 numbers, the change you made, and the 
 ## Sources
 
 - Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [Payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 17 December 2026).
 - Stripchat Help Centre — [StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).

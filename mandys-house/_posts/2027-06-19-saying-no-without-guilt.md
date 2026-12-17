@@ -32,10 +32,11 @@ Boundaries are not a brake on the job; they are part of doing it well.
 - **Respect** — viewers calibrate to the limits you actually enforce, not the ones you announce.
 - **Consistency** — clear limits make your room predictable, and predictable rooms are easier to run.
 
-There is also a structural reason. Stripchat's Tip Menu documentation says that once a viewer pays for a
-listed item, the model is expected to perform it. That makes the menu itself a boundary document. Listing
-only what you are genuinely willing and able to do is the professional form of a no — it prevents the
-situation from arising rather than trying to refuse after payment.
+There is also a structural reason. Stripchat's Community Guidelines say that by listing an item you agree
+in advance to perform it whenever a viewer pays. Not performing a listed item is a violation. That makes
+the menu itself a boundary document. Listing only what you are genuinely happy to do, and could still
+deliver on a bad day, is the professional form of a no. It prevents the problem instead of trying to
+refuse after payment. If you cannot perform a tipped item, agree an alternative with the viewer or refund.
 
 ## Scripts that work
 
@@ -90,7 +91,7 @@ current help articles for the exact steps, because the interface changes.
 
 ## Sources
 
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 3 December 2026).
 - Stripchat Help Centre — [Restricting the chat to specific users](https://support.stripchat.com/hc/en-us/articles/4410727792657-Restricting-the-chat-to-specific-users) (checked 3 December 2026).

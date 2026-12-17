@@ -3,7 +3,8 @@
 
   Three bars, drawn as outlines so they read in either theme. Deliberately no
   prices: the drawing shows the shape people buy, and the guide supplies the
-  numbers.
+  numbers. The two lines under the bars carry the platform rule: every bar is
+  an item the model must perform when paid.
 
   Params:
     caption – sentence describing what the diagram shows (required)
@@ -11,14 +12,15 @@
 <figure class="figure">
   <div class="figure__art">
     <svg
-      viewBox="0 0 420 240"
+      viewBox="0 0 420 360"
       role="img"
       aria-labelledby="fig-menu-ladder-title"
       focusable="false"
     >
       <title id="fig-menu-ladder-title">
         Three menu tiers drawn as ascending bars: impulse, mid, anchor, with most sales in the
-        middle tier.
+        middle tier. Every bar is an item you promise to perform when paid, so list only what
+        you are happy to do.
       </title>
 
       <g fill="none" stroke="currentColor" stroke-width="1.5">
@@ -35,6 +37,10 @@
       <text x="95" y="222" text-anchor="middle">impulse</text>
       <text x="210" y="222" text-anchor="middle">mid</text>
       <text x="325" y="222" text-anchor="middle">anchor</text>
+      <text x="210" y="256" text-anchor="middle">Every bar is a promise</text>
+      <text x="210" y="284" text-anchor="middle">to perform when paid.</text>
+      <text x="210" y="312" text-anchor="middle">List only what you are</text>
+      <text x="210" y="340" text-anchor="middle">happy to do.</text>
     </svg>
   </div>
   <figcaption>{{ include.caption }}</figcaption>

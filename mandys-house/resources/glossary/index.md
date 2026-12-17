@@ -109,10 +109,15 @@ Stripchat's own help centre is always the final word.
 ## Shows and offers
 
 <dl class="glossary">
-  <dt id="tip-menu">Tip menu</dt>
-  <dd>A priced list of actions. The best ones say what happens, not just what it costs —
-  "spin the wheel (30 tk)" converts better than "wheel — 30 tk". The
-  <a href="{{ '/resources/tip-menu-templates/' | relative_url }}">tip menu templates</a> show
+  <dt id="tip-menu">Tip Menu</dt>
+  <dd>A priced list of actions viewers can buy in your room. Stripchat's
+  <a href="https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines">Community Guidelines</a>
+  say that by listing an item you agree in advance to perform it whenever it is paid for,
+  and that not performing an item from your Tip Menu is a violation (checked 17 December
+  2026). List only what you are happy to perform and could deliver on a bad day. The best
+  items say what happens, not just what it costs — "spin the wheel (30 tk)" is clearer than
+  "wheel — 30 tk". The
+  <a href="{{ '/resources/tip-menu-templates/' | relative_url }}">Tip Menu templates</a> show
   four menus priced in tokens.</dd>
 
   <dt id="goal">Goal</dt>

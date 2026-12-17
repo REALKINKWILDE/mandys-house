@@ -24,8 +24,9 @@ loses clicks. It's the cheapest win available.
 ## 2. A described Tip Menu
 
 Not just prices — say what happens. "Spin the wheel (30 tk)" is an offer; "Wheel — 30 tk"
-is a guess. And remember the rule that comes with a menu: once an item is paid for, you're
-expected to perform it. List only what you'll actually do.
+is a guess. And remember the rule that comes with a menu: once an item is paid for, you must
+perform it, and the Community Guidelines list not performing a paid menu item as a
+violation. List only what you would be glad to do on a bad day.
 
 ## 3. A Goal and a Topic
 
@@ -83,4 +84,5 @@ an incomplete one wastes them.
 ## Sources
 
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 3 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 3 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).

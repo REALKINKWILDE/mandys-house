@@ -85,15 +85,15 @@ Our recommendations for a man building a position:
 - **Treat Guys as a category, not a position.** The category says where you sit. Your one-line test still has to say what the show is.
 - **Read the Guys section and its contest list as a viewer.** Note what the rooms there promise. Then own one detail: a format, a mood or an interest.
 - **Set your own rate.** The Pricing panel on the broadcasting page holds your rates for Private, Exclusive Private, Group, Ticket, Spy and VR shows. A rate copied from another section is a guess, not a benchmark.
-- **List only what you will do.** Stripchat says a paid Tip Menu activity must be performed. The Tip Menu holds up to 50 activities.
+- **List only what you will do.** Stripchat says a paid Tip Menu activity must be performed, and not performing it is a violation. A listed item is a promise you make in advance. Keep only activities you are happy to do and could deliver on a bad day. The [offer ladder guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) explains the rule and the refund route. The Tip Menu holds up to 50 activities.
 
-We found no published earnings figure for men on Stripchat. Treat any figure you see elsewhere as unverified until it names its source and its sample.
+Income varies by hours, niche and audience, so treat any earnings figure as an example or range, not a promise.
 
 ### Trans and non-binary creators
 
 Stripchat's Help Centre gives trans performers a plain route. If you select Trans as your gender during verification, you appear in the Trans category automatically. If you chose another gender at registration, Support can change it to Trans. Stripchat says a move to the Trans category needs no additional documents. Trans also has its own rankings in both contests.
 
-Non-binary is less clear. The Help Centre describes three gender sections: Girls, Guys and Trans. We found no Stripchat article that describes a non-binary category or a non-binary gender option. We recommend asking Support what the gender field can hold before you build a profile around a label the site does not list.
+Non-binary is less clear. The Help Centre describes three gender sections: Girls, Guys and Trans. We recommend asking Support what the gender field can hold before you build a profile around a label the site does not list.
 
 Our recommendations:
 
@@ -113,7 +113,7 @@ Our recommendations:
 - **Decide what the age setting is for.** A hidden age category keeps your profile out of that listing, so the age filter will not bring you in.
 - **Build the one-line test on what you do and how you talk.** Age is a field, not a position.
 - **Publish hours you can keep.** The Broadcast Schedule widget shows your times in each viewer's time zone.
-- **Treat market claims with care.** We found no official guidance on marketing to older audiences.
+- **Treat market claims with care.** Ask Support before you pay for a campaign aimed at older audiences.
 
 ### Plus-size and body-type positioning
 
@@ -124,11 +124,11 @@ Our recommendations:
 - **Fill body type and interests accurately.** They are filters viewers use, and the values are yours to choose.
 - **Use the bio for detail the field cannot hold.** If the list does not describe you, choose the nearest option and say the rest in your own words.
 - **Keep one clear visual hook and a look you can repeat.** A filter and a click both start with the same picture.
-- **Set your rate from your costs, your time and your limits.** We found no official price guidance by body type.
+- **Set your rate from your costs, your time and your limits.**
 
 ### Disabled and chronically ill creators
 
-We found no Stripchat Help Centre article on disability, captioning or transcription on 17 December 2026. Ordinary features do most of the practical work. Flirting Mode is a non-nude public mode at My Profile > Flirting Mode, and it asks for a stream quality of at least 720p.
+Ordinary features do most of the practical work. Flirting Mode is a non-nude public mode at My Profile > Flirting Mode, and it asks for a stream quality of at least 720p.
 
 Our recommendations:
 
@@ -141,11 +141,11 @@ Our recommendations:
 - **Recording.** You can record your public, Group, Ticket and Spy shows, up to 40 minutes per day. The clips give you content for days you do not stream.
 - **Avatar option.** The VTubers category accepts an animated 2D or 3D avatar with facial and motion tracking. The application needs a short video that shows you before you turn the character on.
 
-Disclosure is your choice. We found no Stripchat rule that requires you to tell viewers about a disability or a health condition. Check the current Community Guidelines and Rules & Penalties before you rely on that, because rules change.
+Disclosure is your choice. Check the current Community Guidelines and Rules & Penalties before you rely on that, because rules change.
 
 ### Neurodivergent-friendly pacing
 
-We found no Stripchat article on neurodivergence, so the advice in this subsection is ours. The platform's ordinary controls still cut the number of decisions a stream asks you to make.
+The advice in this subsection is ours. The platform's ordinary controls still cut the number of decisions a stream asks you to make.
 
 - **Save the setup.** The Tip Menu keeps up to 5 presets, and you can queue up to 5 Goals before a stream. Stripchat announces the next Goal when one is reached.
 - **Set chat controls before you go live.** Hide Grey users' messages, limit who can chat or add blocked words while you are calm. Changing settings mid-stream costs attention you need for the show.
@@ -271,7 +271,7 @@ Some models get lucky early. A clip travels, a regular arrives with tokens, or a
 
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (Goal and Topic and a complete profile are listed factors; checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat hacks: camera and room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (advice on keeping the room uncluttered; checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (not performing a paid Tip Menu item is a violation; checked 17 December 2026).
 - Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (who can be a model; checked 17 December 2026).
 - Stripchat Help Centre — [How can I change my gender?](https://support.stripchat.com/hc/en-us/articles/53145958257937-How-can-I-change-my-gender) and [How do I get listed in the Trans category?](https://support.stripchat.com/hc/en-us/articles/50620417187473-How-do-I-get-listed-in-the-Trans-category) (the gender sections, the Support route and the certificate; checked 17 December 2026).
 - Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (separate Girls and Couples, Guys, and Trans rankings; checked 17 December 2026).

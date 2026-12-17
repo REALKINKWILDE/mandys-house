@@ -124,6 +124,7 @@ These are platform rules, not preferences, so read the current **Community Guide
 - **No promotion of other adult streaming sites**, content subscription sites or alternative payment services in your profile or room.
 - **18 or older, verified and consenting.** This applies to every person on camera, every time.
 - **Social links are allowed. Personal information is not.** Do not show your real name, phone number, address or email.
+- **A paid Tip Menu item must be performed.** Stripchat treats an item you list but do not perform as a violation. List only activities you would happily perform ([the Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
 
 [Platform rules that end accounts]({{ '/guides/starter/legal-privacy-safety/' | relative_url }}) lists the rules in full and explains what a ban means.
 
@@ -135,6 +136,7 @@ Your first step is to [create your account and pass age verification]({{ '/guide
 - [ ] I know who the Account Holder is on my account.
 - [ ] I have read the current Community Guidelines.
 - [ ] I know that off-platform and non-token payments are prohibited.
+- [ ] I know that a paid Tip Menu item must be performed.
 - [ ] I have chosen my first earning routes.
 - [ ] I treat this as work with a schedule and steady effort.
 - [ ] I expect a quiet start, and I know that a viewer count does not measure my worth.
@@ -151,4 +153,4 @@ Your first step is to [create your account and pass age verification]({{ '/guide
 - Stripchat Help Centre — [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) and [Use of interactive toys](https://support.stripchat.com/hc/en-us/articles/4410734295825-Use-of-interactive-toys) (checked 17 December 2026).
 - Stripchat Help Centre — [Flirting Mode Rules](https://support.stripchat.com/hc/en-us/articles/8290754598673-Flirting-Mode-Rules) (checked 17 December 2026).
 - Stripchat Help Centre — [Wheel of Fortune for models](https://support.stripchat.com/hc/en-us/articles/4410727882897-Wheel-of-Fortune-for-models), [What are polls?](https://support.stripchat.com/hc/en-us/articles/4410727836945-What-are-polls) and [Reactions extension for models](https://support.stripchat.com/hc/en-us/articles/4410734137873-Reactions-extension-for-models) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).
