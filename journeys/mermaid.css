@@ -1,0 +1,7 @@
+.node rect, .node polygon, .node circle, .node ellipse, .node path { rx: 10px; ry: 10px; filter: drop-shadow(0 2px 3px rgba(74, 12, 48, 0.10)); }
+.cluster rect { rx: 16px; ry: 16px; stroke-dasharray: 4 5; }
+.edgePath path { stroke-width: 1.6px; }
+.edgeLabel { font-family: Georgia, 'Times New Roman', serif; font-size: 12px; }
+.label { font-family: Georgia, 'Times New Roman', serif; }
+.nodeLabel { font-family: Georgia, 'Times New Roman', serif; }
+.cluster-label { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; }

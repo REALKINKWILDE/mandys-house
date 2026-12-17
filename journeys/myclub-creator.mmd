@@ -1,0 +1,23 @@
+flowchart TB
+  A(["I want a subscription club<br/>beside my Stripchat work"]):::start --> B["My.Club is a separate platform<br/>separate rules, balance and payouts"]:::support
+  B --> C["Starter: What My.Club is for<br/>and how it connects"]:::guide
+  C --> D["Connect accounts and verify<br/>Documents check; request the second check"]:::guide
+  D --> E["Import content you own<br/>Keep the 5-post limit in mind"]:::guide
+  E --> F["First 30 days on My.Club<br/>Pre-approval, launch, first members"]:::guide
+  F --> G{"What do I need to decide?"}:::decision
+  G -->|"What do I charge?"| H["Pricing, bundles and tests<br/>Start from your costs and time"]:::guide
+  G -->|"What do I post?"| I["Import content and posting rhythm<br/>Teasers, member posts, secret posts"]:::guide
+  G -->|"How do I earn?"| J["Earning features<br/>Membership, tips, messages, Request Menu"]:::guide
+  H --> K["Promote the club<br/>Teasers, trial links, funnels"]:::guide
+  I --> K
+  J --> K
+  K --> L["Digital Twin and video calls<br/>Only if you want them"]:::guide
+  L --> M["Payouts, fees, records and rules<br/>Check current terms"]:::guide
+  M --> N(["A separate club with<br/>clear boundaries and its own numbers"]):::finish
+
+  classDef start fill:#ffe1ee,stroke:#a8134f,color:#2b1a22,stroke-width:2px;
+  classDef finish fill:#e6f7ef,stroke:#2f7d61,color:#173d33,stroke-width:2px;
+  classDef action fill:#fff9fc,stroke:#a8134f,color:#2b1a22;
+  classDef guide fill:#f4edff,stroke:#7656b5,color:#2b1a22;
+  classDef decision fill:#fff3e0,stroke:#b86b1d,color:#3a2410;
+  classDef support fill:#ffe8ee,stroke:#c23b6b,color:#3a1624;

@@ -1,0 +1,23 @@
+flowchart TB
+  A(["Threat, leak, doxxing or harassment"]):::start --> B["Stop. Do not pay anyone<br/>and do not negotiate off-platform"]:::support
+  B --> C["First 48 hours<br/>Do not make permanent decisions in panic"]:::support
+  C --> D["Secure accounts<br/>Unique passwords, 2FA, sign out devices"]:::action
+  D --> E["Save evidence<br/>Links, dates, usernames, screenshots"]:::step
+  E --> F{"What is the immediate risk?"}:::decision
+  F -->|"Content is public"| G["Use official report and takedown routes<br/>DMCA Protection field if available"]:::guide
+  F -->|"Someone knows where I live"| H["Local police or emergency services<br/>Tell a trusted person"]:::action
+  F -->|"My account was actioned"| I["Appeal through Stripchat Support<br/>Use the official route"]:::guide
+  G --> J["Tell a trusted person<br/>You do not have to manage this alone"]:::support
+  H --> J
+  I --> J
+  J --> K["Check the security trail<br/>Email, devices, recovery codes"]:::guide
+  K --> L["Review limits and scripts<br/>Rebuild boundaries without blame"]:::guide
+  L --> M(["Safer and supported<br/>A bad event is not the end of your work"]):::finish
+
+  classDef start fill:#ffe1ee,stroke:#a8134f,color:#2b1a22,stroke-width:2px;
+  classDef finish fill:#e6f7ef,stroke:#2f7d61,color:#173d33,stroke-width:2px;
+  classDef action fill:#fff9fc,stroke:#a8134f,color:#2b1a22;
+  classDef guide fill:#f4edff,stroke:#7656b5,color:#2b1a22;
+  classDef decision fill:#fff3e0,stroke:#b86b1d,color:#3a2410;
+  classDef support fill:#ffe8ee,stroke:#c23b6b,color:#3a1624;
+  classDef step fill:#eef7f2,stroke:#4f8a78,color:#173d33;

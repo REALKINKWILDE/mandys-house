@@ -1,0 +1,29 @@
+flowchart TB
+  A(["Never broadcast<br/>nervous, unsure where to start"]):::start --> B["Open /guides/<br/>Find your starting point"]:::action
+  B --> C{"What do you need first?"}:::decision
+  C -->|"What is Stripchat?"| D["Starter 01<br/>How Stripchat Works"]:::guide
+  C -->|"How do I join?"| E["Starter 02<br/>Sign-up, verification and security"]:::guide
+  C -->|"What do I need?"| F["Starter 05<br/>Equipment and tech setup"]:::guide
+  D --> E --> F
+  F --> G["Starter 06<br/>Build your profile"]:::guide
+  G --> H["Starter 07<br/>Tokens, pricing and Tip Menu"]:::guide
+  H --> I["Starter 08<br/>First broadcast"]:::guide
+  I --> J{"How did the first room feel?"}:::decision
+  J -->|"Quiet — that is normal"| K["Read: quiet rooms are normal<br/>Practise the opening script"]:::support
+  J -->|"Some chat or tips"| L["Keep the same simple routine"]:::action
+  K --> M["Starter 14<br/>30-day launch plan"]:::guide
+  L --> M
+  M --> N["Week 1<br/>Profile, menu, first streams"]:::step
+  N --> O["Week 2<br/>Repeat the 10-minute opening, low Goal"]:::step
+  O --> P["Week 3<br/>Change one thing and read the numbers"]:::step
+  P --> Q["Week 4<br/>Review and choose the next guide"]:::step
+  Q --> R["Intermediate 01 · Persona and positioning<br/>Intermediate 17 · Goal progression"]:::guide
+  R --> S(["First month done<br/>A working system, not a verdict on you"]):::finish
+
+  classDef start fill:#ffe1ee,stroke:#a8134f,color:#2b1a22,stroke-width:2px;
+  classDef finish fill:#e6f7ef,stroke:#2f7d61,color:#173d33,stroke-width:2px;
+  classDef action fill:#fff9fc,stroke:#a8134f,color:#2b1a22;
+  classDef guide fill:#f4edff,stroke:#7656b5,color:#2b1a22;
+  classDef decision fill:#fff3e0,stroke:#b86b1d,color:#3a2410;
+  classDef support fill:#ffe8ee,stroke:#c23b6b,color:#3a1624;
+  classDef step fill:#eef7f2,stroke:#4f8a78,color:#173d33;

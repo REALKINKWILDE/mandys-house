@@ -36,6 +36,7 @@
     "content:check": "python3 _build/migrate.py --check && python3 _build/make_pages.py --check",
     "images": "swift _build/make_image_variants.swift assets/images/lifestyle",
     "images:optimise": "node _build/optimise_images.mjs",
+    "images:modern": "node _build/modern_images.mjs",
     "perf:frames": "node _build/perf_frames.mjs",
     "shots": "node _build/shots.mjs"
   },
