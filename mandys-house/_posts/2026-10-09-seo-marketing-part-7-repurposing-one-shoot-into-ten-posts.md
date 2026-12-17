@@ -6,103 +6,110 @@ category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 38
 description: "Content does not fail because you are not creative. It fails because you are shooting something new every time you want to post."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-Content does not fail because you are not creative. It fails because you are shooting
-something new every time you want to post. Repurposing is the discipline of making one
-hour of work fill a fortnight.
+Content does not fail because you lack ideas. It fails when you shoot something new every time you want to post. Repurposing means one session of work fills a fortnight.
 
 ## The principle
 
-You are not making ten pieces of content. You are making **one asset** and slicing it ten
-different ways. The creative effort happens once; the distribution effort is mechanical.
+You are not making 10 pieces of content. You are making one set of assets and cutting it 10 ways. The creative work happens once. The sorting is mechanical.
 
-## What to capture in the session
+## What to capture in one session
 
 In a 45-minute session, capture:
 
-- **Three or four stills** in different poses and framings.
-- **Two short vertical clips** (5–15 seconds) of movement, not just static.
-- **One talking-head clip** — 60 seconds on a single topic. This is the most reusable
-  thing you will ever record.
-- **Two or three detail shots** — hands, jewellery, the setup, a prop.
-- **One "behind the scenes"** — the mess, the lighting rig, the third coffee.
+- **3 or 4 stills** in different poses and framings.
+- **2 short vertical clips** of 5 to 15 seconds, with movement in them.
+- **1 talking-head clip** of 60 seconds on one topic. This is the most reusable thing you will record.
+- **2 or 3 detail shots.** Hands, jewellery, the setup, a prop.
+- **1 behind-the-scenes shot.** The cables, the lamp, the third coffee.
 
-That is six to eight raw assets. Ten posts come from how you cut them.
+That is 6 to 8 raw assets. The 10 posts come from how you cut them.
 
-## The slicing method
+## The cutting method
 
-| Output | Source | Use |
+| Output | Source | Where it goes |
 |---|---|---|
-| 1. Profile photo refresh | Best still | Avatar or gallery update |
-| 2. Feed post on Stripchat | Cropped still | Notifies Favorites |
-| 3. X post | Still + one line | Reach |
-| 4. X thread | Talking-head clip | Authority on one topic |
-| 5. TikTok / Reels | Vertical clip + text hook | Discovery |
-| 6. Carousel | Three stills + captions | Instagram |
-| 7. Story / status | Detail shot | Light touch |
-| 8. Gallery update | Two stills + clip | Public album, StripScore factor |
-| 9. Email or newsletter item | Talking-head summary | Retention |
-| 10. Blog or FAQ answer | Transcript of talking head | Evergreen search |
+| 1. Profile photo refresh | Best still | Avatar or gallery |
+| 2. Feed post on Stripchat | Cropped still | Reaches users who have you in Favorites |
+| 3. X post | Still and one line | Reach |
+| 4. X thread | Talking-head clip | One topic explained |
+| 5. Short video post | Vertical clip and text hook | Discovery |
+| 6. Carousel | 3 stills and captions | Instagram |
+| 7. Story or status | Detail shot | A light touch |
+| 8. Gallery update | 2 stills and a clip | Public album and StripScore |
+| 9. Message to your list | Talking-head summary | Keeping in touch |
+| 10. Blog or FAQ answer | Transcript of the talking head | Search traffic |
 
-Notice how much of it is not social media. A good shoot feeds your **profile**, your
-**gallery** and your **Feed** as well as your outside channels — and the first three are
-the ones that affect whether Stripchat itself shows you to people.
+Notice how much of that list is not social media. A good session feeds your profile, your gallery and your Feed, as well as your outside channels. Those first three are the ones that help Stripchat show you to viewers.
 
 ## Editing, cheaply
 
-You do not need a suite of tools.
+You do not need expensive software.
 
-- **Crop, do not retouch.** Three crops from one still gives three compositions.
-- **Captions on video.** Most people watch muted. Add text in the first frame.
-- **One filter, used consistently.** Consistency reads as a brand; twelve filters read as
-  chaos.
-- **Cut hard on movement.** Trim the first and last second of every clip — that is where
-  hesitation lives.
+- **Crop, do not retouch.** 3 crops from one still give 3 compositions.
+- **Add captions to video.** Many people watch with sound off. Put the point in the first frame.
+- **Use one look consistently.** One filter throughout reads as a style. Twelve filters read as a mess.
+- **Cut on movement.** Trim the first and last second of each clip. Hesitation lives there.
 
 ## Write once, reuse the words
 
-Record or write **one paragraph** explaining what your show is. Then reuse it:
+Write one paragraph that explains your show. Then use it again:
 
-- as your bio first line,
-- as the body of your link-in-bio page,
-- as the caption of your pinned post,
-- as the description in your Fan Club tiers,
-- as the answer when someone asks in chat.
+- It can open your profile.
+- It can be the body of your link-in-bio page.
+- It can caption your pinned post.
+- It can describe your Fan Club tiers.
+- It can be your answer when someone asks in chat.
 
-Repetition is not laziness. It is how a description becomes recognisable.
+Repeating the same description is not laziness. It is how a description becomes recognisable.
+
+## Check the rules before you post
+
+- **People.** Every person on camera must be registered and verified on the account. Verification on another account does not carry over.
+- **Private shows.** A paid Private or Exclusive Private show may run on another platform only if it is private or behind a paywall there. A paid show posted publicly for free is a violation.
+- **Content rules.** Stripchat's upload rules apply to your content too: no watermarks from other sites, and no prohibited content.
 
 ## Storage and consent
 
-- Keep originals in a folder per month, so you can find a photo from six months ago.
-- If anyone else appears in a shot, get explicit agreement before posting, and remember
-  participants on camera must be registered as required by the platform's rules.
-- Strip any location or device metadata before posting publicly. Most phones embed it.
-- Back up. A dead drive has ended more content strategies than a bad idea.
+- Keep originals in one folder per month. Then a photo from 6 months ago is easy to find.
+- If anyone else is in a shot, get their clear agreement before you post it.
+- Remove location and device metadata before you post publicly. Most phones store it in the file.
+- Back up your files. A dead drive has ended more content plans than a bad idea.
+
+## Technical limits worth knowing
+
+Stripchat's upload requirements are specific, so check before you export:
+
+- **Videos:** MP4, MOV or MPEG, up to 5 GB, H.264 codec.
+- **Video teasers:** 15 to 60 seconds.
+- **Photos:** JPG or PNG, under 10 MB.
+- **Avatar:** at least 200 by 200 pixels, and no more than 800 by 800.
+- **Cover image:** at least 400 by 400 pixels.
+- **Panel images:** PNG, JPG or GIF, under 5 MP.
 
 ## The one-hour weekly habit
 
-Book a single hour a week for capture, and twenty minutes for scheduling. That is the
-entire system. Everything else is optional.
+Book 1 hour a week to capture, and 20 minutes to schedule. That is the whole system. Everything else is optional.
 
-## What's next
+## What comes next
 
 Part 8 turns the pipeline into a calendar that survives a bad week.
 
 ## Checklist
 
-- [ ] One capture session booked weekly.
-- [ ] Six to eight raw assets captured.
-- [ ] At least one talking-head clip recorded.
-- [ ] Profile and gallery updated from the shoot.
-- [ ] Ten outputs mapped before editing.
-- [ ] Metadata stripped before posting.
+- [ ] One capture session booked each week.
+- [ ] 6 to 8 raw assets captured.
+- [ ] At least 1 talking-head clip recorded.
+- [ ] Profile and gallery updated from the session.
+- [ ] 10 outputs mapped before you edit.
+- [ ] Metadata removed before posting.
 - [ ] Assets archived by month.
 
 ## Sources
 
-- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 3 December 2026).
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
-- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

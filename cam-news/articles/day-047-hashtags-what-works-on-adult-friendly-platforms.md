@@ -10,98 +10,79 @@ status: "published"
 
 # Hashtags: what works on adult-friendly platforms
 
-Hashtags are one platform's mechanic that everyone treats as a universal law. On Stripchat
-they are not used at all — the equivalent is a keyword field. On social platforms, hashtags
-mostly do one of two things: help discovery, or mark you as a spammer. Knowing which is
-which saves you a lot of wasted effort.
+Hashtags are one platform's habit that many people treat as a general rule. Stripchat does not use them at all. Its equivalent is a keyword field. On social platforms, hashtags do one of two things: they help discovery, or they mark the account as a spammer. Knowing which is which saves effort.
 
-## First: Stripchat does not use hashtags
+## Stripchat does not use hashtags
 
-Stripchat uses **Custom Tags**, and they are a different animal:
+Stripchat uses Custom Tags, and they work differently:
 
-- Added before you go live, up to **seven** per stream.
-- Up to **25 characters**, letters, numbers and spaces only — **no `#`, no emoji, no
-  punctuation**.
-- Chosen by you or from suggestions, and they must not duplicate existing categories or
-  contain prohibited words.
-- Not translated — they appear exactly as typed.
+- Added before you go live, up to 7 per stream.
+- Up to 25 characters, with letters, numbers and spaces only. No hash symbol, no emoji, no punctuation.
+- Created by you or chosen from suggestions. They must not copy an existing category or contain prohibited words.
+- Not translated. They appear exactly as you typed them.
 - Optional, but Stripchat says accurate tags help the right viewers find you.
 
-So do not type `#brunette` into a tag field. Type `brunette`. The field is doing the work
-that the hash symbol does elsewhere, and adding punctuation will simply fail the rule.
+So do not type a hash symbol into a tag field. Type the word. The field does the work that the hash symbol does elsewhere, and punctuation breaks the rule.
 
-Your **Interests** field is the same idea again: a fixed vocabulary that viewers can search
-against.
+Your Interests field is the same idea again: a fixed list of terms that viewers can search.
 
 ## On social platforms
 
-Hashtag behaviour differs by platform and changes. The durable principles:
+Hashtag behaviour differs by platform, and it changes. These principles hold up:
 
-**Use few, specific hashtags.** Three to five relevant tags outperform twenty generic ones
-on almost every platform. A wall of tags is the visual signature of an account that is
-selling something to you.
+**Use a few specific tags.** 3 to 5 relevant tags usually do better than 20 generic ones. A wall of tags signals an account that is selling something.
 
-**Match the platform's culture.** If the platform's own users do not use hashtags for
-discovery, adding five looks foreign. Look at the top posts in your niche and count how many
-tags they use. Copy the convention, not the theory.
+**Match the platform's culture.** If most people there do not use hashtags to be found, adding 5 looks wrong. Look at the top posts in your niche and count their tags. Copy the habit, not a theory.
 
-**Do not use banned or adult-baiting tags.** Platforms often remove tags, or restrict
-accounts that use them. Check the platform's current guidance rather than a list from a
-forum post.
+**Avoid banned or adult-baiting tags.** Platforms remove tags and restrict accounts that use them. Check the platform's current guidance, not a list from a forum post.
 
-**Do not use the same block on every post.** Identical tag blocks read as automated.
+**Do not paste the same block on every post.** Identical tag blocks look automated.
 
-## The tags worth having
+## Tags worth keeping
 
-For an adult creator, a small reusable set usually covers:
+A small reusable set for an adult creator usually covers:
 
-1. **Your name**, as a tag, so people who half-remember you can find you.
-2. **Your niche**, one or two terms.
-3. **Your format** — "livestream", "cosplay", "podcast", if applicable.
-4. **Your location only if you want it public** — and remember it is permanent.
+1. **Your name as a tag**, so people who half-remember you can find you.
+2. **Your niche**, 1 or 2 terms.
+3. **Your format**, such as "livestream", "cosplay" or "podcast".
+4. **Your location, only if you want it public.** Remember that it stays public.
 
-That is four. Most posts need two or three of them.
+That is 4 tags. Most posts need 2 or 3 of them.
 
 ## What hashtags cannot do
 
-- **They cannot fix content nobody wants.** A better clip with no tags beats a dull clip
-  with thirty.
-- **They cannot beat a policy.** If a platform restricts adult content, tags will not
-  route around that.
-- **They cannot replace your bio.** People click through from a tag to a profile; the
-  profile does the converting.
-- **They cannot be measured well.** Most platforms do not give you clean per-tag data. If
-  you cannot measure it, do not over-invest in it.
+- **They cannot fix content nobody wants.** A better clip with no tags beats a dull clip with 30.
+- **They cannot override a policy.** If a platform restricts adult content, tags will not find a way around it.
+- **They cannot replace your bio.** People click from a tag to a profile, and the profile does the work.
+- **They cannot be measured well.** Most platforms do not give clean data per tag. If you cannot measure it, do not spend much time on it.
 
 ## The cross-platform mistake
 
-Copying an Instagram hashtag strategy to X, or a Reddit convention to TikTok, is the single
-most common waste of effort. Each platform's culture is different:
+Copying an Instagram hashtag habit to X, or a Reddit habit to TikTok, is a common waste of effort. Each platform's culture is different.
 
-| Platform type | Hashtag reality |
+| Platform type | How hashtags work there |
 |---|---|
-| Text-first | Often decorative; keywords in the sentence matter more |
-| Visual feed | Tags still used for discovery, but fewer and more specific |
+| Text-first | Often decoration. Keywords in the sentence matter more. |
+| Visual feed | Still used for discovery, but fewer and more specific |
 | Community forum | Tags and flairs are structural, not marketing |
-| Video feed | Tags help categorise, but the hook does the work |
-| Stripchat | Not applicable — use Custom Tags instead |
+| Video feed | Tags help sorting, but the first second does the work |
+| Stripchat | Not used. Use Custom Tags instead. |
 
 ## A practical rule
 
-Write the caption first. Add tags that describe what is already in the post. If a tag needs
-a caption to justify it, delete the tag.
+Write the caption first. Then add tags that describe what is already in the post. If a tag needs an explanation, delete it.
 
 ## Checklist
 
-- [ ] No `#` symbols in Stripchat Custom Tags.
-- [ ] Seven tags prepared, within 25 characters, letters/numbers/spaces only.
+- [ ] No hash symbols in Stripchat Custom Tags.
+- [ ] Up to 7 tags ready, within 25 characters, letters, numbers and spaces only.
 - [ ] Interests set from the platform's list.
-- [ ] Social posts use three to five specific tags, not twenty.
-- [ ] Same tag block not pasted across every post.
-- [ ] Platform's current tag policy checked.
+- [ ] Social posts use 3 to 5 specific tags, not 20.
+- [ ] The same tag block is not pasted on every post.
+- [ ] The platform's current tag policy checked.
 
 ## Sources
 
-- Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 3 December 2026).
-- Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 17 December 2026).
+- Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

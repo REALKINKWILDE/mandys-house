@@ -11,110 +11,90 @@ status: "published"
 
 # SEO & Marketing Part 2: Choosing keywords viewers actually search
 
-Keywords are not a trick you apply to a bio. They are a description of what you actually
-do, written in the words a stranger would use. Get that right and everything downstream —
-tags, Topic, social posts, page titles — becomes easier.
+Keywords are not a trick you add to a bio. They are a description of what you really do, written in words a stranger would use. Once you have that list, the rest is easier: tags, Topic, bio lines and social posts all draw from it.
 
-## Start from the platform's own vocabulary
+## Start with the platform's words
 
-Before inventing anything, look at the words Stripchat already gives you:
+Stripchat already gives you three word lists. Use them before you invent your own.
 
-- **Your custom tags** must not duplicate existing categories, which tells you the category
-  list is the platform's canonical vocabulary.
-- **Your interests** are searchable, so the interest list is a second built-in keyword set.
-- **Your Topic** is free text, but it is supposed to be show- and profile-related.
+- **Categories.** A Custom Tag must not copy an existing category. That makes the category list the platform's standard vocabulary.
+- **Interests.** You choose interests on your profile, and viewers can search by interest. This is a ready-made keyword list.
+- **Topic.** Topic is free text, but Stripchat asks you to keep it about your show and your profile.
 
-If you can describe what you do using words that already exist in those places, you are
-speaking the platform's language rather than your own.
+If you can describe your show with words that already exist in those lists, you speak the platform's language.
 
-## The three kinds of search term
+## Three kinds of search term
 
-**1. Descriptive.** "Curvy", "tattooed", "brunette", "milf", "latina", "athletic". These
-match how people filter. They are broad, competitive, and useful.
+**Descriptive terms** match how viewers filter: "curvy", "tattooed", "brunette", "athletic", "tall". They are broad, competitive and still useful.
 
-**2. Situational.** "Late night", "study with me", "just chatting", "coffee and chat",
-"gaming and tips". These match mood and time, not body type. Far less competition, and they
-attract people who want the *experience* you offer.
+**Situational terms** match a mood or a time: "late night", "just chatting", "coffee and chat", "gaming evening". Competition is lower, and they attract people who want the experience you offer.
 
-**3. Niche.** "Shibari", "cosplay", "vinyl", "plant mum", "vinyl DJ". Small audiences,
-strong loyalty, easy to own. One good niche term is worth more than five generic ones.
+**Niche terms** name something specific: "shibari", "cosplay", "vinyl", "plant mum". The audience is small, the loyalty is strong, and one good niche term is worth more than five generic ones.
 
-A healthy profile uses all three: a couple of descriptive terms, one or two situational,
-and one niche you can genuinely deliver.
+A workable profile uses all three: 2 or 3 descriptive terms, 1 or 2 situational, and one niche you can deliver.
 
-## How to find the real words
+## Where to find real words
 
-You do not need paid tools. You need ears:
+You do not need paid tools. You need to listen.
 
-- **Listen in your own chat.** What words do regulars use about you? Write them down.
-- **Read your own search terms.** If a referring-URL report is available to you, the
-  queries people typed are the highest-quality keyword research that exists.
-- **Read the category and interest lists** and note which phrases recur.
-- **Use a plain search engine** and watch the autocomplete. Those suggestions are real
-  queries, ranked by volume.
-- **Check what people ask in other models' public chats** — publicly visible, no scraping
-  required.
+- **Listen to your chat.** Which words do regulars use about you? Write them down.
+- **Look at the category and interest lists.** Note the phrases that repeat.
+- **Watch search suggestions.** Type a phrase into a search engine and read the suggestions. Those are real queries.
+- **Read public chat in other rooms.** It is visible to everyone, and it shows how viewers describe what they want.
+- **Read your own tags after a stream.** If a tag brought no one, that is data too.
 
-## What to do with them
+## Where each word goes
 
-- **Interests:** pick the ones you honestly fit. This is a searchable field, so treat it
-  as your primary keyword set.
-- **Custom Tags:** up to seven per stream, up to 25 characters, letters/numbers/spaces
-  only. Mix one descriptive, one situational, one niche. Rotate occasionally to test.
-- **Topic:** one sentence using your strongest phrase plus what is happening now.
-- **Bio panels:** the first line should contain your main phrase in plain language.
-- **Social bios:** the same phrase, spelled the same way, on every platform. Consistency
-  is what makes a name searchable.
+- **Interests:** choose the ones you honestly match. This field is searchable, so treat it as your main keyword set.
+- **Custom Tags:** up to 7 per stream, up to 25 characters, letters, numbers and spaces only. Mix one descriptive, one situational and one niche tag. Change them every few weeks to test.
+- **Topic:** one sentence. Put your strongest phrase in it, plus what is happening now.
+- **Bio panels:** your main phrase belongs in the first line, in plain language.
+- **Social bios:** the same phrase, spelled the same way, everywhere. Consistency is what makes a name findable.
 
-## Write for humans, then check the words
+## Write for a person, then check the words
 
-Draft the sentence you would say out loud, then check that the keyword is in it. If the
-keyword makes the sentence worse, the keyword is wrong — not the sentence.
+Say the sentence out loud first. Then check that your phrase sits inside it. If the phrase makes the sentence worse, drop the phrase.
 
-Bad: "Petite gamer girl streamer UK friendly chat tips welcome private shows available".
+Weak: "Petite gamer girl streamer UK friendly chat tips welcome private shows available".
 
 Better: "Petite, tattooed, and usually losing at Mario Kart. Chat-friendly, UK evenings."
 
-The second one contains descriptive terms (*petite*, *tattooed*), a situational one
-(*chat-friendly*), a niche one (*Mario Kart*), and a time signal — without reading like a
-spam block.
+The second line carries descriptive words (petite, tattooed), a situational one (chat-friendly), a niche one (Mario Kart) and a time signal. It reads like a person, not a list of search terms.
 
-## Keyword stuffing: why it backfires
+## Why filling text with keywords fails
 
-- It reads as spam to the humans who decide whether to stay.
-- Stripchat's Community Guidelines prohibit certain content and spam-like behaviour; check the
-  current Guidelines rather than guessing where the line is.
-- Repeated words do not add information. Different words do.
+- It looks like spam to the viewers who decide whether to stay.
+- Repeated words add no information. Different words do.
+- Stripchat's Community Guidelines restrict spam and certain content. Read the current page rather than guessing where the line is.
 
-## Test, don't guess
+## Test one change at a time
 
-Change one thing at a time and give it two weeks:
+Give each change 2 weeks before you judge it.
 
 | Change | What to watch |
 |---|---|
-| One new niche tag | Profile views, chat questions about it |
-| New Topic wording | Time-to-first-message in room |
-| Reordered bio first line | Click-through from profile to room |
+| One new niche tag | Profile views, and questions about that topic in chat |
+| New Topic wording | How quickly the first message arrives |
+| New first line on your profile | How many viewers move from profile to room |
 
-If a term brings people who ask for something you do not offer, it is the wrong term, even
-if it brings traffic.
+If a tag brings viewers who ask for something you do not offer, the tag is wrong, even when it brings traffic.
 
-## What's next
+## What comes next
 
-Part 3 turns the keyword list into a bio that both reads well and gets found.
+Part 3 turns this word list into a profile that reads well and gets found.
 
 ## Checklist
 
-- [ ] Three descriptive terms chosen.
-- [ ] One or two situational terms chosen.
+- [ ] 2 or 3 descriptive terms chosen.
+- [ ] 1 or 2 situational terms chosen.
 - [ ] One niche term you can deliver.
 - [ ] Interests updated to match.
-- [ ] Seven tags prepared for the next stream.
-- [ ] Same phrase used consistently across social bios.
+- [ ] Up to 7 tags ready for the next stream.
+- [ ] The same phrase used on every social profile.
 
 ## Sources
 
-- Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 3 December 2026).
-- Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 3 December 2026).
-- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 3 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 3 December 2026).
+- Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 17 December 2026).
+- Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

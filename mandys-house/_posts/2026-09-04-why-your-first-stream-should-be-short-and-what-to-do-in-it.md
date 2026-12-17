@@ -5,42 +5,70 @@ updated: 2026-09-04
 category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 3
-description: "New models plan a long first stream on Stripchat to make the most of it. A short one works better, and not because of an algorithm trick. Here is why."
-reading_time: 2
+description: "A short first stream teaches you more than a long one. It also starts your New Model Promotion, so plan the hour before you press Start Show."
+reading_time: 4
 layout: post
 ---
-New models often plan a marathon first stream "to make the most of it". The opposite is
-true. A short first stream is better — and not because of any algorithm trick. It's
-because of what you can actually learn and sustain.
+New models often plan a long first stream to make the most of it. A short stream teaches
+you more, and it also starts a clock you should know about before you press the button.
 
-## Why short wins
+## Why a short first stream works
 
-- **You learn the controls under low pressure.** Chat, tips, alerts, show controls: there's
-  a lot happening at once. A long stream amplifies every fumble.
-- **You end while it's still okay.** A 45-minute stream that goes fine leaves you willing
-  to come back. A four-hour grind that goes badly makes you dread stream two.
-- **Attention is a resource.** A fresh, engaged hour beats a tired third one — for you and
-  for the people watching.
-- **You get comparable data.** Short sessions are easier to review against each other,
-  because the denominator barely moves.
+- You learn the controls with less pressure. Chat, tips, alerts and show controls all
+  move at once, and a long stream gives every small mistake more time to grow.
+- You end while the room still feels good. A 45-minute stream that goes well leaves you
+  willing to return. A four-hour stream that goes badly makes the next one harder.
+- Attention has a limit. A rested hour is better than a tired third hour, for you and for
+  the people watching.
+- Short sessions compare more easily. A shorter evening sits closer to the next one, so
+  you can judge what changed.
 
-## What to do in sixty minutes
+## The 15 free minutes
 
-- **0–5:** greet, introduce yourself, state the Goal and what you're doing tonight.
-- **5–20:** conversation. Open questions, names, get comfortable.
-- **20–40:** run one or two menu interactions. Practise delivering exactly what the item
-  says.
-- **40–55:** keep chatting; mention when you're next on.
-- **55–60:** thank people, say goodbye, stop cleanly.
+Stripchat gives you 15 free minutes at the start of your first broadcast to finish your
+setup. After you stream for 15 minutes, the account receives an initial StripScore of 125.
 
-## What "success" means on day one
+That moment also starts the New Model Promotion. The promotion runs for up to 30 days and
+up to 80 streaming hours, and it ends when either limit is reached first. This is one
+reason to finish the profile before the first broadcast. The badge and the New Models
+category send viewers to a page that should already be ready.
 
-Not dollars. Success is:
+Do not treat the 80 hours as a target. The limit exists to describe the promotion, not to
+set your schedule. Rest when you need to, and stream at a pace you can keep.
 
-- The stream didn't break.
+## Before you press Start Show
+
+Check three things. The profile is finished, because the promotion sends viewers to it.
+The Goal text names a reward you can deliver, because Stripchat says a completed Goal must
+be performed. The Tip Menu contains only items you are willing to perform today, because
+each paid item becomes a commitment.
+
+## A plan for sixty minutes
+
+- **0 to 5 minutes:** greet the room, introduce yourself, and state the Goal.
+- **5 to 20 minutes:** conversation. Ask open questions, use names, and settle in.
+- **20 to 40 minutes:** deliver one or two Tip Menu items. Say exactly what the item
+  promises, then do it.
+- **40 to 55 minutes:** keep talking and mention when you are next live.
+- **55 to 60 minutes:** thank people, say goodbye, and stop the broadcast.
+
+The timings are a suggestion, not a rule. The useful part is that each block has one job.
+
+## What success means on day one
+
+Success is not a dollar figure. On the first day it looks like this:
+
+- The stream did not break.
 - You greeted everyone who spoke.
-- You delivered at least one menu item correctly.
+- You delivered at least one Tip Menu item correctly.
 - You ended when you said you would.
+
+## If nobody speaks
+
+An empty chat is normal on a first stream, so plan for it rather than waiting. Keep
+talking in short bursts about what you are doing and what the Goal is. Ask one easy
+question and leave space for a reply. Some viewers type after five minutes of quiet, and
+some only watch. Both are fine.
 
 ## The debrief
 
@@ -48,30 +76,37 @@ After you stop, write three lines:
 
 1. What felt natural?
 2. What broke or felt awkward?
-3. What's the one change for next time?
+3. What is the one change for next time?
 
-Change one thing, not five — otherwise you won't know what did the work.
+Change one thing, not five. If you change five, you will not know which one helped. Write
+the note while the details are fresh, and read it before the next stream starts. A short
+note is enough, as long as it names the change.
 
 ## Common first-stream mistakes
 
 - Streaming with no Goal or Topic set.
-- Sitting silently, waiting for viewers to start.
-- Letting a request push past your limits because a tip arrived.
-- Running hours past plan because "someone might come".
-- Skipping the debrief.
+- Sitting in silence while you wait for someone to speak first.
+- Letting a request push past a limit because a tip arrived. A tip does not buy consent,
+  and a request outside your menu is yours to refuse.
+- Running an hour past plan because someone might arrive.
+- Skipping the debrief, so the same fault appears next time.
 
-Your first stream is a rehearsal with an audience. Keep it short, keep it kind to
-yourself, and come back.
+A first stream is a rehearsal with an audience. Keep it short, keep it kind, and come
+back.
 
 ## Checklist
 
-- [ ] Planned 45–60 minutes.
+- [ ] Planned 45 to 60 minutes.
+- [ ] Profile finished before the first broadcast.
 - [ ] Goal and Topic set before going live.
-- [ ] Greeted and introduced.
-- [ ] Delivered one menu item.
-- [ ] Ended on time with a next-stream call-out.
+- [ ] Greeted the room and introduced myself.
+- [ ] Delivered one Tip Menu item.
+- [ ] Ended on time with a next-stream time.
 - [ ] Wrote a three-line debrief.
 
 ## Sources
 
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
+- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 17 December 2026).
+- Stripchat Help Centre — [What is a promo period for new models](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).

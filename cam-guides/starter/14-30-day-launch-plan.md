@@ -41,7 +41,7 @@ Some models get lucky early: a clip travels, a regular arrives with tokens, and 
 - [ ] Bio written: who you are, your niche, your show, your schedule, 1 call to action ([profile guide]({{ '/guides/starter/build-your-profile/' | relative_url }})).
 - [ ] Tip Menu built in tiers, with every item described ([pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
 - [ ] Every item on my Tip Menu is one I would happily perform.
-- [ ] Goal and Topic set.
+- [ ] Goal and Topic set, with up to 5 Goals queued and a reward I can perform at any hour ([goal progression guide]({{ '/guides/intermediate/goal-progression/' | relative_url }})).
 - [ ] Background uploaded; gallery filled.
 - [ ] Schedule posted, at times you can hold.
 - [ ] One private show offer chosen and priced.
@@ -58,7 +58,7 @@ Do not stream yet, because Stripchat's Help Centre says the New Model Promotion 
 - [ ] Run 3 or 4 short streams at your posted times ([first-broadcast guide]({{ '/guides/starter/first-broadcast/' | relative_url }})).
 - [ ] Greet each arrival by name, and keep talking when the room is quiet.
 - [ ] Practise the flow: greet, ask, recommend, invite, deliver ([conversion guide]({{ '/guides/starter/converting-viewers/' | relative_url }})).
-- [ ] Run the Goal, and note which items people actually buy.
+- [ ] Run the Goal, perform the promised show when it completes, and note which items people actually buy.
 - [ ] End each stream with the time of your next one.
 - [ ] Write 1 improvement after each stream.
 
@@ -73,7 +73,7 @@ Change one thing, then run 2 more streams before you judge it, because lighting 
 **Goal:** check whether one change moves revenue per hour.
 
 - [ ] Keep the schedule, and add 1 recurring segment ([retention guide]({{ '/guides/starter/retention-community/' | relative_url }})).
-- [ ] Change 1 price, such as one menu item or a Goal amount. Compare revenue per hour over a similar set of streams.
+- [ ] Change 1 price, such as one menu item or a Goal amount. Change a Goal between streams, never just before it completes. Compare revenue per hour over a similar set of streams.
 - [ ] Post 3 to 5 teasers this week.
 - [ ] Check which topics and teasers brought follows.
 - [ ] Greet regulars by name, and mention the Fan Club once per stream.
@@ -120,6 +120,7 @@ Fill in this table each week, because 4 rows of honest numbers tell you more tha
 
 - Use Stripchat only. Do not make off-platform arrangements, and do not accept payment other than tokens.
 - Perform every Tip Menu item a viewer pays for. If you cannot, agree a different item or refund within 20 minutes ([the Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
+- Perform a completed Goal, and never edit a Goal just before it completes ([Goal rewards and scripts]({{ '/guides/intermediate/goal-rewards-and-scripts/' | relative_url }})).
 - Do not promote other adult streaming sites, payment services or subscription sites.
 - Everyone on camera must be 18 or older, verified, and consenting, every time.
 - Do not put personal information on your profile or social accounts.
@@ -143,3 +144,4 @@ After 4 weeks you will know which schedule you can hold, which menu items sell, 
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
 - Stripchat Help Centre — [What is a promo period for new models](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (up to five goals; checked 17 December 2026) and [What is Epic goal](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (from 2,000 tokens; visible offline; checked 17 December 2026).

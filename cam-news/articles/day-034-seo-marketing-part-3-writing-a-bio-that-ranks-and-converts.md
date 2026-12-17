@@ -11,110 +11,91 @@ status: "published"
 
 # SEO & Marketing Part 3: Writing a bio that ranks and converts
 
-A profile has two jobs. It has to **get found** — the rankings half — and it has to make a
-stranger feel something in about four seconds. Most bios fail at the second job while
-obsessing over the first.
+Your profile has two jobs. It has to get found, and it has to make a stranger decide to stay. Most profiles do the first job and lose the visitor in the second.
 
-## What the profile actually is
+## What the profile is
 
-Stripchat describes profile information as being arranged in **custom panels** that you
-create and lay out yourself — text, images, hyperlinks, a schedule, whatever you want to
-share. Your avatar and profile information are edited under **My Profile**. A background
-photo or video is also part of the profile, and Stripchat states that adding one
-positively affects your StripScore.
+Stripchat calls the sections of your profile **custom panels**. You create them yourself. A panel can hold a title, a description and an image with a link. You can add as many panels as you like and drag them into the order you want.
 
-So you are not filling in a form. You are designing a page.
+Your avatar and profile text sit under My Profile. A background photo or video is part of the profile too, and Stripchat states that adding one helps your StripScore.
 
-## Constraints worth knowing before you design
+So you are not filling in a form. You are building a page.
 
-- **Avatars must be non-nude.** Stripchat's guidelines say all intimate body parts should
-  be covered, and the image must represent the actual performer. No minors, no prohibited
-  content, no watermarked copyrighted images.
-- **Cover images follow similar rules** — non-explicit, actual performer, no watermarks.
-  You cannot start a broadcast without a cover image.
-- **Keep it show- and profile-related.** Stripchat's Topic guidance is explicit about
-  this, and the same spirit applies to profile text.
+## Limits to know before you design
+
+- **Avatars must be non-nude.** Stripchat asks that sensitive body parts are covered. The image must show the real performer, with no minors, no prohibited content and no watermarks.
+- **Cover images follow the same rules.** Stripchat requires a cover image before you can start a broadcast.
+- **Keep text tied to your show.** Stripchat's Topic guidance asks for show and profile content. Apply the same rule to your panels.
+- **Panel images** must be PNG, JPG or GIF, and no larger than 5 MP.
 
 ## The four-second test
 
-Read your first panel as if you were a stranger deciding whether to click. It needs:
+Read your first panel as a stranger who is deciding whether to click. It needs four answers:
 
-1. **Who** — a description a human can picture.
-2. **What happens here** — chat, games, shows, music, whatever it is.
-3. **When** — your usual times, in plain words.
-4. **Why stay** — one line of personality that sounds like you.
+1. **Who** are you? A picture a person can form in their head.
+2. **What happens** in the room? Chat, games, music, shows.
+3. **When** are you live? Plain words, not a timezone puzzle.
+4. **Why stay?** One line of personality that sounds like you.
 
-If a stranger cannot answer all four, the bio is doing neither job.
+If a stranger cannot answer all four, the profile is doing neither job.
 
 ## A structure that works
 
-**Panel 1 — the hook (2–3 lines).**
-Your strongest keyword phrase, in a sentence you would actually say. The idea is that the
-words a viewer searched appear here naturally, in the first line they read.
+**Panel 1: the opening, 2 or 3 lines.** Put your strongest phrase in a sentence you would say out loud. A viewer should meet the words they searched for in the first line.
 
-**Panel 2 — what a session looks like.**
-Three or four bullets: what you do, what you do not do, how the room runs. This is where
-you quietly prevent the wrong kind of traffic.
+**Panel 2: what a session looks like.** Three or four short points. What you do, what you do not do, how the room runs. This is where you turn away the wrong kind of visitor before they arrive.
 
-**Panel 3 — schedule.**
-Stripchat's model guide suggests posting your stream schedule in your profile so fans can
-plan around it. Put it in writing rather than "DM me for times".
+**Panel 3: schedule.** Stripchat's model guide suggests posting your schedule on your profile. The Broadcast Schedule widget does this for you. Written times beat "message me for times".
 
-**Panel 4 — the menu pointer.**
-One line pointing at your Tip Menu, your Fan Club, or your gallery. Not three competing
-calls to action.
+**Panel 4: one pointer.** A single line about your Tip Menu, your Fan Club or your gallery. One call to action, not three.
 
-**Panel 5 — the human bit.**
-A hobby, a pet, a running joke. This is the part that turns a click into a favourite.
+**Panel 5: the human detail.** A hobby, a pet, a running joke. This is the part that turns a visitor into a regular.
 
 ## Writing rules
 
 - **Short sentences.** Nine words beat nineteen.
-- **Second person.** "You'll find me…" not "The model offers…".
-- **Concrete over abstract.** "Two cats and a deadlift habit" beats "animal lover".
-- **No all-caps walls, no emoji repeated fifteen times.** It reads as noise.
-- **No invented scarcity.** "Only tonight" every night is a lie viewers learn to ignore.
-- **No promises of income, exclusivity, or anything you cannot control.**
+- **Second person.** "You will find me here at 20:00" beats "The model offers evening shows".
+- **Concrete beats abstract.** "Two cats and a deadlift habit" beats "animal lover".
+- **No walls of capitals, no repeated emoji.** They read as noise.
+- **No invented scarcity.** "Only tonight" every night teaches viewers to ignore you.
+- **No promises you cannot control.** Not income, not exclusivity, not ranking.
 
-## The conversion moments
+## What happens after the click
 
-Your bio is only half of the conversion. The other half is what happens after the click:
+Your text is only half the work. The other half is the page around it.
 
-- **Feed and Fan Club tab.** Stripchat shows a combined tab on your profile. If it is
-  empty, the profile looks abandoned.
-- **Gallery.** Public albums are a StripScore factor and also what people browse while
-  you are offline or in a private show.
-- **Topic and Goal.** Once they are in the room, a clear Topic tells them what they walked
-  into.
+- **Feed and Fan Club tab.** Stripchat shows a combined tab on your profile. If it is empty, the profile looks abandoned.
+- **Gallery.** Public albums count toward StripScore, and viewers browse them while you are offline or in a Private show.
+- **Topic and Goal.** Once a viewer is in the room, a clear Topic says what they walked into. A Goal says what their tip will pay for. Stripchat requires you to perform a Goal once it is completed.
 
-## Rewrite it in twenty minutes
+## Rewrite it in 20 minutes
 
-1. Open your profile on a phone, not a laptop. That is how most people will see it.
-2. Time yourself reading it. Over ten seconds means it is too long.
-3. Delete the first line. Does it still work? If yes, the original was throat-clearing.
-4. Replace one abstract word with a concrete one.
-5. Check the keyword phrase is in panel one, once, naturally.
-6. Ask one regular to read it and tell you what they think you do.
+1. Open your profile on a phone, not a laptop. Most viewers will see it there.
+2. Time yourself reading it. More than 10 seconds means it is too long.
+3. Delete the first line. Does it still work? If yes, the line was a warm-up.
+4. Swap one abstract word for a concrete one.
+5. Check your main phrase appears once, in the first panel.
+6. Ask one regular what they think you do, from the profile alone.
 
-## What's next
+## What comes next
 
-Part 4 handles tags, topics and categories — the fields that decide who even sees the bio.
+Part 4 covers tags, topics and categories. Those fields decide who sees the profile at all.
 
 ## Checklist
 
-- [ ] First line passes the four-second test.
-- [ ] Main keyword phrase appears once, naturally.
-- [ ] Schedule is written, not implied.
+- [ ] The first line passes the four-second test.
+- [ ] The main phrase appears once, naturally.
+- [ ] The schedule is written, not implied.
 - [ ] One call to action, not three.
 - [ ] Avatar and cover meet the image guidelines.
-- [ ] Feed has at least one recent post.
+- [ ] Feed has a recent post.
 - [ ] Read on a phone and timed.
 
 ## Sources
 
-- Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 3 December 2026).
-- Stripchat Help Centre — [Profile and Cover image upload guidelines](https://support.stripchat.com/hc/en-us/articles/4410734448401-Profile-and-Cover-image-upload-guidelines) (checked 3 December 2026).
-- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 3 December 2026).
-- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 3 December 2026).
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 3 December 2026).
-- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 3 December 2026).
+- Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 17 December 2026).
+- Stripchat Help Centre — [Profile and Cover image upload guidelines](https://support.stripchat.com/hc/en-us/articles/4410734448401-Profile-and-Cover-image-upload-guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Setting up custom panels](https://support.stripchat.com/hc/en-us/articles/4410740274577-Setting-up-custom-panels) (checked 17 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).

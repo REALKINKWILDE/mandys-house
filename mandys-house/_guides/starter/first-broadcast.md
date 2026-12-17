@@ -124,6 +124,8 @@ An empty room is common at the start, and it feels personal even when nothing is
 6. **Ask a question out loud.** Answer it yourself if nobody does.
 7. **Look at the clock.** If an hour has passed with nobody at all, end cleanly and return in a different time slot. Do not sit live for 6 empty hours waiting for viewers to arrive.
 
+A small game gives the room something to do while you wait. The [toys and extensions guide]({{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}) lists the wheel, polls and bots.
+
 If the room stays empty, the time slot, the tags, or the live picture are the likely causes, and the [discovery guide]({{ '/guides/starter/getting-discovered/' | relative_url }}) covers all three. An empty room is not a verdict on your beauty. It is a cold start, a new account and a thumbnail nobody has clicked yet. [How StripScore works]({{ '/guides/starter/understanding-stripscore/' | relative_url }}) explains what the score measures and why it moves slowly.
 
 ## A short emotional reset
@@ -158,7 +160,7 @@ A viewer can ask for a paid show at any point, and the formats differ in price, 
 - **Cam2Cam.** The viewer turns on a camera and microphone so you see and hear each other, at 8 to 250 tokens per minute. No one can spy.
 - **Spy.** A viewer with tokens watches a Private for 15 seconds free, then pays 4 to 60 tokens per minute to continue. Spies cannot chat.
 
-A minimum duration, set on the Pricing panel, applies to a Private or an Exclusive Private show. Either person can stop the show, and it stops when the viewer's tokens run out. The [pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) lists the limits, and the [upsell ladder]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows where paid time sits above the Tip Menu.
+A minimum duration, set on the Pricing panel, applies to a Private or an Exclusive Private show. Either person can stop the show, and it stops when the viewer's tokens run out. The [pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) lists the limits, and the [upsell ladder]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows where paid time sits above the Tip Menu. If you want a public room with no nudity, Flirting Mode sets the rules for what you may show and list. The [non-nude guide]({{ '/guides/intermediate/non-nude-and-flirting-mode/' | relative_url }}) covers it.
 
 ## Recordings and consent
 

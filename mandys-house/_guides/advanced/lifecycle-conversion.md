@@ -75,11 +75,13 @@ Write the message in the viewer's own language, and name the action you want. A 
 
 Some signals help a viewer decide. A signal stops being honest when you invent it, or when it aims at money the viewer needs for something else.
 
-- **Momentum:** a Goal close to its target is a real reason to join. When the Goal is reached, the promised show must start.
+- **Momentum:** a Goal close to its target is a real reason to join. When the Goal is reached, the promised show must start, so promote only a Goal you can perform at any hour.
 - **Social proof:** active regulars and completed goals show that the room is alive.
 - **Reciprocity:** give something real before you ask for anything.
 - **Scarcity:** a limited show or a real date. Never a fake countdown.
 - **Familiarity:** small, consistent yeses build trust over weeks.
+
+A Goal is a promise. A completed Goal that you do not perform is a violation, and editing a Goal just before it completes counts as misleading. [Goal rewards and scripts]({{ '/guides/intermediate/goal-rewards-and-scripts/' | relative_url }}) has wording you can use, and [goal progression]({{ '/guides/intermediate/goal-progression/' | relative_url }}) covers example ladders. Up to 5 Goals can be queued before a stream, and an Epic Goal starts at 2,000 tokens and stays visible while you are offline.
 
 You can make the next step easy. You must not make someone feel bad for saying no. Stripchat's Community Guidelines also ban misleading behaviour, such as fake tips and misleading show titles. A fake countdown costs trust when regulars notice it, and regulars usually notice.
 
@@ -139,6 +141,7 @@ The step that already converts is the comfortable place to work. The largest dro
 - Taking VIPs for granted because they always return.
 - Pressure that wins one sale and loses the regular.
 - A Goal or deadline that was not real, noticed by the audience.
+- A Goal edited just before it completes, or a completed Goal left unperformed.
 - No route back for lapsed viewers.
 
 ## Checklist
@@ -159,4 +162,4 @@ The step that already converts is the comfortable place to work. The largest dro
 - Stripchat Help Centre — [What is Stripchat Fan Club and how does it work](https://support.stripchat.com/hc/en-us/articles/4410734539665-What-is-Stripchat-Fan-Club-and-how-does-it-work) (checked 17 December 2026).
 - Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
 - Stripchat Help Centre — [Private show rating and how to get it](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (not performing a paid Tip Menu item is a violation; checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (not performing a paid Tip Menu item or a completed goal is a violation; checked 17 December 2026).

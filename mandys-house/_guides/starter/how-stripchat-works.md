@@ -4,7 +4,7 @@ level: starter
 order: 1
 subtitle: "Understand the platform before you create an account."
 description: "What Stripchat is, who can join, what a token is worth and how a room flows. Read this before you create a model account."
-reading_time: 9
+reading_time: 10
 related:
   - signup-verification-security
   - equipment-tech-setup
@@ -82,7 +82,7 @@ Stripchat lists interactive toys as an earning route, and the platform also supp
 - **Extensions** sit in the Extensions tab of the broadcasting page, in the Extensions Library. You install one, then enable its switch for your room. The library includes the Welcome Bot, Tip Reaction Bot, Announcement Bot, Wheel of Fortune, Polls, Reactions and the Battleship game. Stripchat describes these as tools to engage viewers, not as a guarantee of higher earnings.
 - **Flirting Mode** is a non-nude public mode, switched on at My Profile > Flirting Mode. Nudity and sexual activity are then allowed only in Private, Group, Ticket and Spying shows, private messages, and profile, Feed and custom-panel photos and videos. Stripchat says the stream quality should be at least 720p, and interactive toys are allowed only off camera and with no sexual action. Stripchat disables the mode if you break its rules.
 
-The [upsell ladder]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows how to price a toy control or a game on the Tip Menu. [Chat moderation]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) covers a room that gets busy.
+The [upsell ladder]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows how to price a toy control or a game on the Tip Menu. The [toys and extensions guide]({{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}) covers the setup for each tool, and the [non-nude guide]({{ '/guides/intermediate/non-nude-and-flirting-mode/' | relative_url }}) covers Flirting Mode in full. [Chat moderation]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) covers a room that gets busy.
 
 ## How a room flows
 

@@ -74,6 +74,143 @@ layout: default
       {%- endfor %}
     </ol>
 
+    <section class="myclub-faq mt-xl" aria-labelledby="myclub-faq-title">
+      <header class="section__head">
+        <p class="eyebrow">Common questions</p>
+        <h2 class="section__title" id="myclub-faq-title">My.Club questions, answered</h2>
+        <p class="section__lede">
+          Short answers from My.Club's official Help Centre and Terms. Facts checked 17 December
+          2026.
+        </p>
+      </header>
+      <div class="faq">
+        <details class="faq__item">
+          <summary>Is My.Club part of Stripchat?</summary>
+          <div class="faq__body">
+            <p>
+              No. My.Club is a separate subscription platform with its own accounts, rules and
+              payouts. <a href="https://my.club/terms">My.Club's Terms</a> name Warmtech Ltd, a
+              company registered in Cyprus, as the operator. Stripchat's Help Centre documents a
+              connection flow between the two accounts.
+            </p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary>How do I connect My.Club to my Stripchat account?</summary>
+          <div class="faq__body">
+            <p>
+              In Stripchat, open Settings and Privacy, scroll to the my.club block and click Create
+              My.Club Account. Choose Use Existing My.Club Account, enter your My.Club login and
+              sign the agreement. The accounts then synchronise, including documents and content if
+              you choose that option.
+            </p>
+            <p>
+              <a
+                href="https://help.my.club/hc/en-us/articles/16988401801745--How-to-connect-my-Stripchat-account-to-My-Club"
+                >My.Club Help Centre: connect your Stripchat account</a
+              >
+            </p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary>How much of my My.Club income do I keep?</summary>
+          <div class="faq__body">
+            <p>
+              My.Club says creators keep 80% of membership fees, tips and income from content sold
+              through Messages. It does not publish an 80% share for every feature. Payout fees,
+              minimums and tax come after that share.
+            </p>
+            <p>
+              <a
+                href="https://help.my.club/hc/en-us/articles/4405385899409-How-much-of-the-money-I-earn-do-I-get-to-keep"
+                >My.Club Help Centre: how much of the money do I keep?</a
+              >
+            </p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary>When does My.Club pay out?</summary>
+          <div class="faq__body">
+            <p>
+              My.Club says payouts are generated on Mondays and sent on Fridays. International Wire
+              Transfers are sent every other Friday. Delivery time, minimum and fee depend on your
+              payout method, so check the current article and your Payouts tab.
+            </p>
+            <p>
+              <a
+                href="https://help.my.club/hc/en-us/articles/4406505063313-When-and-how-can-I-get-payouts"
+                >My.Club Help Centre: when and how can I get payouts?</a
+              >
+            </p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary>What is the difference between a member and a follower?</summary>
+          <div class="faq__body">
+            <p>
+              A member has bought a membership. Members can see your membership posts and send you
+              messages. A follower has not bought a membership. Followers see teaser posts and
+              cannot message you, but they can join your club at any time.
+            </p>
+            <p>
+              <a
+                href="https://help.my.club/hc/en-us/articles/4409288884753-What-is-the-difference-between-club-members-and-followers"
+                >My.Club Help Centre: members and followers</a
+              >
+            </p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary>Can I start my club before my documents are approved?</summary>
+          <div class="faq__body">
+            <p>
+              No. Upload your documents under Account Settings, in the Documents tab. Until My.Club
+              approves them, you cannot set your club price and your posts are visible only to you.
+              If a document is rejected, My.Club emails a reason, and you can contact help@my.club.
+            </p>
+            <p>
+              <a
+                href="https://help.my.club/hc/en-us/articles/4405391160081-How-to-submit-documents-for-approval"
+                >My.Club Help Centre: submit documents for approval</a
+              >
+            </p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary>What is the Digital Twin?</summary>
+          <div class="faq__body">
+            <p>
+              The Digital Twin is My.Club's automated AI counterpart. My.Club says it talks to your
+              audience using your uploaded media and takes over some marketing and sales tasks. You
+              can switch it off. Check the setup and limits before you rely on it.
+            </p>
+            <p>
+              <a
+                href="https://help.my.club/hc/en-us/articles/23071487851409-What-is-Digital-Twin"
+                >My.Club Help Centre: what is Digital Twin?</a
+              >
+            </p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary>Can I offer a free trial?</summary>
+          <div class="faq__body">
+            <p>
+              Yes. In Account Settings, open Pricing, scroll to Free Trial Membership and create a
+              trial link. You set the number of people who can use the link, how long the link lasts
+              and the trial period. The trial period can be up to 7 days.
+            </p>
+            <p>
+              <a
+                href="https://help.my.club/hc/en-us/articles/10905639728145-How-to-create-free-trial-links"
+                >My.Club Help Centre: create free trial links</a
+              >
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+
     <aside class="callout callout--next mt-xl">
       <p class="pin">Where this fits</p>
       <strong>My.Club runs beside the Stripchat curriculum, not inside it.</strong>
@@ -88,3 +225,90 @@ layout: default
     </aside>
   </div>
 </main>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": {{ page.title | jsonify }},
+    "url": {{ '/guides/myclub/' | absolute_url | jsonify }},
+    "numberOfItems": {{ items.size | jsonify }},
+    "itemListElement": [
+      {%- for g in items %}
+        {"@type": "ListItem", "position": {{ forloop.index }}, "name": {{ g.title | jsonify }}, "url": {{ g.url | absolute_url | jsonify }}}{% unless forloop.last %},{% endunless %}
+      {%- endfor %}
+    ]
+  }
+</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is My.Club part of Stripchat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. My.Club is a separate subscription platform with its own accounts, rules and payouts. My.Club's Terms name Warmtech Ltd, a company registered in Cyprus, as the operator. Stripchat's Help Centre documents a connection flow between the two accounts."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I connect My.Club to my Stripchat account?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Stripchat, open Settings and Privacy, scroll to the my.club block and click Create My.Club Account. Choose Use Existing My.Club Account, enter your My.Club login and sign the agreement. The accounts then synchronise, including documents and content if you choose that option."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much of my My.Club income do I keep?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "My.Club says creators keep 80% of membership fees, tips and income from content sold through Messages. It does not publish an 80% share for every feature. Payout fees, minimums and tax come after that share."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When does My.Club pay out?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "My.Club says payouts are generated on Mondays and sent on Fridays. International Wire Transfers are sent every other Friday. Delivery time, minimum and fee depend on your payout method, so check the current article and your Payouts tab."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between a member and a follower?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A member has bought a membership. Members can see your membership posts and send you messages. A follower has not bought a membership. Followers see teaser posts and cannot message you, but they can join your club at any time."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I start my club before my documents are approved?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Upload your documents under Account Settings, in the Documents tab. Until My.Club approves them, you cannot set your club price and your posts are visible only to you. If a document is rejected, My.Club emails a reason, and you can contact help@my.club."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the Digital Twin?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Digital Twin is My.Club's automated AI counterpart. My.Club says it talks to your audience using your uploaded media and takes over some marketing and sales tasks. You can switch it off. Check the setup and limits before you rely on it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I offer a free trial?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. In Account Settings, open Pricing, scroll to Free Trial Membership and create a trial link. You set the number of people who can use the link, how long the link lasts and the trial period. The trial period can be up to 7 days."
+        }
+      }
+    ]
+  }
+</script>

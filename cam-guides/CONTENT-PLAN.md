@@ -24,7 +24,7 @@ whole arc and how the levels depend on each other.
 
 → `starter/README.md`, `starter/CONTENT-PLAN.md`
 
-## Level 2 — Intermediate (10 guides)
+## Level 2 — Intermediate (18 guides)
 *You've streamed a little. Now build systems and lift revenue per hour.*
 
 1. Persona, Niche & Brand Positioning
@@ -37,6 +37,9 @@ whole arc and how the levels depend on each other.
 8. Fan Club & Recurring Revenue
 9. Collaborations & Cross-Promotion
 10. Financial Management & Reinvestment
+14. Male Models on Stripchat: Category, Pricing and Positioning
+15. Couples as a Business on Stripchat
+16. Disabled and Chronically Ill Models: Setup, Pacing and Boundaries
 
 → `intermediate/README.md`, `intermediate/CONTENT-PLAN.md`
 

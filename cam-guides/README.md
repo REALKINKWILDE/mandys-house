@@ -58,7 +58,7 @@ fundamentals of ranking, discovery, conversion and retention.
 The "advanced basics" the starter series doesn't cover: positioning and brand, offer
 architecture, advanced pricing and testing, production craft, chat and moderation,
 content systems, analytics, Fan Club, collaborations, and financial management.
-→ [Index](intermediate/README.md) · [Plan](intermediate/CONTENT-PLAN.md) · 10 guides
+→ [Index](intermediate/README.md) · [Plan](intermediate/CONTENT-PLAN.md) · 18 guides
 
 ### Level 3 — [Advanced](advanced/)
 Operating like a business: strategy and KPIs, lifecycle conversion, retention

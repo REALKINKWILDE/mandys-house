@@ -18,6 +18,14 @@ pricing, understands StripScore.
 | 8 | Fan Club & Recurring Revenue | Predictable, compounding income |
 | 9 | Collaborations & Cross-Promotion | Borrowed audiences, done safely |
 | 10 | Financial Management & Reinvestment | A sustainable money engine |
+| 11 | Interactive Toys, Extensions and Games on Stripchat | Paid interaction tools and games used safely |
+| 12 | Seasonal and Special Categories on Stripchat | Planning themed shows around official categories |
+| 13 | Non-Nude Shows and Flirting Mode on Stripchat | A non-nude offer, its rules and pricing |
+| 14 | Male Models on Stripchat: Category, Pricing and Positioning | Pricing, menu shape and audience in the Guys section |
+| 15 | Couples as a Business on Stripchat | Duo pricing, the payout rule and a written split |
+| 16 | Disabled and Chronically Ill Models: Setup, Pacing and Boundaries | A repeatable pace, lower chat load and boundary scripts |
+| 17 | Goal Progression: Build Goals That Fill | A logical ladder of Goals for non-nude and nude shows |
+| 18 | Goal Rewards, Scripts and Troubleshooting | Rewards, wording and fixes for common Goal problems |
 
 ## Sequencing logic
 
@@ -27,6 +35,9 @@ pricing, understands StripScore.
 - **6–7** are growth & measurement: get traffic, then read it.
 - **8–9** are leverage: recurring revenue and partners.
 - **10** is stewardship: keep the money healthy.
+- **11–13** are feature layers: toys, seasonal categories and non-nude work.
+- **14–16** are identity and access: who the room is for, and how it runs.
+- **17–18** are Goal systems: the ladder, the rewards and the scripts.
 
 ## Sources (research gathered in this project)
 
