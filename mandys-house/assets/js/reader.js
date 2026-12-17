@@ -399,19 +399,12 @@
     var actions = doc.createElement("div");
     actions.className = "checklist-bar__actions";
 
-    var printBtn = doc.createElement("button");
-    printBtn.type = "button";
-    printBtn.className = "reader-btn";
-    printBtn.setAttribute("data-print", "");
-    printBtn.textContent = "Print this checklist";
-
     var resetBtn = doc.createElement("button");
     resetBtn.type = "button";
     resetBtn.className = "reader-btn";
     resetBtn.setAttribute("data-reset-checklist", "");
     resetBtn.textContent = "Reset ticks";
 
-    actions.appendChild(printBtn);
     actions.appendChild(resetBtn);
     bar.appendChild(count);
     bar.appendChild(meter);
