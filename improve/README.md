@@ -13,6 +13,8 @@ These are planning documents, not published site content.
 | [improve_trust_brand.md](improve_trust_brand.md) | Trust, authority, editorial standards, inclusivity, support and conversion |
 | [improve_myclub.md](improve_myclub.md) | My.Club pathway depth, factual gaps, playbooks and SEO |
 
+See [COMPLETED.md](COMPLETED.md) for the dated log of shipped work.
+
 ## Status
 
 Shipped: trust and accessibility quick wins (placeholder testimonials removed, under-construction notice removed, support CTA fixed, mobile table scroller and nested landmark fixed, reference shelf added).
