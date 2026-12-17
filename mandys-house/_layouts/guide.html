@@ -17,6 +17,43 @@ layout: default
   {%- endif %}
 {%- endfor %}
 
+{%- comment -%}
+  Cross-level handoff: the last guide of a level points forward to guide 01 of
+  the next level, with the level hub kept as a secondary link.
+{%- endcomment -%}
+{%- assign level_idx = 0 -%}
+{%- for l in site.data.levels -%}
+  {%- if l.key == page.level -%}{%- assign level_idx = forloop.index0 -%}{%- endif -%}
+{%- endfor -%}
+{%- assign next_level_idx = level_idx | plus: 1 -%}
+{%- assign next_level = false -%}
+{%- if next_level_idx < site.data.levels.size -%}
+  {%- assign next_level = site.data.levels[next_level_idx] -%}
+{%- endif -%}
+{%- assign next_level_first = false -%}
+{%- if next_level -%}
+  {%- assign next_level_first = site.guides
+    | where: 'level', next_level.key
+    | sort: 'order'
+    | first
+  -%}
+{%- endif -%}
+
+{%- assign hub_url = '/guides/' | append: page.level | append: '/' -%}
+{%- if nextg != false -%}
+  {%- assign continue_url = nextg.url -%}
+  {%- assign continue_title = nextg.title -%}
+  {%- assign continue_rt = nextg.reading_time -%}
+{%- elsif next_level_first != false -%}
+  {%- assign continue_url = next_level_first.url -%}
+  {%- assign continue_title = next_level_first.title -%}
+  {%- assign continue_rt = next_level_first.reading_time -%}
+{%- else -%}
+  {%- assign continue_url = hub_url -%}
+  {%- assign continue_title = 'Back to the ' | append: level.name | append: ' hub' -%}
+  {%- assign continue_rt = 0 -%}
+{%- endif -%}
+
 <main id="main">
   <section class="guide-hero" data-level="{{ page.level }}">
     <div class="wrap">
@@ -58,6 +95,14 @@ layout: default
   {%- endcomment -%}
   <div class="wrap">
     {% include toc.html content=content id="guide-toc" class="toc--band" %}
+    <script>
+      /* Fold the contents band before first paint so the first paragraph starts
+         in the first viewport. Without JavaScript the band stays open. */
+      (function () {
+        var band = document.querySelector('[data-toc-band]');
+        if (band) band.removeAttribute('open');
+      })();
+    </script>
   </div>
 
   <div class="wrap docs__layout" data-level="{{ page.level }}">
@@ -83,7 +128,10 @@ layout: default
         </summary>
 
         <nav class="docs__nav" aria-labelledby="docs-nav-title">
-          <p class="docs__nav-title" id="docs-nav-title">{{ level.name }} · {{ total }} guides</p>
+          <p class="docs__nav-title" id="docs-nav-title">
+            {{ level.name }} · {{ total }} guides
+            <span class="docs__nav-progress" data-nav-progress hidden></span>
+          </p>
           <ol class="docs__list">
             {%- for g in items %}
               <li
@@ -109,7 +157,29 @@ layout: default
       </div>
 
       {%- assign updated = page.updated | default: page.date -%}
-      {% include guide-updated.html date=updated %}
+      {% include guide-updated.html date=updated content=content %}
+
+      <div class="reader-finish" data-reader-finish>
+        <p class="reader-finish__kicker">Reached the end?</p>
+        <div class="reader-finish__row">
+          <a
+            class="btn btn--accent reader-finish__btn"
+            href="{{ continue_url | relative_url }}"
+            data-mark-read
+            data-guide-key="{{ page.url }}"
+            data-next-title="{{ continue_title | escape }}"
+          >
+            <span class="reader-finish__label">Mark as read and continue</span>
+            <svg class="icon icon--xs" aria-hidden="true" focusable="false">
+              <use href="#i-arrow"></use>
+            </svg>
+          </a>
+          <span class="reader-finish__next">
+            Next: {{ continue_title -}}
+            {%- if continue_rt > 0 %} · {{ continue_rt }} min{% endif %}
+          </span>
+        </div>
+      </div>
 
       {%- if page.related %}
         {% include related-guides.html items=page.related skip=prevg.url skip2=nextg.url %}
@@ -128,7 +198,7 @@ layout: default
           </a>
         {%- else -%}
           <span></span>
-        {%- endif %}
+        {%- endif -%}
 
         {%- if nextg != false %}
           <a
@@ -138,16 +208,33 @@ layout: default
             <span class="guide-pager__label">Next guide →</span>
             <span class="guide-pager__title">{{ nextg.title }}</span>
           </a>
+        {%- elsif next_level_first != false %}
+          <a
+            class="guide-pager__link guide-pager__link--next guide-pager__link--level"
+            href="{{ next_level_first.url | relative_url }}"
+          >
+            <span class="guide-pager__label">Next level · {{ next_level.name }} →</span>
+            <span class="guide-pager__title">
+              {{ next_level_first.title }} · {{ next_level_first.reading_time }} min
+            </span>
+          </a>
         {%- else %}
           <a
             class="guide-pager__link guide-pager__link--next"
-            href="{{ '/guides/' | append: page.level | append: '/' | relative_url }}"
+            href="{{ hub_url | relative_url }}"
           >
             <span class="guide-pager__label">End of the series</span>
             <span class="guide-pager__title">Back to the {{ level.name | downcase }} hub</span>
           </a>
         {%- endif %}
       </nav>
+      {%- if nextg == false and next_level_first != false %}
+        <p class="guide-pager__hub">
+          <a href="{{ hub_url | relative_url }}"
+            >Or go back to the {{ level.name | downcase }} hub</a
+          >
+        </p>
+      {%- endif %}
     </article>
   </div>
 </main>

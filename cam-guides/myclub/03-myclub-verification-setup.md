@@ -1,5 +1,5 @@
 ---
-description: "Submit My.Club identity documents, clear the review, set membership prices for 1 to 12 months, and add club teasers, trial links and country blocks."
+description: "Submit My.Club identity documents, pass the in-session photo check, set membership prices, and add teasers, trial links and country blocks."
 related:
   - myclub-rules-privacy
   - myclub-earning-features
@@ -39,6 +39,19 @@ My.Club keeps document approval and price activation on one path. Follow the ord
 6. **Add plans for 3, 6 and 12 months**, then click **Save & Activate** again. My.Club offers these plans only after the monthly plan is active.
 
 My.Club help gives no review time for documents, so check the review status on the page before you plan a launch date. If the review is slow, email help@my.club.
+
+## The second check: photo verification in a session
+
+My.Club's blog describes a second check that sits on top of document approval. When you start a My.Club session, My.Club may ask you to take a photo on the spot. The photo proves that you own the account. After you pass, your profile shows a badge.
+
+The blog, "How creator's verification works on My.Club", makes these claims:
+
+- Only creators who pass the check can chat with users.
+- A verified creator can be featured on Discover, found by club and hashtag, and promoted outside the platform.
+- A creator who refuses the check can still sell content, publish posts and use the Request Menu.
+- A creator who turns the check off in Account Settings loses those functions. My.Club also hides that creator from Discover, search and hashtags.
+
+The blog was published in April 2023. The Help Centre articles on documents and on starting a club, updated in late 2026, describe the upload. Neither mentions the photo check. Treat the blog as the description of the check, then confirm the current behaviour in your own account. Watch for the prompt when you sign in, and check the badge on your profile. If you cannot chat with a fan or your club does not appear in search, email help@my.club before you upload new documents.
 
 ## The 5-post limit before approval
 
@@ -135,6 +148,7 @@ This order is a recommendation, so move a step when your own week allows it.
 - [ ] The name on my identity document matches the Owner information I entered.
 - [ ] Photos uploaded as the form requests.
 - [ ] Review status checked; any rejection email handled.
+- [ ] In-session photo check completed, and the profile badge checked.
 - [ ] Used the 5 posts for 1 teaser and 2 membership posts.
 - [ ] Monthly price set and saved with **Save & Activate**.
 - [ ] Plans for 3, 6 and 12 months added, or deliberately left off.
@@ -158,3 +172,4 @@ The dates below record when each source was checked for this guide.
 - My.Club Help Centre — [How can I block users by certain countries?](https://help.my.club/hc/en-us/articles/4566901505681-How-can-I-block-users-by-certain-countries) (checked 17 December 2026).
 - My.Club Help Centre — [Content featuring other people](https://help.my.club/hc/en-us/articles/4411562626193-Content-featuring-other-people) (checked 17 December 2026).
 - My.Club Help Centre — [What are Teaser Posts and why do I need them?](https://help.my.club/hc/en-us/articles/16984587015185-What-are-Teaser-Posts-and-why-do-I-need-them) (checked 17 December 2026).
+- My.Club Blog — [How creator's verification works on My.Club](https://my.club/blog/how-creators-verification-works-on-my-club/) (checked 17 December 2026).

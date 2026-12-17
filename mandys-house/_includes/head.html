@@ -199,6 +199,25 @@
   crossorigin
 >
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/reader.css' | relative_url }}">
+{%- comment -%}
+  Reader layer data. Pages that show reading progress (home, guides, level and
+  pathway hubs, the guidebook, the guides index) get a compact index of every
+  guide so reader.js can tick read guides and build the "continue" card from
+  localStorage. No request, no third party, about 6 KB of JSON.
+{%- endcomment -%}
+{%- assign reader_layouts = 'home,guide,guide-safety,level,safety-hub,safety-pathway,myclub-hub,guidebook'
+  | split: ','
+-%}
+{%- if reader_layouts contains page.layout or page.url == '/guides/' -%}
+  {%- assign reader_guides = site.guides | sort: 'order' -%}
+  <script type="application/json" id="mh-guide-index" data-baseurl="{{ site.baseurl }}">
+    {"guides":[{%- for g in reader_guides -%}
+      {"u":{{ g.url | relative_url | jsonify }},"t":{{ g.title | jsonify }},"l":{{ g.level | default: '' | jsonify }},"k":{{ g.track | default: '' | jsonify }},"p":{{ g.pathway | default: '' | jsonify }},"o":{{ g.order | default: 0 }},"r":{{ g.reading_time | default: 0 }}}{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}]}
+  </script>
+{%- endif -%}
+<script src="{{ '/assets/js/reader.js' | relative_url }}" defer></script>
 <link
   rel="alternate"
   type="application/atom+xml"

@@ -4,8 +4,8 @@ track: myclub
 pathway: myclub
 order: 9
 subtitle: "The rules that remove accounts fastest, and the controls that limit exposure."
-description: "Which My.Club rules close accounts fastest, how consent works for other people, what country blocking hides, and how to secure your account."
-reading_time: 13
+description: "Which My.Club rules remove accounts fastest, where the platform is available, how consent works for other people and how to secure your account."
+reading_time: 14
 layout: guide-myclub
 related:
   - myclub-verification-setup
@@ -29,6 +29,8 @@ My.Club reviews your documents before it approves the account. If My.Club reject
 
 Until My.Club approves the documents, you can create only 5 posts. Those posts stay visible to you alone until approval.
 
+My.Club's blog adds a second layer on top of the documents. It describes a photo taken during a session to prove that you own the account, and a badge on the profile after you pass. The blog says a creator who turns that check off in Account Settings cannot post or sell, and is hidden from Discover and search. The Help Centre article describes the document upload only. Check the current prompt and settings in your account, and see the [verification and club setup guide]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}) for the full description.
+
 ## The upload rules
 
 My.Club lists 3 rules for what you upload.
@@ -39,7 +41,14 @@ My.Club lists 3 rules for what you upload.
 
 The rules also limit the account to you. You must not sell, rent, transfer, license or share the account, or content you obtained from My.Club.
 
-The prohibited list is longer than the general rules. It covers minors, unregistered participants, coercion, animals, violence, illegal drugs, weapons, escort arrangements, off-site payments, advertising for other subscription sites, and spam. This summary is shorter than the list, and the exact wording controls. Read [the My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) before you post anything unusual.
+The prohibited list is longer than the general rules. It covers minors, unregistered participants, coercion, animals, violence, illegal drugs, weapons, escort arrangements, off-site payments, advertising for other subscription sites, and spam. It also bans these actions, which creators often miss:
+
+- **Personal meetings and personal information.** Do not arrange a meeting outside My.Club, and do not ask a user to share personal information.
+- **Other websites in a name or a post.** A username or content connected to another website can break the rule.
+- **Branded clothing.** Clothes that promote a content subscription site are banned.
+- **Money for personal expenses.** Asking users to cover bills, medical treatment, loans or similar costs is banned. The rules name the Dream Goal feature as the only exception, for a goal such as a car, a house or a trip.
+
+This summary is shorter than the list, and the exact wording controls. Read [the My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) before you post anything unusual.
 
 The [guide on importing content from other platforms]({{ '/guides/myclub/myclub-import-content/' | relative_url }}) covers the review step for copied posts.
 
@@ -84,11 +93,19 @@ A block uses the country that My.Club sees, so a VPN can change that country. A 
 
 Treat the list as one control, not as anonymity. [OpSec as a system]({{ '/guides/staying-safe/online/opsec-as-a-system/' | relative_url }}) covers the wider routine. [Legal, Privacy and Safety Foundations]({{ '/guides/starter/legal-privacy-safety/' | relative_url }}) covers identity separation.
 
+## Where My.Club is available
+
+A country block is your own setting. Platform availability is a different question, and My.Club controls that.
+
+My.Club's blog notice, "Important Notice for Users in the United Kingdom", says access to My.Club is no longer available for users in the United Kingdom. The notice points to changes in UK legislation. It does not describe the rule for creators who live elsewhere or for a creator who travels.
+
+Read the full notice and check your own access before you build a plan around My.Club. The Help Centre article on country blocks does not mention the United Kingdom. The block is a creator setting, and the notice is a platform decision.
+
 ## Copyright claims and 2257 records
 
 My.Club is based in Cyprus, and its DMCA policy says the site is not based in the United States. The same policy says My.Club follows the notice and takedown process of the Digital Millennium Copyright Act. A rights holder sends a notice to the designated agent, DMCA Now LLC, at notice@dmcanow.io. The notice identifies the work, the location of the material, and the sender. A creator can answer with a counter-notice. My.Club may then restore the material within 10 to 14 days unless the claimant starts a court action.
 
-The terms and the DMCA page describe repeat infringement in different words. The terms say 3 good-faith and effective complaints in any 6-month period end your right to use the site. The DMCA page says repeat infringement includes anyone who has been the subject of more than one notice. Check both pages for the current wording. The terms page shows an effective date of 15 December 2026.
+The terms and the DMCA page describe repeat infringement in different words. The terms say 3 good-faith and effective complaints in any 6-month period end your right to use the site. The DMCA page says repeat infringement includes anyone who has been the subject of more than one notice. Check both pages for the current wording. The terms page lists a last modified date of 21 May 2025.
 
 My.Club says it is not subject to United States law and still follows 18 U.S.C. § 2257 voluntarily. Every person who appears in a visual depiction of sexually explicit conduct was over 18 when the image was produced. Warmtech Ltd in Limassol, Cyprus keeps the records as custodian. The terms put a record duty on you as well, and you must keep copies of the evidence. For a claim against you, ask a qualified lawyer in your country.
 
@@ -196,6 +213,7 @@ A studio that asks for your password is not using the studio tools. Do not send 
 - [ ] My profile photo, cover photo, teaser posts and stories contain no nudity.
 - [ ] I have read the full prohibited list at the My.Club Help Centre.
 - [ ] My Banned Countries list is set, and I know what a block cannot hide.
+- [ ] My.Club's availability notice checked for my country.
 - [ ] I have copies of every release and identity record.
 - [ ] My password is unique, stored in a password manager, and not shared.
 - [ ] I have checked whether two-factor authentication is available.
@@ -212,6 +230,7 @@ A studio that asks for your password is not using the studio tools. Do not send 
 - My.Club Help Centre — [How to block someone rude?](https://help.my.club/hc/en-us/articles/10639915520017-How-to-block-someone-rude), [Why is my account blocked?](https://help.my.club/hc/en-us/articles/4405390800145-Why-is-my-account-blocked) and [How do I manage comments under my posts?](https://help.my.club/hc/en-us/articles/11037369072657-How-do-I-manage-comments-under-my-posts) (checked 17 December 2026).
 - My.Club Help Centre — [How do I manage notifications](https://help.my.club/hc/en-us/articles/10663857358609-How-do-I-manage-notifications), [I cannot make any more posts. Why?](https://help.my.club/hc/en-us/articles/4405384659473-I-can-t-make-any-more-posts-Why) and [I forgot my password. What do I do?](https://help.my.club/hc/en-us/articles/4405390733073-I-forgot-my-password-What-do-I-do) (checked 17 December 2026).
 - My.Club Help Centre — [Community Guidelines](https://help.my.club/hc/en-us/articles/20015411587857-Community-Guidelines) and [Terms and conditions](https://help.my.club/hc/en-us/articles/20015567746321-Terms-and-conditions) (checked 17 December 2026).
-- My.Club — [Terms & Conditions](https://my.club/terms) (effective date 15 December 2026; checked 17 December 2026).
+- My.Club — [Terms & Conditions](https://my.club/terms) (last modified 21 May 2025; checked 17 December 2026).
+- My.Club Blog — [How creator's verification works on My.Club](https://my.club/blog/how-creators-verification-works-on-my-club/) and [Important Notice for Users in the United Kingdom](https://my.club/blog/important-notice-for-users-in-the-united-kingdom/) (checked 17 December 2026).
 - My.Club — [Privacy Policy](https://my.club/privacy), [Cookies Policy](https://my.club/cookies-policy) and [Parental Control Guide](https://my.club/parental-guide) (checked 17 December 2026).
 - My.Club — [DMCA Policy](https://my.club/dmca) and [18 U.S.C. 2257 Record-Keeping Requirements Compliance Statement](https://my.club/2257) (checked 17 December 2026).

@@ -3,6 +3,82 @@ layout: default
 ---
 {%- assign lvl = site.data.levels | where: 'key', page.level | first %}
 {%- assign items = site.guides | where: 'level', page.level | sort: 'order' %}
+{%- assign first_guide = items | first %}
+{%- assign total_min = 0 %}
+{%- for g in items %}
+  {%- assign total_min = total_min | plus: g.reading_time -%}
+{%- endfor %}
+{%- assign total_h = total_min | divided_by: 60 %}
+{%- assign total_m = total_min | modulo: 60 %}
+{%- capture total_time -%}
+  {%- if total_h > 0 -%}
+    {{ total_h }} h{% if total_m > 0 %} {{ total_m }} min{% endif %}
+  {%- else -%}
+    {{ total_m }} min
+  {%- endif -%}
+{%- endcapture %}
+{%- case page.level %}
+  {%- when 'starter' %}
+    {%- assign outcome = 'set up your account, price your room, go live, read your StripScore and take your first payout.' %}
+    {%- assign next_key = 'intermediate' %}
+    {%- assign handoff_title = 'Finished the starter series?' %}
+    {%- assign handoff_note = 'The intermediate guides assume you have streamed for at least a month and have some data of your own.' %}
+  {%- when 'intermediate' %}
+    {%- assign outcome = 'position your room, design your offers, hold a quiet room, and review your numbers every week.' %}
+    {%- assign next_key = 'advanced' %}
+    {%- assign handoff_title = 'Running this like a business?' %}
+    {%- assign handoff_note = 'The advanced guides cover lifecycle conversion, retention engineering and the compliance side.' %}
+  {%- else %}
+    {%- assign outcome = 'run your work as a business: a revenue mix, retention systems, a content pipeline and a plan that lasts.' %}
+    {%- assign next_key = '' %}
+{%- endcase %}
+{%- if next_key != '' %}
+  {%- assign next_lvl = site.data.levels | where: 'key', next_key | first %}
+  {%- assign next_items = site.guides | where: 'level', next_key | sort: 'order' %}
+  {%- assign next_first = next_items | first %}
+  {%- assign next_min = 0 %}
+  {%- for g in next_items %}
+    {%- assign next_min = next_min | plus: g.reading_time -%}
+  {%- endfor %}
+  {%- assign next_h = next_min | divided_by: 60 %}
+  {%- assign next_m = next_min | modulo: 60 %}
+  {%- capture next_time -%}
+    {%- if next_h > 0 -%}
+      {{ next_h }} h{% if next_m > 0 %} {{ next_m }} min{% endif %}
+    {%- else -%}
+      {{ next_m }} min
+    {%- endif -%}
+  {%- endcapture %}
+{%- else %}
+  {%- assign safety_items = site.guides | where: 'track', 'safety' %}
+  {%- assign safety_min = 0 %}
+  {%- for g in safety_items %}
+    {%- assign safety_min = safety_min | plus: g.reading_time -%}
+  {%- endfor %}
+  {%- assign safety_h = safety_min | divided_by: 60 %}
+  {%- assign safety_m = safety_min | modulo: 60 %}
+  {%- capture safety_time -%}
+    {%- if safety_h > 0 -%}
+      {{ safety_h }} h{% if safety_m > 0 %} {{ safety_m }} min{% endif %}
+    {%- else -%}
+      {{ safety_m }} min
+    {%- endif -%}
+  {%- endcapture %}
+  {%- assign myclub_items = site.guides | where: 'track', 'myclub' | sort: 'order' %}
+  {%- assign myclub_min = 0 %}
+  {%- for g in myclub_items %}
+    {%- assign myclub_min = myclub_min | plus: g.reading_time -%}
+  {%- endfor %}
+  {%- assign myclub_h = myclub_min | divided_by: 60 %}
+  {%- assign myclub_m = myclub_min | modulo: 60 %}
+  {%- capture myclub_time -%}
+    {%- if myclub_h > 0 -%}
+      {{ myclub_h }} h{% if myclub_m > 0 %} {{ myclub_m }} min{% endif %}
+    {%- else -%}
+      {{ myclub_m }} min
+    {%- endif -%}
+  {%- endcapture %}
+{%- endif %}
 {%- assign numeral = '00' %}
 {%- for l in site.data.levels %}
   {%- if l.key == page.level %}
@@ -10,6 +86,7 @@ layout: default
   {%- endif %}
 {%- endfor %}
 
+<link rel="stylesheet" href="{{ '/assets/css/hubs.css' | relative_url }}">
 <main id="main">
   <section class="field field--{{ page.level }}">
     <div class="wrap">
@@ -26,10 +103,30 @@ layout: default
           <p class="chapter__kicker">{{ lvl.kicker }}</p>
           <h1 class="chapter__title">{{ lvl.name }}</h1>
           <p class="chapter__lede">{{ lvl.blurb }}</p>
+          <p class="level-outcome">
+            <span class="level-outcome__label">By the end</span>
+            you can {{ outcome }}
+          </p>
           <p class="ix__meta">
             <span>{{ items.size }} guides</span>
             <span aria-hidden="true">·</span>
             <span>{{ lvl.count_note | split: '·' | last | strip }}</span>
+            <span aria-hidden="true">·</span>
+            <span>about {{ total_time }} of reading</span>
+          </p>
+          <p class="level-actions">
+            <a class="btn btn--accent" href="{{ first_guide.url | relative_url }}">
+              Start guide 01: {{ first_guide.title }}
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </a>
+            <a
+              class="btn btn--ghost"
+              href="{{ '/guidebook/' | relative_url }}#lb-{{ page.level }}"
+            >
+              See the guidebook map
+            </a>
           </p>
         </div>
         <div class="chapter__aside">
@@ -100,38 +197,92 @@ layout: default
         {%- endfor %}
       </ol>
 
-      {%- if page.level == 'starter' %}
-        <aside class="callout callout--next mt-xl">
-          <p class="pin">Next</p>
-          <strong>Finished the starter series?</strong>
-          The intermediate guides assume you've streamed for at least a month and have some data of
-          your own.
-          <a href="{{ '/guides/intermediate/' | relative_url }}">Continue to intermediate →</a>
+      {%- if next_key != '' %}
+        <aside class="handoff" aria-labelledby="handoff-title">
+          <p class="pin">{{ next_lvl.name }} · next level</p>
+          <h2 class="handoff__title" id="handoff-title">{{ handoff_title }}</h2>
+          <p class="handoff__lede">{{ handoff_note }}</p>
+          <p class="handoff__meta">
+            <span>{{ next_items.size }} guides</span>
+            <span aria-hidden="true">·</span>
+            <span>about {{ next_time }} of reading</span>
+          </p>
+          <p class="handoff__actions">
+            <a class="btn btn--accent" href="{{ next_first.url | relative_url }}">
+              Start {{ next_lvl.name | downcase }} guide 01: {{ next_first.title }}
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </a>
+            <a
+              class="btn btn--ghost"
+              href="{{ '/guides/' | append: next_key | append: '/' | relative_url }}"
+            >
+              See the {{ next_lvl.name | downcase }} hub
+            </a>
+          </p>
         </aside>
-      {%- elsif page.level == 'intermediate' %}
-        <aside class="callout callout--next mt-xl">
-          <p class="pin">Next</p>
-          <strong>Running this like a business?</strong>
-          The advanced guides cover lifecycle conversion, retention engineering and the compliance
-          side. <a href="{{ '/guides/advanced/' | relative_url }}">Continue to advanced →</a>
+
+        <aside class="callout mt-xl">
+          <p class="pin">Also in the house</p>
+          <strong>Two more pathways sit beside this curriculum.</strong>
+          The <a href="{{ '/guides/staying-safe/' | relative_url }}">Staying safe track</a> covers
+          accounts, devices, leaks and meeting people in person, and the
+          <a href="{{ '/guides/myclub/' | relative_url }}">My.Club pathway</a> covers adding a
+          subscription club beside your Stripchat work.
         </aside>
       {%- else %}
-        <aside class="callout callout--next mt-xl">
-          <p class="pin">Back up</p>
-          <strong>Need the basics again?</strong>
-          If something here assumes knowledge you don't have, the
-          <a href="{{ '/guides/starter/' | relative_url }}">starter series</a> covers it from zero.
+        <aside class="handoff" aria-labelledby="handoff-title">
+          <p class="pin">End of the curriculum</p>
+          <h2 class="handoff__title" id="handoff-title">
+            Two pathways run beside the three levels.
+          </h2>
+          <p class="handoff__lede">
+            That is the end of the Stripchat curriculum. The staying-safe track and the My.Club
+            pathway cover the rest of the house.
+          </p>
+          <ul class="handoff__tracks" role="list">
+            <li class="handoff__track">
+              <p class="handoff__track-name">Staying safe</p>
+              <p class="handoff__meta">
+                <span>{{ safety_items.size }} guides</span>
+                <span aria-hidden="true">·</span>
+                <span>about {{ safety_time }} of reading</span>
+              </p>
+              <p class="handoff__track-note">
+                Accounts, devices, leaks, harassment, meeting people in person and touring.
+              </p>
+              <p class="handoff__track-actions">
+                <a class="btn btn--accent" href="{{ '/guides/staying-safe/' | relative_url }}">
+                  Open the safety track
+                  <svg class="icon icon--xs" aria-hidden="true">
+                    <use href="#i-arrow"></use>
+                  </svg>
+                </a>
+              </p>
+            </li>
+            <li class="handoff__track">
+              <p class="handoff__track-name">My.Club</p>
+              <p class="handoff__meta">
+                <span>{{ myclub_items.size }} guides</span>
+                <span aria-hidden="true">·</span>
+                <span>about {{ myclub_time }} of reading</span>
+              </p>
+              <p class="handoff__track-note">
+                Verification, importing content, earning features, payouts and promotion.
+              </p>
+              <p class="handoff__track-actions">
+                <a class="btn btn--ghost" href="{{ '/guides/myclub/' | relative_url }}">
+                  Open the My.Club pathway
+                  <svg class="icon icon--xs" aria-hidden="true">
+                    <use href="#i-arrow"></use>
+                  </svg>
+                </a>
+              </p>
+            </li>
+          </ul>
         </aside>
       {%- endif %}
-
-      <aside class="callout mt-xl">
-        <p class="pin">Also in the house</p>
-        <strong>Two more pathways sit beside this curriculum.</strong>
-        The <a href="{{ '/guides/staying-safe/' | relative_url }}">Staying safe track</a> covers
-        accounts, devices, leaks and meeting people in person, and the
-        <a href="{{ '/guides/myclub/' | relative_url }}">My.Club pathway</a> covers adding a
-        subscription club beside your Stripchat work.
-      </aside>
     </div>
   </section>
 </main>

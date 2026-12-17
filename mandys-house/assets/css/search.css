@@ -1,0 +1,236 @@
+/* ==========================================================================
+   Mandy's House — search page additions
+   Loaded only from _layouts/search.html. Everything else lives in main.css;
+   this file adds the filter bar, start cards, snippets, highlights and the
+   zero-result recovery panel. Unlayered on purpose so it can adjust the
+   layered search rules in main.css without touching them.
+   ========================================================================== */
+
+.search [hidden] {
+  display: none !important;
+}
+
+.search__hint {
+  max-width: 46rem;
+  margin-bottom: var(--space-m);
+  font-size: var(--step--1);
+  color: var(--ink-3);
+}
+
+.no-js .search__hint,
+.no-js .search__filterbar {
+  display: none;
+}
+
+/* ── filter bar ─────────────────────────────────────────────────────────── */
+
+.search__filterbar {
+  display: grid;
+  gap: var(--space-2xs);
+  margin-bottom: var(--space-m);
+}
+
+.search__filters {
+  margin-bottom: 0;
+}
+
+.search__filters--level {
+  padding-top: 0.15rem;
+}
+
+/* ── default state: start cards + popular searches ──────────────────────── */
+
+.search__start {
+  max-width: 52rem;
+  padding-bottom: var(--space-l);
+}
+
+.search__start-title {
+  font-size: var(--step-2);
+  line-height: 1.2;
+  margin-bottom: var(--space-s);
+}
+
+.search__start-grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--space-xs);
+  margin-bottom: var(--space-m);
+}
+
+.search__start-card {
+  display: grid;
+  gap: 0.15rem;
+  height: 100%;
+  padding: 0.85rem 1rem;
+  border: var(--border-w) solid var(--line-strong);
+  background: var(--surface);
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.search__start-card:hover {
+  border-color: var(--accent);
+  background: var(--surface-2);
+}
+
+.search__start-card:hover .search__start-name {
+  color: var(--accent);
+}
+
+.search__start-kicker {
+  font-size: var(--step--2);
+  letter-spacing: 0.03em;
+  color: var(--ink-3);
+}
+
+.search__start-name {
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.search__popular-label {
+  margin-bottom: var(--space-2xs);
+  font-size: var(--step--1);
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.search__terms {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: var(--space-m);
+}
+
+.search__term {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.search__browse {
+  font-size: var(--step--1);
+  color: var(--ink-2);
+}
+
+/* ── results ────────────────────────────────────────────────────────────── */
+
+.search__list a.search__hit {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.85rem 0.5rem;
+  text-decoration: none;
+  border-radius: 0;
+}
+
+.search__list a.search__hit:hover {
+  background: var(--surface-2);
+}
+
+.search__list a.search__section {
+  display: inline-block;
+  padding: 0 0.5rem 0.85rem;
+  font-size: var(--step--1);
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.search__list a.search__section:hover {
+  color: var(--accent-hover);
+  background: none;
+}
+
+.search__snippet {
+  display: block;
+  font-size: var(--step--1);
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+
+.search__mark {
+  padding: 0 0.08em;
+  background: var(--accent-soft);
+  color: var(--ink);
+  border-bottom: 2px solid var(--accent);
+  font-weight: 600;
+}
+
+/* ── zero-result recovery ───────────────────────────────────────────────── */
+
+.search__empty {
+  max-width: 46rem;
+  padding: var(--space-m);
+  border: var(--border-w) solid var(--line-strong);
+  background: var(--surface-2);
+  color: var(--ink-2);
+}
+
+.search__empty-title {
+  font-size: var(--step-1);
+  line-height: 1.3;
+  color: var(--ink);
+  margin-bottom: var(--space-2xs);
+}
+
+.search__empty-lede {
+  margin-bottom: var(--space-s);
+}
+
+.search__recover {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2xs);
+  margin-bottom: var(--space-m);
+}
+
+.search__recover li {
+  display: grid;
+  gap: 0.1rem;
+  padding-bottom: var(--space-2xs);
+  border-bottom: var(--border-w) solid var(--line);
+}
+
+.search__recover li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.search__recover a {
+  font-weight: 600;
+}
+
+.search__recover span {
+  font-size: var(--step--1);
+  color: var(--ink-2);
+  line-height: 1.45;
+}
+
+.search__empty .search__terms {
+  margin-bottom: 0;
+}
+
+/* ── print ──────────────────────────────────────────────────────────────── */
+
+@media print {
+  .search__hint,
+  .search__filterbar,
+  .search__start,
+  .search__empty,
+  .search__more,
+  .search__section,
+  .search__snippet {
+    display: none !important;
+  }
+
+  .search__mark {
+    background: none;
+    border-bottom: 0;
+    font-weight: inherit;
+  }
+}

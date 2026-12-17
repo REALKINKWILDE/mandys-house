@@ -4,8 +4,8 @@ track: myclub
 pathway: myclub
 order: 1
 subtitle: "What the platform is and where it fits beside your Stripchat work."
-description: "My.Club is a separate subscription platform. See how members, followers, posts and the 80% share work, and decide whether a club fits your week."
-reading_time: 9
+description: "My.Club is a separate subscription platform. See how members, followers, posts, the 80% share and UK availability work, and decide whether a club fits your week."
+reading_time: 11
 layout: guide-myclub
 related:
   - myclub-verification-setup
@@ -24,7 +24,7 @@ On My.Club, a creator runs one page called a club. Fans join as members, follow 
 
 Posts sit on the club page. Some posts are free, some are open to paid members, and some stay locked for everyone. A creator can also send paid content through personal messages and mass messages. Video calls and an AI feature called Digital Twin are also part of the platform.
 
-My.Club's Help Centre documents copying content from Stripchat, OnlyFans and Fansly. The my.club import page may also list AVN Stars. The Help Centre does not cover that source, so re-check the page before you rely on it. Copying content fills a club with posts, but it does not bring an audience.
+My.Club's Help Centre documents copying content from Stripchat, OnlyFans and Fansly. My.Club's site and blog also name AVN Stars as a copy source: the import page, the Monetization Guide and 2 blog posts list it. The Help Centre does not cover AVN Stars, so check the import page in your account before you rely on it. Copying content fills a club with posts, but it does not bring an audience.
 
 ## Members, followers and creators
 
@@ -49,11 +49,11 @@ My.Club rules also say profile photos and cover photos must not contain nudity. 
 
 ## Where the money comes from
 
-My.Club's Help Centre lists 8 creator income streams: membership, paid posts, messages, tips, Request Menu, Dream goals, video calls and the Digital Twin. [How each earning feature works]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}) covers the settings and limits of each one.
+My.Club's Help Centre lists 9 creator income streams. The list covers membership, paid posts, messages, paid fan photos, tips, Request Menu, Dream goals, video calls and the Digital Twin. [How each earning feature works]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}) covers the settings and limits of each one.
 
 ## How much of the money you keep
 
-Creators keep 80% of membership fees, tips and content sold through Messages, and My.Club publishes no rate for the other 5 income sources. Check the current terms before you price one of those 5 features.
+Creators keep 80% of membership fees, tips and content sold through Messages, and My.Club publishes no rate for the other 6 income sources. Check the current terms before you price one of those 6 features.
 
 The 80% figure is a share, not a take-home amount, because payout fees, minimums and tax come after it.
 
@@ -100,7 +100,16 @@ This plan is a recommendation, not a My.Club rule.
 - **Week 3**: add 1 secret post, and reply to messages inside your set hours.
 - **Week 4**: read your Statistics page, and change 1 thing.
 
-Post 2 or 3 times a week at a pace you can hold.
+Post 2 or 3 times a week at a pace you can hold. No My.Club rule sets a posting minimum. My.Club's own blog recommends a faster pace for visibility. Treat the blog numbers as a target to test, and our pace as the floor.
+
+My.Club's blog, "Making your first posts on My.Club", gives this advice (checked 17 December 2026):
+
+- **Teaser posts**: at least 1 teaser post a day. The New tab on Discover updates in real time, and the Top tab updates once a day.
+- **Paid and free posts**: 2 to 3 posts a day, at different times, to reach the Hashtags page.
+- **Stories**: 1 to 3 stories a day.
+- **Ordinary posts**: 2 to 4 a week for unique content that stands out, or 6 to 8 a week for a personal blog style.
+
+The blog was published in July 2023. The Help Centre sets no minimum, so the blog numbers are advice, not a rule. Start with the lower pace, then raise it when your week allows.
 
 A teaser post brings a visitor to the club page, and the page offers a membership. A member then sees a secret post, a message, the Request Menu or a tip. Our guide to [the content and social funnel]({{ '/guides/intermediate/content-social-funnel/' | relative_url }}) explains the order.
 
@@ -108,7 +117,7 @@ A teaser post brings a visitor to the club page, and the page offers a membershi
 
 - **"The connection sends my Stripchat viewers to my club."** The connection can copy content. It does not move an audience.
 - **"80% means I take home 80% of everything."** The rate covers membership fees, tips and message sales. Payout fees and tax come after that.
-- **"I must post every day."** My.Club help publishes no daily posting rule.
+- **"I must post every day."** No My.Club rule requires a daily post. My.Club's own blog recommends 1 or more teasers a day and 1 to 3 stories a day for visibility. Treat that as advice, not a rule.
 - **"My.Club is owned by Stripchat."** My.Club's Terms name Warmtech Ltd as the operator.
 
 ## Decide before you start
@@ -128,6 +137,7 @@ If most of these lines are true for you, a small test club is reasonable. If mos
 - **Verification.** Have a valid identity document in your own name. My.Club locks your pricing and hides your posts until it approves the document. The [verification and club setup guide]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}) covers this.
 - **Email and password.** Use a separate email address and a unique password. Store the password in a password manager.
 - **Payout method.** Check the current minimum, fee and delivery time for your method.
+- **Availability.** My.Club's blog notice for users in the United Kingdom says access to My.Club is no longer available for users in the UK. That notice covers platform availability, not the creator country block in Account Settings. Read the notice, and check the [availability section of the rules guide]({{ '/guides/myclub/myclub-rules-privacy/' | relative_url }}) before you start.
 - **Studio.** If a studio runs your account, [check who controls the My.Club account and its payouts]({{ '/guides/myclub/myclub-studio-agency/' | relative_url }}) before you link. Ask for the answer in writing.
 - **Privacy.** A country block is a visibility control, not anonymity, because a VPN can bypass it and a visitor can still take a screenshot.
 - **Promotion.** Check the current rules on both platforms before you cross-promote.
@@ -166,3 +176,5 @@ My.Club updates its Help Centre often. The dates below record when each source w
 - My.Club Help Centre — [How to connect my Stripchat account to My.Club?](https://help.my.club/hc/en-us/articles/16988401801745--How-to-connect-my-Stripchat-account-to-My-Club) (checked 17 December 2026).
 - My.Club Help Centre — [What is a Studio?](https://help.my.club/hc/en-us/articles/4566913334417-What-is-a-Studio) (checked 17 December 2026).
 - My.Club — [Terms and Conditions](https://my.club/terms) (checked 17 December 2026).
+- My.Club — [Monetization Guide](https://my.club/guide) and [6 steps to get started on My.Club](https://my.club/blog/6-steps-to-get-started-on-my-club/) (checked 17 December 2026).
+- My.Club Blog — [Making your first posts on My.Club](https://my.club/blog/making-your-first-posts-on-my-club/) and [Important Notice for Users in the United Kingdom](https://my.club/blog/important-notice-for-users-in-the-united-kingdom/) (checked 17 December 2026).

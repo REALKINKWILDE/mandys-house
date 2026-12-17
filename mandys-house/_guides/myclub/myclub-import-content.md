@@ -18,7 +18,7 @@ A copy tool moves files, not your decisions about pricing, visibility or consent
 
 ## What the import tool can do
 
-My.Club's Help Centre documents 3 import sources: Stripchat, OnlyFans and Fansly. The my.club import page may also list AVN Stars, which the Help Centre does not cover. Re-check that page before you rely on it. Each source has its own route into My.Club.
+My.Club's Help Centre documents 3 import sources: Stripchat, OnlyFans and Fansly. My.Club's site and blog also name AVN Stars. The import page, the Monetization Guide, the 6-steps blog post and a copy-content blog post all list it. The Help Centre does not cover AVN Stars. Re-check the import page before you rely on it. Each source has its own route into My.Club.
 
 The limits below come from My.Club's help article on the copy extension, checked 17 December 2026.
 
@@ -67,7 +67,7 @@ If the copy stops or a post is missing, contact help@my.club and name the platfo
 
 ## Copy content from AVN Stars
 
-My.Club names AVN Stars as a source on its import page and in its Monetization Guide. The help article checked for this guide describes the extension for OnlyFans and Fansly only. Open the AVN Stars import page in your account to see the current method and what it accepts.
+My.Club names AVN Stars on its import page, in its Monetization Guide and in 2 blog posts. The blog post "How to copy content from OnlyFans, Fansly, AVN Stars" describes the same Copy Content to My.Club browser extension for AVN Stars. That post is several years old, and it names Google Chrome only. The current Help Centre article covers OnlyFans and Fansly. Open the AVN Stars import page in your account to see the current method and which browsers it supports.
 
 If the page offers no route for your files, contact help@my.club before you look for another tool.
 
@@ -127,7 +127,7 @@ Import work that you own and would sell today. Leave out files you cannot show a
 
 ## Check the current source list
 
-The list of platforms and tools can change. At the time of this check, the my.club import page named Stripchat, OnlyFans, Fansly and AVN Stars. The Help Centre covers Stripchat, OnlyFans and Fansly only. Open the import page in your account before you start, and treat the list there as current.
+The list of platforms and tools can change. At the time of this check, My.Club's import page, Monetization Guide and blog named Stripchat, OnlyFans, Fansly and AVN Stars. The Help Centre covers Stripchat, OnlyFans and Fansly only. Open the import page in your account before you start, and treat the list there as current.
 
 If a platform you use is missing, contact help@my.club. Do not look for a workaround that needs your login details on another site.
 
@@ -151,6 +151,7 @@ If a platform you use is missing, contact help@my.club. Do not look for a workar
 - My.Club — [Transfer content from Stripchat](https://my.club/import/100) (checked 17 December 2026).
 - My.Club — [Transfer content from popular platforms](https://my.club/import/101) (checked 17 December 2026).
 - My.Club — [Monetization Guide](https://my.club/guide) (checked 17 December 2026).
+- My.Club Blog — [6 steps to get started on My.Club](https://my.club/blog/6-steps-to-get-started-on-my-club/) and [How to copy content from OnlyFans, Fansly, AVN Stars](https://my.club/blog/how-to-copy-content-from-onlyfans-fansly-avnstars/) (checked 17 December 2026).
 - My.Club Help Centre — [How can I copy content from OnlyFans / Fansly to My.Club?](https://help.my.club/hc/en-us/articles/4406224279697-How-can-I-copy-content-from-OnlyFans-Fansly-to-My-Club) (checked 17 December 2026).
 - My.Club Help Centre — [My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) and [Community Guidelines](https://help.my.club/hc/en-us/articles/20015411587857-Community-Guidelines) (checked 17 December 2026).
 - My.Club Help Centre — [Content featuring other people](https://help.my.club/hc/en-us/articles/4411562626193-Content-featuring-other-people) (checked 17 December 2026).

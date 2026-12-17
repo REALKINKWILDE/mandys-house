@@ -22,10 +22,21 @@ This site sets no cookies. Umami uses no cookies.
 
 ## Local storage
 
-One thing is stored in your browser: if you use the light/dark toggle, your choice is
-saved in `localStorage` under the key `mh-theme`. It never leaves your device, it isn't
-readable by other sites, and clearing your browser data removes it. If you never touch
-the toggle, nothing is stored.
+A few small things are stored in your browser so the site can remember choices you made.
+None of them leaves your device, none is readable by other sites, and clearing this site's
+data in your browser removes all of them.
+
+- `mh-theme` — if you use the light/dark toggle, your choice.
+- `mh-progress:v1` — which guides you have marked as read and the last one you finished, so
+  the guide sidebar, the level hubs and the home page can show where you left off. It holds
+  the guide's address and the date, nothing else.
+- `mh-checklist:v1` — the boxes you have ticked in the first-week checklist, the 30-day plan
+  and a guide's own checklist, keyed by page address and box number.
+
+There is no account and nothing is sent anywhere: these values never reach me or any
+server. If you never tick a box, mark a guide as read or touch the toggle, nothing is
+stored. "Reset" controls on the checklists and in the guide sidebar clear the relevant
+store whenever you want.
 
 ## Server logs
 

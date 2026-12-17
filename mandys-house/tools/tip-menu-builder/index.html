@@ -1,0 +1,229 @@
+---
+layout: default
+title: "Stripchat Tip Menu builder"
+description: "Build a Stripchat tip menu from four worked templates: tick the items you will deliver, edit token prices, add your own and copy text or CSV."
+permalink: /tools/tip-menu-builder/
+---
+<link rel="stylesheet" href="{{ '/assets/css/tools.css' | relative_url }}">
+
+<main id="main" class="page tool-page">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/tools/' | relative_url }}">Tools</a></li>
+            <li aria-current="page">Tip Menu builder</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Tool</p>
+        <h1 class="opener__title">Tip Menu builder</h1>
+        <p class="opener__lede">
+          Start from one of the four worked templates, keep only what you will actually perform,
+          edit the prices and copy the finished menu as text or CSV.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap page__body">
+    <div class="tool-layout" data-tip-builder>
+      <div class="tool-main tool-print-hide">
+        <section class="tool-panel" aria-labelledby="tip-build-title">
+          <h2 class="tool-panel__title" id="tip-build-title">Build your menu</h2>
+          <p class="tool-hint">
+            Prices are in tokens. Changes stay in this page until you copy or print the menu;
+            nothing is saved. A paid Tip Menu item is an obligation to perform it, so delete
+            anything you would resent on a bad day.
+          </p>
+
+          <div class="tool-field">
+            <label for="tip-template">Start from a template</label>
+            <select id="tip-template" data-tip-template aria-describedby="tip-template-hint">
+              <option value="non-nude">Non-nude, playful (17 items)</option>
+              <option value="soft">Soft and sensual: the slow ladder (13 items)</option>
+              <option value="teasing">Teasing, then nude (14 items)</option>
+              <option value="kink">Kink and roleplay (13 items)</option>
+              <option value="blank">Blank menu</option>
+            </select>
+            <p class="tool-hint" id="tip-template-hint">
+              Choosing a template replaces the current list, including custom items. You can edit
+              every name and price afterwards.
+            </p>
+          </div>
+
+          <div class="tip-list-wrap">
+            <div class="tip-list__head" aria-hidden="true">
+              <span></span>
+              <span>Activity</span>
+              <span>Tokens</span>
+              <span></span>
+            </div>
+            <ul class="tip-list" data-tip-list></ul>
+          </div>
+
+          <form class="tip-add" data-tip-add novalidate>
+            <h3 class="tip-add__title">Add your own item</h3>
+            <div class="tip-add__row">
+              <div class="tool-field">
+                <label for="tip-custom-name">Activity</label>
+                <input
+                  id="tip-custom-name"
+                  data-tip-custom-name
+                  type="text"
+                  maxlength="80"
+                  autocomplete="off"
+                >
+              </div>
+              <div class="tool-field">
+                <label for="tip-custom-tokens">Tokens</label>
+                <input
+                  id="tip-custom-tokens"
+                  data-tip-custom-tokens
+                  type="number"
+                  inputmode="numeric"
+                  min="1"
+                  step="1"
+                  value="10"
+                >
+              </div>
+            </div>
+            <div class="tool-actions">
+              <button class="btn btn--ghost btn--sm" type="submit">Add to menu</button>
+            </div>
+            <p class="tool-error" data-tip-add-error role="alert"></p>
+          </form>
+
+          <noscript>
+            <p class="tool-warn">
+              The builder needs JavaScript. You can still copy the same four menus from the
+              <a href="{{ '/resources/tip-menu-templates/' | relative_url }}">tip menu templates</a
+              >.
+            </p>
+          </noscript>
+        </section>
+      </div>
+
+      <aside class="tool-side">
+        <section class="tool-panel tip-summary-panel" aria-labelledby="tip-summary-title">
+          <h2 class="tool-panel__title" id="tip-summary-title">Your menu</h2>
+
+          <div class="tool-out" aria-live="polite">
+            <p class="tool-out__label">Total for included items</p>
+            <p class="tool-out__value" data-tip-total-tokens>0 tokens</p>
+            <p class="tool-out__sub">
+              <span data-tip-total-usd>USD 0.00</span> at USD 0.05 per token
+            </p>
+          </div>
+          <p class="tool-hint" data-tip-count>0 of 0 items included.</p>
+          <p class="tool-warn" data-tip-limit hidden></p>
+
+          <div class="tool-actions">
+            <button class="btn btn--accent btn--sm" type="button" data-tip-copy-text>
+              Copy menu text
+            </button>
+            <button class="btn btn--ghost btn--sm" type="button" data-tip-copy-csv>Copy CSV</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-tip-print>Print menu</button>
+          </div>
+          <p class="tool-status" data-tip-status role="status" aria-live="polite"></p>
+
+          <h3 class="tip-preview-title">Menu text preview</h3>
+          <pre
+            class="tool-preview"
+            data-tip-preview
+            tabindex="0"
+            aria-label="Menu text preview">Turn on JavaScript to build a menu here.</pre>
+        </section>
+
+        <div class="callout tool-print-hide">
+          <strong>A paid item is an obligation</strong>
+          <p>
+            Once a viewer pays for a Tip Menu item, Stripchat expects you to perform it. List only
+            what you will do on a bad day. If you cannot deliver, refund within 20 minutes from
+            Earnings: open the three-dot menu and choose Refund Tokens to User. After 20 minutes a
+            refund is not possible, and paying outside the platform is not an alternative.
+          </p>
+        </div>
+
+        <section class="tool-panel tool-print-hide">
+          <h2 class="tool-panel__title">The 50 versus 30 limit</h2>
+          <p>
+            Stripchat's Tip Menu help article says you can add up to 50 custom activities. The
+            Broadcasting overview page says the Tip Menu counter allows up to 30. Check the counter
+            in My Show Controls before you paste a menu longer than 30 items.
+          </p>
+          <p>
+            This site recommends 12 to 18 items. A 30-item menu is easy to write and hard to buy
+            from.
+          </p>
+        </section>
+
+        <section class="tool-panel tool-print-hide">
+          <h2 class="tool-panel__title">What this does not do</h2>
+          <p>
+            This builder does not paste the menu into Stripchat, check the platform's content rules
+            or decide what you should sell. It does not save anything to your device or send
+            anything to a server. You still check the menu in My Show Controls before your next
+            stream.
+          </p>
+        </section>
+
+        <section class="tool-panel tool-print-hide">
+          <h2 class="tool-panel__title">Official sources</h2>
+          <ul class="tool-sources">
+            <li>
+              <a
+                href="https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu"
+                >Stripchat Help Centre — What is the Tip Menu</a
+              >
+              (up to 50 custom activities; checked 17 December 2026).
+            </li>
+            <li>
+              <a
+                href="https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting"
+                >Stripchat Help Centre — Information about Broadcasting</a
+              >
+              (Tip Menu counter shows up to 30; checked 17 December 2026).
+            </li>
+            <li>
+              <a
+                href="https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers"
+                >Stripchat Help Centre — Refunding tokens to viewers</a
+              >
+              (checked 17 December 2026).
+            </li>
+          </ul>
+        </section>
+
+        <section class="tool-panel tool-print-hide">
+          <h2 class="tool-panel__title">Read next</h2>
+          <ul class="tool-links">
+            <li>
+              <a href="{{ '/resources/tip-menu-templates/' | relative_url }}"
+                >Tip menu templates: the four menus used here</a
+              >
+            </li>
+            <li>
+              <a href="{{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}"
+                >What a token is worth and how to price a tip menu</a
+              >
+            </li>
+            <li>
+              <a href="{{ '/guides/intermediate/offer-architecture/' | relative_url }}"
+                >The Tip Menu rule that limits every rung</a
+              >
+            </li>
+            <li>
+              <a href="{{ '/tools/token-calculator/' | relative_url }}"
+                >Token calculator: check a price in US dollars</a
+              >
+            </li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<script src="{{ '/assets/js/tools.js' | relative_url }}" defer></script>

@@ -1,0 +1,315 @@
+---
+layout: default
+title: "Stripchat revenue per hour and real-net calculator"
+description: "Work out a monthly range from your hours, tokens per hour, studio share and tax reserve. Every assumption is visible and nothing is stored."
+permalink: /tools/revenue-per-hour/
+---
+<link rel="stylesheet" href="{{ '/assets/css/tools.css' | relative_url }}">
+
+<main id="main" class="page tool-page">
+  <header class="opener opener--solo">
+    <div class="wrap opener__inner">
+      <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/tools/' | relative_url }}">Tools</a></li>
+            <li aria-current="page">Revenue per hour</li>
+          </ol>
+        </nav>
+        <p class="opener__kicker">Tool</p>
+        <h1 class="opener__title">Revenue per hour and real net</h1>
+        <p class="opener__lede">
+          Enter your hours, your tokens per hour, and any studio share or tax reserve you want to
+          allow for. The page shows a monthly range and the arithmetic behind it, before tax and
+          fees.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap page__body">
+    <div class="tool-layout" data-net-calc>
+      <div class="tool-main">
+        <noscript>
+          <p class="tool-warn">
+            The live calculator needs JavaScript. The worked example below shows the formula and the
+            same numbers.
+          </p>
+        </noscript>
+
+        <section class="tool-panel" aria-labelledby="net-input-title">
+          <h2 class="tool-panel__title" id="net-input-title">Your numbers</h2>
+          <p class="tool-hint">
+            These are your inputs, not typical figures. Nothing here is sent anywhere or saved.
+          </p>
+
+          <div class="tool-form">
+            <div class="tool-field">
+              <label for="net-hours">Hours streamed per week</label>
+              <input
+                id="net-hours"
+                data-net-hours
+                type="number"
+                inputmode="decimal"
+                min="0"
+                max="168"
+                step="0.5"
+                value="10"
+                aria-describedby="net-hours-hint"
+              >
+              <p class="tool-hint" id="net-hours-hint">
+                Hours you expect to stream in a week, from 0 to 168.
+              </p>
+            </div>
+
+            <div class="tool-field">
+              <label for="net-tph">Tokens per hour</label>
+              <input
+                id="net-tph"
+                data-net-tph
+                type="number"
+                inputmode="decimal"
+                min="0"
+                step="1"
+                value="100"
+                aria-describedby="net-tph-hint"
+              >
+              <p class="tool-hint" id="net-tph-hint">
+                Total tokens received divided by hours streamed. Use your own Earnings page; there
+                is no typical figure to borrow.
+              </p>
+            </div>
+
+            <div class="tool-field">
+              <label for="net-studio">Studio or agency share (%) — optional</label>
+              <input
+                id="net-studio"
+                data-net-studio
+                type="number"
+                inputmode="decimal"
+                min="0"
+                max="100"
+                step="1"
+                value="0"
+                aria-describedby="net-studio-hint"
+              >
+              <p class="tool-hint" id="net-studio-hint">
+                Leave at 0 if you are independent. Enter the percentage your studio takes before
+                paying you.
+              </p>
+            </div>
+
+            <div class="tool-field">
+              <label for="net-tax">Tax reserve (%) — optional</label>
+              <input
+                id="net-tax"
+                data-net-tax
+                type="number"
+                inputmode="decimal"
+                min="0"
+                max="100"
+                step="1"
+                value="0"
+                aria-describedby="net-tax-hint"
+              >
+              <p class="tool-hint" id="net-tax-hint">
+                A share you choose to set aside for tax, from 0 to 100. This is not a tax rate and
+                not tax advice.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="tool-panel" aria-labelledby="net-out-title">
+          <h2 class="tool-panel__title" id="net-out-title">Monthly range</h2>
+          <p class="tool-hint">
+            The range only changes the length of a month: 4 weeks at the low end and 4.33 weeks at
+            the high end (52 ÷ 12, rounded to two decimal places).
+          </p>
+
+          <div class="tool-headline">
+            <p class="tool-out__label">Left per month after studio share and reserve</p>
+            <p class="tool-headline__value" data-net-range aria-live="polite">
+              USD 200.00 to USD 216.50
+            </p>
+            <p class="tool-out__sub">Before tax, currency conversion and payout fees.</p>
+          </div>
+
+          <p class="tool-motto">This is arithmetic on your numbers, not a prediction.</p>
+
+          <div class="tool-table-wrap">
+            <table class="tool-table">
+              <caption>
+                Where the range comes from. Amounts are rounded to cents and tokens to whole tokens.
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Line</th>
+                  <th scope="col">Low: 4 weeks</th>
+                  <th scope="col">High: 4.33 weeks</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Hours streamed</th>
+                  <td data-net-cell="hours-low">40</td>
+                  <td data-net-cell="hours-high">43.3</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tokens received</th>
+                  <td data-net-cell="tokens-low">4,000</td>
+                  <td data-net-cell="tokens-high">4,330</td>
+                </tr>
+                <tr>
+                  <th scope="row">Token value (USD 0.05 each)</th>
+                  <td data-net-cell="gross-low">USD 200.00</td>
+                  <td data-net-cell="gross-high">USD 216.50</td>
+                </tr>
+                <tr>
+                  <th scope="row">Studio share (<span data-net-studio-pct>0%</span>)</th>
+                  <td data-net-cell="studio-low">USD 0.00</td>
+                  <td data-net-cell="studio-high">USD 0.00</td>
+                </tr>
+                <tr>
+                  <th scope="row">After studio share</th>
+                  <td data-net-cell="after-low">USD 200.00</td>
+                  <td data-net-cell="after-high">USD 216.50</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tax reserve (<span data-net-tax-pct>0%</span>)</th>
+                  <td data-net-cell="tax-low">USD 0.00</td>
+                  <td data-net-cell="tax-high">USD 0.00</td>
+                </tr>
+                <tr class="is-total">
+                  <th scope="row">Left after reserve</th>
+                  <td data-net-cell="left-low">USD 200.00</td>
+                  <td data-net-cell="left-high">USD 216.50</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="tool-out">
+            <p class="tool-out__label">Per streamed hour, after studio share and reserve</p>
+            <p class="tool-out__value" data-net-hourly>USD 5.00</p>
+            <p class="tool-out__sub" data-net-hourly-note>
+              USD 5.00 × 10 hours = USD 50.00 a week before tax and fees.
+            </p>
+          </div>
+        </section>
+
+        <section class="tool-panel" aria-labelledby="net-example-title">
+          <h2 class="tool-panel__title" id="net-example-title">
+            Worked example if JavaScript is off
+          </h2>
+          <p>At 10 hours a week and 100 tokens an hour, with no studio share and no tax reserve:</p>
+          <ul class="tool-list">
+            <li>4 weeks: 40 hours, 4,000 tokens, USD 200.00.</li>
+            <li>4.33 weeks: 43.3 hours, 4,330 tokens, USD 216.50.</li>
+            <li>Per streamed hour: 100 tokens × USD 0.05 = USD 5.00.</li>
+          </ul>
+          <p class="tool-hint">
+            Both monthly figures are gross, before tax, currency conversion and payout fees.
+          </p>
+        </section>
+      </div>
+
+      <aside class="tool-side" aria-label="Assumptions and sources">
+        <section class="tool-panel">
+          <h2 class="tool-panel__title">Private by design</h2>
+          <p class="tool-hint">
+            This page does the arithmetic in your browser. It does not save your entries, set a
+            cookie or send them anywhere. Close the tab and the figures are gone.
+          </p>
+        </section>
+
+        <section class="tool-panel">
+          <h2 class="tool-panel__title">What this assumes</h2>
+          <ul class="tool-list">
+            <li>
+              Every token is worth USD 0.05 to the model, the value Stripchat publishes. Checked 17
+              December 2026.
+            </li>
+            <li>
+              A month is 4 weeks at the low end and 4.33 weeks at the high end (52 ÷ 12, rounded).
+              No other source of variation is modelled.
+            </li>
+            <li>
+              Tokens per month = hours per week × weeks × tokens per hour. Token value = tokens ×
+              USD 0.05.
+            </li>
+            <li>
+              The studio share is taken from gross token value. The tax reserve is taken from what
+              remains after the studio share. Both are the percentages you enter.
+            </li>
+            <li>
+              No deduction is made for payout fees, currency conversion, chargebacks, equipment,
+              advertising or tax actually due.
+            </li>
+            <li>
+              There is no typical tokens-per-hour figure. Your room, menu and hours change it, and a
+              quiet month will not look like a busy one.
+            </li>
+          </ul>
+        </section>
+
+        <div class="callout">
+          <strong>Arithmetic, not a forecast</strong>
+          <p>
+            The result is gross and depends entirely on the figures you typed. It is not a promise
+            of income, not take-home pay and not what your bank account will receive.
+          </p>
+        </div>
+
+        <section class="tool-panel">
+          <h2 class="tool-panel__title">Official sources</h2>
+          <ul class="tool-sources">
+            <li>
+              <a
+                href="https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models"
+                >Stripchat Help Centre — Token value for models</a
+              >
+              (checked 17 December 2026).
+            </li>
+            <li>
+              <a
+                href="https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained"
+                >Stripchat Help Centre — Payout percentage explained</a
+              >
+              (checked 17 December 2026).
+            </li>
+          </ul>
+        </section>
+
+        <section class="tool-panel">
+          <h2 class="tool-panel__title">Read next</h2>
+          <ul class="tool-links">
+            <li>
+              <a href="{{ '/guides/starter/money-payouts-burnout/' | relative_url }}"
+                >Money, payouts and burnout</a
+              >
+            </li>
+            <li>
+              <a href="{{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}"
+                >What a token is worth and how to price a tip menu</a
+              >
+            </li>
+            <li>
+              <a href="{{ '/guides/advanced/data-experimentation-scale/' | relative_url }}"
+                >Use your own numbers to test a change</a
+              >
+            </li>
+            <li>
+              <a href="{{ '/tools/token-calculator/' | relative_url }}"
+                >Token calculator: convert a single amount</a
+              >
+            </li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<script src="{{ '/assets/js/tools.js' | relative_url }}" defer></script>

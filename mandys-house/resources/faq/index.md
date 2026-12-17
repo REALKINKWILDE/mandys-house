@@ -7,8 +7,40 @@ permalink: /resources/faq/
 eyebrow: "FAQ"
 wide: true
 prose_class: prose--wide
+toc: true
+next_steps:
+  - label: "The starter guides"
+    url: "/guides/starter/"
+    note: "The long version of every answer here, in reading order."
+  - label: "The glossary"
+    url: "/resources/glossary/"
+    note: "Every term these answers use, defined in plain English."
+  - label: "The first-week checklist"
+    url: "/resources/first-week/"
+    note: "A printable day-by-day list for the week you get approved."
 ---
-<div class="faq">
+<div class="resources-tools" data-faq-toolbar>
+  <div class="resources-tools__search">
+    <label class="sr-only" for="faq-search">Search the FAQ</label>
+    <input
+      id="faq-search"
+      type="search"
+      name="q"
+      placeholder="Search questions and answers"
+      autocomplete="off"
+      data-faq-search
+    >
+  </div>
+  <div class="resources-tools__actions" role="group" aria-label="Open or close every answer">
+    <button type="button" class="btn btn--ghost btn--sm" data-faq-expand>Expand all</button>
+    <button type="button" class="btn btn--ghost btn--sm" data-faq-collapse>Collapse all</button>
+  </div>
+  <p class="resources-tools__status" role="status" aria-live="polite" data-faq-status></p>
+</div>
+
+## Money
+
+<div class="faq" data-faq-group>
 
 <details class="faq__item">
   <summary>How much can I expect to earn?</summary>
@@ -20,54 +52,6 @@ prose_class: prose--wide
     ticket.</p>
     <p>What you <em>can</em> control: a complete profile, a described tip menu, a clear
     goal, decent audio, and showing up on a rhythm. Those are the inputs.</p>
-  </div>
-</details>
-
-<details class="faq__item">
-  <summary>How many hours a week does this take?</summary>
-  <div class="faq__body">
-    <p>Enough to build a habit, not so many that you burn out. Two or three shorter
-    sessions a week beats one marathon. Because revenue per hour drives your ranking,
-    being tired and empty for six hours is worse than being sharp for two. The
-    <a href="{{ '/guides/starter/money-payouts-burnout/' | relative_url }}">money, payouts
-    and burnout guide</a> covers pacing in more detail.</p>
-  </div>
-</details>
-
-<details class="faq__item">
-  <summary>Do I have to show my face?</summary>
-  <div class="faq__body">
-    <p>That's your call, and plenty of models build an audience without it. What matters
-    is that your profile is honest about what viewers will get, so the people who arrive
-    are the ones who want <em>your</em> show. Misleading presentation produces bad
-    reviews and chargebacks. The
-    <a href="{{ '/guides/starter/build-your-profile/' | relative_url }}">profile guide</a> covers
-    how to describe your show honestly.</p>
-  </div>
-</details>
-
-<details class="faq__item">
-  <summary>Can people find out who I am?</summary>
-  <div class="faq__body">
-    <p>It's possible, and no setting guarantees otherwise. Reduce the seams between your
-    work and personal life. Use a separate email, phone number, payment account and
-    username. Check your room for identifying details before you broadcast. Use
-    geo-blocking for places where being recognised would be dangerous. Remember that a
-    block is a visibility control, not anonymity, and it can be bypassed. The
-    <a href="{{ '/guides/starter/legal-privacy-safety/' | relative_url }}">privacy
-    guide</a> covers the full list.</p>
-  </div>
-</details>
-
-<details class="faq__item">
-  <summary>What is StripScore and should I obsess over it?</summary>
-  <div class="faq__body">
-    <p>It's your ongoing ranking score. Stripchat describes it as depending on several
-    factors, with revenue (roughly 50–80% on its page) plus profile and broadcast quality
-    making up the rest. Chase the inputs — pricing, conversion, retention, a complete
-    profile — rather than the number. There's no penalty for taking days off. The
-    <a href="{{ '/guides/starter/understanding-stripscore/' | relative_url }}">StripScore
-    guide</a> breaks down each factor.</p>
   </div>
 </details>
 
@@ -85,13 +69,73 @@ prose_class: prose--wide
 </details>
 
 <details class="faq__item">
-  <summary>Do I need special equipment?</summary>
+  <summary>What about tax?</summary>
   <div class="faq__body">
-    <p>No. A phone or laptop with a decent camera, a wired connection, one light and a
-    microphone you've actually tested will get you started. Audio matters more than video:
-    viewers forgive a soft image and never forgive crackle. The
-    <a href="{{ '/guides/starter/equipment-tech-setup/' | relative_url }}">equipment and
-    tech setup guide</a> shows the minimum that works.</p>
+    <p>In many places you'll be treated as self-employed, which means records, deductions
+    and deadlines — but status varies by jurisdiction, so confirm it locally. Keep every
+    payout statement, reserve a percentage as you earn, and talk to an accountant who has
+    seen creator income before. This site can't tell you your local rules, but the
+    <a href="{{ '/guides/advanced/legal-tax-compliance/' | relative_url }}">legal and tax
+    guide</a> lists the questions to ask.</p>
+  </div>
+</details>
+
+</div>
+
+## Hours and earnings
+
+<div class="faq" data-faq-group>
+
+<details class="faq__item">
+  <summary>How many hours a week does this take?</summary>
+  <div class="faq__body">
+    <p>Enough to build a habit, not so many that you burn out. Two or three shorter
+    sessions a week beats one marathon. Because revenue per hour drives your ranking,
+    being tired and empty for six hours is worse than being sharp for two. The
+    <a href="{{ '/guides/starter/money-payouts-burnout/' | relative_url }}">money, payouts
+    and burnout guide</a> covers pacing in more detail.</p>
+  </div>
+</details>
+
+<details class="faq__item">
+  <summary>What is StripScore and should I obsess over it?</summary>
+  <div class="faq__body">
+    <p>It's your ongoing ranking score. Stripchat describes it as depending on several
+    factors, with revenue (roughly 50–80% on its page) plus profile and broadcast quality
+    making up the rest. Chase the inputs — pricing, conversion, retention, a complete
+    profile — rather than the number. There's no penalty for taking days off. The
+    <a href="{{ '/guides/starter/understanding-stripscore/' | relative_url }}">StripScore
+    guide</a> breaks down each factor.</p>
+  </div>
+</details>
+
+<details class="faq__item">
+  <summary>How long until it works?</summary>
+  <div class="faq__body">
+    <p>Longer than the people selling courses imply, and less long than it feels in week
+    two. Give it a full quarter of consistent, reviewed sessions before you judge the
+    results — and judge revenue per hour, not one bad night. The
+    <a href="{{ '/guides/starter/30-day-launch-plan/' | relative_url }}">30-day launch plan</a>
+    gives the first month a structure you can review.</p>
+  </div>
+</details>
+
+</div>
+
+## Safety
+
+<div class="faq" data-faq-group>
+
+<details class="faq__item">
+  <summary>Can people find out who I am?</summary>
+  <div class="faq__body">
+    <p>It's possible, and no setting guarantees otherwise. Reduce the seams between your
+    work and personal life. Use a separate email, phone number, payment account and
+    username. Check your room for identifying details before you broadcast. Use
+    geo-blocking for places where being recognised would be dangerous. Remember that a
+    block is a visibility control, not anonymity, and it can be bypassed. The
+    <a href="{{ '/guides/starter/legal-privacy-safety/' | relative_url }}">privacy
+    guide</a> covers the full list.</p>
   </div>
 </details>
 
@@ -117,6 +161,41 @@ prose_class: prose--wide
   </div>
 </details>
 
+</div>
+
+## Equipment
+
+<div class="faq" data-faq-group>
+
+<details class="faq__item">
+  <summary>Do I need special equipment?</summary>
+  <div class="faq__body">
+    <p>No. A phone or laptop with a decent camera, a wired connection, one light and a
+    microphone you've actually tested will get you started. Audio matters more than video:
+    viewers forgive a soft image and never forgive crackle. The
+    <a href="{{ '/guides/starter/equipment-tech-setup/' | relative_url }}">equipment and
+    tech setup guide</a> shows the minimum that works.</p>
+  </div>
+</details>
+
+</div>
+
+## Discovery
+
+<div class="faq" data-faq-group>
+
+<details class="faq__item">
+  <summary>Do I have to show my face?</summary>
+  <div class="faq__body">
+    <p>That's your call, and plenty of models build an audience without it. What matters
+    is that your profile is honest about what viewers will get, so the people who arrive
+    are the ones who want <em>your</em> show. Misleading presentation produces bad
+    reviews and chargebacks. The
+    <a href="{{ '/guides/starter/build-your-profile/' | relative_url }}">profile guide</a> covers
+    how to describe your show honestly.</p>
+  </div>
+</details>
+
 <details class="faq__item">
   <summary>Do I need to be on other platforms too?</summary>
   <div class="faq__body">
@@ -128,30 +207,10 @@ prose_class: prose--wide
   </div>
 </details>
 
-<details class="faq__item">
-  <summary>What about tax?</summary>
-  <div class="faq__body">
-    <p>In many places you'll be treated as self-employed, which means records, deductions
-    and deadlines — but status varies by jurisdiction, so confirm it locally. Keep every
-    payout statement, reserve a percentage as you earn, and talk to an accountant who has
-    seen creator income before. This site can't tell you your local rules, but the
-    <a href="{{ '/guides/advanced/legal-tax-compliance/' | relative_url }}">legal and tax
-    guide</a> lists the questions to ask.</p>
-  </div>
-</details>
-
-<details class="faq__item">
-  <summary>How long until it works?</summary>
-  <div class="faq__body">
-    <p>Longer than the people selling courses imply, and less long than it feels in week
-    two. Give it a full quarter of consistent, reviewed sessions before you judge the
-    results — and judge revenue per hour, not one bad night. The
-    <a href="{{ '/guides/starter/30-day-launch-plan/' | relative_url }}">30-day launch plan</a>
-    gives the first month a structure you can review.</p>
-  </div>
-</details>
-
 </div>
+
+<div class="resources-tools__empty" data-faq-empty hidden>Nothing matched that word. Try a
+broader search, or clear the box to see all twelve questions again.</div>
 
 <p class="callout"><strong>Still stuck?</strong> The <a href="{{ '/guides/starter/' | relative_url }}">starter
 series</a> answers most of this in depth, and the

@@ -1,8 +1,61 @@
+{%- comment -%}
+  Guide trust footer.
+
+  Byline, review date, source count and a corrections address. The byline is
+  the site author from _config.yml; the date is the guide's own `updated` or
+  `date` front matter (never the build date); the source count is the number of
+  list items under the guide's own `## Sources` heading, counted from the
+  rendered content passed in as `content`. Nothing here is invented: guides
+  without a Sources section simply do not show a count.
+
+  Params: date (required), content (optional; supplied by guide.html and
+  guide-safety.html so the sources count can be taken).
+{%- endcomment -%}
 {%- if include.date -%}
-  <p class="guide-updated">
-    <span class="guide-updated__label">Last updated</span>
-    <time datetime="{{ include.date | date_to_xmlschema }}">
-      {{- include.date | date: '%-d %B %Y' -}}
-    </time>
-  </p>
+  {%- assign trust_sources = 0 -%}
+  {%- if include.content and include.content contains 'id="sources"' -%}
+    {%- assign trust_tail = include.content
+      | split: 'id="sources"'
+      | last
+      | split: '<h2'
+      | first
+    -%}
+    {%- assign trust_sources = trust_tail | split: '<li' | size | minus: 1 -%}
+  {%- endif -%}
+  {%- assign trust_name = site.author.display_name | default: 'Stephen “KINK” Wilde' -%}
+  {%- assign trust_profile = site.author.profile | default: '/about/stephen/' -%}
+  {%- assign trust_email = site.data.contact.email | default: 'info@mandys.house' -%}
+  {%- assign trust_subject = 'Correction: ' | append: page.title -%}
+  <footer class="guide-trust" aria-label="About this guide">
+    <p class="guide-trust__byline">
+      By <a href="{{ trust_profile | relative_url }}">{{ trust_name }}</a>, founder
+    </p>
+    <p class="guide-updated">
+      <span class="guide-updated__label">Reviewed</span>
+      <time datetime="{{ include.date | date_to_xmlschema }}">
+        {{- include.date | date: '%-d %B %Y' -}}
+      </time>
+      {%- if trust_sources > 0 %}
+        <span aria-hidden="true">·</span>
+        <span class="guide-trust__sources">
+          {{- trust_sources }} sources, checked {{ include.date | date: '%-d %B %Y' -}}
+        </span>
+      {%- endif %}
+    </p>
+    <p class="guide-trust__actions">
+      <a href="mailto:{{ trust_email }}?subject={{ trust_subject | uri_escape }}">
+        Report a correction
+      </a>
+      <span aria-hidden="true">·</span>
+      <button
+        type="button"
+        class="reader-btn guide-trust__print"
+        data-print
+        data-enhance
+        hidden
+      >
+        Print this page
+      </button>
+    </p>
+  </footer>
 {%- endif -%}

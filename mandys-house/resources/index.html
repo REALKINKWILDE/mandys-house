@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Stripchat resources for new models"
-description: "Free quick-reference resources for Stripchat models: glossary, first-week checklist, FAQ, tip-menu templates and content ideas in one place."
+description: "Free quick-reference resources for Stripchat models: glossary, first-week checklist, FAQ, tip-menu templates, calculators and content ideas."
 permalink: /resources/
 ---
 {%- assign starters = site.guides | where: 'level', 'starter' | sort: 'order' -%}
@@ -103,6 +103,24 @@ permalink: /resources/
           </p>
           <span class="resource-card__go"
             >Open the templates
+            <svg class="icon icon--xs" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="resource-card" href="{{ '/tools/' | relative_url }}">
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-spark"></use>
+          </svg>
+          <h2>Tools</h2>
+          <p>
+            Three privacy-first tools: a token calculator, a real-net monthly calculator and a tip
+            menu builder. Nothing is saved.
+          </p>
+          <span class="resource-card__go"
+            >Open the tools
             <svg class="icon icon--xs" aria-hidden="true">
               <use href="#i-arrow"></use>
             </svg>

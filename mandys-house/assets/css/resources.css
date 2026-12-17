@@ -1,0 +1,228 @@
+/* ==========================================================================
+   Mandy's House — resource page tools
+   Loaded only from _layouts/page.html on /resources/ pages.
+
+   Covers the glossary search and A–Z filter, the FAQ search and
+   expand/collapse controls, the "Where next" block and the :target
+   highlight for glossary entries. Unlayered on purpose: main.css ends with
+   unlayered editorial overrides, so these have to sit alongside them
+   rather than inside a cascade layer. Every selector is scoped to a
+   component that exists only on resource pages.
+   ========================================================================== */
+
+/* ── tools bar: search, filters, status ───────────────────────────────── */
+
+.resources-tools {
+  display: grid;
+  gap: var(--space-s);
+  margin-block: var(--space-l) var(--space-m);
+  padding-block: var(--space-s);
+  border-block: var(--border-w) solid var(--line-strong);
+}
+
+/* Without JavaScript there is nothing to filter, so the bar stays out of
+   the way and the full glossary or FAQ list reads as before. */
+.no-js .resources-tools {
+  display: none;
+}
+
+.resources-tools__search {
+  display: flex;
+  align-items: center;
+  max-width: 34rem;
+}
+
+.resources-tools__search input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.85rem;
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: 0;
+  background: var(--surface);
+  font-size: var(--step-0);
+  color: var(--ink);
+}
+
+.resources-tools__search input::placeholder {
+  color: var(--ink-3);
+  opacity: 1;
+}
+
+.resources-tools__search input:focus-visible {
+  border-color: var(--accent);
+}
+
+.resources-tools__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.resources-tools__filters .chip {
+  justify-content: center;
+  min-width: 2.75rem;
+  padding-inline: 0.5rem;
+}
+
+.resources-tools__filters .chip:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.resources-tools__filters .chip:disabled:hover {
+  border-color: var(--line-strong);
+  color: var(--ink-2);
+}
+
+/* The editorial pass in main.css resets .chip backgrounds, so the pressed
+   filter is restated here at component specificity. */
+.resources-tools__filters .chip.is-active {
+  background: var(--accent-bg);
+  border-color: var(--accent-bg);
+  color: var(--accent-ink);
+}
+
+.resources-tools__filters .chip.is-active:hover {
+  border-color: var(--accent-bg-hover);
+  color: var(--accent-ink);
+}
+
+.resources-tools__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2xs);
+}
+
+.resources-tools__status,
+.prose .resources-tools__status {
+  min-height: 1.4em;
+  margin-block: 0;
+  font-size: var(--step--1);
+  line-height: 1.5;
+  color: var(--ink-3);
+}
+
+/* The tools bar already ends with a rule, so the first section heading
+   after it drops its own top rule and sits closer to the bar. */
+.prose .resources-tools + h2 {
+  margin-block-start: var(--space-l);
+  padding-block-start: 0;
+  border-block-start: 0;
+}
+
+.resources-tools__empty,
+.prose .resources-tools__empty {
+  margin-block: var(--space-m);
+  padding-block: var(--space-s);
+  border-block: var(--border-w) solid var(--line);
+  font-size: var(--step--1);
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+/* ── glossary: deep-link targets ──────────────────────────────────────── */
+
+.glossary dt,
+.glossary dd {
+  scroll-margin-top: calc(var(--header-h) + 1.25rem);
+}
+
+.glossary dt:target {
+  color: var(--accent);
+}
+
+.glossary dt:target + dd {
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 0.4rem var(--accent-soft);
+}
+
+/* ── next steps ───────────────────────────────────────────────────────── */
+
+.next-steps {
+  margin-block: 0 var(--space-2xl);
+  padding-block-start: var(--space-m);
+  border-block-start: 2px solid var(--ink);
+}
+
+.next-steps__title {
+  margin-block-end: var(--space-s);
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.next-steps__list {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-block-start: var(--border-w) solid var(--line);
+}
+
+.next-steps__list li {
+  border-block-end: var(--border-w) solid var(--line);
+}
+
+.next-steps__list a {
+  display: grid;
+  gap: 0.2rem;
+  padding-block: var(--space-s);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.next-steps__name {
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  line-height: 1.2;
+}
+
+.next-steps__note {
+  max-width: 56ch;
+  font-size: var(--step--1);
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.next-steps__list a:hover .next-steps__name,
+.next-steps__list a:focus-visible .next-steps__name {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* ── print ────────────────────────────────────────────────────────────── */
+
+@media print {
+  .resources-tools,
+  .resources-tools__empty,
+  .resources__toc,
+  .next-steps {
+    display: none;
+  }
+
+  .glossary dt:target {
+    color: inherit;
+  }
+
+  .glossary dt:target + dd {
+    background: none;
+    box-shadow: none;
+  }
+}
+
+/* ── Windows High Contrast / forced colours ───────────────────────────── */
+
+@media (forced-colors: active) {
+  .resources-tools__search input {
+    border: 1px solid ButtonText;
+  }
+
+  .glossary dt:target {
+    outline: 2px solid Highlight;
+    outline-offset: 3px;
+  }
+}

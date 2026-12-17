@@ -14,6 +14,10 @@ Read [the pricing guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relativ
 first if you have not. It covers the rule that matters more than any price: once a menu item
 is paid for, Stripchat expects it to be performed.
 
+Rather than retype a table, you can open the
+[Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}), which loads these four
+templates into one editable list and copies the result as text or CSV.
+
 ## How to read the tables
 
 - **Tokens** is what the viewer spends. **You receive** is tokens × $0.05, the value Stripchat
@@ -223,6 +227,22 @@ signal you have changed the content, not just the language.
 Soft-domme here is verbal roleplay — titles, permissions, instructions. Agree the limits
 with yourself before you publish it, and price only what you will do on a bad day, the same
 as any other item.
+
+## Building the menu from a template
+
+The [Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}) loads these four
+templates into a single list. Tick the rows you will actually perform, edit the prices, add
+your own items, and copy the finished menu as text or CSV. It runs in your browser and saves
+nothing.
+
+The rules do not change because a tool is doing the copying:
+
+- **A paid item is an obligation.** Once a viewer pays, Stripchat expects you to perform the
+  item. If you cannot, refund within 20 minutes from your Earnings page. After 20 minutes a
+  refund is not possible, and paying outside the platform is not an alternative.
+- **The item limit is reported two ways.** The Tip Menu help article says up to 50 custom
+  activities. The Broadcasting overview says up to 30. Check the counter in My Show Controls
+  before you paste a longer list.
 
 ## Turning a template into your menu
 

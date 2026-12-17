@@ -7,6 +7,34 @@ sitemap: false
 noindex: true
 ---
 {%- assign starters = site.guides | where: 'level', 'starter' | sort: 'order' -%}
+{%- assign safety = site.guides | where: 'track', 'safety' -%}
+{%- assign r_never = site.guides
+  | where_exp: 'g', 'g.url contains "how-stripchat-works"'
+  | first
+-%}
+{%- assign r_approved = site.guides
+  | where_exp: 'g', 'g.url contains "signup-verification-security"'
+  | first
+-%}
+{%- assign r_first_stream = site.guides
+  | where_exp: 'g', 'g.url contains "first-broadcast"'
+  | first
+-%}
+{%- assign r_month = site.guides
+  | where_exp: 'g', 'g.url contains "persona-brand-positioning"'
+  | first
+-%}
+{%- assign r_myclub = site.guides
+  | where_exp: 'g', 'g.url contains "what-is-myclub-for-stripchat-models"'
+  | first
+-%}
+{%- assign safety_min = 0 -%}
+{%- for g in safety -%}
+  {%- assign safety_min = safety_min | plus: g.reading_time -%}
+{%- endfor -%}
+{%- assign safety_h = safety_min | divided_by: 60 -%}
+{%- assign safety_m = safety_min | modulo: 60 -%}
+<link rel="stylesheet" href="{{ '/assets/css/hubs.css' | relative_url }}">
 <main id="main" class="error-page">
   <section class="field field--lime error-hero">
     <p class="error-hero__code" aria-hidden="true">404</p>
@@ -38,6 +66,92 @@ noindex: true
         >
         <button class="btn btn--accent" type="submit">Search</button>
       </form>
+
+      <section
+        class="router"
+        id="error-find-your-starting-point"
+        aria-labelledby="error-router-title"
+      >
+        <header class="router__head">
+          <p class="router__kicker">Start here · three questions</p>
+          <h2 class="router__title" id="error-router-title">Find your starting point</h2>
+          <p class="router__lede">
+            Pick the sentence that is true for you today. The link opens the one guide to read
+            first.
+          </p>
+        </header>
+
+        <ol class="router__grid" role="list">
+          <li class="router__card" data-cat="starter">
+            <h3 class="router__ask">I’ve never broadcast</h3>
+            <p class="router__go">
+              <a class="router__link" href="{{ r_never.url | relative_url }}">
+                <span class="router__step">Start with guide 01</span>
+                <span class="router__name">{{ r_never.title }}</span>
+                <span class="router__meta">{{ r_never.reading_time }} min read · Starter</span>
+              </a>
+            </p>
+          </li>
+          <li class="router__card" data-cat="starter">
+            <h3 class="router__ask">I just got approved</h3>
+            <p class="router__go">
+              <a class="router__link" href="{{ r_approved.url | relative_url }}">
+                <span class="router__step">Start with guide 02</span>
+                <span class="router__name">{{ r_approved.title }}</span>
+                <span class="router__meta">{{ r_approved.reading_time }} min read · Starter</span>
+              </a>
+            </p>
+            <p class="router__then">
+              Then
+              <a href="{{ r_first_stream.url | relative_url }}">
+                guide {{ r_first_stream.order | prepend: '0' | slice: -2, 2 }}:
+                {{ r_first_stream.title }}
+              </a>
+              <span class="router__then-meta">· {{ r_first_stream.reading_time }} min</span>
+            </p>
+          </li>
+          <li class="router__card" data-cat="intermediate">
+            <h3 class="router__ask">I’ve streamed a month or more</h3>
+            <p class="router__go">
+              <a class="router__link" href="{{ r_month.url | relative_url }}">
+                <span class="router__step">Start with guide 01</span>
+                <span class="router__name">{{ r_month.title }}</span>
+                <span class="router__meta">{{ r_month.reading_time }} min read · Intermediate</span>
+              </a>
+            </p>
+          </li>
+        </ol>
+
+        <p class="router__more-label" id="error-router-more-label">Two more starting points</p>
+        <ul class="router__more" role="list" aria-labelledby="error-router-more-label">
+          <li>
+            <a class="router__alt" href="{{ r_myclub.url | relative_url }}" data-cat="myclub">
+              <span class="router__alt-ask">I’m adding My.Club</span>
+              <span class="router__alt-go">
+                My.Club guide 01: {{ r_myclub.title }} ({{ r_myclub.reading_time }} min)
+              </span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="router__alt"
+              href="{{ '/guides/staying-safe/' | relative_url }}"
+              data-cat="safety-online"
+            >
+              <span class="router__alt-ask">I’m here for safety first</span>
+              <span class="router__alt-go">
+                Staying safe track: {{ safety.size }} guides (about
+                {% if safety_h > 0 %}
+                  {{- safety_h }} h{% if safety_m > 0 %} {{ safety_m }} min{% endif -%}
+                {%- else -%}
+                  {{- safety_m }} min
+                {%- endif -%}
+                )
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
 
       <div class="error-panels">
         <section class="error-panel notfound__col" aria-labelledby="error-start-title">
