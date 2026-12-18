@@ -141,41 +141,17 @@ layout: default
     {%- assign hero_photo = site.journal_photos[pi] -%}
     {%- comment -%}
       The lead photographs are stock images rather than pictures of anything
-      in the article, so each theme frame is described instead of being marked decorative.
-      The wording follows the house pattern used on the home page and /about/.
+      in the article. Their light and dark descriptions live with the journal
+      image registry so each theme frame keeps accurate alt text.
     {%- endcomment -%}
-    {%- case hero_photo -%}
-      {%- when 'model-pink' -%}
-        {%- assign hero_alt = 'Stock photograph: a smiling woman in glasses works at a laptop on a bright white desk with a small potted plant.' -%}
-        {%- assign hero_alt_dark = 'Stock photograph: a woman works at a backlit laptop on a dark desk beside bright computer monitors.' -%}
-      {%- when 'model-bw' -%}
-        {%- assign hero_alt = 'Stock photograph: a blonde woman in a black top adjusts over-ear headphones at a desktop microphone beside a laptop.' -%}
-        {%- assign hero_alt_dark = 'Stock photograph: a low-key portrait of a woman in a black jacket with wired earphones, eyes closed against a dark background.' -%}
-      {%- when 'model-red' -%}
-        {%- assign hero_alt = 'Stock photograph: a smiling woman in a white blouse holds a black camera up to her eye against a softly blurred city background.' -%}
-        {%- assign hero_alt_dark = 'Stock photograph: a woman in a red suit sits against a saturated red studio backdrop.' -%}
-      {%- when 'model-studio' -%}
-        {%- assign hero_alt = 'Stock photograph: a smiling woman in a black blazer works at a laptop on a white desk in a bright room.' -%}
-        {%- assign hero_alt_dark = 'Stock photograph: a woman talks into a broadcast microphone on a boom arm at a desk with monitors and an RGB keyboard at night.' -%}
-      {%- when 'model-sparkle' -%}
-        {%- assign hero_alt = 'Stock photograph: a woman in oversized glasses and a pale fluffy coat poses with her hands framing her face under pink and blue neon reflections.' -%}
-        {%- assign hero_alt_dark = 'Stock photograph: a smiling woman in a yellow top turns amid falling confetti and purple metallic streamers.' -%}
-      {%- when 'heels' -%}
-        {%- assign hero_alt = 'Stock photograph: a smiling woman in black headphones speaks into a desktop microphone beside an open laptop in a bright room.' -%}
-        {%- assign hero_alt_dark = 'Stock photograph: a woman in a fur coat and red outfit sits below a glowing red neon cross in a red-lit room.' -%}
-      {%- when 'accessories' -%}
-        {%- assign hero_alt = 'Stock photograph: a flat-lay of sunglasses, gold jewellery, lipstick, makeup brushes, a notebook and a cup of coffee on a white surface.' -%}
-        {%- assign hero_alt_dark = 'Stock photograph: a black podcast microphone in a shock mount above a dimly lit laptop keyboard.' -%}
-      {%- when 'coffee' -%}
-        {%- assign hero_alt = 'Stock photograph: a bright home-office desk with a laptop, keyboard, coffee mug, notebook, phone and a small lamp.' -%}
-        {%- assign hero_alt_dark = 'Stock photograph: a dark overhead desk with a black coffee mug, wireless keyboard and the edge of a laptop on wood.' -%}
-      {%- when 'desk' -%}
-        {%- assign hero_alt = 'Stock photograph: a clean white desk by a window with an iMac, keyboard, coffee mug, notebooks and succulents.' -%}
-        {%- assign hero_alt_dark = 'Stock photograph: a dark home-office desk lit by a glowing monitor and laptop, with a coffee mug and plant.' -%}
-      {%- else -%}
-        {%- assign hero_alt = '' -%}
-        {%- assign hero_alt_dark = '' -%}
-    {%- endcase -%}
+    {%- assign article_alt = site.data.article_image_alts[hero_photo] -%}
+    {%- if article_alt -%}
+      {%- assign hero_alt = article_alt.alt -%}
+      {%- assign hero_alt_dark = article_alt.alt_dark -%}
+    {%- else -%}
+      {%- assign hero_alt = '' -%}
+      {%- assign hero_alt_dark = '' -%}
+    {%- endif -%}
     <figure class="article__art wrap">
       {%-
         include picture.html

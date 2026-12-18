@@ -1,0 +1,63 @@
+# Theme-specific alt text for the journal hero stems in _config.yml journal_photos.
+# Each light and dark frame is a different photograph.
+
+article-01:
+  alt: "Stock photograph: a bearded man in a grey top speaks into a desktop microphone beside a laptop in a bright home studio."
+  alt_dark: "Stock photograph: a black broadcast microphone in a shock mount hangs above a laptop in a dark studio."
+article-02:
+  alt: "Stock photograph: an overhead flat-lay of a bamboo desk with hands typing on a laptop, a notebook, red stapler and glasses."
+  alt_dark: "Stock photograph: black over-ear headphones rest on a dark desk lit by a warm pink-orange rim light."
+article-03:
+  alt: "Stock photograph: a smiling woman in a pale blue shirt sits at a white desk with an open laptop."
+  alt_dark: "Stock photograph: a laptop sits in near darkness with its keyboard glowing red and pink."
+article-04:
+  alt: "Stock photograph: a repeating pattern of black broadcast microphones on a warm yellow background."
+  alt_dark: "Stock photograph: a close-up of a laptop keyboard glowing blue and violet."
+article-05:
+  alt: "Stock photograph: a makeup artist applies red lipstick to a red-haired woman against a white background."
+  alt_dark: "Stock photograph: a hand rests on a mixer beside glowing monitors in a dark DJ booth."
+article-06:
+  alt: "Stock photograph: a smiling woman with dark curly hair works on a laptop at a wooden coffee table in a bright living room."
+  alt_dark: "Stock photograph: a games controller sits in silhouette in a red-lit gaming room with a monitor glowing behind."
+article-07:
+  alt: "Stock photograph: a red-haired woman in a white sleeveless outfit poses seated on curved pink steps."
+  alt_dark: "Stock photograph: a woman in glasses with blue LED fairy lights in her hair looks down in a low-key neon portrait."
+article-08:
+  alt: "Stock photograph: a woman in a black sleeveless top holds a vintage camera up to her eye against a pale grey backdrop."
+  alt_dark: "Stock photograph: a person seen from behind faces a glowing computer monitor in a dark room."
+article-09:
+  alt: "Stock photograph: a smiling woman holds a smartphone horizontally to take a selfie in a bright kitchen."
+  alt_dark: "Stock photograph: a black broadcast microphone in a shock mount glows against a deep red backdrop."
+article-10:
+  alt: "Stock photograph: a man in a blue checked shirt works at a laptop by a window in a bright home office."
+  alt_dark: "Stock photograph: a dark home desk at night with an open laptop, lit desk lamp, globe, plant and notebook."
+article-11:
+  alt: "Stock photograph: a smiling woman in large black headphones sits on a red sofa with one hand on an earcup."
+  alt_dark: "Stock photograph: a hand reaches for a chrome microphone on a stand beneath a red ON THE AIR neon sign."
+article-12:
+  alt: "Stock photograph: a smiling woman in a navy pinstripe blazer types on a laptop at a white desk in a bright office."
+  alt_dark: "Stock photograph: a bearded man in a green plaid shirt sits behind a black broadcast microphone against a deep red backdrop."
+article-13:
+  alt: "Stock photograph: a bearded photographer works at a desk with a large monitor, speakers, keyboard and a DSLR camera."
+  alt_dark: "Stock photograph: two figures in silhouette, one holding a camera, stand in front of a window filled with neon signs."
+article-14:
+  alt: "Stock photograph: a woman in a red-and-olive striped satin blouse sits on a dark wooden bench against a white brick wall."
+  alt_dark: "Stock photograph: an open laptop glows with a red, pink and blue screen in a dark room."
+article-15:
+  alt: "Stock photograph: a makeup artist applies powder to a woman's face with a brush against a sky-blue background."
+  alt_dark: "Stock photograph: a DJ in a cap works at decks and mixers in a dark set lit by orange and blue light."
+article-16:
+  alt: "Stock photograph: an older woman with silver hair and dark glasses smiles in front of a wall covered in red lip prints."
+  alt_dark: "Stock photograph: a man sits alone watching a large glowing screen in a dark makeshift cinema."
+article-17:
+  alt: "Stock photograph: a woman in a green jacket holds a vintage camera to her face in front of a yellow door."
+  alt_dark: "Stock photograph: a person works at a laptop at a lamp-lit desk at night, seen from behind."
+article-18:
+  alt: "Stock photograph: a DSLR camera with a microphone on top sits on a concrete ledge above a blurred city skyline."
+  alt_dark: "Stock photograph: a black VR-style headset rests in blue fog lit by a horizontal cyan light bar."
+article-19:
+  alt: "Stock photograph: a bright white-and-beige home-office nook with a laptop on a desk, a lamp, wall hanging and plants."
+  alt_dark: "Stock photograph: a woman rests her face on her hand in pink and cyan neon light against a dark wall."
+article-20:
+  alt: "Stock photograph: a woman reflected in a lit vanity mirror applies face cream to her cheek."
+  alt_dark: "Stock photograph: a performer in a pale ruffled dress stands with one arm raised on a dark stage under warm stage lights."
