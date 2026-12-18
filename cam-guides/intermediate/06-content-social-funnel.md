@@ -97,6 +97,37 @@ One input becomes several outputs in half an hour. If you edit for 2 hours, you 
 
 A link-in-bio page sends a visitor to your room, your Fan Club and your social accounts. Put the most important link first. Test the page on a phone. Check it once a month. Stripchat's Community Guidelines allow you to share your own social accounts and link-in-bio page. They do not allow advertising other cam platforms, payment services or subscription sites. If you run a My.Club club, you can [share a My.Club club link]({{ '/guides/myclub/myclub-promotion-referrals/' | relative_url }}) on the same page.
 
+## Stay safe while you post
+
+A social account is public by default. Treat every post, story, comment and direct message as
+public and permanent. One small detail can connect your work name to your legal name. We
+recommend these rules:
+
+- Use a work email address and a stage name that you do not use anywhere personal.
+- Keep personal accounts separate. Do not link them to your work accounts for convenience.
+- Do not post your real name, home town, street, workplace, phone number, email address,
+  payment handles or identity documents.
+- Check screenshots before you share them. Hide browser tabs, notifications, usernames,
+  addresses and reflections.
+- Turn off location sharing, contact syncing and automatic photo uploads. Review your privacy
+  settings every 3 months.
+- Use two-factor authentication and a password manager. Do not reuse a password from a
+  personal account.
+- Keep conversations on the platform. Do not move to private chat for payment, and do not
+  send money or identity documents to a viewer.
+- If a post, message or account makes you feel unsafe, block it, report it and keep a dated
+  record. Do not argue in public.
+
+Read the [opsec system guide]({{ '/guides/staying-safe/online/opsec-as-a-system/' | relative_url }}),
+the [accounts and devices guide]({{ '/guides/staying-safe/online/accounts-devices-trail/' | relative_url }}),
+the [doxxing and leak response guide]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }})
+and the [legal and privacy safety guide]({{ '/guides/starter/legal-privacy-safety/' | relative_url }})
+before you build a public posting habit.
+
+A screenshot can outlive the post. You can delete a post from your account, but you cannot
+delete a copy that someone else saved. Share only what you would be comfortable seeing beside
+your stage name.
+
 ## Post at a cadence you can keep
 
 3 to 5 posts a week that you can repeat beat 15 posts followed by 3 quiet weeks. Choose the cadence from the time you have left after streaming and sleep.
@@ -142,6 +173,9 @@ Do not buy followers or engagement. Bought numbers do not arrive in your room, a
 - [ ] A cadence I can hold.
 - [ ] Profile clicks and spenders tracked by platform.
 - [ ] No prohibited links or personal detail in any post.
+- [ ] Work email, stage name and separate accounts ready.
+- [ ] Location sharing, contact syncing and photo auto-upload off.
+- [ ] Two-factor authentication on every work account.
 
 ## Sources
 
