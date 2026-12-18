@@ -58,8 +58,8 @@ appear next to your stage name one day.
 ## Rules
 
 These rules apply in both spaces. They exist because the people here are often using a stage
-name to keep a real life separate. The reader quotes on the main site follow the same rule:
-a first name only, with no age and no town.
+name to keep a real life separate. Reader quotes on the main site are shared with permission
+and shown with only the first name, age and city each reader agreed to share.
 
 1. **No identifying details.** Do not post legal names, addresses, towns, workplaces, phone
    numbers, payment handles or anything that links a stage name to a real person. That includes
@@ -92,7 +92,8 @@ you do not want public, and anything involving identifying details.
 - **A leak, harassment or a threat:** the
   [safety guides]({{ '/guides/staying-safe/' | relative_url }}) set out what to capture and
   what to report. Do not pay anyone who offers to remove content.
-- **Immediate danger:** contact your local emergency services.
+- **Immediate danger:** contact your local emergency services. This site does not list
+  helplines for every country, because services differ and change.
 
 <p class="callout"><strong>18+ only.</strong> These spaces are for adults who do or are
 considering this work. This site contains no explicit imagery, and neither space is a place to

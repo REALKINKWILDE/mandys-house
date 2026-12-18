@@ -40,8 +40,8 @@ module MandysHouse
                        "news/index.html", "news/categories/index.html"].freeze
     KEEP_PAGE_PREFIXES = ["guides/", "resources/", "tools/", "topics/",
                           "roundups/", "about/", "accessibility/",
-                          "community/", "contact/", "editorial/", "privacy/",
-                          "support/", "terms/"].freeze
+                          "community/", "contact/", "editorial/", "newsletter/",
+                          "privacy/", "support/", "terms/"].freeze
 
     # Scripts, styles, fonts and the manifest/icons are small and needed by
     # every offline page. Photography is not: the fetch handler caches the

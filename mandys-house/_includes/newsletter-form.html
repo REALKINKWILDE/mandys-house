@@ -1,0 +1,30 @@
+{%- assign n = site.data.newsletter -%}
+<section class="contact-card form-wrap" aria-labelledby="newsletter-form-title">
+  <p class="contact-card__label" id="newsletter-form-title">Get the newsletter</p>
+  <form
+    class="form"
+    action="https://buttondown.com/api/emails/embed-subscribe/{{ n.username | escape }}"
+    method="post"
+  >
+    <input type="hidden" name="embed" value="1">
+    <div class="form__row">
+      <label for="newsletter-email">Email address <span class="req">(required)</span></label>
+      <input
+        id="newsletter-email"
+        name="email"
+        type="email"
+        autocomplete="email"
+        maxlength="254"
+        required
+        aria-describedby="newsletter-email-hint"
+      >
+      <p class="hint" id="newsletter-email-hint">
+        Double opt-in: you confirm by email. One click to unsubscribe. Never sold or shared.
+      </p>
+    </div>
+    <div class="form__actions">
+      <button class="btn btn--accent" type="submit">Subscribe</button>
+      <span class="hint">Free. No paid tier, no tracking pixels.</span>
+    </div>
+  </form>
+</section>

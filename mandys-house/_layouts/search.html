@@ -250,11 +250,11 @@ layout: default
     </div>
 
     {%- comment -%}
-      Each result carries a trimmed excerpt (`data-body`, 50 words) and the
-      first six section headings (`data-headings`) rather than the whole page:
+      Each result carries a trimmed excerpt (`data-body`, 32 words) and the
+      first four section headings (`data-headings`) rather than the whole page:
       the index is inlined in this noindex HTML, and 80 words plus every heading
-      per result pushed this one page past 70 KB gzip on its own. Fifty words
-      still covers the intro and the key terms, and six headings still give every
+      per result pushed this one page past 70 KB gzip on its own. Thirty-two words
+      still covers the intro and the key terms, and four headings still give every
       result a section deep link; the visible description remains the no-JS
       fallback list.
     {%- endcomment -%}
@@ -264,7 +264,7 @@ layout: default
         {%- for g in gs -%}
           {%- capture ghead -%}
             {%- assign parts = g.content | split: '<h2' -%}
-            {%- for chunk in parts offset: 1 limit: 6 -%}
+            {%- for chunk in parts offset: 1 limit: 4 -%}
               {%- assign head = chunk | split: '</h2>' | first -%}
 
               {%- assign htext = head | split: '>' | slice: 1, 100 | join: '>' | strip_html | strip -%}
@@ -278,7 +278,7 @@ layout: default
             data-sub="{{ g.subtitle | escape }}"
             data-terms="{{ lvl.name | escape }} {{ lvl.kicker | escape }} {{ lvl.hint | escape }} guide"
             data-headings="{{ ghead | strip }}"
-            data-body="{{ g.content | strip_html | normalize_whitespace | truncatewords: 50 | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}"
+            data-body="{{ g.content | strip_html | normalize_whitespace | truncatewords: 32 | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}"
           >
             <a class="search__hit" href="{{ g.url | relative_url }}">
               <span class="search__title">{{ g.title }}</span>
@@ -295,7 +295,7 @@ layout: default
         {%- assign path = site.data.safety.paths | where: 'key', g.pathway | first -%}
         {%- capture shead -%}
           {%- assign parts = g.content | split: '<h2' -%}
-          {%- for chunk in parts offset: 1 limit: 6 -%}
+          {%- for chunk in parts offset: 1 limit: 4 -%}
             {%- assign head = chunk | split: '</h2>' | first -%}
 
             {%- assign htext = head | split: '>' | slice: 1, 100 | join: '>' | strip_html | strip -%}
@@ -309,7 +309,7 @@ layout: default
           data-sub="{{ g.subtitle | escape }}"
           data-terms="safety staying safe {{ path.name | escape }} {{ g.stage | escape }} guide"
           data-headings="{{ shead | strip }}"
-          data-body="{{ g.content | strip_html | normalize_whitespace | truncatewords: 50 | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}"
+          data-body="{{ g.content | strip_html | normalize_whitespace | truncatewords: 32 | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}"
         >
           <a class="search__hit" href="{{ g.url | relative_url }}">
             <span class="search__title">{{ g.title }}</span>
@@ -324,7 +324,7 @@ layout: default
       {%- for g in myclub -%}
         {%- capture mhead -%}
           {%- assign parts = g.content | split: '<h2' -%}
-          {%- for chunk in parts offset: 1 limit: 6 -%}
+          {%- for chunk in parts offset: 1 limit: 4 -%}
             {%- assign head = chunk | split: '</h2>' | first -%}
 
             {%- assign htext = head | split: '>' | slice: 1, 100 | join: '>' | strip_html | strip -%}
@@ -338,7 +338,7 @@ layout: default
           data-sub="{{ g.subtitle | escape }}"
           data-terms="myclub my.club my club guide"
           data-headings="{{ mhead | strip }}"
-          data-body="{{ g.content | strip_html | normalize_whitespace | truncatewords: 50 | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}"
+          data-body="{{ g.content | strip_html | normalize_whitespace | truncatewords: 32 | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}"
         >
           <a class="search__hit" href="{{ g.url | relative_url }}">
             <span class="search__title">{{ g.title }}</span>
@@ -352,7 +352,7 @@ layout: default
       {%- for post in site.posts -%}
         {%- capture phead -%}
           {%- assign parts = post.content | split: '<h2' -%}
-          {%- for chunk in parts offset: 1 limit: 6 -%}
+          {%- for chunk in parts offset: 1 limit: 4 -%}
             {%- assign head = chunk | split: '</h2>' | first -%}
 
             {%- assign htext = head | split: '>' | slice: 1, 100 | join: '>' | strip_html | strip -%}
@@ -365,7 +365,7 @@ layout: default
           data-sub="{{ post.subtitle | escape }}"
           data-terms="{{ post.category | escape }} {{ post.date | date: '%Y' }} {{ post.tags | join: ' ' | escape }} journal article"
           data-headings="{{ phead | strip }}"
-          data-body="{{ post.content | strip_html | normalize_whitespace | truncatewords: 50 | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}"
+          data-body="{{ post.content | strip_html | normalize_whitespace | truncatewords: 32 | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | escape }}"
         >
           <a class="search__hit" href="{{ post.url | relative_url }}">
             <span class="search__title">{{ post.title }}</span>

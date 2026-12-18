@@ -21,4 +21,4 @@ Shipped: trust and accessibility quick wins; Search 2.0; reader progress and int
 
 Next: dedicated feature and identity guides where the gap audits recommend their own URLs; original data survey; further technical P1s (theme image duplication, modern image formats, asset fingerprinting); editorial AI-use disclosure.
 
-Blocked on founder decisions: contributor names and "working models" evidence, newsletter stance, real photo licences, and any additional first-hand reader submissions beyond the 13 supplied.
+Founder decisions recorded 18 December 2026 in [`../founder-decisions.md`](../founder-decisions.md): keep the 13 reader quotes, use anonymous softer working-model wording, no external crisis directory, launch a free newsletter, keep local licensed stock photography, leave community channels as they are, stay ad-free and affiliate-free, and defer the survey.

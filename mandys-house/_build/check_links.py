@@ -209,6 +209,109 @@ def check_guide_tocs():
             closed.append(rel)
     return missing, empty, closed
 
+
+def check_image_credits():
+    """Every generated image stem must be credited, licensed and indexed.
+
+    Checks:
+      * each lifestyle stem ships all 12 local files (desktop/mobile x
+        light/dark x jpg/webp/avif);
+      * images.md has a Light and a Dark credit row for every stem, with a
+        photographer, source link and licence;
+      * every journal photo in _config.yml is credited;
+      * the page table in images.md matches the built pages that actually
+        render lifestyle imagery, so it cannot drift.
+    """
+    images_md = os.path.join(os.path.dirname(ROOT), "images.md")
+    stem_dir = os.path.join(ROOT, "assets", "images", "lifestyle")
+    findings = []
+    if not os.path.isfile(images_md):
+        return [("images.md is missing", "")]
+    md = open(images_md, encoding="utf-8", errors="ignore").read()
+
+    # 1. Expected files.
+    expected = set()
+    for suffix in ("", "-dark", "-mobile", "-mobile-dark"):
+        for ext in (".jpg", ".webp", ".avif"):
+            expected.add(suffix + ext)
+    stems = set()
+    for name in os.listdir(stem_dir):
+        ext = os.path.splitext(name)[1]
+        if ext not in (".jpg", ".webp", ".avif"):
+            continue
+        base = name[: -len(ext)]
+        for suffix in ("-mobile-dark", "-mobile", "-dark", ""):
+            if base.endswith(suffix):
+                stem = base[: len(base) - len(suffix)] if suffix else base
+                if stem:
+                    stems.add(stem)
+                    break
+    for stem in sorted(stems):
+        for tail in expected:
+            if not os.path.isfile(os.path.join(stem_dir, stem + tail)):
+                findings.append((stem, "missing " + stem + tail))
+
+    # 2. Credit rows.
+    rows = {}
+    for line in md.splitlines():
+        if not line.startswith("| `"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) < 5:
+            continue
+        stem = cells[0].strip("`")
+        theme = cells[1].lower()
+        if theme not in ("light", "dark"):
+            continue
+        photographer, source, licence = cells[2], cells[3], cells[4]
+        if not photographer or not re.search(r"\]\(https?://", source) or not licence:
+            findings.append((stem, f"{theme} credit row is incomplete"))
+        rows.setdefault(stem, set()).add(theme)
+    for stem in sorted(stems | set(rows)):
+        if stem not in rows:
+            findings.append((stem, "no credit rows in images.md"))
+        else:
+            if "light" not in rows[stem]:
+                findings.append((stem, "missing Light credit row"))
+            if "dark" not in rows[stem]:
+                findings.append((stem, "missing Dark credit row"))
+
+    # 3. journal_photos config entries all credited.
+    config = open(os.path.join(ROOT, "_config.yml"), encoding="utf-8").read()
+    jp = re.search(r"journal_photos:\s*\n((?:\s*-\s*\S+\n)+)", config)
+    if jp:
+        for stem in re.findall(r"-\s*(\S+)", jp.group(1)):
+            if stem not in rows:
+                findings.append((stem, "journal_photos entry has no credit row"))
+
+    # 4. Page index matches built pages that render lifestyle images.
+    table = md.split("## Pages and images used")[-1].split("## Quality checks")[0]
+    listed = set()
+    for line in table.splitlines():
+        if line.startswith("| ") and "| `" in line:
+            m = re.search(r"\| `(/[^`]*)` \|", line)
+            if m:
+                listed.add(m.group(1))
+    rendered = set()
+    img_re = re.compile(r"assets/images/lifestyle/[a-z0-9-]+")
+    for path in glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True):
+        src = open(path, encoding="utf-8", errors="ignore").read()
+        if not img_re.search(src):
+            continue
+        rel = os.path.relpath(path, SITE).replace(os.sep, "/")
+        if rel == "index.html":
+            url = "/"
+        elif rel.endswith("/index.html"):
+            url = "/" + rel[: -len("index.html")]
+        else:
+            url = "/" + rel
+        rendered.add(url)
+    for url in sorted(rendered - listed):
+        findings.append((url, "uses lifestyle imagery but is not in the images.md page index"))
+    for url in sorted(listed - rendered):
+        findings.append((url, "listed in the images.md page index but renders no lifestyle image"))
+    return findings
+
 def main():
     if not os.path.isdir(SITE):
         print("! _site/ not found — run `npm run build` first")
@@ -248,6 +351,7 @@ def main():
     sm_problems, sm_stats = check_sitemaps()
     external = check_external()
     toc_missing, toc_empty, toc_closed = check_guide_tocs()
+    image_problems = check_image_credits()
 
     print(f"pages checked      {len(pages)}")
     print(f"broken links       {len(broken)}")
@@ -264,6 +368,7 @@ def main():
         f"{len(toc_missing) + len(toc_empty) + len(toc_closed)}"
         f" (missing {len(toc_missing)}, empty {len(toc_empty)}, closed {len(toc_closed)})"
     )
+    print(f"image credit problems {len(image_problems)}")
 
     for label, rows in (
         ("BROKEN", broken),
@@ -273,11 +378,12 @@ def main():
         ("SITEMAP", sm_problems),
         ("TOC", [(r, "missing On this page") for r in toc_missing] + [(r, f"only {n} entries") for r, n in toc_empty] + [(r, "closed by default") for r in toc_closed]),
         ("EXTERNAL", external),
+        ("IMAGE", image_problems),
     ):
         for row in rows[:10]:
             print(f"  {label}: {row}")
 
-    problems = len(broken) + len(dup_ids) + len(liquid) + len(future) + len(sm_problems) + len(external) + len(toc_missing) + len(toc_empty) + len(toc_closed)
+    problems = len(broken) + len(dup_ids) + len(liquid) + len(future) + len(sm_problems) + len(external) + len(toc_missing) + len(toc_empty) + len(toc_closed) + len(image_problems)
     if problems:
         print(f"\n{problems} problem(s) found")
         return 1

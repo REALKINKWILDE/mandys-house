@@ -25,12 +25,12 @@ The site is written and edited by [Stephen “KINK” Wilde]({{ '/about/stephen/
 Stephen is the founder, a former cam model of two years, and a writer from England. He writes
 most of the guides and edits all of them.
 
-Working Stripchat models also read the guides where they can. They tell us when a dashboard,
-fee or rule has changed, and where advice does not match what happens in a real room. They
-stay anonymous: we do not publish their names or stage names, because their safety comes
-before our marketing. We do not claim that every guide has had a model read-through. The
-founder checks every fact against the platform's own pages, and the Sources list on each
-guide shows what was checked and when.
+Some working Stripchat models, who stay anonymous, look over drafts where they can. They
+tell us when a dashboard, fee or rule has changed, and where advice does not match what
+happens in a real room. We do not publish their names or stage names, because their safety
+comes before our marketing. We do not claim that every guide has had a model read-through.
+The founder checks every fact against the platform's own pages, and the Sources list on
+each guide shows what was checked and when.
 
 Mandy's House is a publication. It is not a studio, an agency or a management company, and it
 does not represent models or take a share of anyone's earnings.
@@ -41,9 +41,10 @@ does not represent models or take a share of anyone's earnings.
   with the platform's own Help Centre or blog. That covers token values, payouts, ranking,
   fees, verification and rules. The full check on 17 December 2026 read 309 Stripchat Help
   Centre pages and 90 My.Club pages.
-- **Then the people doing the work.** Working models and the founder's own two years in the
-  industry fill in what the documentation leaves out. They describe how a feature feels in
-  use, where the friction is, and what a rule does to a real room.
+- **Then the people doing the work.** The founder's own two years in the industry, plus
+  feedback from working models who stay anonymous, fill in what the documentation leaves
+  out. They describe how a feature feels in use, where the friction is, and what a rule
+  does to a real room.
 - **Then a sceptical pass.** If a claim cannot be traced to an official page, it is labelled
   as advice or left out. Where the platform publishes a range, we give the range. Where it
   publishes nothing, we say so.
@@ -82,18 +83,20 @@ writes about. That means:
 - **No affiliate links.** We take no share of a sign-up, a token purchase or a sale.
 - **No studio referrals.** We earn no fee for sending a model to a studio or agency.
 - **No payment for coverage.** Reviews, links and placement are not for sale.
-- **No paywall and no email capture.** There is no premium tier and nothing is held back.
-- **No newsletter.** New journal articles go out on the Telegram channel and the RSS feed.
+- **No paywall.** There is no premium tier and nothing is held back. The newsletter is
+  optional: subscribing does not unlock extra pages or privileges.
+- **A free newsletter.** The email list is free. It uses Buttondown with double opt-in and
+  no open or click tracking. New journal articles still go out on the Telegram channel and
+  the RSS feed.
 
 There is no tip jar open right now. If one opens, it will be voluntary, with no extra access
 and no influence on what gets written. The [support page]({{ '/support/' | relative_url }})
 lists the free ways to help. Any change to funding will be disclosed on the page where it
 appears, in plain language.
 
-We do not publish invented quotes, ratings or reader counts. The reader quotes shown on this
-site were supplied by Stephen on 17 December 2026 and are shown with the first name, age and
-city he supplied. Earlier placeholder quotes were removed on the same day. Where there is no
-evidence, we say so rather than filling the gap.
+We do not publish invented quotes, ratings or reader counts. Reader quotes on this site are
+shared with the reader's permission and shown with the first name, age and city they agreed
+to share. Where there is no evidence, we say so rather than filling the gap.
 
 ## Corrections
 
@@ -123,12 +126,15 @@ To report an accessibility problem, email us or use the contact page.
 - **Corrections and questions:** [info@mandys.house](mailto:info@mandys.house) or the
   [contact page]({{ '/contact/' | relative_url }}).
 - **New work:** the Telegram channel and RSS feed are linked at the bottom of every page. The
+  [newsletter]({{ '/newsletter/' | relative_url }}) is a free optional email, and the
   [community page]({{ '/community/' | relative_url }}) explains the Telegram channel and the
   Reddit community.
 - **Account, verification or payment problems:** Stripchat Support. This site has no access
   to accounts and no influence over platform decisions.
 - **Legal, tax or medical advice:** a qualified professional in your country. These guides are
   general information, not advice for your situation.
+- **Immediate danger or crisis:** contact your local emergency services. This site does not
+  list helplines for every country, because services differ and change.
 
 <p class="callout"><strong>18+ only.</strong> This site discusses adult work in plain
 language. It contains no explicit imagery.</p>
