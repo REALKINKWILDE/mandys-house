@@ -112,6 +112,22 @@ Write one line in your weekly review, for example "2 people mentioned the red cu
 
 Recognition comes from repetition, so audit it on a fixed date rather than from memory. Compare the avatar, cover, colours, bio wording, pinned post and last 20 posts across every account you run. Fix the 1 item that drifted most, then leave the audit until the next quarter.
 
+## Keep the pipeline safe
+
+A content plan can spread a private detail faster than a single post. Before a batch goes
+into the scheduler, check every image, clip and caption for names, addresses, identity
+documents, payment handles, reflections, screen text and notifications. Keep work accounts
+separate from personal accounts, and use a work email address.
+
+Do not share account passwords with a scheduler, editor or collaborator. Give access only
+through a tool that lets you remove it later. A post can be screenshotted and saved, so share
+only what you would be comfortable seeing beside your stage name.
+
+Read the [opsec system guide]({{ '/guides/staying-safe/online/opsec-as-a-system/' | relative_url }})
+and the [doxxing and leak response guide]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }})
+before you schedule a large batch. The [social funnel guide]({{ '/guides/intermediate/content-social-funnel/' | relative_url }})
+sets out the safety rules for every public post.
+
 ## Working with collaborators
 
 A guest spot lends you a second audience for a week, and puts a second brand on your page, so decide whose look leads.
