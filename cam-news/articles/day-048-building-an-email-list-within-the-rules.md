@@ -75,7 +75,7 @@ There are 2 realistic sources:
 - On platform: do not collect addresses there. Stripchat rules penalise asking for personal
   information and leading users off the platform.
 
-Never add someone because the person tipped. A tip is not consent to marketing.
+Never add someone because the person tipped. A tip is not consent to marketing. Privacy basics for your contact details are in [cam safety, privacy and legal basics](/guides/starter/legal-privacy-safety/).
 
 ## Use Stripchat's own tools as well
 

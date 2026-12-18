@@ -74,7 +74,7 @@ Find local services or a crisis line in your country, and contact emergency serv
 
 ## The money worry pattern
 
-One pattern is common. A quiet month brings money worry and the idea that you must work more. Working more produces tired streams, and tired streams produce a quieter month.
+One pattern is common. A quiet month brings money worry and the idea that you must work more. Working more produces tired streams, and tired streams produce a quieter month. The [hard week resource](/resources/hard-week/) covers what to check in a quiet month.
 
 Break the pattern by changing something other than your hours:
 
@@ -82,7 +82,7 @@ Break the pattern by changing something other than your hours:
 - Ask a regular what they would pay for.
 - Deliver one thing better instead of 5 things more.
 
-If money is short, that is a money problem with money answers. A payment plan, a benefits check or a talk with a money adviser can all help. Streaming through exhaustion is not one of the answers.
+If money is short, that is a money problem with money answers. A payment plan, a benefits check or a talk with a money adviser can all help. Streaming through exhaustion is not one of the answers. The [longevity and sustainability guide](/guides/advanced/longevity-sustainability/) covers pacing, boundaries and quieter periods.
 
 ## Checklist
 

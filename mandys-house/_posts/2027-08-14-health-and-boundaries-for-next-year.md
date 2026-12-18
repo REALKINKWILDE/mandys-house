@@ -22,7 +22,7 @@ Write these before you write an income target, because they decide how many hour
 - Movement each day, which means something that is not sitting at a desk.
 - 1 commitment outside work that you will not cancel.
 
-If a business plan cannot fit these 6 items, the business plan is wrong. Stripchat's StripScore article also says that there are no penalties for taking days off, so rest does not reduce your score.
+If a business plan cannot fit these 6 items, the business plan is wrong. Stripchat's StripScore article also says that there are no penalties for taking days off, so rest does not reduce your score. The [longevity and career sustainability guide](/guides/advanced/longevity-sustainability/) covers boundaries and pacing for a whole year.
 
 ## Turn boundaries into rules
 

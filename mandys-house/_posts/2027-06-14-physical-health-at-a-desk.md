@@ -31,7 +31,7 @@ wrists straight.
 
 Camera height is a separate setting, so aim for eye level here too. A small tripod solves
 the problem. A camera looking up your nose is a production problem as well as a posture
-problem.
+problem. The [stream production guide](/guides/intermediate/stream-production/) covers camera angle and framing in more detail.
 
 ## The break that matters most
 

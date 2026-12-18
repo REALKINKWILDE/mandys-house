@@ -6,7 +6,7 @@ category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 292
 description: "You can finish a stream with hundreds watching and still feel alone. Why solo work isolates, the 3 kinds of lonely, and what helps."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 You can finish a 4-hour stream with hundreds watching and dozens talking, and still sit in
@@ -76,7 +76,7 @@ The habit takes 10 minutes, and the habit marks the end of the working day.
 Persistent isolation, loss of interest in things you used to enjoy, and sleep that will not
 settle are reasons to talk to someone qualified. Treat dread before going live the same way.
 Local services and crisis lines exist, and you do not have to explain the industry to use
-those services.
+those services. The [longevity and burnout guide](/guides/advanced/longevity-sustainability/) covers quiet periods, boundaries and rest in more depth.
 
 ## If the quiet after a stream is the hard part
 

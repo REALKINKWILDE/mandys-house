@@ -9,7 +9,7 @@ description: "Download speed sells broadband, but a stream depends on upload. Te
 reading_time: 4
 layout: post
 ---
-Internet providers advertise download speed, but a live stream depends on upload speed. You send video out to the platform, so a large download figure tells you little about the picture your viewers see.
+Internet providers advertise download speed, but a live stream depends on upload speed. You send video out to the platform, so a large download figure tells you little about the picture your viewers see. The checks for a bad picture are in [the streaming troubleshooting decision tree](/resources/stream-troubleshooting/).
 
 ## Measure upload speed and not the download figure
 

@@ -48,7 +48,7 @@ also covers managing irregular cash flow and planning around seasons.
 ### Interpersonal and boundaries
 
 Boundary work means saying no clearly and lowering tension without giving in. Boundary work also
-means keeping professional distance while staying warm, and protecting personal information.
+means keeping professional distance while staying warm, and protecting personal information. The [chat moderation guide](/guides/intermediate/chat-moderation/) shows how those boundary scripts sound in practice.
 
 ## How to evidence a skill
 

@@ -48,7 +48,7 @@ Once a week, or on payout day, write the answers to these questions:
 
 The aim is to replace a vague worry with a number, and this journal is general record keeping
 rather than financial advice. Figures from the Earnings page and the payout report make the
-answers quick to write.
+answers quick to write. The [records, tax and payouts resource](/resources/tax-and-records/) shows what to keep each month.
 
 ### The feelings journal
 

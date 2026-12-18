@@ -90,7 +90,7 @@ month of work, even if the token total looks small.
 
 Stripchat says models declare their own earnings and file their own tax forms. Download a
 payout report from your Payments history each month and keep the report. For local rules,
-ask a qualified adviser or your tax office.
+ask a qualified adviser or your tax office. What to keep and when to close the books is in [records, tax and payouts](/resources/tax-and-records/).
 
 ## Checklist
 

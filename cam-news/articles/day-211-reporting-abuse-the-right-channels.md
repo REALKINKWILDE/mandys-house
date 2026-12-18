@@ -48,7 +48,7 @@ If your content has been reposted on another site, there are 2 routes.
 - DMCA Protection, from Settings and Privacy. Stripchat offers this service, and an outside company handles the requests, so the platform does not control the outcome. The Help Centre says removal can take a few months.
 - A search engine's copyright form, if you want a search result removed.
 
-Keep a list of every URL you submit, because the list turns a repeat problem into a short task.
+Keep a list of every URL you submit, because the list turns a repeat problem into a short task. The [takedown and leak response pack](/resources/takedown-and-leaks/) has a form for that list.
 
 ## Reporting to the police
 

@@ -79,7 +79,7 @@ Off-platform arrangements need contact details. A phone number is an identity, a
 2. Do not debate.
 3. Mute the user if they continue.
 4. Report the user if they ask for payment details, or if they keep pushing after a clear no.
-5. Agree an alternative or refund if you cannot perform something you were paid for. A Tip Menu item is a commitment you accepted in advance. Open Earnings, find the transaction and use the three dots. The refund option works within 20 minutes.
+5. Agree an alternative or refund if you cannot perform something you were paid for. A Tip Menu item is a commitment you accepted in advance. Open Earnings, find the transaction and use the three dots. The refund option works within 20 minutes. The [chat moderation guide](/guides/intermediate/chat-moderation/) has scripts and escalation steps for this situation.
 
 ## Checklist
 

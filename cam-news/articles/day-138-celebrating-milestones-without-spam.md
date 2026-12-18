@@ -10,7 +10,7 @@ status: "published"
 
 # Celebrating milestones without spam
 
-A milestone is worth marking, and a milestone is also the point where an account can start to feel like an advert. Your audience can tell the difference between a celebration and a sales push.
+A milestone is worth marking, and a milestone is also the point where an account can start to feel like an advert. Your audience can tell the difference between a celebration and a sales push. The honest version of a milestone post is in [Social proof: using milestones honestly](/news/social-proof-using-milestones-honestly/).
 
 ## Three kinds of milestone
 

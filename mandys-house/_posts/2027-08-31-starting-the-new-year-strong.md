@@ -23,7 +23,7 @@ Rebuild the routine, check the equipment, reconnect with regulars, and publish f
 
 ## Set the rhythm before the targets
 
-Fix your streaming days, your production blocks, your review time, and your days off. Targets without a rhythm are wishes, while a rhythm with modest targets builds over a year. Stripchat's Broadcast Schedule publishes the days and times that you stream, so use it for the rhythm that you plan to keep.
+Fix your streaming days, your production blocks, your review time, and your days off. Targets without a rhythm are wishes, while a rhythm with modest targets builds over a year. Stripchat's Broadcast Schedule publishes the days and times that you stream, so use it for the rhythm that you plan to keep. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) gives that review time a 20-minute template.
 
 ## Do 1 thing at a time
 
@@ -35,7 +35,7 @@ Adding moves faster than you can run them is how a plan fails in February, so ke
 
 Do not spend the money that you saved at the end of the year on a January buy. Do not assume that January income will match December, and budget on your quietest month rather than the peak. Keep the tax savings current as each payout arrives.
 
-Financial calm is the base of a good start, because savings built in December are what let you say no in January.
+Financial calm is the base of a good start, because savings built in December are what let you say no in January. The [cam income and records guide](/guides/intermediate/financial-management/) covers the savings and tax reserve side.
 
 ## Keep the body in the plan
 

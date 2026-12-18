@@ -6,7 +6,7 @@ layout: default
 {%- assign lead_index = lead.day | default: 1 | modulo: n -%}
 {%- assign lead_photo = site.journal_photos[lead_index] -%}
 
-<main id="main">
+<main id="main" tabindex="-1">
   {%- comment -%}
     The house masthead. Every top-level section page uses `.opener` — guides,
     the journal, roundups, topics, archive, search. The guidebook is a magazine

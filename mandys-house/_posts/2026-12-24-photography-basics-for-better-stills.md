@@ -9,7 +9,7 @@ description: "Better stills do not need a better camera. You need one light, one
 reading_time: 4
 layout: post
 ---
-Better stills do not need a better camera. Better stills need 1 light, 1 decision about where that light goes, and the discipline not to over-edit. Most weak photos on a profile have a lighting problem, and new equipment rarely fixes a lighting problem.
+Better stills do not need a better camera. Better stills need 1 light, 1 decision about where that light goes, and the discipline not to over-edit. Most weak photos on a profile have a lighting problem, and new equipment rarely fixes a lighting problem. Light, camera angle and sound for the live room are in [Stream setup: light, camera angle and sound](/guides/intermediate/stream-production/).
 
 ## Light: the thing that matters
 

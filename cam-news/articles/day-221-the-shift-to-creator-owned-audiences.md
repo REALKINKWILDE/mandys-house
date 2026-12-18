@@ -54,7 +54,7 @@ Second, a Fan Club with one clear tier: recurring, structured and with perks tha
 
 Third, one social account that you actually post to. One account, not 4.
 
-Fourth, an email list. Collect the list through your link-in-bio with consent, and use the list every 2 weeks. This step needs care: ask for consent, say what you will send, and make leaving easy.
+Fourth, an email list. Collect the list through your link-in-bio with consent, and use the list every 2 weeks. This step needs care: ask for consent, say what you will send, and make leaving easy. The [guide to building an email list within the rules](/news/building-an-email-list-within-the-rules/) covers consent and frequency.
 
 Fifth, nothing else until the first 4 steps are running.
 

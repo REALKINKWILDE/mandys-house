@@ -22,7 +22,7 @@ Keep the 2 channels separate, because if you mix them into 1 track you cannot fi
 
 ## The 3 rules for a mix
 
-Voice sits above everything, and if you cannot be heard over the music the music is too loud. The fix is not a slightly lower music level, because the music needs to sit clearly below the voice.
+Voice sits above everything, and if you cannot be heard over the music the music is too loud. The fix is not a slightly lower music level, because the music needs to sit clearly below the voice. The wider sound setup is in [Stream setup: light, camera angle and sound](/guides/intermediate/stream-production/).
 
 Alerts sit below your voice. Alerts travel on the desktop audio channel, so the level of the whole channel matters for every alert.
 

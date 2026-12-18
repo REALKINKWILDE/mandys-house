@@ -61,7 +61,7 @@ Knowing your rights does not make those rights free to enforce. Knowing your rig
 
 Age checks are spreading to more countries. Transparency duties tend to fall on platforms rather than on people, and rules also differ more between countries over time, which produces more regional restrictions.
 
-You cannot plan around those changes precisely. You can stay close to the basics: verified, accurate in your wording, and current with the rules.
+You cannot plan around those changes precisely. You can stay close to the basics: verified, accurate in your wording, and current with the rules. The [legal and tax compliance guide](/guides/advanced/legal-tax-compliance/) covers records, contracts and when to take advice.
 
 ## Checklist
 

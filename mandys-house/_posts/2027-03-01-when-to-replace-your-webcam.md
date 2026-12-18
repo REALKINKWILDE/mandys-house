@@ -9,7 +9,7 @@ description: "Cameras fail slowly, not all at once. Clean the lens and check the
 reading_time: 4
 layout: post
 ---
-A webcam rarely stops working all at once. The camera gets a little worse, and you adjust without noticing, so these signs show a real fault. Some of the signs have cheaper fixes than a new camera.
+A webcam rarely stops working all at once. The camera gets a little worse, and you adjust without noticing, so these signs show a real fault. Some of the signs have cheaper fixes than a new camera. The wider setup is in [Cam setup: camera, light and microphone](/guides/starter/equipment-tech-setup/).
 
 ## Signs the camera is failing
 

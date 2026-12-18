@@ -42,7 +42,7 @@ screen before you publish, because most people will see the set on a phone.
 
 Update the gallery when your look changes. Photos from a different hair colour, room or
 year suggest an inactive profile. A new photo every month also gives Feed something to
-announce, because Stripchat posts new content to Feed automatically.
+announce, because Stripchat posts new content to Feed automatically. How the gallery fits beside the other profile fields is in [how to build a profile that gets you found](/guides/starter/build-your-profile/).
 
 ## Use albums with a plan
 

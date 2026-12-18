@@ -9,7 +9,7 @@ description: "A black frame with the camera light on is a common fault. Follow S
 reading_time: 4
 layout: post
 ---
-You go live and the frame is black, while the camera light is on and the device is connected to the computer. Stripchat publishes a fix order for exactly this fault, so start with the official order of steps.
+You go live and the frame is black, while the camera light is on and the device is connected to the computer. Stripchat publishes a fix order for exactly this fault, so start with the official order of steps. Other picture faults are in [the streaming troubleshooting decision tree](/resources/stream-troubleshooting/).
 
 ## The official steps in order
 

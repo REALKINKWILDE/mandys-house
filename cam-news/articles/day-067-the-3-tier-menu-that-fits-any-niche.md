@@ -76,7 +76,7 @@ These figures are gross amounts before tax. They are still the right check.
 - Seasonal: 1 thematic item swapped in.
 - Low-energy: a shorter, gentler menu for a night when you are tired.
 
-The low-energy preset is the most useful and the least common. A menu you can run at 40% energy is worth more than a perfect menu you avoid using. The preset is also a test for every line. If you would not want to perform an item when tired, remove the item. Do not leave an item on the menu hoping that nobody chooses it.
+The low-energy preset is the most useful and the least common. A menu you can run at 40% energy is worth more than a perfect menu you avoid using. The preset is also a test for every line. If you would not want to perform an item when tired, remove the item. Do not leave an item on the menu hoping that nobody chooses it. Templates you can edit are in the [Tip Menu builder](/tools/tip-menu-builder/).
 
 ## Description patterns
 

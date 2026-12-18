@@ -92,7 +92,7 @@ For each item, ask:
 5. Would I still be glad to perform the item today?
 
 Cut the item, rewrite the item, or keep the item. Then leave the list alone for a month
-and watch the results.
+and watch the results. Worked examples at several price levels are in the [Tip Menu templates](/resources/tip-menu-templates/).
 
 ## How the menu fits the score
 

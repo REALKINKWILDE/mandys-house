@@ -16,7 +16,8 @@ can read the useful part in 2 minutes if you know what each panel measures.
 
 Stripchat states that 1 token is worth USD 0.05 to the model, so 1,000 tokens is USD 50.
 Convert a figure to money before you judge the figure, because a token number looks larger
-than the money it represents.
+than the money it represents. The [revenue per hour calculator](/tools/revenue-per-hour/) turns
+tokens and hours into money for you.
 
 ## The 4 panels
 
@@ -39,9 +40,9 @@ spy mode. The "Paying Users" tab also shows the date of the last tip and the tot
 Payouts follow a published schedule, and the details are worth checking rather than
 remembering.
 
-- Stripchat sends payouts every Tuesday. Stripchat sends International Wire Transfer every
-  other Tuesday.
-- A payout covers tokens earned from Monday 00:00 to Sunday 23:59 UTC.
+- Payouts are weekly, and they land on Tuesday. International Wire Transfer runs every
+  second Tuesday.
+- The pay period covers tokens earned from Monday 00:00 to Sunday 23:59 UTC.
 - If you change your payment settings on Monday or Tuesday, Stripchat cancels that week's
   payout and moves the payment to the following week.
 - Minimum amounts differ by method. Some methods have no minimum, and other methods have a
@@ -50,13 +51,14 @@ remembering.
   business days.
 
 Payment Settings is the authority for what your account can use. Stripchat's help articles
-list the current methods, minimums and delivery times, and the list can change.
+list the current methods, minimums and delivery times, and the list can change. Our
+[payout methods reference](/resources/payout-methods/) gathers the same questions in 1 place.
 
 ## Keep records
 
-You can download a payout report as a PDF from the Payment History page. Stripchat also
-offers self-billing invoices through Payment History. Keep the reports, because you will
-need the reports for your own records.
+You can [get a copy of your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report)
+as a PDF from the Payment History page, and Stripchat also offers self-billing invoices on
+the same page (checked 17 December 2026). Keep the reports, because they are your own record.
 
 Stripchat states that models are not employees of the platform. Models declare their own
 earnings and file their own tax forms. Tax rules differ by country, so check official
@@ -116,7 +118,5 @@ minutes a week turns a confusing page into a record you can use.
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat payment methods and options: frequency and minimum amounts](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (checked 17 December 2026).
 - Stripchat Help Centre — [Common payout and withdrawal issues](https://support.stripchat.com/hc/en-us/articles/40676988167313-Common-payout-withdrawal-issues) (checked 17 December 2026).
-- Stripchat Help Centre — [Payout timing by providers](https://support.stripchat.com/hc/en-us/articles/4410734341137-Payout-timing-by-providers) (checked 17 December 2026).
-- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).
 - Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).
 - Stripchat Help Centre — [Non-token payments](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).

@@ -52,8 +52,6 @@ help below matter more.</p>
   month guessing is exactly who this is for.
 - **Subscribe to the [RSS feed]({{ '/feed.xml' | relative_url }}).** It is a simple way to
   follow new guides and journal posts, and it does not track you.
-- **Join the free [newsletter]({{ '/newsletter/' | relative_url }}).** Optional, double
-  opt-in and one click to leave; it never tracks you.
 - **Send a correction.** Accuracy is the whole product. A precise correction helps more
   than a tip.
 - **Link to a guide** from a forum, Discord or group where the question keeps coming up.

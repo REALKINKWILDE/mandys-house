@@ -44,7 +44,7 @@ A VIP experience is a set of predictable courtesies rather than a list of produc
 - Talk to other viewers too, because this matters more than it sounds.
 - Tell them when you are next live, because your schedule is part of the offer.
 
-None of those courtesies needs special software. They need attention, and attention is the thing you are selling.
+None of those courtesies needs special software. They need attention, and attention is the thing you are selling. Retention and VIP treatment are covered in [retention: regulars, VIPs and renewals](/guides/advanced/retention-engineering/).
 
 ## Setting the King threshold
 

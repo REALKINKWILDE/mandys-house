@@ -43,7 +43,7 @@ Your Custom Tags. You can add up to 7 tags per stream, each up to 25 characters,
 
 Your interests. Interests appear on your profile, and users can search by interests. Treat this list as a search field as well as a description of you.
 
-Your profile image. The avatar is round, and the avatar appears at small sizes in listings and chat. The requirements are JPG or PNG, under 10 MB, at least 200 by 200 pixels and at most 800 by 800. Check how your avatar looks at thumbnail size, because that is where most people see the avatar first.
+Your profile image. The avatar is round, and the avatar appears at small sizes in listings and chat. The requirements are JPG or PNG, under 10 MB, at least 200 by 200 pixels and at most 800 by 800. Check how your avatar looks at thumbnail size, because that is where most people see the avatar first. The [guide to getting seen on Stripchat](/guides/starter/getting-discovered/) covers thumbnails, tags and search in one place.
 
 Your Feed. Feed posts go to users who have you in their Favorites, so a short post before a stream reaches people who already chose you.
 
@@ -79,7 +79,7 @@ If those 4 numbers improve, attention is turning into a relationship. If views r
 
 A viewer who returns every week is worth more than 100 viewers who saw one clip. The mechanism that produces weekly viewers is not reach, because the mechanism is reliability.
 
-Reliability is why the schedule matters more than the content calendar: content brings people in, and the schedule keeps them.
+Reliability is why the schedule matters more than the content calendar: content brings people in, and the schedule keeps them. The [guide to picking a schedule you can keep](/news/how-to-pick-a-schedule-you-can-actually-keep/) covers the practical side.
 
 ## Checklist
 

@@ -31,7 +31,7 @@ A large Help Centre can hold numbers written at different times by different peo
 
 ## Find your own limit in 5 steps
 
-1. Run a speed test before you change anything, because Stripchat hosts a speed test for models.
+1. Run a speed test before you change anything, because Stripchat's article on [getting the best stream quality](https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality) links to a speed test for models (checked 17 December 2026).
 2. Choose the resolution you want, and not the largest resolution on the list.
 3. Start in the middle of the range for that resolution, and not at the top of it.
 4. Watch the OBS statistics panel for dropped frames while you stream for 10 minutes.
@@ -56,7 +56,7 @@ Keep the keyframe interval at 2 seconds, because changing the interval affects p
 
 ## A realistic summary of the choice
 
-There is no best setting, because there is only the highest quality your connection can carry without dropping frames. That number changes with your internet provider, your home and the time of day. Find the number once, write the number down, and stop adjusting it every week.
+There is no best setting, because there is only the highest quality your connection can carry without dropping frames. That number changes with your internet provider, your home and the time of day. Find the number once, write the number down, and stop adjusting it every week. If frames still drop, work through our [stream troubleshooting decision tree](/resources/stream-troubleshooting/).
 
 ## Checklist
 
@@ -73,5 +73,4 @@ There is no best setting, because there is only the highest quality your connect
 
 - Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 17 December 2026).
 - Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 17 December 2026).
-- Stripchat Help Centre — [How can I get the best stream quality?](https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality) (checked 17 December 2026).
 - Stripchat Help Centre — [Broadcast Resolution options](https://support.stripchat.com/hc/en-us/articles/4410740211729-Broadcast-Resolution-options) (checked 17 December 2026).

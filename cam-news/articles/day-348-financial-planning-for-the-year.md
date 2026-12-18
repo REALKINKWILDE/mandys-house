@@ -16,7 +16,7 @@ This article gives general information and not financial advice, because the aim
 
 Your quietest month is the worst realistic month, and we recommend leaving out a one-off disaster. Your average is a typical month, and your break-even is the amount that you must earn to cover costs and essentials.
 
-Plan on the average month, cover essentials from the quietest month, and treat the peak as a bonus. Most financial trouble in variable work starts with planning on the peak month.
+Plan on the average month, cover essentials from the quietest month, and treat the peak as a bonus. Most financial trouble in variable work starts with planning on the peak month. The [cam income and records guide](/guides/intermediate/financial-management/) covers the tax reserve and the monthly records.
 
 ## Build 4 groups
 
@@ -43,7 +43,7 @@ In a strong month, top up tax and savings first, then pay the wage, and only the
 
 Stripchat's token article states the value of 1 token as USD 0.05 for models. On that basis, 2,000 tokens comes to USD 100 before any costs, which is the stated token value and not take-home income.
 
-Stripchat's payout article says that payouts are sent every Tuesday, and that International Wire Transfer goes out every other Tuesday. Payment methods, minimum amounts, fees, and delivery times differ by provider, so check the current payout page and your Payment Settings. Models see their own numbers in their own timezone, which is why a weekly total can look different from your bank statement.
+Stripchat's payout article says that payouts are sent every Tuesday, and that International Wire Transfer goes out every other Tuesday. Payment methods, minimum amounts, fees, and delivery times differ by provider, so check the current payout page and your Payment Settings. Models see their own numbers in their own timezone, which is why a weekly total can look different from your bank statement. The [payout methods resource](/resources/payout-methods/) lists minimums, payout days and delivery times in one table.
 
 ## Debt and fixed costs
 

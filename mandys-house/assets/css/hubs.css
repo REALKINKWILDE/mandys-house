@@ -308,12 +308,6 @@
   line-height: 1.2;
 }
 
-.level-start__title a {
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.14em;
-}
-
 @media (max-width: 40rem) {
   .level-band__row {
     grid-template-columns: minmax(0, 1fr);

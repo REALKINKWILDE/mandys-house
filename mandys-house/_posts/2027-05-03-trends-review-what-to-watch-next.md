@@ -6,7 +6,7 @@ category: "Industry Updates"
 category_slug: industry-updates
 day: 244
 description: "A trend is only worth your time if it passes four tests. How to decide what to test next quarter, what to ignore, and how to keep a record of both."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 A month of trend articles should end with a method rather than a longer list. Here are 4 tests, a short watchlist and a quarterly review that you can finish in 20 minutes.
@@ -53,7 +53,7 @@ Every item on that list is checkable, and every item affects a specific part of 
 
 One thing, not 4. A single test gives a clear answer, while 4 tests give a confusing month.
 
-Write the answer down before you start. A prediction made in advance is the only way to tell a real result from a good week. A written prediction also stops you explaining a bad result after the fact.
+Write the answer down before you start. A prediction made in advance is the only way to tell a real result from a good week. A written prediction also stops you explaining a bad result after the fact. The [analytics and experimentation guide](/guides/intermediate/analytics-experimentation/) covers keeping a weekly review and a written log.
 
 A review with no prediction becomes a story about the month, and a story cannot be checked. Write one line of numbers and one line of notes, and the quarter is easy to read later.
 

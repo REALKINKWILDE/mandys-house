@@ -81,7 +81,7 @@ If the estimate exceeds the gross figure, the tier is a job with a subscription 
 
 Churn is the share of subscribers who do not renew. Some subscribers will always leave as their circumstances change, so measure your own renewal rate.
 
-Two things reduce churn. The first is a benefit that a member can describe in 1 sentence. A member who cannot name what they receive will leave, and a member who is greeted by name renews.
+Two things reduce churn. The first is a benefit that a member can describe in 1 sentence. A member who cannot name what they receive will leave, and a member who is greeted by name renews. Churn and renewal are covered in [Fan Club tiers that renew](/guides/intermediate/fanclub-recurring-revenue/).
 
 ## The order to build them
 

@@ -29,7 +29,7 @@ Stripchat's Tip Menu uses tokens, but the viewer pays in money, and your income 
 | 500 | USD 25 | A considered purchase |
 | 1,000 | USD 50 | An event |
 
-USD 0.05 divides evenly into many round token amounts, so the same numbers are also round in dollars. This exact division is 1 reason token prices cluster around 100, 500 and 1,000.
+USD 0.05 divides evenly into many round token amounts, so the same numbers are also round in dollars. This exact division is 1 reason token prices cluster around 100, 500 and 1,000. Every token amount converted to dollars is in the [token calculator](/tools/token-calculator/).
 
 ## Where round numbers help
 

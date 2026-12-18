@@ -9,7 +9,7 @@ description: "You do not need a desktop editor to make good content. You need 4 
 reading_time: 4
 layout: post
 ---
-You do not need a desktop editor to make good content. You need 4 operations done in the right order, plus an export setting that matches where the file will go.
+You do not need a desktop editor to make good content. You need 4 operations done in the right order, plus an export setting that matches where the file will go. How the edits fit a batch session is in [Content Pipeline: batching and a style guide](/guides/advanced/brand-content-scale/).
 
 ## The four operations
 

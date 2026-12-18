@@ -19,11 +19,11 @@ Below those panels, the Tokens History tab lists every transaction. The Paying U
 
 ## Four numbers worth knowing
 
-The quietest month is your worst realistic month, and we recommend leaving out a one-off disaster. Plan your essential costs against that month, because it is the amount that you must survive.
+The quietest month is your worst realistic month, and we recommend leaving out a one-off disaster. Plan your essential costs against that month, because it is the amount that you must survive. The [revenue per hour calculator](/tools/revenue-per-hour/) works out a monthly range from your hours and your tax reserve.
 
 The average month is your typical month, and it is the number to plan on. The peak month is your best month, which is useful as an upper limit and as a case study and not as a plan.
 
-Income for each hour is gross earnings divided by hours worked, and we recommend including preparation and admin time where you can. Example: 30,000 tokens over 30 hours is 1,000 tokens for each hour. At the token value that Stripchat states for models, which is USD 0.05, that is USD 50 for each hour before costs.
+Income for each hour is gross earnings divided by hours worked, and we recommend including preparation and admin time where you can. Example: 30,000 tokens over 30 hours is 1,000 tokens for each hour. At the token value that Stripchat states for models, which is USD 0.05, that is USD 50 for each hour before costs. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) covers income for each hour and a quiet-week table.
 
 ## Look for concentration
 

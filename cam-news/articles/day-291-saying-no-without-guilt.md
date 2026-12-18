@@ -41,7 +41,7 @@ your menu is a violation. The same guidelines say that requests outside your men
 choice, and you never have to accept a request.
 
 Those rules make the menu a boundary document. List only activities that you are comfortable
-doing and able to deliver, even on a bad week.
+doing and able to deliver, even on a bad week. The [Tip Menu builder](/tools/tip-menu-builder/) helps you keep only the items you are happy to perform.
 
 If you cannot perform a tipped item, the Community Guidelines give 2 options. Agree an
 alternative with the user, or refund the tokens. If the user rejects the alternative, refund.
@@ -59,7 +59,7 @@ Short is better than clever, because you do not owe anyone a paragraph.
 - Close: "I am moving on from this topic."
 
 Then move on. Do not repeat the no, justify the no or negotiate the no, because repetition
-invites debate. Choose 1 script that feels natural and use the same script each time.
+invites debate. Choose 1 script that feels natural and use the same script each time. The [chat moderation guide](/guides/intermediate/chat-moderation/) has more boundary scripts you can borrow.
 
 ## Guilt is a feeling rather than a verdict
 

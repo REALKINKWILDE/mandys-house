@@ -51,7 +51,7 @@ scoring penalty.
 ## The useful version of consistency
 
 Consistency is an audience strategy, not a ranking strategy. Consistency keeps a
-habit alive in somebody else's week.
+habit alive in somebody else's week. The [retention and community guide](/guides/starter/retention-community/) covers the schedule, rituals and names that keep the habit alive.
 
 - Use the Broadcast Schedule widget in My Profile to publish your days and time slots.
 - Keep 1 fixed element, such as 1 night, 1 segment or 1 time that does not move.

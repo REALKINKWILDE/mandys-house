@@ -9,7 +9,7 @@ description: "Ten checks cover the faults that end a stream early. Run them in 5
 reading_time: 4
 layout: post
 ---
-Most streams fail for a small number of reasons. The list below covers the reasons you can find in 5 minutes before you go live. Nothing on the list is about looking impressive, because the list is about not failing in public.
+Most streams fail for a small number of reasons. The list below covers the reasons you can find in 5 minutes before you go live. Nothing on the list is about looking impressive, because the list is about not failing in public. When a check fails, [the streaming troubleshooting decision tree](/resources/stream-troubleshooting/) finds the cause.
 
 ## Why the order of the list matters
 

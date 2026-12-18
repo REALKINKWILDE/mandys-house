@@ -115,7 +115,7 @@ If a field does not apply to your month, write "none" rather than leaving the fi
 
 ## Why a template helps
 
-A blank page costs the most time in content work. A template does not make you organised. A template makes the next decision cheap enough that you make the decision.
+A blank page costs the most time in content work. A template does not make you organised. A template makes the next decision cheap enough that you make the decision. The weekly review that uses the same page is in [A 30-minute weekly review ritual](/news/a-30-minute-weekly-review-ritual/).
 
 A template also helps when motivation is low. You do not need to invent the month. You open the page, see the next empty line, and fill the line.
 

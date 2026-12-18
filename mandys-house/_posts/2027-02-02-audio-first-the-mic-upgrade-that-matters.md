@@ -9,7 +9,7 @@ description: "If you can change one thing this month, change the sound. A soft p
 reading_time: 4
 layout: post
 ---
-A slightly soft picture is easy to watch for an hour, but harsh sound is hard to listen to for 10 minutes. If you can improve only 1 thing this month, improve the audio before anything else.
+A slightly soft picture is easy to watch for an hour, but harsh sound is hard to listen to for 10 minutes. If you can improve only 1 thing this month, improve the audio before anything else. Sound is 1 of the 3 parts of a [stream setup that covers light, camera angle and sound](/guides/intermediate/stream-production/).
 
 ## Why sound matters more than picture
 
@@ -89,4 +89,3 @@ Spend down this list and not up the list.
 
 - Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 17 December 2026).
 - Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (checked 17 December 2026).
-- Stripchat Help Centre — [How can I get the best stream quality?](https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality) (checked 17 December 2026).

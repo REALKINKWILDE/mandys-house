@@ -99,7 +99,7 @@ Give each change 2 weeks before you judge the change.
 | New first line on your profile | How many viewers move from profile to room |
 
 If a tag brings viewers who ask for something you do not offer, the tag is wrong, even when
-the tag brings traffic.
+the tag brings traffic. Reading the result is covered in [testing one change at a time](/guides/advanced/data-experimentation-scale/).
 
 ## What comes next
 

@@ -62,7 +62,7 @@ To point to a Group show, say: "That is the kind of thing we do in the Group sho
 
 To give a firm no, say: "That is not something I do, but anything on the menu is fine."
 
-Each reply keeps the conversation warm while keeping the price unchanged.
+Each reply keeps the conversation warm while keeping the price unchanged. Turning a free request into a paid step is covered in [offer architecture](/guides/intermediate/offer-architecture/).
 
 ## A rule for 1 free thing each stream
 

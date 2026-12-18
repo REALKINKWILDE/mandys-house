@@ -6,7 +6,7 @@ category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 48
 description: "An email list is the only audience you own. Platforms change their rules and algorithms, but people who asked to hear from you keep working."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
 An email list is 1 of the few audiences you own outright. A platform can change its rules,
@@ -74,7 +74,7 @@ There are 2 realistic sources:
 - On platform: do not collect addresses there. Stripchat rules penalise asking for personal
   information and leading users off the platform.
 
-Never add someone because the person tipped. A tip is not consent to marketing.
+Never add someone because the person tipped. A tip is not consent to marketing. Privacy basics for your contact details are in [cam safety, privacy and legal basics](/guides/starter/legal-privacy-safety/).
 
 ## Use Stripchat's own tools as well
 

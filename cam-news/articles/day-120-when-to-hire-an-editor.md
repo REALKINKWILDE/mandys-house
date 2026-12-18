@@ -10,7 +10,7 @@ status: "published"
 
 # When to hire an editor
 
-Hiring an editor is not a status symbol. Hiring an editor is a trade of money for hours, and the trade makes sense in a narrow set of situations. In most situations the trade wastes money.
+Hiring an editor is not a status symbol. Hiring an editor is a trade of money for hours, and the trade makes sense in a narrow set of situations. In most situations the trade wastes money. The wider question of working with other people is in [Freelancer, studio or agency](/guides/advanced/studio-agency-operations/).
 
 ## The test
 

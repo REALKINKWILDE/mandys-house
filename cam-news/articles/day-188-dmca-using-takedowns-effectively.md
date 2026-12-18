@@ -53,7 +53,7 @@ Keep your own copy of every report. If a page returns after removal, the earlier
 
 Removing one page does not remove the copies. A copy may appear on a different host. The same file may be uploaded again under a new title.
 
-Copies are a reason to set a routine, not a reason to stop. Book 30 minutes once a month to submit new URLs. Do not check the same page every hour.
+Copies are a reason to set a routine, not a reason to stop. Book 30 minutes once a month to submit new URLs. Do not check the same page every hour. The [takedown and leak response pack](/resources/takedown-and-leaks/) has templates for the first hour, the evidence log and the request.
 
 ## The first hour
 

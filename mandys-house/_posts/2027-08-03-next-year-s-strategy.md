@@ -21,7 +21,7 @@ If you have not done the review yet, do it first, because a strategy built on me
 
 Pick the one word that describes the year you want. Consolidate means fixing quality, systems, and savings, and recover means fewer hours and better health. Reach means more discovery and a wider audience, margin means higher prices and lower costs, and build means hiring help and writing systems. One theme makes trade-offs easy, because the question moves from "do I want this offer" to "does it serve the theme".
 
-Position is who you are for and what you are known for, so write it in 4 lines. Name the audience that you want and the experience or niche that you offer. Name the reason to choose you over the room next door, and name the limits that define your brand. You do not need a rare niche, and you do need a clear one.
+Position is who you are for and what you are known for, so write it in 4 lines. Name the audience that you want and the experience or niche that you offer. Name the reason to choose you over the room next door, and name the limits that define your brand. You do not need a rare niche, and you do need a clear one. The [niche and persona guide](/guides/intermediate/persona-brand-positioning/) covers how to write that position in more detail.
 
 ## Set the money shape and protect capacity
 

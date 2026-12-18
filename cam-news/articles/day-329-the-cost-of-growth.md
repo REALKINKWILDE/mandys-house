@@ -41,6 +41,8 @@ Growth often costs money before it earns money, and the gap can be uncomfortable
 - You pay tax later on income that you have already spent.
 
 Savings make growth survivable, because without savings, a good month becomes a stressful one.
+Our guide to [a cam business model and revenue mix](/guides/advanced/business-model-strategy/)
+covers the income side of the same decision.
 
 ## The tax step
 
@@ -50,7 +52,7 @@ Higher income can change your tax position, which is not a reason to refuse grow
 - Keep the percentage that you save for tax current each quarter.
 - Ask an adviser which thresholds apply where you live.
 
-This article gives general information and not tax advice.
+This section is general information and it is not tax advice.
 
 ## Estimate the time and the privacy
 
@@ -64,7 +66,10 @@ Example: you add a Friday stream that earns USD 60 and takes 5 hours, including 
 
 ## Keep savings for the quiet months
 
-We recommend savings that cover a few months of fixed costs before you expand, if you can build them. Savings turn a slow month into a normal month instead of a crisis. Savings also cover the gap between paying for growth and earning from it.
+We recommend savings that cover a few months of fixed costs before you expand, if you can build them. Savings turn a slow month into a normal month instead of a crisis. Savings also cover the gap
+between paying for growth and earning from it. Our guide to
+[records, tax and a reserve](/guides/intermediate/financial-management/) shows how to build
+that reserve.
 
 ## Signs that the cost is too high
 
@@ -103,8 +108,6 @@ A year of consolidation can produce more income than a year of expansion. Keep t
 
 ## Sources
 
-- Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) shows where your earnings are recorded (checked 17 December 2026).
-- Stripchat Help Centre: [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) explains how to request your payout report by email (checked 17 December 2026).
-- Stripchat Help Centre: [Stripchat payment methods and options: frequency and minimum amounts](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) lists payout days, methods, and minimum amounts (checked 17 December 2026).
-- Stripchat Help Centre: [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) states that models declare their own earnings and file their own returns (checked 17 December 2026).
-
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat payment methods and options: frequency and minimum amounts](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (checked 17 December 2026).
+- Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).

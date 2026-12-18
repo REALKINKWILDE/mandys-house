@@ -19,7 +19,7 @@ This is a compact checklist rather than a full risk register. Its purpose is to 
 - [ ] The settings you use are written down in 1 place so you can restore them.
 - [ ] Recordings are saved somewhere that you have checked works for 1 month.
 
-A plan that you have never run is only a guess. Plug in the backup camera once and start a short test stream from the hotspot. The day you need either 1 is the worst day to learn that it fails.
+A plan that you have never run is only a guess. Plug in the backup camera once and start a short test stream from the hotspot. The day you need either 1 is the worst day to learn that it fails. If the picture breaks up, our [troubleshooting decision tree](/resources/stream-troubleshooting/) walks through the fixes.
 
 ## Financial
 
@@ -30,7 +30,7 @@ A plan that you have never run is only a guess. Plug in the backup camera once a
 - [ ] Fees and currency conversion costs are recorded in your own bookkeeping.
 - [ ] The routes for chargebacks and payment problems are known and saved.
 
-Stripchat's chargeback page says that models are protected for chargebacks, with 2 exceptions. The platform reserves the right to deduct tokens for fraudulent activity, which includes viewers who tip suspicious amounts. It also reserves that right when a viewer complains that a promised show was not delivered.
+Stripchat's [chargeback protection article](https://support.stripchat.com/hc/en-us/articles/4410727783569-Chargeback-protection) says that models are protected for chargebacks, with 2 exceptions (checked 17 December 2026). The platform reserves the right to deduct tokens for fraudulent activity, which includes viewers who tip suspicious amounts. It also reserves that right when a viewer complains that a promised show was not delivered.
 
 ## Compliance
 
@@ -52,9 +52,15 @@ Stripchat says that accepting payment other than tokens for platform activity is
 - [ ] Takedown and reporting routes are saved where you can find them quickly.
 - [ ] An incident plan is written for a leak, a threat, or a lost device.
 
-Geo-blocking hides your profile from the countries you select, and Stripchat notes that it may reduce traffic. Geo-blocking cannot stop a VPN, a screenshot, or a recording, so treat it as 1 filter among several.
+Stripchat's [geo-blocking article](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) says that geo-blocking
+hides your profile from the countries you select, and that it may reduce traffic (checked
+17 December 2026). Geo-blocking cannot stop a VPN, a screenshot, or a recording, so treat it
+as 1 filter among several.
 
-For copied content, Stripchat offers a takedown request form under Settings and Privacy, where you list the links. Its article says that removal can take a few months and that another company runs the service.
+For copied content, Stripchat offers a takedown request form under Settings and Privacy, where
+you list the links. The article on [taking down copied content](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites)
+says that removal can take a few months and that another company runs the service (checked
+17 December 2026).
 
 ## Health
 
@@ -65,7 +71,9 @@ For copied content, Stripchat offers a takedown request form under Settings and 
 - [ ] Support contacts and crisis lines are saved in your phone already.
 - [ ] Professional help is identified for anything that persists past 2 weeks.
 
-This section gives general guidance and not medical advice.
+This section gives general guidance. It is not medical advice. Our guide to
+[longevity and burnout](/guides/advanced/longevity-sustainability/) covers the same ground
+in more detail.
 
 ## Platform and account
 
@@ -92,9 +100,6 @@ Review the list every 3 months and ask what changed. Ask what is now out of date
 
 ## Sources
 
-- Stripchat Help Centre: [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) gives the current steps for account security (checked 17 December 2026).
-- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) is the rule document to check before you describe any restriction (checked 17 December 2026).
-- Stripchat Help Centre: [Chargeback protection](https://support.stripchat.com/hc/en-us/articles/4410727783569-Chargeback-protection) explains chargeback protection (checked 17 December 2026).
-- Stripchat Help Centre: [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) explains the takedown process for copied content (checked 17 December 2026).
-- Stripchat Help Centre: [How to submit an appeal](https://support.stripchat.com/hc/en-us/articles/15413983450769-How-to-submit-an-appeal) explains how to appeal a decision (checked 17 December 2026).
-- Stripchat Help Centre: [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) explains the limits of country blocking (checked 17 December 2026).
+- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How to submit an appeal](https://support.stripchat.com/hc/en-us/articles/15413983450769-How-to-submit-an-appeal) (checked 17 December 2026).

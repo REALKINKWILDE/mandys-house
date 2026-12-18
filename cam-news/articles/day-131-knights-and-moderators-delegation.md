@@ -10,7 +10,7 @@ status: "published"
 
 # Knights and moderators: delegation
 
-A busy room is hard to read and to perform in at the same time, so you can delegate part of the moderation. Stripchat has a specific role for this work, and the role has limits you must understand before you give the role to anyone.
+A busy room is hard to read and to perform in at the same time, so you can delegate part of the moderation. Stripchat has a specific role for this work, and the role has limits you must understand before you give the role to anyone. The wider hosting skills are in [Hosting chat: moderation and a quiet room](/guides/intermediate/chat-moderation/).
 
 ## What a Knight is on Stripchat
 

@@ -104,7 +104,7 @@ Example: a channel with 400 followers sending 30 clicks is doing better than a c
 6. 1 change to test next month.
 
 The review is complete at that point, because a longer review becomes a way to avoid
-starting.
+starting. The same review is written out in [cam analytics: a 20-minute weekly review](/guides/intermediate/analytics-experimentation/).
 
 ## The trap
 

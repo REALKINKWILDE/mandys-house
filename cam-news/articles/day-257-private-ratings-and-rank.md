@@ -40,7 +40,7 @@ very little.
 We recommend treating the first 2 minutes as the part that decides the rating. Greet
 the viewer by name, confirm what they paid for and how long the show lasts, then
 start. A session that opens clearly tends to be remembered well, and the rating
-follows the memory.
+follows the memory. The [private shows and cam2cam resource](/resources/private-shows-and-cam2cam/) covers price ranges, minimum duration and ratings in one table.
 
 ## The 6-month window
 
@@ -51,7 +51,7 @@ A 6-month average moves slowly in both directions:
 - A steady month is worth more than a lucky night.
 
 The slow average is a good reason to avoid low prices that bring short, rushed
-sessions. The slow average is also a good reason not to panic after 1 bad rating.
+sessions. The slow average is also a good reason not to panic after 1 bad rating. The article on [why cheap privates hurt your rating](/news/why-cheap-privates-hurt-your-rating/) covers the pricing side of that point.
 
 ## How a rating is earned honestly
 

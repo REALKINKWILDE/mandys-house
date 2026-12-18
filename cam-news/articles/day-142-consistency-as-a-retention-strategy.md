@@ -27,7 +27,7 @@ Stripchat's StripScore page is clear that there are no penalties for taking days
 
 So the ranking system does not punish rest, and the thing you protect is familiarity. Familiarity is a human habit, and a human habit needs a plan that fits your life.
 
-The useful question is not "how many hours can I work". The useful question is "what rhythm can I keep for a year".
+The useful question is not "how many hours can I work". The useful question is "what rhythm can I keep for a year". How to choose that rhythm is in [How to pick a schedule you can actually keep](/news/how-to-pick-a-schedule-you-can-actually-keep/).
 
 ## Design the smallest rhythm
 

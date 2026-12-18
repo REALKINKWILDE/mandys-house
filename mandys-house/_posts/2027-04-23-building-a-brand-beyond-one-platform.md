@@ -81,7 +81,7 @@ None of those effects appears on a dashboard, and all of those effects change ho
 
 ## Build it where you already are
 
-A brand grows from consistency in the places where you already post. Expand into channels that you own, and keep the name and the look stable while you do. Identity is yours, while a platform account is an agreement that you did not write.
+A brand grows from consistency in the places where you already post. Expand into channels that you own, and keep the name and the look stable while you do. Identity is yours, while a platform account is an agreement that you did not write. The [guide to finding your niche and persona](/guides/intermediate/persona-brand-positioning/) covers the name, look and voice behind this.
 
 ## Checklist
 

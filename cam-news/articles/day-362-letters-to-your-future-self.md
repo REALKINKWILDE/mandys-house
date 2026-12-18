@@ -30,7 +30,7 @@ Finish with advice, which covers what you learned and what you would tell yourse
 
 ## Keep it safe
 
-A letter can hold sensitive material, so treat it like any private document. Use a locked note or a sealed envelope, keep it off a shared device, and give it a neutral title. Leave out anything that would identify you, and do not name other people.
+A letter can hold sensitive material, so treat it like any private document. Use a locked note or a sealed envelope, keep it off a shared device, and give it a neutral title. Leave out anything that would identify you, and do not name other people. The [accounts, devices and trail guide](/guides/staying-safe/online/accounts-devices-trail/) covers keeping private documents and records secure.
 
 Privacy first is not paranoia, because it is the same standard that you apply to your profile and your uploads. A letter is easier to protect than a leak is to remove.
 

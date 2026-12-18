@@ -36,7 +36,7 @@ Stripchat publishes equipment guidance and stream quality guidance, and the 2 ar
 
 The broadcast resolution article lists the settings in the broadcasting window, which are Widescreen at 864x480, High at 640x480, and Low at 320x240. Stripchat also says that external broadcast software can reach up to 1080p.
 
-Stripchat publishes a speedtest for connection quality as well, so run it before you blame your camera for a problem that your connection caused.
+Stripchat publishes a speedtest for connection quality as well, so run it before you blame your camera for a problem that your connection caused. The [stream troubleshooting decision tree](/resources/stream-troubleshooting/) covers connection symptoms and restarts.
 
 ## Install 1 upgrade properly
 
@@ -46,7 +46,7 @@ Fund tax, savings, and your wage first, and then take the cost from the reinvest
 
 ## Consider the cheaper options
 
-Sometimes the limit is not equipment at all. A better position for the camera you own can solve the problem for very little, and so can a rug to soften an echo. A second lamp or an hour with an editor can help as well.
+Sometimes the limit is not equipment at all. A better position for the camera you own can solve the problem for very little, and so can a rug to soften an echo. A second lamp or an hour with an editor can help as well. The [stream production guide](/guides/intermediate/stream-production/) covers light, camera angle and framing before you spend on hardware.
 
 ## Test the difference
 

@@ -81,7 +81,7 @@ Book 20 minutes, 4 times a year, and check:
 
 ## The honest limit
 
-Social apps change their defaults, features and privacy settings all the time, so a private setup last year may not be private now. That is why the audit runs every 3 months: you did not forget, and the platform changed something.
+Social apps change their defaults, features and privacy settings all the time, so a private setup last year may not be private now. That is why the audit runs every 3 months: you did not forget, and the platform changed something. The [accounts and devices guide](/guides/staying-safe/online/accounts-devices-trail/) covers the account side of this audit.
 
 ## Checklist
 

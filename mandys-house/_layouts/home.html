@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Mandy’s House — honest guides for new Stripchat models"
-description: "A former cam model's notes on starting out on Stripchat: setup, StripScore, pricing, privacy and building an income that lasts — with input from working models who stay anonymous."
+description: "A former cam model's notes on starting out on Stripchat: setup, StripScore, pricing, privacy and building an income that lasts."
 body_class: "home"
 ---
 {%- assign starter = site.guides | where: 'level', 'starter' | sort: 'order' -%}
@@ -12,7 +12,7 @@ body_class: "home"
 {%- assign latest = site.posts | where_exp: 'p', "p.category != 'Roundup'" | slice: 0, 5 -%}
 {%- assign roundup = site.posts | where: 'category', 'Roundup' | first -%}
 
-<main id="main">
+<main id="main" tabindex="-1">
   {%- comment -%} ── MASTHEAD ──────────────────────────────────────────── {%- endcomment -%}
   <div class="masthead">
     <div class="wrap masthead__inner">

@@ -57,7 +57,7 @@ Most working accounts settle into 4 parts:
 
 4 parts, not 12. Each part has a clear job, and none of the parts needs a second identity.
 
-A Fan Club tier works when the perk is easy to describe, such as one extra stream a month or a monthly photo set. An album works when you refresh the album, because a library that nobody updates sells to nobody.
+A Fan Club tier works when the perk is easy to describe, such as one extra stream a month or a monthly photo set. An album works when you refresh the album, because a library that nobody updates sells to nobody. The [Fan Club guide](/guides/intermediate/fanclub-recurring-revenue/) covers tier design and monthly delivery.
 
 ## Why large accounts look diversified
 
@@ -95,7 +95,7 @@ The opposite order leaves an empty Fan Club and an album library that nobody bro
 
 A large account usually runs a room, a subscription and a library after years of the same work. That library is the result of time, not a shortlist of features that you can install in a week.
 
-Pick one extra source and run the source for 3 months. Then check whether the source earns more per hour than the work that the source replaced.
+Pick one extra source and run the source for 3 months. Then check whether the source earns more per hour than the work that the source replaced. The [guide to your revenue mix and business model](/guides/advanced/business-model-strategy/) covers this choice in more detail.
 
 ## Checklist
 

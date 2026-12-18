@@ -47,7 +47,7 @@ The viral account has the bigger number and the smaller business. The comparison
 
 Be careful with this claim. Platforms do not publish their ranking details, and nobody outside a platform can tell you what its feed favours this month.
 
-Stripchat does publish a list of factors behind StripScore, and that list is worth reading. The page says revenue accounts for roughly 50 to 80% of the score. Stripchat also lists profile quality, stream quality, public albums, a detailed Tip Menu and a detailed Goal and Topic as the other factors. StripScore is Stripchat's description of its own ranking, not an independent measure.
+Stripchat does publish a list of factors behind StripScore, and that list is worth reading. The page says revenue accounts for roughly 50 to 80% of the score. Stripchat also lists profile quality, stream quality, public albums, a detailed Tip Menu and a detailed Goal and Topic as the other factors. StripScore is Stripchat's description of its own ranking, not an independent measure. The parts you can change are set out in [the StripScore guide](/guides/starter/understanding-stripscore/).
 
 What you can say honestly:
 

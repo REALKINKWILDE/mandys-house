@@ -85,7 +85,7 @@ Separate opinion from harm, because the response is different.
 - Coercion or threats are a safety matter, so keep records, tell someone you trust and seek local advice.
 - Outing means that someone shares your information without consent, and the Community Guidelines prohibit unauthorised exposure of personal information. Report the incident and treat the incident as a privacy incident.
 
-If you are in danger, contact local emergency services first, before any reporting.
+If you are in danger, contact local emergency services first, before any reporting. The [hard week resource](/resources/hard-week/) lists the official Stripchat safety routes for threats and harassment.
 
 ## Your own judgment
 

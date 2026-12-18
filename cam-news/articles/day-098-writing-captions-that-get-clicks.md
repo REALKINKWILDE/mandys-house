@@ -10,7 +10,7 @@ status: "published"
 
 # Writing captions that get clicks
 
-A caption has 1 job on a discovery feed: earn the next action. That action is the click on your profile, not the follow and not a sale. Anything else a caption earns is a bonus.
+A caption has 1 job on a discovery feed: earn the next action. That action is the click on your profile, not the follow and not a sale. Anything else a caption earns is a bonus. Thumbnails aim at the same click, and [the getting discovered guide](/guides/starter/getting-discovered/) covers both.
 
 ## The first line is the whole caption
 

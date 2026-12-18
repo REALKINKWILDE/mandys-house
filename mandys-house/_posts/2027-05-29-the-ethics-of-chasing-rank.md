@@ -55,7 +55,7 @@ Some habits break no rule and still cost you:
 - Following and unfollowing people to farm notifications.
 
 These habits are not rule breaches, and the habits are a slow version of 1 mistake:
-looking after the number instead of the room.
+looking after the number instead of the room. The article on [the ethics of urgency and scarcity](/news/the-ethics-of-urgency-and-scarcity/) covers the pressure tactics in more detail.
 
 ## Why honesty is also strategy
 

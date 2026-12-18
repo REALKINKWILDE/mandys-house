@@ -32,7 +32,7 @@ Then add an upper target for a good week, and mark the upper target clearly as o
 | Saturday | 21:00 to 23:00 | Teaser and post-show clip | 20 minutes |
 | Sunday | None | Batch session and schedule the week | 90 minutes |
 
-Three streams, 5 posts and 1 empty day is a working calendar for most people who are starting. Your calendar will differ, and the shape is what matters.
+Three streams, 5 posts and 1 empty day is a working calendar for most people who are starting. Your calendar will differ, and the shape is what matters. The batch session that fills the calendar is in [Content Engine Part 2: batch shooting for a week](/news/content-engine-part-2-batch-shooting-for-a-week/).
 
 ## Batch on Sunday, then rest during the week
 

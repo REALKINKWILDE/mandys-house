@@ -33,7 +33,7 @@ Quantity has a limit. An account that posts 3 good things a week works better th
 
 Stripchat's StripScore article is clear on this point. The article states that there are no penalties for taking days off, and that your StripScore will not go down. The same page adds an honest caveat, because fans tend to stay with models who stream often and regularly.
 
-Both statements are true at once. Rest does not damage your ranking, and a long unplanned absence costs you familiarity. The answer is not to avoid rest. The answer is to rest deliberately.
+Both statements are true at once. Rest does not damage your ranking, and a long unplanned absence costs you familiarity. The answer is not to avoid rest. The answer is to rest deliberately. The signs of overload and the longer view are in [Longevity, burnout and career sustainability](/guides/advanced/longevity-sustainability/).
 
 ## The reduction, done properly
 
@@ -72,7 +72,7 @@ An hour spent making 1 good thing works better than 3 hours spent making 5 forge
 
 ## The seasonal version
 
-Fatigue does not arrive evenly through the year. December, January and the end of summer are common quiet periods. Plan a reduced schedule for those weeks rather than discovering the problem in a bad mood.
+Fatigue does not arrive evenly through the year. December, January and the end of summer are common quiet periods. Plan a reduced schedule for those weeks rather than discovering the problem in a bad mood. The plan for a week that has already gone wrong is in [A hard week](/resources/hard-week/).
 
 ## When it is more than fatigue
 

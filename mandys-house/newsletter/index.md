@@ -4,6 +4,8 @@ title: "The Mandy’s House newsletter"
 subtitle: "A short, free email about new guides and journal pieces for new Stripchat models."
 description: "Join the free Mandy's House newsletter: occasional emails about new Stripchat guides and journal articles. Double opt-in, no tracking, unsubscribe in one click."
 permalink: /newsletter/
+sitemap: false
+noindex: true
 toc: false
 eyebrow: "Newsletter"
 next_steps:

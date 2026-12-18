@@ -64,7 +64,7 @@ Pick 1 conversion to track, not 5. A clear count is better than a vague impressi
 After a month, read the rows together rather than 1 row at a time. A single stream is
 noise, and 4 weeks is a pattern. Keep the log in a spreadsheet or in a notebook, whichever
 one you will open on a Sunday evening. Add a short note beside any unusual week, so a
-holiday or an illness does not look like a drop in performance.
+holiday or an illness does not look like a drop in performance. The review that these numbers feed is in [a 20-minute weekly review](/guides/intermediate/analytics-experimentation/).
 
 ## What to do with the numbers
 

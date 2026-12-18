@@ -9,7 +9,7 @@ description: "A returning viewer can be worth much more than a one-time tipper. 
 reading_time: 4
 layout: post
 ---
-Loyalty sounds like a virtue, but for planning it helps to treat a returning viewer as a number for 5 minutes. What does 1 regular viewer bring in over a year, and what does keeping the viewer cost you?
+Loyalty sounds like a virtue, but for planning it helps to treat a returning viewer as a number for 5 minutes. What does 1 regular viewer bring in over a year, and what does keeping the viewer cost you? How a Fan Club fits the sum is in [Fan Club: build subscription income that renews](/guides/intermediate/fanclub-recurring-revenue/).
 
 ## The sum in a single line
 

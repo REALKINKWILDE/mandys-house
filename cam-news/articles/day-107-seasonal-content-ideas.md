@@ -54,7 +54,7 @@ Check the rules before the shoot. Stripchat's [Community Guidelines](https://sup
 
 ## Reuse each year
 
-A good seasonal set is an asset that returns every year.
+A good seasonal set is an asset that returns every year. The category side of seasonal work is in [Seasonal and special categories](/guides/intermediate/seasonal-and-special-categories/).
 
 - Republish the album the following year at the same price.
 - Write a new caption for the stills for that year.

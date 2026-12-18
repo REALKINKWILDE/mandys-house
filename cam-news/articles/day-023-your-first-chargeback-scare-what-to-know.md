@@ -16,7 +16,7 @@ platform's own article, keep your records tidy, and stay inside the rules.
 ## What a chargeback is
 
 A viewer disputes a payment with their bank and asks for the money back. The bank and the
-platform handle the process. The result can still reach your earnings.
+platform handle the process. The result can still reach your earnings. Chargebacks are also listed in the [Stripchat glossary](/resources/glossary/).
 
 ## What Stripchat says
 

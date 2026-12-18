@@ -6,10 +6,10 @@ category: "Content"
 category_slug: content
 day: 118
 description: "Monthly planning is not a corporate process. Three hours in 1 afternoon removes most of the small decisions you would otherwise make later in the month."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-Monthly planning sounds like an office process. Monthly planning is really the most useful afternoon in the month. Three hours now removes most of the small decisions you would otherwise make later.
+Monthly planning sounds like an office process. Monthly planning is really the most useful afternoon in the month. Three hours now removes most of the small decisions you would otherwise make later. The weekly shape inside the month is in [Content Engine 4: a calendar that lasts](/news/content-engine-part-4-a-sustainable-posting-calendar/).
 
 ## Before you start
 

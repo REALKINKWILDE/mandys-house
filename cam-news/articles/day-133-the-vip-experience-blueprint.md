@@ -10,7 +10,7 @@ status: "published"
 
 # The VIP experience blueprint
 
-"VIP" often means a discount for people who spend more, and a discount is a price list rather than an experience. A useful VIP level is a set of predictable courtesies, and you can build the set with tools you already have.
+"VIP" often means a discount for people who spend more, and a discount is a price list rather than an experience. A useful VIP level is a set of predictable courtesies, and you can build the set with tools you already have. The ladder of offers behind it is in [Upsell ladder: offers from chat to Fan Club](/guides/intermediate/offer-architecture/).
 
 ## Four levels built on each other
 

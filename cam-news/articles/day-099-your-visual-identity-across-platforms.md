@@ -26,7 +26,7 @@ If you refresh the image, refresh the image on every site in the same week. An a
 
 ## The colours
 
-Pick 2 colours, 1 base and 1 accent, and stop there. You do not need brand guidelines, and you do need to stop using a different pink each month.
+Pick 2 colours, 1 base and 1 accent, and stop there. You do not need brand guidelines, and you do need to stop using a different pink each month. The decisions behind the photo and the colours are in [Finding your niche and persona](/guides/intermediate/persona-brand-positioning/).
 
 Look at your last 20 posts. If the colour story is "whatever the room lighting did", you have no identity yet. The starting point is fine, and the 2 colours are a choice you can make this week.
 

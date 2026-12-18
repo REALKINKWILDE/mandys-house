@@ -31,7 +31,7 @@ Match the last payout against your bank account, update the bookkeeping, and che
 
 ## Day 4: check the profile and fix 1 thing
 
-Check the bio, the photo, the gallery, and the Tip Menu, and confirm that the links and panels work. Fix 1 thing rather than 10, because 1 fix that you finish is worth more than a list that you abandon.
+Check the bio, the photo, the gallery, and the Tip Menu, and confirm that the links and panels work. Fix 1 thing rather than 10, because 1 fix that you finish is worth more than a list that you abandon. The [profile guide](/guides/starter/build-your-profile/) covers the bio, the avatar and the Tip Menu fields.
 
 ## Day 5: start the first move in a small form
 
@@ -43,7 +43,7 @@ Thank the room, welcome newcomers, and message regular viewers where the rules a
 
 ## Day 7: review the week and take the day off
 
-Run a 20-minute review and answer the same 5 questions each time. What happened, what do the numbers say, what is stuck, what is next, and what are you protecting? Make 1 decision, and then take the rest of the day off.
+Run a 20-minute review and answer the same 5 questions each time. What happened, what do the numbers say, what is stuck, what is next, and what are you protecting? Make 1 decision, and then take the rest of the day off. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) covers the numbers question in more detail.
 
 ## The rules for the week
 

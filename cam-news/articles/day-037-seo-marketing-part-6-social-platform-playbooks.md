@@ -61,7 +61,7 @@ is unpaid work.
 | Keeping existing fans | Private chat server |
 
 A sensible pairing for a new model is 1 text-first network for reach plus 1 niche community,
-such as a forum or a chat server. Add a 3rd only when the first 2 are steady.
+such as a forum or a chat server. Add a 3rd only when the first 2 are steady. A repurposing routine for those platforms is in [content marketing and the social funnel](/guides/intermediate/content-social-funnel/).
 
 ## The 7-2-1 content mix
 

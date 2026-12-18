@@ -55,7 +55,7 @@ Take your smallest recurring source and divide the source by the hours that the 
 
 Example: a Fan Club that earns 3,000 tokens a month is USD 150 at the stated token value of USD 0.05. If the perks take 6 hours a month to prepare and deliver, the result is USD 25 per hour.
 
-Run the same sum for an album, using annual sales divided by the hours of shooting and editing. Run the sum for recordings, using monthly sales divided by trimming and publishing time.
+Run the same sum for an album, using annual sales divided by the hours of shooting and editing. Run the sum for recordings, using monthly sales divided by trimming and publishing time. The [guide to testing one change and tracking your numbers](/guides/advanced/data-experimentation-scale/) covers working out what an hour earns.
 
 If the hourly figure sits below your floor, the source is a hobby that costs money. A hobby is allowed, as long as you know which one it is.
 

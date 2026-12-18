@@ -90,7 +90,7 @@ layout: default
   rel="stylesheet"
   href="{{ '/assets/css/hubs.css' | relative_url }}?v={{ site.asset_version }}"
 >
-<main id="main">
+<main id="main" tabindex="-1">
   <section class="field field--{{ page.level }}">
     <div class="wrap">
       <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
@@ -104,7 +104,7 @@ layout: default
       <header class="chapter__head">
         <div class="chapter__heading">
           <p class="chapter__kicker">{{ lvl.kicker }}</p>
-          <h1 class="chapter__title">{{ lvl.name }}</h1>
+          <h1 class="chapter__title">{{ lvl.name }} guides for Stripchat</h1>
           <p class="chapter__lede">{{ lvl.blurb }}</p>
           <div class="level-band">
             <p class="level-band__row">

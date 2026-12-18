@@ -97,7 +97,7 @@ place, but a stable connection lets the light do its work.
 4. An optional accent light.
 
 Start with 1 lamp and add a second lamp only when the shadows bother you. Lighting is a
-cost of the work, so pay for the light from the work budget.
+cost of the work, so pay for the light from the work budget. The wider setup is in [cam setup: camera, light and microphone](/guides/starter/equipment-tech-setup/).
 
 ## Checklist
 

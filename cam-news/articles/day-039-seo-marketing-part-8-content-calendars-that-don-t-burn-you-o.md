@@ -70,7 +70,7 @@ often and regularly.
 
 Both statements are true. Rest does not damage your score. A month of silence does cost you
 familiarity, so plan rest on purpose. A known 2 days off is different from an unplanned
-3-week disappearance.
+3-week disappearance. Working at this pace without burning out is covered in [longevity and sustainability](/guides/advanced/longevity-sustainability/).
 
 ## Announce the rhythm, then keep it
 

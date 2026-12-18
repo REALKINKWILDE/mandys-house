@@ -41,7 +41,7 @@ Read that description as a platform description rather than an independent test,
 
 Anyone who states those things with confidence is inferring from one account, and that account is not yours.
 
-The gap does not make the published factors useless, because the published factors are the only part worth planning around. A factor that you can check on your own account is a factor that you can improve this week.
+The gap does not make the published factors useless, because the published factors are the only part worth planning around. A factor that you can check on your own account is a factor that you can improve this week. The [guide to StripScore](/guides/starter/understanding-stripscore/) sets out the published factors without adding weights.
 
 Stripchat also says your score can rise over time if you follow its guidance and perform consistently. Slow and steady is the shape of this system, which suits work that you can repeat.
 
@@ -60,7 +60,7 @@ If revenue is the largest part, the levers are mostly money levers: pricing, con
 | Stream quality | Medium | Yes |
 | Private show rating | Medium | Yes |
 
-7 of those 8 items cost nothing but attention. All 8 items appear on the platform's own list, which makes the 8 items the most reliable advice available.
+7 of those 8 items cost nothing but attention. All 8 items appear on the platform's own list, which makes the 8 items the most reliable advice available. The [profile fields that move StripScore most](/news/the-7-profile-fields-that-move-stripscore-most/) covers several of those items in detail.
 
 ## Being findable by description
 

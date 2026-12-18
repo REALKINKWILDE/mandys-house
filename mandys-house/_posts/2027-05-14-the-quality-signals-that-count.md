@@ -39,7 +39,7 @@ publishes regional speed tests, so you can check your connection before you go l
 - Keep the same upload speed through the whole broadcast. A steady 3 Mbps stream
   looks better than a connection that swings between 10 Mbps and 1 Mbps.
 
-If the speed test fails, Stripchat says to contact your internet service provider.
+If the speed test fails, Stripchat says to contact your internet service provider. The [streaming troubleshooting resource](/resources/stream-troubleshooting/) covers dropped frames, sound and stutter.
 
 ## Resolution
 
@@ -65,7 +65,7 @@ broadcast or you do not. Check these 4 things before every stream:
 - The audio meter moves when you speak and stays still when you are silent.
 - The level does not clip at your normal speaking volume.
 
-2 seconds of checking prevents the most common lost factor on the list.
+2 seconds of checking prevents the most common lost factor on the list. The article on [why audio matters more than your camera](/news/why-audio-matters-more-than-your-camera/) makes the same case for the microphone.
 
 ## Private show rating
 

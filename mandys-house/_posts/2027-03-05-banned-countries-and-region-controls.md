@@ -6,7 +6,7 @@ category: "Safety & Legal"
 category_slug: safety-and-legal
 day: 185
 description: "Geo-blocking hides your profile from countries and regions you choose. A country-level block on the site is a separate problem with its own route."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 People use the word "blocking" for 2 different problems, and each problem has its own tool and its own limits. One problem is your choice about who can see your profile. The other problem is a country-level block on the site itself.
@@ -25,7 +25,7 @@ Stripchat's help page states a cost, because enabling geo-blocking may have a ne
 - Geo-blocking does not stop screenshots, recordings or a repost on another site.
 - Geo-blocking is not anonymity, so treat geo-blocking as a filter.
 
-If your safety depends on nobody in one country seeing you, geo-blocking alone is not enough. Use a full privacy setup as well, with separate accounts and a clean frame.
+If your safety depends on nobody in one country seeing you, geo-blocking alone is not enough. Use a full privacy setup as well, with separate accounts and a clean frame. The [guide to OpSec as a system](/guides/staying-safe/online/opsec-as-a-system/) sets out the full setup.
 
 ## Choose what to block
 

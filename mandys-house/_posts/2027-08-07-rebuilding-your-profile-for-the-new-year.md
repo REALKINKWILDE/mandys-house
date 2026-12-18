@@ -33,7 +33,7 @@ The cover image has its own rules, and Stripchat's guidelines say the cover imag
 
 ## Rewrite the bio in 3 parts
 
-A profile bio does 3 jobs, which are to say who you are, what the room is like, and what to do next. "Welcome to my room" does none of the 3, and 1 line about your style plus 1 clear next step works better than a paragraph of adjectives.
+A profile bio does 3 jobs, which are to say who you are, what the room is like, and what to do next. "Welcome to my room" does none of the 3, and 1 line about your style plus 1 clear next step works better than a paragraph of adjectives. The [profile guide](/guides/starter/build-your-profile/) covers the bio, the Tip Menu and the identity fields in more detail.
 
 The text sits in custom panels, which you can add under My Profile and then My Information. Each panel holds a title, a description, an image, and a link, and you can drag the panels into the order that you want. Stripchat says images must be PNG, JPG, or GIF and must not be larger than 5 megapixels.
 
@@ -45,7 +45,7 @@ Keep the photos recent and varied, with a face, a room, and a mood in the set. C
 
 ## Rebuild the Tip Menu
 
-The Tip Menu is the part most worth rebuilding. Stripchat's Tip Menu article says that you must perform an activity once a viewer has paid for it. A listed item is a promise for that reason. Remove anything that you would dislike on a tired night, and keep only what you will do at the price shown.
+The Tip Menu is the part most worth rebuilding. Stripchat's Tip Menu article says that you must perform an activity once a viewer has paid for it. A listed item is a promise for that reason. Remove anything that you would dislike on a tired night, and keep only what you will do at the price shown. The [Tip Menu builder](/tools/tip-menu-builder/) lets you keep only the items you are happy to perform and edit the token prices.
 
 Stripchat says that you can list up to 50 activities and save up to 5 presets. Check each price against what you charge now, and rewrite each description for a newcomer. Put the cheaper items first in the list. If you cannot perform a tipped item, contact support about the refund process for that payment.
 

@@ -45,7 +45,7 @@ Reduce what is available. Keep fewer full sets in public, and use short samples 
 
 Set one session each month: 30 minutes, new links only, then close the tab. A fixed slot stops piracy from taking attention every day.
 
-Keep a simple log. A table with date, site, link and result turns your notes into evidence if a pattern appears.
+Keep a simple log. A table with date, site, link and result turns your notes into evidence if a pattern appears. The [takedown and leak response pack](/resources/takedown-and-leaks/) has fields for that log.
 
 Treat identification as urgent and separate. A copied clip is a copyright problem. A copied clip that shows your address is a safety problem, and the safety problem needs a different response immediately.
 

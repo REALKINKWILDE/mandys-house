@@ -10,7 +10,7 @@ status: "published"
 
 # Frame rates: what to use
 
-Frame rate is the setting that people change when the picture looks wrong, and frame rate is rarely the cause. Knowing what the number does saves you from fixing the wrong fault on a live stream.
+Frame rate is the setting that people change when the picture looks wrong, and frame rate is rarely the cause. Knowing what the number does saves you from fixing the wrong fault on a live stream. The other settings that decide how the picture looks are in [Stream setup: light, camera angle and sound](/guides/intermediate/stream-production/).
 
 ## What the number means
 

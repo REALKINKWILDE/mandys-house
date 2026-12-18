@@ -79,7 +79,7 @@ says.
 ## 1 page, not a workbook
 
 Keep the review to 1 page: 5 numbers, 1 table of factors, and 1 sentence about the
-change you chose. A workbook with 12 tabs is another way to avoid a decision.
+change you chose. A workbook with 12 tabs is another way to avoid a decision. The [analytics and experimentation guide](/guides/intermediate/analytics-experimentation/) covers a 20-minute weekly review and a one-screen dashboard.
 
 If you want 1 extra line, add the date of your last day off. The date is a useful reminder
 that rest is part of the plan rather than a gap in the plan.

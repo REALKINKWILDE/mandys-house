@@ -6,10 +6,10 @@ category: "Retention"
 category_slug: retention
 day: 141
 description: "Most viewers will never type. That is normal. Here is how to turn quiet watchers into returning viewers without calling them out."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
-Most viewers will never type in chat at all, and silence is normal in a busy room. The question is whether the quiet majority leaves with a good feeling or an uncomfortable one.
+Most viewers will never type in chat at all, and silence is normal in a busy room. The question is whether the quiet majority leaves with a good feeling or an uncomfortable one. A low-pressure welcome is covered in [How to greet lurkers without scaring them off](/news/how-to-greet-lurkers-without-scaring-them-off/).
 
 ## Why people watch without typing
 

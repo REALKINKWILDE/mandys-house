@@ -9,7 +9,7 @@ description: "You can guess what your viewers want, or you can ask. Asking is ch
 reading_time: 5
 layout: post
 ---
-You can guess what your audience wants, or you can ask the audience directly. Asking is cheap to do, and asking makes people feel involved in the room. A good question often gives you one useful surprise each month, and the surprise is usually small and easy to act on.
+You can guess what your audience wants, or you can ask the audience directly. Asking is cheap to do, and asking makes people feel involved in the room. A good question often gives you one useful surprise each month, and the surprise is usually small and easy to act on. How the answers feed the next month is in [Retention systems: regulars, VIPs and renewals](/guides/advanced/retention-engineering/).
 
 ## Four ways to ask the room a useful question
 

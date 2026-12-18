@@ -54,7 +54,7 @@ On Stripchat, the platform pre-moderates uploaded content and hides the content 
 
 Albums can be free, registered-only, friends-only or paid. Mass messages reach only Fan Club subscribers and Friends, with a limit of 1 per day. Video specifications for uploads are MP4, MOV or MPEG format with H.264 encoding, up to 5 GB in size. Stripchat lists 15 to 60 seconds for a video teaser.
 
-Outside the platform, each network has its own aspect ratios, length limits and content policies. Assume that reformatting is needed, and check the current rules rather than relying on last year's rules.
+Outside the platform, each network has its own aspect ratios, length limits and content policies. Assume that reformatting is needed, and check the current rules rather than relying on last year's rules. The wider plan for posting 1 asset in several places is in [Content marketing and the social funnel](/guides/intermediate/content-social-funnel/).
 
 ## What to stop doing
 

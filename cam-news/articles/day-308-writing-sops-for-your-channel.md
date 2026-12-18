@@ -68,7 +68,7 @@ Start with these 6 and leave the rest for later.
 5. Name the owner, because a procedure with no owner stops being updated.
 6. Keep it to 1 page, and split the procedure if it grows longer.
 
-Write in the second person and in the present tense, as if you were speaking to the reader. For example, "Open the broadcasting software, select the scene, and check the audio meter." Do not write "the operator should confirm that audio is configured appropriately".
+Write in the second person and in the present tense, as if you were speaking to the reader. For example, "Open the broadcasting software, select the scene, and check the audio meter." Do not write "the operator should confirm that audio is configured appropriately". The [content pipeline guide](/guides/advanced/brand-content-scale/) contains a brief template that a collaborator can follow.
 
 ## Test the procedure on another person
 

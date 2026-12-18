@@ -66,7 +66,7 @@ Step 1 prevents the worst outcome, which is a stream that still looks live while
 
 Once a quarter, break something on purpose. Unplug the camera and reconnect the camera, then switch to the phone and stream for 5 minutes. Restart the router and time the recovery from the restart.
 
-Fifteen minutes, 4 times a year, and the failure becomes routine instead of catastrophic.
+Fifteen minutes, 4 times a year, and the failure becomes routine instead of catastrophic. What each part of the setup does is in [Cam setup: camera, light and microphone](/guides/starter/equipment-tech-setup/).
 
 ## Checklist
 

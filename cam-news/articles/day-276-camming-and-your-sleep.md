@@ -84,7 +84,7 @@ treatable causes that a schedule change will not fix.
 Night work is part of the job, and a perfect routine is not required. You need enough
 sleep to be a person on camera, which means protecting the window after a stream and
 defending 1 recovery day. Rest is part of doing the job well, and a tired stream rarely
-serves anyone.
+serves anyone. The [guide to money, payouts and burnout](/guides/starter/money-payouts-burnout/) covers the burnout signs and a pace you can keep.
 
 ## Checklist
 

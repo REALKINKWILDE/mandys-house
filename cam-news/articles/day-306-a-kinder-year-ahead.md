@@ -45,7 +45,7 @@ Choose 5 decisions, and make each decision small enough to keep during a bad wee
 4. Book 1 hour each month for money, including payouts, receipts, and tax records.
 5. Choose 1 support contact and message that person once a month, before you need help.
 
-An hours maximum is not a target, so stop and rest if you reach your maximum early.
+An hours maximum is not a target, so stop and rest if you reach your maximum early. The [revenue per hour calculator](/tools/revenue-per-hour/) turns an hours maximum into a monthly range.
 
 ## Do not promise yourself these things
 

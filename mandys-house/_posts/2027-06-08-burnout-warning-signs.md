@@ -63,7 +63,7 @@ conversation is enough to start.
 Take the break that you are already considering. Stripchat's StripScore article states
 that there are no penalties for taking days off and that your StripScore will not go
 down. The same article notes that fans tend to stick with models who stream often, so
-expect familiarity to recover over a few weeks.
+expect familiarity to recover over a few weeks. The [longevity and burnout guide](/guides/advanced/longevity-sustainability/) covers pacing and early warnings in more detail.
 
 Change 1 structural thing: a start time, a boundary, or a weekly ceiling on hours. Do not
 rebuild the whole plan in 1 evening.

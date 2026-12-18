@@ -60,7 +60,7 @@ This table is a decision table, not a recommendation.
 - Take breaks.
 - Stop when you want to stop, whatever was tipped.
 
-No platform rule requires these points. The points are your side of the arrangement, and the points make the feature sustainable rather than exhausting.
+No platform rule requires these points. The points are your side of the arrangement, and the points make the feature sustainable rather than exhausting. The [interactive toys and extensions guide](/guides/intermediate/interactive-toys-and-extensions/) covers setup, bots and the Tip Menu rule.
 
 ## The honest numbers
 

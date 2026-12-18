@@ -45,11 +45,11 @@ Sleep, days off, voice rest, movement, and contact with people outside work are 
 
 ## Check whether the slump is deeper than the season
 
-Sometimes January is not the cause of a quiet month at all. If low mood, worry, or exhaustion continues past the month, talk to someone qualified, because asking early is easier than recovering later. This article gives general guidance only and not a diagnosis of any kind.
+Sometimes January is not the cause of a quiet month at all. If low mood, worry, or exhaustion continues past the month, talk to someone qualified, because asking early is easier than recovering later. This article gives general guidance only and not a diagnosis of any kind. The [hard week resource](/resources/hard-week/) sets out what to check in a slow month and when to rest.
 
 ## Keep the room visible
 
-A quiet month is a poor reason to disappear from your own schedule. Keep your schedule published in the Broadcast Schedule, keep posting to your Feed now and then, and keep the same name on every surface. Viewers who return in February will look for the room that they remember.
+A quiet month is a poor reason to disappear from your own schedule. Keep your schedule published in the Broadcast Schedule, keep posting to your Feed now and then, and keep the same name on every surface. Viewers who return in February will look for the room that they remember. The [retention engineering guide](/guides/advanced/retention-engineering/) covers how to keep a community through a quiet month.
 
 ## Mistakes to avoid
 

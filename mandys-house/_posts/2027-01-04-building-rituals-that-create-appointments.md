@@ -9,7 +9,7 @@ description: "A schedule tells people when you are live, and a ritual gives them
 reading_time: 5
 layout: post
 ---
-A schedule tells people when you are live, and a weekly ritual gives them a reason to attend one particular night. Many accounts have the schedule and no ritual, so Tuesday and Thursday feel the same to a viewer.
+A schedule tells people when you are live, and a weekly ritual gives them a reason to attend one particular night. Many accounts have the schedule and no ritual, so Tuesday and Thursday feel the same to a viewer. How rituals sit inside retention is in [Retention systems: regulars, VIPs and renewals](/guides/advanced/retention-engineering/).
 
 ## What a ritual needs before you announce it
 

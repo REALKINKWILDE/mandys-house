@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Privacy"
+title: "Privacy and data use"
 subtitle: "What this site knows about you, which is almost nothing."
 description: "Mandy’s House privacy policy: no cookies, no ad tracking, local theme storage, Umami analytics, the Web3Forms contact form and the Buttondown newsletter."
 permalink: /privacy/

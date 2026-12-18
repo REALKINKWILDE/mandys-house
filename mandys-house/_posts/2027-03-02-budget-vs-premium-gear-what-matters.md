@@ -9,7 +9,7 @@ description: "A better camera rarely fixes a weak stream. Spend on the connectio
 reading_time: 4
 layout: post
 ---
-Gear talk usually centres on the camera, and the camera is rarely the thing that holds a stream back over a month. This article gives an order of spending that follows how viewers react to a stream.
+Gear talk usually centres on the camera, and the camera is rarely the thing that holds a stream back over a month. This article gives an order of spending that follows how viewers react to a stream. Each part of the setup is covered in [Cam setup: camera, light and microphone](/guides/starter/equipment-tech-setup/).
 
 ## The order of returns
 

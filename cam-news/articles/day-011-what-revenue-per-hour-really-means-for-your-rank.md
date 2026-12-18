@@ -73,7 +73,7 @@ hours and 1,200 tokens, so 200 tokens per hour. At USD 0.05 per token, the week 
 
 Now compare 3 streams of 4 hours each that earn the same 1,200 tokens. The total is still
 USD 60, and the hourly figure falls to USD 5 for 12 hours of work. The second week looks
-the same on a balance sheet and costs twice the time.
+the same on a balance sheet and costs twice the time. You can run your own hours and rates in the [revenue per hour calculator](/tools/revenue-per-hour/).
 
 ## The caveat
 

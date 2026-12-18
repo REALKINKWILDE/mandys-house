@@ -45,7 +45,7 @@ Evergreen content belongs somewhere that stays put:
 - Your gallery descriptions, which most people leave blank.
 - A guide you control, if you want to own the search traffic.
 
-Do not bury evergreen content in a feed. A feed scrolls, and a page stays.
+Do not bury evergreen content in a feed. A feed scrolls, and a page stays. The batching side is in [the content pipeline](/guides/advanced/brand-content-scale/).
 
 ## The 1-in-10 rule
 

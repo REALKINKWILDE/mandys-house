@@ -81,7 +81,7 @@ A course can cost less than a piece of equipment and stay useful for years.
 
 ## Set a rule
 
-Decide in advance what share of each payout can go back into the work. Example: a rule of 10% releases GBP 30 from a GBP 300 payout, after tax and after your own wage.
+Decide in advance what share of each payout can go back into the work. Example: a rule of 10% releases GBP 30 from a GBP 300 payout, after tax and after your own wage. The [cam income and records guide](/guides/intermediate/financial-management/) covers the tax reserve and the separate accounts first.
 
 Release that money only for the priorities you named. Review the percentage each quarter, because costs and income both move. A rule prevents both starvation and impulse buying.
 

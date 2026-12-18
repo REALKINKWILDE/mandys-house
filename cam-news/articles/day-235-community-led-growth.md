@@ -24,13 +24,13 @@ None of that is a campaign, because all of it is the result of a room where peop
 - Safety. The rules apply to everyone, including the people who spend the most, and a rule that bends for a big tipper is not a rule.
 - Room to take part: questions with easy answers, polls or a game that anybody can join.
 
-Remove any of the 4 conditions and the community becomes an audience again.
+Remove any of the 4 conditions and the community becomes an audience again. The [retention and community guide](/guides/starter/retention-community/) covers the schedule, rituals and names in more detail.
 
 ## Tools that support it
 
 Knights. Stripchat lets you appoint loyal viewers as Knights. The limit is 25, and only Ultimate users can be appointed. A Knight can mute another user in public chat for 24 hours and can unmute the user sooner. The Help Centre asks you to get the user's consent first, and the responsibility is real, so choose calm people.
 
-Blocked Words and Phrases. The filter hides messages that contain words you choose, in any language. You can add up to 300 words and phrases. The sender still sees their own message, and nobody else does. Use the filter for insults, your real name and your contact details.
+Blocked Words and Phrases. The filter hides messages that contain words you choose, in any language. You can add up to 300 words and phrases. The sender still sees their own message, and nobody else does. Use the filter for insults, your real name and your contact details. The [chat moderation guide](/guides/intermediate/chat-moderation/) covers moderators, the quiet room and personal details in chat.
 
 Who can chat. You can set your room so only registered users, users with tokens or everyone can chat. Use the strictest setting only when your room needs the strictest setting, because a new viewer who cannot say hello may not stay.
 

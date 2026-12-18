@@ -83,7 +83,7 @@ build on each other:
 6. Keep the stream times you posted.
 
 Build the outside route second. Once your profile holds visitors, extra traffic is worth
-having. Extra traffic on a weak profile leaves again.
+having. Extra traffic on a weak profile leaves again. The social funnel is covered in [content marketing and the social funnel](/guides/intermediate/content-social-funnel/).
 
 ## The mistake to avoid
 

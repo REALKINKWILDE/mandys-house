@@ -75,7 +75,7 @@ That is the cost, and the cost is worth stating plainly. People stop safety work
 
 The reason to keep going is not fear. Each item you close stays closed, and after 2 or 3 years you have a setup that is hard to break into by accident.
 
-An account with no plan collects small exposures. An account with a review every 3 months does not. You only see the difference when something goes wrong, which is exactly when the difference matters.
+An account with no plan collects small exposures. An account with a review every 3 months does not. You only see the difference when something goes wrong, which is exactly when the difference matters. The [guide to OpSec as a system](/guides/staying-safe/online/opsec-as-a-system/) covers the routine that keeps a setup working between reviews.
 
 ## If the year was bad
 

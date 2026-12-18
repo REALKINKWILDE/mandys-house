@@ -40,7 +40,7 @@ night of your own.
 ## What to compare instead
 
 Compare with your own baseline: 4 weeks ago, 3 months ago, 1 year ago. Those figures are
-the only figures measured under the same conditions as yours.
+the only figures measured under the same conditions as yours. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) shows which numbers to read each week.
 
 3 numbers are enough:
 
@@ -66,7 +66,7 @@ see rather than the numbers that pay.
 
 Comparison also makes a normal night feel like a bad night. A quiet Tuesday in your room
 has not changed because another room was busy, and the only thing that changed is what you
-looked at.
+looked at. The [longevity and career sustainability guide](/guides/advanced/longevity-sustainability/) covers comparison and luck in more detail.
 
 ## 5 rules
 

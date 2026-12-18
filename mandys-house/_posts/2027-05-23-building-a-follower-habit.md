@@ -66,7 +66,7 @@ regulars has a working room.
 3. Ask after a good moment, because a request makes sense when something just landed.
 4. Give the viewer a reason first, because a follow usually follows value rather than the other way round.
 
-A simple sentence works. "If you want a message when I am live, the heart does that."
+A simple sentence works. "If you want a message when I am live, the heart does that." The [guide to asking for the follow without begging](/news/how-to-ask-for-the-follow-without-begging/) has more lines like this one.
 
 ## What harms the request
 
@@ -92,7 +92,7 @@ Schedule on your profile, say the days aloud in the room, and keep both accurate
 - Attendance, because a full room after a notification means the list is working.
 - Return rate, which asks how many of last month's payers came back, and this check is the real 1.
 
-Followers who never return are a number, and followers who return are an audience.
+Followers who never return are a number, and followers who return are an audience. The [retention and community guide](/guides/starter/retention-community/) covers the small rituals behind that return.
 
 ## Common mistakes
 

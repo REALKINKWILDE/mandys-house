@@ -24,7 +24,7 @@ Value is not only a nice photo. Value is anything the viewer gets without spendi
 - A good image, because a strong picture is a real category of value.
 - Company, because a chat stream where the conversation is the point also gives something.
 
-The test is simple: could someone describe what they got from the post? "I learned where to put the light" is value, and "she posted again" is not value.
+The test is simple: could someone describe what they got from the post? "I learned where to put the light" is value, and "she posted again" is not value. The mix of value and promotion across a whole plan is in [Content marketing and the social funnel](/guides/intermediate/content-social-funnel/).
 
 ## What counts as promotion in a post
 

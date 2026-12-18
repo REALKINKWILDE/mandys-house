@@ -61,7 +61,7 @@ Geo-blocking is a limited control, and it does not guarantee anonymity:
 - Viewers can copy and share content.
 - Geo-blocking does nothing about search engines.
 
-Use the setting, but do not treat it as a shield.
+Use the setting, but do not treat it as a shield. The [safety and privacy basics guide](/guides/starter/legal-privacy-safety/) covers the wider set of checks.
 
 ## Run the search test
 

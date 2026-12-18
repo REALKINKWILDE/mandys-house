@@ -72,7 +72,7 @@ resolution to the site setting so the image does not stretch.
   browser settings.
 
 Do not diagnose a fault in front of an audience if you can avoid it. Fix the fault before
-you start the broadcast.
+you start the broadcast. The [stream troubleshooting decision tree](/resources/stream-troubleshooting/) covers more faults, including OBS and mobile.
 
 ## Check from the viewer side
 

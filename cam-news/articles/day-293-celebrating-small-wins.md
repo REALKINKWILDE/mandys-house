@@ -70,7 +70,7 @@ Stripchat provides earnings statistics and payout reports. Use those reports to 
 that you can measure and defend. Examples include a steadier floor, a better average per
 hour, or a lower share of hours with no tips. Those measures matter more than a single peak
 night that may never repeat. Choose 1 measure per month, because 1 measure is easy to check
-and hard to argue with.
+and hard to argue with. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) shows which numbers are worth tracking.
 
 ## Common mistakes
 

@@ -52,7 +52,7 @@ A simple split keeps the arrangement fair between the 2 people in the shoot.
 - Each person posts the images they appear in, from their own account.
 - Each person credits the other once, in the caption or the panel description.
 - Nobody posts the other person's solo material without a specific yes for that file.
-- Nobody sells a joint set without agreeing the split in writing first.
+- Nobody sells a joint set without agreeing the split in writing first. The full agreement checklist is in [the collaborations guide](/guides/intermediate/collaborations-cross-promo/).
 
 If money changes hands between you, record the amount and the date before the shoot. The phrase "we will agree the details later" is how friendships end, so record the details first.
 

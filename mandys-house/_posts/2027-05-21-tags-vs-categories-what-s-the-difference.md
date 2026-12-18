@@ -80,7 +80,7 @@ the room.
 - People hide Grey users to fix a spending problem, but Stripchat notes that hiding Grey messages may reduce chat activity and does not raise spend.
 
 Each system solves 1 problem. Using 1 system for another explains a lot of weeks that
-feel like nothing is working.
+feel like nothing is working. The [guide to tags, topics and categories](/news/seo-marketing-part-4-tags-topics-and-categories-done-right/) sets out where each field appears.
 
 ## Common mistakes
 

@@ -60,7 +60,7 @@ Two ideas you can test:
 | 4 | Large | The ambitious reward |
 | 5 | Large | Kept in reserve, often unused |
 
-The first goal is not for income. Its job is to show viewers that the bar can move.
+The first goal is not for income. Its job is to show viewers that the bar can move. Goal design is covered in [building Goals that fill](/guides/intermediate/goal-progression/).
 
 ## Framing that stays honest
 

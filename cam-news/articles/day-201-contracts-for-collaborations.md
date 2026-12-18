@@ -67,7 +67,7 @@ You do not need a document. A message like this is enough:
 
 > "Confirming: shoot Saturday, red set, the scenes on this list, nothing else. You are verified on my account. I will publish to my gallery and one teaser clip. You can post stills to your social accounts with credit. Neither of us sells it anywhere else. If either of us wants it removed, 7 days from asking. Split of any sales: 50/50. Is that right?"
 
-That message is a contract. If the other person replies "yes", you have one.
+That message is a contract. If the other person replies "yes", you have one. The [guide to collaborations](/guides/intermediate/collaborations-cross-promo/) covers partner checks, written terms and fair promotion.
 
 ## When to get legal advice
 

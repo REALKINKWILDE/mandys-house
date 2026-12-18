@@ -79,7 +79,7 @@ Epic Goal section count toward the Epic Goal, and Stripchat says you receive tho
 immediately. The article states that the amount starts at 2,000 tokens.
 
 An Epic Goal suits a larger aim, such as new equipment or a specific show. An Epic Goal
-should not replace a short Goal that your current audience can finish this week.
+should not replace a short Goal that your current audience can finish this week. A printable planner for a short ladder of Goals is in the [Goal progression templates](/resources/goal-progression-templates/).
 
 ## Rotate the Goal
 

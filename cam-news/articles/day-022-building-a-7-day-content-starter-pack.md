@@ -89,7 +89,7 @@ by silence.
 ## Measure the week
 
 After 7 days, note which type of asset brought the most profile clicks and follows. Make
-more of that type, and stop making the format that nobody engaged with.
+more of that type, and stop making the format that nobody engaged with. The full pipeline is in [batching and a style guide](/guides/advanced/brand-content-scale/).
 
 ## Common mistakes
 

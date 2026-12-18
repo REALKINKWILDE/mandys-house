@@ -9,7 +9,7 @@ description: "Colour grading sounds like a paid professional step. Most of what 
 reading_time: 3
 layout: post
 ---
-Colour grading sounds like a professional step with a professional price. In practice, most of what makes a stream look polished is correction rather than grading, and correction is free in OBS.
+Colour grading sounds like a professional step with a professional price. In practice, most of what makes a stream look polished is correction rather than grading, and correction is free in OBS. Light and camera angle decide most of the result, and both are in [Stream setup: light, camera angle and sound](/guides/intermediate/stream-production/).
 
 ## The difference between correction and grading
 

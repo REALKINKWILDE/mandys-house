@@ -95,7 +95,7 @@ short-video platform, is a common waste of effort. Each platform's culture is di
 ## A practical rule
 
 Write the caption first. Then add tags that describe what is already in the post. If a tag
-needs an explanation, delete the tag.
+needs an explanation, delete the tag. Cross-platform posting is covered in [content marketing and the social funnel](/guides/intermediate/content-social-funnel/).
 
 ## Checklist
 

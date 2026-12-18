@@ -17,9 +17,12 @@ Stripchat's [payment methods and options page](https://support.stripchat.com/hc/
 
 The same page says payouts go out weekly, usually on Tuesday. The same page warns that Ethereum, USD Coin and Tether payouts may arrive through smart contracts. Check that your wallet accepts those transfers before you choose them.
 
-Your Payment Settings show what you can use. Open the page, read the list and check the minimum for your method. Methods, minimums, fees and delivery times can change, so read the current page rather than an old post.
+Your Payment Settings show what you can use. Our [payout methods reference](/resources/payout-methods/)
+explains the options in plain words. Open the page, read the list and check the minimum for
+your method. Methods, minimums, fees and delivery times can change, so read the current page rather than an old post.
 
-Do not assume crypto is available, and do not assume crypto is unavailable. Do not act on advice written for another country. Remember also the platform rule: accepting payment other than tokens for platform activity is prohibited, whatever the currency.
+Do not assume crypto is available, and do not assume crypto is unavailable. Do not act on advice written for another country. Remember also the platform rule: [payment other than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens)
+for platform activity is prohibited, whatever the currency (checked 17 December 2026).
 
 ## What crypto does offer
 
@@ -41,7 +44,8 @@ Chargeback protection. Card payments can be disputed, while a crypto payment is 
 
 ## The tax question
 
-This article gives general information, not tax advice. Stripchat says models are responsible for declaring their earnings and filing their own tax forms. You can download a payout report from the Payments History page.
+This article gives general information, not tax advice. Stripchat says models are responsible for declaring their earnings and filing their own tax forms. You can [download a payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report)
+from the Payments History page (checked 17 December 2026).
 
 If you receive income in crypto, your records need more detail, not less. Keep the date, the amount and the value at the time of receipt. Local rules vary, so ask a qualified adviser in your country once rather than guessing.
 
@@ -81,7 +85,4 @@ Income depends more on your prices, your conversion and your retention. Spend yo
 ## Sources
 
 - Stripchat Help Centre — [Stripchat payment methods and options: frequency and minimum amounts](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (checked 17 December 2026).
-- Stripchat Help Centre — [Payout timing by providers](https://support.stripchat.com/hc/en-us/articles/4410734341137-Payout-timing-by-providers) (checked 17 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
 - Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).
-- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).

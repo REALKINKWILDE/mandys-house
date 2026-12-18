@@ -44,7 +44,7 @@ felt and flexible.
 Your content floor and your Tip Menu are connected. Stripchat says that once you receive a
 Tip Menu payment, you are obliged to perform the activity. The Community Guidelines add
 that you should list only items you are confident you can perform. A request outside the
-menu is your choice, so the safest floor is a menu that already stops where you stop.
+menu is your choice, so the safest floor is a menu that already stops where you stop. The [Tip Menu templates](/resources/tip-menu-templates/) are a starting list you can trim to match your content floor.
 
 ## How to make the rules hold
 

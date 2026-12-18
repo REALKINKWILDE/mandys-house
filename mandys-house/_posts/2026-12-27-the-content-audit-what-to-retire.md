@@ -9,7 +9,7 @@ description: "Old content is not neutral. It teaches new visitors what to expect
 reading_time: 4
 layout: post
 ---
-Old content is not neutral. Old content sits on your profile and tells new visitors what you are like, and old content often tells them the wrong thing. An old price, an old look or a schedule you stopped keeping all send the wrong message. An audit takes an afternoon and fixes a dozen small problems.
+Old content is not neutral. Old content sits on your profile and tells new visitors what you are like, and old content often tells them the wrong thing. An old price, an old look or a schedule you stopped keeping all send the wrong message. An audit takes an afternoon and fixes a dozen small problems. How to read the results each month is in [Cam analytics: a 20-minute weekly review](/guides/intermediate/analytics-experimentation/).
 
 ## What to audit
 

@@ -91,7 +91,9 @@ image connects a clip on 1 site to a profile on another.
 
 Stripchat says a background photo or video has a positive effect on StripScore. Add a
 background, and keep the cover image current. Both the background and the cover sit beside
-the avatar, and both are reviewed under the same image guidelines.
+the avatar, and both are reviewed under the same image guidelines. Our guide to
+[building a profile that gets found](/guides/starter/build-your-profile/) covers the other
+parts of the header.
 
 ## Checklist
 
@@ -108,5 +110,3 @@ the avatar, and both are reviewed under the same image guidelines.
 
 - Stripchat Help Centre — [Profile and Cover image upload guidelines](https://support.stripchat.com/hc/en-us/articles/4410734448401-Profile-and-Cover-image-upload-guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 17 December 2026).
-- Stripchat Help Centre — [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 17 December 2026).

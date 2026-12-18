@@ -26,7 +26,7 @@ Contest and the Hall of Fame.
 
 StripPoints are not StripScore. Stripchat does not list StripPoints or contest
 placement among the StripScore factors, so a high placing does not add points to your
-score.
+score. The [comparison of StripScore, StripPoints and contests](/news/stripscore-vs-strippoints-vs-contests-what-s-the-difference/) covers the same difference.
 
 ## Where the 2 systems touch
 

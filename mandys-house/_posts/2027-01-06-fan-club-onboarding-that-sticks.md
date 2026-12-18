@@ -9,7 +9,7 @@ description: "New Fan Club members leave early when week one gives them nothing 
 reading_time: 5
 layout: post
 ---
-Most Fan Club subscribers who leave do so early in the subscription, in the first month. The subscriber pays, receives nothing the subscriber can name, and decides the badge was enough. The first week decides whether the subscription lasts into a 2nd month or ends there.
+Most Fan Club subscribers who leave do so early in the subscription, in the first month. The subscriber pays, receives nothing the subscriber can name, and decides the badge was enough. The first week decides whether the subscription lasts into a 2nd month or ends there. The full subscription system is in [Fan Club: build subscription income that renews](/guides/intermediate/fanclub-recurring-revenue/).
 
 ## What the subscriber asks in week one
 

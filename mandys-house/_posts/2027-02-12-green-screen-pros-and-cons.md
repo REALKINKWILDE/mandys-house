@@ -25,7 +25,7 @@ That list is a real lighting setup, and the setup is not a blanket and a filter.
 
 ## The benefits of a green screen
 
-You can choose any background, from a plain colour to a themed set. You can hide your real room, which matters if the room is identifiable from a door or a window. You get the same backdrop every night, and a colour field is easy to recognise. A small room can also look like a studio.
+You can choose any background, from a plain colour to a themed set. You can hide your real room, which matters if the room is identifiable from a door or a window. You get the same backdrop every night, and a colour field is easy to recognise. A small room can also look like a studio. The privacy side of that choice is in [Cam safety, privacy and legal basics](/guides/starter/legal-privacy-safety/).
 
 Privacy is the strongest reason for a green screen. If your room shows your life, a keyed background separates your work identity from your home.
 

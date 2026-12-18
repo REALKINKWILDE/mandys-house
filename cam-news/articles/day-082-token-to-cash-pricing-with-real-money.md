@@ -73,7 +73,7 @@ Complete this worksheet once a quarter. Record monthly tokens, gross monthly inc
 
 ## The tax part in one paragraph
 
-Stripchat's Help Centre says that models are responsible for declaring their earnings and filing their own tax returns. Tax rules vary by country, so this article cannot give you a figure. Open Payments History and send the payout report to your email, then keep the PDF. Keep the gross figure separate from the net figure, and ask a qualified local professional once rather than fixing a problem later.
+Stripchat's Help Centre says that models are responsible for declaring their earnings and filing their own tax returns. Tax rules vary by country, so this article cannot give you a figure. Open Payments History and send the payout report to your email, then keep the PDF. Keep the gross figure separate from the net figure, and ask a qualified local professional once rather than fixing a problem later. The tax reserve and record keeping are covered in [records, tax and payouts](/resources/tax-and-records/).
 
 ## Four token amounts in money
 

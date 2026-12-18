@@ -9,7 +9,7 @@ description: "A boundary is harder to hold with a regular, because a relationshi
 reading_time: 5
 layout: post
 ---
-A regular who oversteps is harder to handle than a stranger, because there is a relationship to protect and money is involved. The boundary must be clear, and the boundary must be the same for everyone in the room.
+A regular who oversteps is harder to handle than a stranger, because there is a relationship to protect and money is involved. The boundary must be clear, and the boundary must be the same for everyone in the room. Short scripts for awkward requests are in [When to say no: scripts for awkward requests](/news/when-to-say-no-scripts-for-awkward-requests/).
 
 ## What an overstep looks like
 

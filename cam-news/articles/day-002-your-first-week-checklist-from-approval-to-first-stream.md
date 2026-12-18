@@ -90,7 +90,7 @@ those viewers a page that is ready for them.
 - Long streams that you schedule to prove a point.
 
 Week one is for the habit and the setup, because a routine helps only if you can sustain
-it.
+it. A printable version of the plan is in the [first-week checklist](/resources/first-week/).
 
 ## Checklist
 

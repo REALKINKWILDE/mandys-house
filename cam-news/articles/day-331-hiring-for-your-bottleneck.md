@@ -31,7 +31,7 @@ Many problems that begin with "I need to hire" end at step 1 or step 2.
 
 ## Design the role around output
 
-A role is a set of deliverables with a date, so describe the work in those terms. Example: "2 clips each week, captioned, delivered by Thursday evening." Another example is "moderation cover on Tuesday and Saturday evenings from 19:00".
+A role is a set of deliverables with a date, so describe the work in those terms. Example: "2 clips each week, captioned, delivered by Thursday evening." Another example is "moderation cover on Tuesday and Saturday evenings from 19:00". The [content pipeline guide](/guides/advanced/brand-content-scale/) covers how to write a brief with a clear output and deadline.
 
 Set the hours and the rate from the deliverables, and not the other way round. Write the brief down even if you hire someone you already know, because a brief says what success looks like before anyone is paid.
 

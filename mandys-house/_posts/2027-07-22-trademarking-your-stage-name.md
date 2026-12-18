@@ -83,7 +83,7 @@ Enforcement is separate work, and it is often expensive, so plan for it.
 - Use takedown routes for content that is used without your permission.
 - Keep evidence such as screenshots with dates, links, and context.
 
-Stripchat offers a copyright takedown service in Settings and Privacy, and Stripchat says a third-party company runs the service. Stripchat says that removal can take a few months and that it has no control over the requests. Takedown is not a guaranteed result, so plan for partial success.
+Stripchat offers a copyright takedown service in Settings and Privacy, and Stripchat says a third-party company runs the service. Stripchat says that removal can take a few months and that it has no control over the requests. Takedown is not a guaranteed result, so plan for partial success. The [takedown and leak response pack](/resources/takedown-and-leaks/) has templates for a takedown request.
 
 ## Costs and upkeep
 

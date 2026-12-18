@@ -36,7 +36,7 @@ Open the earnings page and select the Paying Users tab, where Stripchat lists yo
 
 You can search for a username, and you can filter the page by period. The filters cover the current month, the previous 4 months and lifetime, and Stripchat updates the statistics every 24 hours.
 
-Look for names that appear in more than one month, because those names are your returning viewers. The size of that group matters more than one good night.
+Look for names that appear in more than one month, because those names are your returning viewers. The size of that group matters more than one good night. The system built on returning viewers is in [Retention systems: regulars, VIPs and renewals](/guides/advanced/retention-engineering/).
 
 ## What retention measures
 

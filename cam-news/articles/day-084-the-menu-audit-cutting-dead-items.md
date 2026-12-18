@@ -61,7 +61,7 @@ The same activity becomes 3 different products. If 1 description sells, you have
 
 There is no correct number, only a correct test. A viewer should be able to read the whole menu and want 1 thing from the list.
 
-If reading your menu takes more than 20 seconds, the menu is too long for the room you have. Keep a "maybe" list of cut items with the month you cut each item, because some items return when your audience changes.
+If reading your menu takes more than 20 seconds, the menu is too long for the room you have. Keep a "maybe" list of cut items with the month you cut each item, because some items return when your audience changes. Templates for a shorter list are in the [Tip Menu templates](/resources/tip-menu-templates/).
 
 ## The quarterly deep audit
 

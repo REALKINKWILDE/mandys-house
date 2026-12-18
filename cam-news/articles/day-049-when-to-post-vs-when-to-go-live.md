@@ -82,7 +82,7 @@ audience.
 5. Move 1 stream by an hour and compare again.
 
 4 weeks is slow. 4 weeks is also the only method that produces a number about your audience
-rather than somebody else's audience.
+rather than somebody else's audience. Recording what you test is covered in [one change at a time](/guides/advanced/data-experimentation-scale/).
 
 ## Test your posting time too
 

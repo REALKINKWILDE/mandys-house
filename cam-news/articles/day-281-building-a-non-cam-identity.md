@@ -78,7 +78,7 @@ feel like a performance too.
 The 2 topics overlap more than they look. The more separate your personal life is, the
 less there is to leak. You can treat that as a benefit rather than as the reason. The
 reason is simpler: you are a person who does a job, rather than a job that happens to a
-person.
+person. The [safety and privacy basics guide](/guides/starter/legal-privacy-safety/) covers identity separation in more detail.
 
 ## If you cannot name 1 thing
 

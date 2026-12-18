@@ -53,7 +53,7 @@ Gallery albums. Stripchat lets you price photo albums and video galleries from 1
 
 Fan Club tiers. Stripchat offers 3 tiers: Soldier, Lord and Prince. A higher tier should contain more than a lower tier, not only cost more. We recommend giving every tier at least one benefit that the lower tier does not include.
 
-Private shows. A longer booking can be a bundle of time. Take care not to discount so far that a short booking looks unreasonable.
+Private shows. A longer booking can be a bundle of time. Take care not to discount so far that a short booking looks unreasonable. The wider ladder of offers is in [offer architecture](/guides/intermediate/offer-architecture/).
 
 ## Three questions before you add a bundle
 

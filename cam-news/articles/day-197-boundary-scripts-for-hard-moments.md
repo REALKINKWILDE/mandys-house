@@ -94,7 +94,7 @@ Do not apologise for the boundary itself, because "Sorry, but" weakens the sente
 
 Repeat the same words, because new wording sounds like a new offer.
 
-Then act. Change the subject or use mute, because a boundary with no action behind the boundary is only a suggestion.
+Then act. Change the subject or use mute, because a boundary with no action behind the boundary is only a suggestion. The [chat moderation guide](/guides/intermediate/chat-moderation/) covers muting, banning and boundary scripts in more detail.
 
 ## When the script does not work
 

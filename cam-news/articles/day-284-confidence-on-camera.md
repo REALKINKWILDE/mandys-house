@@ -52,7 +52,7 @@ Sit at a desk or table rather than on a bed, because a table gives you posture a
 - An easy question gives you something to ask.
 - A plan for the middle fills the moment when nobody knows what happens next.
 
-Improvising for 3 hours needs a lot of confidence, and a format needs much less.
+Improvising for 3 hours needs a lot of confidence, and a format needs much less. The [first broadcast guide](/guides/starter/first-broadcast/) has an opening script and a short routine for a quiet room.
 
 ## When something fails
 

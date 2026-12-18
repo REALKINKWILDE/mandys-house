@@ -22,7 +22,7 @@ tokens per hour have been flat for 8 weeks, your StripScore has little reason to
 
 That gives you the first question to ask: is the plateau in the score, or in the
 figure that feeds the score? Compare 8 weeks of tokens per hour before you blame
-anything else.
+anything else. The article on [what revenue per hour really means for your rank](/news/what-revenue-per-hour-really-means-for-your-rank/) covers the measure behind the score.
 
 ## A simple model of the hourly figure
 
@@ -80,7 +80,7 @@ questions.
 - Do not double your hours, because doubling hours lowers the hourly figure you are trying to raise.
 - Do not discount, because a plateau is not an emergency.
 - Do not compare your room with a public number, because another model's history and costs are invisible to you.
-- Do not treat a plateau as failure. A level you would have been pleased with 1 year ago is a success having a quiet month.
+- Do not treat a plateau as failure. A level you would have been pleased with 1 year ago is a success having a quiet month. The article on [testing one price change at a time](/news/testing-one-price-change-at-a-time/) covers the pricing version of that change.
 
 ## When the plateau is the answer
 

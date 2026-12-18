@@ -52,7 +52,7 @@ For every shoot or collaboration, keep:
 - The consent note for anything unusual.
 - The date and the places where the content was published.
 
-We recommend keeping these records for as long as the content exists, plus 1 year, because consent is hard to reconstruct 2 years later.
+We recommend keeping these records for as long as the content exists, plus 1 year, because consent is hard to reconstruct 2 years later. The [guide to collaborating in person](/guides/staying-safe/in-person/collaborating-in-person/) covers the agreement side of a shoot.
 
 ## A simple record
 

@@ -9,7 +9,7 @@ description: "A new camera, microphone or desk layout brings at least one fault.
 reading_time: 5
 layout: post
 ---
-A new camera, a new microphone or a moved desk brings at least 1 fault with it on the first night of use. Test the rig alone first, so a viewer does not find the fault for you during a live show at home.
+A new camera, a new microphone or a moved desk brings at least 1 fault with it on the first night of use. Test the rig alone first, so a viewer does not find the fault for you during a live show at home. The short version before every stream is in [The 5-minute pre-stream test that prevents disasters](/news/the-5-minute-pre-stream-test-that-prevents-disasters/).
 
 ## Record first and broadcast later
 

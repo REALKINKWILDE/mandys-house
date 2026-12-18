@@ -71,7 +71,7 @@ All 5 ideas give something before they ask for anything.
 
 Point each thread at 1 place. The place can be your profile, a guide you wrote, or a single
 album. A thread with 3 links sends the reader nowhere. A thread with 1 link tells the reader
-exactly what to do next.
+exactly what to do next. Where the click should land is covered in [the teaser to profile funnel](/news/the-teaser-to-profile-funnel/).
 
 ## The platform line
 

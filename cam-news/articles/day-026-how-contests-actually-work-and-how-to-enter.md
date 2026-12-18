@@ -69,7 +69,7 @@ already too long. Boost Time is a reason to move a stream you had planned.
 A contest is short, and StripScore is the long picture. Stripchat says revenue is roughly 50
 to 80% of StripScore. The rest comes from your profile, stream quality, Tip Menu, Goal,
 Topic, galleries and Private Show Rating. A good contest can add to the revenue part. A good
-contest cannot replace the rest.
+contest cannot replace the rest. The score factors are explained in [how to rank higher on Stripchat](/guides/starter/understanding-stripscore/).
 
 ## Where the money appears
 

@@ -37,7 +37,7 @@ We recommend asking a qualified adviser which debt to pay first. A general princ
 
 ## Retirement is a separate gap
 
-Self-employed work rarely comes with a pension from an employer. That gap is a reason to ask about local options, such as a state scheme or a private account, before the gap grows.
+Self-employed work rarely comes with a pension from an employer. That gap is a reason to ask about local options, such as a state scheme or a private account, before the gap grows. The [cam income and records guide](/guides/intermediate/financial-management/) covers the account and tax reserve side in more detail.
 
 Small and regular beats large and rare. Start with an amount you can keep when a month is quiet, and raise it when the average improves.
 
@@ -63,7 +63,7 @@ The goal of the meeting is a plan you understand. If an explanation is unclear, 
 
 Use the [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) for your income records. Stripchat's tax article says that models declare their own earnings and file their own returns, so keep those records with your own notes.
 
-For the yearly budget structure, read [Money mindset for irregular income](/news/money-mindset-for-irregular-income/). For a wider reference, see [Financial management](/guides/intermediate/financial-management/).
+For the yearly budget structure, read the [business model and strategy guide](/guides/advanced/business-model-strategy/). For a wider reference, see [Financial management](/guides/intermediate/financial-management/).
 
 ## What not to do
 

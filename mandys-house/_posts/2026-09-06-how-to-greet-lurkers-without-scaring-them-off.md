@@ -49,7 +49,7 @@ type in your room.
 Check your settings before you blame the audience. Stripchat says that hiding messages
 from Grey users can reduce chat activity in the room. Grey users are accounts with no
 tokens, so a room with hidden messages can look empty when it is not. Stripchat says only
-you lose the sight of those messages, because other viewers still see them.
+you lose the sight of those messages, because other viewers still see them. Our guide to [hosting a quiet room and moderating chat](/guides/intermediate/chat-moderation/) covers chat settings and boundaries.
 
 ## A greeting is not a sales pitch
 

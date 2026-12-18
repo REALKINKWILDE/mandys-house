@@ -6,7 +6,7 @@ category: "Industry Updates"
 category_slug: industry-updates
 day: 219
 description: "Someone declares every few months that AI will replace live camming. The claim deserves examination, because part of it is true and the rest is informative."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 Every few months someone says artificial intelligence (AI) will replace live camming. The claim is worth examining, because part of the claim is true. The part that is not true tells you what you are selling.
@@ -49,7 +49,7 @@ What holds up there is not bigger production. What holds up there is depth of re
 - Accessibility: automatic captions that you then correct.
 - Learning: an explanation of a setting, a term or an error message.
 
-The test for any use is simple. Does the tool save your time, or does the tool replace your judgement? Saving time is fine, while replacing judgement is how an account starts to sound like every other account.
+The test for any use is simple. Does the tool save your time, or does the tool replace your judgement? Saving time is fine, while replacing judgement is how an account starts to sound like every other account. The [Digital Twin guide](/guides/myclub/myclub-digital-twin/) covers the AI tool My.Club offers and how to keep control of your photos.
 
 ## What not to do
 

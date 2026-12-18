@@ -31,7 +31,7 @@ The audience arrives slowly. Regulars appear one at a time, and regulars stay lo
 
 None of that depends on how a platform ranks rooms, because that behaviour is how people behave.
 
-Stripchat's own StripScore page makes the same point from a different direction. The page says there are no penalties for taking days off. The page adds that fans tend to stick with models who stream often and regularly. The score ignores your holiday, while your audience notices the holiday.
+Stripchat's own StripScore page makes the same point from a different direction. The page says there are no penalties for taking days off. The page adds that fans tend to stick with models who stream often and regularly. The score ignores your holiday, while your audience notices the holiday. The [guide to StripScore](/guides/starter/understanding-stripscore/) explains the published factors behind that score.
 
 ## 4 questions before you copy a trend
 
@@ -66,7 +66,7 @@ Without those 4 things, a trend distracts you from the real bottleneck. With the
 
 Novelty fades by definition, because the second time is less new than the first. Novelty also attracts viewers who came for the format rather than for you, and those viewers leave with the format.
 
-An account built on novelty has to reinvent itself every month. An account built on consistency has to appear on the same night.
+An account built on novelty has to reinvent itself every month. An account built on consistency has to appear on the same night. This series makes the same case in [Why consistency beats virality](/news/why-consistency-beats-virality/).
 
 ## How to tell you are chasing a trend
 

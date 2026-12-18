@@ -62,7 +62,7 @@ The pattern is that the offer extends the activity the viewer already enjoys. Th
 
 The biggest improvement to upselling is not a better line. A clearer menu does more work than any line. Stripchat's Tip Menu is interactive: a viewer selects an activity and pays for it at the same time. You must perform the activity after you receive the Tip Menu payment.
 
-A clear menu lets you say "it is on the menu" and then continue the show. You do not need to negotiate, discuss prices or repeat the request.
+A clear menu lets you say "it is on the menu" and then continue the show. You do not need to negotiate, discuss prices or repeat the request. The wider ladder of offers is in [offer architecture](/guides/intermediate/offer-architecture/).
 
 ## Five lines to keep ready
 

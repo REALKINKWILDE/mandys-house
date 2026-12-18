@@ -41,7 +41,7 @@ The Help Centre also notes a limit of 6 people on one account. Models can hold s
 - Money stays vague, which is where friendships break.
 - Limits differ, and a boundary becomes an argument on camera.
 
-None of those problems solves itself with goodwill. Most of them are solved before the first stream, in writing.
+None of those problems solves itself with goodwill. Most of them are solved before the first stream, in writing. The [couples as a business guide](/guides/intermediate/couples-as-a-business/) covers duo rates, money splits and the written agreement.
 
 ## Write the agreement before the first stream
 
@@ -63,7 +63,7 @@ Category is one thing, and distinctiveness is another. There are 3 places to loo
 2. A manner: your tone, your pace and your kind of humour.
 3. Your own life: your interests, your history and the details only you have.
 
-The third place is hardest to copy. Somebody can read your menu and repeat your format, but nobody can repeat your history.
+The third place is hardest to copy. Somebody can read your menu and repeat your format, but nobody can repeat your history. The [guide to finding your niche and persona](/guides/intermediate/persona-brand-positioning/) covers that work.
 
 ## Test a niche in 8 weeks
 

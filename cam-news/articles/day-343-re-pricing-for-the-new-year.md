@@ -61,7 +61,7 @@ When the date arrives, change the price sheet and the matching page on the same 
 
 The menu rule does not bend for a higher price. A listed item stays a promise at any price, and an act you cannot perform is still not acceptable. If a paid request is beyond your limits, ask support how the refund process works.
 
-A temporary discount has 2 limits on the Help Centre page. You can set 1 in each 24 hours, and you cannot cancel it while the offer runs. Keep your written minimum beside the discount plan. For the full decision checklist, read [When to raise prices](/news/when-to-raise-prices/).
+A temporary discount has 2 limits on the Help Centre page. You can set 1 in each 24 hours, and you cannot cancel it while the offer runs. Keep your written minimum beside the discount plan. For the full decision checklist, read the [pricing tests guide](/guides/intermediate/advanced-pricing/).
 
 ## Read the year in December
 

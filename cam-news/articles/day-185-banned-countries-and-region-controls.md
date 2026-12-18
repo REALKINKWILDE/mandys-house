@@ -25,7 +25,7 @@ Stripchat's help page states a cost, because enabling geo-blocking may have a ne
 - Geo-blocking does not stop screenshots, recordings or a repost on another site.
 - Geo-blocking is not anonymity, so treat geo-blocking as a filter.
 
-If your safety depends on nobody in one country seeing you, geo-blocking alone is not enough. Use a full privacy setup as well, with separate accounts and a clean frame.
+If your safety depends on nobody in one country seeing you, geo-blocking alone is not enough. Use a full privacy setup as well, with separate accounts and a clean frame. The [guide to OpSec as a system](/guides/staying-safe/online/opsec-as-a-system/) sets out the full setup.
 
 ## Choose what to block
 

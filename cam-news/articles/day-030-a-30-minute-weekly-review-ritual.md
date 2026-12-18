@@ -88,7 +88,7 @@ records for tax. Stripchat states that models file their own tax returns.
 
 A review without a change is only a diary. Choose 1 adjustment, test the adjustment next
 week, and check whether the number you expected to move did move. If the number did not
-move, you learned something useful anyway.
+move, you learned something useful anyway. The same review is written out step by step in [a 20-minute weekly review](/guides/intermediate/analytics-experimentation/).
 
 ## Common mistakes
 

@@ -60,7 +60,7 @@ Download the report every month, because 12 small files are easier to handle tha
 
 Keep a ledger. A spreadsheet or an app with gross, expenses and a running total is enough, and the ledger takes about 10 minutes a month.
 
-Use a separate bank account, because work income in one account makes everything simpler. A separate account also makes a review of your records simpler if one ever happens.
+Use a separate bank account, because work income in one account makes everything simpler. A separate account also makes a review of your records simpler if one ever happens. The [financial management guide](/guides/intermediate/financial-management/) covers the separate account and the monthly close.
 
 Move money to savings as it arrives. The percentage to set aside is a local question, but the habit works everywhere.
 
@@ -95,7 +95,7 @@ Running total: ______
 Notes: ______
 ```
 
-The template has 6 lines a month. It takes 10 minutes and turns a January emergency into a simple spreadsheet.
+The template has 6 lines a month. It takes 10 minutes and turns a January emergency into a simple spreadsheet. The [records and tax resource](/resources/tax-and-records/) has the same fields ready to copy.
 
 ## Checklist
 

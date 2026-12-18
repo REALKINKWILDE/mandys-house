@@ -9,7 +9,7 @@ description: "Asking why someone left can teach you a lot. It can also feel like
 reading_time: 4
 layout: post
 ---
-You can learn a lot from 1 question to a viewer who left, and you can also make that person uncomfortable. The wording of the question decides which of the 2 things happens.
+You can learn a lot from 1 question to a viewer who left, and you can also make that person uncomfortable. The wording of the question decides which of the 2 things happens. How an answer fits the stages of a viewer is in [Viewer stages: from first visit to lapsed member](/guides/advanced/lifecycle-conversion/).
 
 ## The honest picture first
 

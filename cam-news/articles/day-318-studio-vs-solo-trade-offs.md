@@ -12,7 +12,7 @@ status: "published"
 
 Solo work and studio work are different businesses with different risks, and neither one is better in every case. The right choice depends on what you need, such as equipment, an audience, admin help, or fewer decisions each week.
 
-3 questions decide most of the choice. Who controls the account, where does the money go, and what can you take with you if you leave?
+3 questions decide most of the choice. Who controls the account, where does the money go, and what can you take with you if you leave? The [freelancer, studio or agency guide](/guides/advanced/studio-agency-operations/) covers the same 3 questions in more detail.
 
 ## What a studio can offer
 

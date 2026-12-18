@@ -30,7 +30,7 @@ Write 1 sentence for each part, with a condition that passes or fails. Example: 
 
 A checklist works better than memory, especially in a week when you are short of time.
 
-Before each stream, check that the camera is in position and in focus. Check the audio with a 30-second test recording and not with a guess. Check that the light is even on your face, and that the connection is stable. Check that the Tip Menu and any Goal are current and that the room shows no identifying details.
+Before each stream, check that the camera is in position and in focus. Check the audio with a 30-second test recording and not with a guess. Check that the light is even on your face, and that the connection is stable. Check that the Tip Menu and any Goal are current and that the room shows no identifying details. The [stream troubleshooting decision tree](/resources/stream-troubleshooting/) covers the failures that check should catch.
 
 After each stream, confirm that the recording is saved or deleted as planned. Note the shift in 1 line, and record any incident in the defect log. Then switch the equipment off in the same order each time.
 
@@ -55,7 +55,7 @@ A check that leads to no action changes nothing.
 3. Fix the process if the same defect comes back for a second time.
 4. Update the brief or the checklist while the details are still fresh.
 
-A defect that keeps returning is usually a brief problem, not a people problem.
+A defect that keeps returning is usually a brief problem, not a people problem. The [content pipeline guide](/guides/advanced/brand-content-scale/) covers how to write a brief that prevents repeat defects.
 
 ## Watch for slow changes in the standard
 

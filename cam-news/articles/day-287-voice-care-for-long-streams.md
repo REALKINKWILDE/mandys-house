@@ -90,7 +90,7 @@ strain is treatable, and vocal strain is much easier to fix early.
 - Mix music below your voice, so you do not shout over the music.
 - Use level control, so you are not fighting the mix.
 
-Test the level with headphones before you go live, so you hear what the room hears.
+Test the level with headphones before you go live, so you hear what the room hears. The [stream production guide](/guides/intermediate/stream-production/) covers microphone placement and sound checks in more detail.
 
 ## Small habits, no gadgets
 

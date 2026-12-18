@@ -9,7 +9,7 @@ description: "An interactive toy lets the audience affect the room in real time.
 reading_time: 4
 layout: post
 ---
-An interactive toy is 1 of the few features that changes what a stream is, because the audience can affect the room in real time. The platform rules for toys are short and strict, and the rules are about honesty rather than modesty.
+An interactive toy is 1 of the few features that changes what a stream is, because the audience can affect the room in real time. The platform rules for toys are short and strict, and the rules are about honesty rather than modesty. The wider use of extensions is in [Interactive toys and extensions on Stripchat](/guides/intermediate/interactive-toys-and-extensions/).
 
 ## What the platform says about interactive toys
 

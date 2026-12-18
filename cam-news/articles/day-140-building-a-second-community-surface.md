@@ -10,7 +10,7 @@ status: "published"
 
 # Building a second community surface
 
-A second place for your community can keep people close between streams, but the same place can become a second job. A second place can also become a moderation problem and a rule risk at the same time.
+A second place for your community can keep people close between streams, but the same place can become a second job. A second place can also become a moderation problem and a rule risk at the same time. The tools for each channel are in [Content marketing and the social funnel](/guides/intermediate/content-social-funnel/).
 
 ## The rule first
 

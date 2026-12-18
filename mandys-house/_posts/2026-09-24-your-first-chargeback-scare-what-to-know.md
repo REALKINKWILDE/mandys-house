@@ -6,7 +6,7 @@ category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 23
 description: "Stripchat says models are protected from chargebacks, with two exceptions. Know the exceptions, keep clear records, and never settle a dispute off-platform."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 A chargeback, or the threat of 1, worries new models. The useful response is to read the
@@ -15,7 +15,7 @@ platform's own article, keep your records tidy, and stay inside the rules.
 ## What a chargeback is
 
 A viewer disputes a payment with their bank and asks for the money back. The bank and the
-platform handle the process. The result can still reach your earnings.
+platform handle the process. The result can still reach your earnings. Chargebacks are also listed in the [Stripchat glossary](/resources/glossary/).
 
 ## What Stripchat says
 

@@ -20,7 +20,7 @@ Your own recordings are created by you, from your account, and published by you.
 
 Recording on the user side is controlled by product settings. Stripchat's Community Guidelines state that you decide whether your shows can be recorded. That control is a setting rather than a negotiation.
 
-There is also a firm rule about video calls. Recording by any party during a Cam2Cam show, which is a two-way video call, needs the consent of all participants.
+There is also a firm rule about video calls. Recording by any party during a Cam2Cam show, which is a two-way video call, needs the consent of all participants. The rule is spelled out in [Recordings and consent](/resources/recordings-and-consent/).
 
 One rule also works in your favour. Copying, reproducing, distributing or publishing platform content on third-party sites without authorisation is expressly prohibited.
 

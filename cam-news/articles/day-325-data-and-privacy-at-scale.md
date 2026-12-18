@@ -39,9 +39,12 @@ The safest data is the data that you do not keep, so collect only what a task ne
 
 - Give each person a named account, and never a shared login.
 - Use the smallest access that a role needs, so an editor does not need payout access.
-- Turn on two-factor authentication for every account that offers it.
+- Turn on two-factor authentication for each account that supports it.
 - Remove access on the same day that a role ends.
 - Keep work devices and personal devices apart where you can.
+
+Our guide to [OpSec as a system](/guides/staying-safe/online/opsec-as-a-system/) builds these
+habits into a weekly routine.
 
 ## Store the files on purpose
 
@@ -64,9 +67,15 @@ Keeping everything forever is a risk and not a policy, because old files stay av
 
 ## What platform controls can do
 
-Geo-blocking hides your profile from the countries that you choose, but a VPN can get around it and a block does not stop copying. Takedown requests are not guaranteed to succeed within any set time. Usernames and profile settings reduce exposure, but they do not make you anonymous.
+Stripchat's [geo-blocking article](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) explains that a country
+block removes your profile from that list, but a VPN can get around it and a block does not
+stop copying (checked 17 December 2026). The article on
+[taking down copied content](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) does not promise a fixed time for removal (checked
+17 December 2026). Usernames and profile settings reduce exposure, but they do not make you
+anonymous.
 
-Stripchat's geo-blocking article also says that blocking countries may reduce traffic to your room. Plan as if some material could stay online, and keep evidence ready for reporting.
+The same geo-blocking article says that blocking countries may reduce traffic to your room.
+Plan as if some material could stay online, and keep evidence ready for reporting.
 
 ## An incident plan
 
@@ -104,7 +113,7 @@ Look at your saved payment details, your email recovery options, and your profil
 - [ ] Collection is kept to the minimum that each task needs.
 - [ ] Every helper has a named account and not a shared login.
 - [ ] The smallest access is applied for each role that helps you.
-- [ ] Two-factor authentication is on for every account that offers it.
+- [ ] Two-factor authentication covers the platform account and the email account.
 - [ ] Encrypted storage is in use for documents and raw footage.
 - [ ] Retention periods are set for payouts, contracts, and raw footage.
 - [ ] Metadata is stripped from each file before it is published.
@@ -113,8 +122,5 @@ Look at your saved payment details, your email recovery options, and your profil
 
 ## Sources
 
-- Stripchat Help Centre: [Personal Information](https://support.stripchat.com/hc/en-us/articles/4410740222865-Personal-Information) explains what viewers can see on your profile (checked 17 December 2026).
-- Stripchat Help Centre: [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) gives the current steps for account security (checked 17 December 2026).
-- Stripchat Help Centre: [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) explains the limits of country blocking (checked 17 December 2026).
-- Stripchat Help Centre: [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) explains the takedown process for copied content (checked 17 December 2026).
-
+- Stripchat Help Centre — [Personal Information](https://support.stripchat.com/hc/en-us/articles/4410740222865-Personal-Information) (checked 17 December 2026).
+- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).

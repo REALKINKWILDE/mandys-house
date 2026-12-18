@@ -22,7 +22,7 @@ photo albums and videos, and a detailed Goal and Topic. The last 2 inputs are a 
 profile and your private show rating.
 
 Stripchat states that the score does not fall when you take days off, so rest does not
-cost you points.
+cost you points. The whole scoring picture is in our guide to [how StripScore works](/guides/starter/understanding-stripscore/).
 
 ## 1. A complete profile
 

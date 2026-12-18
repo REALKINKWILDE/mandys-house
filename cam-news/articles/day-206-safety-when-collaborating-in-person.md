@@ -31,7 +31,7 @@ Travel independently. Use your own transport both ways, and do not let someone d
 
 Keep your phone charged and with you.
 
-Prepare an exit line such as "I have to be somewhere at four." Plan the line in advance and use the line without apology.
+Prepare an exit line such as "I have to be somewhere at four." Plan the line in advance and use the line without apology. The [guide to meeting someone for the first time](/guides/staying-safe/in-person/meeting-someone-for-the-first-time/) covers the same checks in more detail.
 
 ## The shoot itself
 

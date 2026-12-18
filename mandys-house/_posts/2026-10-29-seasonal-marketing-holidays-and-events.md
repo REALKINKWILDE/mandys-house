@@ -39,7 +39,7 @@ Contests are separate. The
 [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests)
 article describes a 3-hour contest and a monthly contest, and says Boost Time earns double
 StripPoints. Check the current contest page for dates rather than assuming last year's
-schedule.
+schedule. Themed shows and category applications are covered in [seasonal and special categories](/guides/intermediate/seasonal-and-special-categories/).
 
 ## Plan 3 months ahead
 

@@ -50,7 +50,7 @@ None of these goals is "get more followers". A follower goal describes a result 
 | 2 | Improve the weakest format |
 | 3 | Run 1 experiment, then review again |
 
-One focus per month gives the quarter a clear shape. A list of 12 aims gives the quarter no shape.
+One focus per month gives the quarter a clear shape. A list of 12 aims gives the quarter no shape. The batching habits behind each month are in [Content Pipeline: batching and a style guide](/guides/advanced/brand-content-scale/).
 
 ## Keep these five habits
 

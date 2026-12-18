@@ -98,7 +98,7 @@ carried over, the extra views were not the problem. The profile or the offer was
 
 The badge disappears and ordinary streaming resumes. The models who benefit most used the
 window to build a small audience and a habit. When the promotion ends, the profile, the
-gallery and the schedule are what remain.
+gallery and the schedule are what remain. Keeping those viewers once the promotion ends is covered in [turning first-time viewers into regulars](/guides/starter/retention-community/).
 
 ## Checklist
 

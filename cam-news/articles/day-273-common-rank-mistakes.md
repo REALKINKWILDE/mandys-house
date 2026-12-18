@@ -37,12 +37,12 @@ a theory about the algorithm.
 5. Buying a camera to fix a connection rarely helps. Stripchat describes stream quality in terms of
    connection and resolution. A better camera captures more detail, which needs more
    bandwidth on a connection that may already be struggling. The fix is cable first,
-   resolution second and camera last.
+   resolution second and camera last. The article on [why audio matters more than your camera](/news/why-audio-matters-more-than-your-camera/) makes the same point about equipment.
 
 6. Ignoring the private rating leaves 1 published factor unused. Private show rating is
    on the published list, it affects
    the Best for Privates category, and Stripchat calculates the rating over 6 months. The
-   fix is to plan the first 2 minutes of every private show.
+   fix is to plan the first 2 minutes of every private show. The article on [why cheap privates hurt your rating](/news/why-cheap-privates-hurt-your-rating/) covers the rating and the 6-month window.
 
 7. Reacting every week removes your chance to learn. A bad week produces a change, the change produces no clear
    result, and the next week produces another change. After 1 month you cannot tell what

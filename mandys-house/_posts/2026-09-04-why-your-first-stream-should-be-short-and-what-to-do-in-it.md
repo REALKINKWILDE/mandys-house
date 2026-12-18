@@ -70,7 +70,7 @@ Success is not a dollar figure. On the first day, success looks like this:
 An empty chat is normal on a first stream, so plan for an empty chat instead of waiting.
 Talk in short bursts about what you are doing and what the Goal is. Ask 1 easy question
 and leave space for a reply. Some viewers type after 5 minutes of quiet, and other viewers
-only watch. Both are fine.
+only watch. Both are fine. A full opening routine for a quiet room is in [your first stream, step by step](/guides/starter/first-broadcast/).
 
 ## The debrief
 

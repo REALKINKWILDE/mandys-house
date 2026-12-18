@@ -31,7 +31,7 @@ Personal lessons cover what the work cost you in sleep, energy, and time. Note w
 
 ## Turn each lesson into a rule
 
-A lesson that stays a story will be learned again, so convert each one into a rule that you can test.
+A lesson that stays a story will be learned again, so convert each one into a rule that you can test. The [test one change at a time guide](/guides/advanced/data-experimentation-scale/) covers a written log for each rule you test.
 
 - Story: "November was awful." Rule: "When the room is quiet for 20 minutes, I end the stream early and use the time for content."
 - Story: "I burned out in March." Rule: "No more than 5 live days each week, and the day off is blocked before the week is planned."

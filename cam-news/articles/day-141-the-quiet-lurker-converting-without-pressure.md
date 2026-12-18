@@ -10,7 +10,7 @@ status: "published"
 
 # The quiet lurker: converting without pressure
 
-Most viewers will never type in chat at all, and silence is normal in a busy room. The question is whether the quiet majority leaves with a good feeling or an uncomfortable one.
+Most viewers will never type in chat at all, and silence is normal in a busy room. The question is whether the quiet majority leaves with a good feeling or an uncomfortable one. A low-pressure welcome is covered in [How to greet lurkers without scaring them off](/news/how-to-greet-lurkers-without-scaring-them-off/).
 
 ## Why people watch without typing
 

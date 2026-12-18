@@ -53,7 +53,7 @@ Example: "Income for each hour: 620 tokens now, target 700 by 31 March." The num
 
 ## Review on a rhythm
 
-Check the leading numbers every week, because that is when you can still change them. Check money and hours once a month. Ask each quarter whether these 3 KPIs are still the right ones, because a number that you never review stops being useful.
+Check the leading numbers every week, because that is when you can still change them. Check money and hours once a month. Ask each quarter whether these 3 KPIs are still the right ones, because a number that you never review stops being useful. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) covers a one-screen dashboard for those numbers.
 
 ## What to do when a KPI misses
 

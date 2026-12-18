@@ -12,7 +12,7 @@ status: "published"
 
 Most business plans are written once and never opened again, so most of them are wasted work. You need one page that answers 3 questions. Where does the money come from? What does the work cost? What are you doing next quarter?
 
-If your plan does not fit on one page, it is a list of wishes with headings.
+If your plan does not fit on one page, it is a list of wishes with headings. The [business model and strategy guide](/guides/advanced/business-model-strategy/) covers the revenue mix and the numbers worth steering by.
 
 ## The 8 boxes
 

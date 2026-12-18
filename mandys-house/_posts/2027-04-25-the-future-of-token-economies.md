@@ -55,7 +55,7 @@ Rules about money. The ban on payment outside tokens, the limits on advertising 
 
 Example: 20,000 tokens in a month, multiplied by USD 0.05, is USD 1,000. If those tokens took 80 hours, the result is USD 12.50 per hour.
 
-That figure is gross platform income, not take-home pay and not a forecast. The figure is still the most useful number you own, because the figure turns tokens into something that you can compare across months.
+That figure is gross platform income, not take-home pay and not a forecast. The figure is still the most useful number you own, because the figure turns tokens into something that you can compare across months. [Token to cash: pricing with real money](/news/token-to-cash-pricing-with-real-money/) covers the same arithmetic.
 
 Do the same sum for each source: tips, private shows, albums and Fan Club. The split shows where your time actually earns.
 
@@ -68,7 +68,7 @@ Do the same sum for each source: tips, private shows, albums and Fan Club. The s
 
 ## The habit that fixes most confusion
 
-Convert every token figure to USD before you decide anything. A menu price of 40 tokens is USD 2.00, and a goal of 5,000 tokens is USD 250. Once the numbers are in one unit, pricing decisions get easier and comparisons get fair.
+Convert every token figure to USD before you decide anything. A menu price of 40 tokens is USD 2.00, and a goal of 5,000 tokens is USD 250. Once the numbers are in one unit, pricing decisions get easier and comparisons get fair. The [token calculator](/tools/token-calculator/) does that conversion for any token amount.
 
 ## Checklist
 

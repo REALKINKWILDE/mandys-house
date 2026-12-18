@@ -9,7 +9,7 @@ description: "Churn is quiet, because people stop visiting without saying why. T
 reading_time: 5
 layout: post
 ---
-Churn is quiet, because people rarely write to say they have stopped visiting. Viewers simply stop arriving, so you must find the cause from the pattern. Five causes cover most departures, and 4 of the 5 causes are yours to fix.
+Churn is quiet, because people rarely write to say they have stopped visiting. Viewers simply stop arriving, so you must find the cause from the pattern. Five causes cover most departures, and 4 of the 5 causes are yours to fix. The monthly review that catches each cause is in [Retention systems: regulars, VIPs and renewals](/guides/advanced/retention-engineering/).
 
 ## The five causes of a quiet departure
 

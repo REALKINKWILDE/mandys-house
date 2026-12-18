@@ -58,7 +58,7 @@ Details" and find the panel that lists the people on camera for the current show
 who are streaming when you press "START SHOW".
 
 Stripchat states that not telling viewers may affect where your stream is placed, and may
-lead to the account being blocked. The disclosure is a platform rule, not a style choice.
+lead to the account being blocked. The disclosure is a platform rule, not a style choice. Agreeing terms and checking a partner is covered in [collaborations: partner, terms and safety](/guides/intermediate/collaborations-cross-promo/).
 
 ## Test the technical side
 

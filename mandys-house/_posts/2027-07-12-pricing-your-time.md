@@ -40,7 +40,7 @@ Stripchat lets you set your own prices, and the rules are clear about what a lis
 
 Pricing and limits are the same decision for that reason. We recommend listing only activities that you would be glad to perform on a good day and could still deliver on a bad one. If you dislike an item at the current price, raise the price or remove the item. Never list something that you would only do for more money.
 
-Check each price against USD 0.05 per token, the value that Stripchat states for models. Example: an item at 30 tokens pays USD 1.50 before any deductions. That figure is the stated token value and not take-home income.
+Check each price against USD 0.05 per token, the value that Stripchat states for models. Example: an item at 30 tokens pays USD 1.50 before any deductions. That figure is the stated token value and not take-home income. The [token calculator](/tools/token-calculator/) converts a price between tokens and US dollars.
 
 ## 3 pricing errors
 
@@ -81,7 +81,7 @@ A discount that lasts all month becomes your new price. Read the current help pa
 
 Track 3 things for each activity: the price that you set, the time it took including preparation, and whether the viewer returned.
 
-After a quarter you will know which prices work, which activities use too much energy, and where a small rise is safe.
+After a quarter you will know which prices work, which activities use too much energy, and where a small rise is safe. The [pricing tests guide](/guides/intermediate/advanced-pricing/) covers how to test one price change at a time.
 
 ## Common mistakes
 

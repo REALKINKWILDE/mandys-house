@@ -33,7 +33,7 @@ A deliverable can be checked and a job title cannot be checked. Rewrite each req
 
 ## The brief carries the work
 
-Most team problems start as problems in the brief, so a good brief contains 7 things.
+Most team problems start as problems in the brief, so a good brief contains 7 things. The [content pipeline guide](/guides/advanced/brand-content-scale/) includes a brief template for team work.
 
 - The goal: what the asset is for and where it will appear.
 - The audience: who the asset is aimed at, and what they already know.

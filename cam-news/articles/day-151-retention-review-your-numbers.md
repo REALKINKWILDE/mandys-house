@@ -10,7 +10,7 @@ status: "published"
 
 # Retention review: your numbers
 
-A month of retention work needs 1 page and 1 decision from you. The review is not a dashboard and not a long plan, because 1 page and 10 minutes once a month is enough.
+A month of retention work needs 1 page and 1 decision from you. The review is not a dashboard and not a long plan, because 1 page and 10 minutes once a month is enough. The same review with fewer numbers is in [A 30-minute weekly review ritual](/news/a-30-minute-weekly-review-ritual/).
 
 ## The 5 numbers to record on the page
 

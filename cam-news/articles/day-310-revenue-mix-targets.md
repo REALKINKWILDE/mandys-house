@@ -40,7 +40,7 @@ Concentration is the number to watch each month. One viewer or one night may car
 
 Example: suppose 70% of your income comes from private shows. A price change, a quiet month, or a week of illness then affects almost everything at once.
 
-2 or 3 smaller sources would soften the same month. You do not need equal shares from every source, and you do not need to earn from every feature. You need a mix where no single source can remove your rent.
+2 or 3 smaller sources would soften the same month. You do not need equal shares from every source, and you do not need to earn from every feature. You need a mix where no single source can remove your rent. The [business model and strategy guide](/guides/advanced/business-model-strategy/) covers how to choose that mix on purpose.
 
 ## Set targets as ranges
 
@@ -50,7 +50,7 @@ We recommend a target that is a range with a reason behind it. Do not copy a per
 - The growth source is the one source that you test this quarter.
 - The extra source covers contests, events, or seasonal work.
 
-Example: suppose Fan Club and regular tips cover your fixed costs. You could set a quarterly goal about private show promotion instead of demanding that private shows become 30% of income. The number serves the test, and the test does not serve the number.
+Example: suppose Fan Club and regular tips cover your fixed costs. You could set a quarterly goal about private show promotion instead of demanding that private shows become 30% of income. The number serves the test, and the test does not serve the number. The [Fan Club guide](/guides/intermediate/fanclub-recurring-revenue/) covers tiers that renew each month.
 
 ## What not to do
 

@@ -70,7 +70,7 @@ One action per source is enough, because a list of wishes will not move a share.
 
 Here is a simple risk test: if your biggest single viewer stopped tomorrow, what percentage of your income would go with that viewer?
 
-If the answer is more than a quarter, you have a concentration problem. The fix is not to find another big tipper. The fix is to widen the base with more small buyers, more recurring income and more offline products.
+If the answer is more than a quarter, you have a concentration problem. The fix is not to find another big tipper. The fix is to widen the base with more small buyers, more recurring income and more offline products. Revenue mix is covered in [cam business model: revenue mix and strategy](/guides/advanced/business-model-strategy/).
 
 ## What not to do with your mix
 

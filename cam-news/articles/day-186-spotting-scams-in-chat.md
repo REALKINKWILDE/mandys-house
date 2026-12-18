@@ -65,7 +65,7 @@ Do not report everything. Stripchat warns that too many reports in a short time 
 
 Some scams are personal. Someone who has watched you for months may know your schedule and your worries. Warning signs include knowing details that you never shared publicly, or offering help that you did not ask for. Other signs are anger when you set a boundary and pressure to move the chat to another app.
 
-The method is the same in these cases. The sender seeks access, urgency and isolation.
+The method is the same in these cases. The sender seeks access, urgency and isolation. The [guide to your accounts and devices](/guides/staying-safe/online/accounts-devices-trail/) covers the password and login checks that support this habit.
 
 ## The rule that covers most cases
 

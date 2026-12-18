@@ -77,7 +77,7 @@ You cannot be anyone's only support. A person in real crisis needs professional 
 
 ## When it goes further
 
-If there is stalking or a threat, treat the situation as more than a bad customer. The same applies to contact with people you know, or any hint of real-world harm.
+If there is stalking or a threat, treat the situation as more than a bad customer. The same applies to contact with people you know, or any hint of real-world harm. The [doxxing, harassment and leaks guide](/guides/staying-safe/online/doxxing-harassment-and-leaks/) covers the first 48 hours of this kind of situation.
 
 - Treat the situation as a safety matter, not a customer service problem.
 - Keep every record.

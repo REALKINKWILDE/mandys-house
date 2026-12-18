@@ -71,7 +71,7 @@ Keep the message short and calm, because the message is all most viewers will re
 
 ## The trap on both sides
 
-An open pause drifts into stopping, so set a date before you stop if you want to return.
+An open pause drifts into stopping, so set a date before you stop if you want to return. The [pausing or leaving resource](/resources/pausing-or-leaving-stripchat/) explains the difference between a pause and a deleted account.
 
 If you feel that you cannot take a week off, that feeling is the clearest sign that you need
 1 week off. The cost of a quiet week is smaller than the cost of 4 more months at the

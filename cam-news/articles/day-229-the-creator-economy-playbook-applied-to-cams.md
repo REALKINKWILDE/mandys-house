@@ -58,7 +58,7 @@ Use the right column, because the left column feels productive while nothing cha
 
 ## Retention is the work most people skip
 
-General advice treats finding an audience as the hard part. In a live room, keeping the room is the hard part, and no ranking system does that work for you. A schedule, a welcome and remembering names do that work.
+General advice treats finding an audience as the hard part. In a live room, keeping the room is the hard part, and no ranking system does that work for you. A schedule, a welcome and remembering names do that work. The [guide to turning first-time viewers into regulars](/guides/starter/retention-community/) covers the schedule, rituals and names behind this work.
 
 If you only do one thing from this article, do the retention work first and let the audience grow from there.
 
@@ -73,7 +73,7 @@ Retention work looks small. Retention work is a schedule that people can plan ar
 
 ## What to keep
 
-Take the structure: themes, a funnel, one owned channel, a small number of products and a rhythm that you can hold. Leave the parts that conflict with the rules, and replace the hunt for reach with the care of a room.
+Take the structure: themes, a funnel, one owned channel, a small number of products and a rhythm that you can hold. Leave the parts that conflict with the rules, and replace the hunt for reach with the care of a room. The [business model and revenue mix guide](/guides/advanced/business-model-strategy/) covers choosing a revenue mix on purpose.
 
 The test is simple. If an activity makes your room better for the people already in the room, keep the activity. If an activity only promises to bring new people, treat the activity as an experiment with an end date.
 

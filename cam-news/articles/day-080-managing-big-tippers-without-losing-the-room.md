@@ -63,7 +63,7 @@ To delay a paid item: "I will do that at the end of the stream, so everyone can 
 
 When you cannot perform: "I cannot do that after all. I can offer you this instead, or refund your tokens."
 
-To decline a request outside the menu: "That is not something I do."
+To decline a request outside the menu: "That is not something I do." Boundary scripts for a busy room are in [hosting chat and moderation](/guides/intermediate/chat-moderation/).
 
 ## Protecting yourself and your limits
 

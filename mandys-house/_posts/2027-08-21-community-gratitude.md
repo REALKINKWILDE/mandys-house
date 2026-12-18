@@ -23,7 +23,7 @@ Thank the room and not only the biggest spender. Acknowledge a first-time tipper
 
 A short thank you in the stream works for most moments during a show. The Feed suits updates and milestones, and Stripchat says that Feed posts appear to people who have you in their Favorites. Mass messages reach Fan Club subscribers and Friends only, and Stripchat says you can send 1 mass message each day.
 
-The Fan Club is the place for recurring supporters, and it has 3 tiers with benefits that you choose. Check the current article before you use any of these tools, because the terms can change.
+The Fan Club is the place for recurring supporters, and it has 3 tiers with benefits that you choose. Check the current article before you use any of these tools, because the terms can change. The [Fan Club guide](/guides/intermediate/fanclub-recurring-revenue/) covers tiers you can deliver every month and how to welcome new members.
 
 ## Gratitude is not a sales pitch
 
@@ -45,7 +45,7 @@ Do not share a viewer's information without consent, and do not name a viewer wh
 
 ## Measure the effect
 
-Watch whether regulars return each week, and whether newcomers come back a second time. Ask also whether you are spending too much time on acknowledgements, because a habit that uses the whole stream stops being a thank you.
+Watch whether regulars return each week, and whether newcomers come back a second time. Ask also whether you are spending too much time on acknowledgements, because a habit that uses the whole stream stops being a thank you. The [retention engineering guide](/guides/advanced/retention-engineering/) covers VIP treatment and why members cancel.
 
 ## Mistakes to avoid
 

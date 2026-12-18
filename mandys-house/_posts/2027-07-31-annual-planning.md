@@ -6,7 +6,7 @@ category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 333
 description: "Annual planning is a decision about where your attention goes for 12 months. Review the data, pick one theme, and set a few goals you can finish."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
 Annual planning is not a prediction of the future. It is a decision about where your attention goes for the next 12 months. A plan done well turns a year of reacting into a year with a direction.
@@ -17,7 +17,7 @@ Start with evidence and not with ambition, and write half a page that describes 
 
 Note the income lines first, which are the quietest month, the average month, and the best month from your records. Compare the hours that you planned with the hours that you worked, and compare sleep, voice, energy, and the days off you took. Note what you published, what worked, and what you retired, and note whether tax was filed and savings were funded. Note also who helped, who did not help, and who left during the year.
 
-Use earnings statistics and payout reports for the income line, and not your memory of the year.
+Use earnings statistics and payout reports for the income line, and not your memory of the year. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) shows how to read those records.
 
 ## Choose a theme, not a slogan
 
@@ -39,7 +39,7 @@ Each quarter gets 1 or 2 moves and not 10, so that the work stays possible.
 
 ## Budget the year
 
-Add fixed costs, which include equipment, software, space, and people, and add variable costs such as fees, editing, and travel. Set a tax percentage that you check locally, and a savings target measured in months of essential costs. Set a capped amount for reinvestment, and spend it only on priorities that you have named.
+Add fixed costs, which include equipment, software, space, and people, and add variable costs such as fees, editing, and travel. Set a tax percentage that you check locally, and a savings target measured in months of essential costs. Set a capped amount for reinvestment, and spend it only on priorities that you have named. The [cam income and records guide](/guides/intermediate/financial-management/) covers the tax reserve and the monthly records.
 
 Plan on an average month and keep the quiet month visible. Review the budget against real payout totals every 3 months, because a guess about fees is rarely right.
 

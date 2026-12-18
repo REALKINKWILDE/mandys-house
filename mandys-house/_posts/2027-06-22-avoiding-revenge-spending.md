@@ -42,7 +42,7 @@ next month's panic.
 ## Systems beat willpower
 
 Build structure rather than relying on discipline. A system works when you are tired, which
-is the moment when willpower fails.
+is the moment when willpower fails. The [cam income and records guide](/guides/intermediate/financial-management/) shows how to set up those separate accounts.
 
 - Pay yourself a fixed wage. Decide a modest amount, transfer the wage to your spending account, and leave the rest. Adjust the wage quarterly rather than weekly.
 - Separate your accounts, so money that you must not touch is not 1 tap away.

@@ -6,7 +6,7 @@ category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 53
 description: "Followers, ratings and a busy chat help a stranger decide to stay. These signals work when they are real, and fail when they are not."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 A stranger decides whether to stay in your room in a few seconds. Followers, ratings and a
@@ -51,7 +51,7 @@ when that person recommends you.
 - A busy room that is not busy. Pretending to have viewers works until somebody counts.
 
 Every claim above creates work. You have to remember the lie, and the audience has to keep
-not checking.
+not checking. Honest urgency is covered in [the ethics of urgency and scarcity](/news/the-ethics-of-urgency-and-scarcity/).
 
 ## Celebrate a milestone properly
 

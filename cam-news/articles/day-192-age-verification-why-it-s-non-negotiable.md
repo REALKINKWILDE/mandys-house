@@ -60,7 +60,7 @@ A document photo proves that a document exists, while a selfie shows the person 
 - Paper and a pen, for the date-and-username photo if Stripchat requests the photo.
 - 10 quiet minutes, so you do not rush.
 
-If you prepare well, one attempt is faster than 3 rejections.
+If you prepare well, one attempt is faster than 3 rejections. The [sign-up and verification guide](/guides/starter/signup-verification-security/) walks through the same steps.
 
 ## If Stripchat rejects your documents
 

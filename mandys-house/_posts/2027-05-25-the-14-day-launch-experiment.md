@@ -42,13 +42,13 @@ use up your 30 days.
 ## The fortnight
 
 Days 1 to 3: establish the pattern with the same time and the same shape, and change
-nothing. Write down the names of people you greet.
+nothing. Write down the names of people you greet. The [guide to your first stream](/guides/starter/first-broadcast/) covers the opening script and the quiet room routine.
 
 Days 4 to 7: watch for repeats, and ask who came back, which night had chat, and
 whether the ritual is working.
 
 Days 8 to 11: make 1 small change, such as a Topic rewrite, 1 menu price or a new
-avatar. Change 1 variable only, and write down what you expect before the change.
+avatar. Change 1 variable only, and write down what you expect before the change. The [guide to testing one change at a time](/guides/advanced/data-experimentation-scale/) covers writing down a prediction before the change.
 
 Days 12 to 14: collect and stop. Log everything, and do not add a new stream, a new
 platform or a new idea in the last 3 days.

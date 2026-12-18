@@ -3,7 +3,7 @@ layout: default
 ---
 {%- assign person = site.data.people | where: 'key', page.person | first -%}
 {%- if person -%}
-  <main id="main" class="page">
+  <main id="main" class="page" tabindex="-1">
     <header class="opener opener--profile{% unless person.portrait %} opener--solo{% endunless %}">
       <div class="wrap opener__inner">
         <div class="opener__copy">
@@ -133,7 +133,7 @@ layout: default
     {%- include lightbox.html %}
   </main>
 {%- else -%}
-  <main id="main" class="page">
+  <main id="main" class="page" tabindex="-1">
     <div class="wrap page__inner">
       <p>That profile could not be found.</p>
     </div>

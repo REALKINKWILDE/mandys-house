@@ -77,7 +77,7 @@ The habit takes 10 minutes, and the habit marks the end of the working day.
 Persistent isolation, loss of interest in things you used to enjoy, and sleep that will not
 settle are reasons to talk to someone qualified. Treat dread before going live the same way.
 Local services and crisis lines exist, and you do not have to explain the industry to use
-those services.
+those services. The [longevity and burnout guide](/guides/advanced/longevity-sustainability/) covers quiet periods, boundaries and rest in more depth.
 
 ## If the quiet after a stream is the hard part
 

@@ -39,7 +39,7 @@ Anxiety grows in the gaps, so close the gaps you can close before you sit down.
 
 Most pre-stream dread is a version of 1 question: what if something breaks and I have to
 fix the problem live? The tech check takes 5 minutes and removes the most common cause of a
-bad start.
+bad start. The [stream troubleshooting decision tree](/resources/stream-troubleshooting/) lists the fixes for the most common failures before you go live.
 
 ## A 2-minute routine before you start
 

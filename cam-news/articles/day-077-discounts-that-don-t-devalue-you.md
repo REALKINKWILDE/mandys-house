@@ -48,7 +48,7 @@ Calculate the loss before you set anything, using Stripchat's stated token value
 | 24 tokens | 16 tokens | USD 0.40 |
 | 30 tokens | 20 tokens | USD 0.50 |
 
-Then multiply the loss by the minutes you expect to sell. Example: a 33% discount across a busy 2-hour evening is a real amount of money. Decide the discount in advance rather than discover the cost later.
+Then multiply the loss by the minutes you expect to sell. Example: a 33% discount across a busy 2-hour evening is a real amount of money. Decide the discount in advance rather than discover the cost later. How a discount changes your per-minute rate is worked through in [advanced pricing](/guides/intermediate/advanced-pricing/).
 
 ## The commitment that a discount creates
 

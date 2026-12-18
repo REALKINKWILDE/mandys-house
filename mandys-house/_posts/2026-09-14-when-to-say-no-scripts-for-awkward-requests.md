@@ -40,7 +40,7 @@ Use these for a request outside your menu, and for anything that pushes at a lim
 - The close: "I appreciate you, but my answer will not change."
 
 Keep the answer short, calm and consistent. You do not owe a long explanation, and a long
-explanation invites a negotiation.
+explanation invites a negotiation. A wider set of boundary scripts is in our guide to [hosting chat and moderation](/guides/intermediate/chat-moderation/).
 
 ## Handle the pushback
 

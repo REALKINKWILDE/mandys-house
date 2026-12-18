@@ -42,7 +42,7 @@ A Sunday review reads clean numbers.
 Hours is the denominator, and without hours nothing else means much. Tokens is the
 numerator before any conversion. Tokens per hour is the figure closest to the
 largest part of StripScore. The same figure turns 20,000 tokens a month into something
-you can compare with last month.
+you can compare with last month. The [revenue per hour calculator](/tools/revenue-per-hour/) turns a month of hours and tokens into a range.
 
 Payers counts people rather than amounts. A week with 8 payers and a lower total may
 be healthier than a week with 1 payer and a higher total. Repeat is your
@@ -88,7 +88,7 @@ Statistics feel like work, which is why statistics can take over an evening. We
 recommend 2 guards. Fix the review time at Sunday afternoon for 10 minutes, rather
 than every night. Agree a rule for bad weeks: look once, then do not look again
 until the next review. Checking repeatedly does not change the number, and checking
-repeatedly does change your mood.
+repeatedly does change your mood. The [analytics and experimentation guide](/guides/intermediate/analytics-experimentation/) covers a 20-minute weekly review and a one-screen dashboard.
 
 ## Questions 8 weeks of rows can answer
 

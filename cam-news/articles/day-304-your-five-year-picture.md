@@ -36,7 +36,7 @@ sustainable pace. Ask what would make that life good, and ask what would make it
 ### Scale
 
 You grow through more hours, a team, a studio, an editor or a second platform. Ask what the
-day actually looks like, who does what, and what growth costs you in privacy and time.
+day actually looks like, who does what, and what growth costs you in privacy and time. The [freelancer, studio or agency guide](/guides/advanced/studio-agency-operations/) sets out the control and payout questions to check first.
 
 ### Exit
 

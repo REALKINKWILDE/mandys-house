@@ -73,7 +73,7 @@ An event earns its cost in the 2 weeks after the event:
 - Write down one thing that you learned and use the point.
 - Note who you want to see next year.
 
-Without that contact, the event was a holiday. A holiday is a fine reason to go, and a holiday is not a business reason.
+Without that contact, the event was a holiday. A holiday is a fine reason to go, and a holiday is not a business reason. The [guide to touring, events and meeting people at scale](/guides/staying-safe/in-person/touring-events-and-scale/) covers planning travel and check-ins.
 
 ## What it costs
 

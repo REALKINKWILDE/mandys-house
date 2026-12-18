@@ -48,7 +48,7 @@ The output is the proof, so if you cannot point at the thing you made, you have 
 
 ## Measure the result
 
-Measure the time it takes to finish the task, and measure the quality against a standard that you set. Check whether the original limit has moved, and ask whether you would now pay someone less to do the work.
+Measure the time it takes to finish the task, and measure the quality against a standard that you set. Check whether the original limit has moved, and ask whether you would now pay someone less to do the work. The [test one change at a time guide](/guides/advanced/data-experimentation-scale/) covers how to log a result like that.
 
 If the limit did not move, the skill may not have been the real constraint. That is a useful finding rather than a failure.
 

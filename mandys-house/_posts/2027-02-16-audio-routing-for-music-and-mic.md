@@ -6,7 +6,7 @@ category: "Tech & Production"
 category_slug: tech-and-production
 day: 168
 description: "Your voice and the rest of the sound need separate channels. With the routing right, the room sounds like a place instead of an echo."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 A stream has 2 sound sources, and 1 source is your voice while the other is everything else. The other sounds include music, alerts and any video you play, and the 2 sources need different treatment. With correct routing the room sounds like a place, and with poor routing every alert echoes while the music buries your voice.
@@ -21,7 +21,7 @@ Keep the 2 channels separate, because if you mix them into 1 track you cannot fi
 
 ## The 3 rules for a mix
 
-Voice sits above everything, and if you cannot be heard over the music the music is too loud. The fix is not a slightly lower music level, because the music needs to sit clearly below the voice.
+Voice sits above everything, and if you cannot be heard over the music the music is too loud. The fix is not a slightly lower music level, because the music needs to sit clearly below the voice. The wider sound setup is in [Stream setup: light, camera angle and sound](/guides/intermediate/stream-production/).
 
 Alerts sit below your voice. Alerts travel on the desktop audio channel, so the level of the whole channel matters for every alert.
 

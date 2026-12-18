@@ -9,7 +9,7 @@ description: "Editing is often the first task worth handing to someone else. Tes
 reading_time: 4
 layout: post
 ---
-Editing is often the first task that a performer hands to someone else. The work repeats, it happens away from the live room, and you can explain the task in a short brief. Editing is also the first place where hiring too early costs money and hiring too late costs health.
+Editing is often the first task that a performer hands to someone else. The work repeats, it happens away from the live room, and you can explain the task in a short brief. Editing is also the first place where hiring too early costs money and hiring too late costs health. The [content pipeline guide](/guides/advanced/brand-content-scale/) covers batching and a brief that a collaborator can follow.
 
 ## Name the task that limits your output
 
@@ -56,7 +56,7 @@ Start with the work that repeats most often and deals with the least sensitive m
 
 ## Treat privacy as part of the decision
 
-An editor sees raw footage, so hiring an editor is also a privacy decision. We recommend that you use a written confidentiality agreement that fits your country. Prefer a named contractor with a record of past work over an account with no history. Do not give account passwords to anyone, and use the narrowest access that your tools allow. Agree in advance what happens to the files when the work ends.
+An editor sees raw footage, so hiring an editor is also a privacy decision. We recommend that you use a written confidentiality agreement that fits your country. Prefer a named contractor with a record of past work over an account with no history. Do not give account passwords to anyone, and use the narrowest access that your tools allow. Agree in advance what happens to the files when the work ends. The [freelancer, studio or agency guide](/guides/advanced/studio-agency-operations/) sets out what to put in writing before you hire anyone.
 
 This article gives general information only, so a contract that works where you live needs a local professional.
 

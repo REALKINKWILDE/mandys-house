@@ -51,7 +51,7 @@ card and read the card before you go live.
 ## Measure against yourself
 
 The only fair comparison is your own previous month. Use your earnings statistics and your
-own notes.
+own notes. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) turns those answers into a 20-minute check.
 
 - Is the audio better than last month?
 - Are you ending on time more often?

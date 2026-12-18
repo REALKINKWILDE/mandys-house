@@ -29,7 +29,7 @@ Six columns, 12 rows a year:
 
 Fill one row a month from your payout report and your bank statement. The row takes about 10 minutes.
 
-The set aside column is the one people skip, and the set aside column is the one that matters most. Record the percentage you keep for tax, and write the number down. A written number turns a vague plan into a figure you can check.
+The set aside column is the one people skip, and the set aside column is the one that matters most. Record the percentage you keep for tax, and write the number down. A written number turns a vague plan into a figure you can check. The [financial management guide](/guides/intermediate/financial-management/) covers the tax reserve and the monthly close.
 
 ## Expense groups that matter
 

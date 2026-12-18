@@ -11,7 +11,7 @@ layout: post
 ---
 Privacy work decays. A setting changes, a platform moves a default, and a rushed week leaves a gap. The gap you closed in March can be open again in June. A review every 3 months is how you notice while the gap is still small.
 
-The setup itself is in [The privacy setup every model needs](/news/the-privacy-setup-every-model-needs/). This page covers the review habit: when to look, what to check and how to keep a record.
+The setup itself is in [The privacy setup every model needs](/news/privacy-settings-to-lock-before-day-one/). This page covers the review habit: when to look, what to check and how to keep a record.
 
 ## Why 3 months
 

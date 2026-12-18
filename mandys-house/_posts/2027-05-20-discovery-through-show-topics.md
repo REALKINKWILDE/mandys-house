@@ -68,7 +68,7 @@ The Topic is a browsing field. Stripchat does not describe the Topic as a search
 keyword, and the Topic is the line a viewer reads while looking at your room.
 
 The division is simple. Interests and Custom Tags help someone find you, and the
-Topic helps the person who has already found you decide to enter.
+Topic helps the person who has already found you decide to enter. The [guide to tags, topics and categories](/news/seo-marketing-part-4-tags-topics-and-categories-done-right/) covers all 3 fields.
 
 ## Writing a Topic in 1 minute
 
