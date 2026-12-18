@@ -152,12 +152,23 @@ ui:
 # tile, the lead story and the article's own opener all read from this, so a
 # piece shows the same photograph wherever it appears.
 journal_photos:
-  - model-pink
-  - model-bw
-  - model-red
-  - model-studio
-  - model-sparkle
-  - heels
-  - accessories
-  - coffee
-  - desk
+  - article-01
+  - article-02
+  - article-03
+  - article-04
+  - article-05
+  - article-06
+  - article-07
+  - article-08
+  - article-09
+  - article-10
+  - article-11
+  - article-12
+  - article-13
+  - article-14
+  - article-15
+  - article-16
+  - article-17
+  - article-18
+  - article-19
+  - article-20
