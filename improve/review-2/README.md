@@ -37,11 +37,16 @@ The P0/P1 findings were fixed in PR #45 (17 December 2026):
   sentences, official sources only, checked 17 December 2026), plus the first 48 rewritten in
   PR #42.
 
-### Still founder-input / deferred
+### Founder decisions resolved
 
-Consent evidence for the 13 reader quotes, a documented crisis-directory link exception,
-further contributor evidence, photo licences and a newsletter stance remain founder decisions
-and were not invented. P2 polish shipped in PR #49: search-page payload trim, global font
-preload reduction, image dimension/lazy-loading audit, sitemap lastmod and richer schema.
-Conservative CSS consolidation shipped in PR #51 (main.css source -10.7%, shipped CSS
--12.8%; computed-style equivalence checked across representative pages and themes).
+The open founder items were decided on 18 December 2026 and are recorded in
+[`../founder-decisions.md`](../founder-decisions.md): keep the reader quotes; use anonymous,
+softer working-model wording; no external crisis-directory exception; run a free newsletter
+with paid options later; keep local licensed stock photography; leave community channels as
+they are; stay ad-free and affiliate-free with a tip jar later; ignore the survey for now.
+
+P2 polish shipped in PR #49: search-page payload trim, global font preload reduction, image
+dimension/lazy-loading audit, sitemap lastmod and richer schema. Conservative CSS
+consolidation shipped in PR #51 (main.css source -10.7%, shipped CSS -12.8%; computed-style
+equivalence checked across representative pages and themes). Automated image-credit checks
+and further payload/P2 trims shipped in the newsletter/technical pass of 18 December 2026.

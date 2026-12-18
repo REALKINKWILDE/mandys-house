@@ -2,7 +2,7 @@
 layout: page
 title: "About Mandy’s House"
 subtitle: "Who is behind it, how the guides are made, and what we won’t do."
-description: "Who runs Mandy's House, why it exists, and how the guides are written. Started by KINKWILDE, a former cam model, with input from working Stripchat models."
+description: "Who runs Mandy's House, why it exists, and how the guides are made. Started by KINKWILDE, a former cam model, with anonymous working Stripchat model input."
 permalink: /about/
 toc: true
 eyebrow: "About"
@@ -91,24 +91,24 @@ contribute to it.
 
 ## Who writes it
 
-Working Stripchat models — people I've helped over the years — read drafts where they can.
-They stay anonymous, for the same reason this site exists: their safety comes before our
-marketing.
+Some working Stripchat models — people I've helped over the years — look over drafts where
+they can. They stay anonymous, for the same reason this site exists: their safety comes
+before our marketing.
 
-They are the ones who say "no, that's not what the dashboard actually looks like now", or
-"that tip is out of date", or "you've undersold how bad the first month can feel". We do not
-claim that every guide has had that read-through; the Sources list on each guide shows what
-was checked against the platform's own pages, and when.
+They tell me when something does not match a real room: a dashboard that has changed, a tip
+that is out of date, or how heavy the first month can feel. We do not claim that every guide
+has had that read-through; the Sources list on each guide shows what was checked against the
+platform's own pages, and when.
 
-They also answer questions where they can and point people towards the right support —
+They also share questions where they can and point people towards the right support —
 including when the problem is a studio arrangement, a chargeback, a leak, or a person who
 will not take no for an answer.
 
 ## Meet who runs Mandy’s House
 
 Each profile below says what that person does here, what they write about, and how to
-reach them. Working models who read drafts stay anonymous. Their names and stage names are
-not published here or in the guides.
+reach them. Working models who look over drafts stay anonymous. Their names and stage names
+are not published here or in the guides.
 
 {% include people.html %}
 
@@ -132,14 +132,14 @@ not published here or in the guides.
   are the starting point for anything factual: token values, payouts, ranking inputs, feature
   behaviour, rules. Claims about the platform carry a "checked on" date, and they are
   re-checked when the platform changes.
-- **Then the people doing the work.** Working models and the team's own experience fill in
-  the unwritten parts: what a feature feels like in use, where the friction is, what actually
-  converts.
+- **Then the people doing the work.** The founder's own two years on cam, plus feedback
+  from working models who stay anonymous, fill in the unwritten parts: what a feature feels
+  like in use, where the friction is, what actually converts.
 - **Then a second pass for scepticism.** If a claim can't be traced to a primary source, it is
   framed as opinion or left out. Where a number is a range, you get the range, not a fabricated
   precise figure.
-- **Then it gets tested.** Anything about pricing, scripting or layout that can be tested with
-  a working model is tested before it is written up as advice.
+- **Then it gets checked where it can be.** Anything about pricing, scripting or layout that
+  a working model can check is reviewed before it is written up as advice.
 
 **What we won't do:** invent earnings screenshots, make up "average model income" statistics,
 or pretend a tactic works universally. If something depends on your body,
@@ -162,10 +162,12 @@ mistake.
 compliance rules depend on where you live; the guides tell you what to ask an accountant or
 lawyer, not what your answer is.
 
-**No dark patterns.** No email capture walls, no pop-ups, no "sign up to read the rest", no
-tracking pixels and no ad networks. This site uses one privacy-friendly analytics
-script (Umami Cloud) to count visits; it sets no cookies and builds no cross-site
-profile. The [privacy policy]({{ '/privacy/' | relative_url }}) explains what it records.
+**No dark patterns.** No email walls, no pop-ups, no "sign up to read the rest", no
+tracking pixels and no ad networks. The [newsletter]({{ '/newsletter/' | relative_url }}) is
+free and optional, with double opt-in and one-click unsubscribe. This site uses one
+privacy-friendly analytics script (Umami Cloud) to count visits; it sets no cookies and
+builds no cross-site profile. The [privacy policy]({{ '/privacy/' | relative_url }})
+explains what it records.
 
 ## What this is not
 

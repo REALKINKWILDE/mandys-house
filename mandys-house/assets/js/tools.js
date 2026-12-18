@@ -1,6 +1,6 @@
 /* Mandy's House — privacy-first toolkit.
    Everything runs in this browser tab: no storage, no cookies, no network
-   requests, no email capture. Each calculator works from the numbers typed
+   requests, no tracking. Each calculator works from the numbers typed
    into its own form. The token value is the USD 0.05 that Stripchat states
    for models; every result is gross and arithmetic, not a prediction. */
 (function () {

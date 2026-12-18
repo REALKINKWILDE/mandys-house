@@ -1,0 +1,7 @@
+# Newsletter configuration
+# Buttondown embed form. Change the username here if the account handle changes.
+provider: "Buttondown"
+username: "mandyshouse"
+privacy_url: "https://buttondown.com/legal/privacy"
+# Free while the list is under 100 subscribers; no paid tier on the site.
+free: true

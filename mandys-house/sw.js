@@ -161,11 +161,15 @@ self.addEventListener("fetch", (event) => {
           const response = await fetch(request, { cache: "reload" });
           if (response && response.ok && response.type === "basic") {
             const copy = response.clone();
+            const key = bare(url);
+            const cacheable = !/^\/(?:search|thanks|offline)(?:\/|$)/.test(url.pathname);
             event.waitUntil(
-              caches
-                .open(VERSION)
-                .then((cache) => cache.put(request, copy))
-                .catch(() => {})
+              cacheable
+                ? caches
+                    .open(VERSION)
+                    .then((cache) => cache.put(key, copy))
+                    .catch(() => {})
+                : Promise.resolve()
             );
           }
           return response;

@@ -2,7 +2,7 @@
 layout: page
 title: "Privacy"
 subtitle: "What this site knows about you, which is almost nothing."
-description: "Mandy’s House privacy policy: Umami analytics with no cookies, no ad tracking, local theme storage and the Web3Forms contact form."
+description: "Mandy’s House privacy policy: no cookies, no ad tracking, local theme storage, Umami analytics, the Web3Forms contact form and the Buttondown newsletter."
 permalink: /privacy/
 toc: true
 eyebrow: "Legal"
@@ -22,7 +22,7 @@ Short version: this site counts visits with an analytics tool that sets no cooki
 
 Umami sets no cookies and writes nothing to your browser's local storage. It does not store visitor IP addresses in its analytics records, though its infrastructure may keep security logs like any web service. I see aggregate reports only; I cannot identify you from them. Umami's own privacy policy is at [umami.is/privacy](https://umami.is/privacy).
 
-There is no advertising pixel, no social embed, no session recorder and no newsletter signup. If you send a message through the contact form, the form provider handles it as described under [Contact form](#contact-form).
+There is no advertising pixel, no social embed and no session recorder. There is one email signup, described under [Newsletter](#newsletter). If you send a message through the contact form, the form provider handles it as described under [Contact form](#contact-form).
 
 ## Cookies
 
@@ -52,14 +52,29 @@ The site is served by GitHub Pages. GitHub may keep standard server logs (IP add
 requested page, user agent) for security and abuse prevention, as described in GitHub's
 own privacy statement. That data is not available to me and I don't process it.
 
+## Newsletter
+
+The newsletter is free and optional. If you subscribe, Buttondown stores your email address
+and the subscription record it needs to send the email. I use it only to send the
+newsletter; I do not add you to any other list or share your address. Every email has a
+one-click unsubscribe link. Buttondown uses double opt-in, so your subscription starts only
+after you confirm the address by email. The site turns off open and click tracking. See
+[Buttondown's privacy policy](https://buttondown.com/legal/privacy) for how it handles data.
+
 ## Email
 
 If you email me, I have your email address and whatever you choose to write. I use it to
-reply, and nothing else. I don't add addresses to a mailing list, I don't share them, and
-I delete correspondence that no longer needs to be kept.
+reply, and nothing else. I don't add addresses to the mailing list automatically, I don't
+share them, and I delete correspondence that no longer needs to be kept.
 
 Please don't send identifying details you wouldn't want stored — particularly anything
 linking your work identity to your legal name.
+
+## Reader quotes
+
+Reader quotes on this site are published with the reader's permission, using the first
+name, age and city they agreed to share. If a reader wants a quote changed or removed, they
+can email me and I will do that.
 
 {% if site.data.contact.endpoint and site.data.contact.endpoint != '' %}
 
@@ -92,10 +107,10 @@ explicit imagery, but the subject matter is adult.
 
 ## Your rights
 
-Because I hold no personal data unless you email me or use the contact form, and the
-analytics I see are aggregate: there is nothing to export, and nothing to delete except our
-correspondence. Ask and I'll delete our correspondence and request deletion of any
-contact-form submission held by Web3Forms.
+If you email me, use the contact form, subscribe to the newsletter or agree to a reader
+quote, I hold the details you gave. Ask and I'll delete our correspondence, remove your
+newsletter address, change or remove your reader quote, and request deletion of any
+contact-form submission held by Web3Forms. The analytics I see are aggregate.
 
 ## Changes
 
@@ -103,4 +118,4 @@ If this policy changes — for example if I change analytics provider or add ano
 it will be updated here with a date, and it will be described in plain language rather than
 a paragraph of legalese.
 
-<p class="muted">Last updated: 16 December 2026.</p>
+<p class="muted">Last updated: 18 December 2026.</p>
