@@ -9,11 +9,11 @@ status: "published"
 ---
 # The privacy setup every model needs
 
-Most privacy problems start with a default setting that nobody changed. The setup below takes about an hour and removes the easiest ways for a viewer to learn who you are.
+Most privacy problems start with a default setting that nobody changed. The setup below takes about an hour and removes the easiest ways for a viewer to learn who you are. The same work as a system is in [OpSec as a system](/guides/staying-safe/online/opsec-as-a-system/).
 
 ## Start from the limits
 
-No tool makes you invisible, and Stripchat's geo-blocking page says a country block can reduce your visibility. The same page says a block may also reduce traffic in your room. Viewers can use a VPN, and any viewer can take a screenshot. Treat privacy tools as filters, not as guarantees, then use several controls together.
+No tool makes you invisible, and Stripchat's geo-blocking page says a country block can reduce your visibility. The same page says a block may also reduce traffic in your room. Viewers can use a VPN, and any viewer can take a screenshot. Treat privacy tools as filters, not as guarantees, then use several controls together. The first settings to lock are in [Privacy settings to lock before day one](/news/privacy-settings-to-lock-before-day-one/).
 
 ## Separate your identities
 

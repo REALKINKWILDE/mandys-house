@@ -23,7 +23,7 @@ An absence is easier when you plan it in advance, and the same steps help when a
 
 Write 1 page for each area that the channel needs to keep running. The first page explains how to go live, with the equipment, the settings, and the order of steps. The second page explains how to end a stream, including the recording, the log, and the shutdown. The third page explains how to moderate, with the room rules, the order of responses, and the person to call. The fourth page explains how to publish, with the place where files sit and the person who approves them. The fifth page explains how to handle money, with the payout dates, the records, and the access.
 
-Test each page on another person, and fix the page where that person hesitates.
+Test each page on another person, and fix the page where that person hesitates. The [content pipeline guide](/guides/advanced/brand-content-scale/) covers a brief that any collaborator can follow.
 
 ## Name a deputy
 
@@ -37,7 +37,7 @@ Stripchat explains the Offline Status panel in its Help Centre, and you can find
 
 ## Protect access and money
 
-Absence planning must not create a security problem in the account. Use named accounts for deputies, keep two-factor authentication under your own control, and never share passwords. Remove the temporary access on the day that you return. Keep your savings funded before the break begins, and know which payouts will arrive while you are away.
+Absence planning must not create a security problem in the account. Use named accounts for deputies, keep two-factor authentication under your own control, and never share passwords. Remove the temporary access on the day that you return. Keep your savings funded before the break begins, and know which payouts will arrive while you are away. The [opsec as a system guide](/guides/staying-safe/online/opsec-as-a-system/) covers least privilege and a one-page incident runbook.
 
 ## Test the plan and decide what to stop
 

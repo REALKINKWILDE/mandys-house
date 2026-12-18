@@ -42,7 +42,7 @@ None of these 4 actions takes anything from another viewer, and that is the test
 
 ## Top Tippers and the King in your room
 
-Stripchat has 2 public ranking features that you can switch on in your room. You can make your Top Tippers list visible to all users in the room. The King is the highest tipper in the last 12 hours of streaming, and Stripchat calculates the King automatically.
+Stripchat has 2 public ranking features that you can switch on in your room. You can make your Top Tippers list visible to all users in the room. The King is the highest tipper in the last 12 hours of streaming, and Stripchat calculates the King automatically. The care of big tippers is covered in [Managing big tippers without losing the room](/news/managing-big-tippers-without-losing-the-room/).
 
 Both features are allowed, and both features change the mood of a room. Check these points first.
 

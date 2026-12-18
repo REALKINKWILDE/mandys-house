@@ -62,7 +62,7 @@ Stripchat states a token value of USD 0.05 for models. The figures below are ill
 - Example: a Group show at 12 tokens per minute per viewer, with 5 viewers for 20 minutes, is 1,200 tokens or USD 60 gross.
 - Example: a Ticket show at 200 tokens, with 10 attendees, is 2,000 tokens or USD 100 gross, whatever the length.
 
-The result depends on turnout and length, so choose the format that matches the shape of the show.
+The result depends on turnout and length, so choose the format that matches the shape of the show. Group and Ticket show prices are also covered in [tokens, pricing and your Tip Menu](/guides/starter/tokens-pricing-tip-menu/).
 
 ## Use the delay to check demand
 

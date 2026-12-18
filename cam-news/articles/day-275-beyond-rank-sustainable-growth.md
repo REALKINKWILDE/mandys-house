@@ -63,7 +63,7 @@ audience returns, you have built something.
 
 A practical way to prepare for a break: tell regulars 1 week ahead and publish the return
 date in your Broadcast Schedule. Leave 1 new album or post, so there is something to see
-while you are away. The break then looks like a plan rather than a disappearance.
+while you are away. The break then looks like a plan rather than a disappearance. The [resource on pausing or leaving Stripchat](/resources/pausing-or-leaving-stripchat/) covers the account side of a longer break.
 
 ## Year 1
 
@@ -82,7 +82,7 @@ and the emotional side of the work. That topic is not a soft topic after a hard 
 The topic is the limit that decides whether any plan from this month survives.
 
 If your plan needs you to be exhausted, the plan is a bad plan. A schedule you can keep
-serves you better than a schedule you can justify.
+serves you better than a schedule you can justify. The [longevity and sustainability guide](/guides/advanced/longevity-sustainability/) covers sleep, boundaries and pacing.
 
 ## A line to keep
 

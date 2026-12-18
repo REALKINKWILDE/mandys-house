@@ -104,7 +104,7 @@ Send a short thank-you with the numbers. How many people came? How many tipped? 
 followed?
 
 Many collaborations stay 1-offs because nobody follows up. The model who sends useful
-feedback gets invited again.
+feedback gets invited again. Terms and safety are covered in [collaborations: partner, terms and safety](/guides/intermediate/collaborations-cross-promo/).
 
 ## How these go wrong
 

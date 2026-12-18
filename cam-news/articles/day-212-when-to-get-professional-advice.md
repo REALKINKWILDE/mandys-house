@@ -77,7 +77,7 @@ A clear question costs less. "What should I do?" costs more than "Is this clause
 - A fixed-fee review of a contract usually costs a few hundred, not thousands.
 - Not asking usually costs more, through a bad contract, a missed filing or a long-term health problem.
 
-Budget for one professional conversation a year, even when nothing is wrong, because the budget is cheaper than the year when you need 3 conversations.
+Budget for one professional conversation a year, even when nothing is wrong, because the budget is cheaper than the year when you need 3 conversations. The [legal and tax compliance guide](/guides/advanced/legal-tax-compliance/) covers when to pay for advice.
 
 ## What not to do
 

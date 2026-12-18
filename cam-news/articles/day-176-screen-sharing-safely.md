@@ -16,7 +16,7 @@ A screen share shows everything on the display, including the things that you fo
 
 Stripchat's Community Guidelines say that screens count as appearing in a broadcast. An unregistered person on a video call falls under the same rule as a person standing beside you. Personal footage playing on a display in your frame also counts. The guidelines add that this coverage includes films, shows and other published media.
 
-Only people who are registered and verified on your specific account may appear in that account's broadcasts and content. A screen share does not change that rule, and the guidelines also prohibit unauthorised exposure of personal private information.
+Only people who are registered and verified on your specific account may appear in that account's broadcasts and content. A screen share does not change that rule, and the guidelines also prohibit unauthorised exposure of personal private information. The wider privacy rules are in [Cam safety, privacy and legal basics](/guides/starter/legal-privacy-safety/).
 
 ## The pre-share check
 

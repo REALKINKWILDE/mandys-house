@@ -30,7 +30,7 @@ A route exists, and the route is not instant. Nobody can promise you a result.
 
 - Do not engage the poster. A public argument increases the reach of the post and gives the reposter an audience.
 - Document the post before you report the post. Save full-page screenshots with the URL visible, and paste the URL into a text file as well.
-- Submit the URLs through the DMCA Protection form in Settings and Privacy.
+- Submit the URLs through the DMCA Protection form in Settings and Privacy. The repeat task is set out in [the takedown and leak response pack](/resources/takedown-and-leaks/).
 - Tell 1 person. A friend or a peer makes a leak easier to manage, because a leak is isolating.
 - Do not repost the leak yourself to publish ahead of the poster, because reposting creates a copy you cannot delete.
 
@@ -57,7 +57,7 @@ No measure prevents leaks, and these steps reduce the volume of material that tr
 
 - A leak is not a judgement on your decisions. People copy content, and that is the whole explanation.
 - A leak is not the end of your income. Keep streaming on your own schedule and keep using the takedown route.
-- A leak is not your fault. Say that to yourself twice, because most people blame themselves first.
+- A leak is not your fault. Say that to yourself twice, because most people blame themselves first. The first 48 hours are covered in [Doxxing, harassment and leaks](/guides/staying-safe/online/doxxing-harassment-and-leaks/).
 
 ## The practical file
 

@@ -99,7 +99,7 @@ truth.
 ## A monthly note
 
 Once a month, write 3 sentences: what grew, what did not grow, and 1 thing you will test
-next month. The value is in the writing, not the length.
+next month. The value is in the writing, not the length. The same habit is in [a 20-minute weekly review](/guides/intermediate/analytics-experimentation/).
 
 ## Checklist
 

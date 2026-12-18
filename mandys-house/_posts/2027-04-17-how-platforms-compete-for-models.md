@@ -38,7 +38,7 @@ Read those pages before you decide, because each page is public on Stripchat.
 
 "Who pays more" has no single answer. Your result depends on your audience, your prices, your country and your payment method, so any comparison that ignores those points is a guess.
 
-You can still compare structure. One platform may pay weekly, while another may hold funds for longer. One platform may offer ticket shows, and another may not. Structure is checkable, and structure affects your cash flow.
+You can still compare structure. One platform may pay weekly, while another may hold funds for longer. One platform may offer ticket shows, and another may not. Structure is checkable, and structure affects your cash flow. The [guide comparing My.Club and Stripchat](/guides/myclub/myclub-vs-stripchat/) sets out what each platform is and what the connection syncs.
 
 ## The switching cost
 

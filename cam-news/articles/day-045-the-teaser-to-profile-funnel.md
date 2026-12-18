@@ -96,7 +96,7 @@ Fix 1 step at a time, or you will not know which change worked.
 Each stage makes the next stage easier. A profile that holds visitors makes every future
 teaser worth more. A room that keeps people makes every profile visit worth more. The plain
 work, such as a complete profile, a real gallery and a clear Topic, beats another round of
-posting.
+posting. The full funnel is in [content marketing and the social funnel](/guides/intermediate/content-social-funnel/).
 
 ## Checklist
 

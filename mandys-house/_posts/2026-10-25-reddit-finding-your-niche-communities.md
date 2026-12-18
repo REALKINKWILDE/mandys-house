@@ -83,7 +83,7 @@ communities and your profile before you blame the platform.
 
 A forum is a slow channel. 1 good community can send you more engaged viewers than a
 thousand reposts, because the people who click chose to be there. Treat the forum as a
-year-long habit, not a campaign.
+year-long habit, not a campaign. Traffic from outside the platform fits a wider plan in [content marketing and the social funnel](/guides/intermediate/content-social-funnel/).
 
 ## Etiquette that keeps you welcome
 

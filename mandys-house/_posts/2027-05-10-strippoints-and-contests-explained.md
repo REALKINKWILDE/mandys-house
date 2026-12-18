@@ -13,7 +13,7 @@ StripPoints and StripScore have similar names and completely different jobs.
 StripScore is the indicator that affects where your profile appears. StripPoints are
 the points you collect in Stripchat's contests, and mixing the 2 up wastes effort.
 A contest placement is not a StripScore factor, and a good StripScore does not
-enter you in a contest.
+enter you in a contest. The article on [StripScore, StripPoints and contests](/news/stripscore-vs-strippoints-vs-contests-what-s-the-difference/) sets out the same difference in shorter form.
 
 ## The difference
 
@@ -106,7 +106,7 @@ Sleep is part of the job, and no contest pays enough to replace sleep.
 
 Stream when you planned to stream. Read the contest article for the current period
 rather than trusting last month's rules. Set your category, then check the results
-the next day.
+the next day. The [guide to how contests work and how to enter](/news/how-contests-actually-work-and-how-to-enter/) covers the entry steps.
 
 ## Checklist
 

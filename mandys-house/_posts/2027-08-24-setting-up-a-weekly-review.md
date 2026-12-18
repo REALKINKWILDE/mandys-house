@@ -9,7 +9,7 @@ description: "A weekly review is 20 minutes that stops the week becoming a blur.
 reading_time: 4
 layout: post
 ---
-A weekly review is 20 minutes that stops the week becoming a blur. It is not a performance assessment, because it is a short and repeatable check that the basics are holding. Content is going out, money is arriving, and your health is not being spent to get both.
+A weekly review is 20 minutes that stops the week becoming a blur. It is not a performance assessment, because it is a short and repeatable check that the basics are holding. Content is going out, money is arriving, and your health is not being spent to get both. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) covers the numbers section of that review in more detail.
 
 ## Why a week
 

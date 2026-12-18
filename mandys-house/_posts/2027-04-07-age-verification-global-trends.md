@@ -23,7 +23,7 @@ From the [documents article](https://support.stripchat.com/hc/en-us/articles/441
 - The team reviews most documents within 24 hours. You get a notification with an approval or a rejection reason.
 - Verification is per account, because verification does not apply to another account. The rule covers every person on camera, including a person on a screen in the background.
 
-That is a strict process, and the process is the baseline for reading any new requirement.
+That is a strict process, and the process is the baseline for reading any new requirement. The [sign-up and verification guide](/guides/starter/signup-verification-security/) walks through the documents step by step.
 
 ## The documented example of legal change
 

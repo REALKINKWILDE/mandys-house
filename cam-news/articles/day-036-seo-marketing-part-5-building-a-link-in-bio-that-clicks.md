@@ -90,7 +90,7 @@ tags are a common convention, and some analytics tools read the tags. Use a diff
 for each platform.
 
 The question "which social channel is worth my time" then becomes a column in a
-spreadsheet.
+spreadsheet. Where the click should land is covered in [content marketing and the social funnel](/guides/intermediate/content-social-funnel/).
 
 ## Common mistakes
 

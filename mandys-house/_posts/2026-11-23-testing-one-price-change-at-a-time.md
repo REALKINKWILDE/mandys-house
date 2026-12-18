@@ -69,7 +69,7 @@ Keep a log with 5 columns and 1 row per test. The rows below are examples, not r
 | 4 March | Core item 80 to 100 tokens | Same volume | 40% fewer requests | Too far |
 | 18 March | Core item 80 to 90 tokens | 10% less volume | 5% less volume | Kept |
 
-The prediction column matters most, because recording what you expect forces you to have a theory, and the theory is what you are really testing.
+The prediction column matters most, because recording what you expect forces you to have a theory, and the theory is what you are really testing. A written test log is described in [one change at a time](/guides/advanced/data-experimentation-scale/).
 
 ## What counts as a result
 

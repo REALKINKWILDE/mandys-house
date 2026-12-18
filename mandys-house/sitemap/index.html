@@ -18,7 +18,7 @@ permalink: /sitemap/
   {%- if cp.size > 0 -%}{%- assign live_cats = live_cats | plus: 1 -%}{%- endif -%}
 {%- endfor -%}
 
-<main id="main">
+<main id="main" tabindex="-1">
   <header class="opener opener--solo">
     <div class="wrap opener__inner opener--solo">
       <div class="opener__copy">
@@ -30,7 +30,7 @@ permalink: /sitemap/
         </nav>
 
         <p class="opener__kicker">Index</p>
-        <h1 class="opener__title">Everything, in one place</h1>
+        <h1 class="opener__title">Sitemap: every page, in one place</h1>
         <p class="opener__lede">
           The whole site, grouped the way it's organised. If you're looking for one specific thing
           and don't want to browse, <a href="{{ '/search/' | relative_url }}">the search page</a> is

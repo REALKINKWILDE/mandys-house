@@ -29,7 +29,7 @@ Work through 4 steps for each destination.
 
 Re-crop for the right aspect ratio, and compose the frame again instead of cutting the edges. A tall image cut to a square by a machine loses a head, and a recomposed square keeps the head.
 
-Rewrite the first line rather than the whole caption. You need a new opening line, because the first line is what most people read before they decide.
+Rewrite the first line rather than the whole caption. You need a new opening line, because the first line is what most people read before they decide. The full path from 1 post to several places is in [Content marketing and the social funnel](/guides/intermediate/content-social-funnel/).
 
 Remove references that do not fit, such as "link in bio" where there is no bio link, and "swipe" where there is no carousel.
 

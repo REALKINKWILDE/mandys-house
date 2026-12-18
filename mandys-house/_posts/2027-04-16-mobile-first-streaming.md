@@ -34,7 +34,7 @@ The mobile broadcasting article is specific, and each point comes from a common 
 - Clear the browser cache and cookies regularly.
 - Keep the broadcast page in the foreground.
 
-The last point is easy to miss. A phone that locks, or a browser that switches to another tab, can end a stream without warning.
+The last point is easy to miss. A phone that locks, or a browser that switches to another tab, can end a stream without warning. The [streaming troubleshooting resource](/resources/stream-troubleshooting/) covers dropped streams, sound and stutter.
 
 On connection speed, the Help Centre recommends at least 4 Mbps upload for 720p. For 1080p, the Help Centre recommends at least 4 Mbps upload and 7 Mbps download.
 
@@ -69,7 +69,7 @@ A public place also brings background noise and changing light. Both are cheaper
 
 A common path runs from phone, to phone with light and microphone, to a laptop, to a desktop with scenes and a second camera.
 
-Each step adds capability and complexity. Move when your show needs something that the current step cannot do, because a newer device is not a reason by itself.
+Each step adds capability and complexity. Move when your show needs something that the current step cannot do, because a newer device is not a reason by itself. The [equipment and tech setup guide](/guides/starter/equipment-tech-setup/) covers camera, light and microphone choices.
 
 ## Checklist
 

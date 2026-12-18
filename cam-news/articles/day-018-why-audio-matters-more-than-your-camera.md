@@ -54,7 +54,7 @@ can hear the microphone. A flat line means the wrong device is selected or the m
 is muted in the operating system.
 
 Headphones solve 2 problems at once. Headphones stop the stream audio from feeding back
-into the microphone. Headphones also let you hear what the viewer hears.
+into the microphone. Headphones also let you hear what the viewer hears. A full microphone and room sound check is in [stream setup: light, camera angle and sound](/guides/intermediate/stream-production/).
 
 ## Set a level you can repeat
 

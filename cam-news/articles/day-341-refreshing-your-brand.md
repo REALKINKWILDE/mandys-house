@@ -10,7 +10,7 @@ status: "published"
 
 # Refreshing your brand
 
-A brand is what people expect before they arrive. It is the tone of your bio, the look of your thumbnails, and the way that you greet a newcomer. Refreshing the brand is not a redesign for its own sake. The job is to make what people expect match what you want to deliver.
+A brand is what people expect before they arrive. It is the tone of your bio, the look of your thumbnails, and the way that you greet a newcomer. Refreshing the brand is not a redesign for its own sake. The job is to make what people expect match what you want to deliver. The [niche and persona guide](/guides/intermediate/persona-brand-positioning/) covers how to write a persona and test it in one line.
 
 ## What a brand includes here
 
@@ -26,7 +26,7 @@ You already have a brand, and the only question is whether you chose it on purpo
 
 Read your bio and your last 10 chat messages together. Ask whether the tone is the same in both, and whether it sounds like a person instead of a template. Look for phrases that you have outgrown.
 
-Then look at the visual side, which covers your profile image, your cover image, and the gallery style. It also covers the overlays, the panels, the lighting, and the background. Ask whether they look like 1 channel or like 5 different channels.
+Then look at the visual side, which covers your profile image, your cover image, and the gallery style. It also covers the overlays, the panels, the lighting, and the background. Ask whether they look like 1 channel or like 5 different channels. The [content pipeline guide](/guides/advanced/brand-content-scale/) covers a consistent look across assets.
 
 Write 1 sentence that starts "If you join my room, you can expect". If you cannot finish the sentence, your promise is unclear. If the sentence does not match what the room delivers, that gap is the work.
 

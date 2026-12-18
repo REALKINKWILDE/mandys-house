@@ -56,7 +56,7 @@ The rules make one thing clear. Joining a studio is a real change of control, an
 7. What happens if the studio is blocked or closes?
 8. What is in writing?
 
-If an answer is "we will work it out later", treat that answer as a no. A studio that will not answer a question in writing will not answer the question later either.
+If an answer is "we will work it out later", treat that answer as a no. A studio that will not answer a question in writing will not answer the question later either. The [guide to freelancers, studios and agencies](/guides/advanced/studio-agency-operations/) covers the account, payout and exit terms to check before you sign.
 
 ## Reading the contract
 

@@ -57,7 +57,7 @@ phone.
 ## The gallery
 
 The factor is public photo albums and videos. Stripchat's gallery article adds a
-threshold: you need at least 1 public album with 5 photos to gain a good StripScore.
+threshold: you need at least 1 public album with 5 photos to gain a good StripScore. The [gallery checklist](/news/the-gallery-checklist-5-photos-1-video/) turns that threshold into a short plan.
 
 A simple plan for 5 images:
 
@@ -104,7 +104,7 @@ background and an album also age. Photos stop matching your current look, so rev
 photos every few months.
 
 Take the free points, then move to the work that depends on you: prices, conversation,
-retention and a schedule you can keep.
+retention and a schedule you can keep. The [profile guide](/guides/starter/build-your-profile/) covers the rest of the profile fields.
 
 ## Common mistakes
 

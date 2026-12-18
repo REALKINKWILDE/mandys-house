@@ -97,7 +97,7 @@ breach of the rules.
 Stripchat shows a private show rating after at least 10 people have rated you. A vote
 counts after the viewer spends at least 2 minutes in the session. A rating between 4 and
 5 can place you in the Best for Privates category, which looks at votes from the past 6
-months.
+months. Spy mode, minimum duration and recording consent are explained in the [private shows and cam2cam resource](/resources/private-shows-and-cam2cam/).
 
 ## Common mistakes
 

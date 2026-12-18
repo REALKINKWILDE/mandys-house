@@ -69,7 +69,7 @@ business costs.
 
 None of that is financial advice, and none of it replaces a local accountant. These tools
 give you the raw material that bookkeeping needs. Keep the reports with your own records,
-because the 2 should agree.
+because the 2 should agree. The [cam income and records guide](/guides/intermediate/financial-management/) shows how to set up the separate account and the tax reserve.
 
 ## When the money is short
 

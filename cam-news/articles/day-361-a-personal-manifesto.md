@@ -47,7 +47,7 @@ Write your answer now, for each of these 4 cases.
 - A request that is allowed by the rules but feels wrong to you.
 - Pressure to work through exhaustion to reach a Goal.
 
-The manifesto is the answer that you wrote before the pressure arrived. Stripchat's rules cover the second case directly, because payment for platform activity is limited to tokens and other forms of payment are prohibited.
+The manifesto is the answer that you wrote before the pressure arrived. Stripchat's rules cover the second case directly, because payment for platform activity is limited to tokens and other forms of payment are prohibited. The [chat moderation guide](/guides/intermediate/chat-moderation/) has boundary scripts for the moments those answers get tested.
 
 ## Keep it short and keep it visible
 
@@ -61,7 +61,7 @@ Ask which values held, which rules you broke and why, which permissions you neve
 
 ## Where the platform rules sit
 
-Your manifesto sits inside the platform's rules and not outside them. Stripchat's Community Guidelines set the minimum, and your own values can be stricter than the minimum.
+Your manifesto sits inside the platform's rules and not outside them. Stripchat's Community Guidelines set the minimum, and your own values can be stricter than the minimum. The [safety and privacy basics guide](/guides/starter/legal-privacy-safety/) covers boundaries and identity separation.
 
 The Guidelines say that by listing a Tip Menu item you agree to perform it when a viewer pays. That makes an honest Tip Menu the place where your values and the rules meet. A menu that lists only what you are glad to do passes both tests at once.
 

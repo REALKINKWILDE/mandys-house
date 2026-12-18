@@ -10,7 +10,7 @@ status: "published"
 
 # Measuring churn properly
 
-Most people who say their churn is bad are not measuring churn at all. They noticed that 1 person stopped coming, and that notice is a story about 1 person. A rate is a number with 2 parts, so you need the people who left and the people who were there before.
+Most people who say their churn is bad are not measuring churn at all. They noticed that 1 person stopped coming, and that notice is a story about 1 person. A rate is a number with 2 parts, so you need the people who left and the people who were there before. The weekly habit that keeps the numbers is in [Cam analytics: a 20-minute weekly review](/guides/intermediate/analytics-experimentation/).
 
 ## Decide what you are counting
 

@@ -25,7 +25,7 @@ Fake tipping. The Community Guidelines list fake tipping as dishonest behaviour.
 
 A dispute after a show. A viewer pays for a private show and disputes the card later. The platform covers most of these costs, and the show still took your time. The same viewer may try again.
 
-Pressure to refund. A message that threatens a dispute unless you refund. You can refund a transaction within 20 minutes, and you are not obliged to refund something that you delivered. If you could not perform a paid item, the Guidelines give 2 options: agree an alternative with the viewer, or refund the tokens.
+Pressure to refund. A message that threatens a dispute unless you refund. You can refund a transaction within 20 minutes, and you are not obliged to refund something that you delivered. If you could not perform a paid item, the Guidelines give 2 options: agree an alternative with the viewer, or refund the tokens. Our article on [a first chargeback scare](/news/your-first-chargeback-scare-what-to-know/) walks through the same steps.
 
 Attempts on your account. Some fraud targets the account rather than the payment. Strong unique passwords and two-factor authentication (2FA) are the basic defence, and Stripchat publishes a help page on [two-factor authentication](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
 

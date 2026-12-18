@@ -34,7 +34,7 @@ Be sceptical of anyone who gives you these points as facts:
 - "The ranking system now rewards Y." Ranking details are not public, so anyone who claims to know them is guessing or selling.
 - "Everyone is moving to Z." That claim is one story from a handful of visible accounts.
 
-Those claims may be true, but the claims are still not useful for a decision because you cannot check them.
+Those claims may be true, but the claims are still not useful for a decision because you cannot check them. The [guide to getting seen](/guides/starter/getting-discovered/) sticks to the parts of discovery you can check.
 
 ## The 3 shifts that matter to you
 

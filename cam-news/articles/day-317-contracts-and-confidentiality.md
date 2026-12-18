@@ -12,7 +12,10 @@ status: "published"
 
 Money, content, and personal information move between people in this work every single week. An agreement exists whether you write it down or not, so a written agreement decides in advance what happens when something goes wrong.
 
-This article gives general information only, and it is not legal advice. Contract law is local, so the details in this article matter a great deal.
+This article gives general information only, and it is not legal advice. Contract law is local,
+so the details in this article matter a great deal. Our guide to
+[business setup, contracts and tax](/guides/advanced/legal-tax-compliance/) covers the wider
+picture.
 
 ## When you need one
 
@@ -103,8 +106,7 @@ Example: you pay an editor GBP 60 for 4 clips each week. The agreement says who 
 
 ## Sources
 
-- Stripchat Help Centre: [Model Agreement information](https://support.stripchat.com/hc/en-us/articles/4410727759761-Model-Agreement-information) describes the agreement you sign before you broadcast (checked 17 December 2026).
-- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) is the rule document to check before you describe any restriction (checked 17 December 2026).
-- Stripchat Help Centre: [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) defines the Account Holder (checked 17 December 2026).
-- Stripchat Help Centre: [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) gives the current steps for account security (checked 17 December 2026).
-
+- Stripchat Help Centre — [Model Agreement information](https://support.stripchat.com/hc/en-us/articles/4410727759761-Model-Agreement-information) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
+- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).

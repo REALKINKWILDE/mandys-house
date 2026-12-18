@@ -90,7 +90,7 @@ a rolling average, not a lifetime average.
 
 Read the official page yourself rather than a summary of the page. Then open your
 account and check all 8 factors one at a time. Most accounts can fix 2 or 3 factors
-in 1 evening, and the whole check takes about 20 minutes.
+in 1 evening, and the whole check takes about 20 minutes. The [guide to understanding StripScore](/guides/starter/understanding-stripscore/) covers the same factors with the new-model promotion.
 
 A microphone that is off, a missing background and a thin public album are common
 findings, and all 3 are quick to fix. Part 2 of this series covers the largest

@@ -9,7 +9,7 @@ description: "A phone is not a compromise. For some shows it is the better tool,
 reading_time: 4
 layout: post
 ---
-A phone is not a compromise, because for some shows the phone is the better tool. In a first month the phone is often the only sensible choice. What matters is knowing when the phone is enough and when the phone holds you back.
+A phone is not a compromise, because for some shows the phone is the better tool. In a first month the phone is often the only sensible choice. What matters is knowing when the phone is enough and when the phone holds you back. The full setup list for either device is in [Cam setup: camera, light and microphone](/guides/starter/equipment-tech-setup/).
 
 ## What the platform supports
 

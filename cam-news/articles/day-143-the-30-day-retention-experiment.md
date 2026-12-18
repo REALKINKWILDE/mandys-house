@@ -10,7 +10,7 @@ status: "published"
 
 # The 30-day retention experiment
 
-You can read about retention for a long time, and at some point you must try one change for 30 days in your own room. This guide shows how to run the test without bending the result.
+You can read about retention for a long time, and at some point you must try one change for 30 days in your own room. This guide shows how to run the test without bending the result. The rules for a fair test are in [Test one change at a time](/guides/advanced/data-experimentation-scale/).
 
 ## Pick one change and test the change for 30 days
 

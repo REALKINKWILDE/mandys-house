@@ -24,7 +24,7 @@ Stripchat lists 2 benefits during the promotion:
 
 Stripchat runs the promotion for up to 30 days and a total of 80 streaming hours.
 The promotion ends automatically when you reach the 80-hour limit or when the 30
-days run out, whichever happens first.
+days run out, whichever happens first. The [guide to using the New Model window](/news/how-to-use-the-new-model-window-properly/) covers the rules in more detail.
 
 ## When the clock starts
 
@@ -61,7 +61,7 @@ covers a complete profile, a detailed Tip Menu, a Goal and Topic, public albums,
 background, and a microphone that is switched on.
 
 Stripchat says the Broadcast Center holds a full checklist of profile and broadcast
-settings. Use that checklist as your to-do list for the week.
+settings. Use that checklist as your to-do list for the week. The [30-day launch plan](/guides/starter/30-day-launch-plan/) sets out a slower version of this month.
 
 ## Week 2: find a rhythm
 

@@ -67,7 +67,7 @@ one of these signs is a reason to slow down, and several together are a reason t
 5. What do I still own if I leave the arrangement?
 6. Who can see my personal information, and when is it deleted?
 
-Keep the answers with your records, because a written answer is worth more than a friendly call.
+Keep the answers with your records, because a written answer is worth more than a friendly call. The [cam business setup guide](/guides/advanced/legal-tax-compliance/) covers contracts and when to pay for advice.
 
 ## Check before you trust
 

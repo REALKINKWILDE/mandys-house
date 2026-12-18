@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Accessibility"
+title: "Accessibility statement"
 subtitle: "How accessible this site is, how it was tested, and what I know is still missing."
 description: "Accessibility statement for Mandy’s House: WCAG 2.2 targets, testing method, known gaps, and how to report an accessibility problem."
 permalink: /accessibility/

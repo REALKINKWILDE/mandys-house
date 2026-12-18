@@ -52,7 +52,7 @@ when that person recommends you.
 - A busy room that is not busy. Pretending to have viewers works until somebody counts.
 
 Every claim above creates work. You have to remember the lie, and the audience has to keep
-not checking.
+not checking. Honest urgency is covered in [the ethics of urgency and scarcity](/news/the-ethics-of-urgency-and-scarcity/).
 
 ## Celebrate a milestone properly
 

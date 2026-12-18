@@ -39,7 +39,7 @@ A 1,000-token Goal represents more than USD 50 of the viewer's money. The differ
 - The number is reachable in a busy room and not unreasonable in a quiet room.
 - The number is small enough to fulfil with a real reward rather than a large project.
 
-Your own number may be higher or lower. The method is what matters.
+Your own number may be higher or lower. The method is what matters. The [token calculator](/tools/token-calculator/) converts token amounts to money.
 
 ## Design the Goal around the figure
 

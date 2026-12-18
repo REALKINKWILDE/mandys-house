@@ -35,7 +35,7 @@ other:
 - "For people who like games, I am the room where the loser does the dare."
 - "For people who like quiet, I am the slow Sunday stream with tea and no demands."
 
-None of these examples names a body type, and each one points at an audience.
+None of these examples names a body type, and each one points at an audience. The [guide to finding your niche and persona](/guides/intermediate/persona-brand-positioning/) covers the one-line test behind this sentence.
 
 ## Why the sentence is hard to write
 

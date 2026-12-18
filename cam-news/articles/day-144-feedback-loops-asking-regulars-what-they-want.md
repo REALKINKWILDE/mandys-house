@@ -10,7 +10,7 @@ status: "published"
 
 # Feedback loops: asking regulars what they want
 
-You can guess what your audience wants, or you can ask the audience directly. Asking is cheap to do, and asking makes people feel involved in the room. A good question often gives you one useful surprise each month, and the surprise is usually small and easy to act on.
+You can guess what your audience wants, or you can ask the audience directly. Asking is cheap to do, and asking makes people feel involved in the room. A good question often gives you one useful surprise each month, and the surprise is usually small and easy to act on. How the answers feed the next month is in [Retention systems: regulars, VIPs and renewals](/guides/advanced/retention-engineering/).
 
 ## Four ways to ask the room a useful question
 

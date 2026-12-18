@@ -9,7 +9,7 @@ description: "A regular can stop visiting with no message and no reason. Here is
 reading_time: 4
 layout: post
 ---
-A regular stops visiting, and there is no message and no explanation. For a week you notice the gap, and for a month you still expect the person. This part of the work gets little discussion, and the gap can affect your mood for a long time.
+A regular stops visiting, and there is no message and no explanation. For a week you notice the gap, and for a month you still expect the person. This part of the work gets little discussion, and the gap can affect your mood for a long time. The wider view of a long career is in [Longevity, burnout and career sustainability](/guides/advanced/longevity-sustainability/).
 
 ## Why a departure hurts
 

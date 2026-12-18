@@ -4,7 +4,7 @@ layout: default
 {%- assign path = site.data.myclub -%}
 {%- assign items = site.guides | where: 'track', 'myclub' | sort: 'order' -%}
 
-<main id="main">
+<main id="main" tabindex="-1">
   <header class="opener opener--tinted" data-cat="myclub">
     <div class="wrap opener__inner">
       <div class="opener__copy">
@@ -17,7 +17,7 @@ layout: default
         </nav>
 
         <p class="opener__kicker">{{ path.kicker }} · {{ items.size }} guides</p>
-        <h1 class="opener__title">{{ path.name }} beside your Stripchat work</h1>
+        <h1 class="opener__title">{{ path.name }} guides for Stripchat models</h1>
         <p class="opener__lede">{{ path.blurb }}</p>
         <p class="opener__meta">
           <span>{{ items.size }} guides</span>
@@ -230,21 +230,10 @@ layout: default
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ItemList",
-    "name": {{ page.title | jsonify }},
-    "url": {{ '/guides/myclub/' | absolute_url | jsonify }},
-    "numberOfItems": {{ items.size | jsonify }},
-    "itemListElement": [
-      {%- for g in items %}
-        {"@type": "ListItem", "position": {{ forloop.index }}, "name": {{ g.title | jsonify }}, "url": {{ g.url | absolute_url | jsonify }}}{% unless forloop.last %},{% endunless %}
-      {%- endfor %}
-    ]
-  }
-</script>
-<script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
     "@type": "FAQPage",
+    "@id": {{ page.url | absolute_url | append: '#faq' | jsonify }},
+    "url": {{ page.url | absolute_url | jsonify }},
+    "isPartOf": {"@id": {{ page.url | absolute_url | append: '#webpage' | jsonify }}},
     "mainEntity": [
       {
         "@type": "Question",

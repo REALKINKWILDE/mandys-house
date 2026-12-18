@@ -10,7 +10,7 @@ status: "published"
 
 # OBS scenes every model should build
 
-A scene is a saved arrangement of sources in OBS, and a scene can hold your camera, an overlay or a break screen. With 1 click you can change the whole layout without rebuilding anything during a show.
+A scene is a saved arrangement of sources in OBS, and a scene can hold your camera, an overlay or a break screen. With 1 click you can change the whole layout without rebuilding anything during a show. The full stream setup is in [Stream setup: light, camera angle and sound](/guides/intermediate/stream-production/).
 
 ## The setup facts from the OBS guide
 

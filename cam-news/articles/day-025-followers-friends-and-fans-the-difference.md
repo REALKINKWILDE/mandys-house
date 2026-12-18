@@ -54,7 +54,7 @@ Regulars are the people who come back. Stripchat has no "regular" tier and no ba
 regular. A regular is an audience member you earned.
 
 Use the regular's name. Thank the regular for something specific. Remember what the regular
-told you last week. None of this needs a discount.
+told you last week. None of this needs a discount. How a first-time viewer becomes a regular is in [turning first-time viewers into regulars](/guides/starter/retention-community/).
 
 ## Knights
 

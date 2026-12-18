@@ -15,7 +15,7 @@ Your best stream and your worst stream hold more information than any other 2 ni
 
 Choose the best stream and the worst stream by 1 measure, such as income, atmosphere, or how you felt after you stopped. Write the measure down before you compare anything else, so that the comparison stays honest.
 
-If you keep records, use the records. If you keep none, pick the 2 nights that you remember most clearly. Write "memory only" beside them, because memory edits the details each time you retell them.
+If you keep records, use the records. If you keep none, pick the 2 nights that you remember most clearly. Write "memory only" beside them, because memory edits the details each time you retell them. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) shows which numbers to keep each week.
 
 Example: you choose income for each hour. A 3-hour stream that earned 1,500 tokens gives 500 tokens for each hour. Stripchat states a token value of USD 0.05, so that works out at USD 25 for each hour before costs. Treat the figure as an example and not as a target.
 
@@ -66,7 +66,7 @@ If the last answer is no, treat the night as a peak. A peak is not a normal even
 
 ## Test 1 change for 4 weeks
 
-Do not rebuild everything after 2 nights, because you can test only 1 change at a time. Try a different opening in the first 5 minutes, or a shorter stream with a fixed end time. You could also try 1 new price on the Tip Menu or a fixed start time for every stream.
+Do not rebuild everything after 2 nights, because you can test only 1 change at a time. Try a different opening in the first 5 minutes, or a shorter stream with a fixed end time. You could also try 1 new price on the Tip Menu or a fixed start time for every stream. The [test one change at a time guide](/guides/advanced/data-experimentation-scale/) covers how to log that test.
 
 Stripchat's Broadcast Schedule lets you publish the days and times when you usually stream, so that viewers know when to return. Open My Profile, enable the Broadcast Schedule widget, select your slots, and save them. Then compare the next 4 weeks with the 4 weeks before, and change nothing else in that time.
 

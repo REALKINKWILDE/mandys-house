@@ -53,7 +53,7 @@ We recommend keeping the entry tier cheap and light, and making the top tier mor
 
 Upfront subscriptions of 3, 6 and 12 months do 2 useful things. An upfront subscription reduces the number of renewals you have to earn, and it gives you income you can plan for.
 
-An upfront subscription also commits you to the same benefits for the whole period. We recommend offering 12 months only for benefits you are sure you can give for 12 months. If you are unsure, offer 3 months.
+An upfront subscription also commits you to the same benefits for the whole period. We recommend offering 12 months only for benefits you are sure you can give for 12 months. If you are unsure, offer 3 months. Pricing each tier is covered in [Fan Club tiers that renew](/guides/intermediate/fanclub-recurring-revenue/).
 
 ## What happens if you pause
 

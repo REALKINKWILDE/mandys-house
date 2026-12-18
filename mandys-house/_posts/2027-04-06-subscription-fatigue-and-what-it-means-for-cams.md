@@ -59,7 +59,7 @@ You cannot see other people's subscriptions, but you can see your own patterns:
 - Downgrades. Are people moving to a lower tier instead of leaving?
 - Silent lapsing. Are members who never message vanishing?
 
-The last pattern is the fatigue signal. Those people did not decide to leave you, because they decided to cut a charge.
+The last pattern is the fatigue signal. Those people did not decide to leave you, because they decided to cut a charge. The [Fan Club guide](/guides/intermediate/fanclub-recurring-revenue/) covers tiers, welcomes and how to count lapsed members.
 
 ## When a member lapses
 

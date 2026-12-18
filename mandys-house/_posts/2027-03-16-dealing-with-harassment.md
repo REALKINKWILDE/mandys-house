@@ -27,10 +27,15 @@ You do not have to decide whether the behaviour "counts" as harassment. Ask one 
 
 1. Say it once. Use one sentence: "That is not okay here. Stop." Do not debate, because most testing stops at this point.
 2. Mute or ban. You can mute or ban from chat, from the user list, from Messages or from the Earnings page. You pick a reason from the list that appears, and the durations are 24 hours, 30 days or forever. A ban removes that user's earlier tips and comments from the chat. You can undo a ban later from Banned & Muted Users.
-3. Filter the noise. Stripchat's [Blocked Words & Phrases filter](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) hides messages that contain words you choose. You can add up to 300 words or phrases, in any language, and the sender is not told. Use the filter for slurs, your real name, your address and your city.
-4. Report. You can report messages, broadcasts, photos, videos and profiles. The Help Centre gives rough action times. A message takes 5 to 15 minutes, a profile or uploaded content takes 1 to 2 hours, and the report form takes 24 hours. A person reviews each report.
+3. Filter the noise. Stripchat's [Blocked Words & Phrases filter](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) hides messages that contain words you choose. The list holds up to 300 words or phrases, in any language, and the platform does not tell the sender. Add slurs to the list, and also your name, your address and your town.
+4. Report. You can report messages, broadcasts, photos, videos and profiles. The Help Centre
+   gives rough action times: a message in 5 to 15 minutes, a profile or an upload in 1 to 2
+   hours, and the report form in 24 hours. A person reviews each report. If the report leads
+   to a warning or a block, our guide to
+   [warnings, blocks and appeals](/resources/account-appeals/) explains the next step.
 
-The same Help Centre article adds 2 warnings. Sending many reports in a short time can lead to penalties, and you can report a maximum of 10 models per day. Reporting a model who is in your Favorites also removes that model from your Favorites.
+The same Help Centre article adds 2 warnings. A high number of reports in a short time can
+lead to penalties, and you can report a maximum of 10 models per day. Reporting a model who is in your Favorites also removes that model from your Favorites.
 
 ## Settings for the whole room
 
@@ -43,7 +48,7 @@ Sometimes the problem is not one person, because the whole room is loud and host
 
 ## When it leaves the platform
 
-If harassment involves threats, doxxing or contact in real life, treat the situation as a safety matter.
+If harassment involves threats, doxxing or contact in real life, treat the situation as a safety matter. Our guide to [doxxing, harassment and leaks](/guides/staying-safe/online/doxxing-harassment-and-leaks/) walks through the first 48 hours.
 
 - Keep records: screenshots, usernames, dates and the exact words.
 - Tell someone who can help you in practice.
@@ -86,4 +91,3 @@ Harassment leaves a mark even when the harassment ends.
 - Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 17 December 2026).
 - Stripchat Help Centre — [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

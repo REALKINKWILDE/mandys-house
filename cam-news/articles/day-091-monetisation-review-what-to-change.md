@@ -59,7 +59,7 @@ Any unticked box is next month's work, before anything new.
 
 ## The tax and records reminder
 
-Stripchat's Help Centre says that models are responsible for declaring earnings and filing tax returns. The platform also offers a payout report that you can download, so use the report monthly rather than when it is needed urgently. Tax rules vary by country, so a qualified local professional is the right person to ask, and 1 appointment costs less than a correction later.
+Stripchat's Help Centre says that models are responsible for declaring earnings and filing tax returns. The platform also offers a payout report that you can download, so use the report monthly rather than when it is needed urgently. Tax rules vary by country, so a qualified local professional is the right person to ask, and 1 appointment costs less than a correction later. The record keeping side is in [records, tax and payouts](/resources/tax-and-records/).
 
 ## One sentence that describes your strategy
 

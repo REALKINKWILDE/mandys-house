@@ -22,7 +22,7 @@ Use the numbers you already have, and answer 5 questions.
 - Paying viewers: did any viewer send a first tip during the month?
 - Energy: is this pace sustainable, or are you running on empty?
 
-Write 1 sentence for each answer. Do not soften the answers you dislike.
+Write 1 sentence for each answer. Do not soften the answers you dislike. The review that finds a bottleneck is in [cam analytics](/guides/intermediate/analytics-experimentation/).
 
 ## Find your bottleneck
 

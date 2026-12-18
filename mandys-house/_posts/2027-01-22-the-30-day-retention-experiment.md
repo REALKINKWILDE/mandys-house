@@ -6,10 +6,10 @@ category: "Retention"
 category_slug: retention
 day: 143
 description: "Choose one change, run it for 30 days and compare the result. Here is how to test a retention idea without bending the numbers to fit."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
-You can read about retention for a long time, and at some point you must try one change for 30 days in your own room. This guide shows how to run the test without bending the result.
+You can read about retention for a long time, and at some point you must try one change for 30 days in your own room. This guide shows how to run the test without bending the result. The rules for a fair test are in [Test one change at a time](/guides/advanced/data-experimentation-scale/).
 
 ## Pick one change and test the change for 30 days
 

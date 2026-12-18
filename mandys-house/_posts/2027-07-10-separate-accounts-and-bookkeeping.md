@@ -29,7 +29,7 @@ This page gives general record-keeping guidance, and it is not financial or tax 
 3. Open a savings account for tax and for quiet months.
 4. Choose 1 bookkeeping method, and a spreadsheet is enough to start.
 
-Not every country needs a business bank account, so check before you open one. Check your local rules and your bank's terms before you assume that a personal account is acceptable.
+Not every country needs a business bank account, so check before you open one. Check your local rules and your bank's terms before you assume that a personal account is acceptable. The [cam income and records guide](/guides/intermediate/financial-management/) covers the account, the payout cycle and the tax reserve in more detail.
 
 ## What to record
 

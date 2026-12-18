@@ -68,7 +68,7 @@ and after. If the figure falls, the night is not earning its place.
 
 There is no best schedule in the abstract. You cannot see the platform's demand
 across all viewers, and your audience is not the average viewer. There is only the
-best schedule you can keep.
+best schedule you can keep. The [guide to picking a schedule you can keep](/news/how-to-pick-a-schedule-you-can-actually-keep/) covers the same trade in more detail.
 
 A slightly uneven schedule that runs for 1 year serves you better than an ideal
 schedule that lasts 1 month. The same logic applies to individual streams, because a

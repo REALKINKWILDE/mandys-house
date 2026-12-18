@@ -6,7 +6,7 @@ category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 297
 description: "Criticism arrives in 3 different forms, and treating them the same is why criticism hurts. How to sort useful feedback from bad faith and harassment."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 Criticism in this work arrives in 3 very different forms, and treating all 3 forms the same is
@@ -25,7 +25,7 @@ Bad-faith criticism is designed to wound you or to negotiate a boundary down. Ba
 usually vague, personal and repeated.
 
 Harassment is insults, threats, stalking or attempts to extract personal information.
-Harassment is not criticism, and harassment does not deserve engagement.
+Harassment is not criticism, and harassment does not deserve engagement. The [doxxing, harassment and leaks guide](/guides/staying-safe/online/doxxing-harassment-and-leaks/) covers what to do in the first 48 hours.
 
 Ask 1 question: is there something you could do differently? If yes, the comment may be
 useful. If no, the comment is 1 of the other 2 kinds.
@@ -42,7 +42,7 @@ You can also ignore a comment, because ignoring a comment is a response that cos
 
 ## Use the tools you have
 
-Moderation is easier than argument. Mute or ban the account, and use the word filter so a pattern stops before you read it. The steps for each tool, and the current limits, are in [Community norms that protect you](/news/community-norms-that-protect-you/).
+Moderation is easier than argument. Mute or ban the account, and use the word filter so a pattern stops before you read it. The steps for each tool, and the current limits, are in the [chat moderation guide](/guides/intermediate/chat-moderation/).
 
 Report a violation through the report form, and include as much detail as you can. The reply times for each report route are listed in the [Help Centre article on reporting](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules).
 

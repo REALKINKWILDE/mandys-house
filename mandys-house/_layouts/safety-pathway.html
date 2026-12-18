@@ -9,7 +9,7 @@ layout: default
 -%}
 {%- assign other = site.data.safety.paths | where_exp: 'p', 'p.key != page.pathway' | first -%}
 
-<main id="main">
+<main id="main" tabindex="-1">
   <header class="opener opener--tinted" data-cat="safety-{{ page.pathway }}">
     <div class="wrap opener__inner opener--solo">
       <div class="opener__copy">
@@ -23,7 +23,7 @@ layout: default
         </nav>
 
         <p class="opener__kicker">{{ path.kicker }}</p>
-        <h1 class="opener__title">{{ path.name }} safety</h1>
+        <h1 class="opener__title">{{ path.name }} safety for Stripchat models</h1>
         <p class="opener__lede">{{ path.blurb }}</p>
         <p class="opener__meta">
           <span>{{ items.size }} guides</span>

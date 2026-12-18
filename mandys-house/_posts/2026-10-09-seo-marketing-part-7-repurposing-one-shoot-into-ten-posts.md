@@ -108,7 +108,7 @@ export:
 
 ## The 1-hour weekly habit
 
-Book 1 hour a week to capture, and 20 minutes to schedule. The system is complete at that point, and everything else is optional.
+Book 1 hour a week to capture, and 20 minutes to schedule. The system is complete at that point, and everything else is optional. Batching the same shoot is covered in [the content pipeline](/guides/advanced/brand-content-scale/).
 
 ## What comes next
 

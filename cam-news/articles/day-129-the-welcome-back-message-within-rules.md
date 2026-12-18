@@ -14,7 +14,7 @@ A viewer who has not visited for a month is not gone permanently, because people
 
 ## Who you can reach on Stripchat
 
-Start with the mechanics, because the platform limits who you can message.
+Start with the mechanics, because the platform limits who you can message. How 1 message fits a wider plan is in [Viewer stages: from first visit to lapsed member](/guides/advanced/lifecycle-conversion/).
 
 - Mass messages go to Fan Club subscribers and Friends only, with a limit of one mass message per day. You cannot send 2 paid mass messages in a row.
 - Friends can send private messages, and you can message Friends. The other person must accept a Friend request before you become Friends.

@@ -11,7 +11,7 @@ layout: post
 ---
 A second income source can protect you from a quiet month. It can also cost you the account. In this work, a new source is only useful while it stays inside the platform rules. A breach costs more than a slow season.
 
-[How top models diversify income](/news/how-top-models-diversify-income/) covers which sources are worth your hours. This page covers the boundary: what you can add, what you cannot, and how to check before you start.
+The [business model and strategy guide](/guides/advanced/business-model-strategy/) covers which sources are worth your hours. This page covers the boundary: what you can add, what you cannot, and how to check before you start.
 
 ## The 2 hard limits
 
@@ -63,7 +63,7 @@ A viewer offers to pay you by bank transfer for a private show. The request cove
 
 A beauty brand offers a discount code for your profile. The promotion rule covers brands, so do not post the code in the room or on your profile. If the work happens outside the platform, test it with the 4 questions above.
 
-For business planning around the rules, see [Business model and strategy](/guides/advanced/business-model-strategy/).
+For business planning around the rules, see the [cam business setup guide](/guides/advanced/legal-tax-compliance/).
 
 ## Keep a rule note for each source
 
@@ -78,7 +78,7 @@ The note takes 5 minutes and gives you a dated record. It also stops you from re
 
 ## Tax and local law are separate
 
-Payment processing, content rules and tax treatment differ by country. Nothing here is legal or tax advice. If a new source becomes significant, ask a local qualified professional before you scale it.
+Payment processing, content rules and tax treatment differ by country. Nothing here is legal or tax advice. If a new source becomes significant, ask a local qualified professional before you scale it. The [cam business setup guide](/guides/advanced/legal-tax-compliance/) covers tax and records as income grows.
 
 ## Common mistakes
 

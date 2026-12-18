@@ -25,18 +25,31 @@ Make the norms about behaviour rather than about people. "No slurs, no personal 
 ## The tools and the job of each tool
 
 Stripchat gives you more tools than many models use, and each tool has a clear job in the room.
+Our guide to [hosting chat and keeping a quiet room](/guides/intermediate/chat-moderation/) puts
+the tools into a weekly routine.
 
-Ban and mute. You can use these from the chat, the user list, Messages or the earnings page. You can ban for 24 hours, 30 days or forever, and you choose a reason from a list. Stripchat deletes all previous tips and comments from that user in the chat. You can unban or unmute later from Banned & Muted Users.
+Ban and mute. You can use these from the chat, the user list, Messages or the earnings page. You can ban for 24 hours, 30 days or forever, and you choose a reason from a list. Stripchat deletes all previous tips and comments from that user in the chat. You can unban or unmute later from Banned & Muted Users. Stripchat's guide to
+[banning and muting users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users)
+shows the same routes (checked 17 December 2026).
 
-Blocked Words & Phrases. You can add up to 300 words and phrases in any language. Stripchat hides messages with those words from you and from everyone else, and the sender is not told. Use the filter for slurs, and also add your real name, your contact details, your city and your address.
+Blocked Words & Phrases. You can add up to 300 words and phrases in any language. Stripchat hides messages with those words from you and from everyone else, and the sender is
+not told. Use the filter for slurs, and also add your real name, your contact details, your
+city and your address. Stripchat's article on [filtering words and phrases](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat)
+explains the filter (checked 17 December 2026).
 
 Hiding Grey users' messages. A switch in chat settings hides messages from users who have not bought tokens. Stripchat warns that the switch may reduce chat activity, so the switch is a trade and not a free win.
 
-Who can chat. Under My Show Controls, you can limit chat to users who have bought tokens or subscriptions. You can also limit chat to registered users with verified emails, and the Help Centre recommends the second option.
+Who can chat. Under My Show Controls, you can limit chat to users who have bought tokens or
+a subscription. You can also limit chat to registered users who have verified their email
+address, and the Help Centre recommends the email option.
 
 Clear chat. This option removes messages from the room when the chat has become difficult to read.
 
-Report. You can report a message, a broadcast, content or a profile, and the Help Centre lists action times for each route. A message takes 5 to 15 minutes, a model or uploaded content takes 1 to 2 hours, and the report form takes 24 hours. The Help Centre also warns that too many reports in a short time can lead to penalties.
+Report. You can report a message, a broadcast, content or a profile, and the
+[reporting article](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules)
+lists action times for each route (checked 17 December 2026). A message takes 5 to 15 minutes,
+a model or uploaded content takes 1 to 2 hours, and the report form takes 24 hours. The Help
+Centre also warns that many reports in a short time can lead to penalties.
 
 ## Protect privacy and respect in the room
 
@@ -83,10 +96,7 @@ You do not owe anyone an explanation for ending a stream. Stop the stream, clear
 
 ## Sources
 
-- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 17 December 2026).
-- Stripchat Help Centre — [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) (checked 17 December 2026).
 - Stripchat Help Centre — [Hiding Grey users' messages](https://support.stripchat.com/hc/en-us/articles/4410727797777-Hiding-Grey-users-messages) (checked 17 December 2026).
 - Stripchat Help Centre — [Restricting the chat to specific users](https://support.stripchat.com/hc/en-us/articles/4410727792657-Restricting-the-chat-to-specific-users) (checked 17 December 2026).
-- Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 17 December 2026).
 - Stripchat Help Centre — [How to find the administrator in the chat](https://support.stripchat.com/hc/en-us/articles/4410734277265-How-to-find-the-administrator-in-the-chat) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

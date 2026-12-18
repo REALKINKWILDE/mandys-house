@@ -41,7 +41,7 @@ In the first quarter, document the task and run a trial. In the second quarter, 
 - The access, which is what the person needs and nothing more.
 - The review, which is when you will check the result.
 
-A delegation goal without a defined output is a hope with a date attached.
+A delegation goal without a defined output is a hope with a date attached. The [content pipeline guide](/guides/advanced/brand-content-scale/) covers how to write a brief with a defined output and deadline.
 
 ## Prepare before you hand over
 
@@ -49,7 +49,7 @@ Write the task on 1 page, record a short walkthrough if that helps, and define t
 
 ## Protect access
 
-Use named accounts rather than shared passwords, and give the least access that the task needs. Keep two-factor authentication on for your own accounts, because Stripchat's Help Centre explains how to set it up. Remove access when the role ends, because this is the step that people skip and the step that causes problems.
+Use named accounts rather than shared passwords, and give the least access that the task needs. Keep two-factor authentication on for your own accounts, because Stripchat's Help Centre explains how to set it up. Remove access when the role ends, because this is the step that people skip and the step that causes problems. The [opsec as a system guide](/guides/staying-safe/online/opsec-as-a-system/) covers least privilege for a shared role.
 
 ## Budget the work
 

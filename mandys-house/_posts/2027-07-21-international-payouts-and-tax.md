@@ -27,7 +27,7 @@ Do not guess at any of these. Note your own situation in writing before you sear
 
 Stripchat says that payouts go out every Tuesday, and that International Wire Transfer is the exception, which goes out every other Tuesday. Stripchat says also that a change to your payment settings on a Monday or a Tuesday cancels that week's payout.
 
-Stripchat lists several payout methods, including bank transfer, card payouts, local wires, and crypto. Not every method works in every country. Check the current payment methods article, and then check your own Payment Settings for the options you can use.
+Stripchat lists several payout methods, including bank transfer, card payouts, local wires, and crypto. Not every method works in every country. Check the current payment methods article, and then check your own Payment Settings for the options you can use. The [payout methods resource](/resources/payout-methods/) lists minimums, payout days and delivery times in one table.
 
 Stripchat also says that delivery time varies by provider, and that a payout can take business days to arrive. Do not plan your spending around instant money.
 
@@ -54,7 +54,7 @@ For each payout, record the date and the amount in the payout currency. Record t
 
 For each year, keep a summary of gross earnings and a summary of costs. Keep the evidence for each deduction that you claim, and a note of any foreign tax that was already paid.
 
-Stripchat says that models are responsible for declaring their earnings and filing their own tax forms. This record pack is what an accountant will ask you for.
+Stripchat says that models are responsible for declaring their earnings and filing their own tax forms. This record pack is what an accountant will ask you for. The [records, tax and payouts resource](/resources/tax-and-records/) lists the fields to keep for each payout.
 
 ## Double taxation
 

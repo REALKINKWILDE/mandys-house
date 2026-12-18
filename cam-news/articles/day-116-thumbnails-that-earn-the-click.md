@@ -10,7 +10,7 @@ status: "published"
 
 # Thumbnails that earn the click
 
-A thumbnail is not a photo. A thumbnail is visual advertising that has about a quarter of a second to be understood at a very small size. Judging a thumbnail at full size is the mistake almost everyone makes.
+A thumbnail is not a photo. A thumbnail is visual advertising that has about a quarter of a second to be understood at a very small size. Judging a thumbnail at full size is the mistake almost everyone makes. Thumbnails, tags and search sit together in [Get seen on Stripchat](/guides/starter/getting-discovered/).
 
 ## The 64-pixel test
 

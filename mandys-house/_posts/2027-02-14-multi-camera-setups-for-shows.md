@@ -6,10 +6,10 @@ category: "Tech & Production"
 category_slug: tech-and-production
 day: 166
 description: "A second camera changes what a show can be, not only how it looks. It also doubles the number of things that can fail, so plan it carefully."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
-A second camera is 1 of the few upgrades that changes what a show can be rather than how the show looks. A second camera also doubles the number of things that can fail, so it is worth adding on purpose.
+A second camera is 1 of the few upgrades that changes what a show can be rather than how the show looks. A second camera also doubles the number of things that can fail, so it is worth adding on purpose. The single-camera setup that comes first is in [Stream setup: light, camera angle and sound](/guides/intermediate/stream-production/).
 
 ## What a second camera gives a show
 

@@ -33,7 +33,7 @@ Behind-the-scenes content also gives you material on low-energy days. A photo of
 
 ## What never to show
 
-The list below is about safety rather than style, because behind-the-scenes posts are where privacy leaks usually start.
+The list below is about safety rather than style, because behind-the-scenes posts are where privacy leaks usually start. The wider privacy basics are in [Cam safety, privacy and legal basics](/guides/starter/legal-privacy-safety/).
 
 - Anything identifying: street signs, post, parcels with addresses, documents, screens showing your name, or a view that identifies your building.
 - Anyone not registered and verified on your account. Stripchat's Community Guidelines say that only people registered and verified on the specific account may appear in that account's broadcasts and content. A friend in the background is a rule problem, not a nice detail.

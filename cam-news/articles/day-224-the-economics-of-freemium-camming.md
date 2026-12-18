@@ -44,7 +44,7 @@ Stripchat's Tip Menu is where free attention becomes paid attention, because a v
 
 The Help Centre also states a rule that you must know. Once a viewer pays for a Tip Menu item, you are obliged to perform the item. The Community Guidelines treat a missing performance as a violation.
 
-The rule should shape what you list. List only activities that you are willing and able to perform, including on a slow night. If you cannot perform a paid item, the Guidelines give you 2 options: agree an alternative with the viewer, or refund the tokens. You can refund tokens through the Earnings page within 20 minutes.
+The rule should shape what you list. List only activities that you are willing and able to perform, including on a slow night. If you cannot perform a paid item, the Guidelines give you 2 options: agree an alternative with the viewer, or refund the tokens. You can refund tokens through the Earnings page within 20 minutes. The [Tip Menu builder](/tools/tip-menu-builder/) lets you draft a menu and keep only the items you are happy to perform.
 
 The menu also needs to be readable:
 
@@ -55,7 +55,7 @@ The menu also needs to be readable:
 
 ## Why freemium works, and where it strains
 
-Free viewing lets a viewer build a habit. A room with people in the room also looks more active than an empty room, and both effects help you.
+Free viewing lets a viewer build a habit. A room with people in the room also looks more active than an empty room, and both effects help you. The [offer architecture guide](/guides/intermediate/offer-architecture/) covers the ladder from free chat to private shows.
 
 The strain comes from expectations. If an activity is free on Monday, the activity feels like a free activity on Friday. The first time you charge for something, a viewer may treat the charge as a loss rather than a price.
 

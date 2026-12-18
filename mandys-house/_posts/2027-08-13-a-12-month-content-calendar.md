@@ -43,7 +43,7 @@ Read the table as a list of decisions rather than deadlines. If month 4 arrives 
 
 ## Keep the week simple
 
-Within any month, keep the same weekly rhythm of planning, producing, and resting. Plan on Monday and produce in batches, publish to the schedule that you set, and review on Friday. Rest on the days that you blocked, because a weekly rhythm with no rest day is only a list of tasks.
+Within any month, keep the same weekly rhythm of planning, producing, and resting. Plan on Monday and produce in batches, publish to the schedule that you set, and review on Friday. Rest on the days that you blocked, because a weekly rhythm with no rest day is only a list of tasks. The [content pipeline guide](/guides/advanced/brand-content-scale/) covers planning, batching and a repurpose workflow.
 
 Stripchat's Broadcast Schedule widget in My Profile publishes the days and times when you usually stream. Enable the widget, select your slots, and save them, so that viewers see the same rhythm that you plan.
 
@@ -53,7 +53,7 @@ A calendar with no empty week breaks at the first illness. Leave 1 blank week in
 
 ## Check the seasonal categories
 
-Stripchat runs categories tied to the calendar, such as Halloween, Christmas, Valentine's Day, and Easter. Each 1 has its own terms, so read the article before you plan production. Check also how to apply, because some categories need a selection in your stream settings.
+Stripchat runs categories tied to the calendar, such as Halloween, Christmas, Valentine's Day, and Easter. Each 1 has its own terms, so read the article before you plan production. Check also how to apply, because some categories need a selection in your stream settings. The [seasonal and special categories guide](/guides/intermediate/seasonal-and-special-categories/) covers the terms and the sample video each category asks for.
 
 ## Review quarterly and check the load
 

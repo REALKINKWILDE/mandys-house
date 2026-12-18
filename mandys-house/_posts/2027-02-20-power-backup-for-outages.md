@@ -9,7 +9,7 @@ description: "A power cut stops the stream and leaves viewers watching a frozen 
 reading_time: 4
 layout: post
 ---
-A power cut can end the stream in the middle of a sentence. Viewers then see a frozen frame until the platform closes the broadcast, and a small plan turns a lost night into a short pause.
+A power cut can end the stream in the middle of a sentence. Viewers then see a frozen frame until the platform closes the broadcast, and a small plan turns a lost night into a short pause. The wider plan for a bad night is in [the streaming troubleshooting decision tree](/resources/stream-troubleshooting/).
 
 ## What happens during a cut
 

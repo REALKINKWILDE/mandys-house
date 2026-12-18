@@ -52,7 +52,7 @@ Before you use any deadline, check these 5 points:
 - [ ] The offer ends, rather than only the price.
 - [ ] A regular would feel respected by the message.
 
-The third point is the real test. If you will extend the deadline when the room is quiet, the deadline is not real.
+The third point is the real test. If you will extend the deadline when the room is quiet, the deadline is not real. Talking about an offer without pressure is covered in [turning viewers into paying fans](/guides/starter/converting-viewers/).
 
 ## The discipline of ending on time
 

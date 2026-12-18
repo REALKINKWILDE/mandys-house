@@ -63,7 +63,7 @@ Those 4 parts give you the same effects with a structure that survives repetitio
 
 Replace "every tip does X" with "when we reach X, Y happens". A gimmick says that each 50 tokens buys another minute. A Goal says that at 500 tokens we do the thing for 10 minutes and then return to normal.
 
-The Goal version has an end, a price and a reward you chose. You can run the Goal next week without escalation, and the Goal uses the platform's own system. That system includes the rule that the promised show must start when a Goal is reached.
+The Goal version has an end, a price and a reward you chose. You can run the Goal next week without escalation, and the Goal uses the platform's own system. That system includes the rule that the promised show must start when a Goal is reached. The numbers behind the habit are in [the psychology of round numbers](/news/the-psychology-of-round-numbers/).
 
 ## If you still want to run one
 

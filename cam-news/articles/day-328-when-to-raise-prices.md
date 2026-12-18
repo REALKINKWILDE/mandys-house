@@ -36,7 +36,7 @@ A raise during a shaky month makes the result unreadable, because you cannot tel
 
 ## Raise one thing at a time
 
-You want to see the effect of 1 change, so pick 1 price and leave the rest alone.
+You want to see the effect of 1 change, so pick 1 price and leave the rest alone. The [pricing tests guide](/guides/intermediate/advanced-pricing/) covers how to run that test against clear numbers.
 
 - The minimum price for a private show.
 - 1 item on the Tip Menu.
@@ -72,7 +72,7 @@ If a rise causes a dip, the first instinct is to undo the change, so wait at lea
 
 Whatever you raise, keep a written minimum below which you will not go, even on a quiet night. We recommend that a discount never goes below that number.
 
-Stripchat has a temporary discount tool for private shows. The help page says that you can set a discount once in 24 hours and cannot cancel it while it is active. A viewer who starts a private show during the offer pays the discounted rate each minute, even if the offer period ends.
+Stripchat has a temporary discount tool for private shows. The help page says that you can set a discount once in 24 hours and cannot cancel it while it is active. A viewer who starts a private show during the offer pays the discounted rate each minute, even if the offer period ends. The [private shows resource](/resources/private-shows-and-cam2cam/) covers price ranges, minimum duration and ratings.
 
 ## What the platform expects
 

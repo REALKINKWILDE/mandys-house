@@ -16,7 +16,7 @@ A tip sound is the soundtrack of your room. Set well, the sound is a small rewar
 
 An alert does 3 jobs at once. The alert thanks the tipper in public and straight away, and the alert shows everyone else that tipping is normal in the room. The alert also rewards the action with sound and movement.
 
-The third job is why volume matters, because a reward must feel good and must not make anyone jump.
+The third job is why volume matters, because a reward must feel good and must not make anyone jump. Sound in the room is covered in [Why audio matters more than your camera](/news/why-audio-matters-more-than-your-camera/).
 
 ## The volume rule for every alert
 

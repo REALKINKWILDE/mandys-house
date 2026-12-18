@@ -6,7 +6,7 @@ category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 306
 description: "The year ahead does not need a resolution. It needs a small number of decisions you can keep, built on what you learned about yourself this year."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
 Many people make a resolution in January, and most resolutions describe a result you cannot control. A small decision describes what you do each week, so you can keep it during a busy month.
@@ -44,7 +44,7 @@ Choose 5 decisions, and make each decision small enough to keep during a bad wee
 4. Book 1 hour each month for money, including payouts, receipts, and tax records.
 5. Choose 1 support contact and message that person once a month, before you need help.
 
-An hours maximum is not a target, so stop and rest if you reach your maximum early.
+An hours maximum is not a target, so stop and rest if you reach your maximum early. The [revenue per hour calculator](/tools/revenue-per-hour/) turns an hours maximum into a monthly range.
 
 ## Do not promise yourself these things
 

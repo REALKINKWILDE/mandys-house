@@ -20,7 +20,7 @@ revenue per hour mean, and how can you change the figure?
 Total revenue is the money you earned. Revenue per hour is the money you earned
 divided by the time it took. Stripchat says the score depends on how much you earn. The Earnings page names
 money made per hour over the long run as the most important element. The 2 numbers can move in opposite directions, and that
-difference is the subject of this article.
+difference is the subject of this article. The article on [what revenue per hour really means for your rank](/news/what-revenue-per-hour-really-means-for-your-rank/) covers the same idea for ranking.
 
 Example: 2 models each earn 10,000 tokens in 1 month. One model streams 40 hours,
 and the other model streams 15 hours. Both models earned the same money, and the
@@ -68,7 +68,7 @@ Example: you work 20 hours a week at 600 tokens per hour, which is 12,000 tokens
 You cut 4 weak hours and lose 3% of income, which leaves 11,640 tokens across 16
 hours. That is about 727 tokens per hour, a rise of about 21% in the average. The
 example is illustrative, and the arithmetic is simple enough to repeat with your
-own numbers.
+own numbers. The [revenue per hour calculator](/tools/revenue-per-hour/) repeats this sum with your own figures.
 
 ## What not to do
 

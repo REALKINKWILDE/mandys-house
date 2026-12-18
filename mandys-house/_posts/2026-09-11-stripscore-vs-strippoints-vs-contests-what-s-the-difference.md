@@ -84,7 +84,7 @@ profile you have at that moment is the profile that receives the extra views.
 3. Contests: join when you are already live and prepared for a contest.
 
 Do not trade your baseline for a prize. A month of steady basics usually does more for
-placement than 1 long contest night.
+placement than 1 long contest night. The score factors are explained in [how to rank higher on Stripchat](/guides/starter/understanding-stripscore/).
 
 ## Common mistakes
 

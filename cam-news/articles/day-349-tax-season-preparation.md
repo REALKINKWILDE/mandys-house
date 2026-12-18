@@ -14,7 +14,7 @@ Tax season is a process and not a panic, and a plan makes it manageable. The dif
 
 ## Gather the records before you calculate
 
-Collect everything in 1 place before you calculate anything, which means the payout reports from the platform for the full year. Add the bank statements for the receiving account and the income records for anything earned outside the platform. Add the expense receipts for equipment, software, props, editing, and marketing, and add previous filings and any letters from the tax office. Add currency conversion records if you were paid in another currency.
+Collect everything in 1 place before you calculate anything, which means the payout reports from the platform for the full year. Our [records and tax reference](/resources/tax-and-records/) lists what to keep. Add the bank statements for the receiving account and the income records for anything earned outside the platform. Add the expense receipts for equipment, software, props, editing, and marketing, and add previous filings and any letters from the tax office. Add currency conversion records if you were paid in another currency.
 
 Do not start with the form and start with the records. A form filled from memory is a form that you will correct twice.
 
@@ -72,8 +72,5 @@ After you file, archive the return, the supporting records, the payout reports, 
 
 ## Sources
 
-- Stripchat Help Centre: [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) states that models declare their own earnings and file their own returns (checked 17 December 2026).
-- Stripchat Help Centre: [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) explains how to request your payout report by email (checked 17 December 2026).
-- Stripchat Help Centre: [Stripchat payment methods and options: frequency and minimum amounts](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) lists payout days, methods, and minimum amounts (checked 17 December 2026).
-- Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) shows where your earnings are recorded (checked 17 December 2026).
-
+- Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).
+- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).

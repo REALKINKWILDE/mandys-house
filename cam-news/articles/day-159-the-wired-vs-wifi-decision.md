@@ -10,7 +10,7 @@ status: "published"
 
 # The wired-vs-wifi decision
 
-This topic is the least interesting of the month and the change most likely to fix your stream. Wi-Fi causes many faults that people blame on their camera, and a cable removes most of those faults.
+This topic is the least interesting of the month and the change most likely to fix your stream. Wi-Fi causes many faults that people blame on their camera, and a cable removes most of those faults. When a picture still breaks up, [the streaming troubleshooting decision tree](/resources/stream-troubleshooting/) lists the checks in order.
 
 ## What Stripchat says about cables
 

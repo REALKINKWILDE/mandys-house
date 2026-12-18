@@ -60,7 +60,7 @@ a future employer.
 If the reason is harassment, a leak or a safety concern, treat the problem as a safety problem
 first. The career question comes later. Use the platform's reporting and takedown routes,
 keep evidence, and consider local advice. Takedown is not guaranteed, so plan on the basis
-that some material may remain online.
+that some material may remain online. The [takedown and leak response pack](/resources/takedown-and-leaks/) has templates for that first hour.
 
 ## The emotional side
 

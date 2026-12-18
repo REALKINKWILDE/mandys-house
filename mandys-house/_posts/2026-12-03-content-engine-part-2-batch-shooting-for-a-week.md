@@ -50,7 +50,7 @@ Leave headroom and side margin, because thumbnails and banners crop aggressively
 
 ## The upload specifications
 
-If a clip is going on Stripchat, check the specifications before you shoot. Videos can be MP4, MOV or MPEG format, with H.264 encoding, up to 5 GB in size. Stripchat's technical requirements list 15 to 60 seconds for a video teaser.
+If a clip is going on Stripchat, check the specifications before you shoot. Videos can be MP4, MOV or MPEG format, with H.264 encoding, up to 5 GB in size. Stripchat's technical requirements list 15 to 60 seconds for a video teaser. The wider batching process is in [Content Pipeline: batching and a style guide](/guides/advanced/brand-content-scale/).
 
 Photos can be JPG or PNG under 10 MB. Album photos can range from 100 by 100 pixels up to 3840 by 3840 pixels. Shooting 4K for a 15-second teaser wastes effort, so shoot clean and export to the specification.
 

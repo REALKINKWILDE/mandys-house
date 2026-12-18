@@ -9,7 +9,7 @@ description: "Many lighting guides assume one skin tone. Cheap lights and webcam
 reading_time: 4
 layout: post
 ---
-Most lighting advice is written for 1 skin tone and then used for everyone, because cameras and cheap lights are not neutral. Many cameras are built for lighter skin, and the usual fixes of more light and more warmth can make darker skin look flat or orange.
+Most lighting advice is written for 1 skin tone and then used for everyone, because cameras and cheap lights are not neutral. Many cameras are built for lighter skin, and the usual fixes of more light and more warmth can make darker skin look flat or orange. A simple light position is shown in [A cheap lighting setup that looks expensive](/news/a-cheap-lighting-setup-that-looks-expensive/).
 
 ## Two problems on darker skin
 

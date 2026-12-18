@@ -21,7 +21,7 @@ The last month of the year is the right time to finish the tasks that you have b
 - [ ] The total spent on reinvestment is noted for the year.
 - [ ] Payment settings are reviewed and confirmed against your bank.
 
-Stripchat sends a payout report to your registered email as a PDF from Payment History. Pull every month before the year ends. If a total does not match the bank, write the reason beside it now rather than in April.
+Stripchat sends a payout report to your registered email as a PDF from Payment History. Pull every month before the year ends. If a total does not match the bank, write the reason beside it now rather than in April. The [records, tax and payouts resource](/resources/tax-and-records/) lists what to keep from each month.
 
 ## Admin and security
 
@@ -36,7 +36,7 @@ Stripchat sends a payout report to your registered email as a PDF from Payment H
 - [ ] Access is reviewed, and removed for anyone who no longer needs it.
 - [ ] Old devices are wiped or secured before they are stored away.
 
-Stripchat's Help Centre explains two-factor authentication in Settings and Privacy, and it takes a few minutes for each account. This is the cheapest item on the whole list and the one with the largest effect.
+Stripchat's Help Centre explains two-factor authentication in Settings and Privacy, and it takes a few minutes for each account. This is the cheapest item on the whole list and the one with the largest effect. The [accounts and devices guide](/guides/staying-safe/online/accounts-devices-trail/) covers two-factor codes and the trail your devices leave.
 
 ## Content and profile
 

@@ -11,11 +11,11 @@ layout: post
 ---
 Most earnings pages show several numbers. If you watched 1 number for a year, income for each hour would tell you more than the rest. It puts money and time on the same line, so a busy month cannot look good on hours alone.
 
-[Setting realistic KPIs](/news/setting-realistic-kpis/) covers the wider set of measures. This page is about the single number and how to test it.
+The [weekly analytics review](/guides/intermediate/analytics-experimentation/) covers the wider set of measures. This page is about the single number and how to test it.
 
 ## What the number is
 
-Income for each hour is gross tokens divided by hours worked. Count preparation and admin time as hours, because that time is part of the job.
+Income for each hour is gross tokens divided by hours worked. Count preparation and admin time as hours, because that time is part of the job. The [revenue per hour calculator](/tools/revenue-per-hour/) works the same figure out from your hours and your tax reserve.
 
 Example: 24,000 tokens over 20 hours is 1,200 tokens for each hour. At the stated token value of USD 0.05, that is USD 60 for each hour before costs. The figures are illustrative, and the result is not take-home income.
 
@@ -55,7 +55,7 @@ A floor stops a quiet week from turning into a 6-night week. It turns a vague wi
 
 A single number is easy to serve. Pair the rate with 1 measure of your health: days off, sleep hours, or energy on a 1 to 5 scale.
 
-If the rate rises while days off fall for 2 months, the metric is being paid for by your health. Take the day off anyway, and record the rate for the month.
+If the rate rises while days off fall for 2 months, the metric is being paid for by your health. Take the day off anyway, and record the rate for the month. The [longevity and career sustainability guide](/guides/advanced/longevity-sustainability/) covers pacing the work around your health.
 
 ## What to change when the rate falls
 

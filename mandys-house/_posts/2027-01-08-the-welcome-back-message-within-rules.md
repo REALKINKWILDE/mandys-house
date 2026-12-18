@@ -6,14 +6,14 @@ category: "Retention"
 category_slug: retention
 day: 129
 description: "A viewer who has not visited for a month may still return. A short, careful message can help, and a careless message can end the relationship."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
 A viewer who has not visited for a month is not gone permanently, because people get busy. A short and careful message can bring the viewer back, but a careless message can make sure the viewer never returns.
 
 ## Who you can reach on Stripchat
 
-Start with the mechanics, because the platform limits who you can message.
+Start with the mechanics, because the platform limits who you can message. How 1 message fits a wider plan is in [Viewer stages: from first visit to lapsed member](/guides/advanced/lifecycle-conversion/).
 
 - Mass messages go to Fan Club subscribers and Friends only, with a limit of one mass message per day. You cannot send 2 paid mass messages in a row.
 - Friends can send private messages, and you can message Friends. The other person must accept a Friend request before you become Friends.

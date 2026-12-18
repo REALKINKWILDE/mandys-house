@@ -36,7 +36,7 @@ We recommend that each month draws on at least 2 themes, with one of them evergr
 
 ## Check the seasonal categories properly
 
-Stripchat runs seasonal categories during the year, such as Halloween, Christmas, Valentine's Day, and Easter. Each category has its own article and its own terms, so read the article before you plan production for that month. Check also how to apply, because some categories need a selection in your stream settings before your room appears there.
+Stripchat runs seasonal categories during the year, such as Halloween, Christmas, Valentine's Day, and Easter. Each category has its own article and its own terms, so read the article before you plan production for that month. Check also how to apply, because some categories need a selection in your stream settings before your room appears there. The [seasonal and special categories guide](/guides/intermediate/seasonal-and-special-categories/) covers what each category asks for and how to plan a themed show.
 
 Treat a seasonal category as a reason to prepare production earlier, and not as a promise of traffic.
 
@@ -52,7 +52,7 @@ The most useful content habit is a small store of approved pieces that you can p
 
 ## Batch the work
 
-Batching reduces the cost of switching between tasks. Record several pieces in 1 session, edit them in 1 block, and write the captions in 1 block. Schedule them in 1 block as well, because batching is how a small team publishes at a steady pace.
+Batching reduces the cost of switching between tasks. Record several pieces in 1 session, edit them in 1 block, and write the captions in 1 block. Schedule them in 1 block as well, because batching is how a small team publishes at a steady pace. The [content pipeline guide](/guides/advanced/brand-content-scale/) covers a batch session and a repurpose workflow.
 
 ## Reuse the work without duplicating it
 

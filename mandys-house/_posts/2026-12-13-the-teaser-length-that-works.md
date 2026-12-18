@@ -15,7 +15,7 @@ A teaser fails in 2 directions: too short to say anything, or too long to be wat
 
 Stripchat's article on [technical requirements](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) describes a video teaser as 15 to 60 seconds long, in MP4, MOV, MPEG, MPG or MKV format.
 
-That limit is a specification rather than a strategy, and the limit gives you a sensible frame. The platform expects a teaser to run for 1 minute or less, so design the first version inside that range.
+That limit is a specification rather than a strategy, and the limit gives you a sensible frame. The platform expects a teaser to run for 1 minute or less, so design the first version inside that range. Where the teaser sits in the path to your profile is in [The teaser-to-profile funnel](/news/the-teaser-to-profile-funnel/).
 
 ## The four lengths, and what they do
 

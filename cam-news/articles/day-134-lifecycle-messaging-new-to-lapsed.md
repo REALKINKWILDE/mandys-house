@@ -10,7 +10,7 @@ status: "published"
 
 # Lifecycle messaging: new to lapsed
 
-A room holds several kinds of viewer at the same time, and each kind needs a different approach. One viewer arrived 5 minutes ago, one tipped last week, and one has not visited for 2 months. A message that suits one person will annoy another, so match the message to the stage.
+A room holds several kinds of viewer at the same time, and each kind needs a different approach. One viewer arrived 5 minutes ago, one tipped last week, and one has not visited for 2 months. A message that suits one person will annoy another, so match the message to the stage. All 5 stages are set out in [Viewer stages: from first visit to lapsed member](/guides/advanced/lifecycle-conversion/).
 
 ## Five stages of a viewer
 

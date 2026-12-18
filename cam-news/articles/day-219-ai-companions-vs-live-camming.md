@@ -49,7 +49,7 @@ What holds up there is not bigger production. What holds up there is depth of re
 - Accessibility: automatic captions that you then correct.
 - Learning: an explanation of a setting, a term or an error message.
 
-The test for any use is simple. Does the tool save your time, or does the tool replace your judgement? Saving time is fine, while replacing judgement is how an account starts to sound like every other account.
+The test for any use is simple. Does the tool save your time, or does the tool replace your judgement? Saving time is fine, while replacing judgement is how an account starts to sound like every other account. The [Digital Twin guide](/guides/myclub/myclub-digital-twin/) covers the AI tool My.Club offers and how to keep control of your photos.
 
 ## What not to do
 

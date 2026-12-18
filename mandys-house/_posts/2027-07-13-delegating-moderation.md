@@ -48,7 +48,7 @@ A moderator without a brief will do too little or too much, so give the person 5
 - The limits: no promises about your time, no personal details, and no price deals.
 - The place where an incident is recorded, and the details to include.
 
-One page is enough, and we recommend testing the brief on a quiet shift before a busy one.
+One page is enough, and we recommend testing the brief on a quiet shift before a busy one. The [chat moderation guide](/guides/intermediate/chat-moderation/) covers moderator scope, scripts and chat settings in more detail.
 
 ## Agree the hours
 

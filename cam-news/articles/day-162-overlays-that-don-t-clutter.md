@@ -10,7 +10,7 @@ status: "published"
 
 # Overlays that don't clutter
 
-An overlay is anything drawn on top of your camera picture, such as a name, a schedule, a border or an alert box. Used well, an overlay makes a stream feel deliberate. Used badly, the overlay makes the room look like a form with a person behind it.
+An overlay is anything drawn on top of your camera picture, such as a name, a schedule, a border or an alert box. Used well, an overlay makes a stream feel deliberate. Used badly, the overlay makes the room look like a form with a person behind it. The rest of the set design is in [Stream setup: light, camera angle and sound](/guides/intermediate/stream-production/).
 
 ## One test for every overlay
 

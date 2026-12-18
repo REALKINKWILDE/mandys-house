@@ -87,7 +87,7 @@ Work through the causes in order:
    support through the official channel and ask.
 
 Only after those 5 checks is "shadowban" a fair guess. Even then, the answer is the same:
-read the rules, remove anything doubtful, keep posting good content, and ask support.
+read the rules, remove anything doubtful, keep posting good content, and ask support. If a drop comes with a warning or a block, the next steps are in [warnings, blocks and appeals](/resources/account-appeals/).
 
 ## An anti-spam checklist for your own accounts
 

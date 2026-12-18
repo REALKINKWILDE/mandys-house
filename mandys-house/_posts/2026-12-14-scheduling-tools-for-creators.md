@@ -9,7 +9,7 @@ description: "Scheduling is the difference between posting when you remember and
 reading_time: 4
 layout: post
 ---
-Scheduling separates posting when you remember from posting when it suits your audience. Scheduling tools are also the tool category most likely to put an account at risk. The choice deserves more thought than picking whichever option is free.
+Scheduling separates posting when you remember from posting when it suits your audience. Scheduling tools are also the tool category most likely to put an account at risk. The choice deserves more thought than picking whichever option is free. The account habits that keep a tool safe are in [Sign-up, verification and account security](/guides/starter/signup-verification-security/).
 
 ## What is worth scheduling
 

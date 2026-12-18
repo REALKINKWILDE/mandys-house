@@ -6,7 +6,7 @@ category: "Business & Scaling"
 category_slug: business-and-scaling
 day: 332
 description: "Ending a working relationship is normal, not a crisis. Check the notice terms, pay what you owe, and remove access on the same day."
-reading_time: 5
+reading_time: 4
 layout: post
 ---
 Ending a working relationship is a normal part of business. It is also the part that most people avoid until it becomes a crisis. Handled early and cleanly, an ending is simple admin. Handled late and in anger, an ending damages income, reputation, and sometimes privacy.
@@ -23,7 +23,7 @@ Note the reason for yourself. You do not owe the person a long speech, but you d
 
 Check which notice period applies to this arrangement, and what payment is owed for work that was already completed. Check also what happens to the files, the accounts, and the access. Check which confidentiality duties continue after the end date, and whether a written process for a dispute exists.
 
-If there is no written agreement, you depend on local law and on goodwill. That is a good reason to fix the contract before the next hire.
+If there is no written agreement, you depend on local law and on goodwill. That is a good reason to fix the contract before the next hire. Our guide to [collaborations: partner, terms and safety](/guides/intermediate/collaborations-cross-promo/) lists the terms to agree first.
 
 ## Tell the person properly
 
@@ -83,7 +83,5 @@ Do not rehire quickly because you miss the help. A person who left over a trust 
 
 ## Sources
 
-- Stripchat Help Centre: [Model Agreement information](https://support.stripchat.com/hc/en-us/articles/4410727759761-Model-Agreement-information) describes the agreement you sign before you broadcast (checked 17 December 2026).
-- Stripchat Help Centre: [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) gives the current steps for account security (checked 17 December 2026).
-- Stripchat Help Centre: [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) defines the Account Holder (checked 17 December 2026).
-- Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) is the rule document to check before you describe any restriction (checked 17 December 2026).
+- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

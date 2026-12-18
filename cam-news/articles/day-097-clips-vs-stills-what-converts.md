@@ -18,7 +18,7 @@ A still answers 1 question: do I like how this looks? A viewer reads a still in 
 
 A clip answers a different question: do I like how this person is? Motion, voice and timing do not fit inside a still, so clips do the work of discovery.
 
-The split explains most of the confusion. A clip with thousands of views and no profile clicks did discovery work and gave viewers nowhere to go next. A still that viewers ignore on a video feed was simply in the wrong place.
+The split explains most of the confusion. A clip with thousands of views and no profile clicks did discovery work and gave viewers nowhere to go next. A still that viewers ignore on a video feed was simply in the wrong place. How the 2 formats fit a longer plan is in [the content and social funnel guide](/guides/intermediate/content-social-funnel/).
 
 ## What the platform expects
 

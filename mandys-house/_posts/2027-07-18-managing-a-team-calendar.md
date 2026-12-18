@@ -41,7 +41,7 @@ Say when something changes, and do not wait until the date has passed. A message
 
 ## One calendar for everything
 
-Pick 1 calendar and put everything in it. A shared calendar with colour codes works better than 3 apps and a group chat. Everyone sees the same version, and changes appear at once. Timezones sit in 1 place, and the history stays available when you need it.
+Pick 1 calendar and put everything in it. A shared calendar with colour codes works better than 3 apps and a group chat. Everyone sees the same version, and changes appear at once. Timezones sit in 1 place, and the history stays available when you need it. The [content pipeline guide](/guides/advanced/brand-content-scale/) covers a batch session and a scorecard that a small team can share.
 
 ## Time zones
 

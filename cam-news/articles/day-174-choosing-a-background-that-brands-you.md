@@ -19,7 +19,7 @@ Stripchat's background content guidelines set 4 limits.
 - The content must show the actual performer or a performer's body part.
 - The content must not contain minors.
 - The content must not contain prohibited content.
-- The content must not contain copyrighted content with watermarks or logos.
+- The content must not carry watermarks or logos that belong to copyrighted material.
 
 Stripchat says the moderation team reviews content around the clock, and Stripchat says you can expect a review within 12 hours of submitting the content. The same rules apply to your profile photo and your cover image, which must also be free of nudity.
 
@@ -52,7 +52,7 @@ That shape is the main design constraint for the work. Plan for a strip and not 
 
 ## Two jobs and not three
 
-A background can signal tone and extend your identity, while a busy image does neither job for you. Pick a base colour and 1 accent colour, then use the same pair in your avatar, your overlays and your panel images. The images then look like 1 account at every size and in every place.
+A background can signal tone and extend your identity, while a busy image does neither job for you. Pick a base colour and 1 accent colour, then use the same pair in your avatar, your overlays and your panel images. Our guide to [building a profile that gets found](/guides/starter/build-your-profile/) puts those pieces in order. The images then look like 1 account at every size and in every place.
 
 Stripchat's profile help page says that adding a background has a positive effect on your StripScore. Treat that as a platform statement and not as a promise of placement. A background that loads fast and matches your other images is still the sensible choice.
 

@@ -187,86 +187,92 @@
     ]
   }
 </script>
-{%- if page.url == '/' %}
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": {{ seo_website_id | jsonify }},
-      "name": {{ seo_site_title | jsonify }},
-      "url": {{ site.url | append: '/' | jsonify }},
-      "description": {{ site.description | strip_newlines | strip | jsonify }},
-      "inLanguage": "en-GB",
-      "publisher": {"@id": {{ seo_org_id | jsonify }}},
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": {
-          "@type": "EntryPoint",
-          "urlTemplate": {{ seo_search_url | jsonify }}
-        },
-        "query-input": "required name=search_term_string"
+{%- comment -%}
+  WebSite is emitted on every page because every CollectionPage, WebPage and
+  BlogPosting references it by @id in isPartOf. The home page is the WebSite
+  itself (plus no WebPage node); other pages add their own page node below.
+{%- endcomment -%}
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": {{ seo_website_id | jsonify }},
+    "name": {{ seo_site_title | jsonify }},
+    "url": {{ site.url | append: '/' | jsonify }},
+    "description": {{ site.description | strip_newlines | strip | jsonify }},
+    "inLanguage": "en-GB",
+    "publisher": {"@id": {{ seo_org_id | jsonify }}},
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": {{ seo_search_url | jsonify }}
+      },
+      "query-input": "required name=search_term_string"
+    }
+  }
+</script>
+{%- unless page.url == '/' %}
+  {%- if seo_is_article %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": {{ seo_canonical | append: '#article' | jsonify }},
+        "headline": {{ page.title | jsonify }},
+        "description": {{ seo_description | jsonify }},
+        "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+        "dateModified": {{ page.updated | default: page.date | date_to_xmlschema | jsonify }},
+        "author": {"@id": {{ seo_person_id | jsonify }}},
+        "publisher": {"@id": {{ seo_org_id | jsonify }}},
+        "mainEntityOfPage": {"@type": "WebPage", "@id": {{ seo_canonical | jsonify }}},
+        "image": {{ seo_image | jsonify }},
+        "url": {{ seo_canonical | jsonify }},
+        "inLanguage": "en-GB",
+        "isPartOf": {"@id": {{ seo_website_id | jsonify }}}{% if seo_article_section and seo_article_section != '' %},
+        "articleSection": {{ seo_article_section | jsonify }}{% endif %}
       }
-    }
-  </script>
-{%- elsif seo_is_article %}
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BlogPosting",
-      "@id": {{ seo_canonical | append: '#article' | jsonify }},
-      "headline": {{ page.title | jsonify }},
-      "description": {{ seo_description | jsonify }},
-      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
-      "dateModified": {{ page.updated | default: page.date | date_to_xmlschema | jsonify }},
-      "author": {"@id": {{ seo_person_id | jsonify }}},
-      "publisher": {"@id": {{ seo_org_id | jsonify }}},
-      "mainEntityOfPage": {"@type": "WebPage", "@id": {{ seo_canonical | jsonify }}},
-      "image": {{ seo_image | jsonify }},
-      "url": {{ seo_canonical | jsonify }},
-      "inLanguage": "en-GB",
-      "isPartOf": {"@id": {{ seo_website_id | jsonify }}}{% if seo_article_section and seo_article_section != '' %},
-      "articleSection": {{ seo_article_section | jsonify }}{% endif %}
-    }
-  </script>
-{%- else %}
-  {%- assign seo_page_type = 'WebPage' -%}
-  {%- if page.layout == 'profile' -%}
-    {%- assign seo_page_type = 'ProfilePage' -%}
-  {%- elsif page.layout == 'category'
-    or page.layout == 'news'
-    or page.layout == 'archive'
-    or page.layout == 'level'
-    or page.layout == 'myclub-hub'
-    or page.layout == 'safety-hub'
-    or page.layout == 'safety-pathway'
-  -%}
-    {%- assign seo_page_type = 'CollectionPage' -%}
-  {%- elsif page.url == '/guides/'
-    or page.url == '/resources/'
-    or page.url == '/tools/'
-    or page.url == '/news/categories/'
-    or page.url == '/roundups/'
-    or page.url == '/guidebook/'
-    or page.url contains '/topics/'
-    or page.url contains '/news/series/'
-  -%}
-    {%- assign seo_page_type = 'CollectionPage' -%}
+    </script>
+  {%- else %}
+    {%- assign seo_page_type = 'WebPage' -%}
+    {%- if page.layout == 'profile' -%}
+      {%- assign seo_page_type = 'ProfilePage' -%}
+    {%- elsif page.layout == 'category'
+      or page.layout == 'news'
+      or page.layout == 'archive'
+      or page.layout == 'level'
+      or page.layout == 'myclub-hub'
+      or page.layout == 'safety-hub'
+      or page.layout == 'safety-pathway'
+    -%}
+      {%- assign seo_page_type = 'CollectionPage' -%}
+    {%- elsif page.url == '/guides/'
+      or page.url == '/resources/'
+      or page.url == '/tools/'
+      or page.url == '/news/categories/'
+      or page.url == '/roundups/'
+      or page.url == '/guidebook/'
+      or page.url contains '/topics/'
+      or page.url contains '/news/series/'
+    -%}
+      {%- assign seo_page_type = 'CollectionPage' -%}
+    {%- endif %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": {{ seo_page_type | jsonify }},
+        "@id": {{ seo_canonical | append: '#webpage' | jsonify }},
+        "name": {{ page.title | jsonify }},
+        "description": {{ seo_description | jsonify }},
+        "url": {{ seo_canonical | jsonify }},
+        "inLanguage": "en-GB",
+        "isPartOf": {"@id": {{ seo_website_id | jsonify }}},
+        "publisher": {"@id": {{ seo_org_id | jsonify }}}{% if page.layout == 'profile' %},
+        "mainEntity": {"@id": {{ seo_person_id | jsonify }}}{% endif %}
+      }
+    </script>
   {%- endif %}
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": {{ seo_page_type | jsonify }},
-      "@id": {{ seo_canonical | append: '#webpage' | jsonify }},
-      "name": {{ page.title | jsonify }},
-      "description": {{ seo_description | jsonify }},
-      "url": {{ seo_canonical | jsonify }},
-      "inLanguage": "en-GB",
-      "isPartOf": {"@id": {{ seo_website_id | jsonify }}},
-      "publisher": {"@id": {{ seo_org_id | jsonify }}}{% if page.layout == 'profile' %},
-      "mainEntity": {"@id": {{ seo_person_id | jsonify }}}{% endif %}
-    }
-  </script>
-{%- endif %}
+{%- endunless %}
 {%- comment -%}
   FAQPage for the FAQ resource. The questions and answers come from
   _data/faq.yml, which mirrors the visible <details> pairs on the page.
@@ -292,9 +298,11 @@
   </script>
 {%- endif -%}
 {%- comment -%}
-  ItemList for the two kinds of guide index that show a plain list of titles:
-  the /guides/ overview (every level, then the safety pathways and My.Club)
-  and each level hub, which lists every guide in that level.
+  ItemList for the index pages that show a plain list of titles: the /guides/
+  overview (every level, then the safety pathways and My.Club), each level hub,
+  the tools index, the safety hubs and pathways, and each category (thread)
+  page. Category pages list the articles visible on that pagination page so the
+  markup matches the cards on screen.
 {%- endcomment -%}
 {%- if page.url == '/guides/' -%}
   {%- capture seo_guide_items -%}
@@ -409,6 +417,48 @@
       ]
     }
   </script>
+{%- elsif page.layout == 'myclub-hub' -%}
+  {%- assign seo_myclub_items = site.guides | where: 'track', 'myclub' | sort: 'order' -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": {{ page.title | jsonify }},
+      "url": {{ seo_canonical | jsonify }},
+      "numberOfItems": {{ seo_myclub_items.size | jsonify }},
+      "itemListElement": [
+        {%- for g in seo_myclub_items %}
+          {"@type": "ListItem", "position": {{ forloop.index }}, "name": {{ g.title | jsonify }}, "url": {{ g.url | absolute_url | jsonify }}}{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+    }
+  </script>
+{%- elsif page.layout == 'category' -%}
+  {%- if paginator and paginator.posts -%}
+    {%- assign seo_category_posts = paginator.posts -%}
+  {%- else -%}
+    {%- assign seo_category_posts = site.posts
+      | where: 'category_slug', page.category_slug
+      | sort: 'date'
+      | reverse
+    -%}
+  {%- endif -%}
+  {%- if seo_category_posts.size > 0 %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": {{ page.title | jsonify }},
+        "url": {{ seo_canonical | jsonify }},
+        "numberOfItems": {{ seo_category_posts.size | jsonify }},
+        "itemListElement": [
+          {%- for post in seo_category_posts %}
+            {"@type": "ListItem", "position": {{ forloop.index }}, "name": {{ post.title | jsonify }}, "url": {{ post.url | absolute_url | jsonify }}}{% unless forloop.last %},{% endunless %}
+          {%- endfor %}
+        ]
+      }
+    </script>
+  {%- endif -%}
 {%- endif -%}
 {%- assign seo_crumb_person = site.data.people | where: 'key', page.person | first -%}
 {%- assign seo_crumb_topic = '' -%}

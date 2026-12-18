@@ -14,7 +14,7 @@ A business review turns 12 months of experience into decisions for the next 12 m
 
 ## Before you start
 
-Pick a day off and not a streaming day, and gather your earnings statistics, payout reports, and tax records. Open your stream log or your notes, and give yourself 2 hours with the phone in another room. Book the time in your calendar, so that the review does not slide into a busy week.
+Pick a day off and not a streaming day, and gather your earnings statistics, payout reports, and tax records. Open your stream log or your notes, and give yourself 2 hours with the phone in another room. Book the time in your calendar, so that the review does not slide into a busy week. The [records, tax and payouts resource](/resources/tax-and-records/) lists the fields to gather before you start.
 
 ## The 6 sections
 

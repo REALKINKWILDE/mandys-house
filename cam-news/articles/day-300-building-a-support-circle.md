@@ -35,7 +35,7 @@ each time.
 
 Find an accountant, a tax adviser or at minimum an official local guidance source. Payouts,
 records and filing are not things to improvise. The signposting here is general information
-rather than financial advice. Ask about the records that you will need at the end of the year.
+rather than financial advice. Ask about the records that you will need at the end of the year. The [records, tax and payouts resource](/resources/tax-and-records/) lists the records worth keeping for that conversation.
 
 ### Someone who knows the platform
 

@@ -77,7 +77,7 @@ If your balance does not match your notes:
 3. Write down the date, amount and type.
 4. Contact support with those details.
 
-Include the transaction reference in your message, because specific details help support find the transaction.
+Include the transaction reference in your message, because specific details help support find the transaction. The [financial management guide](/guides/intermediate/financial-management/) shows how to keep these records in one place.
 
 ## Checklist
 

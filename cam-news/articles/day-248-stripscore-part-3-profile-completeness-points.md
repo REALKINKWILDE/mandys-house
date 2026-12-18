@@ -82,7 +82,7 @@ not contain prohibited content, and must not carry a watermark or logo.
 
 The gallery article states the target plainly. Stripchat says you need at least 1
 public album with 5 photos for a good StripScore. 5 photos is a small target,
-because a viewer who decides whether you are real needs a few clear images.
+because a viewer who decides whether you are real needs a few clear images. The [gallery checklist](/news/the-gallery-checklist-5-photos-1-video/) covers the 5 photos and 1 video in detail.
 
 Access settings affect income rather than score. An album can be free for everyone,
 open to registered users, open to friends, or paid. Paid albums can cost from 1 to
@@ -125,7 +125,7 @@ start when a Goal is reached, so set a reward you can deliver.
 | Read every Tip Menu description | 20 minutes |
 | Fill in interests, avatar and 1 panel | 20 minutes |
 
-The total is under 2 hours for 6 of the 8 factors, which is a cheap way to protect the score.
+The total is under 2 hours for 6 of the 8 factors, which is a cheap way to protect the score. The [profile guide](/guides/starter/build-your-profile/) covers the bio, the menu and the identity fields in more detail.
 
 ## What completeness will not do
 

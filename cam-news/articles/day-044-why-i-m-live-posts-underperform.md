@@ -75,7 +75,7 @@ automatically.
 
 A manual post that says "going live soon" adds nothing to that stream of updates. Use Feed
 for what the automatic feed cannot say: a plan, a question, a photo that is not in an
-album, a thank-you. A manual post with 1 of those items gives a viewer a reason to follow Feed.
+album, a thank-you. A manual post with 1 of those items gives a viewer a reason to follow Feed. The platform surfaces that reach followers are in [get seen on Stripchat](/guides/starter/getting-discovered/).
 
 ## A 30-second check before you post
 

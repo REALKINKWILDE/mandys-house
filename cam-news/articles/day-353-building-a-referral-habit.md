@@ -20,7 +20,7 @@ You will find your link in the Referral Program tab of your profile menu. Reward
 
 ## Build a habit rather than a campaign
 
-A referral habit is small and repeated. Mention the programme where it is relevant and allowed, and keep the explanation short. Point to the official information rather than a personal pitch, and answer questions honestly.
+A referral habit is small and repeated. Mention the programme where it is relevant and allowed, and keep the explanation short. Point to the official information rather than a personal pitch, and answer questions honestly. The [content and social funnel guide](/guides/intermediate/content-social-funnel/) covers honest promotion and slow clicks in more detail.
 
 The test is simple. If you would not recommend the platform to a friend, do not recommend it to a stranger for a commission. 1 honest sentence in a conversation does more than a weekly reminder in the chat.
 

@@ -70,7 +70,7 @@ Stripchat states a model token value of USD 0.05. So 100 tokens is USD 5, 500 to
 take-home pay.
 
 Check your slowest item. If an item takes 12 minutes and pays 30 tokens, the item pays USD
-1.50 for 12 minutes. You can change the price.
+1.50 for 12 minutes. You can change the price. The token maths is in the [token calculator](/tools/token-calculator/).
 
 ## Order the list for the reader
 

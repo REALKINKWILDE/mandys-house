@@ -64,7 +64,7 @@ What you cannot compare is "who pays more". The answer depends on your audience,
 - The rule against payment other than tokens for platform activity.
 - The fact that timing and minimums vary by provider.
 
-Those are the stable facts. Methods, minimums, timing and fees are the volatile part, so check those items instead of memorising them.
+Those are the stable facts. Methods, minimums, timing and fees are the volatile part, so check those items instead of memorising them. The [payout methods resource](/resources/payout-methods/) keeps that table in one place.
 
 ## The 3-month routine
 

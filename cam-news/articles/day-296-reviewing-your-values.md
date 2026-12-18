@@ -43,7 +43,7 @@ Write your own examples, because examples from another model may not fit your li
 
 ## Where values and money collide
 
-Almost every boundary is tested by a number.
+Almost every boundary is tested by a number. The [chat moderation guide](/guides/intermediate/chat-moderation/) has boundary scripts you can prepare for those moments.
 
 - A large tip for something you said you would not do.
 - A viewer offering to pay off-platform, which Stripchat's payment help prohibits for platform interactions.

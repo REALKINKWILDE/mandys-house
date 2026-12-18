@@ -6,7 +6,7 @@ category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 293
 description: "This work hands you a number after every stream, and numbers do not reward effort. How to define small wins in advance and mark them without spending."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 This job hands you a number after every stream, and numbers are poor at making you feel
@@ -69,7 +69,7 @@ Stripchat provides earnings statistics and payout reports. Use those reports to 
 that you can measure and defend. Examples include a steadier floor, a better average per
 hour, or a lower share of hours with no tips. Those measures matter more than a single peak
 night that may never repeat. Choose 1 measure per month, because 1 measure is easy to check
-and hard to argue with.
+and hard to argue with. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) shows which numbers are worth tracking.
 
 ## Common mistakes
 

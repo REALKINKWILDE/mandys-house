@@ -55,7 +55,7 @@ months.
 A rating counts only after a viewer has spent at least 2 minutes in the private show.
 Your rating becomes visible after at least 10 people have rated you. We recommend
 planning the first 2 minutes of a private show, because that part is what most
-viewers see before they rate.
+viewers see before they rate. The article on [why cheap privates hurt your rating](/news/why-cheap-privates-hurt-your-rating/) covers how the rating works and why a floor protects it.
 
 ## The formula
 
@@ -67,7 +67,7 @@ rather than exact weights.
 
 The practical response is to track your inputs: profile, Tip Menu, albums,
 microphone, stream quality, Goal and Topic, and private rating. The composite number
-follows those inputs.
+follows those inputs. The [guide to StripScore](/guides/starter/understanding-stripscore/) covers the published factors and the new-model promotion.
 
 ## The new model badge
 

@@ -61,7 +61,7 @@ outside watch before they spend.
 Without a separate link per channel, every channel looks the same, and you cannot tell
 which channel deserves 1 hour a week. Write the figures down each week. 1 week of
 clicks tells you very little, and 4 weeks of clicks shows a direction. Keep the
-numbers in the same table as your weekly tokens, so you can compare the 2 later.
+numbers in the same table as your weekly tokens, so you can compare the 2 later. The article on [measuring what marketing actually works](/news/seo-marketing-part-9-measuring-what-marketing-actually-works/) covers the same measurement.
 
 ## The profile is the bottleneck
 
@@ -70,7 +70,7 @@ Outside traffic shows the weak points of your profile faster than anything else.
 useful. The profile is the problem rather than the reach.
 
 Fix the profile before you send more traffic. Extra arrivals against a weak profile
-leave again, and a visitor who leaves teaches you nothing unless you check why.
+leave again, and a visitor who leaves teaches you nothing unless you check why. The [content and social funnel guide](/guides/intermediate/content-social-funnel/) covers each step from post to room.
 
 ## What not to do
 

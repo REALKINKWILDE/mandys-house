@@ -48,7 +48,7 @@ Stripchat shows your profile information in panels that you arrange and fill you
 You can add images and links to the panels, so the bio can sit at the top and the details
 can follow. Your avatar photo must not contain nudity, and all sensitive body parts must
 be covered. The cover photo appears on the broadcast window while you are offline, and
-Stripchat says you cannot start a broadcast without 1.
+Stripchat says you cannot start a broadcast without 1. Every profile field and how each one helps is in [how to build a profile that gets you found](/guides/starter/build-your-profile/).
 
 ## Then expand
 

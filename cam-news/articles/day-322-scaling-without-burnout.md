@@ -23,7 +23,7 @@ Before you plan any growth, answer 4 questions with honest numbers.
 - How many days off do I need each month to stay well?
 - How do I feel the day after a 4-hour stream?
 
-Write the numbers in your notes, because they are your budget. A plan above those hours borrows against your health.
+Write the numbers in your notes, because they are your budget. A plan above those hours borrows against your health. The [longevity and career sustainability guide](/guides/advanced/longevity-sustainability/) covers pacing the work around your health.
 
 ## Grow without adding hours
 

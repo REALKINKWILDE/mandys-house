@@ -47,7 +47,7 @@ Stripchat does not offer 1 button that reduces the whole menu. Your options are 
 - Bundles, which offer more for the same money.
 - Fan Club benefits, which give subscribers a discount and reward commitment.
 
-A sale is a set of individual decisions. That specificity is useful, because it forces you to name exactly what you reduce.
+A sale is a set of individual decisions. That specificity is useful, because it forces you to name exactly what you reduce. Sales sit beside other price tests in [advanced pricing](/guides/intermediate/advanced-pricing/).
 
 ## The questions to answer first
 

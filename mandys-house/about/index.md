@@ -163,11 +163,10 @@ compliance rules depend on where you live; the guides tell you what to ask an ac
 lawyer, not what your answer is.
 
 **No dark patterns.** No email walls, no pop-ups, no "sign up to read the rest", no
-tracking pixels and no ad networks. The [newsletter]({{ '/newsletter/' | relative_url }}) is
-free and optional, with double opt-in and one-click unsubscribe. This site uses one
-privacy-friendly analytics script (Umami Cloud) to count visits; it sets no cookies and
-builds no cross-site profile. The [privacy policy]({{ '/privacy/' | relative_url }})
-explains what it records.
+tracking pixels and no ad networks. Any newsletter signup is free and optional, with double
+opt-in and one-click unsubscribe. This site uses one privacy-friendly analytics script
+(Umami Cloud) to count visits; it sets no cookies and builds no cross-site profile. The
+[privacy policy]({{ '/privacy/' | relative_url }}) explains what it records.
 
 ## What this is not
 

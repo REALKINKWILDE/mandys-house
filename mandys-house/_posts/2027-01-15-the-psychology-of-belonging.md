@@ -6,10 +6,10 @@ category: "Retention"
 category_slug: retention
 day: 136
 description: "A good stream is not enough on its own. People return when a room feels like a place they are part of. These four habits build that feeling."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
-A viewer may enjoy a stream and still not return the next week. People return when the room feels like a place where they belong, and that feeling is not mysterious. The feeling comes from 4 ordinary things, and all 4 cost nothing.
+A viewer may enjoy a stream and still not return the next week. People return when the room feels like a place where they belong, and that feeling is not mysterious. The feeling comes from 4 ordinary things, and all 4 cost nothing. The basics of that work are in [Turning first-time viewers into regulars](/guides/starter/retention-community/).
 
 ## The four ingredients of belonging in a room
 

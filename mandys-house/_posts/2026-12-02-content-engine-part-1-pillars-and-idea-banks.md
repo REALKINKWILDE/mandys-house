@@ -55,7 +55,7 @@ A pillar can feed those surfaces too. A craft pillar might become a profile pane
 
 On Sunday, spend 10 minutes adding 10 ideas to the bank, then 5 minutes choosing 3 ideas from 3 different pillars. During the week, capture anything that occurs to you. On Friday, spend 5 minutes noting which of the 3 posts performed.
 
-That routine is the whole system. The system costs 20 minutes each week and removes the blank page.
+That routine is the whole system. The system costs 20 minutes each week and removes the blank page. Batching the same material is covered in [the content pipeline](/guides/advanced/brand-content-scale/).
 
 ## Two traps to check for
 

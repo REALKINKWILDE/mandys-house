@@ -58,7 +58,7 @@ request does not ask the viewer to feel guilty.
 - Never in a private message to someone who did not ask you to write.
 
 Each request takes 5 seconds, and you should not repeat 1 request within the same hour. If
-the room is quiet, a request lands better after a moment people enjoyed.
+the room is quiet, a request lands better after a moment people enjoyed. Getting viewers to return is covered in [turning first-time viewers into regulars](/guides/starter/retention-community/).
 
 ## Other small yeses
 

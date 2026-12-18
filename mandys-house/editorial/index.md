@@ -126,7 +126,6 @@ To report an accessibility problem, email us or use the contact page.
 - **Corrections and questions:** [info@mandys.house](mailto:info@mandys.house) or the
   [contact page]({{ '/contact/' | relative_url }}).
 - **New work:** the Telegram channel and RSS feed are linked at the bottom of every page. The
-  [newsletter]({{ '/newsletter/' | relative_url }}) is a free optional email, and the
   [community page]({{ '/community/' | relative_url }}) explains the Telegram channel and the
   Reddit community.
 - **Account, verification or payment problems:** Stripchat Support. This site has no access

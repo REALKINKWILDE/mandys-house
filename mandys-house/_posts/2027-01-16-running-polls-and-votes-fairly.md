@@ -9,7 +9,7 @@ description: "Stripchat's Polls extension lets quiet viewers take part without t
 reading_time: 5
 layout: post
 ---
-Polls give quiet viewers an easy way to take part without typing, and Stripchat has a Polls extension for this purpose. The tool is simple to use, but fairness depends on how you use the tool.
+Polls give quiet viewers an easy way to take part without typing, and Stripchat has a Polls extension for this purpose. The tool is simple to use, but fairness depends on how you use the tool. Polling is one of the quiet-room tools in [Hosting chat: moderation and a quiet room](/guides/intermediate/chat-moderation/).
 
 ## What the Polls extension does
 

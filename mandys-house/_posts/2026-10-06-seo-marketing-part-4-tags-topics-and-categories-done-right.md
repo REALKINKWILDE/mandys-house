@@ -90,7 +90,7 @@ because a tag is a promise about the next 2 hours.
 
 Do not tag around a category you are not in. Stripchat does not allow a tag that copies a
 category name, and the viewers you attract would be a poor match anyway. Being the best
-match for a small, accurate niche beats being a poor match for a large category.
+match for a small, accurate niche beats being a poor match for a large category. Tags and Topics sit inside a wider discovery plan in [get seen on Stripchat](/guides/starter/getting-discovered/).
 
 ## A 5-minute check before you start
 

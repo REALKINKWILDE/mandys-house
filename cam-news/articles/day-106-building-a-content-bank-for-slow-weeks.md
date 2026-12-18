@@ -10,7 +10,7 @@ status: "published"
 
 # Building a content bank for slow weeks
 
-A content bank is not a stockpile. A content bank is a small reserve of finished, unsent items, so that a bad week does not turn into an empty feed. The difference matters, because a stockpile becomes unusable over time and a bank gets used.
+A content bank is not a stockpile. A content bank is a small reserve of finished, unsent items, so that a bad week does not turn into an empty feed. The difference matters, because a stockpile becomes unusable over time and a bank gets used. How a bank fits a weekly batch is in [Content Pipeline: batching and a style guide](/guides/advanced/brand-content-scale/).
 
 ## How much to keep
 

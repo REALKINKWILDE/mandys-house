@@ -41,7 +41,7 @@ That last point is the real sign of health. Good retention is not exciting, beca
 - Boundaries again and again, because new people test them and you use the same sentence.
 - Help at some point, because at a certain size you cannot do the work alone.
 
-None of that cost is free, and none of it is done once. Retention is maintenance rather than a project with an end date.
+None of that cost is free, and none of it is done once. Retention is maintenance rather than a project with an end date. The systems behind it are in [Retention systems: regulars, VIPs and renewals](/guides/advanced/retention-engineering/).
 
 ## What good retention does not need
 

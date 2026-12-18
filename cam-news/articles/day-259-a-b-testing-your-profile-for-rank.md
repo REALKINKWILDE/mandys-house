@@ -37,7 +37,7 @@ deciding whether to enter your room.
 4. Compare the same measure with the same denominator.
 5. Keep the change or revert the change, and write down which 1 you chose.
 
-1 month and 1 finding is a realistic pace.
+1 month and 1 finding is a realistic pace. The [guide to testing one change at a time](/guides/advanced/data-experimentation-scale/) covers writing a log and reading the result.
 
 ## Why 1 variable
 

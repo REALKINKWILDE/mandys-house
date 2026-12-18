@@ -9,7 +9,7 @@ description: "One short message to a quiet viewer can feel warm. The same messag
 reading_time: 4
 layout: post
 ---
-A viewer who stopped coming has not forgotten you, because the viewer is busy or moved on. One short message can reopen the door, but the same message sent too often or sent with guilt closes the door again.
+A viewer who stopped coming has not forgotten you, because the viewer is busy or moved on. One short message can reopen the door, but the same message sent too often or sent with guilt closes the door again. The stages behind the message are in [Viewer stages: from first visit to lapsed member](/guides/advanced/lifecycle-conversion/).
 
 ## What the tools allow
 

@@ -31,11 +31,14 @@ The current rules, checked on 17 December 2026:
 - Delivery time depends on the provider. Some methods arrive in seconds, while bank and card methods can take business days.
 - Card payouts are not available in every country. Where card payouts are available, the card must be one of the accepted types, and Stripchat does not accept MasterCard for card payouts.
 - On an independent account, payment goes to the Account Holder. The platform sets the Account Holder automatically and cannot change the Account Holder. A studio account is the route when someone else receives the money.
-- Payment other than tokens for platform activity is prohibited in both directions.
+- [Payment other than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) for platform activity is prohibited in both directions.
 
-Check the [payment methods article](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) and your Payment Settings for your own method, because both can change.
+Check the [payment methods article](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) and your Payment Settings for your own method, because both can change. Our [payout methods reference](/resources/payout-methods/) puts the same questions in 1 place.
 
 ## The 6 security habits
+
+Our guide to [account security](/guides/starter/signup-verification-security/) covers the same
+habits in more detail.
 
 1. Two-factor authentication (2FA). Stripchat's 2FA uses an authenticator app. Open Settings and Privacy, find Two-Factor Authentication, enter your password and follow the steps. 2 details from the Help Centre are worth knowing. The app issues codes on one mobile device only, and more than 10 wrong codes block the account for 30 minutes.
 2. A unique password. Use a password manager and never reuse the password on another site.
@@ -92,5 +95,4 @@ Speed matters more than tidiness.
 - Stripchat Help Centre — [Stripchat payment methods and options: frequency and minimum amounts](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (checked 17 December 2026).
 - Stripchat Help Centre — [Payout timing by providers](https://support.stripchat.com/hc/en-us/articles/4410734341137-Payout-timing-by-providers) (checked 17 December 2026).
 - Stripchat Help Centre — [Common payout & withdrawal issues](https://support.stripchat.com/hc/en-us/articles/40676988167313-Common-payout-withdrawal-issues) (checked 17 December 2026).
-- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).

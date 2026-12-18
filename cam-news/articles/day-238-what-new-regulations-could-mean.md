@@ -12,7 +12,7 @@ status: "published"
 
 A headline about a new law rarely tells you what changes for your account. The useful skill is a short check that you can run in 1 evening, using the published text rather than a summary.
 
-This page is general information, not legal advice. [Age verification: global trends](/news/age-verification-global-trends/) explains the direction of travel and the documented example from England and Wales. This page is the practical check that follows.
+This page is general information, not legal advice. The [sign-up and verification guide](/guides/starter/signup-verification-security/) explains the documents every person on camera needs to provide. This page is the practical check that follows.
 
 ## 4 questions before you worry
 

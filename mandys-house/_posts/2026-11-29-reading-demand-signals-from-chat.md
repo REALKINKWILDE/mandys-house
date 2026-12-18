@@ -59,7 +59,7 @@ Suppose 3 people ask for the same thing in 2 weeks.
 3. Allow 1 month, and count requests and sales.
 4. Keep, reprice or cut the item based on what happened.
 
-Evidence is how a Tip Menu grows, rather than invention. Most menus are the opposite: invented in an afternoon and never revised.
+Evidence is how a Tip Menu grows, rather than invention. Most menus are the opposite: invented in an afternoon and never revised. Testing that price is covered in [advanced pricing](/guides/intermediate/advanced-pricing/).
 
 ## The quiet room as a signal
 

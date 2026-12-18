@@ -81,7 +81,7 @@ Paid albums lose value over time:
 - Seasonal sets can return each year at the same price if the set was good.
 - Fan Club albums need a rhythm, such as 1 new set each month, or the subscription stops making sense.
 
-Stripchat adds 1 more detail. You cannot delete an album that a viewer has bought, but you can hide the album with the Unpublished status. Plan the set before you publish the album.
+Stripchat adds 1 more detail. You cannot delete an album that a viewer has bought, but you can hide the album with the Unpublished status. Plan the set before you publish the album. Paid albums sit on the offer ladder, which is covered in [offer architecture](/guides/intermediate/offer-architecture/).
 
 ## The ethical baseline
 

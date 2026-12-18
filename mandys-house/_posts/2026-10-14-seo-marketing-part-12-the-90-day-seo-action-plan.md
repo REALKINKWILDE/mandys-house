@@ -101,7 +101,7 @@ are true, you are working too hard. Fix the hours before the tactics.
 
 Everyone gets the same tags, the same profile fields and the same search box. The difference
 is that most people set the fields once and never look again. 90 days of small, measured
-changes puts you ahead of many people who started at the same time. The plan stops there.
+changes puts you ahead of many people who started at the same time. The plan stops there. The weekly review is written out in [cam analytics: a 20-minute weekly review](/guides/intermediate/analytics-experimentation/).
 
 ## Checklist
 

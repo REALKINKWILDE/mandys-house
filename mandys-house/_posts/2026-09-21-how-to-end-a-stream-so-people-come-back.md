@@ -32,7 +32,7 @@ viewer remembering that you exist.
 
 Your Broadcast Schedule supports the line. Publish your hours in your profile, and
 Stripchat shows the hours in each viewer's time zone. Viewers can also choose "Notify when
-online" to receive an email and a push notification.
+online" to receive an email and a push notification. Getting people back for the next stream is covered in [turning first-time viewers into regulars](/guides/starter/retention-community/).
 
 ## Stop while the room still has energy
 

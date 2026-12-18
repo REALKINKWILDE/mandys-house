@@ -80,7 +80,7 @@ Day 90 is not a number, and 4 signs matter:
 4. You could run another 90 days at this pace.
 
 If all 4 signs are true, the account is building on itself. If only sign 4 is true, you
-have built the right routine and the right viewers have not found the routine yet.
+have built the right routine and the right viewers have not found the routine yet. The [30-day launch plan](/guides/starter/30-day-launch-plan/) covers the first month before a plan like this one.
 
 ## The caveat
 

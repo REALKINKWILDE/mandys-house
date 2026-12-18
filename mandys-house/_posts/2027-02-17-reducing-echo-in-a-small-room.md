@@ -9,7 +9,7 @@ description: "Echo makes a good stream sound like a bathroom. Fix the room and t
 reading_time: 4
 layout: post
 ---
-Echo turns a clear voice into a cheap voice on a stream. Sound leaves your mouth and bounces off a wall, a window or a hard floor, and the bounce returns late and loud. Your microphone then records a 2nd copy of your voice.
+Echo turns a clear voice into a cheap voice on a stream. Sound leaves your mouth and bounces off a wall, a window or a hard floor, and the bounce returns late and loud. Your microphone then records a 2nd copy of your voice. The wider sound setup is in [Stream setup: light, camera angle and sound](/guides/intermediate/stream-production/).
 
 ## Check how bad the room is
 

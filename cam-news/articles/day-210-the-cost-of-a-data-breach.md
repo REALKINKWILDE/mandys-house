@@ -80,7 +80,7 @@ Some stolen data is not used at once. Stolen data is sold, resold and used years
 
 What you can control is whether the leaked data is useful to an attacker. Does that password open anything else? Does that email address lead to your real name?
 
-The strategy is simple: assume a breach, and make each breach small.
+The strategy is simple: assume a breach, and make each breach small. The [guide to accounts, devices and your trail](/guides/staying-safe/online/accounts-devices-trail/) covers the password manager, 2FA and recovery setup in order.
 
 ## Checklist
 

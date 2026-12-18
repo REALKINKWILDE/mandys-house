@@ -73,7 +73,7 @@ Speed matters more than order here. Do all 6 steps within the hour.
 5. Tell people who need to know: a housemate, a friend, sometimes an employer.
 6. Report to the platform if a user or platform content is involved.
 
-Platform enforcement and legal protection are separate, so use both when both apply.
+Platform enforcement and legal protection are separate, so use both when both apply. The [doxxing, harassment and leaks guide](/guides/staying-safe/online/doxxing-harassment-and-leaks/) covers the first 48 hours of these scenarios.
 
 ## Scenario 4: physical emergency
 

@@ -50,7 +50,7 @@ parts of life that the work touches:
 ## What a quarterly review looks like
 
 A quarterly review takes 20 minutes and answers 3 questions about the goal, the last 3
-months and the next action.
+months and the next action. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) gives the same structure for a weekly check.
 
 - Read the goal and the system attached to the goal.
 - Check the numbers that the goal uses, such as tokens per hour or hours worked.

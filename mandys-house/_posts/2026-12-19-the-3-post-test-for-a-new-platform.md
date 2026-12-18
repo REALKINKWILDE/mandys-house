@@ -63,7 +63,7 @@ Under-reading a poor result is the other mistake. Zero clicks from 3 posts, on a
 
 ## The cost calculation
 
-The real cost here is hours rather than money.
+The real cost here is hours rather than money. How to read the numbers after a test is in [Test one change at a time](/guides/advanced/data-experimentation-scale/).
 
 | Time per week | What the time must return |
 |---|---|

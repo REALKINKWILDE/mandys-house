@@ -53,7 +53,7 @@ Every item on that list is checkable, and every item affects a specific part of 
 
 One thing, not 4. A single test gives a clear answer, while 4 tests give a confusing month.
 
-Write the answer down before you start. A prediction made in advance is the only way to tell a real result from a good week. A written prediction also stops you explaining a bad result after the fact.
+Write the answer down before you start. A prediction made in advance is the only way to tell a real result from a good week. A written prediction also stops you explaining a bad result after the fact. The [analytics and experimentation guide](/guides/intermediate/analytics-experimentation/) covers keeping a weekly review and a written log.
 
 A review with no prediction becomes a story about the month, and a story cannot be checked. Write one line of numbers and one line of notes, and the quarter is easy to read later.
 

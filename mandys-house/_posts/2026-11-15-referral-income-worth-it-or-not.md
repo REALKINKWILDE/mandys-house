@@ -72,7 +72,7 @@ The reward is not a recruitment business, because you are not running a studio a
 - A blog post or video description that explains what the platform is.
 - A direct reply to someone who asks how to join.
 
-The link does not belong in your room, your profile, your Topic, your tags, or a message to someone who is already a member.
+The link does not belong in your room, your profile, your Topic, your tags, or a message to someone who is already a member. The rules for sharing links outside the room are in [content marketing and the social funnel](/guides/intermediate/content-social-funnel/).
 
 ## Is it worth it
 

@@ -92,7 +92,7 @@ The rule is the same for video: remove the data before you publish, then check o
 
 ## The simple rule
 
-If you would not write your street name in the caption, do not publish the street name in the file either.
+If you would not write your street name in the caption, do not publish the street name in the file either. The [guide to OpSec as a system](/guides/staying-safe/online/opsec-as-a-system/) treats data minimisation as a habit.
 
 ## Checklist
 

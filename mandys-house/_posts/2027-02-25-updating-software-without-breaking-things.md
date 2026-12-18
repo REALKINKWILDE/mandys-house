@@ -9,7 +9,7 @@ description: "Updates repair faults and occasionally cause them. Choose a quiet 
 reading_time: 4
 layout: post
 ---
-An update can repair a fault or create 1, and a browser that is months out of date is also a security risk for you. The aim is to choose when updates land, and the aim is not to avoid updates forever after.
+An update can repair a fault or create 1, and a browser that is months out of date is also a security risk for you. The aim is to choose when updates land, and the aim is not to avoid updates forever after. The account habits that go with updates are in [Sign-up, verification and account security](/guides/starter/signup-verification-security/).
 
 ## Pick a day that is not a stream day
 

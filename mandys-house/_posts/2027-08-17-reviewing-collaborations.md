@@ -31,13 +31,13 @@ Note the exact behaviour rather than an opinion about the person, because behavi
 
 ## Run the checks before you work with someone
 
-This is a platform rule as well as a safety habit. Stripchat's Community Guidelines cover who may take part, and the Help Centre explains how to add a second model to an account. A group account holds between 2 and 6 approved people, so each person on camera must have documents approved before the stream.
+This is a platform rule as well as a safety habit. Stripchat's Community Guidelines cover who may take part, and the Help Centre explains how to add a second model to an account. A group account holds between 2 and 6 approved people, so each person on camera must have documents approved before the stream. The [streaming with other people guide](/guides/starter/streaming-with-other-people/) covers who you can add to a stream and how the money is shared.
 
 Stripchat also asks you to tell viewers who is on air at the time. Its page says that leaving that out can affect your place in the categories and can lead to a blocked account. Set it in the panel under My Details, or in the last panel before you go live.
 
 ## Agree the details in writing
 
-A short agreement works better than none. Cover the work and what each side will deliver, and cover the pay and the split. Then set out who owns the content and who may use it, with the privacy terms and the way the arrangement ends. Say also what happens to the files at the end.
+A short agreement works better than none. Cover the work and what each side will deliver, and cover the pay and the split. Then set out who owns the content and who may use it, with the privacy terms and the way the arrangement ends. Say also what happens to the files at the end. The [collaborations guide](/guides/intermediate/collaborations-cross-promo/) covers the checks, the terms and the limits to agree in writing.
 
 This article gives general guidance and not legal advice. For anything large, ask someone local to read the deal before you sign.
 

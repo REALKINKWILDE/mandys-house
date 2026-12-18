@@ -9,7 +9,7 @@ description: "A steady rhythm keeps a room together. A seasonal event gives peop
 reading_time: 4
 layout: post
 ---
-Most weeks can look the same, because a schedule is what people plan around. A seasonal event breaks that rhythm on purpose, and a good event brings back viewers who stopped visiting. A bad event tires you out and disappoints the room at the same time.
+Most weeks can look the same, because a schedule is what people plan around. A seasonal event breaks that rhythm on purpose, and a good event brings back viewers who stopped visiting. A bad event tires you out and disappoints the room at the same time. The wider seasonal calendar is in [Seasonal marketing: holidays and events](/news/seasonal-marketing-holidays-and-events/).
 
 ## Three kinds of event
 

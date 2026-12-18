@@ -40,7 +40,7 @@ Most people do best with a mix: 1 planned segment and 1 unplanned clip per strea
 
 ## From recording to asset
 
-Five steps turn a recording into something you can use.
+Five steps turn a recording into something you can use. Who else may appear in the clip is covered in [Recordings and consent](/resources/recordings-and-consent/).
 
 1. Trim carefully, cutting the first few seconds and the last few seconds, because the good part sits in the middle.
 2. Choose a cover frame that reads at thumbnail size, because motion blur makes a poor cover.

@@ -30,7 +30,7 @@ not tell you which kind of room you have.
 ## 3 numbers that matter more
 
 Your Earnings page shows 4 panels at the top, and 2 tabs below the panels. 3 figures
-on that page describe more of your business than viewer count does.
+on that page describe more of your business than viewer count does. The [guide to reading your earnings page](/news/reading-your-earnings-page-for-the-first-time/) names each panel and tab.
 
 The first figure is payers. The Paying Users tab lists transactions by user, with
 the source of each tip, the date of the last tip and the total. The number of people
@@ -72,7 +72,7 @@ The number still has uses:
 - A sense of whether the chat is active.
 - A check on whether 1 time slot is busier than another.
 
-Use the count to diagnose attention, and do not use the count as a scorecard.
+Use the count to diagnose attention, and do not use the count as a scorecard. The [analytics and experimentation guide](/guides/intermediate/analytics-experimentation/) covers the numbers we recommend instead.
 
 ## The 30-hour window
 

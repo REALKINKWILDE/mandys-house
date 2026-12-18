@@ -84,7 +84,7 @@ row, remove the 3rd evening again.
 - Does the schedule still fit your job, study or family?
 
 Adjust 1 thing, then hold the new version for a month. If you change everything at once,
-you cannot tell what helped.
+you cannot tell what helped. Keeping viewers after a schedule change is covered in [turning first-time viewers into regulars](/guides/starter/retention-community/).
 
 ## When you miss a session
 

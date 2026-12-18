@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Community"
+title: "Community spaces and rules"
 subtitle: "Where to ask a question, and the rules that keep it safe."
 description: "The Mandy's House Telegram channel and Reddit community: what they are for, the privacy and safety rules, and where to send corrections privately."
 permalink: /community/

@@ -6,7 +6,7 @@ category: "Review & Planning"
 category_slug: review-and-planning
 day: 342
 description: "An offer ladder is every way a viewer can spend with you, from free to most involved. Map it, find the gaps, and check each rung against your limits."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
 An offer ladder is the sequence of ways that a viewer can spend money with you, from free to most involved. Most channels have 1, and few owners have looked at the whole ladder in 1 place. An audit shows where viewers stop moving and where your limits are tested.
@@ -23,7 +23,7 @@ Write the ladder from the viewer's side, starting with what costs nothing.
 | Recurring | Fan Club subscription | Steady support |
 | High involvement | Custom content, longer shows | Deep commitment |
 
-Your ladder will differ from this example, and that is fine. The point is to see it laid out before you change anything.
+Your ladder will differ from this example, and that is fine. The point is to see it laid out before you change anything. The [offer ladder guide](/guides/intermediate/offer-architecture/) covers each rung with a price and one clear next step.
 
 ## Look for gaps
 
@@ -61,7 +61,7 @@ Platform activity is paid in tokens, and Stripchat says that other forms of paym
 
 ## Test 1 change at a time
 
-Do not rebuild the ladder in 1 afternoon. Choose 1 change, such as adding a small entry offer or repricing 1 item. You could also rewrite the descriptions or add a recurring option, and then run the change for 1 month.
+Do not rebuild the ladder in 1 afternoon. Choose 1 change, such as adding a small entry offer or repricing 1 item. You could also rewrite the descriptions or add a recurring option, and then run the change for 1 month. The [pricing tests guide](/guides/intermediate/advanced-pricing/) covers how to test one change at a time.
 
 After the month, compare conversion and income with the month before. A healthy ladder is easy to read in under 1 minute. It has a low-cost first step, a recurring option, and an upper step that a viewer can reach. Every item on it is something you will do on a normal day.
 

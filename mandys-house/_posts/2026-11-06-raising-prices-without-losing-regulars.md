@@ -49,7 +49,7 @@ For a Tip Menu change:
 
 Some models keep the old price for existing subscribers or regulars for 1 month. That choice is generous, and it also protects the relationship while the new number settles.
 
-Do not offer the old price if it creates 2 price lists that you have to remember during a stream. Do not offer the old price if it sits below your minimum. Do not offer the old price to 1 person only, because a single-person price is a discount and you should name it as one.
+Do not offer the old price if it creates 2 price lists that you have to remember during a stream. Do not offer the old price if it sits below your minimum. Do not offer the old price to 1 person only, because a single-person price is a discount and you should name it as one. Running a sale without hurting the full price is in [when to run a sale and when not to](/news/when-to-run-a-sale-and-when-not-to/).
 
 ## What makes people leave
 

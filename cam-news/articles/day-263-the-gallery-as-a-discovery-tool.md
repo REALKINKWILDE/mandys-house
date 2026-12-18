@@ -51,7 +51,7 @@ decision:
 A structure that works: the free album shows enough to be interesting and not enough
 to be complete. The registered album adds a little more, and the paid album holds the best material.
 
-Stripchat lets you price a photo album or a video gallery between 1 and 9,999 tokens.
+Stripchat lets you price a photo album or a video gallery between 1 and 9,999 tokens. The article on [paid albums, pricing and packaging](/news/paid-albums-pricing-and-packaging/) covers prices and set sizes.
 
 ## What belongs in a public album
 
@@ -91,7 +91,7 @@ Once every 3 months:
 
 Small, regular changes keep the gallery current without a new photo shoot. Write the
 review date in your calendar, because a gallery that nobody reviews gets older
-quietly.
+quietly. The [gallery checklist](/news/the-gallery-checklist-5-photos-1-video/) covers the 5 photos and 1 video from the start.
 
 ## What the gallery cannot do
 

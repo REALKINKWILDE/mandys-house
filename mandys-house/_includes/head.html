@@ -1,9 +1,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
+<!--
+  Meta CSP. Directives that only work as an HTTP header (frame-ancestors,
+  report-to, sandbox) are left out on purpose: a meta tag ignores them.
+  form-action carries the two endpoints a real form posts to — Web3Forms for
+  the contact form and Buttondown for the newsletter. script-src-attr 'none'
+  blocks inline event handlers; the site has none. upgrade-insecure-requests
+  is production-only so the local http preview stays usable.
+-->
 <meta
   http-equiv="Content-Security-Policy"
-  content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cloud.umami.is; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://gateway.umami.is; manifest-src 'self'; worker-src 'self'; media-src 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://api.web3forms.com; base-uri 'self'"
+  content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cloud.umami.is; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://gateway.umami.is; manifest-src 'self'; worker-src 'self'; media-src 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://api.web3forms.com https://buttondown.com; base-uri 'self'{%- if jekyll.environment == 'production' %}; upgrade-insecure-requests{% endif %}"
 >
 
 <!--

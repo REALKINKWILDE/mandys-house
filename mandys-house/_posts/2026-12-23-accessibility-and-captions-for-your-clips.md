@@ -9,7 +9,7 @@ description: "Captions are not only a kindness to other people. Most video is wa
 reading_time: 4
 layout: post
 ---
-Captions are usually treated as extra work you do for other people. Captions are also one of the best decisions you can make for your own reach. Many people watch video with the sound off, and a captioned clip stays readable to all of those viewers.
+Captions are usually treated as extra work you do for other people. Captions are also one of the best decisions you can make for your own reach. Many people watch video with the sound off, and a captioned clip stays readable to all of those viewers. Captions on a post do a different job, and [Writing captions that get clicks](/news/writing-captions-that-get-clicks/) explains how to write them.
 
 ## Who benefits
 

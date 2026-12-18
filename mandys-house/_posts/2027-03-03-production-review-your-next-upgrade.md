@@ -67,7 +67,7 @@ Done is not the best setup and not the most expensive setup, because done is a s
 - The stream does not stutter during movement or during a busy chat.
 - You can start in 5 minutes without troubleshooting anything at all.
 
-That is a working rig, and anything above the working rig is optional. Optional purchases must not happen in a hurry or in a sale week.
+That is a working rig, and anything above the working rig is optional. Optional purchases must not happen in a hurry or in a sale week. The wider production setup is in [Stream setup: light, camera angle and sound](/guides/intermediate/stream-production/).
 
 ## When to break the 30-day rule
 

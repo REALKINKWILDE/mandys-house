@@ -28,7 +28,7 @@ A VR provider charges a fee on tokens earned from VR streams. Stripchat shows th
 
 For a studio account, the fee is taken before tokens reach the studio, and the platform does not charge the fee twice.
 
-The fee detail matters, because a VR stream is not just a better camera. VR is a different payment arrangement, so compare your VR earnings after the fee with your normal hourly rate.
+The fee detail matters, because a VR stream is not just a better camera. VR is a different payment arrangement, so compare your VR earnings after the fee with your normal hourly rate. The [revenue per hour calculator](/tools/revenue-per-hour/) works out an hourly range from your hours and tokens.
 
 ## Who can watch
 
@@ -40,7 +40,7 @@ The Help Centre lists recommended headsets and other devices that work with some
 
 The platform gives general guidance for ordinary streams: at least 4 Mbps upload for standard definition and 10 Mbps for high definition. VR needs more than that, because stereo doubles the video.
 
-Test your connection before a scheduled VR night. A dropped frame in a headset is harder to ignore than a small stutter on a laptop screen.
+Test your connection before a scheduled VR night. A dropped frame in a headset is harder to ignore than a small stutter on a laptop screen. The [equipment and tech setup guide](/guides/starter/equipment-tech-setup/) covers connection and camera checks.
 
 ## Questions to ask your room first
 

@@ -86,7 +86,7 @@ Some of what feels like a mental health problem is a logistics problem.
 - Burnout: reduce the load before you add discipline.
 
 Therapy helps with all of those problems, and therapy helps faster when the practical layer
-is stable.
+is stable. The [money, payouts and burnout guide](/guides/starter/money-payouts-burnout/) covers the practical layer in more detail.
 
 ## When it is urgent
 

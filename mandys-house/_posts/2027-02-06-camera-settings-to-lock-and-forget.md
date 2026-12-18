@@ -9,7 +9,7 @@ description: "A webcam is built to take a good still photo. Left alone, it drift
 reading_time: 4
 layout: post
 ---
-A webcam is designed to take a good still photo, and the same webcam is not designed for a 3-hour video. Left alone, a webcam searches for focus and changes exposure in the middle of a sentence. Locking 4 settings fixes most of these small jumps during a long stream.
+A webcam is designed to take a good still photo, and the same webcam is not designed for a 3-hour video. Left alone, a webcam searches for focus and changes exposure in the middle of a sentence. Locking 4 settings fixes most of these small jumps during a long stream. The wider camera and light setup is in [Cam setup: camera, light and microphone](/guides/starter/equipment-tech-setup/).
 
 ## What automatic settings do during a long show
 

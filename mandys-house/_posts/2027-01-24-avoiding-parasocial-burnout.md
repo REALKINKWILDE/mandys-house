@@ -9,7 +9,7 @@ description: "Viewers learn a lot about you. You learn little about them. That g
 reading_time: 4
 layout: post
 ---
-A viewer can watch you for months and learn your voice, your jokes and your daily habits. You learn a few facts about that viewer, and people call this a parasocial relationship. The feeling is real on both sides, but only 1 side knows the other person well.
+A viewer can watch you for months and learn your voice, your jokes and your daily habits. You learn a few facts about that viewer, and people call this a parasocial relationship. The feeling is real on both sides, but only 1 side knows the other person well. The signs of overload are set out in [Longevity, burnout and career sustainability](/guides/advanced/longevity-sustainability/).
 
 The gap is not a mistake, because the gap comes with the work. The gap is also the part that wears people out over months.
 

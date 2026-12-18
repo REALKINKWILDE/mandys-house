@@ -68,7 +68,7 @@ see a pattern.
 
 A slow night is information about a night rather than information about you. The trap is
 treating the night as a verdict. Once you behave as if the verdict were true, a slow
-night becomes a slow month.
+night becomes a slow month. The [hard week resource](/resources/hard-week/) sets out what to check in a quiet room and when to rest.
 
 2 habits help:
 

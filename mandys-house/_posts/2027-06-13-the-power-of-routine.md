@@ -33,7 +33,7 @@ set the lighting, fill a glass of water, write the Topic, add tags, and read the
 A wind-down is the routine that most people skip. End the stream, switch the equipment
 off, log the numbers, dim the room, and make a clear transition out of work mode.
 
-A weekly review takes 10 minutes on a Sunday for what happened and what comes next.
+A weekly review takes 10 minutes on a Sunday for what happened and what comes next. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) gives that review a fixed list of numbers to read.
 
 None of the 4 routines takes more than 20 minutes. Write the pre-stream sequence on a card
 and keep the card beside the desk, so the sequence is not a decision either.

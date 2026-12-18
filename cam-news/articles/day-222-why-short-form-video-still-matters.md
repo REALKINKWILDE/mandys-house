@@ -49,7 +49,7 @@ Use the clicks to diagnose the problem. High views and low clicks mean the clip 
 
 ## A clip is a channel, not a strategy
 
-Treat video as a channel. A channel needs a destination, a posting rhythm that you can keep and a reason for someone to return. Your profile is the destination, and your schedule is the reason to return.
+Treat video as a channel. A channel needs a destination, a posting rhythm that you can keep and a reason for someone to return. Your profile is the destination, and your schedule is the reason to return. The [content and social funnel guide](/guides/intermediate/content-social-funnel/) covers the path from post to profile to room.
 
 Clips without those things earn attention with nowhere to go. Example: a clip that thousands of people watch, with no schedule and a thin profile, usually produces no income. The views were real, but the viewer had nothing to do next.
 

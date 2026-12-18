@@ -82,7 +82,7 @@ strong and which months are thin, and you can plan around the calendar:
 
 Example: your records show that late August is always thin for your room. You can plan
 a 2-week break for late August in June, tell regulars in July, and return in September
-with new photos. The break costs you less because you chose the break.
+with new photos. The break costs you less because you chose the break. The [guide to seasonal marketing, holidays and events](/news/seasonal-marketing-holidays-and-events/) covers planning a year around those dates.
 
 ## Why 8 weeks
 
@@ -106,7 +106,7 @@ in Model News each year.
 The application process is documented. Go to the broadcasting page, then My Details,
 then Stream Specifics. Choose the category and upload a sample video. Check the current
 category article for the outfit and prop requirements, because a background decoration
-alone is not enough.
+alone is not enough. The [guide to seasonal and special categories](/guides/intermediate/seasonal-and-special-categories/) covers the sample video and the category requirements.
 
 ## Checklist
 

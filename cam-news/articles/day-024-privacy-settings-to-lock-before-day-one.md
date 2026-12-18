@@ -87,7 +87,7 @@ lower the risk.
 
 Settings drift. Platforms change defaults, and you add accounts. Re-check region blocks,
 passwords, connected apps and social privacy a few times a year, and put the date in your
-calendar.
+calendar. The full set of privacy and safety guides sits under [privacy and safety](/topics/privacy-safety/).
 
 ## Common mistakes
 

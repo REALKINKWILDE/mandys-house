@@ -41,7 +41,7 @@ Example: you have 5 Mbps upload. 2 streams at 2.5 Mbps each sit below the 4 Mbps
 recommendation, and each room gets less than 1 room would.
 
 Run Stripchat's speed test before you change anything. If the test fails, contact your
-internet provider.
+internet provider. Connection and encoder basics are in [cam setup: camera, light and microphone](/guides/starter/equipment-tech-setup/).
 
 ## The costs you cannot measure
 

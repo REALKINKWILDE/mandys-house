@@ -10,7 +10,7 @@ status: "published"
 
 # Service recovery when you miss a stream
 
-You will miss streams sometimes, because illness, family, an internet failure or a hard day can stop anyone. The missed night matters less than what you do when you return to the room.
+You will miss streams sometimes, because illness, family, an internet failure or a hard day can stop anyone. The missed night matters less than what you do when you return to the room. The wider habit of ending and restarting streams is in [How to end a stream so people come back](/news/how-to-end-a-stream-so-people-come-back/).
 
 ## Why silence costs more than the missed night
 

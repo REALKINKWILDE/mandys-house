@@ -69,7 +69,7 @@ The last question matters, because something can be legal, permitted and still n
 
 ## What this article is not
 
-This article is not legal advice, and the article cannot tell you what is lawful where you live. The article maps 2 systems that people often confuse, so you know which system you are asking about.
+This article is not legal advice, and the article cannot tell you what is lawful where you live. The article maps 2 systems that people often confuse, so you know which system you are asking about. The [legal and tax compliance guide](/guides/advanced/legal-tax-compliance/) covers business structure, contracts and records.
 
 ## Checklist
 

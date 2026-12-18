@@ -9,7 +9,7 @@ description: "Return on investment for content is usually either ignored or meas
 reading_time: 4
 layout: post
 ---
-Return on investment, usually shortened to ROI, is either ignored completely or measured with numbers that tell you nothing. A middle version works: count the cost in hours and the return in a small number of clicks, then compare formats. You do not need a dashboard.
+Return on investment, usually shortened to ROI, is either ignored completely or measured with numbers that tell you nothing. A middle version works: count the cost in hours and the return in a small number of clicks, then compare formats. You do not need a dashboard. If you want to turn your hours into an hourly figure, [the revenue per hour calculator](/tools/revenue-per-hour/) does the arithmetic.
 
 ## Cost is hours, not money
 

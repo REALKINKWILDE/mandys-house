@@ -98,7 +98,7 @@ Some items you will choose to leave open, so write that down too. The list makes
 
 A checklist covers the things you already know and would otherwise skip. A checklist is not a substitute for judgement, and a checklist cannot cover everything.
 
-The value of a checklist is that the basics become automatic. When something new happens, you are not also trying to remember whether you turned on two-factor authentication.
+The value of a checklist is that the basics become automatic. When something new happens, you are not also trying to remember whether you turned on two-factor authentication. The [privacy and safety topic](/topics/privacy-safety/) collects the guides behind these checks.
 
 ## Checklist of checklists
 

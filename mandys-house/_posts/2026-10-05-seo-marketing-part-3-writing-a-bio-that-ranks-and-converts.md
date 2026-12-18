@@ -44,7 +44,7 @@ answers:
 3. When are you live? Plain words, not a timezone puzzle.
 4. Why stay? 1 line of personality that sounds like you.
 
-If a stranger cannot answer all 4 questions, the profile is doing neither job.
+If a stranger cannot answer all 4 questions, the profile is doing neither job. The same page is built step by step in [how to build a profile that gets you found](/guides/starter/build-your-profile/).
 
 ## A structure that works
 

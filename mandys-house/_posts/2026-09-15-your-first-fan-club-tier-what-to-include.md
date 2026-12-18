@@ -72,7 +72,7 @@ promised weekly post remembers the silence.
 Write the delivery date for each month's perk in your calendar, 1 week before renewal. If
 the perk is a photo set, capture the set early. If the perk is a members' moment on
 stream, put the moment on the schedule. A member who receives the perk late is a member
-who is deciding whether to renew.
+who is deciding whether to renew. Delivering the tier every month is covered in [Fan Club tiers you can keep](/guides/intermediate/fanclub-recurring-revenue/).
 
 ## Price for retention
 

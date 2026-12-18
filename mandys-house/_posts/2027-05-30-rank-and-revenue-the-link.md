@@ -53,7 +53,7 @@ weeks. Fast feedback is not available here, and slow feedback is the mechanism.
 Stripchat's own Earnings page is an example. The page shows an average of your last 30
 hours and updates once every 24 hours. Both choices smooth out a single night on
 purpose. If the platform expects a month of hours to describe your income, 1 good
-evening is not a result. Read your own figures in the same way.
+evening is not a result. Read your own figures in the same way. The [guide to reading your earnings page](/news/reading-your-earnings-page-for-the-first-time/) explains the panels and the 30-hour average.
 
 ## 2 ceilings
 
@@ -91,7 +91,7 @@ USD 10 an hour before tax and before any fees.
 
 Now suppose the same room gained 10% more paying viewers per hour at the same prices.
 The average would be about 220 tokens per hour, or USD 11. That gain is the size of 1
-small, real improvement, and a loop that moves in steps like that gain is working.
+small, real improvement, and a loop that moves in steps like that gain is working. The [revenue per hour calculator](/tools/revenue-per-hour/) runs the same sum with your own numbers.
 
 ## The part you control
 

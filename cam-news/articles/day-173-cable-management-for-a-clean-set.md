@@ -10,7 +10,7 @@ status: "published"
 
 # Cable management for a clean set
 
-Cables are the least interesting part of a production, and cables cause a surprising share of production faults. Cables also sit in the frame, where every viewer can see the cables.
+Cables are the least interesting part of a production, and cables cause a surprising share of production faults. Cables also sit in the frame, where every viewer can see the cables. The rest of the desk setup is in [Stream setup: light, camera angle and sound](/guides/intermediate/stream-production/).
 
 ## Why cables matter on a stream
 

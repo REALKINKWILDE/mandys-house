@@ -19,7 +19,7 @@ Public shows. In My Show Controls, open the Record Show panel. You can enable re
 
 Private shows. In My Show Controls, the same Record Show panel covers Private and Exclusive Private shows, but the panel does not cover Ticket or Group shows. Maximum quality is 720p. In an Exclusive Private show, only the user receives a recording. Stripchat also notes that the user in a Private show can record and save a copy even when you do not keep your own copy.
 
-Stripchat says neither you nor your viewers can download a recording or save the recording to a device. That limit lowers the risk, but the limit does not remove the risk.
+Stripchat says neither you nor your viewers can download a recording or save the recording to a device. That limit lowers the risk, but the limit does not remove the risk. The [recordings and consent resource](/resources/recordings-and-consent/) sets out the settings, the 720p limit and the daily recording limit.
 
 ## What the rules say
 

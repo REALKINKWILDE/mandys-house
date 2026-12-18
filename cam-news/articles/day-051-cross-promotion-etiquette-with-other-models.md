@@ -75,7 +75,7 @@ If another person appears in anything you publish, agree 4 things before the ite
 - How either of you asks for removal.
 
 The same applies when you appear in someone else's content. Ask in writing and keep the
-reply, because a saved message settles most disagreements later.
+reply, because a saved message settles most disagreements later. Adding another model to your stream is covered in [streaming with other people](/guides/starter/streaming-with-other-people/).
 
 ## Keep the balance
 

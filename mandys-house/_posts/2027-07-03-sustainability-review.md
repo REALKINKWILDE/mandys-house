@@ -85,7 +85,7 @@ adjusting.
 ## Adjust rather than quit
 
 The common mistake is to answer a bad quarter by working harder or by deleting everything. The
-middle path is usually right.
+middle path is usually right. The [longevity and career sustainability guide](/guides/advanced/longevity-sustainability/) sets out that middle path in more detail.
 
 Try cutting 1 hour per shift, adding 1 real day off and reinstating 1 boundary. Then clear 1
 admin backlog and add 1 support contact.

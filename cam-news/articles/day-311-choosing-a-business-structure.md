@@ -10,7 +10,7 @@ status: "published"
 
 # Choosing a business structure
 
-As income grows, the legal shape of your work starts to matter for tax, risk, and privacy. This article gives general information only, and it is not legal or tax advice.
+As income grows, the legal shape of your work starts to matter for tax, risk, and privacy. This article gives general information only, and it is not legal or tax advice. The [cam business setup guide](/guides/advanced/legal-tax-compliance/) covers structure, contracts and tax in more detail.
 
 Business structures are local. Names, limits, filing duties, and privacy results differ by country, and sometimes by region. Use this page as a list of questions for a qualified local adviser, and do not read it as a recommendation.
 

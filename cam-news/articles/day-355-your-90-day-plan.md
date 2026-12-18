@@ -46,7 +46,7 @@ A move to publish twice a week is measured by pieces published. A move to raise 
 
 ## Make it fit the calendar
 
-Put the moves into your weekly rhythm, block the checkpoints now, and leave 1 blank week in the quarter. Do not start a second experiment until the first 1 has finished.
+Put the moves into your weekly rhythm, block the checkpoints now, and leave 1 blank week in the quarter. Do not start a second experiment until the first 1 has finished. The [weekly analytics review](/guides/intermediate/analytics-experimentation/) covers the 20-minute check that keeps those moves visible.
 
 Stripchat's Broadcast Schedule publishes the hours that you stream, and the Pricing panel holds your rates. Both give you a simple way to see whether a move actually happened in the room.
 

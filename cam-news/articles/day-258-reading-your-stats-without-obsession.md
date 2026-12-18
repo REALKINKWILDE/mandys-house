@@ -68,7 +68,7 @@ something you can act on this week.
 ## Reading the panels in order
 
 When you open the Earnings page, read the panels in a fixed order. A fixed order
-stops 1 number from distracting you from the other numbers.
+stops 1 number from distracting you from the other numbers. The [analytics and experimentation guide](/guides/intermediate/analytics-experimentation/) covers this review in more detail.
 
 Start with My Performance, which is the average hourly figure from your last 30 hours
 of broadcasts. Then check Followers. Then look at Private Show Rating for the average
@@ -115,7 +115,7 @@ typical, the night would not be remarkable enough to post.
 - You know the numbers but not the names of your regulars.
 
 The last signal matters most. A room is built from people who return, and a number
-cannot greet them.
+cannot greet them. The [retention and community guide](/guides/starter/retention-community/) covers the greeting side of that work.
 
 ## Common mistakes
 

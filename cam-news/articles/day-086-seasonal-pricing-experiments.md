@@ -53,7 +53,7 @@ Use 1 table with 4 rows each year. The rows below are examples, not real results
 | July | Bundle added | 20% take-up | 6% take-up | No |
 | December | Premium 300 to 400 tokens | Same volume | 50% less volume | Reverted |
 
-After 2 years, this table becomes the most useful record you own, because the table describes your audience rather than someone else's.
+After 2 years, this table becomes the most useful record you own, because the table describes your audience rather than someone else's. Reading those records beside your earning statistics is covered in [cam analytics](/guides/intermediate/analytics-experimentation/).
 
 ## Calendar traps to avoid
 

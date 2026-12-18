@@ -6,10 +6,10 @@ category: "Retention"
 category_slug: retention
 day: 131
 description: "A busy room is hard to read and to perform in at the same time. Stripchat gives you Knights to help, with clear limits you must know first."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
-A busy room is hard to read and to perform in at the same time, so you can delegate part of the moderation. Stripchat has a specific role for this work, and the role has limits you must understand before you give the role to anyone.
+A busy room is hard to read and to perform in at the same time, so you can delegate part of the moderation. Stripchat has a specific role for this work, and the role has limits you must understand before you give the role to anyone. The wider hosting skills are in [Hosting chat: moderation and a quiet room](/guides/intermediate/chat-moderation/).
 
 ## What a Knight is on Stripchat
 

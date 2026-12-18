@@ -29,7 +29,7 @@ A new viewer costs attention, even when you pay nothing at all for advertising.
 - The extra care that a first payment needs from you.
 - The real chance that the viewer never returns.
 
-You pay those 4 costs for every stranger who arrives in your room. A regular pays the same cost once, and then returns many times over the year.
+You pay those 4 costs for every stranger who arrives in your room. A regular pays the same cost once, and then returns many times over the year. The practical steps are in [Turning first-time viewers into regulars](/guides/starter/retention-community/).
 
 ## What a room of regulars looks like
 

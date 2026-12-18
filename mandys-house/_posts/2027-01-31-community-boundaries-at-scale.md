@@ -13,7 +13,7 @@ At 10 viewers you can greet everyone and read every line. At 100 viewers the cha
 
 That change is normal. It is not a failure of yours. A bigger room needs a plan that does not rest on your attention alone.
 
-The rules themselves, and the chat filters that enforce them, are covered in [Community norms that protect you](/news/community-norms-that-protect-you/). This page covers the next step: sharing the work with people you trust.
+The rules themselves, and the chat filters that enforce them, are covered in [the chat moderation guide](/guides/intermediate/chat-moderation/). This page covers the next step: sharing the work with people you trust.
 
 ## What changes in a busy room
 
@@ -94,7 +94,7 @@ Some nights you have less energy than the room needs. You can run a quieter form
 
 Ending a stream is allowed. It is sometimes the correct choice.
 
-The [chat moderation guide](/guides/intermediate/chat-moderation/) covers hosting, narration and boundary scripts for a busy room.
+Boundary answers for a busy room are in [When to say no: scripts for awkward requests](/news/when-to-say-no-scripts-for-awkward-requests/).
 
 ## Checklist
 

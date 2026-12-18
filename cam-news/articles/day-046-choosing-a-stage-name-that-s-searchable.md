@@ -81,7 +81,7 @@ warns that geo-blocking can reduce your traffic. Geo-blocking also cannot stop v
 use a VPN, and geo-blocking cannot stop screenshots or copies of your content.
 
 Aim for a name that carries no personal information. Treat the name as a basic precaution,
-not a guarantee.
+not a guarantee. A clear name is the first part of [finding your niche and persona](/guides/intermediate/persona-brand-positioning/).
 
 ## Before you commit
 

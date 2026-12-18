@@ -73,7 +73,7 @@ A calm reply in public gives the sender attention. A report gives you a record.
 
 ## Keep a folder
 
-Store the evidence screenshots, the URL list, submission confirmations and the link to the Help Centre article. Add a short paragraph that describes your ownership of the content. When it happens again, the folder saves you a day of work.
+Store the evidence screenshots, the URL list, submission confirmations and the link to the Help Centre article. Add a short paragraph that describes your ownership of the content. When it happens again, the folder saves you a day of work. The [takedown and leak response pack](/resources/takedown-and-leaks/) includes the checklist and the message for regulars for this folder.
 
 ## Checklist
 

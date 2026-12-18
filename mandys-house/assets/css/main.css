@@ -1567,10 +1567,6 @@
     margin-top: var(--space-l);
   }
 
-  .hero__facts strong {
-    margin-right: 0.25rem;
-  }
-
   @media (max-width: 56rem) {
     .hero__title {
       font-size: var(--step-5);
@@ -3659,16 +3655,6 @@
     pointer-events: none;
   }
 
-  .hero__facts li {
-    display: inline-flex;
-    align-items: baseline;
-    gap: 0.35rem;
-    padding: 0.35rem 0.75rem;
-    border: var(--border-w) solid var(--line);
-    border-radius: 0;
-    background: color-mix(in oklab, var(--surface) 68%, transparent);
-  }
-
   /* dotted alt sections -------------------------------------------------- */
   .section--alt {
     background-image: radial-gradient(
@@ -3946,16 +3932,6 @@
     display: grid;
     place-items: center;
     border-inline-start: var(--border-w) solid var(--line);
-  }
-
-  .lead-story__art span {
-    font-size: var(--step--1);
-    letter-spacing: 0.2em;
-    color: var(--cat-ink, var(--accent));
-  }
-
-  .lead-story__art span::before {
-    content: "No. ";
   }
 
   @media (max-width: 52rem) {
@@ -4495,11 +4471,6 @@
     text-wrap: balance;
   }
 
-  .ed-head__title em {
-    font-style: italic;
-    color: var(--accent);
-  }
-
   .ed-head__lede {
     max-width: 52ch;
     font-size: var(--step-0);
@@ -4589,16 +4560,6 @@
     width: 18rem;
     height: 18rem;
     background: color-mix(in oklab, var(--cobalt) 16%, transparent);
-  }
-
-  .hero .eyebrow {
-    display: inline-flex;
-    gap: 0.5rem;
-    align-items: center;
-    padding: 0.4rem 0.9rem;
-    color: var(--lime);
-    background: var(--on-block);
-    border-radius: 0;
   }
 
   /* buttons: chunky, outlined. The fill follows the theme so the control
@@ -5375,13 +5336,6 @@
     color: var(--accent);
   }
 
-  .prose--article hr {
-    width: 4rem;
-    margin-block: 3em;
-    border: 0;
-    border-block-start: 4px solid var(--accent);
-  }
-
   /* ── contents: a jump index to the levels, not a second list of guides ── */
   .book-jump {
     display: grid;
@@ -5731,10 +5685,6 @@
     letter-spacing: -0.02em;
   }
 
-  .lead-story__art span {
-    font-family: var(--font-display);
-  }
-
   @media (forced-colors: active) {
     .lead-story {
       border-color: CanvasText;
@@ -6080,34 +6030,6 @@
   .hero__facts {
     margin: 0;
     list-style: none;
-  }
-
-  .hero__facts p {
-    margin: 0;
-    padding-block: var(--space-s);
-    padding-inline: var(--space-s);
-    border-block-start: 1px solid var(--line);
-    border-inline-start: 1px solid var(--line);
-    font-family: var(--font-mono);
-    font-size: var(--step--2);
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-  }
-
-  .hero__facts p:first-child {
-    border-inline-start: 0;
-    padding-inline-start: 0;
-  }
-
-  .hero__facts strong {
-    display: block;
-    margin-block-end: 0.15rem;
-    font-family: var(--font-display);
-    font-size: 1.55rem;
-    font-weight: 400;
-    line-height: 1;
-    letter-spacing: 0;
-    text-transform: none;
   }
 
   @media (min-width: 40rem) {
@@ -6826,10 +6748,6 @@
     pointer-events: none;
   }
 
-  .lead-story__art span {
-    display: none;
-  }
-
   /* ══════════════════════════════════════════════════════════════════════════
    THE HOUSE EDITORIAL KIT — marginalia
    ══════════════════════════════════════════════════════════════════════════ */
@@ -7041,10 +6959,6 @@
     margin-block-start: auto;
     border-block-start: 1px solid var(--line-strong);
     color: var(--ink-2);
-  }
-
-  .topic-card__latest.muted {
-    color: var(--ink-3);
   }
 
   .topic-card:hover,
@@ -8588,7 +8502,6 @@
   .contact-card__address,
   .mega__title,
   .drawer__title,
-  .hero__facts strong,
   .docs__num,
   .feature__list li::before,
   .guide-column__list li::before,
@@ -9019,15 +8932,6 @@ body {
   border-block-end: 1px solid var(--line);
 }
 
-.hero__facts p {
-  color: var(--ink-3);
-  border-color: var(--line);
-}
-
-.hero__facts strong {
-  color: var(--accent);
-}
-
 .hero__strip {
   gap: var(--space-s);
   background: var(--bg);
@@ -9172,10 +9076,6 @@ body {
       transparent 36rem
     ),
     linear-gradient(155deg, light-dark(#fff8fc, #09060b), light-dark(#ffeef7, #1c0d1b));
-}
-
-.field--ink .eyebrow {
-  color: var(--accent);
 }
 
 .field--ink .btn--accent:hover {
@@ -10051,7 +9951,6 @@ a:hover {
 .page-band figcaption,
 .hero__strip figcaption,
 .hero__kicker,
-.hero__facts p,
 .opener__kicker,
 .opener__meta,
 .opener__photo figcaption,
@@ -11023,12 +10922,6 @@ a:hover .bento__cta {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.25rem 0.75rem;
-}
-
-@media (max-width: 47.99rem) {
-  .pager__summary > [aria-hidden="true"] {
-    display: none;
-  }
 }
 
 /* Opener meta wraps cleanly without orphaned dot glyphs */

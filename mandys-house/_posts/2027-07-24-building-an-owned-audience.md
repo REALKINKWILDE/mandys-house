@@ -64,7 +64,7 @@ Before you build anything elsewhere, use the tools that Stripchat gives you.
 - Mass messages, for news, sent to Fan Club subscribers and Friends only.
 - Your profile panels, for a schedule and a short description of your shows.
 
-Stripchat says that you can send 1 mass message each day, and that you cannot send 2 paid mass messages in a row. Stripchat also says that followers cannot be transferred from 1 model account to another, so a following on the platform stays with the account.
+Stripchat says that you can send 1 mass message each day, and that you cannot send 2 paid mass messages in a row. Stripchat also says that followers cannot be transferred from 1 model account to another, so a following on the platform stays with the account. The [content and social funnel guide](/guides/intermediate/content-social-funnel/) covers the path from a post to your profile and room.
 
 ## Then cross over, carefully
 

@@ -10,7 +10,7 @@ status: "published"
 
 # Troubleshooting pixelation
 
-Pixelation shows as blocks, smeared movement and a face that breaks up when you move. Pixelation is a data problem almost every time it appears. A new camera often makes the problem worse, because a better camera captures more detail to send.
+Pixelation shows as blocks, smeared movement and a face that breaks up when you move. Pixelation is a data problem almost every time it appears. A new camera often makes the problem worse, because a better camera captures more detail to send. The wider fault list is in [the streaming troubleshooting decision tree](/resources/stream-troubleshooting/).
 
 ## What pixelation means
 

@@ -10,7 +10,7 @@ status: "published"
 
 # A 10-point pre-stream tech checklist
 
-Most streams fail for a small number of reasons. The list below covers the reasons you can find in 5 minutes before you go live. Nothing on the list is about looking impressive, because the list is about not failing in public.
+Most streams fail for a small number of reasons. The list below covers the reasons you can find in 5 minutes before you go live. Nothing on the list is about looking impressive, because the list is about not failing in public. When a check fails, [the streaming troubleshooting decision tree](/resources/stream-troubleshooting/) finds the cause.
 
 ## Why the order of the list matters
 
