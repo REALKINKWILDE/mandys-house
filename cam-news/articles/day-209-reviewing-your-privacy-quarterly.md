@@ -5,110 +5,98 @@ updated: "2027-06-30"
 category: "Safety & Legal"
 status: "published"
 title: "Reviewing your privacy quarterly"
-description: "Privacy work decays. Settings change, platforms move defaults, you post in a hurry, and a gap you closed in March is open again in June."
+description: "A privacy review is a short habit, not a big project. Learn when to run one, the 4 stops on the route, the 20-minute version and the log that keeps it useful."
 ---
+
 # Reviewing your privacy quarterly
 
-Privacy work decays. Settings change, platforms move defaults, and you post in a hurry. The gap you closed in March is open again in June, so a review every 3 months is how you notice.
+Privacy work decays. A setting changes, a platform moves a default, and a rushed week leaves a gap. The gap you closed in March can be open again in June. A review every 3 months is how you notice while the gap is still small.
 
-## Why every 3 months
+The setup itself is in [The privacy setup every model needs](/news/the-privacy-setup-every-model-needs/). This page covers the review habit: when to look, what to check and how to keep a record.
 
-- Every month is too often, because there is not enough change to justify the attention.
-- Every year is too rare, because a leak can run for 11 months before you see it.
-- Every 3 months catches drift while the drift is still small, and the review takes under half an hour.
+## Why 3 months
 
-Do the review straight away instead of waiting if something happens. A leak is a trigger, and so is a new collaboration, a change to the platform rules or a life change such as moving house.
+A month is too short. Little changes, and the attention fades. A year is too long. A gap can run for months before you see it. A quarter catches drift early, and a review takes under an hour.
 
-## The audit, in 5 sections
+The first review takes longer, because you are building the list. Later reviews are faster, because you check the same places each time.
 
-### 1. Identity separation
+## Move the date when life moves
 
-- [ ] Search your stage name and note every result.
-- [ ] Search your real name with one identifying detail. Does the work identity appear?
-- [ ] Search one work photo and one personal photo by image.
-- [ ] Confirm that no photo is used in both places.
+Do not wait for the calendar date after a change. Run the review in the week after any of these events:
 
-### 2. Contact details and accounts
+- You move house or change the room where you work.
+- You start a collaboration with a new person.
+- You change a social handle, email address or phone number.
+- You notice a post or a message that feels too close to home.
+- A platform rule that you rely on changes.
 
-- [ ] Work email address still separate, and still protected by 2FA.
-- [ ] Platform 2FA on and working.
-- [ ] Passwords unique and held in a manager.
-- [ ] Connected apps reviewed, and anything you do not use disconnected.
-- [ ] Contact sync still off on your social accounts.
+A leak or a scare is also a trigger. Fix the urgent part first, then run the full review when the week is calmer.
 
-### 3. What the camera can see
+## The 40-minute review
 
-- [ ] Nothing identifying visible in your set.
-- [ ] Metadata removed from recent uploads. Check one file.
-- [ ] Background image current and within the image rules.
-- [ ] Old posts checked for detail you would not post now.
+The route has 4 stops. Give each stop about 10 minutes.
 
-### 4. Platform controls
+### 1. Search
 
-- [ ] Geo-blocking list reviewed. Is the list still correct, and still worth the traffic cost? The Help Centre says geo-blocking may reduce traffic.
-- [ ] Blocked words include your real name, your address and your city.
-- [ ] Chat restrictions set the way you intended.
-- [ ] Banned and muted list reviewed.
+Search your stage name and read the first page of results. Search your real name with your city or your job title. Search 1 work photo by image. Write down anything new.
 
-### 5. Records
+### 2. Accounts
 
-- [ ] Collaboration agreements still stored.
-- [ ] Takedown log up to date.
-- [ ] Emergency contacts current.
-- [ ] Payout report downloaded.
+Check that two-factor authentication is on for the model account and its email address. Open the list of connected apps and remove any app you do not use. Check that your password manager still holds the right password.
 
-## Keep a log
+### 3. Frame
 
-Write one line per review:
+Stand at the doorway of your set and look for details: post, parcels, letters, a view of the street, a screen. Then check the last 5 uploads for location data.
 
-| Date | Changed | Reason | Next step |
-|---|---|---|---|
-| 30 Jun | Blocked 2 more countries | Doxx attempt | Recheck in Sep |
+### 4. Controls
 
-The table has 4 columns. The log shows you when the same gap reopens every time, and a repeated gap is a process problem.
+Open Settings and Privacy and look at 4 controls:
 
-## What to do with what you find
+- The geo-block list. Is each country still a deliberate choice?
+- The blocked word list. Does it include your name, city and address?
+- Chat limits. Are they set for the room you have now?
+- The banned and muted list. Is anyone there by mistake?
 
-- Fix the cheap items now: a setting, a blocked word or a photo removed.
-- Book the expensive items: a new background, a re-shoot or a rebrand.
-- Write down anything you choose not to fix, and why, because some exposure is a conscious trade.
-
-The last habit matters. "I chose to stream from my living room because I like it" is a valid decision with a note beside the decision. "I never got around to it" is how leaks happen.
+Stripchat's Help Centre says geo-blocking can reduce your traffic. That trade is yours to review, not a reason to skip the check.
 
 ## The 20-minute version
 
-If you only have 20 minutes:
+Some months are full. Do these 5 items and accept the shorter review:
 
-1. Search both names (5 minutes).
-2. Check 2FA and connected apps (5 minutes).
-3. Check one file for metadata (2 minutes).
-4. Look at your set and ask what a stranger could learn (3 minutes).
-5. Update blocked words (5 minutes).
+1. Search your 2 names and read the results.
+2. Check 2FA and connected apps.
+3. Check 1 recent file for location data.
+4. Read your room from the doorway.
+5. Add any blocked word that is missing.
 
-The 20-minute version has 5 items, once every 3 months, and the version catches most of what matters.
+A short review beats a skipped one. The next review can be the long version.
+
+## Keep a 4-column log
+
+Write 1 line after each review:
+
+| Date | What I found | What I changed | Next check |
+|---|---|---|---|
+| 30 Sep | Old email in a bio link | Removed link, added blocked word | 30 Dec |
+
+The log is for you. If the same item appears twice, the first fix was not finished. The log also shows the changes you made 1 year ago, which are easy to forget.
 
 ## What a review cannot do
 
-- A review cannot make you invisible, because VPNs, screenshots and search caches exist.
-- A review cannot undo a past leak. Report the content through the platform's DMCA Protection route and keep a record.
-- A review cannot predict the next platform change, which is why you check again.
+A review cannot make you invisible. Viewers can take screenshots, use a VPN and search a cached page. A review cannot remove a leak that already exists. Report the link through the platform's reporting route, and keep your own record. A review also cannot keep a platform setting still between checks, which is why you look again.
 
-Privacy is maintenance, not a project. The review is the maintenance schedule.
+For a wider view of the system behind these checks, read [OPsec as a system](/guides/staying-safe/online/opsec-as-a-system/).
 
 ## Checklist
 
-- [ ] All 5 sections worked through.
-- [ ] Findings split into fix-now and book-later.
-- [ ] Decisions not to fix written down.
-- [ ] Log line written.
-- [ ] Next review date set.
-- [ ] Review triggered straight away after an incident.
-- [ ] Emergency contacts confirmed current.
-- [ ] Takedown log reviewed.
+- [ ] The next review date is in my calendar.
+- [ ] The 4 stops are worked through, or the 5 short items.
+- [ ] Every finding has a fix or a booked task.
+- [ ] The log line is written with today's date.
+- [ ] A trigger event moves the date forward.
+- [ ] Geo-block, blocked words and chat limits are checked on purpose.
 
 ## Sources
 
 - Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 17 December 2026).
-- Stripchat Help Centre — [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) (checked 17 December 2026).
 - Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
-- Stripchat Help Centre — [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).

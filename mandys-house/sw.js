@@ -13,7 +13,8 @@
    It does not activate straight away: the page shows a "new version" prompt and
    only then sends SKIP_WAITING, so nobody loses what they were reading. */
 
-const VERSION = "mh-" + (new URL(self.location.href).searchParams.get("v") || "dev");
+const BUILD = new URL(self.location.href).searchParams.get("v") || "";
+const VERSION = "mh-" + (BUILD || "dev");
 
 const CORE = [
   "",
@@ -32,10 +33,17 @@ const CORE = [
 const abs = (path) => new URL(path, self.registration.scope).href;
 
 /* Asset URLs carry a `?v=<build>` query so a new deploy busts the HTTP cache.
-   The cache name already changes with every build, so the query is noise for
-   the cache key: match with `ignoreSearch` and store assets under the bare
-   path, the same key the install step precaches. */
+   Assets are stored under the bare path so the install and warm-up steps can
+   share keys with page requests. The build stamp is still checked before a
+   cache hit: while an old worker is finishing its last page views after a
+   deploy, a request for `main.css?v=NEW` must not be answered from the old
+   cache just because `ignoreSearch` would ignore the new hash. */
 const bare = (url) => url.origin + url.pathname;
+
+const staleAsset = (url) => {
+  const requested = url.searchParams.get("v");
+  return Boolean(requested && requested !== BUILD);
+};
 
 /* Written once the warm-up finishes, so a returning visitor does not re-walk
    the whole manifest on every page view. */
@@ -189,10 +197,26 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  /* Assets: serve from cache, refresh in the background. */
+  /* Assets: serve from cache, refresh in the background. A request carrying a
+     newer build stamp than this worker bypasses the cache so a deploy is not
+     answered with the previous CSS/JS; it still falls back to the cached copy
+     only when the network is unreachable. */
   event.respondWith(
     (async () => {
       const cache = await caches.open(VERSION);
+
+      if (staleAsset(url)) {
+        try {
+          const fresh = await fetch(request, { cache: "no-store" });
+          if (fresh) return fresh;
+        } catch (error) {
+          /* offline: fall through to the cached copy below */
+        }
+        const fallback = await cache.match(bare(url));
+        if (fallback) return fallback;
+        return new Response("", { status: 504, statusText: "Offline" });
+      }
+
       const cached = await cache.match(request, { ignoreSearch: true });
 
       const network = fetch(request, { cache: "no-cache" })

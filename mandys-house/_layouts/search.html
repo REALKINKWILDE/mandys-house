@@ -379,7 +379,7 @@ layout: default
           <a class="search__section" data-search-section hidden></a>
         </li>
       {%- endfor -%}
-      {%- assign resource_urls = '/resources/glossary/,/resources/first-week/,/resources/tip-menu-templates/,/resources/faq/,/resources/goal-progression-templates/,/resources/private-shows-and-cam2cam/,/resources/recordings-and-consent/,/resources/account-appeals/,/resources/takedown-and-leaks/,/resources/tax-and-records/,/resources/stream-troubleshooting/,/resources/hard-week/'
+      {%- assign resource_urls = '/resources/glossary/,/resources/first-week/,/resources/tip-menu-templates/,/resources/faq/,/resources/goal-progression-templates/,/resources/private-shows-and-cam2cam/,/resources/recordings-and-consent/,/resources/account-appeals/,/resources/takedown-and-leaks/,/resources/tax-and-records/,/resources/stream-troubleshooting/,/resources/hard-week/,/resources/payout-methods/,/resources/pausing-or-leaving-stripchat/'
         | split: ','
       -%}
       {%- for rurl in resource_urls -%}
@@ -430,6 +430,13 @@ layout: default
             {%- elsif rurl == '/resources/stream-troubleshooting/' -%}
               resource reference stream troubleshooting decision tree no picture black screen no sound
               echo blur stutter obs mobile restart bitrate
+            {%- elsif rurl == '/resources/payout-methods/' -%}
+              resource reference payout methods payout options minimum minimums threshold payout day
+              timing delivery time paxum cosmo payment yoursafe crypto bitcoin ethereum usdc tether
+              sepa ach wire transfer pandablue visa card payment settings fees account holder
+            {%- elsif rurl == '/resources/pausing-or-leaving-stripchat/' -%}
+              resource reference pausing delete deleting deactivate leaving account pause payments
+              payment settings final payout detach studio close account quit taking a break
             {%- else -%}
               resource reference {{ r.title }} {{ r.subtitle }} {{ r.description }} {{ r.eyebrow }}
             {%- endif -%}
@@ -458,6 +465,18 @@ layout: default
               do. Tokens is what the viewer spends; you receive is tokens × $0.05, the value
               Stripchat publishes for models. Templates: non-nude playful, soft and sensual slow
               ladder, teasing then nude, and kink and roleplay, plus the pricing ladder.
+            {%- elsif rurl == '/resources/payout-methods/' -%}
+              Stripchat payout methods in one table: Paxum, Cosmo Payment, Yoursafe, crypto, EUR
+              SEPA, ACH, PandaBlue local wires, Visa card and international wire, with minimums,
+              payout days and delivery times. Crypto has conflicting minimums in two Help Centre
+              articles. Changing payment settings late in the week can move a payout to the next
+              week. Use the Account Holder name on wire transfers and the matching Paxum email.
+            {%- elsif rurl == '/resources/pausing-or-leaving-stripchat/' -%}
+              You can pause payouts without closing your Stripchat account: clear your payment
+              method and your tokens stay in your balance until you add a new one. Deleting your
+              account is a separate action that closes it at once. Save your payout reports,
+              payment history and records first. Studio models may need to detach from the studio
+              before leaving. Where the Help Centre is silent, this page says so.
             {%- elsif rurl == '/resources/faq/' -%}
               Short answers to the things that come up first. How much can I expect to earn? Month
               one is usually quiet and revenue per hour matters more than hours broadcast. How many

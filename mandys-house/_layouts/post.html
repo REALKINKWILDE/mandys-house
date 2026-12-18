@@ -124,8 +124,11 @@ layout: default
           <span class="article__dateline-set">
             <span>{{ page.reading_time }} min read</span>
             <span aria-hidden="true">·</span>
-            <a href="{{ site.author.profile | default: '/about/stephen/' | relative_url }}"
-              >Mandy’s House</a
+            <span
+              >By
+              <a href="{{ site.author.profile | default: '/about/stephen/' | relative_url }}">
+                {{- site.author.display_name | default: 'Stephen “KINK” Wilde' -}}
+              </a></span
             >
           </span>
         </p>
@@ -243,8 +246,9 @@ layout: default
             <div>
               <h2>Did this help?</h2>
               <p>
-                The guides are free and there is no paywall. Share one with someone starting out, or
-                send a correction.
+                The guides are free and there is no paywall. Share one with someone starting out,
+                read our <a href="{{ '/editorial/' | relative_url }}">editorial standards</a>, or
+                <a href="{{ '/contact/' | relative_url }}">report a correction</a>.
               </p>
             </div>
             <a class="btn btn--accent" href="{{ '/support/' | relative_url }}">Ways to help</a>

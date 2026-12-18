@@ -1001,54 +1001,6 @@
     text-decoration: underline;
   }
 
-  .mega__feature {
-    display: grid;
-    gap: 0.35rem;
-    padding: var(--space-m) 0 var(--space-s);
-    background: transparent;
-    border: 0;
-    border-block-start: 3px solid var(--accent);
-    text-decoration: none;
-  }
-
-  /* two feature cards share the mega's right-hand column */
-  .mega__features {
-    display: grid;
-    gap: var(--space-s);
-    align-content: start;
-  }
-
-  .mega__feature--alt {
-    border-block-start-color: var(--ink);
-  }
-
-  .mega__feature--alt:hover {
-    border-block-start-color: var(--accent);
-  }
-
-  .mega__feature:hover {
-    border-block-start-color: var(--accent);
-  }
-
-  .mega__feature-kicker {
-    font-size: var(--step--2);
-    font-weight: 700;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
-    color: var(--accent);
-  }
-
-  .mega__feature strong {
-    font-family: var(--font-display);
-    font-size: 1.05rem;
-    line-height: 1.25;
-  }
-
-  .mega__feature span:last-child {
-    font-size: var(--step--1);
-    color: var(--ink-2);
-  }
-
   /* header tools -------------------------------------------- */
   .header-tools {
     display: flex;
@@ -8635,7 +8587,6 @@
   .faq__item summary,
   .contact-card__address,
   .mega__title,
-  .mega__feature strong,
   .drawer__title,
   .hero__facts strong,
   .docs__num,
@@ -10068,7 +10019,6 @@ a:hover {
 
 .eyebrow,
 .mega__kicker,
-.mega__feature-kicker,
 .drawer__title span,
 .card__cat,
 .path__top,
@@ -11797,8 +11747,7 @@ a:hover .topic-card__name,
     line-height: 1.15;
   }
 
-  .mega__kicker,
-  .mega__feature-kicker {
+  .mega__kicker {
     font-family: var(--font-mono);
     font-size: var(--step--2);
     font-weight: 700;
@@ -11810,10 +11759,6 @@ a:hover .topic-card__name,
   .mega__list--lead a,
   .mega__more {
     font-size: var(--step--2);
-  }
-
-  .mega__feature strong {
-    font-size: 1.25rem;
   }
 }
 

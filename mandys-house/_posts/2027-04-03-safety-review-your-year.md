@@ -6,7 +6,7 @@ category: "Safety & Legal"
 category_slug: safety-and-legal
 day: 214
 description: "A good safety year is quiet, and quiet years are hard to measure. Review the conditions you control, the near misses, and the one gap that remains."
-reading_time: 4
+reading_time: 3
 layout: post
 ---
 Safety work is quiet when the work succeeds. Nothing happens, and nothing happening is the purpose. A quiet year is also why people stop, because nothing shows that the work worked.
@@ -106,5 +106,3 @@ If an incident happens between the dates, move the review forward. Do not wait f
 
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 17 December 2026).
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
-- Stripchat Help Centre — [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).
