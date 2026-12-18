@@ -484,24 +484,68 @@ Screen* on iOS, where `apple-touch-icon` and the `apple-mobile-web-app-*` metas 
 ### Photography (`_includes/picture.html`)
 
 Every content photograph goes through one include. It emits a `<picture>` with four
-sources — desktop and mobile, each in a light and a dark grade — plus the `<img>` fallback,
-so the same slot serves a phone in light mode and a desktop in dark mode with different
-art.
+sources — desktop and mobile, each in a light and a dark photograph — plus the `<img>`
+fallback, so the same slot serves a phone in light mode and a desktop in dark mode with
+different art.
 
 ```liquid
-{% include picture.html name="model-pink" alt="A model holding a straw hat against a
-pink wall." width=1400 height=1750 %}
+{% include picture.html name="model-pink"
+   alt="A woman works at a laptop on a bright white desk."
+   alt_dark="A woman works at a backlit laptop beside bright monitors in a dark room."
+   width=1400 height=1750 %}
 ```
 
-`name` is the stem only; the include builds the URLs. Four files must exist beside each
-other in `assets/images/lifestyle/`:
+`name` is the stem only; the include builds the URLs. Four JPEGs must exist beside each
+other in `assets/images/lifestyle/`, each with `.avif` and `.webp` siblings:
 
 | File | Serves |
 |---|---|
 | `foo.jpg` | desktop, light — also the `<img>` fallback |
-| `foo-mobile.jpg` | below 48rem, light — a centred 3:4 crop |
-| `foo-dark.jpg` | desktop, dark — cool, desaturated grade |
-| `foo-mobile-dark.jpg` | below 48rem, dark |
+| `foo-mobile.jpg` | below 48rem, light — 3:4 crop at 760×1013 |
+| `foo-dark.jpg` | desktop, dark — a separate dark photograph, not a grade of `foo.jpg` |
+| `foo-mobile-dark.jpg` | below 48rem, dark — 3:4 crop at 760×1013 |
+
+**Two source photographs per stem.** The light and dark frames come from separate
+originals: `_build/image-sources/foo-light.jpg` and `_build/image-sources/foo-dark.jpg`.
+That directory is git-ignored apart from its README, so originals stay on the authoring
+machine. Do not derive the dark frame by grading the light one — use a darker photograph
+with its own composition. Naming rules and the per-stem target sizes are in
+`_build/image-sources/README.md`; sourcing and licensing for every photograph is recorded
+in the repo-root [`images.md`](../images.md). Do not add a photograph that is not covered
+there.
+
+**Build.** After adding or replacing a source pair — and whenever the size table in the
+include changes — run:
+
+```bash
+npm run images:build   # node _build/build_images.mjs
+```
+
+For each of the ten stems in `_build/build_images.mjs` it cover-crops the light and dark
+originals to the desktop dimensions from the table in `_includes/picture.html` (sharp's
+`attention` crop by default, EXIF orientation applied) and crops the same originals to
+the 3:4 mobile frame at 760×1013. It then writes twelve files per stem: optimised
+progressive mozjpeg JPEGs, plus AVIF (quality 52) and WebP (quality 80) siblings for
+every frame. Stale frame/format files belonging to a stem are removed and unchanged files
+are not rewritten, so repeated runs are idempotent. The script validates every source
+first and fails without writing anything if a stem is missing its light or dark
+photograph. `--only stem[,stem]` rebuilds a subset; `--sources DIR --out DIR` works on
+another directory (useful for testing).
+
+Crop position defaults to `attention` for each frame. Add `position` or `mobilePosition`
+(sharp gravities such as `"centre"`, `"right"`, `"left top"`, `"entropy"`) to a stem's
+entry in `STEMS`, or a normalised `focal: { x, y }` / `mobileFocal` point, when a
+photograph needs a specific crop. When the light and dark photographs need different
+crops, nest the same keys under `light:` or `dark:` for that stem. A new stem needs its
+light and dark source files, an entry in `STEMS`, and a row in the size table in
+`_includes/picture.html`.
+
+`npm run images` is an alias for `npm run images:build`. The old Swift generator
+(`npm run images:legacy-swift`, `_build/make_image_variants.swift`) grades dark frames
+from the light ones and is kept only for reference; do not run it on the current
+separate-light-and-dark set. `npm run images:optimise` and `npm run images:modern` still
+exist for re-encoding existing JPEGs and their modern siblings; `images:build` already
+produces the complete set.
 
 **Source order matters.** The dark desktop and dark mobile sources come first, so a
 visitor whose system is set to dark gets the dark art with JavaScript disabled. Then the
@@ -516,22 +560,11 @@ off the system preference still decides.
 stays the child of whatever contains it and every existing selector (`.card__media img`,
 `.hero__media img`, `.opener__photo img`) and grid relationship keeps working.
 
-Generate or refresh the variants after adding a photo (macOS: needs the Swift toolchain,
-which ships with the Command Line Tools):
-
-```bash
-npm run images   # swift _build/make_image_variants.swift assets/images/lifestyle
-```
-
-The script writes `-mobile`, `-dark` and `-mobile-dark` for every plain `foo.jpg` it
-finds and never touches the originals. The dark grade is a derivation — desaturated,
-cooler, slightly vignetted — so the light and dark sets genuinely differ. If you shoot or
-licence a dedicated dark-mode frame for a photograph, just overwrite `foo-dark.jpg` and
-`foo-mobile-dark.jpg` with it and leave the script alone; it will only regenerate files
-it is asked to.
-
 Keep `alt` descriptive, or `alt=""` when the frame is decorative (the journal cards and
 the guidebook cover pass an empty alt, because the heading and caption carry the meaning).
+Because the light and dark frames are different photographs, pass `alt_dark` as well when
+the stem is not decorative: the painter swaps the image alt text when the theme changes,
+and the meta description fallback uses the light text.
 
 ## Sitemaps
 

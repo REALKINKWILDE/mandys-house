@@ -7,7 +7,8 @@ permalink: /about/
 toc: true
 eyebrow: "About"
 portrait: /assets/images/lifestyle/model-studio.jpg
-portrait_alt: "Stock photograph: a model in a lilac suit seated between potted plants, representing the calm, domestic style of the house. Not a member of the team."
+portrait_alt: "Stock photograph: a smiling woman in a black blazer works at a laptop on a white desk in a bright room. Not a member of the team."
+portrait_alt_dark: "Stock photograph: a woman talks into a broadcast microphone on a boom arm at a desk with monitors and an RGB keyboard at night. Not a member of the team."
 portrait_caption: "Stock photograph, not the founder. See terms."
 meta:
   - "Founded 2025"
@@ -51,7 +52,8 @@ about how much effort this work takes.
 <figure class="page-band bleed">
   {%- include picture.html
     name="model-red"
-    alt="Illustration: a model in a red high-necked top against a pale sky, representing the direct, plain-spoken tone of the guides."
+    alt="Stock photograph: a smiling woman in a white blouse holds a black camera up to her eye against a softly blurred city background."
+    alt_dark="Stock photograph: a woman in a red suit sits against a saturated red studio backdrop."
     width=1400
     height=600
   %}
@@ -114,13 +116,13 @@ not published here or in the guides.
 
 <ul class="photo-grid bleed" role="list">
   <li>
-    {%- include picture.html name="model-studio" alt="Illustration: a model seated between potted plants, showing the plain, domestic style the house writes about." width=900 height=1125 %}
+    {%- include picture.html name="model-studio" alt="Stock photograph: a smiling woman in a black blazer works at a laptop on a white desk in a bright room." alt_dark="Stock photograph: a woman talks into a broadcast microphone on a boom arm at a desk with monitors and an RGB keyboard at night." width=900 height=1125 %}
   </li>
   <li>
-    {%- include picture.html name="heels" alt="Illustration: a pair of high-heeled shoes on a wooden floor, showing a styled detail used in the house photography." width=900 height=1125 %}
+    {%- include picture.html name="heels" alt="Stock photograph: a smiling woman in black headphones speaks into a desktop microphone beside an open laptop in a bright room." alt_dark="Stock photograph: a woman in a fur coat and red outfit sits below a glowing red neon cross in a red-lit room." width=900 height=1125 %}
   </li>
   <li>
-    {%- include picture.html name="accessories" alt="Illustration: rings, a bracelet and a folded cloth, showing the small details that can read on camera." width=900 height=1125 %}
+    {%- include picture.html name="accessories" alt="Stock photograph: a flat-lay of sunglasses, gold jewellery, lipstick, makeup brushes, a notebook and a cup of coffee on a white surface." alt_dark="Stock photograph: a black podcast microphone in a shock mount above a dimly lit laptop keyboard." width=900 height=1125 %}
   </li>
 </ul>
 
