@@ -25,3 +25,7 @@ _build/*-preview.png
 
 # Pristine photography, kept only on the authoring machine
 _build/originals/
+
+# Separate light/dark source photographs for the image build; only the README is tracked
+_build/image-sources/*
+!_build/image-sources/README.md

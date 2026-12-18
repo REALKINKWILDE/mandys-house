@@ -11,7 +11,7 @@
   and expose the painter that activates every <picture data-picture> (see
   _includes/picture.html).
 
-  Each photograph ships a light and a dark grade. The include wraps its
+  Each photograph ships a light and a dark photograph. The include wraps its
   <picture> in a <noscript> and leaves a one-line inline script after it: the
   markup inside a <noscript> is raw text when scripting is on, so it is never
   parsed or requested while the parser walks the page. mhActivatePicture()
@@ -42,6 +42,10 @@
       var attr = node.nodeName === 'IMG' ? 'src' : 'srcset';
       var url = node.getAttribute(dark ? 'data-dark' : 'data-light');
       if (url && node.getAttribute(attr) !== url) node.setAttribute(attr, url);
+      if (node.nodeName === 'IMG') {
+        var alt = node.getAttribute(dark ? 'data-alt-dark' : 'data-alt-light');
+        if (alt !== null && node.getAttribute('alt') !== alt) node.setAttribute('alt', alt);
+      }
     });
   };
 

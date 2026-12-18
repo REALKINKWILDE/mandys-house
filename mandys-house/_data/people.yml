@@ -15,7 +15,8 @@
   kicker: "KINKWILDE"
   dummy: false
   portrait: desk
-  portrait_alt: "Illustration: a writing desk with a notebook, a lamp and a cup of coffee, representing the research and drafting behind the guides."
+  portrait_alt: "Stock photograph: a clean white desk by a window with an iMac, keyboard, coffee mug, notebooks and succulents."
+  portrait_alt_dark: "Stock photograph: a dark home-office desk lit by a glowing monitor and laptop, with a coffee mug and plant."
   summary: >-
     Hi, I’m Stephen “KINK” Wilde (KINKWILDE): a dominant-leaning switch, two years as a cam
     model and more than 20 years around webcams. I write Mandy’s House for new models: plain
@@ -163,14 +164,17 @@
   gallery_title: "In the house"
   gallery:
     - name: coffee
-      alt: "Illustration: a cup of coffee beside an open book, showing the reading-and-notes routine behind a guide."
+      alt: "Stock photograph: a bright home-office desk with a laptop, keyboard, coffee mug, notebook, phone and a small lamp."
+      alt_dark: "Stock photograph: a dark overhead desk with a black coffee mug, wireless keyboard and the edge of a laptop on wood."
       caption: "Reading first: every guide starts with the platform's own documentation."
     - name: accessories
-      alt: "Illustration: rings, a bracelet and a folded cloth, showing the small details that can stay in frame."
+      alt: "Stock photograph: a flat-lay of sunglasses, gold jewellery, lipstick, makeup brushes, a notebook and a cup of coffee on a white surface."
+      alt_dark: "Stock photograph: a black podcast microphone in a shock mount above a dimly lit laptop keyboard."
       caption: "Details matter: the small objects that read on camera."
     - name: heels
-      alt: "Illustration: a pair of high-heeled shoes on a wooden floor, showing a styled detail used in the house photography."
-      caption: "A styled detail, not a requirement."
+      alt: "Stock photograph: a smiling woman in black headphones speaks into a desktop microphone beside an open laptop in a bright room."
+      alt_dark: "Stock photograph: a woman in a fur coat and red outfit sits below a glowing red neon cross in a red-lit room."
+      caption: "Ready to record: headphones, a microphone and a laptop."
   socials:
     - name: "Telegram"
       icon: telegram

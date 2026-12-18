@@ -9,7 +9,8 @@
   count_note: 14 guides · read in sequence
   icon: seed
   image: /assets/images/lifestyle/model-pink.jpg
-  image_alt: "Illustration: a model in denim shorts and a straw hat against a pink wall, showing a simple, approachable starter look."
+  image_alt: "Stock photograph: a smiling woman in glasses works at a laptop on a bright white desk with a small potted plant."
+  image_alt_dark: "Stock photograph: a woman works at a backlit laptop on a dark desk beside bright computer monitors."
 
 - key: intermediate
   name: Intermediate
@@ -24,7 +25,8 @@
   count_note: 18 guides · 10 core systems, 8 special situations
   icon: growth
   image: /assets/images/lifestyle/model-studio.jpg
-  image_alt: "Illustration: a model in a lilac suit seated between potted plants, showing a composed, branded room setup."
+  image_alt: "Stock photograph: a smiling woman in a black blazer works at a laptop on a white desk in a bright room."
+  image_alt_dark: "Stock photograph: a woman talks into a broadcast microphone on a boom arm at a desk with monitors and an RGB keyboard at night."
   # Presentational grouping only: the levels stay one sequence 01-18, split
   # into two named halves in the header menu, the hub and the guidebook.
   # `start` and `stop` are the guide orders (inclusive).
@@ -56,4 +58,5 @@
   count_note: 8 guides · reference material
   icon: crown
   image: /assets/images/lifestyle/model-red.jpg
-  image_alt: "Illustration: a model in a red tailored jacket against a pale wall, showing a polished, high-contrast on-camera look."
+  image_alt: "Stock photograph: a smiling woman in a white blouse holds a black camera up to her eye against a softly blurred city background."
+  image_alt_dark: "Stock photograph: a woman in a red suit sits against a saturated red studio backdrop."
