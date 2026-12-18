@@ -156,27 +156,47 @@ const evaluate = async (send, expression) => {
     cwd: SITE,
     stdio: "ignore",
   });
-  const chrome = spawn(
-    CHROME,
-    [
-      "--headless=new",
-      "--disable-gpu",
-      "--no-sandbox",
-      `--remote-debugging-port=${DEBUG}`,
-      `--user-data-dir=${profile}`,
-      "about:blank",
-    ],
-    { stdio: "ignore" }
-  );
+  let chrome;
+  const launchChrome = () =>
+    spawn(
+      CHROME,
+      [
+        "--headless=new",
+        "--disable-gpu",
+        "--no-sandbox",
+        "--disable-dev-shm-usage",
+        "--no-first-run",
+        "--no-default-browser-check",
+        `--remote-debugging-address=127.0.0.1`,
+        `--remote-debugging-port=${DEBUG}`,
+        `--user-data-dir=${profile}`,
+        "about:blank",
+      ],
+      { stdio: "ignore" }
+    );
 
   cleanup = () => {
     try { server.kill("SIGTERM"); } catch (e) {}
-    try { chrome.kill("SIGTERM"); } catch (e) {}
+    try { if (chrome) chrome.kill("SIGTERM"); } catch (e) {}
     try { fs.rmSync(profile, { recursive: true, force: true }); } catch (e) {}
   };
 
   await waitFor(`${ORIGIN}/`);
-  await waitFor(`http://127.0.0.1:${DEBUG}/json/version`);
+  /* A Linux CI runner occasionally starts Chrome without binding the debug
+     port before the first 20s window closes. Launch it again rather than
+     failing an otherwise healthy build. */
+  let debugReady = false;
+  for (let attempt = 1; attempt <= 3 && !debugReady; attempt += 1) {
+    chrome = launchChrome();
+    try {
+      await waitFor(`http://127.0.0.1:${DEBUG}/json/version`, {}, 20000);
+      debugReady = true;
+    } catch (err) {
+      if (attempt === 3) throw err;
+      try { chrome.kill("SIGKILL"); } catch (e) {}
+      await sleep(1500);
+    }
+  }
 
   const target = await waitForJson(
     `http://127.0.0.1:${DEBUG}/json/new?${encodeURIComponent(ORIGIN + "/")}`,
