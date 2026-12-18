@@ -4,107 +4,104 @@ date: "2027-10-26"
 updated: "2027-10-26"
 category: "Business & Scaling"
 title: "Diversifying income within the rules"
-description: "A second income source only helps if it stays inside the platform rules. Check the current ways to earn, the referral terms and the limits."
+description: "A second income stream only helps if it stays inside the rules. Learn the 3 hard limits, the questions to ask before a new idea and where to check the terms."
 status: "published"
 ---
 
 # Diversifying income within the rules
 
-Diversifying income means adding a second source so that 1 quiet month does not remove everything. In this work, a second source only helps if it stays inside the platform's rules. An income stream that breaks the Community Guidelines adds risk and not protection.
+A second income source can protect you from a quiet month. It can also cost you the account. In this work, a new source is only useful while it stays inside the platform rules. A breach costs more than a slow season.
 
-## Start with what the platform offers
+[How top models diversify income](/news/how-top-models-diversify-income/) covers which sources are worth your hours. This page covers the boundary: what you can add, what you cannot, and how to check before you start.
 
-Stripchat's Help Centre lists the ways that a model can earn, so build your mix from that list first.
+## The 2 hard limits
 
-- Tips during public shows, and tips that viewers send while you are offline.
-- Tip Menu items with a set price in tokens for each activity.
-- Private shows, group shows, and ticket shows at your own prices.
-- Fan Club subscriptions that arrive every month from regular viewers.
-- Galleries and albums, sold or shared with viewers who want them.
-- Goal, Epic Goal, and a Topic that describes your room.
-- Contests, each of which has its own terms and its own prize list.
-- Interactive toys that react to tips during a paid show.
-- The referral programme, which has its own conditions and limits.
+Two rules settle most questions before you need to research anything.
 
-Each source has a different rhythm and a different cost in effort, so choose a few that suit your audience. You do not need all of them, and you do not need to test them all in 1 month.
+### 1. Platform activity is paid in tokens
 
-## 2 kinds of diversification
+Stripchat says models must not accept payment for platform activity by any route other than tokens. A viewer who wants a private show, a menu item or a gallery item pays through the platform. A transfer to a bank account or a payment app does not make the request allowed.
 
-You can spread income inside the platform or outside it, and the rules are different for each case.
+Check the Help Centre article on other payment methods for the exact rule.
 
-Inside the platform is the safer form, because different features reach different viewers at different times. Some viewers tip during a public show, some subscribe every month, some book private time, and some buy from your gallery between streams. 2 or 3 sources, measured from your own data, are usually enough.
+### 2. Brands need permission
 
-Outside the platform is where the rules matter most. Selling content on another site may be allowed or restricted, so check the current guidance. Brand partnerships must follow the rules on promoting companies or brands. Stripchat's Help Centre says that promoting other companies and brands on Stripchat is strictly prohibited. Payment outside tokens for platform activity is prohibited.
+Stripchat's Help Centre says that promoting other companies and brands on the platform is strictly prohibited. A sponsorship, an affiliate link or a discount code for another business can break that rule.
 
-Something being common is not proof that it is allowed, so check the current source every time.
+A brand partnership may be possible outside the platform, but the rule on promotion inside it still applies. Check the current guidance before you mention any company.
 
-## The referral programme
+## Ask 4 questions about any new idea
 
-Stripchat describes a referral programme in its Help Centre. The help page says that you earn 20% when a referred viewer buys tokens. It also says that you can earn a one-time reward when a referred non-studio model reaches USD 200 and receives a payout. You must also be a non-studio model to receive that reward.
+Before you add a source, test the idea against these questions.
 
-Read the terms before you share a link, because the same page sets limits on how you may use it.
+1. Does it take payment outside tokens for something that happens on the platform?
+2. Does it promote another company, brand or platform inside the platform?
+3. Does it use viewer data for a purpose the viewer did not agree to?
+4. Does it promise earnings or results that you cannot prove?
 
-- Share your link in your social networks, and not on Stripchat itself.
-- Do not paste your referral link into your room chat or your profile.
-- Do not ask people who already have an account to register again.
-- Rewards appear on your Earnings page and are paid every Wednesday.
+If any answer is yes, stop. The idea is outside the rules or it invites a complaint.
 
-## What not to do
+## Check the terms, not the crowd
 
-- Ask for payment off the platform for any platform activity.
-- Sell access to platform content through unofficial channels.
-- Promote competing brands in ways that the guidelines prohibit.
-- Use viewer data for a purpose that the viewer did not agree to.
-- Treat a gap in the rules as permission to act.
+A method can be common and still be a rule breach. Popular posts and old guides do not replace the current terms.
 
-The rules mark the edge of the business, and they are not an obstacle to work around.
+- Read the Help Centre page for the specific feature.
+- Look at the page's updated date.
+- Save a copy of the terms that you agreed to.
+- Check again when the terms change.
 
-## Choose by fit
+Contests are a good example. Stripchat lists contests with their own terms and prize lists, so read each contest page before you enter or promote it.
 
-We recommend a second income source that matches your situation and your limits.
+## When the rules are unclear
 
-- Your audience: will these viewers use the source at all?
-- Your limits: does the source need acts that you will not perform?
-- Your time: does the source fit the hours that you actually have?
-- Your skills: can you do this work well without extra training?
-- Your risk: does the source spread your risk or add to it?
+Ask support before you act, not after. Write a short question with the feature name and what you plan to do. Keep the reply with your records.
 
-## Measure the mix
+A gap in a rule is not permission. If a page does not discuss your idea, treat the idea as unconfirmed until support answers.
 
-- The share of income from each source in the last month.
-- Growth or decline for each source over 3 months.
-- The hours that you spent on each source each week.
-- Concentration, which is how much rests on 1 viewer or 1 feature.
+## 2 examples
 
-Diversification works when no single source can remove the whole month. If 1 source still carries most of the income, add the next source before you need it.
+A viewer offers to pay you by bank transfer for a private show. The request covers platform activity, so the answer is no. Offer the token route and leave the decision there.
 
-## A note on regulation
+A beauty brand offers a discount code for your profile. The promotion rule covers brands, so do not post the code in the room or on your profile. If the work happens outside the platform, test it with the 4 questions above.
 
-Payment processing, content rules, and tax treatment differ by country. Nothing here is legal or tax advice. If a new income source becomes significant, ask a local professional before you scale it. Keep a copy of the terms that you agreed to, so that you can check them again if the offer changes.
+For business planning around the rules, see [Business model and strategy](/guides/advanced/business-model-strategy/).
+
+## Keep a rule note for each source
+
+Write 1 line for each income source you use:
+
+| Source | Rule to check | Last checked | Decision |
+|---|---|---|---|
+| Fan Club | Subscription terms | 17 Dec | Keep |
+| Brand code | Promotion ban | 17 Dec | Do not post |
+
+The note takes 5 minutes and gives you a dated record. It also stops you from re-checking the same question every month.
+
+## Tax and local law are separate
+
+Payment processing, content rules and tax treatment differ by country. Nothing here is legal or tax advice. If a new source becomes significant, ask a local qualified professional before you scale it.
 
 ## Common mistakes
 
-- Diversifying into a rule breach, which is the most costly error in this list.
-- Testing too many sources at once, so none of them gets enough attention.
-- Copying another performer's mix, because their audience is not yours.
-- Ignoring concentration, because 10 sources with 1 dominant source is still fragile.
-- Skipping the terms, especially for referral income and for contests.
+- Treating a rule gap as permission.
+- Using an old guide as the current rule.
+- Taking a payment off the platform to save a fee.
+- Mentioning a sponsor in the room without checking the promotion rule.
+- Pasting a referral link into the chat.
+- Failing to keep the terms you agreed to.
 
 ## Checklist
 
-- [ ] The platform earning methods are reviewed in the current Help Centre.
-- [ ] 2 or 3 sources are chosen for fit with your time and limits.
-- [ ] Any outside-platform option is checked against the current rules.
-- [ ] The ban on payment outside tokens is understood and respected.
-- [ ] The referral terms are read in full if you plan to use them.
-- [ ] The time cost of each source is estimated for 1 month.
-- [ ] Concentration is measured every month in your records.
-- [ ] Local advice is sought before any significant new income source.
+- [ ] Every current source is paid in tokens.
+- [ ] No brand or affiliate promotion appears in my room or profile.
+- [ ] The 4 questions are answered for any new idea.
+- [ ] The current Help Centre page is read and dated.
+- [ ] A rule note exists for each income source.
+- [ ] A question goes to support when the rule is unclear.
+- [ ] Local advice is sought before a large new source.
 
 ## Sources
 
-- Stripchat Help Centre: [How to make money on Stripchat: ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) lists the current ways to earn on the platform (checked 17 December 2026).
 - Stripchat Help Centre: [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) states that models must not accept payment other than tokens (checked 17 December 2026).
 - Stripchat Help Centre: [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) states the rules on promoting other brands (checked 17 December 2026).
-- Stripchat Help Centre: [Stripchat affiliate program and referral system](https://support.stripchat.com/hc/en-us/articles/4410734349585-Stripchat-affiliate-program-and-referral-system) explains the referral rewards and the payout day (checked 17 December 2026).
-
+- Stripchat Help Centre: [How to make money on Stripchat: ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) lists the current ways to earn on the platform (checked 17 December 2026).

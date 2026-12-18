@@ -4,77 +4,93 @@ date: "2027-11-26"
 updated: "2027-11-26"
 category: "Review & Planning"
 title: "The one metric to watch"
-description: "If you tracked one number for a year, income per hour tells you most. Here is how to calculate it, what it cannot show, and how to act on it."
+description: "Income for each hour is the one number most performers should watch. Use a 4-week test to spot the hours trap, set a floor and keep the rate honest."
 status: "published"
 ---
 
 # The one metric to watch
 
-Most dashboards show too much, and when everything is measured nothing is watched at all. If you tracked 1 number for a year, which number would tell you most about whether the work is going well? For most performers the answer is income for each hour.
+Most earnings pages show several numbers. If you watched 1 number for a year, income for each hour would tell you more than the rest. It puts money and time on the same line, so a busy month cannot look good on hours alone.
 
-## Why income for each hour
+[Setting realistic KPIs](/news/setting-realistic-kpis/) covers the wider set of measures. This page is about the single number and how to test it.
 
-- It combines the 2 things that matter, which are money and time.
-- It shows the hours trap, where more hours raise income while lowering the rate.
-- It compares decisions, because a shorter and better paid stream can be the right choice.
-- It stays honest about a month carried by 1 long stretch of hours.
+## What the number is
 
-Stripchat's earnings page already calculates a version of it. The My Performance panel shows average hourly income based on the tokens that you earned in your last 30 hours of broadcasts.
+Income for each hour is gross tokens divided by hours worked. Count preparation and admin time as hours, because that time is part of the job.
 
-## Calculate it yourself
+Example: 24,000 tokens over 20 hours is 1,200 tokens for each hour. At the stated token value of USD 0.05, that is USD 60 for each hour before costs. The figures are illustrative, and the result is not take-home income.
 
-Divide gross earnings by hours worked, including preparation and admin time.
+Stripchat's earnings page shows an average hourly figure for your last 30 hours. That window is short. Use the page as a quick check, and use your own hours log for a full month.
 
-Example: 25,000 tokens over 22 hours is about 1,136 tokens for each hour. At the stated token value of USD 0.05, that is about USD 57 for each hour before costs. Use the platform figure for tokens and your own log for hours. The 2 together give you a number that you can act on.
+## The hours trap
 
-## What it does not tell you
+Adding hours can raise the total while lowering the rate. Watch this example:
 
-It does not tell you whether you were happy, because a high rate can sit beside a difficult month. It does not tell you why the rate changed, because a correlation is not a cause. It does not tell you what the viewer experienced, which is what decides whether they return.
+- Week 1: 20 hours and 20,000 tokens gives 1,000 tokens for each hour.
+- Week 2: 6 extra late hours bring 3,000 more tokens. The week has 26 hours and 23,000 tokens, so the rate falls to about 884 tokens for each hour.
 
-Pair it with 1 capacity measure such as days off, sleep, or energy, so that the number cannot hide the cost. Without that second measure, a rising rate can hide a falling month.
+The total rose. The rate fell. The 6 extra hours paid about 500 tokens for each hour. That trade can be fine if you wanted company. It is a poor trade if you wanted income and lost sleep.
 
-## The alternatives, and why they lose
+## A 4-week test
 
-A follower count can rise while income falls, so it measures reach and not results. A viewer peak makes a quiet month look better than it was, and hours worked is a cost rather than a result. A rank or a score is not something that you set directly, because Stripchat describes StripScore as depending on several factors.
+Run the test for 4 weeks, and keep it small.
 
-## How to use it
+| Week | Hours | Gross tokens | Tokens per hour | What changed |
+|---|---|---|---|---|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
 
-Consistency matters more than precision here, because a monthly figure you actually record beats a daily figure you abandon in week 2. Write the date beside each line.
+Add 1 note in each week for a new time slot, a promotion or an event. At the end, compare the weeks with extra hours against the weeks without them.
 
-Track it monthly and not daily, because daily noise is discouraging. Compare the figure with your own previous quarter and not with another performer, whose hours and costs are different. Note the changes that you made beside each month, so that the number has a cause beside it.
+If the rate falls for 2 weeks in a row while hours rise, the extra hours are not buying income. Cut 1 block of low-value hours before you change a price or a format.
 
-| Month | Gross tokens | Hours | Tokens per hour | Days off | What changed |
-| --- | --- | --- | --- | --- | --- |
-| January | | | | | |
-| February | | | | | |
+## Set a floor, not only a target
 
-1 line for each month is enough to see a year, and the last column is the one that makes the other 5 readable.
+A floor is the lowest rate you accept for a block of hours. Example: "I do not add a late night for under 800 tokens for each hour." The number comes from your own average, and it is yours to set.
 
-## What to do with the result
+A floor stops a quiet week from turning into a 6-night week. It turns a vague wish for more income into a rule you can check before you open the room.
 
-If the rate falls, reduce low-value hours, raise a price, or improve how the room converts. If the rate stays flat while hours rise, the extra hours are not buying income, so cut them. If the rate rises, protect whatever caused it and keep the routine.
+## Keep 1 human measure beside it
 
-## The risk of over-optimising
+A single number is easy to serve. Pair the rate with 1 measure of your health: days off, sleep hours, or energy on a 1 to 5 scale.
 
-A single number is easy to serve, and that is also its danger. Keep a second measure beside it, so that the number stays a tool and not a target for its own sake.
+If the rate rises while days off fall for 2 months, the metric is being paid for by your health. Take the day off anyway, and record the rate for the month.
 
-Income for each hour is a tool and not an identity. If you find yourself refusing rest to protect the rate, the metric has become the problem. Take the days off anyway, count preparation honestly, and include the admin time that the work needs.
+## What to change when the rate falls
+
+- Cut the hours that pay least.
+- Change 1 price, then read the result after 4 weeks.
+- Check whether admin hours grew. Five new hours of editing can lower the rate while the work itself is fine.
+- Improve the room so the same hours convert better. The [analytics and experimentation guide](/guides/intermediate/analytics-experimentation/) has a simple test method.
+
+Change 1 thing at a time. Comparing your rate with another performer tells you little, because their costs, hours and audience are different.
+
+## Where the number misleads
+
+A month with 1 large tip can lift the rate and hide a weak schedule. Note one-off income beside the result.
+
+The rate also says nothing about whether you enjoyed the month. It is gross income, so tax, fees and costs still come out of it.
+
+Use the number to compare your own months. Do not use it as a score for your worth.
+
+## Do not serve the number
+
+If you skip rest to protect the rate, the number has become the problem. Log the hours honestly, include admin time, and keep the human measure beside the rate. The metric is a tool for decisions, not a target to obey.
 
 ## Checklist
 
-- [ ] Income for each hour is defined in your own words.
-- [ ] Hours include preparation and admin time each week.
-- [ ] 1 capacity measure is chosen alongside the metric.
-- [ ] Monthly tracking lives in 1 simple table that you can read.
-- [ ] A minimum is set and not only a target.
-- [ ] A quarterly comparison with your own past is planned.
-- [ ] Changes are noted beside each month's number.
-- [ ] Health limits are protected from the metric.
+- [ ] Income for each hour is defined with preparation time included.
+- [ ] The last 4 weeks are in 1 simple table.
+- [ ] A floor rate is written down.
+- [ ] 1 human measure sits beside the rate.
+- [ ] One-off income is marked in the month it arrived.
+- [ ] 1 change is chosen when the rate falls.
+- [ ] A monthly read date is in the calendar.
+- [ ] Days off stay protected if the rate rises.
 
 ## Sources
 
-- Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) shows where your earnings are recorded (checked 17 December 2026).
 - Stripchat Help Centre: [How much do Stripchat models make: earnings per hour](https://support.stripchat.com/hc/en-us/articles/5790317503889-How-much-do-Stripchat-models-make-earnings-per-hour) describes how the platform reports earnings per hour (checked 17 December 2026).
-- Stripchat Help Centre: [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) describes the factors that Stripchat says affect your score (checked 17 December 2026).
-- Stripchat Help Centre: [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) explains how to request your payout report by email (checked 17 December 2026).
-
+- Stripchat Help Centre: [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) explains the prices for each show type (checked 17 December 2026).

@@ -6,7 +6,7 @@ category: "Mindset & Health"
 category_slug: mindset-and-health
 day: 297
 description: "Criticism arrives in 3 different forms, and treating them the same is why criticism hurts. How to sort useful feedback from bad faith and harassment."
-reading_time: 4
+reading_time: 3
 layout: post
 ---
 Criticism in this work arrives in 3 very different forms, and treating all 3 forms the same is
@@ -42,11 +42,9 @@ You can also ignore a comment, because ignoring a comment is a response that cos
 
 ## Use the tools you have
 
-Stripchat provides ways to ban or mute users, restrict chat to specific users, filter words
-and phrases, and report violations. Use those tools before you start an argument.
-Check the current help articles for the exact steps, because the interface changes. A word
-filter catches a pattern before a person has to read the pattern. Report the violation through
-the report form, and include as much detail as you can.
+Moderation is easier than argument. Mute or ban the account, and use the word filter so a pattern stops before you read it. The steps for each tool, and the current limits, are in [Community norms that protect you](/news/community-norms-that-protect-you/).
+
+Report a violation through the report form, and include as much detail as you can. The reply times for each report route are listed in the [Help Centre article on reporting](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules).
 
 ## Criticism off the platform
 
@@ -99,6 +97,3 @@ saying the words aloud usually reduces the size of the words.
 ## Sources
 
 - Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 17 December 2026).
-- Stripchat Help Centre — [How to ban or mute users](https://support.stripchat.com/hc/en-us/articles/4410734381969-How-to-ban-or-mute-users) (checked 17 December 2026).
-- Stripchat Help Centre — [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) (checked 17 December 2026).
-- Stripchat Help Centre — [Restricting the chat to specific users](https://support.stripchat.com/hc/en-us/articles/4410727792657-Restricting-the-chat-to-specific-users) (checked 17 December 2026).

@@ -1,45 +1,90 @@
 # Reader quotes supplied by Stephen, 17 December 2026.
-# Founder decision, 18 December 2026: keep these quotes as published;
-# permission is held on file. Do not add quotes without consent.
-# Bylines are the first name, age and city supplied by Stephen. Each placement
-# picks one entry at build time, so the quote changes on the next rebuild
-# without any JavaScript.
+# Founder decision, 18 December 2026: keep all 13 quotes as published;
+# permission is held on file. Do not remove them or add quotes without consent.
+# Quote and byline text must stay exactly as supplied.
+#
+# Selection is deterministic at build time (see _includes/testimonial.html):
+# `placements` lists the page URLs a quote is matched to. The include picks,
+# in order: (1) the first quote with an exact page.url placement, (2) the quote
+# with the longest placement prefix (so a sub-page inherits its hub's quote),
+# (3) the quote tagged `general`, (4) the first quote in this file. There is
+# no random sample, so a rebuild always shows the same quote on the same page.
+# `tags` describe the topic of each quote so a new page can be matched by hand.
 
 - quote: "The Tip Menu guide forced me to convert every price into real money first. I stopped guessing at tokens and finally set rates I could actually live with."
   by: "Clara, 21, Barcelona"
+  placements:
+    - /guides/myclub/
+  tags: [pricing, tip-menu, rates, myclub]
 
 - quote: "I thought I needed a fancy studio. Their cam setup guide showed me one front light, eye-level camera and a clean wall was enough — I went live the same week."
   by: "Nina, 19, Amsterdam"
+  placements:
+    - /guides/starter/equipment-tech-setup/
+  tags: [equipment, setup, camera, lighting, starter]
 
 - quote: "Reading the legal and privacy section before I ever turned the camera on stopped me from sharing anything that could identify me. That alone made starting feel safe."
   by: "Elise, 23, Lyon"
+  placements:
+    - /about/
+  tags: [privacy, legal, safety, about]
 
 - quote: "The first-stream walkthrough told me quiet rooms are normal. I stopped panicking when no one tipped in the first hour and just practised the opening script."
   by: "Sofia, 20, Milan"
+  placements:
+    - /guides/starter/
+  tags: [first-stream, confidence, beginner, starter]
 
 - quote: "I almost underpriced everything. Mandy’s House made me calculate tokens × 0.05 before I published a single menu item. Huge difference."
   by: "Freya, 22, Copenhagen"
+  placements:
+    - /resources/
+  tags: [pricing, tokens, tip-menu, calculators, resources]
 
 - quote: "Their profile checklist — complete fields, described Tip Menu, background, gallery — was the only reason my room looked intentional on day one."
   by: "Amelie, 18, Vienna"
+  placements:
+    - /guides/starter/build-your-profile/
+  tags: [profile, checklist, starter]
 
 - quote: "The boundary scripts in the safety guide gave me exact phrases to use when requests crossed my limits. I didn’t have to invent them under pressure."
   by: "Léa, 24, Brussels"
+  placements:
+    - /guides/staying-safe/
+  tags: [boundaries, safety, scripts, staying-safe]
 
 - quote: "I used the equipment order they suggested: mic first, then light, then camera. Sound quality improved more than any new webcam would have."
   by: "Ingrid, 21, Stockholm"
+  placements:
+    - /guides/intermediate/stream-production/
+  tags: [equipment, sound, setup, production, intermediate]
 
 - quote: "The payouts and taxes section finally explained records, fees and burnout signs in plain language. I set up a simple spreadsheet the same day."
   by: "Greta, 25, Berlin"
+  placements:
+    - /guides/advanced/
+  tags: [payouts, tax, records, burnout, advanced]
 
 - quote: "Knowing the Tip Menu rule — only list what you’ll actually do on a bad day — saved me from promising things I later regretted."
   by: "Helena, 19, Prague"
+  placements:
+    - /guides/intermediate/
+  tags: [tip-menu, boundaries, offers, pricing, intermediate]
 
 - quote: "Their StripScore explanation (revenue first, then profile quality) stopped me chasing pointless hacks and focused me on finishing the basics."
   by: "Maja, 20, Warsaw"
+  placements:
+    - /guides/starter/understanding-stripscore/
+  tags: [stripscore, ranking, analytics, starter]
 
 - quote: "The 30-day launch plan turned ‘I don’t know where to start’ into clear weekly tasks. Week one was just profile and first streams — no pressure to earn."
   by: "Iris, 22, Dublin"
+  placements:
+    - /support/
+  tags: [launch-plan, beginner, support]
 
 - quote: "From the token-value math to the five-minute pre-stream check, Mandy’s House felt like a calm mentor who had already made every beginner mistake for me."
   by: "Nora, 23, Oslo"
+  placements:
+    - /
+  tags: [general, site, home]

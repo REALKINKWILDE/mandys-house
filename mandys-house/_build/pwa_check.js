@@ -274,6 +274,25 @@ const evaluate = async (send, expression) => {
     );
   }
 
+  // Cache keys stay canonical: pages use the bare path (no ?q= or utm
+  // variants) and assets are stored without their ?v= build stamp.
+  const queryKeys = JSON.parse(
+    await evaluate(
+      send,
+      `(async()=>{const ks=await caches.keys();const c=await caches.open(ks[0]);return JSON.stringify((await c.keys()).map(k=>new URL(k.url)).filter(u=>u.search).map(u=>u.pathname+u.search))})()`
+    )
+  );
+  console.log(
+    "CACHE KEYS:",
+    queryKeys.length ? "UNEXPECTED " + JSON.stringify(queryKeys) : "(no query-string keys)"
+  );
+  if (queryKeys.length) {
+    throw new Error(
+      "Cache contains query-string keys that should have been normalised: " +
+        queryKeys.join(", ")
+    );
+  }
+
   // Hard offline: the origin is gone, not merely throttled.
   server.kill("SIGTERM");
   await sleep(800);

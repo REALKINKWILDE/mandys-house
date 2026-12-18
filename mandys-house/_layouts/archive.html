@@ -5,6 +5,13 @@ layout: default
   <header class="opener opener--solo">
     <div class="wrap opener__inner opener--solo">
       <div class="opener__copy">
+        <nav class="crumbs crumbs--tight" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
+            <li aria-current="page">Archive</li>
+          </ol>
+        </nav>
         <p class="opener__kicker">The journal</p>
         <h1 class="opener__title">{{ page.title }}</h1>
         <p class="opener__lede">{{ page.subtitle }}</p>
@@ -13,7 +20,7 @@ layout: default
           <span aria-hidden="true">·</span>
           <a href="{{ '/news/' | relative_url }}">Latest first</a>
           <span aria-hidden="true">·</span>
-          <a href="{{ '/news/categories/' | relative_url }}">By topic</a>
+          <a href="{{ '/news/categories/' | relative_url }}">By thread</a>
         </p>
       </div>
     </div>

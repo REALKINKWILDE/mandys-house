@@ -5,95 +5,90 @@ updated: 2027-08-10
 category: "Review & Planning"
 category_slug: review-and-planning
 day: 343
-description: "The new year is a fair moment to change a price. Use the year's data, change one thing, write a short notice, and leave it alone for four weeks."
-reading_time: 5
+description: "The new year is a fair checkpoint for your price list. Review each item, retire what you would not perform, and spread changes across 4 quarters."
+reading_time: 4
 layout: post
 ---
-The new year is a natural moment to reprice, because you have a year of data behind you and a reason that viewers understand. It is also the moment when many performers make the same mistake. They change everything at once and then read nothing from the result.
+January has a clear start, which makes it a useful checkpoint for your prices. It is also a bad week for a full price reset. A reset gives you 5 changes at once and no way to read the result.
 
-## Use the year's data
+This page treats the new year as a review. You audit the list, retire what no longer fits, then plan 1 change per quarter.
 
-Before you change a number, gather 5 things from the year's records.
+## Put every price on 1 page
 
-- Income for each hour of each activity, taken from your earnings records.
-- The conversion that you can infer at each price point you have tried.
-- What happened after your last price change, including the viewers who left.
-- Your costs, and the hourly figure that you must clear to cover them.
-- Your own willingness at the current rate, because an activity you dislike will not improve at a higher price.
+Write each price you charge in 1 place. Include the Private show minimum, group and ticket shows, each Tip Menu band, Fan Club tiers and custom content. Beside each price, add the date of the last change.
 
-If an activity feels underpaid, that feeling is data too, so note it and do not act on it the same evening.
+Most models find at least 1 price they forgot. That price is the one a viewer may still ask about. The page is your map for the year.
 
-## Decide the direction and the reason
+## Review each item on 3 points
 
-Three reasons justify a rise. Your costs went up, demand is consistently more than you can serve, or your offer improved. A better setup, better content, or better hosting counts as an improvement.
+Use last year's records for each item:
 
-Three reasons do not justify a rise. Punishing viewers for a quiet month is not a pricing decision, and copying another model's price ignores your costs, your hours, and your audience. 1 good month is not proof of anything, because 1 month is a data point and not a trend.
+- The tokens it earned across the year.
+- The hours it took, including preparation and admin time.
+- Whether you would still perform it at that price on a bad night.
 
-## Change 1 thing
+Then mark the item as keep, reprice or retire.
 
-Pick 1 change and leave the rest alone for 1 month, so that you can read the effect.
+## Retire items before you reprice
 
-- The Private show minimum, which you set in the Pricing panel under My Details.
-- 1 Tip Menu item that viewers ask for often.
-- The price of 1 Fan Club tier.
-- The rate for a specific custom content request.
+A listed Tip Menu item is a promise. Stripchat says you must perform an item after a viewer pays for it, and the Community Guidelines treat a missed item as a violation. Remove anything you would not perform gladly before you touch the rest of the list.
 
-Stripchat's article on prices lists the rates that you can set in that panel. They cover Spying, VR Privates, Group, Ticket, Private Shows, and Exclusive Private shows. Changing the rest of the ladder at the same time makes the result unreadable.
+Do not try to price an item you want to stop offering. A higher price does not turn unwillingness into a good offer.
 
-## Set the minimum before you announce
+## Plan 4 quarters, not 1 week
 
-Write the number that you will not go below, even on a quiet night, and keep it beside the announcement. That number makes the price a boundary and not a suggestion, and we recommend that a discount or promotion never goes below it.
+Choose 1 item for each quarter. Give each change 4 weeks before you judge it. Put the item with the clearest evidence first, such as a cost rise or a full private schedule.
 
-Use the platform's temporary discount tool only with that number in mind. Stripchat says that you can set a discount once in 24 hours and that you cannot cancel it while it is active. A viewer who starts a private show during the offer keeps the discounted rate.
+| Quarter | Item to change | Read the result on |
+|---|---|---|
+| January to March | Private show minimum | 28 February |
+| April to June | 1 Tip Menu band | 31 July |
+| July to September | 1 Fan Club tier | 31 October |
+| October to December | 1 custom content rate | 15 December |
 
-## Write the notice in 3 lines
+The dates are examples. The rule is that 2 changes never share the same review window. If a holiday or a platform event falls inside the window, write it beside the result so the month stays readable.
 
-Tell viewers 3 things, which are what changes, when it starts, and thank you.
+## Pick a calm month for the first change
 
-Example: "From 1 January, Private shows will be 60 tokens a minute. Thank you for being here." That is enough, because you do not need an apology, a justification, or a debate about the number.
+If January is your quietest month, a January change mixes the season with the price. Use January for the review and make the first change when your usual schedule returns. The calendar date is yours to choose. A readable result matters more than a new-year date.
 
-## Expect a dip and read it carefully
+## Update the sheet on the day
 
-Some viewers will leave, and that is normal after any rise. Income can rise while the number of shows falls, so watch both rather than the total alone. A dip in week 1 may be noise or seasonality. A reversal in week 1 teaches your audience that prices are open to debate.
+When the date arrives, change the price sheet and the matching page on the same day. Write the old price, the new price, the date and the reason in 1 note. The note is what makes next December's review possible.
 
-Wait at least 4 weeks before you decide, and note what else changed in that month, such as a holiday or a platform event.
+## Check 2 rules before you change a number
 
-## Keep the menu honest
+The menu rule does not bend for a higher price. A listed item stays a promise at any price, and an act you cannot perform is still not acceptable. If a paid request is beyond your limits, ask support how the refund process works.
 
-A listed item is a commitment. The Community Guidelines say that by listing an item you agree in advance to perform it whenever a viewer pays. Not performing it is a violation. A higher price does not make an unwanted act acceptable.
+A temporary discount has 2 limits on the Help Centre page. You can set 1 in each 24 hours, and you cannot cancel it while the offer runs. Keep your written minimum beside the discount plan. For the full decision checklist, read [When to raise prices](/news/when-to-raise-prices/).
 
-- Remove anything that you would not be glad to perform at any price.
-- Reprice only what you are happy to continue on a bad day.
-- Rewrite descriptions so that the new price and what it includes are clear.
-- Contact support about the refund process if you cannot perform a tipped item.
+## Read the year in December
 
-## Record the change
+Book 1 hour in December for the year's results. Compare income for each hour before and after each change. Ask which change you would repeat and which one added work without adding income. Then write the list for next year.
 
-Note the date, the old price, the new price, and the reason in 1 place. In 3 months that note is the only way to read the numbers. Memory will make the change look braver or more reckless than it was.
+The [Advanced pricing guide](/guides/intermediate/advanced-pricing/) covers price ladders and how to test them.
 
-## Mistakes to avoid
+## Common mistakes
 
-- Changing every price at once, which gives you results that you cannot read.
-- Reversing the change in a week, which signals that prices are negotiable.
-- Pricing without a minimum, which means the boundary fails first.
-- Announcing nothing, which makes the new price feel like a trick.
-- Raising a price for an item that you do not want to perform.
+- Repricing the whole menu in January, so no single result is readable.
+- Retiring nothing, so the menu keeps items you would rather avoid.
+- Reading a result in a holiday week and calling it a trend.
+- Forgetting to write the old price beside the new one.
+- Raising a price on an item you do not want to perform.
 
 ## Checklist
 
-- [ ] The year's pricing data is gathered for each activity.
-- [ ] The break-even figure for each hour is recalculated from current costs.
-- [ ] The direction is decided, with the reason written beside it.
-- [ ] 1 change is chosen and the rest of the menu is left alone.
-- [ ] The minimum price is recorded before the announcement.
-- [ ] A notice is written with the change, the date, and thanks.
-- [ ] A 4-week review date is booked in the calendar.
-- [ ] The menu is checked for willingness at the new price.
+- [ ] Every price is on 1 page with the date of its last change.
+- [ ] Each item is marked keep, reprice or retire.
+- [ ] Items I would not perform are removed first.
+- [ ] 1 item is chosen for each quarter, with a read date.
+- [ ] The first change falls in a calm month for my room.
+- [ ] The old price, new price, date and reason are written down.
+- [ ] The discount rule and the menu rule are checked.
+- [ ] A December review is booked in the calendar.
 
 ## Sources
 
-- Stripchat Help Centre: [How can I set my prices?](https://support.stripchat.com/hc/en-us/articles/4410727804177-How-can-I-set-my-prices) explains the prices for each show type (checked 17 December 2026).
 - Stripchat Help Centre: [How to set a temporary discount on Private shows?](https://support.stripchat.com/hc/en-us/articles/11750390801553-How-to-set-a-temporary-discount-on-Private-shows) explains temporary private show discounts (checked 17 December 2026).
-- Stripchat Help Centre: [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) states that you must perform an activity after the Tip Menu payment (checked 17 December 2026).
 - Stripchat Help Centre: [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) is the rule document to check before you describe any restriction (checked 17 December 2026).
 - Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) shows where your earnings are recorded (checked 17 December 2026).

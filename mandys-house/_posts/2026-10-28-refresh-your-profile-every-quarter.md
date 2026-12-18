@@ -5,95 +5,83 @@ updated: 2026-10-28
 category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 57
-description: "Profiles go stale slowly. A quarterly refresh takes an hour and keeps your photos, schedule, menu and interests accurate."
+description: "Profiles drift out of date in small steps. Learn the signs, the 4 questions and a 1-hour habit that keeps your photos, schedule and offers true."
 reading_time: 3
 layout: post
 ---
-Profiles go stale slowly. A photo from last spring, a schedule from a job you left, a panel
-for a show you stopped running. None of it looks dramatic, and all of it costs clicks.
+A profile does not become wrong in one day. It drifts. A photo stays up after a haircut, a schedule keeps an old time, and a menu keeps an activity you stopped offering. Viewers read the page as your promise for tonight, so drift costs bookings.
 
-A quarterly refresh takes about 1 hour.
+This page covers the thinking behind a quarterly refresh. The field-by-field version is [The profile refresh checklist](/news/the-profile-refresh-checklist/).
 
-## Why quarterly
+## How a profile drifts
 
-Monthly is too often. You change things before you have data, and regulars never learn what
-to expect. Yearly is too rare, because an outdated profile loses viewers for 12 months.
+Three kinds of drift happen to most models.
 
-Quarterly matches the way a model's year runs: new content, seasonal changes, and enough
-time for 1 change to show a result. Quarterly also gives a regular 3 months to get used to
-the profile before the profile moves again.
+- Time drift. Photos age, and a schedule from last season stays in place.
+- Offer drift. You stop a show, change a price or close a tier, and the old line stays up.
+- Audience drift. Your regulars change, and the page still speaks to the viewers you had a year ago.
 
-## 4 questions
+None of these is dramatic on its own. Together they make a page that describes someone who is not in the room tonight.
 
-### 1. Does the profile still describe what you do?
+## Signs that the page is stale
 
-Read your first panel as a stranger would. If the panel describes someone you used to be,
-rewrite the panel.
+You do not need to guess. Look for these signs in a normal week.
+
+- Viewers ask questions that the profile already answers.
+- A viewer books a time that you no longer work.
+- Someone asks for an activity that you removed from the menu.
+- Your gallery shows a version of you that you would not post now.
+- The first panel takes longer than 10 seconds to read on a phone.
+
+Two or more signs mean the page is due a refresh.
+
+## The 4 questions
+
+### 1. Does the page describe the work you do now?
+
+Read your first panel as a stranger. A good test is simple: could a viewer decide to stay from that panel alone? If the panel describes a past version of your work, rewrite it.
 
 ### 2. Is anything broken?
 
-Check each of these:
+Open every link, check the schedule against your real hours, and look at the gallery and the Feed. A dead link and an empty Feed both tell a viewer that nobody is home.
 
-- Links that do not open.
-- A schedule for a time you no longer work.
-- A gallery that has not changed in 3 months.
-- A Feed with nothing in the Feed.
-- A cover image you no longer like.
+### 3. Is anything no longer true?
 
-### 3. Is anything misleading?
-
-Look for claims you cannot support, prices that changed and perks you stopped offering. A
-stale Tip Menu line is the clearest example. By listing an item, you agree in advance to
-perform the item whenever someone pays. Stripchat's
-[Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines)
-list not performing a paid menu item as a violation. Remove the lines you would no longer
-perform gladly.
+Check prices, tier perks and every Tip Menu line. Stripchat's Community Guidelines treat a paid menu item that you do not perform as a violation, so remove any activity you would not do gladly. This check protects viewers and protects your account.
 
 ### 4. Is anything missing?
 
-New interests, new tags, a new recurring segment, a new Fan Club tier. Stripchat lets you
-add interests under My Profile, then My Information. Users can also search models by
-interest, so an empty list leaves a search unused.
+New interests, a new tag or a new weekly segment can bring in viewers who search for them. Stripchat lets you add interests under My Profile, then My Information. Users can search models by interest, so an empty list wastes a search.
 
-## The field-by-field page
+## Why the rhythm is quarterly
 
-The tick-box version lives in [The profile refresh
-checklist](/news/the-profile-refresh-checklist/). It covers identity, words, schedule,
-content, offers, mechanics and links, and it is built to be copied into a note and reused
-every quarter. This page is the reasoning behind it: the 4 questions above, 1 structural
-change, and 1 line in a log.
+A month is too short. You change things before a result appears, and regulars never learn what to expect. A year is too long. A stale page loses viewers for 12 months before anyone notices.
 
-## Change 1 structural thing
+A quarter gives 1 change time to show a result and gives regulars time to settle. It also matches the way a year runs: seasonal photos, new content and a schedule that moves with the light.
 
-Change 1 thing per quarter: a new segment, a new tier or a new photo set. Leave the rest
-stable so you can tell what moved.
+## Change 1 thing
 
-If you change everything at once and the numbers improve, you have learned nothing you can
-repeat. The checklist page has the log table for the result.
+Pick 1 structural change for the quarter. A new segment, a new Fan Club tier or a fresh photo set can each be the focus.
 
-## Write the change down
+Leave the rest of the page alone. If you change 5 things and the numbers rise, you cannot tell which of the 5 helped. The field checklist has a simple log for the prediction and the result.
 
-Keep a 1-page file with the date, what you changed, what you expected and what happened.
-After a year you have 4 data points about your own audience, which is more than any guide
-can give you.
+## Keep the page easy to trust
 
-A refresh is also a good moment to check the security settings. Confirm that your password
-is unique and that two-factor authentication is still on. A profile you cannot access is
-worth nothing.
+A viewer trusts a page that matches the room. When the page and the stream agree, regulars stop asking the same questions and new viewers decide faster. That is the whole point of the habit.
+
+The wider work of building a clear offer is covered in [the content funnel guide](/guides/intermediate/content-social-funnel/).
 
 ## Checklist
 
-- [ ] The quarterly date is in my calendar.
-- [ ] All 4 questions have an answer.
+- [ ] The last refresh date is in my calendar.
+- [ ] I have checked the 5 signs of a stale page.
+- [ ] All 4 questions have a written answer.
+- [ ] Every menu line is one I would still perform.
 - [ ] 1 structural change is chosen for this quarter.
-- [ ] The prediction and the result are both written in the log.
-- [ ] The [profile refresh checklist](/news/the-profile-refresh-checklist/) is worked through field by field.
+- [ ] The field checklist is worked through in one sitting.
+- [ ] A note with the date and the change is saved.
 
 ## Sources
 
-- Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 17 December 2026).
 - Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
-- Stripchat Help Centre — [The importance of a photo gallery](https://support.stripchat.com/hc/en-us/articles/4410728027921-The-importance-of-a-photo-gallery) (checked 17 December 2026).
-- Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

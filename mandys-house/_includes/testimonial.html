@@ -1,9 +1,65 @@
+{%- comment -%}
+  Reader quote, chosen deterministically from _data/testimonials.yml so each
+  page gets the same context-matched quote on every build (no random sample).
+  Match order: exact page.url placement, then longest placement prefix for
+  sub-pages, then the quote tagged "general", then the first quote in the file.
+  All 13 quotes are published with permission; never edit their text here.
+{%- endcomment -%}
 {%- assign testimonials = site.data.testimonials -%}
 {%- if testimonials and testimonials.size > 0 -%}
-  {%- assign t = testimonials | sample -%}
+  {%- assign page_path = page.url | default: '/' | replace: 'index.html', '' -%}
+  {%- assign last_char = page_path | slice: -1, 1 -%}
+  {%- unless last_char == '/' -%}
+    {%- assign page_path = page_path | append: '/' -%}
+  {%- endunless -%}
+
+  {%- assign t = null -%}
+  {%- comment -%} 1. Exact placement match; first in file order wins a tie. {%- endcomment -%}
+  {%- for item in testimonials -%}
+    {%- if item.placements and item.placements contains page_path -%}
+      {%- assign t = item -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+
+  {%- comment -%} 2. Longest placement prefix, e.g. a guide page under its level hub. {%- endcomment -%}
+  {%- if t == null -%}
+    {%- assign best_len = 0 -%}
+    {%- for item in testimonials -%}
+      {%- if item.placements -%}
+        {%- for placement in item.placements -%}
+          {%- assign placement_last = placement | slice: -1, 1 -%}
+          {%- if placement != '/' and placement_last == '/' -%}
+            {%- assign plen = placement.size -%}
+            {%- if plen > best_len -%}
+              {%- assign head = page_path | slice: 0, plen -%}
+              {%- if head == placement -%}
+                {%- assign best_len = plen -%}
+                {%- assign t = item -%}
+              {%- endif -%}
+            {%- endif -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+
+  {%- comment -%} 3. Safe deterministic fallback: the "general" quote, else the first quote. {%- endcomment -%}
+  {%- if t == null -%}
+    {%- for item in testimonials -%}
+      {%- if item.tags and item.tags contains 'general' -%}
+        {%- assign t = item -%}
+        {%- break -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+  {%- if t == null -%}
+    {%- assign t = testimonials | first -%}
+  {%- endif -%}
+
   <figure class="testimonial">
     <span class="testimonial__mark" aria-hidden="true">&ldquo;</span>
-    <blockquote class="testimonial__quote">
+    <blockquote class="testimonial__quote" aria-label="Reader quote">
       <p>{{ t.quote }}</p>
     </blockquote>
     <figcaption class="testimonial__by">&mdash; {{ t.by }}</figcaption>

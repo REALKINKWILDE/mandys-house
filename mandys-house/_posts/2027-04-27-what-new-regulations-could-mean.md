@@ -5,75 +5,88 @@ updated: 2027-04-27
 category: "Industry Updates"
 category_slug: industry-updates
 day: 238
-description: "You cannot predict new laws, but you can read how a platform answers them. The pattern in Stripchat's United Kingdom example, and how to prepare for it."
+description: "A new law rarely changes your account the way a headline suggests. Check the official text, your wording and your records, then decide what applies to you."
 reading_time: 3
 layout: post
 ---
-Nobody can predict the next law that reaches this work. You can read how a platform answers a law, because the answer is published. Once you know the pattern, the next change is easier to recognise.
+A headline about a new law rarely tells you what changes for your account. The useful skill is a short check that you can run in 1 evening, using the published text rather than a summary.
 
-## The worked example
+This page is general information, not legal advice. [Age verification: global trends](/news/age-verification-global-trends/) explains the direction of travel and the documented example from England and Wales. This page is the practical check that follows.
 
-The Community Guidelines contain a detailed example from England and Wales. From 6 November 2026, a new offence applies in England and Wales. The offence covers a pornographic image that shows one person strangling or suffocating another, where the image looks real.
+## 4 questions before you worry
 
-Stripchat's response has 3 parts:
+1. Does the rule apply in my country?
+2. Does it place a duty on platforms, or on users and models?
+3. Does the text name a kind of content or a term that I use?
+4. Is my source an official page, or somebody's summary?
 
-- Profile visibility. If an account has more than one registered person, the profile is hidden from viewers in the United Kingdom. The limit applies when the profile includes terms related to strangulation or suffocation. Those terms cover the Tip Menu, activities, goals, show topics and Custom Tags.
-- Content visibility. Pictures and videos showing those acts are hidden from viewers in the United Kingdom.
-- Enforcement notes. The notes explain where enforcement begins, and confirm that BDSM equipment on its own is not a violation.
+If you cannot answer questions 1 and 2, wait. Many headlines describe a duty on platforms in another country. That may still affect you through a regional limit, but the first two questions tell you how much attention the story needs.
 
-The example is useful because the example shows the shape of the answer. The platform did not ban the account. Instead, the response reduced what certain viewers could see and told models which parts of a profile could trigger the limit. That approach is a useful model for the next change, whatever country it covers.
+## Read the primary text
 
-## The pattern to expect
+Open the Community Guidelines and the help article that the Guidelines point to. Check the "updated" date at the top. Then look for a section that describes country-specific limits or a response to a law.
 
-Across countries, responses tend to include:
+Write 4 lines in a note:
 
-- Regional visibility. Content is hidden from one country rather than removed everywhere, and the room stays open for everybody else.
-- Wording filters. Terms in menus, goals, topics and tags can trigger a regional limit, because your words matter as well as your video.
-- More verification. Identity checks spread to more countries and more situations.
-- Individual responsibility. The Guidelines state that users and models remain responsible for following the laws that apply to them.
+- The date of the rule.
+- The country or region.
+- The content or wording that the rule names.
+- The action that the platform describes.
 
-## What that means for your account
+If the Guidelines are silent, record that too. Silence means unknown, not allowed. Ask support a specific question rather than filling the gap with a guess.
 
-Your wording is part of compliance. An accurate, calm description of an activity is easier to keep than a dramatic description. Review your Tip Menu items, your goal text and your tags for anything a filter could catch.
+## Check whether your account is touched
 
-A regional limit is not about you. When content is hidden from a country, the cause is usually a rule that applies to every account and not a judgement about yours.
+A regional rule can reach an account in 4 places:
 
-Geo-blocking works in both directions. You can hide your room from a country, and a country can be hidden from you. Both directions reduce the number of people who can see you.
+- Wording. Tip Menu items, activities, goals, show topics and Custom Tags can all carry terms that a filter or a moderator reads.
+- Visibility. A limit can hide a profile or a set of pictures from viewers in 1 country, while the room stays open elsewhere.
+- People. A rule can cover every registered person on the account, including a person who appears on a screen.
+- Records. If identity checks spread, a current document and a clear consent record save time.
 
-Countries differ. 2 places can treat the same content differently. You may be visible in one country and hidden in the other country on the same night.
+## Run a wording audit
 
-## What not to do
+Read each public line as a stranger would. Then rewrite anything that promises more than you do, or that uses a term you cannot define.
 
-- Do not look for a way around a regional limit, because that step turns a platform matter into a legal one.
-- Do not assume a rule cannot reach you, because content travels and so do screenshots.
-- Do not rely on a summary, including this one. Read the current Guidelines text for the rule itself.
-- Do not react to every headline, because most regulatory news does not affect your next stream.
+Examples of the difference:
 
-## 3 habits that prepare you
+- "2-person role-play scene, 20 minutes, no marks" describes a scene in plain terms.
+- "Extreme punishment show, anything goes" promises a limit you cannot keep.
 
-1. Re-read the Guidelines each quarter, and check the update date on any help article you rely on.
-2. Keep your wording plain, because accurate descriptions reduce the chance that a filter catches your profile by mistake.
-3. Keep your records in order, because verification, consent notes and collaboration records turn a review into paperwork.
+A plain description is easier for you to deliver and easier for a filter to read correctly. Do not use spelling tricks to get past a filter. A trick turns a platform question into a legal risk, and the risk lands on your account.
 
-None of those habits needs a prediction, because the habits work whatever the next law says.
+## If a limit reaches your account
 
-## Where to get help
+Do not look for a way around the limit. Read the notice and write down the date. Then ask support 1 specific question, such as which wording or content triggered the limit and what you can change.
 
-This article is general information, not legal advice. If a change affects your country, ask a local adviser or check official government guidance. For a platform rule, read the Guidelines and contact Stripchat support with a specific question.
+Keep your records together: identity documents, consent notes for collaborations and any notices you receive. A folder with those items turns a review into paperwork.
+
+If a rule affects your income or your legal duties, ask a local adviser or check official government guidance. Platform tools do not remove your duty to follow local law.
+
+## Keep a 1-page regulation note
+
+Use a small table for each rule you check:
+
+| Date | Country | What changed | Effect on my account | Action |
+|---|---|---|---|---|
+| 6 November 2026 | England and Wales | New offence and regional limit | Wording check needed | Rewrite 2 menu lines |
+
+The table makes the next check quick. It also shows when a change repeats, which is a sign that a wording habit needs a permanent fix.
+
+The [Legal and tax compliance guide](/guides/advanced/legal-tax-compliance/) covers the wider framework.
 
 ## Checklist
 
-- [ ] The worked example read in the Guidelines.
-- [ ] Profile wording reviewed for regional triggers.
-- [ ] Tip Menu, goals, topics and tags checked.
-- [ ] Geo-block settings reviewed.
-- [ ] Verification up to date.
-- [ ] Quarterly Guidelines review booked.
-- [ ] No workarounds attempted.
-- [ ] Local advice considered for your country.
+- [ ] The 4 questions are answered.
+- [ ] The current Guidelines text is read, not a summary.
+- [ ] The "updated" date is noted.
+- [ ] Tip Menu, goals, topics and Custom Tags are checked.
+- [ ] Every description is plain and true.
+- [ ] A limit notice is recorded with its date.
+- [ ] Records sit in 1 folder.
+- [ ] Local advice is considered when income or law is affected.
 
 ## Sources
 
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
-- Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 17 December 2026).
-- Stripchat Help Centre — [What to do in case of rejected documents](https://support.stripchat.com/hc/en-us/articles/4410727755281-What-to-do-in-case-of-rejected-documents) (checked 17 December 2026).
+- Stripchat Help Centre — [What documents do I need to upload to create my account?](https://support.stripchat.com/hc/en-us/articles/4410734320785-What-documents-do-I-need-to-upload-to-create-my-account) (checked 17 December 2026).
