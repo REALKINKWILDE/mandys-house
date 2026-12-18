@@ -22,6 +22,10 @@ unsubscribes you.
 
 {% include newsletter-form.html %}
 
+<p class="hint">Trouble with the form? Email
+<a href="mailto:{{ site.data.contact.email }}?subject=Newsletter">info@mandys.house</a>
+with “Newsletter” in the subject and I will add you by hand.</p>
+
 ## What you get
 
 - New guides and reference pages when they go live.
