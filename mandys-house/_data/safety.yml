@@ -2,26 +2,27 @@
 #
 # Safety runs alongside the three-level curriculum rather than inside it: the
 # levels teach the platform, this teaches how to stay in one piece while using
-# it. Two pathways, same stage vocabulary; Online has four guides, In person three.
+# it. Two pathways, same stage vocabulary; Online has nine guides, In person seven.
 paths:
   - key: online
     name: Online
     kicker: Pathway one
-    hint: Accounts, devices, leaks and harassment.
+    hint: Accounts, devices, leaks, scams, recording and social privacy.
     blurb: >-
       The digital paper trail — what protects you before anything goes wrong, what
       to do in the first 48 hours when it does, and how to turn both into a system
-      that holds up under pressure.
+      that holds up under pressure. Covers scams, private shows, social media,
+      impersonation and studio access.
     note: Start here if you haven't audited your accounts yet.
 
   - key: in-person
     name: In person
     kicker: Pathway two
-    hint: Meeting people, collaborating, travelling.
+    hint: Meetings, shoots, travel and emergencies.
     blurb: >-
       Everything that happens when there are other people in the room: first
-      meetings, collaborations with other creators, and the logistics of touring
-      and events when you're away from your own base.
+      meetings, private rooms, collaborations, photoshoots, touring, borders and
+      the days when something goes wrong.
     note: Start here before your first meet-up or collab.
 
 # Stage names match the curriculum so the vocabulary is consistent, but the

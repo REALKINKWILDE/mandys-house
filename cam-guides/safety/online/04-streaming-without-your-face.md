@@ -140,14 +140,14 @@ Stripchat sets your country from the document that issued your identity card. Yo
 ### Schedule, time zone and social accounts
 
 - **The Broadcast Schedule publishes your days and time slots** on your profile. Add your time zone, because a fixed slot can tell a regular your time zone.
-- **A social account** that links back to your real name, workplace, family or town shows a viewer who you are. Check the old posts and tagged photos before you link one.
+- **A social account** that links back to your real name, workplace, family or town shows a viewer who you are. Check the old posts and tagged photos before you link one. The [social media privacy guide]({{ '/guides/staying-safe/online/social-media-privacy-and-posting-safely/' | relative_url }}) covers handles, photos and posting checks.
 - **An old username** stays in search results beside your new name by default, and the old profile link still works. Stripchat lets you change the username once every 60 days, and the change screen has an option for a fresh start without the old name.
 
 ### Photos and files
 
 - **Metadata** in a photo can carry the location, the device and the time. Export the image or take a screenshot before you upload.
 - **Older gallery items and Feed posts** are part of the same identity. A photo of your face in a paid album is still a photo of your face.
-- **A recording can contain a frame you never chose.** Stripchat's Record Show switch lives in My Show Controls, and it sets the highest quality for public show recordings at 720p. Viewers who record show a camera icon beside their name in the chat list.
+- **A recording can contain a frame you never chose.** Stripchat's Record Show switch lives in My Show Controls, and it sets the highest quality for public show recordings at 720p. Viewers who record show a camera icon beside their name in the chat list. The [private shows and recording safety guide]({{ '/guides/staying-safe/online/private-shows-cam2cam-and-recording/' | relative_url }}) covers limits, consent and hidden cameras.
 
 ## What privacy controls can and cannot do
 

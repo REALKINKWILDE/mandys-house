@@ -145,7 +145,7 @@ Say each line once. A boundary enforced once reads as a house rule, while a boun
 - Accept tokens only. The Help Centre states that payment other than tokens for platform activity is strictly prohibited. Decline the offer, and report the pressure.
 - Remember that Stripchat advises against revealing personal details on stream. Words said on camera are hard to take back.
 
-The safety guide explains [what to do if someone leaks or harasses you]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}). The [privacy and safety topic hub]({{ '/topics/privacy-safety/' | relative_url }}) collects that guide with the rest of the online safety material.
+The safety guide explains [what to do if someone leaks or harasses you]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}). For messages that ask for money, codes or a new link, read [scams, phishing and fake platforms]({{ '/guides/staying-safe/online/scams-phishing-and-fake-platforms/' | relative_url }}) and for private-call limits, read [private shows, Cam2Cam and recording safety]({{ '/guides/staying-safe/online/private-shows-cam2cam-and-recording/' | relative_url }}). The [privacy and safety topic hub]({{ '/topics/privacy-safety/' | relative_url }}) collects that guide with the rest of the online safety material.
 
 For any meeting you arrange yourself, read [how to prepare before meeting someone in person]({{ '/guides/staying-safe/in-person/meeting-someone-for-the-first-time/' | relative_url }}).
 

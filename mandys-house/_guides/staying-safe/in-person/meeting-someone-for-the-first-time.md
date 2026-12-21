@@ -52,7 +52,7 @@ This guide covers meetings you arrange through other means, and public events. D
 
 If you cannot get straight answers to those four questions before you agree, the meeting is not ready to happen.
 
-For a paid shoot or a collaboration, [agree the terms in writing]({{ '/guides/staying-safe/in-person/collaborating-in-person/' | relative_url }}) before the day.
+For a paid shoot or a collaboration, [agree the terms in writing]({{ '/guides/staying-safe/in-person/collaborating-in-person/' | relative_url }}) before the day. For a professional photoshoot or booking, read [photoshoots and professional bookings]({{ '/guides/staying-safe/in-person/photoshoots-and-professional-bookings/' | relative_url }}).
 
 ## Screen before you agree
 
@@ -152,7 +152,7 @@ If someone follows you or will not accept the end of the meeting, go back inside
 - **You do not have to meet again.** Declining a second meeting is not a debt.
 - **If it went well, say so.** Then decide separately whether you want to meet again somewhere more private.
 
-If you are meeting several people in one trip, [plan a tour with several meetings]({{ '/guides/staying-safe/in-person/touring-events-and-scale/' | relative_url }}).
+If you are meeting several people in one trip, [plan a tour with several meetings]({{ '/guides/staying-safe/in-person/touring-events-and-scale/' | relative_url }}). If the next meeting is in a private room, read [private meets at home, hotels and studios]({{ '/guides/staying-safe/in-person/private-meets-at-home-hotels-and-studios/' | relative_url }}).
 
 ## If something goes wrong
 
@@ -162,7 +162,7 @@ If you are meeting several people in one trip, [plan a tour with several meeting
 - **Keep evidence:** messages, timestamps and anything the person sent you.
 - **Talk to someone trained for this.** A specialist helpline in your country will help more than a general guide.
 
-If the meeting led to a leak, a threat or harassment, read [what to do in the first 48 hours]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}).
+If the meeting led to a leak, a threat or harassment, read [what to do in the first 48 hours]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}). If you need help deciding what to do next, read [when something goes wrong in person]({{ '/guides/staying-safe/in-person/when-something-goes-wrong-in-person/' | relative_url }}).
 
 ## Checklist
 

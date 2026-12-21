@@ -115,7 +115,7 @@ If a platform role exists for the task, use it. If no role exists, keep the acco
 
 ### Studios and agencies
 
-A studio can be a good arrangement. A studio also changes who controls the account. Stripchat's Help Centre is specific: an account created by a studio belongs to the studio, and Customer Support cannot detach it. The studio must detach it. You can detach an account that was independent before it was linked through support. There is a separate route if the studio has been blocked permanently. The [studio and agency guide]({{ '/guides/advanced/studio-agency-operations/' | relative_url }}) sets out detachment, transfers and payouts in more detail.
+A studio can be a good arrangement. A studio also changes who controls the account. Stripchat's Help Centre is specific: an account created by a studio belongs to the studio, and Customer Support cannot detach it. The studio must detach it. You can detach an account that was independent before it was linked through support. There is a separate route if the studio has been blocked permanently. The [studio and agency guide]({{ '/guides/advanced/studio-agency-operations/' | relative_url }}) and [working with a studio or agency safely]({{ '/guides/staying-safe/online/working-with-a-studio-or-agency-safely/' | relative_url }}) set out detachment, transfers, documents and payouts in more detail.
 
 Before you sign anything:
 

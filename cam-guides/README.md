@@ -73,11 +73,14 @@ operations, legal/tax for scale, and long-term sustainability.
 ## Parallel track and dedicated pathway
 
 ### Staying safe — [safety](safety/)
-A parallel track outside the three levels: seven guides in two pathways. **Online (4):**
+A parallel track outside the three levels: sixteen guides in two pathways. **Online (9):**
 accounts, devices and your trail; doxxing, harassment and leaks; OpSec as a system;
-streaming without showing your face. **In person (3):** meeting someone for the first
-time, collaborating in person, and touring, events and scale.
-→ [Index](safety/README.md) · 7 guides
+streaming without showing your face; scams, phishing and fake platforms; private shows
+and recording; social media privacy; impersonation and takedowns; and studio or agency
+safety. **In person (7):** meeting someone for the first time, collaborating in person,
+touring and events, private meets, photoshoots and bookings, crossing borders, and when
+something goes wrong.
+→ [Index](safety/README.md) · 16 guides
 
 ### My.Club — [myclub](myclub/)
 A parallel pathway for the My.Club platform, which connects to a Stripchat account.

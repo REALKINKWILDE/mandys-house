@@ -89,13 +89,13 @@ If you have more experience, your responsibility for consent is higher.
 ## Shared space: the boring logistics
 
 - **Choose a neutral venue.** Not your home and not theirs for a first collaboration. A hired studio or a short-term rental with two exits is better than either bedroom.
-- **Know who else will be there:** partners, assistants, a photographer, a friend "just hanging out". A surprise guest changes consent.
+- **Know who else will be there:** partners, assistants, a photographer, a friend "just hanging out". A surprise guest changes consent. If the other person hires a photographer or studio, [photoshoots and professional bookings]({{ '/guides/staying-safe/in-person/photoshoots-and-professional-bookings/' | relative_url }}) covers crew, releases and image rights.
 - **Bring your own transport, phone, bag and keys.** Leave with everything you arrived with.
 - **Tell someone the address** and set a leaving time.
 - **Agree where phones go.** A third phone on a shelf is a recording device.
 - **Check the room for cameras, open laptops, mirrors and windows.**
 
-If the shoot is part of a trip, [plan travel and check-ins for a tour]({{ '/guides/staying-safe/in-person/touring-events-and-scale/' | relative_url }}).
+If the shoot is part of a trip, [plan travel and check-ins for a tour]({{ '/guides/staying-safe/in-person/touring-events-and-scale/' | relative_url }}) and read [crossing borders and working abroad]({{ '/guides/staying-safe/in-person/crossing-borders-and-working-abroad/' | relative_url }}). For a shoot in a private room, [private meets at home, hotels and studios]({{ '/guides/staying-safe/in-person/private-meets-at-home-hotels-and-studios/' | relative_url }}) covers the room and the exit.
 
 ## Filming and footage
 

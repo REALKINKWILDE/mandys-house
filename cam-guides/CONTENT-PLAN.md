@@ -72,22 +72,31 @@ and the guidebook.
 
 → `advanced/README.md`, `advanced/CONTENT-PLAN.md`
 
-## Parallel track — Staying safe (7 guides)
+## Parallel track — Staying safe (16 guides)
 *Outside the three levels: keep your accounts, money and body out of the story while you
 work. Two pathways, read in order within each.*
 
-Online (4):
+Online (9):
 
 1. Your accounts, devices and the trail you leave
 2. Doxxing, harassment and leaks: the first 48 hours
 3. OpSec as a system
 4. Streaming without showing your face
+5. Scams, phishing and fake platforms
+6. Private shows, Cam2Cam and recording safety
+7. Social media privacy and posting safely
+8. Impersonation, deepfakes and takedowns
+9. Working with a studio or agency safely
 
-In person (3):
+In person (7):
 
 1. Meeting someone from the internet for the first time
 2. Collaborating in person: consent, verification and shared space
 3. Touring, events and meeting people at scale
+4. Private meets at home, hotels and studios
+5. Photoshoots and professional bookings
+6. Crossing borders and working abroad
+7. When something goes wrong in person
 
 → `safety/README.md`, `safety/online/`, `safety/in-person/`
 
