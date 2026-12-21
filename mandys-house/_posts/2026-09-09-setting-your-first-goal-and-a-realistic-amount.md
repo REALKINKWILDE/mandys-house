@@ -86,6 +86,8 @@ should not replace a short Goal that your current audience can finish this week.
 A stale Goal stops moving. When 1 Goal completes, celebrate the Goal, set the next Goal,
 and keep a short list of ideas ready. A ready list means you are not writing a description at the
 start of a stream when you would rather be greeting people.
+Goal design is covered in [Pricing Psychology 3: goal
+design](/news/pricing-psychology-part-3-goal-design-and-reward-framing/).
 
 ## Common mistakes
 
@@ -111,3 +113,4 @@ start of a stream when you would rather be greeting people.
 - Stripchat Help Centre — [What is Epic goal?](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token price: value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

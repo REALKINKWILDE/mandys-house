@@ -12,7 +12,7 @@ description: "A privacy review is a short habit, not a big project. Learn when t
 
 Privacy work decays. A setting changes, a platform moves a default, and a rushed week leaves a gap. The gap you closed in March can be open again in June. A review every 3 months is how you notice while the gap is still small.
 
-The setup itself is in [The privacy setup every model needs](/news/privacy-settings-to-lock-before-day-one/). This page covers the review habit: when to look, what to check and how to keep a record.
+The setup itself is in [Privacy settings to lock before day one](/news/privacy-settings-to-lock-before-day-one/). This page covers the review habit: when to look, what to check and how to keep a record.
 
 ## Why 3 months
 
@@ -85,7 +85,7 @@ The log is for you. If the same item appears twice, the first fix was not finish
 
 A review cannot make you invisible. Viewers can take screenshots, use a VPN and search a cached page. A review cannot remove a leak that already exists. Report the link through the platform's reporting route, and keep your own record. A review also cannot keep a platform setting still between checks, which is why you look again.
 
-For a wider view of the system behind these checks, read [OPsec as a system](/guides/staying-safe/online/opsec-as-a-system/).
+For a wider view of the system behind these checks, read [OpSec as a system](/guides/staying-safe/online/opsec-as-a-system/).
 
 ## Checklist
 

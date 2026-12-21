@@ -7,7 +7,7 @@ related:
   - legal-tax-compliance
   - brand-content-scale
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-06-17
 ---
 # I9. Collaborations & Cross-Promotion
@@ -93,7 +93,7 @@ Step 4 protects both of you, because a stream that overruns costs your partner t
 - **Nobody owes the audience a next act.** A tip or a viewer count does not remove a limit.
 - **End the show if your partner passes an agreed limit,** because that is the purpose of setting limits.
 - **Ask your guest to confirm on camera that they are 18 or older and happy to continue.**
-- **Make recording consent explicit:** Stripchat prohibits recording during a Cam2Cam show without consent from every participant.
+- **Make recording consent explicit:** Stripchat prohibits recording during a Cam2Cam show without consent from every participant. The [recordings and consent pack]({{ '/resources/recordings-and-consent/' | relative_url }}) explains both recording directions.
 
 ## Keep it on the platform
 

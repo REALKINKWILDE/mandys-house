@@ -7,7 +7,7 @@ related:
   - lifecycle-conversion
   - retention-community
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-06-17
 ---
 # 11. Stripchat Tips: Turning Viewers into Paying Fans
@@ -37,10 +37,10 @@ Example: 10 engaged viewers can pay for a night when 2 or 3 of them tip toward a
 
 A first payment is a small step, so make the step small. A viewer who has never tipped is weighing a risk.
 
-- **Price one item low**: one quick item with a clear action gives a cautious viewer a cheap experiment ([Tip Menu guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
+- **Price one item low**: one quick item with a clear action gives a cautious viewer a cheap experiment ([Tip Menu guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})). The [Tip Menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) have 4 complete menus you can adapt.
 - **Say it in chat**: type the item and the price, so nobody has to hunt for the menu.
 - **Offer a greeting item**: a wave or a thank-you for the lowest price you are happy to take.
-- **Thank it and move on**: a small tip is a test, so do not stop the room for it.
+- **Thank the viewer and continue**: a small tip is a test, so do not stop the room for it.
 
 The second tip matters more than the first, because a viewer who tips once and enjoys it is the person who tips again.
 

@@ -6,7 +6,7 @@ category: "Tips & Tricks"
 category_slug: tips-and-tricks
 day: 1
 description: "Stripchat says revenue is roughly 50 to 80% of StripScore. The rest comes from profile and broadcast factors you can fix before you have an audience."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
 Stripchat says revenue makes up roughly 50 to 80% of StripScore. Profile and broadcast
@@ -53,6 +53,8 @@ token amount that pays for the show.
 
 Stripchat says you must perform a completed Goal. Set a reward you can deliver on a quiet
 day. You can queue up to 5 Goals before you start a broadcast.
+Sequencing a queue of Goals is covered in [building Goals that
+fill](/guides/intermediate/goal-progression/).
 
 ## 4. A background photo or video
 
@@ -112,7 +114,11 @@ category.
 
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Goal and Topic and how to set them up?](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows" (checked 17 December 2026).
 - Stripchat Help Centre — [How much is a Stripchat token price: value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
 - Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).
+- Stripchat Help Centre — [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Recommended equipment](https://support.stripchat.com/hc/en-us/articles/4410727728657-Recommended-equipment) (checked 17 December 2026).
+- Stripchat Help Centre — [Broadcast resolution options](https://support.stripchat.com/hc/en-us/articles/4410740211729-Broadcast-Resolution-options) (checked 17 December 2026).
 - Stripchat Help Centre — [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 17 December 2026).

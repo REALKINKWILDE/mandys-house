@@ -34,6 +34,8 @@ Repetition is the whole problem. The problem is not a punishment.
 
 A post that any model could write, about any show, on any platform, gets treated as if the
 post were about nothing in particular.
+When to post is covered in [when to post vs when to go
+live](/news/when-to-post-vs-when-to-go-live/).
 
 ## 4 things a good live post has
 

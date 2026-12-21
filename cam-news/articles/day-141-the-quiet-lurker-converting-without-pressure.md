@@ -46,7 +46,7 @@ Other mistakes lose quiet viewers just as fast.
 
 Stripchat gives you several ways to shape the room, and each way has a cost for the room.
 
-Grey users are people who have not bought tokens yet. You can hide their messages with a switch in chat settings, and the Help Centre notes that the switch may reduce chat activity. That reduction is the trade you accept.
+Grey users are people who have not bought tokens yet. You can hide their messages from your own chat view with a switch in chat settings, and the Help Centre notes that the switch may reduce chat activity. That reduction is the trade you accept.
 
 Who can chat. Under My Show Controls, you can limit chat to users who have bought tokens or subscriptions. You can also limit chat to registered users with verified emails, and the Help Centre recommends the second option. A limit reduces noise and also reduces participation.
 

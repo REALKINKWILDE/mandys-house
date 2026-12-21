@@ -6,7 +6,7 @@ category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 44
 description: "A bare live announcement tells your audience nothing new, because the platform already sent a better notification. Here is what to post instead."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 A short "I'm live" post often gets few reactions. The reason is not the algorithm. The post
@@ -33,6 +33,8 @@ Repetition is the whole problem. The problem is not a punishment.
 
 A post that any model could write, about any show, on any platform, gets treated as if the
 post were about nothing in particular.
+When to post is covered in [when to post vs when to go
+live](/news/when-to-post-vs-when-to-go-live/).
 
 ## 4 things a good live post has
 

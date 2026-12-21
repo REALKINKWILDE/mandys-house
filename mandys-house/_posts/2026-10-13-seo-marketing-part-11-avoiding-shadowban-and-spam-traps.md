@@ -52,7 +52,7 @@ each level.
 - A warning can follow an empty stream, a real firearm on camera, or asking for personal
   information.
 - A mute can follow offering payment outside the site, asking for shows outside the site,
-  advertising other websites, or arranging a real-life meeting.
+  advertising models or studios, or arranging a real-life meeting.
 - A temporary suspension can follow offering shows off the site, advertising other websites,
   or a scam.
 - A permanent ban can follow a non-verified person broadcasting, non-authentic documents, or
@@ -108,7 +108,7 @@ anyway, the cause is usually the market, not a punishment.
 
 ## What comes next
 
-Part 12 pulls the whole series into a 90-day plan.
+Part 12 pulls the whole series into [a 90-day plan](/news/seo-marketing-part-12-the-90-day-seo-action-plan/).
 
 ## Sources
 

@@ -6,7 +6,7 @@ stage: advanced
 order: 3
 subtitle: "Turning good habits into something that survives a bad day."
 description: "Turn good habits into a system: four compartments, data minimisation, least privilege, a failure test and a one-page incident runbook."
-reading_time: 8
+reading_time: 9
 layout: guide-safety
 related:
   - accounts-devices-trail
@@ -81,6 +81,8 @@ Every extra copy of a file is another place it can escape from.
 - **Do not collect personal details you do not need.**
 - **Delete, then verify.** A file deleted in one place can still exist in a backup.
 
+If you connect My.Club to your Stripchat account, My.Club creates a separate login and keeps its own verification and payout details. Read [My.Club verification and setup]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}) and [how to connect My.Club to a Stripchat account]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}) before you link the two.
+
 ## Least privilege for the people around you
 
 An editor, moderator, assistant, studio staff member or partner who helps with messages is an access decision. Most models never make that decision consciously.
@@ -117,7 +119,7 @@ If a platform role exists for the task, use it. If no role exists, keep the acco
 
 ### Studios and agencies
 
-A studio can be a good arrangement. A studio also changes who controls the account. Stripchat's Help Centre is specific: an account created by a studio belongs to the studio, and Customer Support cannot detach it. The studio must detach it. You can detach an account that was independent before it was linked through support. There is a separate route if the studio has been blocked permanently.
+A studio can be a good arrangement. A studio also changes who controls the account. Stripchat's Help Centre is specific: an account created by a studio belongs to the studio, and Customer Support cannot detach it. The studio must detach it. You can detach an account that was independent before it was linked through support. There is a separate route if the studio has been blocked permanently. The [studio and agency guide]({{ '/guides/advanced/studio-agency-operations/' | relative_url }}) sets out detachment, transfers and payouts in more detail.
 
 Before you sign anything:
 

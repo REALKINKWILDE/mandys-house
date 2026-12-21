@@ -32,7 +32,7 @@ A large Help Centre can hold numbers written at different times by different peo
 
 ## Find your own limit in 5 steps
 
-1. Run a speed test before you change anything, because Stripchat's article on [getting the best stream quality](https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality) links to a speed test for models (checked 17 December 2026).
+1. Run a speed test before you change anything. Stripchat's article on [getting the best stream quality](https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality) links to a speed test for models (checked 17 December 2026).
 2. Choose the resolution you want, and not the largest resolution on the list.
 3. Start in the middle of the range for that resolution, and not at the top of it.
 4. Watch the OBS statistics panel for dropped frames while you stream for 10 minutes.

@@ -7,14 +7,14 @@ related:
   - equipment-tech-setup
   - chat-moderation
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-04-17
 ---
 # I16. Disabled and Chronically Ill Models on Stripchat
 
 *Level 2 · A room built around your body, not the other way round.*
 
-Most guides assume a performer who can sit up and talk. Many performers cannot, on some days or any day. This page covers the official settings that reduce effort, a pace you can repeat, and the choice about what you tell viewers. It is not medical advice. Labels below separate a platform rule from our recommendation.
+Most guides assume a performer who can sit up and talk. Many performers cannot, on some days or any day. This page covers the official settings that reduce effort, a pace you can repeat, and the choice about what you tell viewers. It is not medical advice. Labels below separate a platform rule from our recommendation. For the chat controls described here, the [chat moderation guide]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) shows them in use.
 
 ## Official features that carry the work
 
@@ -32,7 +32,7 @@ Each setting below is described in the Stripchat Help Centre, checked 17 Decembe
 | Custom panels | Holds text that stays on your profile. | My Profile |
 | Message Translation | Turns messages you receive into your language. | Settings and Privacy |
 
-Flirting Mode needs a stream quality of at least 720p and moves your room into the Flirting category. Stripchat says breaking the mode's rules disables it, so read the rules first.
+Flirting Mode needs a stream quality of at least 720p and moves your room into the Flirting category. Stripchat says breaking the mode's rules disables it, so read the rules first. The [non-nude and Flirting Mode guide]({{ '/guides/intermediate/non-nude-and-flirting-mode/' | relative_url }}) sets out the public show rules, and the [interactive toys guide]({{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}) covers the toy side.
 
 ## Build the frame around one position
 
@@ -44,6 +44,8 @@ Most setup guides assume you will lean, reach and move. We recommend the opposit
 - **Put everything within reach before you start.** Water, phone, medication, controls, a blanket, a break signal.
 - **Test phone streaming if a chair is easier than a desk.** Stripchat's mobile broadcast needs no app, and the screen cannot be rotated once you start.
 
+The [equipment and tech setup guide]({{ '/guides/starter/equipment-tech-setup/' | relative_url }}) covers the gear in the order that matters.
+
 ## A pace that survives a bad week
 
 Stripchat's traffic article suggests shifts of at least 6 hours as advice. It is not a rule, and we do not recommend building your week around it. The StripScore article says there are no penalties for taking days off, so rest costs you nothing in that score.
@@ -51,11 +53,13 @@ Stripchat's traffic article suggests shifts of at least 6 hours as advice. It is
 Our recommendations:
 
 - **Pick a session length you can repeat on a bad week.** Twenty minutes twice a week beats four hours and a fortnight off.
-- **Publish fewer hours than you hope to work.** The Broadcast Schedule widget shows your times in each viewer's time zone, and a slot you cancel often teaches viewers to stop looking.
+- **Publish fewer hours than you hope to work.** The Broadcast Schedule widget shows your times on your profile, and a slot you cancel often teaches viewers to stop looking.
 - **Set a minimum duration on Private shows.** A 10-minute minimum at 12 tokens per minute is 120 tokens, or USD 6 at Stripchat's published token value.
 - **Record on your good days.** Stripchat allows up to 40 minutes of recording per day. A 24-hour countdown starts at your first saved recording, and you have 5.5 hours to decide whether to keep one.
 - **Queue the work you find heavy.** Goals can be queued up to 5, and the Tip Menu saves as a preset.
 - **Let an extension repeat you.** The Extensions tab holds bots for welcome and scheduled messages.
+
+For a longer view of pacing and rest, read [longevity and sustainability]({{ '/guides/advanced/longevity-sustainability/' | relative_url }}). The [hard week pack]({{ '/resources/hard-week/' | relative_url }}) has a lower-effort plan for a week when nothing works.
 
 ## Lower the chat load before you need to
 

@@ -4,14 +4,14 @@ level: starter
 order: 13
 subtitle: "Keep the business healthy, not just the stream."
 description: "Turn token earnings into cash you can plan with, pick a payout method, keep records, spot burnout, and keep your worth separate from your token count."
-reading_time: 7
+reading_time: 8
 related:
   - financial-management
   - legal-tax-compliance
   - longevity-sustainability
   - retention-community
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-03-17
 ---
 Tokens are not cash until a payout arrives. This guide converts a token count into a figure you can plan with. After that come payout methods, records, tax, burnout and the emotional side of slow months.
@@ -24,11 +24,11 @@ Stripchat's Help Centre states that 1 token is USD 0.05 for the model. Convert a
 - 100 tokens is USD 5.00.
 - 1,000 tokens is USD 50.00.
 
-Those numbers are gross, before tax, currency conversion and fees. Stripchat's payout article describes the model's share as averaging above 55% of what users spend. The article also explains that the share changes with the size of the token package. The token value for the model stays at USD 0.05. Your token count is the figure you control. For menu prices, read [what a token is worth]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}). The [token calculator]({{ '/tools/token-calculator/' | relative_url }}) converts any token count in either direction.
+Those numbers are gross, before tax, currency conversion and fees. Stripchat's payout article describes the model's share as averaging above 55% of what users spend. The article also explains that the share changes with the size of the token package. The token value for the model stays at USD 0.05. Your token count is the figure you control. For menu prices, read [what a token is worth]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}). The [token calculator]({{ '/tools/token-calculator/' | relative_url }}) converts any token count in either direction. The [pricing and money topic hub]({{ '/topics/pricing-money/' | relative_url }}) collects this guide with the rest of the money material.
 
 ## Slow months and quiet days are normal
 
-The first month is often quiet: models commonly report 0 to 10 viewers in the early weeks, and first-month income is often low. That is a cold start, not a verdict on your looks or your skill. StripScore is an indicator that helps ranking, and Stripchat publishes no exact formula ([StripScore guide]({{ '/guides/starter/understanding-stripscore/' | relative_url }})).
+The first month is often quiet: a new room often has only a few viewers in the early weeks, and first-month income is often low. That is a cold start, not a verdict on your looks or your skill. StripScore is an indicator that helps ranking, and Stripchat publishes no exact formula ([StripScore guide]({{ '/guides/starter/understanding-stripscore/' | relative_url }})).
 
 For the room-side steps on a slow night, read [what to do when nobody comes in]({{ '/guides/starter/first-broadcast/' | relative_url }}).
 
@@ -48,6 +48,9 @@ Stripchat sends payouts every Tuesday, and every other Tuesday for International
 - Read Stripchat's current payment methods article and its payout timing article before you plan a date.
 - Choose a method from your own list, and write down the minimum and the fee beside it.
 - Expect a wait, because Stripchat's payout timing article gives delivery estimates by provider and some methods take business days.
+- Check the status in Payments History. Stripchat uses 5 statuses: Waiting, Processing, Paid, Rejected and Reversed.
+
+If a payout shows Rejected, read the reason in the tooltip. If it shows Reversed, check your payment details. In both cases, contact your payment provider. Stripchat adds the tokens back to your balance when a payout is reversed. The [payout methods reference]({{ '/resources/payout-methods/' | relative_url }}) compares the methods, minimums and delivery times.
 
 Do not plan a rent payment around the morning a payout may arrive, and budget from money already in your account.
 
@@ -57,7 +60,7 @@ A spreadsheet with 1 row per stream answers most money questions later. Use colu
 
 - Revenue per hour is the USD value divided by the hours live, and the [revenue per hour calculator]({{ '/tools/revenue-per-hour/' | relative_url }}) turns that into a monthly range.
 - Keep receipts for anything you buy for the work: lighting, a microphone, props, a share of your internet.
-- Save the statement each time a payout arrives.
+- Download a payout report from Payments History. Choose the period and click Send Payout Report to My Email, and the PDF arrives in your registered email.
 
 Check the totals once a week, because 10 minutes on a Sunday saves an afternoon with your tax forms. The [records, tax and payouts pack]({{ '/resources/tax-and-records/' | relative_url }}) has a ledger layout and a monthly close you can copy.
 
@@ -71,13 +74,19 @@ Stripchat's Help Centre states that models declare their earnings and file their
 
 This site cannot tell you your local rules, and [financial management]({{ '/guides/intermediate/financial-management/' | relative_url }}) covers pricing, margins and reserves.
 
-## Disputes and deductions
+## Chargebacks and token deductions
 
-Read Stripchat's own articles on payments and disputes before you rely on a forum summary. Keep your records accurate enough to answer a question about one payment.
+Stripchat says you are 100% protected from chargebacks. Stripchat reserves the right to deduct tokens in 2 cases: suspected fraud, and a viewer complaint about a show you promised but did not deliver.
 
-- Accept tokens only: the Help Centre states that payment other than tokens for platform activity is strictly prohibited. The article also says models who request other payments will be banned.
-- Decline an offer to pay by bank transfer, a payment app or a gift card, and report the request through the platform.
-- Report suspicious messages through the platform's own reporting route.
+- **Keep your promises accurate.** A complaint about a show you did not deliver is one of the 2 cases, so describe each Tip Menu item plainly.
+- **Report suspicious activity.** Report suspicious tips or requests to Support, because fraudulent activity is the other case.
+
+## Payments that break the rules
+
+Accept tokens only: the Help Centre states that payment other than tokens for platform activity is strictly prohibited. The article also says models who request other payments will be banned.
+
+- Decline an offer to pay by bank transfer, a payment app or a gift card.
+- Report the request through the platform's own reporting route, and keep the message.
 
 ## Burnout
 
@@ -146,6 +155,8 @@ My.Club is a separate platform that connects to a Stripchat account. Read [what 
 - Stripchat Help Centre — [Payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 17 December 2026).
 - Stripchat Help Centre — [Payment methods, frequency and minimums](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) and [Payout timing by provider](https://support.stripchat.com/hc/en-us/articles/4410734341137-Payout-timing-by-providers) (checked 17 December 2026).
 - Stripchat Help Centre — [Payment status](https://support.stripchat.com/hc/en-us/articles/53134719668625-Payment-status) (checked 17 December 2026).
+- Stripchat Help Centre — [Chargeback protection](https://support.stripchat.com/hc/en-us/articles/4410727783569-Chargeback-protection) (checked 18 December 2026).
 - Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).
+- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 18 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).

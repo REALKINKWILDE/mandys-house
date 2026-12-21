@@ -7,7 +7,7 @@ related:
   - brand-content-scale
   - content-social-funnel
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-06-17
 ---
 # I1. Finding Your Niche and Persona on Stripchat
@@ -20,15 +20,9 @@ A viewer sees your picture and your Topic before reading anything else. That vie
 
 Your room opens in a grid of rooms that look alike, and nudity is easy to find on the site. You cannot win by showing more skin, because many other rooms already show it. You win by being clickable, then by being worth staying for.
 
-Clickable means a viewer can read your room at small size. Your live room shows a preview in the grid. Make the live picture one you would click: face in frame, light on your face and a tidy background. Stripchat publishes rules for the cover image shown while you are offline. Treat the live picture as a thumbnail test, because what the camera shows is what a viewer sees.
+Clickable at small size comes mostly from the camera, the light and the room. The [stream production guide]({{ '/guides/intermediate/stream-production/' | relative_url }}) covers those parts, including the rules for the cover image shown while you are offline. This guide covers the idea underneath: the niche and persona that make a viewer stop, click and remember you.
 
-- A face in frame, with light on it, rather than a dark shape or a ceiling.
-- Eyes toward the camera, or a clear action that shows a mood.
-- A background that reads as a room, not a pile of clothes and cables.
-- One colour or prop a viewer can spot again, such as a lamp, a chair or a prop you always use.
-- A clear idea of what is happening now. Talking to chat, stretching, gaming, getting ready.
-
-The camera, the light and the room are production, and the [stream production guide]({{ '/guides/intermediate/stream-production/' | relative_url }}) covers those parts. This guide covers the idea underneath: the niche and persona that make a viewer stop, click and remember you.
+A viewer can read 3 things at grid size: whether a person is in the room, whether the light reaches their face, and whether the room looks intentional. One colour or prop a viewer can spot again, such as a lamp or a chair, gives you a signature you can repeat in every stream.
 
 ## Stand out without competing on nudity
 
@@ -80,14 +74,13 @@ The method on this page works for any performer. Some situations add facts you c
 
 Stripchat's model guide says the platform accepts women, men, couples and trans performers, all aged 18 or over. The gender on your model account decides which section your profile appears in, and the section for a man is Guys. Only Stripchat Support can change that field. Support asks for a gender change certificate only to move between Girls and Guys, and only when your documents do not show the change.
 
-The Guys section has its own contest rankings. The 3-Hour Contest runs separate rankings for Girls and Couples, Guys, and Trans, each with its own top five cash prizes. The Monthly Contest has four categories: Girls, Couples, Guys and Trans. Stripchat asks models to select the correct broadcaster gender before going live, so StripPoints go to the right category.
+The Guys section has its own contest rankings, and it is a place on the site rather than a position of its own. Treat Guys as a starting point, then give a viewer one reason to pick your room.
 
 Our recommendations for a man building a position:
 
-- **Treat Guys as a category, not a position.** The category says where you sit. Your one-line test still has to say what the show is.
-- **Read the Guys section and its contest list as a viewer.** Note what the rooms there promise. Then own one detail: a format, a mood or an interest.
+- **Read the Guys section as a viewer.** Note what the rooms there promise. Then own one detail: a format, a mood or an interest.
 - **Set your own rate.** The Pricing panel on the broadcasting page holds your rates for Private, Exclusive Private, Group, Ticket, Spy and VR shows. A rate copied from another section is a guess, not a benchmark.
-- **List only what you will do.** Stripchat says a paid Tip Menu activity must be performed, and not performing it is a violation. A listed item is a promise you make in advance. Keep only activities you are happy to do and could deliver on a bad day. The [offer ladder guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) explains the rule and the refund route. The Tip Menu article says up to 50 activities, while the Broadcasting overview says up to 30. Check the counter in My Show Controls before you build a longer list.
+- **List only what you will do.** Stripchat says a paid Tip Menu activity must be performed, and not performing it is a violation. The [offer ladder guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) explains the rule and the refund route. The Tip Menu article says up to 50 activities, while the Broadcasting overview says up to 30. Check the counter in My Show Controls before you build a longer list.
 
 Income varies by hours, niche and audience, so treat any earnings figure as an example or range, not a promise.
 
@@ -116,7 +109,7 @@ Our recommendations:
 
 - **Decide what the age setting is for.** A hidden age category keeps your profile out of that listing, so the age filter will not bring you in.
 - **Build the one-line test on what you do and how you talk.** Age is a field, not a position.
-- **Publish hours you can keep.** The Broadcast Schedule widget shows your times in each viewer's time zone.
+- **Publish hours you can keep.** The Broadcast Schedule widget shows your times on your profile. Add your time zone.
 - **Treat market claims with care.** Ask Support before you pay for a campaign aimed at older audiences.
 
 ### Plus-size and body-type positioning

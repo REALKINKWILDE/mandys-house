@@ -105,7 +105,7 @@ Your text is only half the work. The other half is the page around the text.
 
 ## What comes next
 
-Part 4 covers tags, topics and categories. The 3 fields decide who sees the profile at all.
+Part 4 covers [tags, topics and categories](/news/seo-marketing-part-4-tags-topics-and-categories-done-right/). The 3 fields decide who sees the profile at all.
 
 ## Checklist
 

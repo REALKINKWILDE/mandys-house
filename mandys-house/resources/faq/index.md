@@ -64,6 +64,8 @@ next_steps:
     delivery time vary by method and region, so check the
     <a href="https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts">payment-methods
     article</a> and your own Payment Settings rather than a forum post. The
+    <a href="{{ '/resources/payout-methods/' | relative_url }}">payout methods and timing
+    reference</a> sets out each method, minimum and payout day. The
     <a href="{{ '/guides/starter/money-payouts-burnout/' | relative_url }}">payout guide</a>
     explains how to keep your own records.</p>
   </div>
@@ -72,16 +74,18 @@ next_steps:
 <details class="faq__item">
   <summary>What about tax?</summary>
   <div class="faq__body">
-    <p>In many places you'll be treated as self-employed, which means records, deductions
+    <p>In many places you will be treated as self-employed, which means records, deductions
     and deadlines — but status varies by jurisdiction, so confirm it locally. Keep every
     payout statement, reserve a percentage as you earn, and talk to an accountant who has
-    seen creator income before. This site can't tell you your local rules, but the
+    seen creator income before. This site cannot tell you your local rules, but the
     <a href="{{ '/guides/advanced/legal-tax-compliance/' | relative_url }}">legal and tax
-    guide</a> lists the questions to ask.</p>
+    guide</a> lists the questions to ask, and the
+    <a href="{{ '/resources/tax-and-records/' | relative_url }}">records, tax and payouts
+    page</a> has a simple weekly routine.</p>
   </div>
 </details>
 
-<details class="faq__item">
+<details class="faq__item" id="tip-menu-item">
   <summary>What happens if I do not perform a Tip Menu item?</summary>
   <div class="faq__body">
     <p>It is a rule violation. Stripchat's Community Guidelines say that by listing an item
@@ -94,6 +98,21 @@ next_steps:
     <a href="{{ '/resources/tip-menu-templates/' | relative_url }}">Tip Menu templates</a> and
     the <a href="{{ '/tools/tip-menu-builder/' | relative_url }}">Tip Menu builder</a> both
     start from that test.</p>
+  </div>
+</details>
+
+<details class="faq__item">
+  <summary>What happens when a Goal is reached?</summary>
+  <div class="faq__body">
+    <p>The promised show must start. Stripchat's Community Guidelines treat a completed
+    Goal that you do not perform as a violation, and editing a Goal right before it
+    completes on purpose as misleading. You can queue up to 5 Goals before a stream. An
+    Epic Goal starts at 2,000 tokens and stays visible while you are offline. Set every
+    rung to something you would happily perform at any hour. The
+    <a href="{{ '/resources/goal-progression-templates/' | relative_url }}">Goal progression
+    templates</a> have printable ladders, and the
+    <a href="{{ '/guides/intermediate/goal-progression/' | relative_url }}">Goal progression
+    guide</a> explains how to build one.</p>
   </div>
 </details>
 
@@ -111,17 +130,19 @@ next_steps:
     (roughly 50–80% on Stripchat's page), being tired and empty for six hours is worse than
     being sharp for two. The
     <a href="{{ '/guides/starter/money-payouts-burnout/' | relative_url }}">money, payouts
-    and burnout guide</a> covers pacing in more detail.</p>
+    and burnout guide</a> covers pacing in more detail. If a week goes badly, the
+    <a href="{{ '/resources/hard-week/' | relative_url }}">hard week page</a> covers what to check
+    and when to rest.</p>
   </div>
 </details>
 
 <details class="faq__item">
   <summary>What is StripScore and should I obsess over it?</summary>
   <div class="faq__body">
-    <p>It's your ongoing ranking score. Stripchat describes it as depending on several
+    <p>It is your ongoing ranking score. Stripchat describes it as depending on several
     factors, with revenue (roughly 50–80% on its page) plus profile and broadcast quality
     making up the rest. Chase the inputs — pricing, conversion, retention, a complete
-    profile — rather than the number. There's no penalty for taking days off. The
+    profile — rather than the number. There is no penalty for taking days off. The
     <a href="{{ '/guides/starter/understanding-stripscore/' | relative_url }}">StripScore
     guide</a> breaks down each factor.</p>
   </div>
@@ -130,7 +151,7 @@ next_steps:
 <details class="faq__item">
   <summary>How long until it works?</summary>
   <div class="faq__body">
-    <p>Longer than the people selling courses imply, and less long than it feels in week
+    <p>Longer than the people selling courses suggest, and shorter than it feels in week
     two. Give it a full quarter of consistent, reviewed sessions before you judge the
     results — and judge revenue per hour, not one bad night. The
     <a href="{{ '/guides/starter/30-day-launch-plan/' | relative_url }}">30-day launch plan</a>
@@ -147,7 +168,7 @@ next_steps:
 <details class="faq__item">
   <summary>Can people find out who I am?</summary>
   <div class="faq__body">
-    <p>It's possible, and no setting guarantees otherwise. Reduce the seams between your
+    <p>It is possible, and no setting guarantees otherwise. Reduce the seams between your
     work and personal life. Use a separate email, phone number, payment account and
     username. Check your room for identifying details before you broadcast. Use
     geo-blocking for places where being recognised would be dangerous. Remember that a
@@ -161,17 +182,19 @@ next_steps:
   <summary>What if someone records me?</summary>
   <div class="faq__body">
     <p>Assume anything you broadcast can be recorded, because it can. Decide in advance
-    what you're comfortable with being permanent, and price accordingly. The platform has
+    what you are comfortable with being permanent, and price accordingly. The platform has
     recording controls, but they reduce risk rather than remove it. The
     <a href="{{ '/guides/starter/legal-privacy-safety/' | relative_url }}">privacy and safety
-    guide</a> covers what to do next.</p>
+    guide</a> covers what to do next, and the
+    <a href="{{ '/resources/recordings-and-consent/' | relative_url }}">recordings and consent
+    reference</a> explains the Record Show switch.</p>
   </div>
 </details>
 
 <details class="faq__item">
   <summary>Can I refuse a request?</summary>
   <div class="faq__body">
-    <p>Always, and without apologising. "Not my thing — here's what I do instead" is a
+    <p>Always, and without apologising. "Not my thing — here is what I do instead" is a
     complete sentence. Models who enforce boundaries cleanly keep rooms longer than models
     who get talked into things they resent. The
     <a href="{{ '/guides/intermediate/chat-moderation/' | relative_url }}">chat moderation guide</a>
@@ -189,10 +212,12 @@ next_steps:
   <summary>Do I need special equipment?</summary>
   <div class="faq__body">
     <p>No. A phone or laptop with a decent camera, a wired connection, one light and a
-    microphone you've actually tested will get you started. Audio matters more than video:
+    microphone you have actually tested will get you started. Audio matters more than video:
     viewers forgive a soft image and never forgive crackle. The
     <a href="{{ '/guides/starter/equipment-tech-setup/' | relative_url }}">equipment and
-    tech setup guide</a> shows the minimum that works.</p>
+    tech setup guide</a> shows the minimum that works. If something is not working, the
+    <a href="{{ '/resources/stream-troubleshooting/' | relative_url }}">stream troubleshooting
+    decision tree</a> starts from the symptom.</p>
   </div>
 </details>
 
@@ -208,7 +233,7 @@ next_steps:
     <p>That is your call, and plenty of models build an audience without it. What matters
     is that your profile is honest about what viewers will get, so the people who arrive
     are the ones who want <em>your</em> show. Misleading presentation produces bad
-    reviews and chargebacks. The
+    reviews and refund complaints. The
     <a href="{{ '/guides/staying-safe/online/streaming-without-your-face/' | relative_url }}">streaming
     without showing your face guide</a> covers framing, masks, avatars and the VTuber
     rules, and the
@@ -232,7 +257,7 @@ next_steps:
 </div>
 
 <div class="resources-tools__empty" data-faq-empty hidden>Nothing matched that word. Try a
-broader search, or clear the box to see all thirteen questions again.</div>
+broader search, or clear the box to see all fourteen questions again.</div>
 
 <p class="callout"><strong>Still stuck?</strong> The <a href="{{ '/guides/starter/' | relative_url }}">starter
 series</a> answers most of this in depth, and the

@@ -105,4 +105,4 @@ predict.
 - Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
 - Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).
-- Stripchat Help Centre — [How much is a Stripchat token price: value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

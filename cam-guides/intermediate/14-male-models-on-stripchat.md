@@ -7,7 +7,7 @@ related:
   - tokens-pricing-tip-menu
   - offer-architecture
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-04-17
 ---
 # I14. Male Models on Stripchat: Category and Pricing
@@ -22,7 +22,7 @@ Stripchat uses the gender on your model account to decide which section your pro
 
 The field is not a marketing choice you can edit. Check it before you build a profile around a section. If it is wrong, ask Support.
 
-The Guys section is a place on the site. It tells a viewer where you sit, not what your show is.
+The Guys section is a place on the site. It tells a viewer where you sit, not what your show is. The [persona and positioning guide]({{ '/guides/intermediate/persona-brand-positioning/' | relative_url }}) covers the rest of the position, and the [getting discovered guide]({{ '/guides/starter/getting-discovered/' | relative_url }}) covers the words and tags that help a viewer find you.
 
 ## The contest rankings are separate
 
@@ -85,7 +85,7 @@ The New Model Promotion gives a new model up to 30 days and 80 streaming hours i
 
 ## Build an audience, one habit at a time
 
-- **Publish a schedule you can keep.** The Broadcast Schedule widget sits in My Profile, and Stripchat shows your times in each viewer's time zone.
+- **Publish a schedule you can keep.** The Broadcast Schedule widget sits in My Profile. Add your time zone.
 - **Ask for Favorites.** Stripchat says a user who adds you to Favorites sees you on their index page when you go online.
 - **Post to Feed and write custom panels.** A panel holds text, an image and a link, and answers a question once.
 - **Turn up for the same slot for a month.** Consistency is a choice, not a rule, and it is not worth your health.

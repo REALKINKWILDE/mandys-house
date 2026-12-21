@@ -94,8 +94,7 @@ room or profile. Keep the traffic moving 1 way: from social, toward your Stripch
 
 ## What comes next
 
-Part 7 shows how to take 1 shoot and turn the shoot into a week of posts without shooting
-again.
+Part 7 shows [how to take 1 shoot and turn the shoot into a week of posts](/news/seo-marketing-part-7-repurposing-one-shoot-into-ten-posts/) without shooting again.
 
 ## Checklist
 

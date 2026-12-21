@@ -30,9 +30,9 @@ The next-stream line is the most useful sentence of the stream. "I am live again
 Thursday at 21:00" gives someone a time and a reason. Without the line, you rely on the
 viewer remembering that you exist.
 
-Your Broadcast Schedule supports the line. Publish your hours in your profile, and
-Stripchat shows the hours in each viewer's time zone. Viewers can also choose "Notify when
-online" to receive an email and a push notification. Getting people back for the next stream is covered in [turning first-time viewers into regulars](/guides/starter/retention-community/).
+Your Broadcast Schedule supports the line. Publish your hours in your profile and state
+your time zone. Viewers can also choose "Notify when online" to receive an email and a
+push notification. Getting people back for the next stream is covered in [turning first-time viewers into regulars](/guides/starter/retention-community/).
 
 ## Stop while the room still has energy
 
@@ -83,6 +83,8 @@ mention the end time when you start, so nobody is surprised.
 Decide the finish time when you plan the stream, and tell the room at the start. If the
 session is going well, you can still finish on time and tell people you will stay longer
 next week. A promise about next week is easier to keep than an extra hour nobody planned.
+The schedule you keep is covered in [how to pick a schedule you can actually
+keep](/news/how-to-pick-a-schedule-you-can-actually-keep/).
 
 ## Common mistakes
 

@@ -4,14 +4,14 @@ level: intermediate
 order: 2
 subtitle: "Design how money moves through your room, instead of hoping for tips."
 description: "Build an offer ladder from free chat to private shows, albums and Fan Club tiers, with a price, a description and one clear next step at each rung."
-reading_time: 13
+reading_time: 12
 related:
   - tokens-pricing-tip-menu
   - advanced-pricing
   - converting-viewers
   - fanclub-recurring-revenue
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-04-17
 ---
 A room with one price gives an interested viewer nowhere to go. A viewer who tips 20 tokens tonight has no way to spend 200 next month. An offer ladder fixes both problems, because each rung offers something different at a different price.
@@ -75,12 +75,7 @@ Lovense and Kiiroo toys connect in the Interactive Toys panel of the broadcastin
 
 Extensions live in the Extensions Library on the broadcasting page. You install one, enable its switch, and it appears in the room.
 
-- **Welcome Bot** sends a custom message to new visitors and takes up to 6 messages, one per user type. It does not message users in invisible mode.
-- **Tip Reaction Bot** thanks tippers and each new King, and it skips anonymous tips.
-- **Announcement Bot** sends recurring messages about the Tip Menu, the toy, or Private and Exclusive Private shows.
-- **Wheel of Fortune** lets you build up to 3 wheels with 4 to 20 activities and a price per spin.
-- **Polls** takes 2 to 5 options, runs for up to 10 minutes, and can charge for a vote. Only registered users can vote, and results are anonymous.
-- **Reactions** lets viewers send paid animated reactions, and **Battleship** lets users with tokens take a shot at a prize.
+The 3 bots send messages you write, the Wheel of Fortune sells a spin at a price you set, Polls asks the room a question, Reactions lets viewers send paid animations, and Battleship lets users with tokens take a shot at a prize. The [toys and extensions guide]({{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}) lists the limits, prices and setup for each tool.
 
 Stripchat describes extensions as tools to engage viewers. It does not present them as a guarantee of income. We recommend testing 1 on a quiet stream and keeping the ones your room uses.
 

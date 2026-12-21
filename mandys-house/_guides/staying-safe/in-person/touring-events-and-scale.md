@@ -6,7 +6,7 @@ stage: advanced
 order: 3
 subtitle: "When the risk multiplies because you are the one travelling."
 description: "Touring and events bring several meetings in an unfamiliar city. How to plan travel, check-ins, money and a way home that you control."
-reading_time: 9
+reading_time: 8
 layout: guide-safety
 related:
   - meeting-someone-for-the-first-time
@@ -111,7 +111,7 @@ At a certain scale, help makes sense. Help also adds people who know your moveme
 - **Do not accept cash for a platform show.** Stripchat prohibits non-token payments for platform activity.
 - **Download your payout report** after the trip. Stripchat's Help Centre explains how to select a period in Payments History and send the report to your email.
 
-The starter guide on [keeping records of travel and income]({{ '/guides/starter/money-payouts-burnout/' | relative_url }}) covers tax and burnout too.
+The starter guide on [money, payouts and burnout]({{ '/guides/starter/money-payouts-burnout/' | relative_url }}) covers records, tax and rest.
 
 ## Health, insurance and medication
 

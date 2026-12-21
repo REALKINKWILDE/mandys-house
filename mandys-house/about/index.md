@@ -9,7 +9,7 @@ eyebrow: "About"
 portrait: /assets/images/lifestyle/model-studio.jpg
 portrait_alt: "Stock photograph: a smiling woman in a black blazer works at a laptop on a white desk in a bright room. Not a member of the team."
 portrait_alt_dark: "Stock photograph: a woman talks into a broadcast microphone on a boom arm at a desk with monitors and an RGB keyboard at night. Not a member of the team."
-portrait_caption: "Stock photograph, not the founder. See terms."
+portrait_caption: "Stock photograph, not the founder. The terms and disclaimer explain stock imagery."
 meta:
   - "Founded 2025"
   - "By a former cam model"
@@ -28,9 +28,9 @@ next_steps:
 ---
 
 <p class="standfirst">Mandy’s House exists for one reason: to keep people safe while
-they make adult content online. It is built for the specific risks of webcamming, and it
-covers <strong>one platform at a time — Stripchat, plus the My.Club pathway that connects to
-it</strong> — because general advice about "camming" is usually wrong in the specifics.</p>
+they make adult content online. It is built for the specific risks of webcamming. It
+covers <strong>two platforms, kept separate: Stripchat for live work, and My.Club as a
+subscription pathway</strong>. General advice about "camming" is usually wrong in the specifics.</p>
 
 ## How this started
 
@@ -57,7 +57,7 @@ about how much effort this work takes.
     width=1400
     height=600
   %}
-  <figcaption>Illustrative photography: the house style.</figcaption>
+  <figcaption>Stock photography, not the team. The <a href="{{ '/terms/' | relative_url }}">terms and disclaimer</a> explain stock imagery.</figcaption>
 </figure>
 
 <section class="about-band bleed">
@@ -75,8 +75,8 @@ value, its ranking signals, its payout mechanics and its rules are not interchan
 anyone else's. A guide that hops between five sites has to hedge every sentence, and hedged
 advice is useless when you are deciding what to do in your first month.
 
-So every guide here is grounded in how Stripchat actually works, sourced from the platform's
-own documentation and checked against it.
+So every Stripchat guide here is grounded in how Stripchat actually works, sourced from the
+platform's own documentation and checked against it.
 
 My.Club is a separate subscription platform. It has its own operator, its own rules and its
 own payouts. It appears here because a Stripchat account can connect to it, and it is kept in
@@ -91,7 +91,7 @@ contribute to it.
 
 ## Who writes it
 
-Some working Stripchat models — people I've helped over the years — look over drafts where
+Some working Stripchat models, people I have helped over the years, look over drafts where
 they can. They stay anonymous, for the same reason this site exists: their safety comes
 before our marketing.
 
@@ -106,9 +106,9 @@ will not take no for an answer.
 
 ## Meet who runs Mandy’s House
 
-Each profile below says what that person does here, what they write about, and how to
-reach them. Working models who look over drafts stay anonymous. Their names and stage names
-are not published here or in the guides.
+The profile below says what Stephen does here, what he writes about, and how to reach him.
+Working models who look over drafts stay anonymous. Their names and stage names are not
+published here or in the guides.
 
 {% include people.html %}
 
@@ -128,18 +128,18 @@ are not published here or in the guides.
 
 ## How the guides are made
 
-- **Primary sources first.** Stripchat's own Support Center and model-facing documentation
+- **Primary sources first.** Stripchat's own Help Centre and model-facing documentation
   are the starting point for anything factual: token values, payouts, ranking inputs, feature
   behaviour, rules. Claims about the platform carry a "checked on" date, and they are
   re-checked when the platform changes.
 - **Then the people doing the work.** The founder's own two years on cam, plus feedback
-  from working models who stay anonymous, fill in the unwritten parts: what a feature feels
-  like in use, where the friction is, what actually converts.
+  from some working models, who stay anonymous, fill in the unwritten parts. They describe
+  how a feature feels in use, where the friction is, and what a rule does to a real room.
 - **Then a second pass for scepticism.** If a claim can't be traced to a primary source, it is
   framed as opinion or left out. Where a number is a range, you get the range, not a fabricated
   precise figure.
-- **Then it gets checked where it can be.** Anything about pricing, scripting or layout that
-  a working model can check is reviewed before it is written up as advice.
+- **Then it gets checked where it can be.** If a working model has time to read a draft,
+  they check the pricing, scripting or layout in it.
 
 **What we won't do:** invent earnings screenshots, make up "average model income" statistics,
 or pretend a tactic works universally. If something depends on your body,
@@ -149,7 +149,7 @@ your market, your timezone or your tolerance for a particular kind of work, the 
 
 **Independence.** No brand pays for coverage, placement or a link. There are no affiliate
 links on this site. If that ever changes, it will be disclosed on the page where it appears,
-in plain language, above the fold.
+in plain language, at the top of the page.
 
 **Corrections.** Platform rules, fees and features change. When something here is wrong, it
 gets fixed rather than quietly deleted. Time-sensitive claims are dated, and
@@ -163,7 +163,7 @@ compliance rules depend on where you live; the guides tell you what to ask an ac
 lawyer, not what your answer is.
 
 **No dark patterns.** No email walls, no pop-ups, no "sign up to read the rest", no
-tracking pixels and no ad networks. Any newsletter signup is free and optional, with double
+tracking pixels and no ad networks. The newsletter signup is free and optional, with double
 opt-in and one-click unsubscribe. This site uses one privacy-friendly analytics script
 (Umami Cloud) to count visits; it sets no cookies and builds no cross-site profile. The
 [privacy policy]({{ '/privacy/' | relative_url }}) explains what it records.
@@ -178,8 +178,8 @@ It is also not a place to find explicit content. There is no explicit imagery or
 
 ## Who it's for
 
-Adults, 18 and over, who are considering or already doing this work on Stripchat — and who
-would rather read the manual than learn everything the hard way.
+Adults, 18 and over, who are considering or already doing this work on Stripchat or My.Club —
+and who would rather read the manual than learn everything the hard way.
 
 The project started with a focus on women's safety. The guides are written for anyone doing
 the work: solo performers, couples, trans and non-binary models, men, and people of every

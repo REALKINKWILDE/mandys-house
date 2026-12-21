@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Stripchat resources for new models"
-description: "Free quick-reference resources for Stripchat models: glossary, first-week checklist, FAQ, tip-menu templates, planners and calculators."
+description: "Stripchat reference for models: glossary, FAQ, checklists, Tip Menu and Goal templates, payout, recording, takedown, appeal and troubleshooting pages, plus tools."
 permalink: /resources/
 ---
 {%- assign starters = site.guides | where: 'level', 'starter' | sort: 'order' -%}
@@ -19,8 +19,8 @@ permalink: /resources/
         <p class="opener__kicker">Reference</p>
         <h1 class="opener__title">Stripchat resources for new models</h1>
         <p class="opener__lede">
-          The things you'll want to look up rather than read end to end: what a word means, what to
-          do in your first week, and the questions that come up again and again.
+          The things you will want to look up rather than read end to end: what a word means, what
+          to do in your first week, and the questions that come up again and again.
         </p>
       </div>
     </div>
@@ -34,7 +34,7 @@ permalink: /resources/
             <use href="#i-book"></use>
           </svg>
           <h2>Glossary</h2>
-          <p>Every platform term, from StripPoints to chargebacks, defined in plain English.</p>
+          <p>Platform terms, from StripPoints to chargebacks, defined in plain English.</p>
           <span class="resource-card__go"
             >Open the glossary
             <svg class="icon icon--xs" aria-hidden="true">
@@ -69,7 +69,7 @@ permalink: /resources/
             official safety routes.
           </p>
           <span class="resource-card__go"
-            >Open the page
+            >Open the support page
             <svg class="icon icon--xs" aria-hidden="true">
               <use href="#i-arrow"></use>
             </svg>
@@ -82,7 +82,7 @@ permalink: /resources/
             <use href="#i-spark"></use>
           </svg>
           <h2>FAQ</h2>
-          <p>The questions new models ask most, answered without the fluff.</p>
+          <p>Short answers to the questions new models ask most.</p>
           <span class="resource-card__go"
             >Open the FAQ
             <svg class="icon icon--xs" aria-hidden="true">
@@ -162,7 +162,7 @@ permalink: /resources/
             takedown route.
           </p>
           <span class="resource-card__go"
-            >Open the guide
+            >Open the reference
             <svg class="icon icon--xs" aria-hidden="true">
               <use href="#i-arrow"></use>
             </svg>
@@ -286,7 +286,7 @@ permalink: /resources/
           </svg>
           <h2>Tools</h2>
           <p>
-            Three privacy-first tools: a token calculator, a real-net monthly calculator and a tip
+            Three privacy-first tools: a token calculator, a revenue per hour calculator and a tip
             menu builder. Nothing is saved.
           </p>
           <span class="resource-card__go"
@@ -316,7 +316,7 @@ permalink: /resources/
 
     <section class="section" aria-labelledby="start-title">
       <header class="section__head">
-        <p class="eyebrow">If you're brand new</p>
+        <p class="eyebrow">If you are brand new</p>
         <h2 class="section__title" id="start-title">Read these three first</h2>
       </header>
       <ol class="related__list">
@@ -329,6 +329,10 @@ permalink: /resources/
           </li>
         {%- endfor %}
       </ol>
+      <p class="muted">
+        The full curriculum is in <a href="{{ '/guides/' | relative_url }}">the guides</a>. If you
+        have a specific problem, start from <a href="{{ '/topics/' | relative_url }}">topics</a>.
+      </p>
     </section>
 
     {% include testimonial.html %}

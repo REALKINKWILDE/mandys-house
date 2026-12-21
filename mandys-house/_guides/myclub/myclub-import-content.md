@@ -5,7 +5,7 @@ pathway: myclub
 order: 4
 subtitle: "Bring existing work across without breaking content, consent or platform rules."
 description: "Copy posts from Stripchat, OnlyFans or Fansly to My.Club, then review ownership, captions, watermarks, consent and prices."
-reading_time: 9
+reading_time: 10
 layout: guide-myclub
 related:
   - myclub-rules-privacy
@@ -13,7 +13,7 @@ related:
   - myclub-promotion-referrals
   - myclub-digital-twin
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-04-17
 ---
 A copy tool moves files, not your decisions about pricing, visibility or consent. An import can fill a club with 200 posts and still sell nothing, because a member needs a reason to join. Treat the copy as a first draft of your library, then review it before you promote the club.
@@ -58,8 +58,8 @@ OnlyFans and Fansly use the **Copy Content to My.Club** browser extension. The e
 {:.steps}
 
 1. **Sign in to both accounts** in the same browser. The tool needs an active session on My.Club and on OnlyFans or Fansly.
-2. **Install the Copy Content to My.Club extension** from the link in the My.Club help article.
-3. **Open the content copy page** at my.club/import/101, then click the extension icon in the browser toolbar. A green banner confirms that the copy can start.
+2. **Install the Copy Content to My.Club extension** from the link in the My.Club Help Centre article.
+3. **Open the content copy page** at my.club/transfer/101. Then click the extension icon in the browser toolbar. A green banner confirms that the copy can start.
 4. **Click Start Copy.** The extension then copies your content to My.Club.
 5. **Leave the browser open.** We recommend you keep both sessions active until the copy finishes.
 
@@ -69,7 +69,7 @@ If the copy stops or a post is missing, contact help@my.club and name the platfo
 
 ## Copy content from AVN Stars
 
-My.Club names AVN Stars on its import page, in its Monetization Guide and in 2 blog posts. The blog post "How to copy content from OnlyFans, Fansly, AVN Stars" describes the same Copy Content to My.Club browser extension for AVN Stars. That post is several years old, and it names Google Chrome only. The current Help Centre article covers OnlyFans and Fansly. Open the AVN Stars import page in your account to see the current method and which browsers it supports.
+My.Club names AVN Stars on its import page, in its Monetization Guide and in 2 blog posts. The blog post "How to copy content from OnlyFans, Fansly, AVN Stars" describes the same Copy Content to My.Club browser extension for AVN Stars. That post is several years old, and it names Google Chrome only. The current Help Centre article covers OnlyFans and Fansly. Open the [AVN Stars import page](https://my.club/import/starsavn) in your account to see the current method and which browsers it supports.
 
 If the page offers no route for your files, contact help@my.club before you look for another tool.
 
@@ -97,7 +97,7 @@ Check each post for these things before you share the club link:
 - **Ownership.** The post is your own work.
 - **Watermarks and logos.** No mark from another person or company, including the source platform.
 - **Other people.** Anyone in the post is a connected creator or has an approved release.
-- **Price and visibility.** My.Club's copy page does not say how it sets prices or who can see a copied post. Check both values on every post you intend to sell.
+- **Price and visibility.** An older My.Club blog post says paid content copies as paid and free content copies as free. The current Help Centre does not describe that mapping. My.Club's official club page also says free posts have been removed, apart from teasers. Check both values on every post you intend to sell.
 
 The [guide to ways to earn on My.Club]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}) covers pricing and the other earning features. When the posts are ready, you can announce them and share the club link.
 
@@ -133,6 +133,8 @@ The list of platforms and tools can change. At the time of this check, My.Club's
 
 If a platform you use is missing, contact help@my.club. Do not look for a workaround that needs your login details on another site.
 
+When the library is ready, [your first 30 days on My.Club]({{ '/guides/myclub/your-first-30-days-on-myclub/' | relative_url }}) sets out the posts, prices and messages for the first month.
+
 ## Checklist
 
 - [ ] Documents submitted for approval.
@@ -151,8 +153,9 @@ If a platform you use is missing, contact help@my.club. Do not look for a workar
 ## Sources
 
 - My.Club — [Transfer content from Stripchat](https://my.club/import/100) (checked 17 December 2026).
-- My.Club — [Transfer content from popular platforms](https://my.club/import/101) (checked 17 December 2026).
+- My.Club — [Transfer content from popular platforms](https://my.club/import/101) and [Transfer content from AVN Stars](https://my.club/import/starsavn) (checked 17 December 2026).
 - My.Club — [Monetization Guide](https://my.club/guide) (checked 17 December 2026).
+- My.Club — [Official club](https://my.club/myclub) (free posts removed, apart from teasers; checked 18 December 2026).
 - My.Club Blog — [6 steps to get started on My.Club](https://my.club/blog/6-steps-to-get-started-on-my-club/) and [How to copy content from OnlyFans, Fansly, AVN Stars](https://my.club/blog/how-to-copy-content-from-onlyfans-fansly-avnstars/) (checked 17 December 2026).
 - My.Club Help Centre — [How can I copy content from OnlyFans / Fansly to My.Club?](https://help.my.club/hc/en-us/articles/4406224279697-How-can-I-copy-content-from-OnlyFans-Fansly-to-My-Club) (checked 17 December 2026).
 - My.Club Help Centre — [My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) and [Community Guidelines](https://help.my.club/hc/en-us/articles/20015411587857-Community-Guidelines) (checked 17 December 2026).

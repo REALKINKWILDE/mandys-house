@@ -19,9 +19,9 @@ next_steps:
     url: "/resources/faq/"
     note: "Short answers on money, safety, equipment and getting seen."
 ---
-Platform vocabulary is half the barrier when you're new. This is the working definition I
+Platform vocabulary is half the barrier when you are new. This is the working definition I
 use throughout the guides. Where something is platform-specific and changeable, I say so —
-Stripchat's own help centre is always the final word.
+Stripchat's own Help Centre is always the final word.
 
 <div class="resources-tools" data-glossary-toolbar>
   <div class="resources-tools__search">
@@ -30,7 +30,7 @@ Stripchat's own help centre is always the final word.
       id="glossary-search"
       type="search"
       name="q"
-      placeholder="Search terms, e.g. chargeback"
+      placeholder="Search terms, for example chargeback"
       autocomplete="off"
       data-glossary-search
     >
@@ -66,7 +66,10 @@ Stripchat's own help centre is always the final word.
   <dd>The virtual currency viewers spend. Stripchat states that <strong>1 token = USD 0.05 to
   the model</strong>. Every price you set is really a token price, so convert before you
   decide whether a number sounds worth it. The
-  <a href="{{ '/guides/starter/how-stripchat-works/' | relative_url }}">how Stripchat works guide</a> walks through what that means for earnings.</dd>
+  <a href="{{ '/tools/token-calculator/' | relative_url }}">token calculator</a> converts any
+  token count, and the
+  <a href="{{ '/guides/starter/how-stripchat-works/' | relative_url }}">how Stripchat works guide</a>
+  walks through what that means for earnings.</dd>
 
   <dt id="stripscore">StripScore</dt>
   <dd>Your ongoing ranking score. Stripchat describes it as depending on several factors
@@ -77,27 +80,30 @@ Stripchat's own help centre is always the final word.
 
   <dt id="strippoints">StripPoints</dt>
   <dd>A separate leaderboard currency tied to contests and standings over time. It is
-  <em>not</em> your StripScore and it doesn't directly buy placement.</dd>
+  <em>not</em> your StripScore and it does not directly buy placement.</dd>
 
   <dt id="revenue-per-hour">Revenue per hour</dt>
   <dd>Exactly what it sounds like: tokens earned divided by hours broadcast. It is the
-  StripScore input you can change most directly, so we recommend measuring it: a shorter,
-  better hour usually beats a long, empty one.</dd>
+  StripScore input you can change most directly, so we recommend measuring it with the
+  <a href="{{ '/tools/revenue-per-hour/' | relative_url }}">revenue per hour calculator</a>.</dd>
 
   <dt id="payout-threshold">Payout threshold</dt>
-  <dd>The minimum balance you must reach before you can withdraw. Thresholds and schedules
-  vary by method and region — check your earnings page rather than trusting a forum post.</dd>
+  <dd>The minimum balance you must reach before Stripchat schedules a payout. Thresholds and
+  schedules vary by method and region. Check Payment Settings rather than trusting a forum
+  post, and see the
+  <a href="{{ '/resources/payout-methods/' | relative_url }}">payout methods reference</a>
+  for each method.</dd>
 
   <dt id="chargeback">Chargeback</dt>
   <dd>When a viewer's bank reverses a payment. Stripchat says models are fully protected
   from chargebacks, but it reserves the right to deduct tokens in cases of fraud or an
-  unresolved complaint about a show that was promised and not delivered. At scale it's a
+  unresolved complaint about a show that was promised and not delivered. At scale it is a
   compliance problem as well as a money one.
   <a href="{{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}">Clear menu terms</a>, honest descriptions and consistent behaviour are your
   defence.</dd>
 
   <dt id="offline-tips">Offline tips</dt>
-  <dd>Tips that arrive while you're not broadcasting. They're real income and they don't
+  <dd>Tips that arrive while you are not broadcasting. They are real income and they do not
   cost you any stream hours.</dd>
 
   <dt id="referral">Referral</dt>
@@ -119,23 +125,30 @@ Stripchat's own help centre is always the final word.
   items say what happens, not just what it costs — "spin the wheel (30 tk)" is clearer than
   "wheel — 30 tk". The
   <a href="{{ '/resources/tip-menu-templates/' | relative_url }}">Tip Menu templates</a> show
-  four menus priced in tokens.</dd>
+  four menus priced in tokens, and the
+  <a href="{{ '/tools/tip-menu-builder/' | relative_url }}">Tip Menu builder</a> loads them
+  into an editable list.</dd>
 
   <dt id="goal">Goal</dt>
   <dd>A visible target viewers can tip toward. It gives a room a shared purpose and makes
   small tips feel like progress. Up to 5 Goals can be queued before a stream. A completed
   Goal you do not perform is a violation, and editing a Goal just before it completes counts
-  as misleading.</dd>
+  as misleading. The
+  <a href="{{ '/resources/goal-progression-templates/' | relative_url }}">Goal progression templates</a>
+  have printable ladders.</dd>
 
   <dt id="epic-goal">Epic Goal</dt>
-  <dd>A longer-running goal that can keep accumulating, including while you're offline.
+  <dd>A longer-running goal that can keep accumulating, including while you are offline.
   Stripchat says an Epic Goal starts at 2,000 tokens, stays visible while you are offline,
   and counts only tokens sent from the Epic Goal section. The begging rule exempts Epic
   Goals, so a named project is allowed there.</dd>
 
   <dt id="private-show">Private show</dt>
-  <dd>One-to-one paid time at your per-minute rate. Your private-show rating is a factor
-  in your score, so a rushed cheap private can cost more than it earns.</dd>
+  <dd>One viewer paying by the minute at your per-minute rate. Spies can watch if you
+  allow spying. Your private-show rating is a factor
+  in your score, so a rushed cheap private can cost more than it earns. The
+  <a href="{{ '/resources/private-shows-and-cam2cam/' | relative_url }}">private show reference</a>
+  compares Private, Exclusive Private, Spy and Cam2Cam.</dd>
 
   <dt id="private-show-rating">Private show rating</dt>
   <dd>A rating viewers give to your Private shows. Stripchat says it becomes visible
@@ -173,7 +186,9 @@ Stripchat's own help centre is always the final word.
   <dt id="record-show">Record Show</dt>
   <dd>The switch in My Show Controls that lets viewers record your public show at a price
   per minute you set. A camera icon marks who is recording, the recording stops for everyone
-  when a Private starts, and the top quality is 720p.</dd>
+  when a Private starts, and the top quality is 720p. The
+  <a href="{{ '/resources/recordings-and-consent/' | relative_url }}">recordings and consent
+  reference</a> covers the switch, the limits and consent.</dd>
 
   <dt id="extensions">Extensions</dt>
   <dd>Installable room tools in the Extensions Library on the broadcasting page. They include
@@ -193,7 +208,9 @@ Stripchat's own help centre is always the final word.
 
   <dt id="tip-menu-preset">Tip Menu preset</dt>
   <dd>A saved Tip Menu kept in your Tip Menu panel. Stripchat lets you save up to 5 presets
-  and edit them at any time, so one menu can be used again without rebuilding the list.</dd>
+  and edit them at any time, so one menu can be used again without rebuilding the list. Use
+  the <a href="{{ '/tools/tip-menu-builder/' | relative_url }}">Tip Menu builder</a> to draft
+  one.</dd>
 
   <dt id="spy-show">Spy show <span id="spy-mode">(also called spy mode)</span></dt>
   <dd>Other viewers watching a private show without chatting, if you allow it. Stripchat
@@ -208,8 +225,8 @@ Stripchat's own help centre is always the final word.
   <dd>A show with a fixed entry price rather than a per-minute rate.</dd>
 
   <dt id="fan-club">Fan Club</dt>
-  <dd>A subscription with up to three tiers you define. It's the closest thing to
-  predictable, recurring revenue on the platform. The
+  <dd>A subscription with up to three tiers you define. It is a way to build recurring
+  revenue on the platform. The
   <a href="{{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}">Fan Club guide</a> covers tiers you can deliver every month.</dd>
 
   <dt id="content-album">Content album</dt>
@@ -225,8 +242,8 @@ Stripchat's own help centre is always the final word.
 
 <dl class="glossary">
   <dt id="topic">Topic</dt>
-  <dd>A short statement of what your room is about. It's visible to viewers and used by the
-  platform, so it's worth writing properly rather than leaving blank.</dd>
+  <dd>A short statement of what your room is about. It is visible to viewers and used by the
+  platform, so it is worth writing properly rather than leaving blank.</dd>
 
   <dt id="tag">Tag</dt>
   <dd>A keyword attached to your profile or broadcast that helps viewers find you. Use the
@@ -300,12 +317,12 @@ Stripchat's own help centre is always the final word.
   and Privacy.</dd>
 
   <dt id="lurker">Lurker</dt>
-  <dd>A viewer who watches without chatting or spending. Most of your audience, most of the
-  time. Greeting them badly is the fastest way to keep them that way.</dd>
+  <dd>A viewer who watches without chatting or spending. Greet them; some become
+  regulars.</dd>
 
   <dt id="regular">Regular</dt>
-  <dd>A viewer who returns on a rhythm. Worth far more than a hundred passing viewers,
-  which is why retention work compounds. The
+  <dd>A viewer who returns on a rhythm. Retention work compounds, which is why regulars
+  matter. The
   <a href="{{ '/guides/starter/retention-community/' | relative_url }}">retention guide</a> turns that into a routine.</dd>
 </dl>
 
@@ -354,9 +371,9 @@ Stripchat's own help centre is always the final word.
 
   <dt id="kyc">KYC</dt>
   <dd>"Know your customer" — the identity and anti-money-laundering checks payment
-  providers run. It's why your payout name must match your ID.</dd>
+  providers run. It is why your payout name must match your ID.</dd>
 
-  <dt id="geoblock">Geoblock</dt>
+  <dt id="geoblock">Geo-blocking</dt>
   <dd>Blocking your stream in specific countries or regions, usually to keep it away from
   where you live or where your family is. The
   <a href="{{ '/guides/starter/legal-privacy-safety/' | relative_url }}">privacy guide</a> covers what a block can and cannot hide.</dd>
@@ -369,7 +386,9 @@ Stripchat's own help centre is always the final word.
   <dt id="dmca">DMCA</dt>
   <dd>The copyright takedown process. It matters to you in two directions: protecting your
   own content from reposting, and not using other people's music or footage without
-  permission.</dd>
+  permission. The
+  <a href="{{ '/resources/takedown-and-leaks/' | relative_url }}">takedown and leak response pack</a>
+  has a first-hour checklist and request fields.</dd>
 
   <dt id="model-release">Model release</dt>
   <dd>A signed consent form from anyone else who appears on camera. No release, no
@@ -439,7 +458,7 @@ Stripchat's own help centre is always the final word.
 
   <dt id="obs">OBS</dt>
   <dd>Open Broadcaster Software — free software for multi-source, scene-based broadcasts.
-  Optional, but it's how you get overlays, scenes and better encoding. The
+  Optional, but it is how you get overlays, scenes and better encoding. The
   <a href="{{ '/guides/starter/equipment-tech-setup/' | relative_url }}">cam setup guide</a> covers when you actually need it.</dd>
 
   <dt id="stream-key">Stream key</dt>

@@ -89,6 +89,8 @@ offer was clear often does.
 
 A viewer who trusts your schedule does not need a reminder to follow. The viewer arrives on
 the day.
+Follows, Friends and Fans are explained in [followers, friends and fans: the
+difference](/news/followers-friends-and-fans-the-difference/).
 
 ## Checklist
 

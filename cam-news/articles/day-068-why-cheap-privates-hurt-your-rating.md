@@ -23,7 +23,7 @@ Stripchat's [Private show rating](https://support.stripchat.com/hc/en-us/article
 
 Stripchat also lists Private show rating among the factors behind [StripScore](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it). Other factors include revenue, profile completeness, stream quality, Tip Menu, goals, topics and public albums.
 
-The rating is not only a display number. The rating affects a category and your ranking. The per-minute arithmetic for pricing above that 2-minute floor is in [Pricing Psychology 4: private pricing](/news/pricing-psychology-part-4-private-show-pricing-per-minute/).
+The rating is not only a display number. The rating feeds StripScore, and a rating between 4 and 5 can place you in the Best for Privates category. The per-minute arithmetic for pricing above that 2-minute floor is in [Pricing Psychology 4: private pricing](/news/pricing-psychology-part-4-private-show-pricing-per-minute/).
 
 ## What a low rate can change
 
@@ -39,13 +39,17 @@ A very low price also signals a cheap offer. Viewers arrive with low expectation
 
 ## The 6-month problem
 
-A rating is an average over 6 months, which has 3 effects:
+Stripchat's article says the Best for Privates category counts votes from the past 6 months. The article does not explain how the displayed average is calculated. Treat the 6-month figure as the category's window, not a rule about the average.
 
-- Bad sessions in month 1 pull the average down for 6 months.
-- Good sessions take as long to raise the average.
-- 1 great week cannot reset the average.
+The 6-month window still has 3 effects:
+
+- A weak start stays inside the category's 6-month window.
+- A good week does not quickly repair a low rating.
+- When your vote count is small, each new vote moves the average more.
 
 The 6-month window is the reason we recommend pricing carefully at the start, when your sample is small and each vote has more weight.
+What happens inside a session is in [a beginner's guide to private
+shows](/news/a-beginner-s-guide-to-private-shows/).
 
 ## What a low rate returns
 
@@ -60,7 +64,7 @@ Run the arithmetic at USD 0.05 per token:
 
 These figures use the token value Stripchat states for models. They are gross amounts before tax, and they are not earnings promises.
 
-Example: a 4-token rate returns USD 12 gross an hour. If that rate also produced an average rating of 3.6, you would have earned little. The rating affects your placement for 6 months.
+Example: a 4-token rate returns USD 12 gross an hour. If that rate also produced an average rating of 3.6, you would have earned little. A low rating can also keep you out of the Best for Privates category, which counts votes from the past 6 months.
 
 ## The one exception
 

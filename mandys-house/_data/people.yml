@@ -60,7 +60,7 @@
         - "Stripchat’s own documentation first. Details that change carry a checked date."
         - "Some working models, who stay anonymous, look over drafts where they can. Not every guide has had that read-through, and each guide’s Sources list says what was checked and when."
         - "Then a sceptical pass: an untraceable claim is framed as opinion or cut."
-        - "Anything about setup, pricing or layout that a working model can check is reviewed before it is written up as advice."
+        - "When a working model has time to read a draft, they check the setup, pricing or layout in it."
         - "Where I have not done something myself, I say so and check it with someone who has."
         - "Mistakes corrected when found. No earnings screenshots, no invented average income."
     - title: "Off the clock"
@@ -152,22 +152,18 @@
     messages that reach the contact page, including the harder ones about leaks, studios and
     chargebacks.
 
-    Some working models, who stay anonymous, look over drafts where they can. Not every guide
-    has had that read-through, and each guide’s Sources list says what was checked and when.
-    Anything about setup, pricing or layout that a working model can check is reviewed before
-    it is written up as advice. Where I have not done a thing myself, I say so and check it
-    with someone who has. When a guide is
-    wrong I fix it and date the review, and the method is set out in the
-    [editorial standards](/editorial/).
+    How I research a guide, and who checks it, is set out in the
+    [editorial standards](/editorial/). When a guide is wrong, I fix it and date the review.
 
-    If you are new, start with the [beginner guides](/guides/), and read the privacy pages
-    before you go live.
+    If you are new, start with the [starter guides](/guides/starter/), and read
+    [cam safety, privacy and legal basics](/guides/starter/legal-privacy-safety/) before you go
+    live.
   gallery_title: "In the house"
   gallery:
     - name: coffee
       alt: "Stock photograph: a bright home-office desk with a laptop, keyboard, coffee mug, notebook, phone and a small lamp."
       alt_dark: "Stock photograph: a dark overhead desk with a black coffee mug, wireless keyboard and the edge of a laptop on wood."
-      caption: "Reading first: every guide starts with the platform's own documentation."
+      caption: "Sources first: every guide is checked against the platform's own documentation."
     - name: accessories
       alt: "Stock photograph: a flat-lay of sunglasses, gold jewellery, lipstick, makeup brushes, a notebook and a cup of coffee on a white surface."
       alt_dark: "Stock photograph: a black podcast microphone in a shock mount above a dimly lit laptop keyboard."
@@ -180,7 +176,7 @@
     - name: "Telegram"
       icon: telegram
       url: "https://t.me/kinkwilde"
-      note: "Channel and questions"
+      note: "Personal channel and questions"
     - name: "Stripchat"
       icon: stripchat
       url: "https://stripchat.com/user/kinkwilde"

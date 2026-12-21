@@ -29,7 +29,7 @@ The current rules, checked on 17 December 2026:
 - If you change your payment settings on a Monday or a Tuesday, that week's payout is cancelled and you receive the payout the following week.
 - Each provider sets its own minimum, and the current table lists figures from no minimum up to USD 500.
 - Delivery time depends on the provider. Some methods arrive in seconds, while bank and card methods can take business days.
-- Card payouts are not available in every country. Where card payouts are available, the card must be one of the accepted types, and Stripchat does not accept MasterCard for card payouts.
+- Card payouts are not available in every country. Where card payouts are available, the card must be one of the accepted types, and the current payment article lists Visa credit and debit cards only.
 - On an independent account, payment goes to the Account Holder. The platform sets the Account Holder automatically and cannot change the Account Holder. A studio account is the route when someone else receives the money.
 - [Payment other than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) for platform activity is prohibited in both directions.
 

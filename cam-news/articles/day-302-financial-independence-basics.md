@@ -64,7 +64,7 @@ The goal of the meeting is a plan you understand. If an explanation is unclear, 
 
 Use the [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) for your income records. Stripchat's tax article says that models declare their own earnings and file their own returns, so keep those records with your own notes.
 
-For the yearly budget structure, read the [business model and strategy guide](/guides/advanced/business-model-strategy/). For a wider reference, see [Financial management](/guides/intermediate/financial-management/).
+For the yearly budget structure, read the [business model and strategy guide](/guides/advanced/business-model-strategy/). For a wider reference on the records to keep, see the [records, tax and payouts resource](/resources/tax-and-records/).
 
 ## What not to do
 

@@ -60,7 +60,7 @@ If revenue is the largest part, the levers are mostly money levers: pricing, con
 | Stream quality | Medium | Yes |
 | Private show rating | Medium | Yes |
 
-7 of those 8 items cost nothing but attention. All 8 items appear on the platform's own list, which makes the 8 items the most reliable advice available. The [profile fields that move StripScore most](/news/the-7-profile-fields-that-move-stripscore-most/) covers several of those items in detail.
+6 of those 8 items need attention rather than money. All 8 items appear on the platform's own list, which makes the 8 items the most reliable advice available. The [profile fields that move StripScore most](/news/the-7-profile-fields-that-move-stripscore-most/) covers several of those items in detail.
 
 ## Being findable by description
 

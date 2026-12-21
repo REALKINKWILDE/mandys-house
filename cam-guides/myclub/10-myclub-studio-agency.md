@@ -7,7 +7,7 @@ related:
   - myclub-import-content
   - studio-agency-operations
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-04-17
 ---
 # 10. My.Club Studio Account: Control and Payouts
@@ -114,7 +114,7 @@ My.Club gives help@my.club as the support address for studios and for creators.
 - My.Club's help articles cover the studio's tools. They do not describe how My.Club settles a dispute between a studio and a creator about the studio's own payments. Ask the support team what it can do.
 - If a studio withholds money it agreed to pay, keep your records and take local advice.
 
-My.Club's studio page says its support team answers at any hour at help@my.club. Ask for the answer in writing, and keep the thread. A clear summary with dates is easier for support to act on.
+My.Club's studio page promises 24/7 support, and the Help Centre gives help@my.club as the support address. Ask for the answer in writing, and keep the thread. A clear summary with dates is easier for support to act on.
 
 The [guide on studio and agency operations]({{ '/guides/advanced/studio-agency-operations/' | relative_url }}) covers contracts, hiring and exit terms in more detail.
 

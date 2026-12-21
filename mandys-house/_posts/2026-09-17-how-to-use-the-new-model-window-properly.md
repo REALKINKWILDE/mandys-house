@@ -39,6 +39,8 @@ Stripchat's article encourages models to use all 80 hours before the 30 days end
 not recommend chasing the ceiling. Long shifts to reach a number are a bad trade for your
 health, and a tired stream converts worse than a rested one. Work the hours you can
 sustain.
+What to do in the first hour is in [why your first stream should be
+short](/news/why-your-first-stream-should-be-short-and-what-to-do-in-it/).
 
 ## Prepare before you start broadcasting
 

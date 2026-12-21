@@ -67,7 +67,7 @@ A temporary discount has 2 limits on the Help Centre page. You can set 1 in each
 
 Book 1 hour in December for the year's results. Compare income for each hour before and after each change. Ask which change you would repeat and which one added work without adding income. Then write the list for next year.
 
-The [Advanced pricing guide](/guides/intermediate/advanced-pricing/) covers price ladders and how to test them.
+The [offer ladder guide](/guides/intermediate/offer-architecture/) covers how to order price steps and test them.
 
 ## Common mistakes
 

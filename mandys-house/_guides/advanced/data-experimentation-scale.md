@@ -29,9 +29,9 @@ Example: 6,000 tokens over a 4-hour stream gives 6,000 × USD 0.05 = USD 300, or
 Track these beside it:
 
 - **Average transaction value:** tokens ÷ paying viewers.
-- **Conversion rates by stage** (I7, A2).
-- **Retention and churn** (A3).
-- **Effective hourly profit:** net profit ÷ all hours, including preparation and admin (I10).
+- **Conversion rates by stage:** how many viewers move to the next stage ([viewer stages]({{ '/guides/advanced/lifecycle-conversion/' | relative_url }})).
+- **Retention and churn:** [returning viewers and renewals]({{ '/guides/advanced/retention-engineering/' | relative_url }}).
+- **Effective hourly profit:** net profit ÷ all hours, including preparation and admin.
 
 If a proposed change cannot plausibly move one of these numbers, it is not an experiment.
 

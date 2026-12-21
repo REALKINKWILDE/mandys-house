@@ -75,6 +75,8 @@ contest cannot replace the rest. The score factors are explained in [how to rank
 Contest winnings show on your earnings page under "Won in contest". Stripchat pays winnings
 on the payout schedule of the payment method you chose. If you cannot find a win, check the
 period filter on the earnings page before you contact support.
+The 4 systems are compared in [StripScore vs StripPoints vs
+contests](/news/stripscore-vs-strippoints-vs-contests-what-s-the-difference/).
 
 ## Common mistakes
 

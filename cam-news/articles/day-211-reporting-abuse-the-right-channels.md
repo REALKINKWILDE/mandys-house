@@ -5,7 +5,7 @@ updated: "2027-07-02"
 category: "Safety & Legal"
 status: "published"
 title: "Reporting abuse: the right channels"
-description: "Reporting to the wrong place is why nothing happens. Three systems handle abuse: the platform, its trust and safety team, and the police. Each does different work."
+description: "Reporting to the wrong place is why nothing happens. Three systems handle abuse: the platform, specialist support services and the police. Each does different work."
 ---
 # Reporting abuse: the right channels
 

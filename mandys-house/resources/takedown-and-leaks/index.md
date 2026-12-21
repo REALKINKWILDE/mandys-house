@@ -225,6 +225,9 @@ turns the controls into a routine.
 
 ## When you are ready for the next step
 
+If the event has shaken your routine, the [hard week page]({{ '/resources/hard-week/' | relative_url }})
+covers rest, scripts for a slow night and the official safety routes.
+
 Resolved rarely means every copy is gone. It usually means the accounts are
 blocked, the requests are filed, your log is current and you have decided what
 to keep chasing. Book one check a month. Keep the evidence folder. Ask for help

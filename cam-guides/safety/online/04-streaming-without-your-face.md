@@ -88,7 +88,7 @@ Voice is part of the category, and voice is the part an avatar cannot change. If
 
 Flirting Mode is Stripchat's non-nude mode for public shows. You switch it on at My Profile > Flirting Mode, and you can switch it off at any time. Stripchat places your room in the Flirting category while the mode is on.
 
-- **Nudity and sexual activity leave the public show.** They stay allowed in private shows, in private messages, and in photos and videos in your profile, Feed and custom panels.
+- **Nudity and sexual activity leave the public show.** They stay allowed in private shows (including Group, Ticket and Spy shows), in private messages, and in photos and videos in your profile, Feed and custom panels.
 - **Stream quality should be at least 720p.** Check the resolution before you switch the mode on.
 - **Toys are allowed only off camera**, with no sexual action in the show.
 - **Break the public-show rules and Stripchat disables the mode.**
@@ -133,13 +133,13 @@ A mirror, a glossy monitor or a window at night shows what the camera is not poi
 
 Stripchat sets your country from the document that issued your identity card. You cannot type a different country, but you can hide the flag in Settings and Privacy under Country Appearance. If more than one person is registered on the account, the flag follows the Account Holder's document.
 
-- **The age category** can be switched off in Settings and Country and Age.
+- **The age category** can be switched off in Settings > Country & Age.
 - **The language category** uses the languages you add to your profile, up to 3.
 - **A flag plus a language plus a small age band** narrows a country down to a region. Hiding the flag costs you discovery, so weigh that against the risk.
 
 ### Schedule, time zone and social accounts
 
-- **The Broadcast Schedule publishes your days and time slots** on your profile. Stripchat shows the schedule in each viewer's own time zone, so a fixed slot tells a regular your time zone.
+- **The Broadcast Schedule publishes your days and time slots** on your profile. Add your time zone, because a fixed slot can tell a regular your time zone.
 - **A social account** that links back to your real name, workplace, family or town shows a viewer who you are. Check the old posts and tagged photos before you link one.
 - **An old username** stays in search results beside your new name by default, and the old profile link still works. Stripchat lets you change the username once every 60 days, and the change screen has an option for a fresh start without the old name.
 

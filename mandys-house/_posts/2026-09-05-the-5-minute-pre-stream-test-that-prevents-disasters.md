@@ -85,6 +85,8 @@ and a wrong camera faster than the controls do.
 Run the same checks in the same order every time. A fixed order is quicker than a new
 plan each evening, and it stops you skipping the audio check because you are in a hurry.
 Keep the checklist beside your desk for the first 2 weeks.
+The wider setup is in [cam setup: camera, light and
+microphone](/guides/starter/equipment-tech-setup/).
 
 ## If you broadcast from a phone
 
@@ -122,4 +124,6 @@ in the first 10 seconds has a reason to say hello.
 - Stripchat Help Centre — [Recommended equipment](https://support.stripchat.com/hc/en-us/articles/4410727728657-Recommended-equipment) (checked 17 December 2026).
 - Stripchat Help Centre — [Broadcast resolution options](https://support.stripchat.com/hc/en-us/articles/4410740211729-Broadcast-Resolution-options) (checked 17 December 2026).
 - Stripchat Help Centre — [Camera access denied error](https://support.stripchat.com/hc/en-us/articles/4410734263057-Camera-access-denied-error) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I get the best stream quality?](https://support.stripchat.com/hc/en-us/articles/4410740124561-How-can-I-get-the-best-stream-quality) (checked 17 December 2026).
+- Stripchat Help Centre — [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).

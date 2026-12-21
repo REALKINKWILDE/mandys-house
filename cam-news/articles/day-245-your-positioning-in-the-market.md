@@ -44,8 +44,8 @@ A position excludes people, because "everyone" is not a position. A position nee
 specifics, and specifics feel risky to a model who wants to be liked most. Your first attempt will be wrong, and you correct the sentence by testing it rather
 than waiting for inspiration.
 
-Most accounts do not have a positioning problem, because the owner has a decision
-to make, and the 4 inputs below help with that decision.
+Most accounts do not lack a position. The owner has a decision to make, and the 4
+inputs below help with that decision.
 
 ## 4 inputs to use
 

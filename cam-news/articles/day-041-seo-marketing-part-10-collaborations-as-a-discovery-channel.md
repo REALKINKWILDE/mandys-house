@@ -116,7 +116,7 @@ feedback gets invited again. Terms and safety are covered in [collaborations: pa
 
 ## What comes next
 
-Part 11 is an honest look at "shadowbans", spam filters and what is actually documented.
+Part 11 is [an honest look at "shadowbans"](/news/seo-marketing-part-11-avoiding-shadowban-and-spam-traps/), spam filters and what is actually documented.
 
 ## Checklist
 

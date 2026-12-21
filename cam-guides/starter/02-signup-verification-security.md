@@ -6,7 +6,7 @@ related:
   - legal-privacy-safety
   - equipment-tech-setup
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-03-17
 ---
 # 2. Sign-Up, Age Verification & Account Security
@@ -40,7 +40,7 @@ Stripchat allows one username change every 60 days, and the new name must never 
 
 Verification confirms that the person on camera is an adult and that the account belongs to that person. Stripchat asks for a document photo and a live selfie during the process.
 
-- **Accepted documents.** Stripchat lists a passport, a national identity card, a driver's licence (including a learner or provisional licence) and a residence permit. Some countries accept their own cards, such as a voter card in Mexico.
+- **Accepted documents.** Stripchat lists a passport, a national identity card, a driver's licence (including a learner or provisional licence) and a residence permit. Stripchat also accepts country-specific cards in some places. Examples are the voter card in Mexico, photo cards in Australia and New Zealand, and the Ontario Photo Card in Canada. India accepts an Aadhaar card or a PAN card, and Nigeria accepts the NIN ID card.
 - **Both sides.** The system asks for a picture of the front and the back of the document, and it rejects a photo of a screen.
 - **Clear and current.** Your face and your details must be readable, the document must be in date, and the birth date must show on it.
 - **You holding the document.** Hold the document beside your face, with a handwritten note of the current date and your username in the frame.
@@ -53,6 +53,8 @@ Stripchat's help pages say the review of your documents usually takes up to 24 h
 A rejection names its reason in the Documents menu. Usual causes include a blurry photo, an expired document, a missing birth date, a cropped frame and details that do not match your ID. Fix the reason and upload the images again. If the Request Approval button will not respond, retype your name in the field, because Stripchat says the button becomes active again.
 
 If a second person will appear on camera, that person needs a separate set of documents approved on this account. Read [how to add a second model]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) before you begin.
+
+When your documents are approved, the [first-week checklist]({{ '/resources/first-week/' | relative_url }}) sets out the order for your first 7 days.
 
 ## Security: two-factor authentication and passwords
 
@@ -72,6 +74,8 @@ The app makes a new code every 30 seconds, and it issues codes on one phone only
 - **Store passwords in the manager**, so that the manager fills the login and you never type it into a note.
 - **Never share credentials.** Stripchat's rules say each registered person may access only their own account.
 
+If you also plan to use My.Club, remember that it has a separate login, verification and payout setup. Read [what My.Club is and how it sits beside Stripchat]({{ '/guides/myclub/what-is-myclub-for-stripchat-models/' | relative_url }}) and [how to connect My.Club to a Stripchat account]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}) before you link the accounts.
+
 ## Protect the email address and the recovery path
 
 Your email address controls the account, because password resets and payout links arrive there. Give the mailbox its own strong password and its own 2FA.
@@ -86,7 +90,7 @@ Your email address controls the account, because password resets and payout link
 - **Country display.** Stripchat sets the profile flag from the country that issued your identity document. You cannot type a different country, and the settings only let you show or hide the flag.
 - **Country and region blocking.** You can hide your profile from countries and regions in Settings and Privacy. A block is a visibility control, not anonymity: a VPN can bypass it and anyone can take a screenshot ([limits of privacy controls]({{ '/guides/starter/legal-privacy-safety/' | relative_url }})).
 - **Profile and gallery.** Read your profile as a stranger would, and remove any detail that points to your street or family.
-- **Chat settings.** Decide who may chat before the first stream, because Stripchat lets you restrict chat to registered users or open it to everyone.
+- **Chat settings.** Decide who may chat before the first stream. Stripchat can limit chat to registered users with a verified email, to users who have bought tokens or subscriptions, or open it to everyone.
 
 The [accounts and devices guide]({{ '/guides/staying-safe/online/accounts-devices-trail/' | relative_url }}) covers the recovery path in more detail. The [opsec guide]({{ '/guides/staying-safe/online/opsec-as-a-system/' | relative_url }}) explains why separate profiles matter.
 

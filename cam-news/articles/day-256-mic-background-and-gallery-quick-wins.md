@@ -46,9 +46,9 @@ Stripchat's upload requirements say:
 
 Content rules also apply. The background must show the actual performer or a part of
 the performer's body. The background must not contain minors, prohibited content, or
-copyrighted material with a logo or watermark. Stripchat says its moderation team
-reviews background content, and the platform says you can expect review within 12
-hours of submitting the content.
+copyrighted material with a logo or watermark. Stripchat's moderation team reviews
+background content before it appears on the site. The Help Centre gives no review
+time, so upload the background at least 1 day before you plan to use it.
 
 A plain wall, a curtain, a texture or a blurred room photo all work. Export the
 image wide, upload the image from My Profile, and check how the image looks on a

@@ -90,6 +90,8 @@ Watch 2 numbers and ignore the rest:
 
 If a thread gets 200 likes and no profile clicks, the thread was entertaining but off topic.
 The result is useful information.
+The page the thread points at is covered in [a link-in-bio that
+clicks](/news/seo-marketing-part-5-building-a-link-in-bio-that-clicks/).
 
 ## Cadence
 

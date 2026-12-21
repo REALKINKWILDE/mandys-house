@@ -113,7 +113,7 @@ what you control, and let the results follow.
 
 ## What comes next
 
-Part 10 covers the cheapest way to borrow an audience: working with other models.
+Part 10 covers the cheapest way to borrow an audience: [working with other models](/news/seo-marketing-part-10-collaborations-as-a-discovery-channel/).
 
 ## Checklist
 

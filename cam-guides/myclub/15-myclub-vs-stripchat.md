@@ -7,7 +7,7 @@ related:
   - how-stripchat-works
   - fanclub-recurring-revenue
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-03-17
 ---
 # 15. My.Club vs Stripchat: What Is Different
@@ -37,12 +37,12 @@ A fan who wants a live show buys tokens on Stripchat. A fan who wants a photo se
 
 ## The same word can mean 2 things
 
-The platforms use different words for similar ideas. A fan who learns one set of words will misread the other, so keep the pairs apart in your own notes.
+The platforms use different words for similar ideas. A fan who learns one set of words will misread the other, so keep the pairs apart in your own notes. The [glossary]({{ '/resources/glossary/' | relative_url }}) lists some My.Club terms beside the Stripchat ones.
 
 - **Member and Fan Club subscriber.** A My.Club member bought a club membership. A Stripchat Fan Club subscriber pays for one of 3 tiers, and Stripchat offers monthly, 3, 6 and 12-month payment.
 - **Follower and Friend.** A My.Club follower sees teaser posts and cannot message you. Stripchat's mass messages reach Fan Club subscribers and Friends as its own groups, so check who is in each before you send.
 - **Club and Fan Club.** A My.Club club is your subscription page. A Stripchat Fan Club is a subscription that sits inside your live room.
-- **Teaser post and free post.** A My.Club teaser is public and must be safe for work. A free Stripchat post is not governed by that rule.
+- **Teaser post and free post.** A My.Club teaser is public and must be safe for work. My.Club's official club page says free posts have been removed, apart from teasers. A free Stripchat post is not governed by that rule.
 - **Request Menu and Tip Menu.** A My.Club Request Menu sells made-to-order items with a delivery period. A purchased request is refunded automatically if you cannot deliver it in time. A Stripchat Tip Menu lists activities for a token price during a show, and Stripchat requires you to perform a paid item. In both places, list only work you are genuinely happy to deliver.
 - **Secret post and paid post.** A My.Club secret post stays locked until 1 buyer pays. Stripchat sells content through other features, so do not assume a My.Club secret post has an equivalent.
 
@@ -99,7 +99,7 @@ Write your My.Club limits beside your Stripchat limits. A boundary you hold in a
 - [ ] Both platforms understood as separate accounts, with separate rules and payouts.
 - [ ] Warmtech Ltd noted as the My.Club operator, not Stripchat.
 - [ ] Vocabulary pairs written down: member, follower, club, teaser, Request Menu, secret post.
-- [ ] Connection steps read in guide 2 before any sync runs.
+- [ ] Connection steps read in [the connection guide]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}) before any sync runs.
 - [ ] Content and document sync choices decided on purpose.
 - [ ] Followers and balance expected to stay on their own platform.
 - [ ] Social Links entry understood as a visible link, not a connection.
@@ -121,6 +121,7 @@ Start with the [My.Club pathway hub]({{ '/guides/myclub/' | relative_url }}) if 
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - My.Club Help Centre — [How can I add links to my social media to my My.Club profile?](https://help.my.club/hc/en-us/articles/16991872940689-How-can-I-add-links-to-my-social-media-to-my-My-Club-profile), [How much of the money I earn do I get to keep?](https://help.my.club/hc/en-us/articles/4405385899409-How-much-of-the-money-I-earn-do-I-get-to-keep) and [When and how can I get payouts?](https://help.my.club/hc/en-us/articles/4406505063313-When-and-how-can-I-get-payouts) (checked 17 December 2026).
 - My.Club — [Terms and Conditions](https://my.club/terms) (checked 17 December 2026).
+- My.Club — [Official club](https://my.club/myclub) (free posts removed, apart from teasers; checked 18 December 2026).
 - Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) and [Payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 17 December 2026).
 - Stripchat Help Centre — [Payment methods, frequency and minimums](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) and [Non-token payments](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
 - Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) and [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).

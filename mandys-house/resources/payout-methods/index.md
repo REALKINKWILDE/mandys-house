@@ -96,7 +96,7 @@ Two name rules apply to specific methods:
 
 - **Bank transfers.** For international wire, ACH, SEPA and PandaBlue, you
   must choose the Account Holder in the "Beneficiary Name" field. Stripchat
-  says any other name causes a payment suspension. The Account Holder is the
+  says any other name causes a payment suspension. The [Account Holder]({{ '/resources/glossary/#account-holder' | relative_url }}) is the
   lead model on a shared account. On an independent account, the Account
   Holder receives all payments. You can check the name in My documents.
 - **Paxum.** You must enter the email address registered to your Paxum
@@ -115,7 +115,9 @@ the card can receive payments.
 Stripchat hides your payment details behind a button that shows your details.
 That button sends a link to your verified email address. Keep access to that
 inbox, because the link is how you prove the change is yours. Pausing works in
-the same menu: clear your payment method and your tokens stay in your balance.
+the same menu: clear your payment method and your tokens stay in your balance. The
+[pausing, deleting or leaving reference]({{ '/resources/pausing-or-leaving-stripchat/' | relative_url }})
+covers the pause and deletion routes.
 When you set up a new method, the next payout sends all of your earnings.
 
 ## After the payout: five statuses
@@ -168,7 +170,8 @@ pays out an average above 55% of user spending. Both figures are Stripchat's
 own description, not an independent measurement. Your method changes the
 payout day, the minimum and the delivery time. It does not change the USD 0.05
 token value. For a worked example of token value, read the
-[money and payouts guide]({{ '/guides/starter/money-payouts-burnout/' | relative_url }}).
+[money and payouts guide]({{ '/guides/starter/money-payouts-burnout/' | relative_url }})
+or use the [token calculator]({{ '/tools/token-calculator/' | relative_url }}).
 
 ## Checklist before you save your settings
 

@@ -7,7 +7,7 @@ related:
   - tokens-pricing-tip-menu
   - converting-viewers
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-04-17
 ---
 # I17. Goal Progression: Build Goals That Fill
@@ -49,11 +49,11 @@ A reward can be simple. A song, a pose set, a chat topic or a costume change is 
 
 {:.steps}
 
-1. **Write your 5 rewards** in one list, from easiest to hardest.
+1. **Write your rewards** in one list, from easiest to hardest.
 2. **Set rung 1 low** so a first-time tipper can finish it alone.
 3. **Raise each rung** by 50 to 100% of the rung below, not more.
 4. **Match effort to price** with the comparison below.
-5. **Queue all 5 Goals** before the stream, in this order, and read each Goal text once more.
+5. **Queue up to 5 Goals** before the stream, in this order, and read each Goal text once more.
 6. **Rotate a stalled Goal** after 2 to 3 weeks at the same percentage.
 
 ### Match effort with the price
@@ -80,6 +80,8 @@ A Goal text names the reward, the token amount and the time. The [Goal rewards a
 | 6 | Theme half hour | 800 | 40.00 | A 30-minute non-nude theme show with music and chat | Highest effort, priced close to a short private show |
 
 These amounts and rewards are illustrative examples. They are not standard rates, and they are not a promise of earnings. Build your own ladder from your menu, your room and your audience.
+
+Each example ladder has 6 rungs, but Stripchat lets you queue up to 5 Goals before a stream. Choose the 5 rungs that fit the night, usually rungs 1 to 4 plus 1 top rung, and save the rung you leave out for another night.
 
 ## Example ladder: nude show
 

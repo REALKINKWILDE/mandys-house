@@ -64,6 +64,8 @@ and the tokens, and read 4 weeks together before you change anything.
 The earnings page also shows StripScore, followers, private show rating and income per
 hour in 1 place. Open the page once a week at a set time, so the review becomes a habit
 rather than a reaction to 1 slow night.
+Each panel is explained in [reading your earnings
+page](/news/reading-your-earnings-page-for-the-first-time/).
 
 ## A worked example
 

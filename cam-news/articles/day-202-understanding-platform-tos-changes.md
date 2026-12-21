@@ -67,7 +67,7 @@ Step 4 matters for your income. If something disappears with no explanation, reg
 - You can send feedback, because the Guidelines name feedback from models as one of the inputs they use.
 - You cannot opt out of a rule while you use the platform. The [account appeals resource](/resources/account-appeals/) explains what each email means and where to appeal.
 
-Public argument is allowed and rarely helps. The proper route is slower, and the proper route sometimes works.
+Arguing in public is allowed, and arguing in public rarely helps. The proper route is slower, and the proper route sometimes works.
 
 ## What not to do
 

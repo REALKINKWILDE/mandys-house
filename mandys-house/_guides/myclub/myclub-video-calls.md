@@ -4,8 +4,8 @@ track: myclub
 pathway: myclub
 order: 14
 subtitle: "Paid minutes, a schedule you can keep, and words for the hard moments."
-description: "How My.Club video calls work: what fans buy first, how to enable calls and minute packs, a pricing worksheet, prep, boundary scripts and privacy."
-reading_time: 9
+description: "How My.Club video calls work if your account has them: minute packs, pricing, prep, boundary scripts, no-shows and privacy."
+reading_time: 10
 layout: guide-myclub
 related:
   - myclub-earning-features
@@ -13,10 +13,14 @@ related:
   - myclub-rules-privacy
   - myclub-fan-retention-messaging
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-03-17
 ---
+<p class="callout"><strong>Video Calls may be removed in the future.</strong> My.Club's official club page says the feature has been hidden and will be fully removed. The Help Centre still describes how to enable calls. Check Account Settings → Video Calls to see whether your account has it.</p>
+
 A My.Club video call is paid time with your face and your voice on it. The fan buys minutes before the call starts, so the money question is settled first. What remains is your schedule, your price per minute, the packs you offer and the sentences you use when a call goes sideways. The [guide to earning features]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}) shows how calls sit beside the other 8 income sources.
+
+**Check the feature before you plan around it.** My.Club's official club page carries an announcement that the Video Calls feature has been hidden and will be fully removed. The page marks the announcement as more than a month old. The Help Centre articles on video calls, last updated in November and December 2026, still describe how to enable calls. The 2 official pages disagree. Open Account Settings and look for the Video Calls tab. If the tab is missing, calls are not available to you. The rest of this guide is a plan for the feature if My.Club restores it.
 
 ## What the fan sees
 
@@ -70,7 +74,7 @@ Three questions settle the price of a minute. What do you want a 15-minute call 
 
 Example: if a 15-minute call should pay USD 45, the price per minute is USD 3. A 30-minute pack at the same rate is USD 90, and a 10% discount makes it USD 81. Check that USD 81 still feels right for 30 minutes of your time before you save the discount. The [pricing and bundles guide]({{ '/guides/myclub/myclub-pricing-bundles-tests/' | relative_url }}) covers the membership price beside this worksheet.
 
-The 80% figure covers membership fees, tips and messages only. Check the current terms and ask help@my.club about the share for video calls before you build a month around them. Payout fees and tax also sit outside the call price.
+The 80% figure covers membership fees, tips and messages only. Check the current terms and ask help@my.club about the share for video calls before you build a month around them. Payout fees and tax also sit outside the call price. The [guide to My.Club payouts, fees and records]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) covers what leaves the balance.
 
 ## Prepare for the call
 
@@ -128,12 +132,13 @@ A call shows your face, your voice and your room in real time. Treat it as the m
 
 ## Pausing or turning off video calls
 
-My.Club's Help Centre describes how to enable video calls and calls them off by default. The article used for this guide gives no pause or disable steps. Open the Video Calls tab in Account Settings and look for the switch.
+My.Club's Help Centre describes how to enable video calls and calls them off by default. The article used for this guide gives no pause or disable steps. My.Club's official club page says the feature will be removed. Open the Video Calls tab in Account Settings and look for the switch.
 
 Check your schedule before you step away, because a blank schedule lets a fan call at any time while you are online. Turn the feature off in the tab if it offers a switch. Then answer pending messages with a short line about when calls return. The [fan retention and messaging guide]({{ '/guides/myclub/myclub-fan-retention-messaging/' | relative_url }}) has a script for a pause like this.
 
 ## Checklist
 
+- [ ] Video Calls tab checked in Account Settings, because the official pages disagree on availability.
 - [ ] Per-minute price chosen with a target amount for a 15-minute call.
 - [ ] Pack sizes checked in my account, with the blog figures confirmed or ignored.
 - [ ] Each discount checked against the time I promise.
@@ -155,3 +160,4 @@ Check your schedule before you step away, because a blank schedule lets a fan ca
 - My.Club Help Centre — [How to block someone rude?](https://help.my.club/hc/en-us/articles/10639915520017-How-to-block-someone-rude), [Community Guidelines](https://help.my.club/hc/en-us/articles/20015411587857-Community-Guidelines) and [My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) (checked 17 December 2026).
 - My.Club Blog — [Video calls on My.Club](https://my.club/blog/how-to-unleash-your-earning-potential-with-video-calls-on-my-club/) (checked 17 December 2026).
 - My.Club — [Terms and Conditions](https://my.club/terms) (checked 17 December 2026).
+- My.Club — [Official club](https://my.club/myclub) (video calls hidden and set for removal; checked 18 December 2026).

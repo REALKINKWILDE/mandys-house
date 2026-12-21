@@ -47,6 +47,8 @@ capture and 1 block for edits.
 Keep each version natural on the site where the version appears. The same file uploaded
 unchanged everywhere looks like an advertisement. A still image can carry a small caption.
 A short clip can open with 1 sentence that explains what the viewer will see.
+A full repurposing map is in [one shoot, ten
+posts](/news/seo-marketing-part-7-repurposing-one-shoot-into-ten-posts/).
 
 ## Use the platform's own surfaces
 

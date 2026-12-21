@@ -93,7 +93,7 @@ away.
 
 ## What comes next
 
-Part 9 covers measurement: how to know whether any of this is working.
+Part 9 covers measurement: [how to know whether any of this is working](/news/seo-marketing-part-9-measuring-what-marketing-actually-works/).
 
 ## Checklist
 

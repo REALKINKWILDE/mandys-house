@@ -11,7 +11,7 @@ related:
   - offer-architecture
   - first-broadcast
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-06-17
 ---
 A Goal is a promise with a token amount in front of it. [Goal progression]({{ '/guides/intermediate/goal-progression/' | relative_url }}) sets out the rules and builds the ladder. This guide covers the reward list, the wording, the chat scripts, the 5-Goal queue in practice and the problems that come up when a Goal runs.
@@ -120,7 +120,7 @@ An Epic Goal starts at 2,000 tokens and stays visible while you are offline. [Go
 
 ## Checklist
 
-- [ ] Every reward is one I would do at 03:00, alone and within 5 minutes.
+- [ ] Every reward is one I would do at 03:00, alone, with 5 minutes of preparation.
 - [ ] Goal text says what, when, how long and what is not included.
 - [ ] Ticket-show Goal text says "in ticket show" in words.
 - [ ] Up to 5 Goals queued in order, and each reward is deliverable.

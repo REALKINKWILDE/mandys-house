@@ -7,7 +7,7 @@ related:
   - getting-discovered
   - doxxing-harassment-and-leaks
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-04-17
 ---
 # I5. Hosting Chat: Moderation and a Quiet Room
@@ -93,7 +93,7 @@ An empty room is not a verdict on your face or your worth. A room can be quiet b
 
 Stripchat's traffic article says there is no hidden trick for traffic. It also says more hours and a steady schedule can improve position and build regulars. We recommend a schedule you can repeat safely. Stop when rest is needed.
 
-It is normal to feel sad or rejected after a quiet stream. Sit with it for a few minutes, close the tab, and do something that is not about numbers. Talk to a peer who streams. If the low mood lasts for days, tell someone you trust, and consider talking to a professional.
+It is normal to feel sad or rejected after a quiet stream. Sit with it for a few minutes, close the tab, and do something that is not about numbers. Talk to a peer who streams. If the low mood lasts for days, tell someone you trust, and consider talking to a professional. The [hard week pack]({{ '/resources/hard-week/' | relative_url }}) has a plan for a stretch of quiet streams.
 
 The [analytics guide]({{ '/guides/intermediate/analytics-experimentation/' | relative_url }}) shows how to judge a week without judging yourself.
 
@@ -117,7 +117,7 @@ It is okay to stop for tonight and return. Consistency, not one big night, build
 
 - Appoint moderators if your account supports them. Check the current Help Centre for how moderation tools work on your account.
 - Mute for noise. Ban for abuse. Do not use the largest tool for the smallest problem.
-- Use the Blocked Words and Phrases list, and slow the chat during a busy stream. Stripchat's Community Guidelines describe the Blocked Words and Phrases list and the ban and mute functions as controls you set for your own room.
+- Use the Blocked Words and Phrases list, and mute or Silence Guests when the room gets busy. Stripchat's Community Guidelines describe the Blocked Words and Phrases list and the ban and mute functions as controls you set for your own room.
 - Post house rules. Apply them to everyone, including the biggest spender.
 
 ## Handle abuse
@@ -144,7 +144,7 @@ Say each line once. A boundary enforced once reads as a house rule, while a boun
 - Accept tokens only. The Help Centre states that payment other than tokens for platform activity is strictly prohibited. Decline the offer, and report the pressure.
 - Remember that Stripchat advises against revealing personal details on stream. Words said on camera are hard to take back.
 
-The safety guide explains [what to do if someone leaks or harasses you]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}).
+The safety guide explains [what to do if someone leaks or harasses you]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}). The [privacy and safety topic hub]({{ '/topics/privacy-safety/' | relative_url }}) collects that guide with the rest of the online safety material.
 
 For any meeting you arrange yourself, read [how to prepare before meeting someone in person]({{ '/guides/staying-safe/in-person/meeting-someone-for-the-first-time/' | relative_url }}).
 

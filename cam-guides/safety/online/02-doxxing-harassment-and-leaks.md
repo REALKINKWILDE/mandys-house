@@ -83,6 +83,8 @@ Write one good report for each incident. Include links, timestamps and a short f
 
 If a report returns no action and you believe the decision was wrong, you can appeal. Stripchat's Help Centre says failed reports can be appealed through the link in the notification email.
 
+If the account or content is on My.Club, report it there as well. My.Club has its own privacy and reporting rules, covered in [My.Club rules and privacy]({{ '/guides/myclub/myclub-rules-privacy/' | relative_url }}).
+
 ## Getting it removed from other sites
 
 Stripchat's Help Centre describes a DMCA Protection field at the bottom of **Settings and Privacy** for models. You submit the infringing page addresses there. Read the wording carefully:
@@ -138,7 +140,7 @@ On day two the urge is to make a large permanent announcement or stop broadcasti
 - **Tell your audience something small and true** if you need space. You do not owe a public explanation of a private matter.
 - **Talk to someone who does this work.** Another model, a friend or a therapist who is not shocked by the industry. Isolation makes the situation feel worse than it is.
 - **Check your finances and records** if money was involved. Take a screenshot of the payout history.
-- **Record what you would do differently.** Treat the record as the start of a system, not as self-blame. The advanced guide in this pathway builds that system.
+- **Record what you would do differently.** Treat the record as the start of a system, not as self-blame. The [opsec system guide]({{ '/guides/staying-safe/online/opsec-as-a-system/' | relative_url }}) builds that system.
 
 A slow day after a bad week is normal. Rest is part of the response, not a failure to respond.
 

@@ -15,21 +15,21 @@ next_steps:
     note: "The Telegram channel and the Reddit community, and the rules for both."
 ---
 
-Mandy's House is an independent guide to working on Stripchat. It takes no money from
-platforms, studios, agencies or advertisers, so the only standard it answers to is the
+Mandy's House is an independent guide to working on Stripchat and My.Club. It takes no money
+from platforms, studios, agencies or advertisers, so the only standard it answers to is the
 reader's. This page explains how the writing is made and how to challenge it.
 
 ## Who writes this
 
 The site is written and edited by [Stephen “KINK” Wilde]({{ '/about/stephen/' | relative_url }}).
-Stephen is the founder, a former cam model of two years, and a writer from England. He writes
-most of the guides and edits all of them.
+Stephen is the founder and editor. He is a former cam model of two years and a writer from
+England. He writes most of the guides and edits all of them.
 
 Some working Stripchat models, who stay anonymous, look over drafts where they can. They
 tell us when a dashboard, fee or rule has changed, and where advice does not match what
 happens in a real room. We do not publish their names or stage names, because their safety
 comes before our marketing. We do not claim that every guide has had a model read-through.
-The founder checks every fact against the platform's own pages, and the Sources list on
+The founder checks platform facts against the platform's own pages, and the Sources list on
 each guide shows what was checked and when.
 
 Mandy's House is a publication. It is not a studio, an agency or a management company, and it
@@ -39,11 +39,12 @@ does not represent models or take a share of anyone's earnings.
 
 - **Official documentation comes first.** For any fact about Stripchat or My.Club, we start
   with the platform's own Help Centre or blog. That covers token values, payouts, ranking,
-  fees, verification and rules. The full check on 17 December 2026 read 309 Stripchat Help
-  Centre pages and 90 My.Club pages.
+  fees, verification and rules. The last full check, on 17 December 2026, covered the
+  Stripchat Help Centre collection as it stood that day, plus 90 My.Club Help Centre pages.
+  Pages re-checked since then carry their own date.
 - **Then the people doing the work.** The founder's own two years in the industry, plus
-  feedback from working models who stay anonymous, fill in what the documentation leaves
-  out. They describe how a feature feels in use, where the friction is, and what a rule
+  feedback from some working models, who stay anonymous, fill in what the documentation
+  leaves out. They describe how a feature feels in use, where the friction is, and what a rule
   does to a real room.
 - **Then a sceptical pass.** If a claim cannot be traced to an official page, it is labelled
   as advice or left out. Where the platform publishes a range, we give the range. Where it
@@ -80,11 +81,11 @@ Mandy's House takes no money from the platforms, studios, agencies, brands or ad
 writes about. That means:
 
 - **No ads and no sponsors.** No banner, no sponsored post, no paid placement.
-- **No affiliate links.** We take no share of a sign-up, a token purchase or a sale.
+- **No affiliate links.** We take no share of a sign-up, a token sale or a content sale.
 - **No studio referrals.** We earn no fee for sending a model to a studio or agency.
 - **No payment for coverage.** Reviews, links and placement are not for sale.
 - **No paywall.** There is no premium tier and nothing is held back. The newsletter is
-  optional: subscribing does not unlock extra pages or privileges.
+  optional: subscribing does not give access to extra pages or privileges.
 - **A free newsletter.** The email list is free. It uses Buttondown with double opt-in and
   no open or click tracking. New journal articles still go out on the Telegram channel and
   the RSS feed.
@@ -128,8 +129,8 @@ To report an accessibility problem, email us or use the contact page.
 - **New work:** the Telegram channel and RSS feed are linked at the bottom of every page. The
   [community page]({{ '/community/' | relative_url }}) explains the Telegram channel and the
   Reddit community.
-- **Account, verification or payment problems:** Stripchat Support. This site has no access
-  to accounts and no influence over platform decisions.
+- **Account, verification or payment problems:** Stripchat Support or My.Club Support. This
+  site has no access to accounts and no influence over platform decisions.
 - **Legal, tax or medical advice:** a qualified professional in your country. These guides are
   general information, not advice for your situation.
 - **Immediate danger or crisis:** contact your local emergency services. This site does not

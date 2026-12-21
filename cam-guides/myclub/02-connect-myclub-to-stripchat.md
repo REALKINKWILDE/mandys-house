@@ -7,7 +7,7 @@ related:
   - myclub-rules-privacy
   - myclub-payouts-fees
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-04-17
 ---
 # 2. Connect My.Club to Stripchat: Creator or Studio
@@ -103,7 +103,7 @@ My.Club's Help Centre does not describe a step that unlinks the two accounts. Th
 
 To reconnect, open Settings and Privacy on Stripchat and follow the flow again. Use the email address that belongs to the My.Club account, then check the result in both accounts.
 
-To close a My.Club account, My.Club help gives the steps in Account Settings, under Delete Account. The form asks for your password. If you cannot sign in or you want to restore an account, email help@my.club. Ask about the Stripchat connection at the same time.
+To close a My.Club account, My.Club's Help Centre gives the steps in Account Settings, under Delete Account. The form asks for your password. If you cannot sign in or you want to restore an account, email help@my.club. Ask about the Stripchat connection at the same time.
 
 The connection never needs a password from another person. You enter your My.Club login inside your own Stripchat page. We recommend a unique password, two-factor authentication on the email inbox, and current recovery details. Never send a password, an email code or a login link to another person, including someone who says they work for support.
 
@@ -133,7 +133,7 @@ If the login still fails, try a desktop browser, then email help@my.club with th
 
 Content synchronisation is optional, so open My.Club and check your posts. If nothing copied, the option was not selected.
 
-You can add posts yourself, or copy a library with the import extension that guide 4 describes.
+You can add posts yourself, or copy a library with the import extension that [the import guide]({{ '/guides/myclub/myclub-import-content/' | relative_url }}) describes.
 
 ### A copied post should not be there
 

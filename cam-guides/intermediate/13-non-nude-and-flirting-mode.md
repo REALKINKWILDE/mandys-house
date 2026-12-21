@@ -7,6 +7,8 @@ related:
   - offer-architecture
   - legal-privacy-safety
 date: 2026-12-17
+reviewed: 2026-12-18
+next_review: 2027-03-17
 ---
 # I13. Non-Nude Shows and Flirting Mode on Stripchat
 

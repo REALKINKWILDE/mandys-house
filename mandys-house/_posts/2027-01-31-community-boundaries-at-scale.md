@@ -13,7 +13,7 @@ At 10 viewers you can greet everyone and read every line. At 100 viewers the cha
 
 That change is normal. It is not a failure of yours. A bigger room needs a plan that does not rest on your attention alone.
 
-The rules themselves, and the chat filters that enforce them, are covered in [the chat moderation guide](/guides/intermediate/chat-moderation/). This page covers the next step: sharing the work with people you trust.
+The rules themselves, and the chat filters that enforce them, are covered in [Hosting chat: moderation and a quiet room](/guides/intermediate/chat-moderation/). This page covers the next step: sharing the work with people you trust.
 
 ## What changes in a busy room
 

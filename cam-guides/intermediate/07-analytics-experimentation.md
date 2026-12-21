@@ -7,7 +7,7 @@ related:
   - retention-engineering
   - retention-community
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-06-17
 ---
 # I7. Analytics & Experimentation
@@ -80,7 +80,7 @@ Your sheet and the platform will disagree sometimes, and the cause is usually a 
 | What disagrees | Likely cause |
 |---|---|
 | My Performance is higher than your sheet | The panel averages your last 30 hours |
-| Your total differs from a studio's | A model sees the device time zone, a studio sees UTC+0 |
+| Your total differs from a studio's | The reports may use different date ranges or time zones |
 | Today's total looks too low | Stripchat updates the page every 24 hours |
 | A payout week holds less than you expect | The payout week runs Monday to Sunday, in UTC |
 
@@ -90,9 +90,9 @@ Pick the longer period, write down which number you used, and compare results pe
 
 Find the step where you lose the largest share of viewers, then fix that step ([converting viewers guide]({{ '/guides/starter/converting-viewers/' | relative_url }})).
 
-- Many viewers, few tips: the Tip Menu needs clearer items, or the room needs more conversation (guides I2 and I5).
-- Private shows, no Fan Club members: check the perks and how you promote them (guide I8).
-- Good first visits, few returns: work on retention (starter guide 12).
+- Many viewers, few tips: the Tip Menu needs clearer items, or the room needs more conversation (see the [offer ladder guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) and the [chat moderation guide]({{ '/guides/intermediate/chat-moderation/' | relative_url }})).
+- Private shows, no Fan Club members: check the perks and how you promote them ([Fan Club guide]({{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }})).
+- Good first visits, few returns: work on retention ([retention and community guide]({{ '/guides/starter/retention-community/' | relative_url }})).
 
 ## Build one spreadsheet
 

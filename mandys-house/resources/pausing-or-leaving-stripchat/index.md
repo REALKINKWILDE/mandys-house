@@ -64,7 +64,7 @@ you click **View & Change Details** and open the emailed link. Keep access to th
 email address on the account. Stripchat sends the link there so that only you
 can change the settings.
 
-If you clear your payment method while a payout is in the **Waiting** state,
+If you change or clear your payment method while a payout is in the **Waiting** state,
 Stripchat says the payout becomes **Rejected** and moves to the next week. We
 recommend clearing the method after the payout arrives, or accepting that the
 payout moves.
@@ -87,7 +87,9 @@ problems.
 ## When payouts are generated and sent
 
 Stripchat lists five payment statuses for each payout. The status of a payout
-tells you where it is in the payment process.
+tells you where it is in the payment process. The
+[payout methods, minimums and timing]({{ '/resources/payout-methods/' | relative_url }})
+reference lists each method, minimum and delivery time.
 
 | Status | What Stripchat says |
 | --- | --- |
@@ -103,7 +105,8 @@ details and contact your payment provider.
 
 **A final payout.** The articles on this page do not describe a final payout.
 They do not say what happens to a balance when you delete an account. If you
-want the money in your balance, withdraw your tokens before you delete.
+want the money in your balance, receive a payout before you delete. Check the
+minimum and payout day for your method in Payment Settings.
 
 ## What deleting your account does
 
@@ -141,9 +144,9 @@ Ask Support before you delete if any of these points matters to you. This page
 cannot answer them from the official articles.
 
 Tokens do not move between accounts. Stripchat says tokens can only stay in the
-original account or be withdrawn. We recommend withdrawing your tokens before
-you delete the account, because the deletion article does not say what happens
-to a balance.
+original account or be withdrawn. We recommend receiving a payout before you
+delete the account, because the deletion article does not say what happens to a
+balance.
 
 ## If your account is attached to a studio
 

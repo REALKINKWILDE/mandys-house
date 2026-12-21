@@ -98,6 +98,8 @@ place, but a stable connection lets the light do its work.
 
 Start with 1 lamp and add a second lamp only when the shadows bother you. Lighting is a
 cost of the work, so pay for the light from the work budget. The wider setup is in [cam setup: camera, light and microphone](/guides/starter/equipment-tech-setup/).
+Audio comes before the camera in [why audio beats
+camera](/news/why-audio-matters-more-than-your-camera/).
 
 ## Checklist
 

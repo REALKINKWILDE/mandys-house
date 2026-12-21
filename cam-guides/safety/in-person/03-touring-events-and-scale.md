@@ -107,7 +107,7 @@ At a certain scale, help makes sense. Help also adds people who know your moveme
 - **Do not accept cash for a platform show.** Stripchat prohibits non-token payments for platform activity.
 - **Download your payout report** after the trip. Stripchat's Help Centre explains how to select a period in Payments History and send the report to your email.
 
-The starter guide on [keeping records of travel and income]({{ '/guides/starter/money-payouts-burnout/' | relative_url }}) covers tax and burnout too.
+The starter guide on [money, payouts and burnout]({{ '/guides/starter/money-payouts-burnout/' | relative_url }}) covers records, tax and rest.
 
 ## Health, insurance and medication
 

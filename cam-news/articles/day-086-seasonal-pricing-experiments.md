@@ -19,6 +19,8 @@ New arrivals matter, because holidays often bring viewers who are not usually on
 Budget matters too, because late January often brings fewer viewers with less money, while December often brings more. The pattern is a cash-flow pattern rather than a judgement about anyone.
 
 Time and attention change as well. Viewers have more time in some weeks, and competition often increases around holidays when many models promote at once.
+The calendar side is in [seasonal marketing: holidays and
+events](/news/seasonal-marketing-holidays-and-events/).
 
 ## The mistake of discounting at peak
 

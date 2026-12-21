@@ -57,7 +57,7 @@ The eighth area is the end of the contract. Ask which events end the contract an
 - Exclusivity with no way to leave the arrangement.
 - No named company and no address for the business.
 
-one of these signs is a reason to slow down, and several together are a reason to stop.
+One of these signs is a reason to slow down, and several together are a reason to stop.
 
 ## Questions to ask in writing
 

@@ -11,14 +11,14 @@ related:
   - persona-brand-positioning
   - 30-day-launch-plan
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-04-17
 ---
 Stripchat's StripScore article lists profile factors, including **profile completeness**, a **described Tip Menu**, a **Goal and Topic**, and a **background photo or video**. It also lists **public photo albums and videos**. You can set every factor with the built-in fields, and you do not need custom themes or CSS. This guide covers the fields, the image rules, and the parts of the profile that a viewer sees first.
 
 ## What the profile does
 
-A new model can prepare every listed factor before an audience arrives. The profile also gives a curious viewer a reason to open your room. Every field is free to change later, so treat the first version as a draft. If you do not have an account yet, read [how Stripchat works]({{ '/guides/starter/how-stripchat-works/' | relative_url }}) first. The [getting seen topic hub]({{ '/topics/getting-seen/' | relative_url }}) collects this guide with the discovery guides.
+A new model can prepare every listed factor before an audience arrives. The profile also gives a curious viewer a reason to open your room. Most fields are free to change later, so treat the first version as a draft. If you do not have an account yet, read [how Stripchat works]({{ '/guides/starter/how-stripchat-works/' | relative_url }}) first. The [getting seen topic hub]({{ '/topics/getting-seen/' | relative_url }}) collects this guide with the discovery guides.
 
 ## What a viewer sees first
 
@@ -28,7 +28,7 @@ Write for the card first, and ask what a stranger can learn from the card alone.
 
 ## Fill the profile fields in this order
 
-Each field is easier to write after the ones above it, so complete the list before you stream. The [Social links](#social-links) section covers the last field. You can [finish the profile before day one]({{ '/guides/starter/30-day-launch-plan/' | relative_url }}) with one pass through this list.
+Each field is easier to write after the ones above it, so complete the list before you stream. The [Social links](#social-links) section covers links to your other accounts. You can [finish the profile before day one]({{ '/guides/starter/30-day-launch-plan/' | relative_url }}) with one pass through this list.
 
 {:.steps}
 
@@ -45,6 +45,8 @@ Some fields come from your documents, and some can only be changed by Support. C
 Step 2 is a promise as well as a price list. Stripchat treats a paid Tip Menu item that you do not perform as a violation. List only activities you would happily perform ([the Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
 
 ## Write the bio
+
+The bio sits in a custom panel. Open My Profile, then My Information, then My Custom Panels, and click + Add Panel.
 
 A viewer reads the first lines of your bio before deciding whether to enter. Write those lines first, in this structure:
 
@@ -69,7 +71,7 @@ Some profile fields are yours to fill. Others come from your identity documents 
 
 | Field | Where it comes from | What you can do |
 | --- | --- | --- |
-| Gender and main section | The gender on your model account | Only Support can change it, in the Support chat. A certificate is requested only to move between Girls and Guys. |
+| Gender and main section | The gender on your model account | Only Support can change it, in the Support chat. A certificate is requested only to move between Girls and Guys, and only when your documents do not show the change. |
 | Country flag | The Account Holder's identity document | Show or hide it in Settings & Privacy > Country Appearance. You cannot change it by hand. |
 | Age category | Your identity documents | Hide your profile from the age category in Settings > Country & Age. |
 | Language | The language category uses your documents. You choose up to 3 languages in your profile. | Choose only languages you speak well. |

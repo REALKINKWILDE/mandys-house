@@ -13,9 +13,9 @@ next_steps:
     url: "/editorial/"
     note: "Why there are no ads or sponsors."
 ---
-This site has no ads, no sponsors and no affiliate links. The newsletter is free and
-optional, nothing is behind a paywall, and there is no "premium" tier. That is deliberate:
-the advice is not shaped by who is paying.
+This site has no ads, no sponsors and no affiliate links. The newsletter is free and optional.
+Nothing is behind a paywall, and there is no "premium" tier. That is deliberate: the advice is
+not shaped by who is paying.
 
 {% if site.data.support.placeholder %}
 <p class="callout"><strong>There is no tip jar open right now.</strong> If that changes, it
@@ -53,7 +53,8 @@ help below matter more.</p>
 - **Subscribe to the [RSS feed]({{ '/feed.xml' | relative_url }}).** It is a simple way to
   follow new guides and journal posts, and it does not track you.
 - **Send a correction.** Accuracy is the whole product. A precise correction helps more
-  than a tip.
+  than a tip. Use the [contact page]({{ '/contact/' | relative_url }}) and say which page you
+  read.
 - **Link to a guide** from a forum, Discord or group where the question keeps coming up.
 
 ## What a tip would cover

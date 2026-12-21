@@ -6,10 +6,14 @@ related:
   - tokens-pricing-tip-menu
   - myclub-pricing-bundles-tests
 date: 2026-12-17
+reviewed: 2026-12-18
+next_review: 2027-03-17
 ---
 # 5. Ways to Earn on My.Club
 
 *Pathway: My.Club · Understand each earning feature before you switch it on.*
+
+<p class="callout"><strong>Video Calls may be removed in the future.</strong> My.Club's official club page says the feature has been hidden and will be fully removed. The Help Centre still describes how to enable calls. Check Account Settings → Video Calls to see whether your account has it.</p>
 
 You choose which My.Club earning features to use. You can run a club on a membership fee alone. You can add paid posts, messages, tips, calls or a Request Menu later. Add 1 feature when you have time to operate it well.
 
@@ -19,7 +23,7 @@ This guide explains each feature and the rule behind it. Four guides carry the d
 
 ## What My.Club says you keep
 
-Creators keep 80% of membership fees, tips, and income from selling content through Messages. My.Club's article on your share names those 3 sources. The 80% share applies only where My.Club names it. For any other feature, check the current terms and ask My.Club support before you plan around it.
+Creators keep 80% of membership fees, tips and income from selling content through Messages. My.Club's article on your share names those 3 sources. The 80% share applies only where My.Club names it. For any other feature, check the current terms and ask My.Club support before you plan around it.
 
 The 80% is a share of what a fan pays. The share is not a forecast of what a fan will pay. Tax and payout costs also sit outside the figure. [My.Club payouts, minimums and fees]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) covers what actually arrives.
 
@@ -50,11 +54,11 @@ Members grow slowly on any subscription platform. Someone else's fast first mont
 
 ## Posts: members only, secret or teaser
 
-My.Club offers 3 post types, and each one has a different audience. A membership post is visible to club members. A secret post can be bought by any user. A setting decides whether members also see a secret post. A teaser post is visible to everyone.
+My.Club offers 3 post types, and each one has a different audience. A membership post is visible to club members. A secret post can be bought by any user. By default, members also see a secret post, and a setting lets you change that. A teaser post is visible to everyone.
 
 My.Club's article on followers explains the gap. Followers see teaser posts and cannot message you. Members see the posts you publish for them.
 
-A regular post takes up to 10 photos or videos. An album post takes unlimited photos and no videos. A mass message can carry up to 15 photos or videos, so 1 message works as a natural bundle: 8 photos and 1 short video from one shoot, sold at 1 price for every recipient.
+A regular post takes up to 10 photos or videos. An album post takes unlimited photos and no videos. A mass message can carry up to 15 photos or videos. One message works as a natural bundle: 8 photos and 1 short video from one shoot, sold at 1 price for every recipient.
 
 We recommend a secret post for 1 clear item, such as a full video. Write what the buyer receives in the caption before you set the price. On a paid post, you can switch on Keep Caption Always Visible, so the words stay public while the file stays locked. You can [import your existing posts]({{ '/guides/myclub/myclub-import-content/' | relative_url }}) to fill the club. The [pricing guide]({{ '/guides/myclub/myclub-pricing-bundles-tests/' | relative_url }}) covers what to charge for a secret post or a bundle.
 
@@ -106,6 +110,8 @@ Video calls are off by default. Fans buy a pack of minutes before they can call,
 
 The [video calls guide]({{ '/guides/myclub/myclub-video-calls/' | relative_url }}) covers the 5 setup steps, My.Club's blog-only pack figures, a pricing worksheet, 5 scripts and privacy on a call. A call needs quiet, a working camera and your full attention. Set a per-minute price that covers your time. You do not have to take a call you do not want.
 
+My.Club's official club page says the Video Calls feature has been hidden and will be fully removed. The Help Centre article used for this guide, updated on 11 December 2026, still describes how to enable calls. Open Account Settings and check for the Video Calls tab before you rely on this feature.
+
 ## Stories and the Content Planner
 
 A story is a slideshow or a short video of up to 30 seconds. My.Club offers 2 kinds. A story for club members is visible to members only. A teaser story is visible to anyone on the internet. You can add a story from the Feed page, from the Create button, or from the plus icon on your profile photo. Teaser stories follow the public content rules: profile and cover photos, teaser posts and stories must not contain nudity.
@@ -114,7 +120,7 @@ You can pin a story to your profile. Open the published story, click More, then 
 
 Content Planner holds scheduled posts, stories and mass messages on 1 calendar. Open it from the calendar icon on desktop, or from Content Planner in the profile menu. Use + Create & Schedule to add an item, and the three-dot menu to edit or delete it.
 
-Scheduling lets a paid offer appear on a day you are resting. Scheduling does not answer chat, and it does not sell anything by itself. We recommend you prepare 1 week at a time, then check that week against your real energy. A sustainable pace is 2 or 3 posts a week with 1 message. No My.Club rule requires a daily post. My.Club's own blog suggests at least 1 teaser a day, 1 to 3 stories a day, and 2 or 3 paid and free posts a day for the Hashtags page. Use the blog numbers as a target, and our pace as the floor you can hold.
+Scheduling lets a paid offer appear on a day you are resting. Scheduling does not answer chat, and it does not sell anything by itself. We recommend you prepare 1 week at a time, then check that week against your real energy. A sustainable pace is 2 or 3 posts a week with 1 message. No My.Club rule requires a daily post. My.Club's own blog suggests at least 1 teaser a day and 1 to 3 stories a day. The blog also suggests 2 or 3 paid and free posts a day for the Hashtags page. Use the blog numbers as a target, and our pace as the floor you can hold.
 
 If the calendar starts to feel like a second shift, read [longevity, burnout and career sustainability]({{ '/guides/advanced/longevity-sustainability/' | relative_url }}) before you add another slot.
 
@@ -179,3 +185,4 @@ Verify your identity first. My.Club locks the Pricing tab and hides your posts u
 - My.Club Blog — [Making your first posts on My.Club](https://my.club/blog/making-your-first-posts-on-my-club/) and [How to unleash your earning potential with video calls on My.Club](https://my.club/blog/how-to-unleash-your-earning-potential-with-video-calls-on-my-club/) (checked 17 December 2026).
 - My.Club Blog — [How do I set up and use custom requests feature for my benefit?](https://my.club/blog/how-do-i-set-up-and-use-custom-requests-feature-for-my-benefit/) (24 hours to accept or decline a request; checked 17 December 2026).
 - My.Club — [Monetization Guide](https://my.club/guide) and [Terms and Conditions](https://my.club/terms) (checked 17 December 2026).
+- My.Club — [Official club](https://my.club/myclub) (video calls hidden and set for removal; checked 18 December 2026).

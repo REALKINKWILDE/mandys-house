@@ -64,7 +64,7 @@ If all 4 pillars are angles on the same subject, you have 1 pillar with 3 labels
 
 The second trap is a pillar that needs something you do not have. Travel is a fine pillar if you travel, and otherwise the pillar produces 4 posts and an apology.
 
-Part 2 turns the idea bank into a batch session: 1 focused hour that produces a week of assets.
+Part 2 turns the idea bank into a batch session: [1 focused hour that produces a week of assets](/news/content-engine-part-2-batch-shooting-for-a-week/).
 
 ## Checklist
 

@@ -103,7 +103,7 @@ the tag brings traffic. Reading the result is covered in [testing one change at 
 
 ## What comes next
 
-Part 3 turns this word list into a profile that reads well and gets found.
+Part 3 turns this word list into [a profile that reads well and gets found](/news/seo-marketing-part-3-writing-a-bio-that-ranks-and-converts/).
 
 ## Checklist
 

@@ -4,7 +4,7 @@ date: "2027-03-08"
 updated: "2027-03-08"
 category: "Content"
 series: "Content Engine — Part 4"
-title: "Content Engine 4: a calendar that lasts"
+title: "Content Engine Part 4: a sustainable posting calendar"
 description: "A calendar built for your best week will fail. Build one for the tired Tuesday version of you, and it will still work three months from now."
 status: "published"
 ---
@@ -64,7 +64,7 @@ Then keep the schedule, and if the schedule changes, announce the change publicl
 The calendar will break, so diagnose the problem rather than abandon the calendar.
 
 - If you missed 2 weeks, restart at your minimum week rather than at full volume.
-- If you post and nothing works, you may be posting promotion only, so check the 80/20 ratio in Part 5.
+- If you post and nothing works, you may be posting promotion only, so check the 80/20 ratio in [The 80/20 rule for promo vs value](/news/the-80-20-rule-for-promo-vs-value/).
 - If you dread the batch session, the session is too long, so cut it to 30 minutes and accept fewer assets.
 - If streams feel like a chore, cut 1 stream. Stripchat says there are no penalties for taking days off, although fans tend to stay with models who stream regularly.
 

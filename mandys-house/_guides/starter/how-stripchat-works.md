@@ -11,10 +11,10 @@ related:
   - tokens-pricing-tip-menu
   - first-broadcast
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-04-17
 ---
-Stripchat is a live cam platform where models broadcast on camera and viewers watch, chat and spend **tokens**. Creating an account is free for a model and for a viewer. You earn money when viewers spend tokens on you.
+Stripchat is a live cam platform where models broadcast on camera and viewers watch, chat and spend **tokens**. Creating an account is free for a model and for a viewer. You earn money when viewers spend tokens on you. The [Stripchat glossary]({{ '/resources/glossary/' | relative_url }}) explains the platform terms in plain English.
 
 ## What Stripchat is
 
@@ -67,8 +67,9 @@ Stripchat's "ways to earn" article lists these routes:
 - **Tips and the Tip Menu**: viewers pay tokens for activities you list.
 - **Private shows**: one-to-one paid time at your per-minute rate, and other viewers may watch without chatting depending on your settings.
 - **Group and ticket shows**: several paying viewers, either per minute or at a fixed entry price.
-- **Fan Club**: a subscription with tiers you define.
+- **Fan Club**: a subscription with 3 tiers you define.
 - **Albums and content**: photo and video collections you price yourself.
+- **Recordings**: record your own shows to sell as paid videos, or let viewers record your public show for a per-minute price.
 - **Goals and Epic Goal**: visible targets for viewers to tip toward, and an Epic Goal can collect while you are offline.
 - **Other routes**: offline tips, contests, the referral programme, interactive toys and the Feed.
 
@@ -102,7 +103,7 @@ For the whole routine, use [your first stream, step by step]({{ '/guides/starter
 
 ## Realistic first weeks
 
-Stripchat says earnings depend on skill, effort and consistency. Stripchat's model guide also says a successful model can earn more than USD 20,000 a month. That figure is the top of the range, not the average and not a starting salary.
+Stripchat says earnings depend on skills, talent, dedication and hard work. Stripchat's model guide also says a successful model can earn more than USD 20,000 a month. That figure is the top of the range, not the average and not a starting salary.
 
 Your first streams are often quiet: some models get lucky early, and others wait months for a regular viewer. Both happen, and neither is a verdict on your looks or your worth.
 

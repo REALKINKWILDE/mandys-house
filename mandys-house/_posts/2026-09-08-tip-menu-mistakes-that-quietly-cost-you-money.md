@@ -52,6 +52,8 @@ every item before you save the list.
 Without a higher-priced item, the middle of the menu has nothing to sit against. 1
 genuine high item makes the middle look reasonable. The high item must be an item you
 would really perform at that price, not a number you hope nobody chooses.
+The reasoning behind anchors is in [anchoring your
+menu](/news/pricing-psychology-part-1-anchoring-your-menu/).
 
 ## Mistake 5: no bundles
 
@@ -80,6 +82,8 @@ listed.
 
 A Goal gives spending a direction. When a menu item also moves the Goal forward, a viewer
 can see 2 results from 1 tip. Describe that link in the Topic.
+How to set the Goal amount is in [setting your first
+Goal](/news/setting-your-first-goal-and-a-realistic-amount/).
 
 ## A quick audit
 

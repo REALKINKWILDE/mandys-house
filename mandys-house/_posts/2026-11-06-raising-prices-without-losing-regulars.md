@@ -24,6 +24,8 @@ None of these reasons needs an apology. A price rise is a normal business decisi
 Do not raise prices after a bad week. Raise them after a stable month, when you worked your usual hours, your regulars attended and you know your current numbers.
 
 A rise during a quiet month is hard to judge. You cannot tell whether a fall in bookings comes from the price or from the month.
+How to hold 1 change is in [testing one price change at a
+time](/news/testing-one-price-change-at-a-time/).
 
 ## Tell the people who matter first
 

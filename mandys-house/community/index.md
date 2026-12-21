@@ -90,8 +90,10 @@ you do not want public, and anything involving identifying details.
 - **Account, verification or payment problems:** contact Stripchat Support or My.Club Support.
   This site cannot access accounts or change platform decisions.
 - **A leak, harassment or a threat:** the
-  [safety guides]({{ '/guides/staying-safe/' | relative_url }}) set out what to capture and
-  what to report. Do not pay anyone who offers to remove content.
+  [staying safe guides]({{ '/guides/staying-safe/' | relative_url }}) set out what to capture
+  and what to report, and the
+  [takedown and leak response pack]({{ '/resources/takedown-and-leaks/' | relative_url }}) has
+  a first-hour checklist. Do not pay anyone who offers to remove content.
 - **Immediate danger:** contact your local emergency services. This site does not list
   helplines for every country, because services differ and change.
 

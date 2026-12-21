@@ -18,7 +18,7 @@ Three costs never appear on your earnings page.
 
 Time is the first cost. Five minutes is five minutes, and 10 free five-minute requests use most of an hour that had a price.
 
-Menu credibility is the second cost. If the thing costs 100 tokens on your Tip Menu and you do it free, the menu stops being a price list. The next viewer who pays 100 tokens learns that waiting produces a lower price than paying.
+Trust in your menu is the second cost. If the thing costs 100 tokens on your Tip Menu and you do it free, the menu stops being a price list. The next viewer who pays 100 tokens learns that waiting produces a lower price than paying.
 
 Audience composition is the third cost. A room where free requests work attracts viewers who want free requests. Those viewers are not bad people, but the room becomes a poor match for a paid menu.
 
@@ -81,6 +81,8 @@ The difference is reciprocity rather than niceness:
 - A regular who starts asking for more each week is testing whether the relationship has a price.
 
 Keep a note of who actually supports you, because generosity should reach those viewers first.
+When a request crosses a limit, the scripts are in [when to say
+no](/news/when-to-say-no-scripts-for-awkward-requests/).
 
 ## When you already said yes
 

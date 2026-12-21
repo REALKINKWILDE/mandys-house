@@ -4,14 +4,14 @@ level: starter
 order: 7
 subtitle: "Where the money is actually made."
 description: "Learn what a token is worth, how to build a Tip Menu that viewers can buy from, and how to price private shows, group shows and the Fan Club."
-reading_time: 11
+reading_time: 12
 related:
   - advanced-pricing
   - offer-architecture
   - fanclub-recurring-revenue
   - converting-viewers
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-03-17
 ---
 Stripchat states that **1 token is worth USD 0.05 to the model**, and that value sets every price on your Tip Menu. This guide covers the arithmetic, the Tip Menu rule that catches new models, and how to price the main offers. If the platform is new to you, start with [how Stripchat works]({{ '/guides/starter/how-stripchat-works/' | relative_url }}).
@@ -118,14 +118,14 @@ Together the evening is 413 tokens, or USD 20.65 before tax, payout fees and cur
 ## Private, group and ticket shows
 
 - **Private show.** One-to-one paid time at your per-minute rate, and other viewers may watch without chatting depending on your settings.
-- **Group show.** Several paying viewers at once, billed per minute.
-- **Ticket show.** A fixed entry price instead of a per-minute rate, paid in the public chat before the show starts.
+- **Group show.** Several paying viewers at once, billed per minute. Stripchat says the group rate is usually lower than a Private rate, because several viewers pay at the same time.
+- **Ticket show.** A fixed entry price instead of a per-minute rate, paid as a tip when you announce the show. Stripchat sets the ticket price from 8 to 1,000 tokens for the whole show.
 
-Start with one of these, and set the price as a clear step above your menu prices rather than a slightly larger tip. Check the per-minute number in USD before you publish it, because a rate that looks small in tokens adds up over 20 minutes.
+Group and Ticket shows can start at once or after a delay of 5, 10 or 15 minutes. Start with one of these formats, and set the price as a clear step above your menu prices rather than a slightly larger tip. Check the per-minute number in USD before you publish it, because a rate that looks small in tokens adds up over 20 minutes.
 
 ## Limits for Private, Exclusive Private, Spy and Cam2Cam
 
-Stripchat sets an outer price range for each paid show type, and the rate inside that range is yours.
+Stripchat sets an outer price range for each show type in the table, and the rate inside that range is yours.
 
 | Show type | Official range | Key rule |
 | --- | --- | --- |
@@ -145,7 +145,14 @@ Refund rules limit what a viewer can claim. A complaint must arrive within 48 ho
 
 ## Fan Club
 
-Stripchat's ways-to-earn article lists the Fan Club as an earning route. A Fan Club is a subscription with tiers you define, and it gives you income that does not depend on every new session. [How the Fan Club works]({{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}) covers the tiers, the perks and how renewal works.
+Stripchat's ways-to-earn article lists the Fan Club as an earning route. A Fan Club is a subscription with 3 tiers: Soldier, Lord and Prince. You set the price and the benefits for each tier, and viewers can pay monthly or upfront for 3, 6 or 12 months.
+
+- **Price the 3 tiers as steps.** A low tier for support, a middle tier with the main benefit, and a high tier with the most you can deliver every month.
+- **Check the monthly cost of each benefit** before you promise it, because a member expects each benefit every month for as long as the subscription lasts.
+- **Make the benefits concrete**, such as exclusive photos and videos, a discount on Private shows, or private messages.
+- **Change a price later** when the value is clear, and tell members before the change.
+
+[How the Fan Club works]({{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}) covers the tiers, the perks and how renewal works.
 
 ## Pricing habits
 
@@ -189,3 +196,4 @@ Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewe
 - Stripchat Help Centre — [What is Stripchat c2c (Cam2Cam) show](https://support.stripchat.com/hc/en-us/articles/4410727983121-What-is-Stripchat-c2c-Cam2Cam-show) and [What is Stripchat Spy mode and how to use it](https://support.stripchat.com/hc/en-us/articles/4410734311441-What-is-Stripchat-Spy-mode-and-how-to-use-it) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Spy show](https://support.stripchat.com/hc/en-us/articles/4410740305809-What-is-the-Spy-show) and [What is minimum duration](https://support.stripchat.com/hc/en-us/articles/4410734303377-What-is-minimum-duration) (checked 17 December 2026).
 - Stripchat Help Centre — [What's Private show rating and how to get it](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) and [Tokens Refund Policy](https://support.stripchat.com/hc/en-us/articles/12809525558417-Tokens-Refund-Policy) (checked 17 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club), [How to start a Group Show](https://support.stripchat.com/hc/en-us/articles/4410740201745-How-to-start-a-Group-Show) and [How to start a Ticket show?](https://support.stripchat.com/hc/en-us/articles/4410727725457-How-to-start-a-Ticket-show) (checked 18 December 2026).

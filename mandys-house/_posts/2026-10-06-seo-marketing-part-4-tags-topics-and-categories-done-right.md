@@ -7,26 +7,39 @@ category_slug: seo-and-marketing
 day: 35
 series: "SEO & Marketing — Part 4"
 description: "Three fields do most of the work in getting the right viewer into your room: your category, your Topic, and your Custom Tags."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
 3 fields carry most of the work of getting the right viewer into your room: your category,
 your Topic and your Custom Tags. Most models set the 3 fields once and never check the
 fields again. The steps below take 20 minutes.
 
-## Category: set the category correctly, then leave it
+## Category: the gender category is fixed, the rest are not
 
-Stripchat runs separate rankings and contests by category: Girls and Couples, Guys, and
-Trans. The Help Centre says to check your broadcaster gender before you start a broadcast,
-so your StripPoints go to the right ranking.
+Stripchat contests run in separate categories: Girls and Couples, Guys, and Trans. The
+Help Centre says to check your broadcaster gender before you start a broadcast, so your
+StripPoints go to the right ranking.
 
-Your category comes from the gender on your account, not from a field you edit each night.
-Only Stripchat Support can change the category. If the gender on your account is wrong,
-contact Support before you build a plan around contests.
+Stripchat uses the gender on your account to decide which of those categories your profile
+appears in. Only Support can change the gender. A change between Girls and Guys may need a
+gender change certificate, and a move to Trans needs no extra documents. If the gender on
+your account is wrong, contact Support before you build a plan around contests.
 
-Treat the category as a setup fact, not a marketing lever. A wrong category costs contest
-points, and a wrong category also shows your room to viewers who are looking for something
-else.
+Other categories are not 1 setting. Stripchat's article on categories lists several types,
+and each type has its own condition:
+
+- Fixed categories from your documents: Country, Language and Age. You choose up to 3
+  languages, and you can hide your age and country categories in Settings.
+- The New category, for new models, for up to 30 days or 80 streaming hours.
+- Profile categories: body type, hair and Interests.
+- Show categories: your activities, recordable shows and an interactive toy.
+- Special categories that need verification, such as Oktoberfest or Valentine's Day. These
+  need a sample video through Stream Specifics.
+- Private show categories, including price ranges and Best for Privates.
+
+Treat the gender category as a setup fact, not a marketing lever. Check the other
+categories every quarter. A missing language, an empty Interests list or an unticked
+activity keeps your room out of a list where a viewer is already looking.
 
 ## Topic: the line above your room
 
@@ -102,8 +115,7 @@ match for a small, accurate niche beats being a poor match for a large category.
 
 ## What comes next
 
-Part 5 takes the same care off platform, to the link-in-bio page that catches social
-traffic.
+Part 5 takes the same care off platform, to [a link-in-bio page that catches social traffic](/news/seo-marketing-part-5-building-a-link-in-bio-that-clicks/).
 
 ## Checklist
 
@@ -120,3 +132,4 @@ traffic.
 - Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I change my gender?](https://support.stripchat.com/hc/en-us/articles/53145958257937-How-can-I-change-my-gender) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Categories and how to appear in them](https://support.stripchat.com/hc/en-us/articles/5757641018513-Categories-and-how-to-appear-in-them) (checked 17 December 2026).

@@ -52,7 +52,7 @@ a future employer.
 ## Keep your options available
 
 - Do not delete anything in anger, because a bad week is not a plan.
-- Pause where the platform allows it, because Stripchat offers offline mode and account options. Check the current help articles for what each option does.
+- Pause where the platform allows it. Stripchat lets you clear your payment method so tokens stay in your balance, and you can set an offline status message while you are away. Check the current help articles for what each option does.
 - Keep records even if you stop, because you may need the records later.
 - Do not damage professional relationships that you might want back.
 
@@ -97,6 +97,7 @@ someone is harder to abandon in silence. This article is general guidance rather
 
 ## Sources
 
+- Stripchat Help Centre — [How can I pause my payments?](https://support.stripchat.com/hc/en-us/articles/4413720709393-How-can-I-pause-my-payments) (checked 17 December 2026).
 - Stripchat Help Centre — [How to delete my model account?](https://support.stripchat.com/hc/en-us/articles/4410740242065-How-to-delete-my-model-account) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat status: what is offline mode](https://support.stripchat.com/hc/en-us/articles/4410734410513-Stripchat-status-what-is-offline-mode) (checked 17 December 2026).
 - Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).

@@ -88,6 +88,8 @@ useful.
 The earnings page shows StripScore, followers, private show rating and hourly income. The
 payout report, which you download from Payment History, gives the money side for tax and
 records. Keep both, and copy the 4 figures into your log once a week.
+How the hourly figure is calculated is in [what revenue per hour really
+means](/news/what-revenue-per-hour-really-means-for-your-rank/).
 
 ## Common mistakes
 

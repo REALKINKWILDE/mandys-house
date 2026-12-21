@@ -40,7 +40,7 @@ and your other work allows it.
 - Announce a change before the day you would have broadcast.
 - Treat the time like an appointment, because other people have planned around the time.
 
-Stripchat shows your schedule in each viewer's own time zone, so you do not need to
+Publish your schedule on your profile and add your time zone. Then you do not need to
 explain the conversion in every sentence of your bio.
 
 ## Build in recovery
@@ -92,6 +92,8 @@ Missing 1 session is normal and needs no long apology. A short note in the room 
 profile the next time you are live is enough. Missing 2 in a row is a signal, so check the
 plan before you check your motivation. The slot may be wrong for your week, and a smaller
 plan you keep is better than a larger plan you abandon.
+A weekly review habit is in [a 30-minute weekly
+review](/news/a-30-minute-weekly-review-ritual/).
 
 ## Common mistakes
 

@@ -53,7 +53,7 @@ That can be a pleasant room to sit in, but a pleasant room is not the same thing
 a room with customers.
 
 A low count with steady income usually means a small group of regulars who spend.
-From outside the room looks like a quiet night. From inside the room it is a working
+From outside, the room looks like a quiet night. From inside, it is a working
 night.
 
 Those 2 cases explain most of the worry that viewer count creates.

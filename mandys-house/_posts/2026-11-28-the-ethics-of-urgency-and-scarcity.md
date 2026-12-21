@@ -40,6 +40,8 @@ Your time is limited, because "I stream 2 evenings a week" is a real limit. Your
 Your formats are limited as well, because a Goal is closed: it has an amount, a reward and an end. Seasonal content is seasonal by definition, because a December album fits December.
 
 A discount window is also real on Stripchat. You can set a temporary Private discount once in 24 hours, and you cannot cancel the discount while it is active. "When the window closes, the discount ends" is a true statement.
+How to run a sale well is in [when to run a sale and when not
+to](/news/when-to-run-a-sale-and-when-not-to/).
 
 ## The honest urgency checklist
 

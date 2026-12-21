@@ -18,7 +18,7 @@ Start with the mechanics, because the platform limits who you can message. How 1
 
 - Mass messages go to Fan Club subscribers and Friends only, with a limit of one mass message per day. You cannot send 2 paid mass messages in a row.
 - Friends can send private messages, and you can message Friends. The other person must accept a Friend request before you become Friends.
-- Followers are not a messaging list. Followers can see your profile when you go live if they added you to Favorites, and followers can enable notifications.
+- Followers are not a messaging list. A follower is a user who has added you to Favorites, so a follower sees your profile at the top of their home page while you are live and can turn on "Notify when online".
 
 One more limit matters for any message you send to a viewer. Stripchat says users can choose to receive private messages only from their Friends and Favorites. Check that the person can receive your message before you send the message.
 

@@ -7,6 +7,8 @@ related:
   - opsec-as-a-system
   - money-payouts-burnout
 date: 2026-12-17
+reviewed: 2026-12-18
+next_review: 2027-04-17
 ---
 # 4. Cam Safety, Privacy and Legal Basics
 
@@ -69,7 +71,7 @@ Camming income is income, and most countries expect you to declare it. Stripchat
 - **Separate money** in its own bank account where local rules allow it.
 - **Receipts** matter for equipment, lighting, props and a share of your internet bill.
 - **Local rules** on tax rates, registration and deadlines differ by country. Use official guidance or an accountant who knows creator income.
-- **Platform reports** arrive with each payout, and you can match the payout report against your own record.
+- **Payout reports.** Stripchat's Payments History page can send a PDF payout report to your email for a period you choose. Match that report against your own record.
 
 Read [how to get paid and keep records]({{ '/guides/starter/money-payouts-burnout/' | relative_url }}) before the first payout. Read [legal and tax compliance for a business]({{ '/guides/advanced/legal-tax-compliance/' | relative_url }}) when you need a structure, contracts or a routine. The [records, tax and payouts pack]({{ '/resources/tax-and-records/' | relative_url }}) has a ledger, a weekly close and the fields to keep.
 
@@ -138,6 +140,7 @@ The [warnings, blocks and appeals pack]({{ '/resources/account-appeals/' | relat
 - Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 17 December 2026).
 - Stripchat Help Centre — [Country display](https://support.stripchat.com/hc/en-us/articles/45461733926801-Country-display) (checked 17 December 2026).
 - Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).
+- Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 18 December 2026).
 - Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
 - Stripchat Help Centre — [Someone is harassing me, what should I do?](https://support.stripchat.com/hc/en-us/articles/4410740283281-Someone-is-harassing-me-what-should-I-do) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I report users and models for violating the rules?](https://support.stripchat.com/hc/en-us/articles/32343916144529-How-can-I-report-users-and-models-for-violating-the-rules) (checked 17 December 2026).

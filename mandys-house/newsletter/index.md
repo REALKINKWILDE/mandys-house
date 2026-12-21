@@ -17,15 +17,15 @@ next_steps:
     note: "How the guides are researched, labelled and funded."
 ---
 
-The newsletter is free and optional. It is a short email when a new guide or journal piece
-is published — practical notes on getting set up, getting seen and staying safe on Stripchat.
-There are no ads, no affiliate offers and no paid tier. If it stops being useful, one click
-unsubscribes you.
+The newsletter is free and optional. It is a short email when a new guide, reference page or
+journal piece is published. It has practical notes on getting set up, getting seen and
+staying safe on Stripchat. There are no ads, no affiliate offers and no paid tier. If it
+stops being useful, one click unsubscribes you.
 
 {% include newsletter-form.html %}
 
 <p class="hint">Trouble with the form? Email
-<a href="mailto:{{ site.data.contact.email }}?subject=Newsletter">info@mandys.house</a>
+<a href="mailto:{{ site.data.contact.email }}?subject=Newsletter">{{ site.data.contact.email }}</a>
 with “Newsletter” in the subject and I will add you by hand.</p>
 
 ## What you get

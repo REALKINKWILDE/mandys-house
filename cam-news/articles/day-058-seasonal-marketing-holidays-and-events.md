@@ -81,6 +81,8 @@ background cover most themes. Expensive props do not earn more tokens than a cle
 Late January, mid-August and the first week of September are quiet for many models. Use
 those weeks for the quarterly profile refresh, batch shooting, small experiments and rest.
 Fewer viewers also means a failed experiment costs less.
+The refresh checklist is in [the profile refresh
+checklist](/news/the-profile-refresh-checklist/).
 
 ## Prepare for the 2 big ones
 

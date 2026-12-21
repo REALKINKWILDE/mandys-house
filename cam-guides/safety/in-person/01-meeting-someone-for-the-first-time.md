@@ -60,6 +60,7 @@ A short video call before you meet shows you whether the person is who they say 
 - **Ask what they expect from the meeting.** Listen for pressure, flattery that becomes a demand, or secrecy. "Do not tell anyone you are meeting me" is a warning sign, not romance.
 - **Watch how they handle no.** Decline something small on the call, such as a time or a place. Watch the reaction. A person who argues with a small no will argue with a large one.
 - **Ask for their full name and the name they use on the platform.**
+
 Script: Before we meet, I want a 10-minute video call. Can you do Thursday at 18:00?
 
 Script: I thought about the plan and I do not want to meet. I wish you well.
@@ -103,13 +104,14 @@ Script: I am at the cafe on 12 King Street. I will message at 20:30. If you do n
 - **For a paid booking, agree the terms in writing** before you travel: amount, duration and what is included. Confirm who pays the venue costs.
 - **Stripchat prohibits non-token payments for platform activity.** A private arrangement outside the platform is between you and the other person. The platform does not protect it.
 
-## Alcohol, drugs and the one-drink rule
+## Alcohol, drugs and staying clear-headed
 
-You can choose not to drink. Whatever you choose, stay in control of your exits: watch your drink and keep clear-headed enough to notice small things.
+You can choose not to drink. Whatever you choose, stay in control of your exit: watch your drink and notice what changes around you.
 
 - **Order your own drink and watch it being made.** Do not leave it. If you go to the bathroom, take the drink with you or order a fresh one.
 - **Set your limit before you arrive**, not after the second round.
 - **Do not accept a drink you did not see poured**, including from a bottle someone opened.
+- **Take no drug from someone you have just met**, including a pill you did not bring. Keep any prescription medicine in your own bag.
 - **You can decline alcohol.** "I am not drinking tonight" is a complete sentence.
 - **Stay clear-headed enough to notice small things.** Watch for someone who steers the conversation toward where you live.
 

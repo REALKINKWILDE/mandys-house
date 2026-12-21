@@ -127,8 +127,8 @@ Details, then Your Pricing.
 | A technical issue interrupts the show | The minimum duration is not applied |
 
 The arithmetic is simple: **rate per minute × minimum minutes**. At 12 tokens a
-minute with a 5-minute minimum, the viewer pays up to 60 tokens, which is USD 3.00 at
-Stripchat's stated model value of $0.05 per token. That is an illustration, not a
+minute with a 5-minute minimum, the viewer pays for at least 5 minutes, which is 60 tokens,
+or USD 3.00 at Stripchat's stated model value of USD 0.05 per token. That is an illustration, not a
 take-home figure or a forecast.
 
 Minimum duration is the one pricing decision that protects your time when a viewer
@@ -138,7 +138,7 @@ you do not offer; that is a menu and boundary question, covered in
 
 ## Private show rating
 
-Your Private show rating appears on your profile once at least **10 people** have
+Your Private show rating becomes visible once at least **10 people** have
 rated your private shows. A rating only counts when the viewer spent at least **2
 minutes** in the Private with you.
 

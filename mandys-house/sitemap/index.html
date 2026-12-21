@@ -9,9 +9,16 @@ permalink: /sitemap/
 {%- assign intermediate = guides | where: 'level', 'intermediate' | sort: 'order' -%}
 {%- assign advanced = guides | where: 'level', 'advanced' | sort: 'order' -%}
 {%- assign myclub = guides | where: 'track', 'myclub' | sort: 'order' -%}
+{%- assign safety = guides | where: 'track', 'safety' -%}
 {%- assign live_posts = site.posts -%}
 {%- assign roundups = live_posts | where: 'category', 'Roundup' -%}
 {%- assign articles = live_posts | where_exp: 'p', "p.category != 'Roundup'" -%}
+{%- assign resource_pages = site.pages
+  | where_exp: 'p', "p.url contains '/resources/'"
+  | where_exp: 'p', "p.url != '/resources/'"
+  | where_exp: 'p', 'p.sitemap != false'
+  | sort: 'url'
+-%}
 {%- assign live_cats = 0 -%}
 {%- for c in site.data.categories -%}
   {%- assign cp = live_posts | where: 'category_slug', c.slug -%}
@@ -39,9 +46,9 @@ permalink: /sitemap/
         <p class="opener__meta">
           <span>{{ guides.size }} guides</span>
           <span aria-hidden="true">·</span>
-          <span>{{ live_posts.size }} articles</span>
+          <span>{{ articles.size }} articles</span>
           <span aria-hidden="true">·</span>
-          <span>{{ live_cats }} topics live</span>
+          <span>{{ live_cats }} threads live</span>
           <span aria-hidden="true">·</span>
           <a href="{{ '/sitemap.xml' | relative_url }}">XML sitemap</a>
           <span aria-hidden="true">·</span>
@@ -88,7 +95,7 @@ permalink: /sitemap/
 
       <section class="sitemap__section sitemap__section--span2" aria-labelledby="sm-journal">
         <h2 class="sitemap__title" id="sm-journal">
-          Journal by topic <span class="sitemap__count">{{ live_cats }}</span>
+          Journal by thread <span class="sitemap__count">{{ live_cats }}</span>
         </h2>
         <ul class="sitemap__list sitemap__topics">
           {%- for c in site.data.categories %}
@@ -104,8 +111,8 @@ permalink: /sitemap/
           {%- endfor %}
         </ul>
         <p class="sitemap__note">
-          <a href="{{ '/news/categories/' | relative_url }}">Browse the journal by topic</a>
-          — topics open as their first article goes live.
+          <a href="{{ '/news/categories/' | relative_url }}">Browse the journal by thread</a>
+          — threads open as their first article goes live.
         </p>
       </section>
 
@@ -125,32 +132,40 @@ permalink: /sitemap/
 
       <section class="sitemap__section" aria-labelledby="sm-resources">
         <h2 class="sitemap__title" id="sm-resources">
-          Resources <span class="sitemap__count">5</span>
+          Resources <span class="sitemap__count">{{ resource_pages.size | plus: 1 }}</span>
         </h2>
         <ul class="sitemap__list">
           <li><a href="{{ '/resources/' | relative_url }}">Resources hub</a></li>
-          <li><a href="{{ '/resources/glossary/' | relative_url }}">Glossary</a></li>
-          <li>
-            <a href="{{ '/resources/tip-menu-templates/' | relative_url }}">Tip menu templates</a>
-          </li>
-          <li><a href="{{ '/resources/first-week/' | relative_url }}">First-week checklist</a></li>
-          <li><a href="{{ '/resources/faq/' | relative_url }}">Questions new models ask</a></li>
+          {%- for rp in resource_pages %}
+            <li>
+              <a href="{{ rp.url | relative_url }}">{{ rp.title }}</a>
+            </li>
+          {%- endfor %}
         </ul>
       </section>
 
       <section class="sitemap__section" aria-labelledby="sm-site">
-        <h2 class="sitemap__title" id="sm-site">Site <span class="sitemap__count">10</span></h2>
+        <h2 class="sitemap__title" id="sm-site">Site <span class="sitemap__count">19</span></h2>
         <ul class="sitemap__list">
           <li><a href="{{ '/' | relative_url }}">Home</a></li>
           <li><a href="{{ '/about/' | relative_url }}">About</a></li>
-          <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
-          <li><a href="{{ '/support/' | relative_url }}">Ways to help</a></li>
+          <li><a href="{{ '/about/stephen/' | relative_url }}">About Stephen</a></li>
+          <li><a href="{{ '/editorial/' | relative_url }}">Editorial standards</a></li>
+          <li><a href="{{ '/community/' | relative_url }}">Community</a></li>
+          <li><a href="{{ '/topics/' | relative_url }}">Topics</a></li>
+          <li><a href="{{ '/tools/' | relative_url }}">Tools</a></li>
           <li><a href="{{ '/news/' | relative_url }}">Journal</a></li>
+          <li><a href="{{ '/news/categories/' | relative_url }}">Journal threads</a></li>
+          <li><a href="{{ '/news/start-here/' | relative_url }}">Journal reading paths</a></li>
+          <li><a href="{{ '/news/series/' | relative_url }}">Journal series</a></li>
           <li><a href="{{ '/news/archive/' | relative_url }}">Full archive</a></li>
           <li><a href="{{ '/guidebook/' | relative_url }}">Guidebook</a></li>
+          <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
           <li><a href="{{ '/privacy/' | relative_url }}">Privacy</a></li>
           <li><a href="{{ '/terms/' | relative_url }}">Terms &amp; disclaimer</a></li>
           <li><a href="{{ '/accessibility/' | relative_url }}">Accessibility</a></li>
+          <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+          <li><a href="{{ '/support/' | relative_url }}">Ways to help</a></li>
         </ul>
       </section>
 
@@ -194,21 +209,48 @@ permalink: /sitemap/
               </ol>
             </div>
           {%- endif %}
+          {%- if safety.size > 0 %}
+            {%- for path in site.data.safety.paths %}
+              {%- assign items = safety | where: 'pathway', path.key | sort: 'order' %}
+              <div class="sitemap__level" data-cat="safety-{{ path.key }}">
+                <h3>
+                  <a href="{{ '/guides/staying-safe/' | append: path.key | append: '/' | relative_url }}">
+                    Staying safe: {{ path.name }}
+                  </a>
+                  <span>{{ items.size }}</span>
+                </h3>
+                <ol class="sitemap__list">
+                  {%- for g in items %}
+                    <li>
+                      <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+                    </li>
+                  {%- endfor %}
+                </ol>
+              </div>
+            {%- endfor %}
+          {%- endif %}
         </div>
+        <p class="sitemap__note">
+          Browse the
+          <a href="{{ '/guides/' | relative_url }}">full guide curriculum</a>
+          or the
+          <a href="{{ '/guides/staying-safe/' | relative_url }}">staying safe track</a>
+          in reading order.
+        </p>
       </section>
 
       <section class="sitemap__section sitemap__section--wide" aria-labelledby="sm-all">
         <h2 class="sitemap__title" id="sm-all">
-          Every article <span class="sitemap__count">{{ live_posts.size }}</span>
+          Every article <span class="sitemap__count">{{ articles.size }}</span>
         </h2>
 
         <details class="sitemap__fold">
           <summary>
-            <span class="sitemap__fold-title">Show all {{ live_posts.size }} articles</span>
+            <span class="sitemap__fold-title">Show all {{ articles.size }} articles</span>
             <span class="sitemap__fold-hint">Newest first</span>
           </summary>
           <div class="sitemap__archive">
-            {%- assign by_year = live_posts | group_by_exp: 'p', 'p.date | date: "%Y"' %}
+            {%- assign by_year = articles | group_by_exp: 'p', 'p.date | date: "%Y"' %}
             {%- for year in by_year %}
               <h3 class="sitemap__year">{{ year.name }}</h3>
               <div class="sitemap__months">

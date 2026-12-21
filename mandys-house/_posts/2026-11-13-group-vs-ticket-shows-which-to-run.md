@@ -6,7 +6,7 @@ category: "Monetisation"
 category_slug: monetisation
 day: 73
 description: "A Group show charges each viewer per minute. A Ticket show charges one fixed price for the whole event. Choose the format that fits your show."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
 A Group show charges each viewer for every minute, and a Ticket show charges 1 fixed price for the whole event. The choice depends on what you sell: time, or 1 event.
@@ -44,6 +44,8 @@ In a Group show, the viewer's cost grows with time. In a Ticket show, the viewer
 - You are testing demand, because you can cancel before the start at no cost.
 
 If viewers leave, the income stops. A Group show with 2 quiet viewers pays a group price for a private experience.
+The private version is covered in [a beginner's guide to private
+shows](/news/a-beginner-s-guide-to-private-shows/).
 
 ## When a Ticket show fits
 

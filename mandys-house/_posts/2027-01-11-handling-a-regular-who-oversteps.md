@@ -58,7 +58,7 @@ You can unban or unmute later from Banned & Muted Users, which helps if the pers
 
 - Spending buys what the Tip Menu says it buys, and spending does not buy your time, your information or your consent.
 - Payment for platform activity must use tokens. Stripchat's guidelines list asking for, suggesting or accepting other payment methods as dishonest behaviour, and the violation is complete when the details are shared.
-- A refund exists for a paid item you cannot perform. Stripchat's guidelines give you 2 routes: agree an alternative with the user, or refund, and you must refund if the user rejects the alternative. You can refund tokens from the last 20 minutes on the Earnings page by opening the transaction, clicking the three dots and choosing "Refund Tokens to User". After 20 minutes, a refund is not possible.
+- A refund exists for a paid item you cannot perform. Stripchat's guidelines give you 2 routes: agree an alternative with the user, or refund, and you must refund if the user rejects the alternative. You can refund tokens from the last 20 minutes on the Earnings page. Open the transaction, click the three dots and choose "Refund Tokens to User". After 20 minutes, a refund is not possible.
 - The Tip Menu is where you set a boundary, so list only items you would be glad to perform on a bad night. Stripchat says you must perform an item once a user pays for the item.
 
 A refund is not a way to avoid an item you agreed to perform. The refund exists for the case where you cannot perform the item.

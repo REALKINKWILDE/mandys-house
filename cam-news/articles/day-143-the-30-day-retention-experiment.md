@@ -76,7 +76,7 @@ With a small audience, a difference of 1 or 2 people is noise. Rates are easier 
 - Judging on day 5, because retention is slow to show. Thirty days is the minimum test.
 - Ignoring the base, because 12 returning payers from 20 is strong and 12 returning payers from 200 is a problem.
 
-## ## If there is no clear change in the result
+## If there is no clear change in the result
 
 Write the result down in the log and move to the next change. A result with no change is useful, because the result shows that this action is not your main problem. You can stop doing the action from guilt.
 

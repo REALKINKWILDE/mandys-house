@@ -7,7 +7,7 @@ related:
   - tokens-pricing-tip-menu
   - understanding-stripscore
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-06-17
 ---
 # 14. Your First Month on Stripchat: 30-Day Plan
@@ -18,7 +18,7 @@ Follow the weeks in order, because each one assumes the work before it is finish
 
 ## What month one looks like
 
-Plan for a quiet start: models commonly report 0 to 10 viewers in the first weeks, and month one often earns little. That is a cold room, an untrained score and an unfinished routine. A cold room is not proof that you are unattractive or bad at this.
+Plan for a quiet start: a new room often has only a few viewers in the first weeks, and month one often earns little. That is a cold room, an untrained score and an unfinished routine. A cold room is not proof that you are unattractive or bad at this.
 
 Month one often looks like this: quiet rooms, slow chat and income that arrives in waves. You are allowed to be new at this.
 
@@ -50,7 +50,7 @@ Some models get lucky early: a clip travels, a regular arrives with tokens, and 
 - [ ] Fan Club tiers and perks defined.
 - [ ] Social accounts and link-in-bio page live; 2 or 3 teasers posted ([discovery guide]({{ '/guides/starter/getting-discovered/' | relative_url }})).
 
-Do not stream yet, because Stripchat's Help Centre says the New Model Promotion starts after your first successful broadcast. Your first broadcast includes 15 free minutes, and the 30-day window starts after 15 live minutes. Finish the profile, the Tip Menu and the schedule before you begin. The current limits and the starting score are in [how the new-model promotion works]({{ '/guides/starter/understanding-stripscore/' | relative_url }}). Week 1 is also the time to [plan the social funnel]({{ '/guides/intermediate/content-social-funnel/' | relative_url }}) that brings visitors to the room.
+Do not stream yet, because Stripchat's Help Centre says the New Model Promotion starts after your first successful broadcast. Your first broadcast includes 15 free minutes, and the 30-day window starts after 15 live minutes. Finish the profile, the Tip Menu and the schedule before you begin. The current limits and the starting score are in [how the new-model promotion works]({{ '/guides/starter/understanding-stripscore/' | relative_url }}). Week 1 is also the time to [plan the social funnel]({{ '/guides/intermediate/content-social-funnel/' | relative_url }}) that brings visitors to the room. For a printable version of this week, use the [first-week checklist]({{ '/resources/first-week/' | relative_url }}).
 
 ## Week 2 — First streams
 

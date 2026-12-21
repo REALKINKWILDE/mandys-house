@@ -47,7 +47,7 @@ Run the same 5 steps each cycle.
 
 {:.steps}
 
-1. **Collect ideas** in a running list that is sorted by your content pillars (I6).
+1. **Collect ideas** in a running list that is sorted by your content pillars.
 2. **Batch the creation** in one session, so one shoot yields enough assets for a week.
 3. **Edit and repurpose** the output into clips, stills, text posts and teasers.
 4. **Schedule the queue** across platforms, so you are not posting live at 02:00.
@@ -76,12 +76,18 @@ Clips, stills, text posts and a teaser can all come from one asset, if each vers
 ## Own one channel
 
 Build at least one channel you control: an email list, a newsletter, or a community on your own site. A list you can contact directly survives a change in platform rules or reach.
+Keep an outside channel for promotion only. Stripchat's Community Guidelines prohibit offering
+or arranging shows outside the platform.
 
 Collect the minimum data you need, tell people what you will do with it, and keep it secure, because data-protection law may apply.
 
 ## Make your brand easy to find
 
-Pick a consistent, searchable name, so people who look for you find you. Write bios in the plain words of your niche, and answer what your viewers search for. Your name and bio are the first words a viewer reads in a search result.
+Pick a consistent, searchable name, so people who look for you find you. Write bios in
+the plain words of your niche, and answer what your viewers search for. Your name and bio
+are the first words a viewer reads in a search result. The starter guide on
+[how tags, thumbnails and search work]({{ '/guides/starter/getting-discovered/' | relative_url }})
+covers the search side.
 
 ## Brand recognition in the grid
 
@@ -97,7 +103,8 @@ Your live room shows a preview in the grid, so make the live picture one you wou
 
 - Check your room in the grid while logged out, then shrink the screenshot to a phone tile and judge it as a stranger would.
 - The cover image shows while you are offline. It must represent you, should not contain explicit nudity, must have all intimate parts covered and must carry no watermark ([avatar and cover image rules]({{ '/guides/starter/build-your-profile/' | relative_url }})).
-- Stripchat's articles explain the cover image but not how the grid preview is chosen, so treat outside explanations as unconfirmed.
+- Stripchat's articles explain the cover image but not how the grid preview is chosen, so
+  we cannot confirm how the preview is selected.
 
 ### Measure recognition without inventing a number
 

@@ -7,7 +7,7 @@ related:
   - how-stripchat-works
   - retention-community
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-06-17
 ---
 # 8. Your First Stream on Stripchat: Step by Step
@@ -38,7 +38,7 @@ A new room often starts quiet, and it gets easier when you return long enough to
 - [ ] Background loaded.
 - [ ] Phone silenced and out of reach; notifications off.
 
-If any check fails, [set up sound, light and camera]({{ '/guides/intermediate/stream-production/' | relative_url }}) before you go live. If the stream drops mid-show, the [streaming troubleshooting pack]({{ '/resources/stream-troubleshooting/' | relative_url }}) has fixes by symptom.
+If any check fails, [prepare sound, light and camera]({{ '/guides/intermediate/stream-production/' | relative_url }}) before you go live. If the stream drops mid-show, the [streaming troubleshooting pack]({{ '/resources/stream-troubleshooting/' | relative_url }}) has fixes by symptom.
 
 {% include figures/frame.html caption="Example: eye-level framing. Keep a strip of headroom above the head, put the eyes in the upper third, and let the shoulders fill the bottom." %}
 

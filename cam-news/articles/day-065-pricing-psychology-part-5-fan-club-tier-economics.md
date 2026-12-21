@@ -26,6 +26,8 @@ Stripchat describes the Fan Club as a paid subscription feature with 3 tiers: So
 What each tier contains is your decision. Stripchat lists the optional benefits for subscribers. Fan Club benefits include discounts on your Tip Menu and Private shows. They also include exclusive Fan Club photos and videos, private messaging, free spying on Private shows and a direct way to support you.
 
 Deciding what each tier contains is the hard part. Many Fan Clubs lose members because nobody decided what the tiers mean.
+Starting with 1 tier is in [your first Fan Club
+tier](/news/your-first-fan-club-tier-what-to-include/).
 
 ## Three tiers, three different jobs
 

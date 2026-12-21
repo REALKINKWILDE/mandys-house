@@ -60,6 +60,8 @@ Answer these 6 points before you set anything:
 - Choose 1 number that will show whether the sale worked.
 
 If you cannot answer all 6, you are not running a sale. You are only lowering a price.
+How to keep a deadline honest is in [the ethics of urgency and
+scarcity](/news/the-ethics-of-urgency-and-scarcity/).
 
 ## How to run a sale well
 

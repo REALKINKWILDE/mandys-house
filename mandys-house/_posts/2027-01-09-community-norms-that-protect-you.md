@@ -6,7 +6,7 @@ category: "Retention"
 category_slug: retention
 day: 130
 description: "A chat room takes its tone from small choices you make early. These are the norms and the tools that keep a room safe and calm."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
 A chat room takes its tone in the first few minutes of a stream. Small choices keep that tone over many months, and models who last decide what the room is like instead of learning on a bad night.
@@ -36,7 +36,7 @@ not told. Use the filter for slurs, and also add your real name, your contact de
 city and your address. Stripchat's article on [filtering words and phrases](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat)
 explains the filter (checked 17 December 2026).
 
-Hiding Grey users' messages. A switch in chat settings hides messages from users who have not bought tokens. Stripchat warns that the switch may reduce chat activity, so the switch is a trade and not a free win.
+Hiding Grey users' messages. A switch in chat settings hides messages from users who have not bought tokens, for you only. Other viewers still see those messages. Stripchat warns that the switch may reduce chat activity, so the switch is a trade and not a free win.
 
 Who can chat. Under My Show Controls, you can limit chat to users who have bought tokens or
 a subscription. You can also limit chat to registered users who have verified their email

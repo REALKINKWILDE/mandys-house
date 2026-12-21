@@ -6,7 +6,7 @@ related:
   - legal-privacy-safety
   - accounts-devices-trail
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-03-17
 ---
 # 9. My.Club Rules, Consent and Privacy
@@ -176,7 +176,7 @@ My.Club says it emails the reason when it blocks an account. Check the spam fold
 
 Report offers to break the rules. My.Club's rules say a creator who agrees to split earnings outside My.Club can be blocked permanently and lose earnings. The same applies to a creator who fails to report suspicious activity.
 
-We recommend keeping screenshots of abuse before you block. If you feel unsafe, tell someone you trust and contact local police. The guide on [what to do after a leak or doxxing attempt]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}) covers the first 48 hours.
+We recommend keeping screenshots of abuse before you block. If you feel unsafe, tell someone you trust and contact local police. The guide on [what to do after a leak or doxxing attempt]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}) covers the first 48 hours. The [takedown and leak response pack]({{ '/resources/takedown-and-leaks/' | relative_url }}) has templates for the request and the evidence log.
 
 ## Notifications
 

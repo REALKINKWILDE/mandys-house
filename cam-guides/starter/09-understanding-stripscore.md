@@ -7,14 +7,14 @@ related:
   - build-your-profile
   - money-payouts-burnout
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-03-17
 ---
 # 9. How to Rank Higher on Stripchat: StripScore
 
 *Phase: THEN · Use what Stripchat publishes about ranking.*
 
-Stripchat uses a score called **StripScore** to rank models, and it does not publish the full formula. The official article lists the factors and gives a rough weight for revenue. A low score is not a judgement on you. The score is a working number built from recent activity, and it can rise over time. Stripchat does not publish the lookback window. This guide explains what Stripchat publishes, what the score cannot tell you, and what you can change.
+Stripchat uses a score called **StripScore** to rank models, and it does not publish the full formula. The official article lists the factors and gives a rough weight for revenue. A low score is not a judgement on you. The score is a working number built from recent activity, and it can rise over time. Stripchat does not publish the lookback window. This guide explains what Stripchat publishes, what the score cannot tell you, and what you can change. The [getting seen topic hub]({{ '/topics/getting-seen/' | relative_url }}) collects this guide with the discovery guides.
 
 ## What StripScore does
 
@@ -59,7 +59,7 @@ The 80 hours is a ceiling, not a target. Spread across 30 days, the 80 hours com
 
 Revenue per hour divides earnings by broadcast hours, and it is not a viewer count or a rating of your looks.
 
-Here is the arithmetic: a 2-hour stream that earns 200 tokens averages 100 tokens an hour. A 5-hour stream that earns the same 200 tokens averages 40 tokens an hour. At the stated value of USD 0.05 per token, those averages are USD 5 and USD 2 an hour. Neither figure is a forecast for your room.
+Here is the arithmetic: a 2-hour stream that earns 200 tokens averages 100 tokens an hour. A 5-hour stream that earns the same 200 tokens averages 40 tokens an hour. At the stated value of USD 0.05 per token, those averages are USD 5 and USD 2 an hour. Neither figure is a forecast for your room. The [revenue per hour calculator]({{ '/tools/revenue-per-hour/' | relative_url }}) converts a token total and a number of hours into that figure.
 
 Stripchat's earning statistics page averages your hourly income over your last 30 hours of streaming. Strong hours raise that average, and empty hours lower it. This does not prove that short streams rank higher, and Stripchat publishes no ideal session length. The denominator still matters, so ending a session that has earned nothing for a long stretch is a reasonable decision, not a ranking trick. The [money, payouts, taxes and burnout]({{ '/guides/starter/money-payouts-burnout/' | relative_url }}) guide covers revenue per hour and how tokens become cash.
 

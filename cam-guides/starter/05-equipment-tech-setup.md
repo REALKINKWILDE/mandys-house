@@ -7,7 +7,7 @@ related:
   - getting-discovered
   - 30-day-launch-plan
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-06-17
 ---
 # 5. Cam Setup: Camera, Light and Microphone
@@ -100,12 +100,12 @@ Stripchat also lists an audio bitrate of 128 kbps and a sample rate of 48,000 Hz
 
 ## Streaming from a phone
 
-- **Check the device list and the browser first**, because mobile broadcasting is not supported on every phone. The article names the browser for each system.
+- **Check the device list and the browser first**, because mobile broadcasting is not supported on every phone. Honor, ZTE and Huawei phones do not work, and Stripchat names Chrome on Android and Safari on iOS as the browsers.
 - **Rotate the phone before you start**, because the image cannot rotate after the broadcast begins. Hold the phone horizontally for a widescreen picture.
 - **Keep the battery above 50%**, and keep a strong mobile signal for the length of the stream.
 - **Check the mobile speeds.** Stripchat's mobile broadcasting article asks for at least 4 Mbps upload and download for 720p. For 1080p, the same article asks for at least 7 Mbps download and 4 Mbps upload. It also lists ping under 200 ms and jitter under 4 ms.
 - **Keep the broadcast page in the foreground**, because browser policies can freeze a page that sits in a background tab.
-- **Restart the stream after 1 to 2 hours** on Android, and check the connection, the battery and the device temperature.
+- **Restart the stream after 1 to 2 hours**, and check the connection, the battery and the device temperature.
 
 ### Plasma Streaming
 

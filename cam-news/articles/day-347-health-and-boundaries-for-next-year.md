@@ -43,7 +43,7 @@ Write your own 5 signs, and write the response beside each one. We recommend a r
 
 A large part of what feels like a health problem is a cash flow problem with a different name. Uncertainty is more stressful than a low figure that you know in advance, and savings reduce the pressure to accept every request.
 
-Fix the financial structure and some of the worry goes with it. Write the quietest month, the average month, and the amount that you pay yourself. Our guide to financial planning for the year sets out how to plan on an average month.
+Fix the financial structure and some of the worry goes with it. Write the quietest month, the average month, and the amount that you pay yourself. The [cam income and records guide](/guides/intermediate/financial-management/) sets out how to plan on an average month.
 
 ## Name your support
 

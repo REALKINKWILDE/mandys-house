@@ -60,7 +60,7 @@ For most models, a simple channel for announcements is better than a full group 
 ## Stay within the rules
 
 - Never post a payment request in the group, and no bank details or wishlists that work as payment.
-- Never arrange a meeting, not even a "maybe at an event" message in a private chat.
+- Never use the group to arrange a private meeting with 1 viewer. Announcing a public event appearance is allowed, and the guidelines allow that.
 - Share your link once in a pinned message, and do not repeat the link in every chat.
 - Do not advertise other platforms, whether a cam site or a subscription site.
 - Read the current guidelines before you add a new place, because the rules can change.

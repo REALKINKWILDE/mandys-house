@@ -37,6 +37,8 @@ because the badge and the New Models category send viewers to your page.
 
 Do not treat the 80 hours as a target. The limit describes the promotion, and the limit
 does not set your schedule. Rest when you need to, and broadcast at a pace you can keep.
+The full promotion checklist is in [how to use the New Model window
+properly](/news/how-to-use-the-new-model-window-properly/).
 
 ## Before you press Start Show
 
@@ -44,6 +46,9 @@ Check 3 things. The profile is finished, because the promotion sends viewers to 
 Goal text names a reward you can deliver, because Stripchat says you must perform a
 completed Goal. The Tip Menu contains only items you are willing to perform today,
 because each paid item is a commitment.
+The [5-minute pre-stream
+test](/news/the-5-minute-pre-stream-test-that-prevents-disasters/) covers the
+equipment checks.
 
 ## A plan for 60 minutes
 

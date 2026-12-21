@@ -15,7 +15,7 @@ Trend writing usually means confident prediction. This article takes a different
 
 You can confirm these facts in Stripchat's own documentation today, 17 December 2026.
 
-Mobile broadcasting is a real option. Stripchat's mobile version is a progressive web app for iOS and Android, installed from the official site. There is no app in the app stores, and the Help Centre warns that apps claiming to be Stripchat may be fraudulent. Some devices do not support mobile broadcasting, and the Help Centre lists the devices it recommends.
+Mobile broadcasting is a real option. Stripchat's mobile version is a progressive web app for iOS and Android, installed from the official site. Stripchat offers no standalone app in the app stores, and the Help Centre warns that apps claiming to be Stripchat may be fraudulent. Some devices do not support mobile broadcasting, and the Help Centre lists the devices it recommends.
 
 VR is a supported mode. VR streaming is available from a model account. The Help Centre recommends a VR camera and notes that other VR cameras work with no quality guarantee. VR sends 2 camera feeds, so VR needs more bandwidth than a 2D stream. A provider fee applies to VR earnings, and the platform deducts the fee every Monday.
 

@@ -22,7 +22,7 @@ Write the plan on one page: who you serve, how money arrives, what the work cost
 
 Eight lines cover the model:
 
-- **Value proposition:** what you offer and to whom (I1).
+- **Value proposition:** what you offer and to whom ([find your niche and persona]({{ '/guides/intermediate/persona-brand-positioning/' | relative_url }})).
 - **Audience:** the regular viewer you build for. "Everyone" is not an audience.
 - **Revenue mix:** how money arrives, with proportions.
 - **Cost structure:** fixed costs such as internet and software; variable costs such as
@@ -77,8 +77,8 @@ A channel nobody can find is hard to grow. Keep a schedule you can hold, and pub
 Stripchat's traffic article says more hours and a steady schedule can improve a model's
 position. We recommend a schedule you can repeat safely, and stopping when rest is needed.
 
-Stripchat's StripScore article lists profile tools, such as Tip Menu, Topic, Goal and
-gallery, as factors in the score (how StripScore works).
+Stripchat's StripScore article lists profile tools, such as the Tip Menu, Topic, a Goal
+and a gallery, as factors in the score.
 
 Post outside the platform, so a search for your name finds you
 ([getting discovered]({{ '/guides/starter/getting-discovered/' | relative_url }})).
@@ -118,18 +118,19 @@ Run the year as 4 quarters, roughly. Know which quarter you are in.
   and a predictable baseline. Aim for reliability, not growth.
 - **Grow:** content, discovery, audience reach.
 - **Scale:** raise a price when your numbers support it, on an item you are happy to perform. Add formats, content that keeps
-  selling, or a person who helps (A5, A6).
+  selling, or a person who helps.
 - **Refine:** margins, retention and systems. Plan next year with real numbers.
 
 ## Steer by 6 numbers
 
-- **Revenue per hour.** This is the operating number, and the largest input to StripScore. The
+- **Revenue per hour.** This is the operating number. Stripchat's StripScore article says
+  revenue roughly accounts for 50 to 80% of the score, and the
   [StripScore guide]({{ '/guides/starter/understanding-stripscore/' | relative_url }}) sets out the weighting.
 - **Recurring revenue:** members × tier price in tokens.
 - **Churn:** members who did not renew ÷ members due to renew.
 - **Average transaction value:** tokens ÷ number of paying viewers.
 - **Returning-viewer rate:** viewers who returned ÷ viewers who visited.
-- **Effective hourly profit:** net profit ÷ all hours worked (I10).
+- **Effective hourly profit:** net profit ÷ all hours worked.
 
 Learn how to [track monthly numbers and reserves]({{ '/guides/intermediate/financial-management/' | relative_url }}) in the financial management guide.
 
@@ -137,10 +138,10 @@ Learn how to [track monthly numbers and reserves]({{ '/guides/intermediate/finan
 
 Ask each month: which single limit is holding growth back?
 
-- **Few viewers** → discovery and content (I6).
-- **Viewers but few spenders** → offers, Tip Menu and pricing (I2, I3).
-- **Spenders who do not return** → retention (A3).
-- **Good numbers, no energy left** → help and a better system (A5, A6, A8).
+- **Few viewers** → discovery and content ([content marketing and the social funnel]({{ '/guides/intermediate/content-social-funnel/' | relative_url }})).
+- **Viewers but few spenders** → offers, Tip Menu and pricing ([offer architecture]({{ '/guides/intermediate/offer-architecture/' | relative_url }}), [pricing tests]({{ '/guides/intermediate/advanced-pricing/' | relative_url }})).
+- **Spenders who do not return** → retention ([retention systems]({{ '/guides/advanced/retention-engineering/' | relative_url }})).
+- **Good numbers, no energy left** → help and a better system ([content at scale]({{ '/guides/advanced/brand-content-scale/' | relative_url }}), [studio and agency operations]({{ '/guides/advanced/studio-agency-operations/' | relative_url }}), [longevity]({{ '/guides/advanced/longevity-sustainability/' | relative_url }})).
 
 The task you enjoy most is usually the part that already works.
 
@@ -149,9 +150,12 @@ The task you enjoy most is usually the part that already works.
 - **Platform dependency.** Stripchat sets the rules and the ranking. Keep your brand, skills
   and viewer relationships portable.
 - **Reputation.** Your persona is the asset. How you treat people stays with you.
-- **Cash.** Several months of essential costs in reserve (I10).
-- **Compliance.** Structure, tax and records. Read the legal and tax guide (A7) before you
-  need it.
+- **Identity.** A leak can undo a brand faster than a quiet month. Keep the accounts and
+  personal details behind the persona separate
+  ([opsec as a system]({{ '/guides/staying-safe/online/opsec-as-a-system/' | relative_url }})).
+- **Cash.** Several months of essential costs in reserve.
+- **Compliance.** Structure, tax and records. Read the
+  [legal and tax guide]({{ '/guides/advanced/legal-tax-compliance/' | relative_url }}) before you need it.
 
 You cannot remove these risks. You can meet them with a plan rather than a surprise.
 

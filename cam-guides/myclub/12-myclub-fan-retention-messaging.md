@@ -7,7 +7,7 @@ related:
   - retention-community
   - myclub-pricing-bundles-tests
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-06-17
 ---
 # 12. My.Club Fan Retention and Messaging
@@ -34,7 +34,7 @@ Ex-members sit in a smart list rather than a profile view. My.Club's Lists page 
 
 ## Welcome messages
 
-My.Club's blog describes a welcome message that a fan receives after subscribing or following, if you have it enabled. The blog says you can set a different welcome for paid subscribers, free members and followers, and that you can attach 1 media file. The Help Centre articles used for this guide do not describe the setting or its fields. Check Account Settings for the welcome-message panel before you write 3 versions.
+My.Club's blog describes a welcome message that a fan receives after subscribing or following, if you have it enabled. The blog says you can set a different welcome for paid subscribers, free members and followers, and that you can attach 1 media file. My.Club's official club page says the free membership has been discontinued, and that memberships are now followers and paid members. The Help Centre articles used for this guide do not describe the setting or its fields. Check Account Settings for the welcome-message panel before you write 3 versions.
 
 The blog's advice is short: be warm, ask 1 light question, and keep it to 2 or 3 sentences. The Help Centre gives the same shape for the Digital Twin's greeting. A welcome that asks nothing ends the conversation, and a welcome that asks 4 things feels like a form.
 
@@ -55,7 +55,7 @@ My.Club's blog describes message packs, a feature the Help Centre articles used 
 Smart lists are fixed, so build the 3 lists you will actually use by clicking + New List on the Lists page and adding users. My.Club lets you edit, duplicate, favourite and delete a list you created.
 
 - **VIP.** Fans who tipped or bought in the last 60 days. They earned the first look at a new set.
-- **Trial users.** Fans who claimed a trial link. They need 1 clear reason to stay after day 7.
+- **Trial users.** Fans who claimed a [trial link]({{ '/guides/myclub/myclub-promotion-referrals/' | relative_url }}). They need 1 clear reason to stay after day 7.
 - **Lapsed 30 days.** Members who did not renew, or buyers who stopped opening messages. They get 1 win-back message, not a campaign.
 
 A list is a promise about relevance, so if a fan joins the VIP list, their messages should look different from a follower's. Remove people who ask you to stop, and do not rebuild a list to get around a block.
@@ -123,7 +123,7 @@ Keep 1 row per send: date, list, price, sent, read, bought and revenue. The [fir
 ## Checklist
 
 - [ ] Five audiences understood, with the follower list as the main free channel.
-- [ ] Welcome message set for paid members, free members and followers, or the missing setting noted.
+- [ ] Welcome message set for paid members and followers, or the missing setting noted.
 - [ ] Welcome message has 1 photo, 1 sentence about what comes next and 1 question.
 - [ ] 3 custom lists built: VIP, trial users, lapsed 30 days.
 - [ ] Weekly cadence written: 1 free, 1 paid, 1 to followers.
@@ -142,3 +142,4 @@ Keep 1 row per send: date, list, price, sent, read, bought and revenue. The [fir
 - My.Club Help Centre — [Terms and conditions](https://help.my.club/hc/en-us/articles/20015567746321-Terms-and-conditions), [What are Teaser Posts and why do I need them?](https://help.my.club/hc/en-us/articles/16984587015185-What-are-Teaser-Posts-and-why-do-I-need-them) and [How do I set up my Digital Twin?](https://help.my.club/hc/en-us/articles/23101783607313-How-do-I-setup-my-Digital-Twin) (checked 17 December 2026).
 - My.Club Blog — [How to keep your audience engaged and make more money](https://my.club/blog/how-to-keep-your-audience-engaged-and-make-more-money/) (checked 17 December 2026).
 - My.Club Blog — [Monetize chats and boost engagement with message packs and paid posts](https://my.club/blog/monetize-your-chats-and-deepen-engagement-with-message-packs-and-paid-posts/) (checked 17 December 2026).
+- My.Club — [Official club](https://my.club/myclub) (free membership discontinued; checked 18 December 2026).

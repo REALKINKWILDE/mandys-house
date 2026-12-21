@@ -59,6 +59,8 @@ page as "Won in contest".
 
 Stripchat states that every model enters a contest by broadcasting. Entry is automatic.
 Doing well is not automatic.
+How to enter is in [how contests actually
+work](/news/how-contests-actually-work-and-how-to-enter/).
 
 ## The New Model Promotion
 
@@ -69,6 +71,8 @@ either limit is reached first.
 The promotion is not a guaranteed boost. The promotion adds a badge and a place in the New
 Models category, and the promotion starts after your first successful broadcast. Whatever
 profile you have at that moment is the profile that receives the extra views.
+A checklist for the window is in [how to use the New Model window
+properly](/news/how-to-use-the-new-model-window-properly/).
 
 ## How the systems interact
 

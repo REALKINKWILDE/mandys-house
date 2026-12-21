@@ -40,7 +40,7 @@ need an accounting course to build them.
 
 | Record | What it shows | Where to keep it |
 | --- | --- | --- |
-| Payout reports and statements | What you withdrew, the period, the fee and the method | A dated folder for the tax year |
+| Payout reports and statements | What was paid out, the period, the fee and the method | A dated folder for the tax year |
 | Payment history or earnings summary | Tokens earned, payouts sent and payment status | With the payout reports |
 | Bank or payment-app statements | Money that reached your bank account | Export monthly |
 | Receipts and invoices | Equipment, software, props, subscriptions and a share of internet or space | Photograph or download at once |
@@ -187,13 +187,16 @@ you.
 Models declare their earnings and file their own tax returns. The Help Centre
 points to the Payments History section for earnings information. From Payments
 history you can select a period and click "Send Payout Report to My Email". A
-PDF payout report arrives at your registered email address. The Earning
+PDF payout report arrives at your registered email address. The
+[payout methods reference]({{ '/resources/payout-methods/' | relative_url }}) explains
+the payout statuses and what each report covers. The Earning
 statistics page shows Tokens History and Paying Users, with filters for the
 current month, the previous four months or lifetime. It also shows an average
 hourly figure based on your last 30 hours of broadcasts. Those statistics
-update every 24 hours. For studio accounts, the earnings statistics article
-says a studio sees the UTC+0 time zone, while models see the time zone of
-their device, so the two views can differ slightly.
+update every 24 hours. A studio report and a model report may cover slightly
+different time windows or time zones, so the two views can differ slightly.
+Check the date range and time zone in each report before treating a difference
+as missing money.
 
 Stripchat's payment-settings article says it must collect extra information
 from people residing in Europe under rules such as DAC7. The article lists
@@ -227,7 +230,7 @@ Official articles, each checked 17 December 2026:
 - Stripchat Help Centre — [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report) (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page for studios](https://support.stripchat.com/hc/en-us/articles/4410734389777-Earning-statistics-page-for-studios) (checked 17 December 2026).
-- Stripchat Help Centre — [How to set up my payment settings](https://support.stripchat.com/hc/en-us/articles/4410734155793-How-to-set-up-my-payment-settings) (checked 17 December 2026).
+- Stripchat Help Centre — [How to set up my payment settings](https://support.stripchat.com/hc/en-us/articles/4410734162705-How-to-set-up-my-payment-settings) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat payment methods and options: frequency and minimum amounts](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (checked 17 December 2026).
 - My.Club Help Centre — [Where can I find all the statistics about my fans and earnings?](https://help.my.club/hc/en-us/articles/11094077862417-Where-can-I-find-all-the-statistics-about-my-fans-and-earnings) (checked 17 December 2026).
 - My.Club Help Centre — [When and how can I get payouts?](https://help.my.club/hc/en-us/articles/4406505063313-When-and-how-can-I-get-payouts) (checked 17 December 2026).

@@ -100,6 +100,8 @@ answer where people can find the answer. Link to the answer from your profile.
 
 The exercise is complete at that point. Do the exercise once this week, and again next
 month.
+An idea bank for these pieces is in [pillars and idea
+banks](/news/content-engine-part-1-pillars-and-idea-banks/).
 
 ## Checklist
 

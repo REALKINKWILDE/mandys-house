@@ -63,7 +63,7 @@ If the rate rises while days off fall for 2 months, the metric is being paid for
 - Cut the hours that pay least.
 - Change 1 price, then read the result after 4 weeks.
 - Check whether admin hours grew. Five new hours of editing can lower the rate while the work itself is fine.
-- Improve the room so the same hours convert better. The [analytics and experimentation guide](/guides/intermediate/analytics-experimentation/) has a simple test method.
+- Improve the room so the same hours convert better. The [test one change at a time guide](/guides/advanced/data-experimentation-scale/) has a simple test method.
 
 Change 1 thing at a time. Comparing your rate with another performer tells you little, because their costs, hours and audience are different.
 

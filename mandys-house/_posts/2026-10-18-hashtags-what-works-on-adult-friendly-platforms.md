@@ -28,6 +28,8 @@ Stripchat uses Custom Tags, and Custom Tags work differently:
 
 So do not type a hash symbol into a tag field. Type the word. The field does the work that
 the hash symbol does elsewhere, and punctuation breaks the rule.
+The full set of tag rules is in [tags, topics and categories done
+right](/news/seo-marketing-part-4-tags-topics-and-categories-done-right/).
 
 Your Interests field is the same idea again: a fixed list of terms that viewers can search.
 

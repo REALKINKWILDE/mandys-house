@@ -61,7 +61,7 @@ If you have none of those sources, the referral link will earn little at any rat
 
 ## The model condition
 
-The one-time reward needs the referred model to earn at least USD 200 and receive a payout. You also need to be a non-studio model. With both conditions met, the reward is a real incentive if you have model friends who are considering the platform.
+The one-time reward needs the referred model to earn at least USD 200 and receive a payout. You also need to be a non-studio model. With both conditions met, the reward is a real reason to share your link if you have model friends who are considering the platform.
 
 The reward is not a recruitment business, because you are not running a studio and both of you must be non-studio. Do not build a plan that depends on recruiting models, because the rules do not support that plan.
 
@@ -73,13 +73,15 @@ The reward is not a recruitment business, because you are not running a studio a
 - A direct reply to someone who asks how to join.
 
 The link does not belong in your room, your profile, your Topic, your tags, or a message to someone who is already a member. The rules for sharing links outside the room are in [content marketing and the social funnel](/guides/intermediate/content-social-funnel/).
+Where the page sits is covered in [a link-in-bio that
+clicks](/news/seo-marketing-part-5-building-a-link-in-bio-that-clicks/).
 
 ## Is it worth it
 
 Three situations cover most models:
 
 - Worth it: you already post content outside the platform, and people ask how to watch you live. Add the link, answer questions, and expect a small number of sign-ups.
-- Marginal: you have a small external audience. The link costs nothing, so keep it, but do not expect the link to matter much.
+- Small: you have a small external audience. The link costs nothing, so keep it, but do not expect the link to matter much.
 - Not worth it: you have no external presence, or you hoped to earn from your existing regulars. The rules forbid that route.
 
 ## The comparison that decides it

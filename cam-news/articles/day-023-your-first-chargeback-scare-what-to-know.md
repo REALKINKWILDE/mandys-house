@@ -39,7 +39,7 @@ honest descriptions are the practical safeguard.
 ## What this means for your room
 
 - Never accept payment outside tokens for platform activity. Stripchat prohibits other
-  payments, and other payments remove any protection the platform offers.
+  payments and says it takes no responsibility for payments made outside the site.
 - Deliver what the menu says. Stripchat says a paid Tip Menu item must be performed, and
   the Community Guidelines list a missed item as a violation. A clear description is your
   evidence of what you agreed.
@@ -78,6 +78,8 @@ for details.
 - A refund through Earnings if a paid item cannot be performed, while the 20-minute window
   is open.
 - Notes kept in 1 place, so a question weeks later has an answer.
+Clear menu descriptions are covered in [Tip Menu mistakes that cost you
+money](/news/tip-menu-mistakes-that-quietly-cost-you-money/).
 
 ## Common mistakes
 

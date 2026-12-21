@@ -5,7 +5,7 @@ updated: 2027-03-31
 category: "Safety & Legal"
 category_slug: safety-and-legal
 day: 211
-description: "Reporting to the wrong place is why nothing happens. Three systems handle abuse: the platform, its trust and safety team, and the police. Each does different work."
+description: "Reporting to the wrong place is why nothing happens. Three systems handle abuse: the platform, specialist support services and the police. Each does different work."
 reading_time: 4
 layout: post
 ---

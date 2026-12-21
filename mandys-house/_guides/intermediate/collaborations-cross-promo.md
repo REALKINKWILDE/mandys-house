@@ -4,14 +4,14 @@ level: intermediate
 order: 9
 subtitle: "Reach another model's audience safely, and give value back."
 description: "Work with another model on Stripchat: check your partner, agree limits and terms in writing, keep it on-platform, and promote fairly."
-reading_time: 7
+reading_time: 8
 related:
   - streaming-with-other-people
   - collaborating-in-person
   - legal-tax-compliance
   - brand-content-scale
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-06-17
 ---
 A guest spot with another model puts your name in front of that model's regular viewers in one evening. The same evening can also end with an argument about who may post the recording. A collaboration gives you viewers without paying for advertising, and it needs a checked partner, agreed limits and a written plan for any recording.
@@ -93,7 +93,7 @@ Step 4 protects both of you, because a stream that overruns costs your partner t
 - **Nobody owes the audience a next act.** A tip or a viewer count does not remove a limit.
 - **End the show if your partner passes an agreed limit,** because that is the purpose of setting limits.
 - **Ask your guest to confirm on camera that they are 18 or older and happy to continue.**
-- **Make recording consent explicit:** Stripchat prohibits recording during a Cam2Cam show without consent from every participant.
+- **Make recording consent explicit:** Stripchat prohibits recording during a Cam2Cam show without consent from every participant. The [recordings and consent pack]({{ '/resources/recordings-and-consent/' | relative_url }}) explains both recording directions.
 
 ## Keep it on the platform
 

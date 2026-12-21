@@ -10,7 +10,7 @@ status: "published"
 
 # Writing SOPs for your channel
 
-A standard operating procedure is a short written answer to one question, and the rest of this article calls it an SOP. How does this task happen on this channel? An SOP lets the work continue when the usual person is ill, tired, or on holiday. The aim is not to write a manual for every small job. The aim is to write the 6 tasks that must happen in the same way every time.
+A standard operating procedure is a short written answer to one question: how does this task happen on this channel? The rest of this article calls it an SOP. An SOP lets the work continue when the usual person is ill, tired, or on holiday. The aim is not to write a manual for every small job. The aim is to write the 6 tasks that must happen in the same way every time.
 
 ## Why the effort is worth it
 

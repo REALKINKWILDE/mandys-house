@@ -11,7 +11,7 @@ related:
   - offer-architecture
   - retention-engineering
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-04-17
 ---
 A viewer who joins your Fan Club in January pays again in February, even if you take a week off. A tip ends with the stream, and a membership keeps its value while you rest. This guide covers the 3 tiers, the perks you can keep delivering, and the habits that hold a member past the first renewal.
@@ -25,6 +25,8 @@ A member pays monthly, or upfront for 3, 6 or 12 months. For each payment you re
 Every member gets a badge in your room and private messaging with you. Two further extras are optional. You can switch on discounts for your Tip Menu and private shows, and you can share exclusive Fan Club photos and videos. Models can add custom perks as well, and the viewer article names free spying on private shows as one example when a model allows spying. Check your Fan Club settings for the current options before you plan prices.
 
 If you suspend your Fan Club, existing subscribers keep their membership until they cancel it themselves. Suspending the club stops new members, and it does not cancel the promises you already made.
+
+Stripchat's Fan Club and a My.Club membership are separate subscriptions with their own tiers, prices and payout terms. If you sell on both, read [what My.Club is and how it sits beside Stripchat]({{ '/guides/myclub/what-is-myclub-for-stripchat-models/' | relative_url }}) and [My.Club pricing, bundles and tests]({{ '/guides/myclub/myclub-pricing-bundles-tests/' | relative_url }}) before you copy prices across.
 
 ## Set 3 tiers you can deliver
 
@@ -99,7 +101,7 @@ The [retention and community guide]({{ '/guides/starter/retention-community/' | 
 
 We recommend testing a lower price before you raise a price. A member who renews at a modest price often pays more over a year. Change 1 price at a time and wait 2 full renewal cycles before you judge the result. Members need time to notice a change, and 1 lost renewal tells you little.
 
-Stripchat lets you change a Fan Club price at any time, which makes a test easy to run. That same freedom makes an impulsive change easy, so write the date and the reason beside every change. The [pricing guide]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) shows how to run the comparison and what to measure.
+Stripchat lets you change a Fan Club price at any time, which makes a test easy to run. That same freedom makes an impulsive change easy, so write the date and the reason beside every change. The [pricing guide]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}) shows how to run the comparison and what to measure, and the [pricing and money topic hub]({{ '/topics/pricing-money/' | relative_url }}) collects both guides with the rest of the money material.
 
 Example: 40 members on the 500-token tier pay 40 × 500 = 20,000 tokens a month. At 600 tokens, 34 members would match that income. Losing 7 members cancels the gain, so a price rise needs a plan for the renewals it may cost.
 

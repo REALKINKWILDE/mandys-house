@@ -11,6 +11,8 @@ related:
   - offer-architecture
   - legal-privacy-safety
 date: 2026-12-17
+reviewed: 2026-12-18
+next_review: 2027-03-17
 ---
 Flirting Mode is Stripchat's non-nude mode for public shows. You switch it on at My Profile > Flirting Mode, and you can switch it off at any time. While it is on, nudity and sexual activity leave the public room. They stay available in the paid and private parts of your profile that the rules list.
 

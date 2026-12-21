@@ -74,6 +74,7 @@ Models who ask for other payments can be banned without notice.
 - Use the platform's reporting tools and keep the username.
 - Note what happened and when.
 - Take a break. The room can wait, and you can return later.
+The reporting route is in [warnings, blocks and appeals](/resources/account-appeals/).
 
 ## Common mistakes
 

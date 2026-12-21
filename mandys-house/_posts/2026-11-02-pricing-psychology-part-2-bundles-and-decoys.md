@@ -43,6 +43,8 @@ A decoy can sell the second option for a short time, but a decoy also causes 3 p
 - A decoy conflicts with the platform rule. Stripchat's Community Guidelines list not performing an item from your public or private Tip Menu as a violation. A decoy is an item you hope nobody chooses.
 
 If you want a bundle to sell, make the bundle a good offer.
+The anchor that makes a decoy unnecessary is in [anchoring your
+menu](/news/pricing-psychology-part-1-anchoring-your-menu/).
 
 ## Where bundles fit on Stripchat
 

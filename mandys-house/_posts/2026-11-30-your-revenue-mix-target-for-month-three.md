@@ -27,6 +27,8 @@ A mix does not increase your best month, and a mix reduces the effect of a quiet
 Stripchat's list of earning methods includes online tips, Tip Menu requests and offline tips. The list also covers Goal and Topic, Epic goal, Private shows with Spy mode viewers, and Private show recordings. Other options are Group and Ticket shows, 3-hour and monthly contests, paid albums, Fan Club, Feed tips, the referral programme and interactive toys.
 
 You do not need all of those sources. You need 2 or 3 deliberate sources plus 1 small spare source.
+The trade-off between recurring and one-off income is in [subscription vs
+one-off](/news/subscription-vs-one-off-the-trade-off/).
 
 ## A worked example, not a benchmark
 

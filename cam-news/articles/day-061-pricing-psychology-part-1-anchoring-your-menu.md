@@ -30,6 +30,8 @@ The same page gives the mechanics:
 - Requests arrive in your chat during the broadcast.
 
 A document that people read in seconds needs structure more than it needs more items.
+The 3-band version of this kind of menu is in [the 3-tier menu that fits any
+niche](/news/the-3-tier-menu-that-fits-any-niche/).
 
 ## What anchoring means
 

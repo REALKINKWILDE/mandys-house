@@ -71,6 +71,8 @@ Include:
 - Nothing that gives away the paid set.
 
 Five good photos are more useful than 30 ordinary ones. The requirement is 5. The standard is whether the album makes a viewer want more.
+The public album checklist is in [the gallery
+checklist](/news/the-gallery-checklist-5-photos-1-video/).
 
 ## Maintenance
 

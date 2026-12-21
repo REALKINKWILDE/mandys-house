@@ -4,7 +4,7 @@ level: advanced
 order: 6
 subtitle: "Add people and process without losing quality or control."
 description: "Compare freelancers, a studio and an agency, then check account control, payouts and exit terms before you sign or hire anyone."
-reading_time: 10
+reading_time: 11
 related:
   - collaborations-cross-promo
   - financial-management
@@ -32,11 +32,20 @@ Control, cost and risk move in different directions in each model. A collaborati
 
 A studio is a management account, and Stripchat's help pages say so directly. The studio can create model accounts inside it, monitor those accounts, and has total control over them. The studio owner pays the models attached to the studio. Nobody broadcasts from the studio account itself, because each person broadcasts from a model account.
 
-One model account can hold up to 6 verified people. A studio can attach as many models as it likes, so the 6-person limit sits per account rather than per studio.
+One model account can hold up to 6 verified people. That limit applies to one model account, not per studio.
 
 On an independent account, payouts go to the Account Holder. Stripchat's payment help says the payment recipient must match the Account Holder's name, and the account cannot add another person as a beneficiary. On an account attached to a studio, Stripchat pays the studio, and the studio pays the models. The Account Holder is the first person verified on the account, and Stripchat does not change that person later.
 
 The platform also limits how a person can work. A model cannot hold an active independent account and a studio account at the same time. One person also cannot broadcast from 2 accounts at once.
+
+## Joining a studio
+
+A model with an independent account can ask to join a studio from **Settings and Privacy**.
+Enter the studio's username and confirm the request by email. The studio accepts the request
+from its Notifications Center, and you can cancel the request until the studio accepts it.
+
+Ask for the written terms before you send the request. Once the studio accepts, it controls
+the account, so read [how to leave a studio](#leaving-a-studio) first.
 
 ## Leaving a studio
 
@@ -50,7 +59,7 @@ Followers do not move with you. Stripchat says followers cannot be transferred f
 
 To move to another studio, the model and both studios share the same reference number. Stripchat says the process can take about a week, and token transfers to the studio happen on Sundays at midnight UTC. On detachment, tokens remain with the studio, apart from the blocked-studio case above.
 
-Handing over a studio follows a formal process. Stripchat asks the owner to contact Customer Support, then upload 5 selfies. The current owner, the new owner and 3 active models each hold an ID and a handwritten note. The note carries the account name, the date and the ticket number. Plan a change of ownership months ahead.
+Handing over a studio follows a formal process. Stripchat asks the owner to contact Customer Support, then upload 5 selfies. The current owner, the new owner and 3 active models each hold an ID and a handwritten note. The note carries the account name, the date and the ticket number. Plan a change of ownership months ahead, and ask Support for the current steps, because the process can change.
 
 ## Read the platform articles first
 
@@ -74,7 +83,7 @@ If the contract names a fee for leaving early, check what the platform process s
 
 ## Keep your own access
 
-Keep personal access to your own email address and your own records, even when a studio runs the account. That access is what makes a detach request possible later. Do not give your personal email password to anyone, and keep two-factor authentication on your own accounts.
+Keep personal access to your own email address and your own records, even when a studio runs the account. That access is what makes a detach request possible later. Do not give your personal email password to anyone, and keep two-factor authentication on your own accounts. The [guide to accounts, devices and your trail]({{ '/guides/staying-safe/online/accounts-devices-trail/' | relative_url }}) covers recovery, sessions and old logins.
 
 Do not assume you are an independent contractor, an employee, or anything else. Your status depends on your contract and your country, and Stripchat's tax article says models are not employees of the platform. Ask a qualified local adviser.
 
@@ -97,7 +106,7 @@ Write down the tasks you repeat each week before you hand any of them over:
 - Stream setup and a pre-flight checklist.
 - The content pipeline and posting schedule.
 - Community and moderation rules.
-- The brand style guide (A5).
+- The [brand style guide]({{ '/guides/advanced/brand-content-scale/' | relative_url }}).
 - Escalation and safety procedures.
 
 Written procedures are what let quality survive delegation. One page per task is enough. A new person should be able to follow the page without asking you 6 questions.
@@ -131,7 +140,7 @@ A template covers the simple parts. For anything significant, get local advice. 
 - A named owner for each recurring task.
 - One agreed clock for the numbers.
 
-Agree the clock before a dispute. A studio earnings page shows figures in UTC, while a model sees earnings in the device's time zone. A weekly total can differ by a few hours of tips, and the difference is a time zone rather than a missing payment.
+Agree the clock before a dispute. A studio report and a model report may cover slightly different time windows or time zones. Check the date range and time zone in each report before treating a difference as a missing payment.
 
 Pay belongs on that list too. Read [how to separate the money and set pay]({{ '/guides/intermediate/financial-management/' | relative_url }}) before the first invoice goes out.
 
@@ -139,7 +148,7 @@ Pay belongs on that list too. Read [how to separate the money and set pay]({{ '/
 
 - If you operate as a studio, follow Stripchat's Studio Rules and account terms.
 - **Everyone on camera is 18 or older, verified and consenting**, including guests.
-- Keep records (A7).
+- Keep [records and compliance files]({{ '/guides/advanced/legal-tax-compliance/' | relative_url }}).
 - **No off-platform payments, and no promotion of other adult streaming sites.** This applies to anyone who works for you. Stripchat's help pages say that payment for platform activity other than tokens is prohibited.
 
 The Studio Rules set duties for a studio too. A studio must verify the age of every model and keep the workplace safe and lawful. The rules also cover breaks, facilities, and a model's control over their own content. A studio must pay the agreed commission and give Stripchat valid identity information about the business. The rules set a reporting route for abuse or harassment, and a studio must tell Stripchat when such a complaint exists. Stripchat reserves the right to detach a model from a studio without further notice after an abuse or coercion report.
@@ -176,7 +185,7 @@ The Studio Rules set duties for a studio too. A studio must verify the age of ev
 
 ## Sources
 
-- Stripchat Help Centre — [What is Account Holder](https://support.stripchat.com/hc/en-us/articles/26434900325649-What-is-Account-Holder) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Account Holder](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
 - Stripchat Help Centre — [What is a Studio account](https://support.stripchat.com/hc/en-us/articles/4410728040337-What-is-a-Studio-account) (checked 17 December 2026).
 - Stripchat Help Centre — [Studio Rules](https://support.stripchat.com/hc/en-us/articles/19410761348113-Studio-Rules) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
@@ -187,3 +196,6 @@ The Studio Rules set duties for a studio too. A studio must verify the age of ev
 - Stripchat Help Centre — [How do I change the payment recipient](https://support.stripchat.com/hc/en-us/articles/51380449034001-How-do-I-change-the-payment-recipient) (checked 17 December 2026).
 - Stripchat Help Centre — [Can I transfer followers from one account to another](https://support.stripchat.com/hc/en-us/articles/4410734158225-Can-I-transfer-followers-from-one-account-to-another) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I download the Studio Agreement](https://support.stripchat.com/hc/en-us/articles/4410734152849-How-can-I-download-the-Studio-Agreement) (checked 17 December 2026).
+- Stripchat Help Centre — [How can I transfer my independent account to the studio](https://support.stripchat.com/hc/en-us/articles/4413961957905-How-can-I-transfer-my-independent-account-to-the-studio) (joining from Settings and Privacy; checked 17 December 2026).
+- Stripchat Help Centre — [How to add a second Model to the account](https://support.stripchat.com/hc/en-us/articles/4410740218257-How-to-add-a-second-Model-to-the-account) (2 to 6 approved people on one account; checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (verified people on camera, one account at a time, non-token payment ban; checked 17 December 2026).

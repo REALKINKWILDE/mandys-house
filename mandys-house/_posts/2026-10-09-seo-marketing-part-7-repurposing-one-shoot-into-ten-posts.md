@@ -96,7 +96,7 @@ recognisable.
 
 ## Technical limits worth knowing
 
-Stripchat's technical requirements page is the authority, so check the page before you
+Stripchat's technical requirements page is the authority. Check the page before you
 export:
 
 - Videos: MP4, MOV or MPEG, up to 5 GB, H.264 codec.
@@ -112,7 +112,7 @@ Book 1 hour a week to capture, and 20 minutes to schedule. The system is complet
 
 ## What comes next
 
-Part 8 turns the pipeline into a calendar that survives a bad week.
+Part 8 turns the pipeline into [a calendar that survives a bad week](/news/seo-marketing-part-8-content-calendars-that-don-t-burn-you-o/).
 
 ## Checklist
 

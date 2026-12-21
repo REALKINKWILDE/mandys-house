@@ -101,6 +101,8 @@ year-long habit, not a campaign. Traffic from outside the platform fits a wider 
 Choose 1 community to be known in. Read the community daily, answer 2 questions a week, and
 post your own thread once a month. After 3 months, look at what you have built. You should have a comment history and a few people who recognise your name. The evidence is
 enough to judge whether the channel suits you.
+The wider channel mix is in [social platform
+playbooks](/news/seo-marketing-part-6-social-platform-playbooks/).
 
 ## Checklist
 

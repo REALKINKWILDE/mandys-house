@@ -29,6 +29,8 @@ home page, and a message when you start.
 
 A follow has no cost to you. A follow is not a promise of a private message or a private
 show.
+How to ask is in [how to ask for the follow without
+begging](/news/how-to-ask-for-the-follow-without-begging/).
 
 ## Friends
 
@@ -112,3 +114,4 @@ treat every viewer as a customer, the room starts to feel like a shop.
 - Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
 - Stripchat Help Centre — [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (checked 17 December 2026).
 - Stripchat Help Centre — [What does the "Notify when online" button do?](https://support.stripchat.com/hc/en-us/articles/4410727963025-What-does-the-Notify-when-online-button-do) (checked 17 December 2026).
+- Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).

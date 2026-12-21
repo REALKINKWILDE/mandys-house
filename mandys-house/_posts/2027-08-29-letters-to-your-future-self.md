@@ -47,7 +47,7 @@ When you open it, ask what you got right and what you worried about that never h
 
 ## A short template
 
-Use a pattern of 6 short parts, and fill each part with your own words in a single sentence. Open with the date and 1 line about where you are and what you are doing. Add what you are worried about and what you are proud of this year. Write the lesson you learned and the reminder that you want to keep. Finish with 1 permission to stop doing something, and 1 hope for the year. Say that it is alright if the hope does not happen.
+Use a pattern of 7 short parts, and fill each part with your own words in a single sentence. Open with the date and 1 line about where you are and what you are doing. Add what you are worried about and what you are proud of this year. Write the lesson you learned and the reminder that you want to keep. Finish with 1 permission to stop doing something, and 1 hope for the year. Say that it is alright if the hope does not happen.
 
 That is enough, because length is not the point. 1 page written in 15 minutes works better than a document that you never finish.
 
@@ -75,6 +75,6 @@ The habit builds over time, and each letter marks a year. A series of letters be
 
 ## Sources
 
-- Stripchat Help Centre: [Personal Information](https://support.stripchat.com/hc/en-us/articles/4410740222865-Personal-Information) explains what viewers can see on your profile (checked 17 December 2026).
+- Stripchat Help Centre: [Personal Information](https://support.stripchat.com/hc/en-us/articles/4410740222865-Personal-Information) asks models for their legal name, date of birth and address (checked 17 December 2026).
 - Stripchat Help Centre: [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) is the general guide for models and studios (checked 17 December 2026).
 - Stripchat Help Centre: [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) shows where your earnings are recorded (checked 17 December 2026).

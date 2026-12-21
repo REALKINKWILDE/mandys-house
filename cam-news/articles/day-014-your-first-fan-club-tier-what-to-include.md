@@ -80,6 +80,8 @@ who is deciding whether to renew. Delivering the tier every month is covered in 
 We recommend a slightly lower price with steady renewals over a high price with heavy
 churn. Recurring income builds over time, and cancellations reduce recurring income. Test
 1 price change at a time, and give the change 2 months before you judge it.
+How the 3 tiers differ is in [Fan Club tier
+economics](/news/pricing-psychology-part-5-fan-club-tier-economics/).
 
 ## Promote the Fan Club
 
