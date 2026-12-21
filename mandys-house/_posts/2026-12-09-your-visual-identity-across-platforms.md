@@ -71,7 +71,7 @@ Models get the background shape wrong most often. Stripchat advises against port
 
 - Text-heavy graphics. Text-heavy graphics date quickly and make an account look like a business.
 - A different aesthetic on every site. Each change reduces recognition and doubles your work.
-- Watermarks carrying another site's name. Stripchat's image rules do not allow watermarks or logos.
+- Watermarks carrying another site's name. Stripchat's image rules do not allow copyrighted content with watermarks or logos.
 - Trend costumes. A trend lasts a season, and your face is the part people remember.
 
 ## Build it in one evening

@@ -72,6 +72,8 @@ account, but keep that account separate from your personal life.
 Include the words a viewer would type: your niche, your language and the type of show.
 Do not fill the sentence with keywords. Write for a person first, because the search
 benefit follows from being clear.
+The longer version of this work is in [writing a bio that ranks and
+converts](/news/seo-marketing-part-3-writing-a-bio-that-ranks-and-converts/).
 
 3 settings support the bio. Interests are tags you choose under My Profile and then My
 Information, and Stripchat says viewers can search models by interest. Categories

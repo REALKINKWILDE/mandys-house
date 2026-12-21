@@ -37,6 +37,8 @@ A permanent discount stops being a discount, because a price that is always 30% 
 A discount set because the room is quiet teaches viewers that a quiet room produces a lower price. The next quiet night will then be quieter.
 
 A discount set because you feel bad about charging is a boundary problem rather than a promotion. If you feel bad about charging, change your minimum price instead.
+The limits of the private discount are in [private show pricing per
+minute](/news/pricing-psychology-part-4-private-show-pricing-per-minute/).
 
 ## What a discount costs per minute
 

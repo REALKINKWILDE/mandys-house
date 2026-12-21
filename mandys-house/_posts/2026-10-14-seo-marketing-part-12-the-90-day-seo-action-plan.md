@@ -102,6 +102,8 @@ are true, you are working too hard. Fix the hours before the tactics.
 Everyone gets the same tags, the same profile fields and the same search box. The difference
 is that most people set the fields once and never look again. 90 days of small, measured
 changes puts you ahead of many people who started at the same time. The plan stops there. The weekly review is written out in [cam analytics: a 20-minute weekly review](/guides/intermediate/analytics-experimentation/).
+The short weekly habit is in [a 30-minute weekly
+review](/news/a-30-minute-weekly-review-ritual/).
 
 ## Checklist
 
@@ -119,3 +121,4 @@ changes puts you ahead of many people who started at the same time. The plan sto
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).

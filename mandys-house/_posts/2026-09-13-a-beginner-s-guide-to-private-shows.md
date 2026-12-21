@@ -59,6 +59,8 @@ Example: at 10 tokens per minute, you earn USD 0.50 per minute, or USD 5 for 10 
 At 20 tokens per minute, you earn USD 1 per minute, or USD 10 for 10 minutes. If that
 figure looks too low for the work, raise the rate before the first session rather than
 after the tenth.
+How to set that rate is in [private show pricing per
+minute](/news/pricing-psychology-part-4-private-show-pricing-per-minute/).
 
 We recommend a rate you can hold without resentment. A cheap session that leaves you
 resentful costs more in energy and rating than the session earns.

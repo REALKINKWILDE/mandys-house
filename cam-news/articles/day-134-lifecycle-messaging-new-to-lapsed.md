@@ -31,7 +31,7 @@ Before you plan any messages, check which channels the platform gives you.
 - Feed posts reach users who have you in their Favorites. Stripchat also posts your new content and contest wins to your Feed automatically.
 - Mass messages reach Fan Club subscribers and Friends only. There is a limit of one mass message per day, and you cannot send 2 paid mass messages in a row.
 - Private messages reach Friends, or people whose message settings allow it. Stripchat says users can choose to receive private messages only from their Friends and Favorites, and the other person must accept a Friend request first.
-- Followers are not a messaging list. Followers can see your profile when you go live if they added you to Favorites, and followers can enable notifications.
+- Followers are not a messaging list. A follower is a user who has added you to Favorites, so a follower sees your profile at the top of their home page while you are live and can turn on "Notify when online".
 
 So most of your messages use the Feed and your Friends list. Plan for those 2 channels and do not plan around Followers.
 

@@ -72,16 +72,16 @@ Corrections are read before general email. Confirmed errors are fixed at the sou
 
 - **A correction.** If a guide states something wrong about how Stripchat works, tell me
   and say where you saw it. Corrections get fixed at the source, not just annotated.
-- **A question the guides don't answer.** If several people ask the same thing, it becomes
+- **A question the guides do not answer.** If several people ask the same thing, it becomes
   an article.
 - **Something that changed.** Features, fees, payout timing and rules shift. If a guide is
   out of date, that's useful to know — with the caveat that platform documentation is the
   final word, not me.
-- **Press or collaboration.** Only if it's genuinely relevant to models' interests.
+- **Press or collaboration.** Only when it is relevant to models' interests.
 
-## What I can't help with
+## What I cannot help with
 
-I can't help with account bans, verification disputes or payment problems — those need
-[Stripchat support](https://support.stripchat.com/hc/en-us) directly, and I have no
-influence over them. I also can't give legal, tax or medical advice; the guides point
-you at the right professionals instead.
+I cannot help with account bans, verification disputes or payment problems. Those need
+[Stripchat Support](https://support.stripchat.com/hc/en-us) or My.Club Support directly, and
+I have no influence over them. I also cannot give legal, tax or medical advice; the guides
+point you at the right professionals instead.

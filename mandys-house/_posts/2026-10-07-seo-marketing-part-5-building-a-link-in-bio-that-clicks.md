@@ -112,7 +112,7 @@ spreadsheet. Where the click should land is covered in [content marketing and th
 
 ## What comes next
 
-Part 6 works through the social platforms themselves, and what each platform is good for.
+Part 6 works through [the social platforms themselves](/news/seo-marketing-part-6-social-platform-playbooks/), and what each platform is good for.
 
 ## Sources
 

@@ -25,9 +25,9 @@ Couples is therefore a category in its own right, with its own competition, rank
 
 Verification happens per account. Only people registered and verified on a specific account may appear on that account, and verification on another account does not apply. A couple means 2 verified people on the one account.
 
-The Account Holder must be present. Every account has one Account Holder, who is the first person approved on the account. Stripchat sets this role automatically and you cannot change the role. On a Group account, the Guidelines say the Account Holder must be present on camera during every stream. Payouts on an independent account go to the Account Holder.
+The Account Holder must be present. Every account has one Account Holder, who is the earliest registered model on an existing account or the first approved person on a new account. Stripchat sets this role automatically and you cannot change the role. On a Group account, the Guidelines say the Account Holder must be present on camera during every stream. Payouts on an independent account go to the Account Holder.
 
-The Help Centre also notes a limit of 6 people on one account. Models can hold several couple or group accounts, as long as the combination of people is different.
+The Help Centre also notes a limit of 6 approved people on one account.
 
 ## Why couples can work
 
@@ -89,6 +89,7 @@ Category size is not published, so nobody can tell you whether Couples is growin
 ## Sources
 
 - Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 17 December 2026).
+- Stripchat Help Centre — [How to add a second Model to the account](https://support.stripchat.com/hc/en-us/articles/4410740218257-How-to-add-a-second-Model-to-the-account) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).

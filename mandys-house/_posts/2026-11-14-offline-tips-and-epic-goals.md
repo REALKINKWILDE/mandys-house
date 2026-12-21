@@ -6,7 +6,7 @@ category: "Monetisation"
 category_slug: monetisation
 day: 74
 description: "Two features can earn tokens while you are away: offline tips and an Epic goal on your profile. How they work and how to prepare both properly."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
 Two features can earn tokens while you are not broadcasting: offline tips and an Epic goal on your profile. Neither feature runs itself, so both need a clear purpose and a regular check.
@@ -37,6 +37,8 @@ Stripchat's Epic goal article is specific, and each detail matters:
 - A progress bar shows how far you are and how many viewers contributed. Achieved goals also stay visible.
 
 At Stripchat's stated token value of USD 0.05 for models, 2,000 tokens is USD 100 gross before tax. That figure is not take-home pay. Epic Goals are covered in [Goal rewards and scripts](/guides/intermediate/goal-rewards-and-scripts/).
+Setting a normal Goal is in [setting your first
+Goal](/news/setting-your-first-goal-and-a-realistic-amount/).
 
 ## The rule that surprises people
 

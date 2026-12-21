@@ -75,6 +75,8 @@ promotion runs for up to 30 days and up to 80 streaming hours. The promotion end
 either limit is reached first, so do not treat the 80 hours as a target you must reach.
 The badge and the New Models category send viewers to your page. A finished profile gives
 those viewers a page that is ready for them.
+A minute-by-minute plan for the first hour is in [why your first stream should be
+short](/news/why-your-first-stream-should-be-short-and-what-to-do-in-it/).
 
 ## Day 7: review
 
@@ -111,3 +113,6 @@ it. A printable version of the plan is in the [first-week checklist](/resources/
 - Stripchat Help Centre — [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule) (checked 17 December 2026).
 - Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 17 December 2026).
 - Stripchat Help Centre — [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).
+- Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
+- Stripchat Help Centre — [What does the "Notify when online" button do?](https://support.stripchat.com/hc/en-us/articles/4410727963025-What-does-the-Notify-when-online-button-do) (checked 17 December 2026).

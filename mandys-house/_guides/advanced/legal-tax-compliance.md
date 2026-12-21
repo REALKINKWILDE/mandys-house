@@ -51,7 +51,7 @@ The right choice depends on where you live, your income and your risk. A company
 
 ## Banking and records
 
-Keep work money apart from personal money from the first payment. A separate business account and a ledger (I10) make tax, disputes and partner checks simpler. Read [how to keep monthly records and a tax reserve]({{ '/guides/intermediate/financial-management/' | relative_url }}) for the routine, and the [records, tax and payouts pack]({{ '/resources/tax-and-records/' | relative_url }}) for a ledger layout and monthly close.
+Keep work money apart from personal money from the first payment. A separate business account and a ledger make tax, disputes and partner checks simpler. Read [how to keep monthly records and a tax reserve]({{ '/guides/intermediate/financial-management/' | relative_url }}) for the routine, and the [records, tax and payouts pack]({{ '/resources/tax-and-records/' | relative_url }}) for a ledger layout and monthly close.
 
 Stripchat sends payouts every Tuesday, and every other Tuesday for international wire transfer. A change to your payment settings on Monday or Tuesday cancels that week's payout. Check the minimum amount and the delivery time for your method on the current payment help page, because both differ by method.
 
@@ -69,8 +69,8 @@ The starter guide on [getting paid and keeping records from day one]({{ '/guides
 
 Write terms for anything that involves money or content:
 
-- **Collaborations:** scope, limits, content rights, revenue splits and termination (I9).
-- **Freelancers and team:** deliverables, pay, confidentiality and intellectual property (A6).
+- **Collaborations:** scope, limits, content rights, revenue splits and termination ([collaboration terms]({{ '/guides/intermediate/collaborations-cross-promo/' | relative_url }})).
+- **Freelancers and team:** deliverables, pay, confidentiality and intellectual property ([hiring and contracts]({{ '/guides/advanced/studio-agency-operations/' | relative_url }})).
 - **Studios and agencies:** fees, control, exclusivity and how you exit.
 - **Content licensing:** who can use your footage, where, and for how long.
 
@@ -113,7 +113,7 @@ Your payments history is the source document for the return. A bookkeeper or acc
 - Keep records of consent for recording and distribution. The Guidelines say recording a video call show needs the consent of every participant.
 - The platform bans arranging in-person meetings through Stripchat. Local law on meetings, advertising and content applies separately.
 
-A platform violation here can risk a ban and create legal exposure. Read the verification steps in the [sign-up and security guide]({{ '/guides/starter/signup-verification-security/' | relative_url }}) if a new person joins the account. The [recordings and consent pack]({{ '/resources/recordings-and-consent/' | relative_url }}) gathers the recording rules and the consent fields to keep.
+A platform violation here can risk a ban and create legal exposure. Read the verification steps in the [sign-up and security guide]({{ '/guides/starter/signup-verification-security/' | relative_url }}) if a new person joins the account. If you film with someone in the same room, [agree the terms and the consent rules in person]({{ '/guides/staying-safe/in-person/collaborating-in-person/' | relative_url }}) before the day. The [recordings and consent pack]({{ '/resources/recordings-and-consent/' | relative_url }}) gathers the recording rules and the consent fields to keep.
 
 ## Keep a compliance file
 
@@ -177,6 +177,6 @@ Ask for a fixed price and a short written summary. A good adviser will also tell
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (20-minute refund window; checked 17 December 2026).
 - Stripchat Help Centre — [How to take down my content that is used on other sites](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).
-- Stripchat Help Centre — [What is Account Holder](https://support.stripchat.com/hc/en-us/articles/26434900325649-What-is-Account-Holder) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Account Holder](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
 - Stripchat Help Centre — [How to submit an appeal](https://support.stripchat.com/hc/en-us/articles/15413983450769-How-to-submit-an-appeal) (checked 17 December 2026).

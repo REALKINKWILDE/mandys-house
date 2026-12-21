@@ -65,7 +65,7 @@ Notice what is missing from the plan: unlimited messages, daily attention, and c
 
 Some people welcome newcomers, keep the tone calm, and ask for nothing in return. These people are easy to overlook in a busy room.
 
-For a room leader you can do 4 things.
+For a room leader you can do 3 things.
 
 - Mention the person in a milestone post.
 - Ask the person's opinion before a format change.

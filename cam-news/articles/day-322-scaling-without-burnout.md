@@ -68,7 +68,7 @@ A higher StripScore is not a reason to work past your limits. Treat the score as
 
 ## Protect your health and delegate early
 
-Protect sleep on a schedule that does not move each week, and protect your voice after a long show. Add movement on the days when you stream, even if the movement is only a walk. Book your days off in advance and then keep them as booked. Keep people outside the work, because the work is not your whole life, and put these 5 things on the calendar first.
+Protect sleep on a schedule that does not move each week, and protect your voice after a long show. Add movement on the days when you stream, even if the movement is only a walk. Book your days off in advance and then keep them as booked. Keep people outside the work, because the work is not your whole life, and protect all 5 in your week first.
 
 Put your days off in the calendar before you add any streams. A day off that waits for a quiet week never happens, because a quiet week rarely arrives by itself. When a week has no gap, treat that as a problem in the plan and not as a test of your willpower.
 

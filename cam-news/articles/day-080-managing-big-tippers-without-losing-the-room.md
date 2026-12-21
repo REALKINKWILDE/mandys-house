@@ -69,9 +69,11 @@ To decline a request outside the menu: "That is not something I do." Boundary sc
 
 The Tip Menu is your first boundary, so list only items you would be glad to perform on a bad night. A short, honest menu leaves nothing for a big tipper to buy that you dread.
 
-Limits do not have a price, and no tip or longer subscription changes a limit. Payment for platform activity is tokens only, and the Help Centre says other payment methods are prohibited. Private contact outside the platform is your decision, and that decision needs the same boundaries.
+Limits do not have a price, and no tip or longer subscription changes a limit. Payment for platform activity is tokens only, and the Help Centre says other payment methods are prohibited. Stripchat strongly advises against moving contact with viewers off the platform, and any private contact still needs the same boundaries.
 
 Mute, block and report are available, and using them is not an overreaction. A single generous viewer can leave at any time, while a hundred welcome viewers do not all leave together.
+The King and Top Tippers settings are explained in [building a VIP
+experience](/news/building-a-whale-worthy-vip-experience/).
 
 ## Checklist
 

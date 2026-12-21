@@ -15,7 +15,7 @@ Business structures are local. Names, limits, filing duties, and privacy results
 
 ## The two broad shapes
 
-Most independent performers sit somewhere between 2 models, and many countries offer variants of each.
+Most independent performers sit between these 2 models, and many countries offer variants of each.
 
 The first model is a sole trader, where you and the business are the same legal person. Setup is simple, with fewer forms and lower cost, and the tax office treats the income as your personal income. You carry the risk yourself, because no separate legal person exists. Registration may be less public, depending on where you live.
 

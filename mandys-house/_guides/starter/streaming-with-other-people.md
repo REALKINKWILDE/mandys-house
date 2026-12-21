@@ -4,13 +4,15 @@ level: starter
 order: 3
 subtitle: "Decide before you add another person to the account."
 description: "How to stream with another person on Stripchat: add approved models, disclose who is on camera, and share the money as a couple."
-reading_time: 10
+reading_time: 11
 related:
   - first-broadcast
   - collaborating-in-person
   - collaborations-cross-promo
   - legal-privacy-safety
 date: 2026-12-17
+reviewed: 2026-12-18
+next_review: 2027-03-17
 ---
 A second person on camera changes the stream and the account rules together. Stripchat requires every person on camera to be a verified adult, approved on that specific account. You can add more than one person, and each person needs documents of their own.
 
@@ -46,7 +48,7 @@ A single-model account becomes a couple or group account automatically after a s
 {:.steps}
 
 1. **Decide who will actually appear.** Every person who may be on camera needs documents of their own, including partners and regular guests. Each new person completes the same process as the first one, described in the [sign-up and verification guide]({{ '/guides/starter/signup-verification-security/' | relative_url }}).
-2. **Add the person's documents in the account.** Use the documents area in the account settings, and let the new person supply their own photographs and details.
+2. **Add the person's documents in the account.** After your first approval, the Add another person button appears on the account. Let the new person supply their own photographs and details.
 3. **Wait for approval before anyone appears.** Do not let the second person on camera while documents are still in review, because the verification rule applies to every broadcast.
 4. **Check the approved people list.** Confirm that each person shows as approved on this account. Approval from another account does not count.
 5. **Set Current Show Persons before you start.** Open the broadcast preview, then the My Details tab, and check the Current Show Persons panel beside My Show's Activities. After you click START SHOW, select the people who are streaming in the confirmation panel.
@@ -83,7 +85,7 @@ Stripchat says a person registered on several accounts can stream from only one 
 
 The rules above decide who may appear and who gets paid. They do not decide how two people price a show, divide the money or close the account. Three basics are worth writing down before the first stream. Agree one duo price, since a duo show sells as one show. Agree the split in writing, because Stripchat pays an independent account once, to the Account Holder. Agree who keeps the account, because the Account Holder role cannot be changed.
 
-The [couples as a business guide]({{ '/guides/intermediate/couples-as-a-business/' | relative_url }}) covers the rest: Group and Ticket mechanics, the payout route, a written agreement and a plan for the gallery if the relationship ends. [Records, tax and payouts]({{ '/resources/tax-and-records/' | relative_url }}) has a ledger for the money you share.
+The [couples as a business guide]({{ '/guides/intermediate/couples-as-a-business/' | relative_url }}) covers the rest: Group and Ticket mechanics, the payout route, a written agreement and a plan for the gallery if the relationship ends. [Records, tax and payouts]({{ '/resources/tax-and-records/' | relative_url }}) has a ledger for the money you share. The [identity topic hub]({{ '/topics/identity/' | relative_url }}) collects this guide with the guides on couples, male and trans models, and non-nude shows.
 
 ## Guests, screens and the room
 
@@ -135,7 +137,7 @@ Verification proves who someone is. It does not prove that the person agreed to 
 ## Sources
 
 - Stripchat Help Centre — [How to add a second Model to the account](https://support.stripchat.com/hc/en-us/articles/4410740218257-How-to-add-a-second-Model-to-the-account) (checked 17 December 2026).
-- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434900325649-What-is-Account-Holder) (checked 17 December 2026).
+- Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).
 - Stripchat Help Centre — [Rules & Penalties](https://support.stripchat.com/hc/en-us/articles/22536961950097-Rules-Penalties) (checked 17 December 2026).
 - Stripchat Help Centre — [Basic Tour for Studios](https://support.stripchat.com/hc/en-us/articles/15444121321105-Basic-Tour-for-Studios) (checked 17 December 2026).

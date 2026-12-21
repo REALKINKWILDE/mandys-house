@@ -27,9 +27,9 @@ Before you collect a single address, read the
   the Help Centre suggests using Stripchat's own private messages instead.
 
 What the rules mean in practice: do not collect email addresses in your room, your Topic or
-your private messages. Keep any signup on your own link-in-bio page, where a viewer chooses
-to go. A signup form on that page is allowed. Do not advertise another cam platform, payment
-service or subscription site.
+your private messages. Stripchat allows you to share your own social accounts and
+link-in-bio page, so keep any signup there, where a viewer chooses to go. Do not advertise
+another cam platform, payment service or subscription site.
 
 Payments stay on Stripchat too. Stripchat prohibits any payment other than tokens for
 platform activity.
@@ -114,6 +114,8 @@ people unsubscribe.
   someone complains.
 - Have a deletion process. If someone asks to be removed, remove the person and keep the
   record that you did.
+That signup form sits on [a link-in-bio page that catches social
+traffic](/news/seo-marketing-part-5-building-a-link-in-bio-that-clicks/).
 
 ## Checklist
 
@@ -134,3 +136,6 @@ people unsubscribe.
 - Stripchat Help Centre — [Promoting other companies or brands on Stripchat](https://support.stripchat.com/hc/en-us/articles/4410734469009-Promoting-other-companies-or-brands-on-Stripchat) (checked 17 December 2026).
 - Stripchat Help Centre — [What are mass messages?](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
 - Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
+- Stripchat Help Centre — [What are Favorites, and how to become someone's Favorite?](https://support.stripchat.com/hc/en-us/articles/5789950376721-What-are-Favorites-and-how-to-become-someone-s-Favorite) (checked 17 December 2026).
+- Stripchat Help Centre — [What does the "Notify when online" button do?](https://support.stripchat.com/hc/en-us/articles/4410727963025-What-does-the-Notify-when-online-button-do) (checked 17 December 2026).

@@ -112,7 +112,9 @@ A break is not the same as deleting your account. If you only need time off, do
 not use Delete My Account. Stripchat's article says that route deletes the
 account immediately.
 
-If you have decided to leave, the official route is Settings and Privacy, then
+If you have decided to leave, read the
+[pausing, deleting or leaving reference]({{ '/resources/pausing-or-leaving-stripchat/' | relative_url }})
+first. The official route is Settings and Privacy, then
 Delete My Account. A model account attached to a studio needs the studio to
 request deletion, because Stripchat's article says Support cannot delete studio
 accounts. Read the

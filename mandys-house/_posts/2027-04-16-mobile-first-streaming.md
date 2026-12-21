@@ -36,7 +36,9 @@ The mobile broadcasting article is specific, and each point comes from a common 
 
 The last point is easy to miss. A phone that locks, or a browser that switches to another tab, can end a stream without warning. The [streaming troubleshooting resource](/resources/stream-troubleshooting/) covers dropped streams, sound and stutter.
 
-On connection speed, the Help Centre recommends at least 4 Mbps upload for 720p. For 1080p, the Help Centre recommends at least 4 Mbps upload and 7 Mbps download.
+On connection speed, the mobile broadcasting article gives figures for 2 resolutions. For
+720p, it recommends at least 4 Mbps upload and 4 Mbps download. For 1080p, it gives at
+least 4 Mbps upload and 7 Mbps download, with ping under 200 ms and jitter under 4 ms.
 
 ## 2 limits that surprise people
 
@@ -84,7 +86,7 @@ Each step adds capability and complexity. Move when your show needs something th
 
 ## Sources
 
-- Stripchat Help Centre — [Does Stripchat have a mobile app?](https://support.stripchat.com/hc/en-us/articles/48746807829905-Does-Stripchat-have-a-mobile-app) (checked 17 December 2026).
+- Stripchat Help Centre — [Does Stripchat have a mobile app?](https://support.stripchat.com/hc/en-us/articles/48746852616721-Does-Stripchat-have-a-mobile-app) (checked 17 December 2026).
 - Stripchat Help Centre — [How to properly set up your mobile broadcasting](https://support.stripchat.com/hc/en-us/articles/33602991770129-How-to-properly-set-up-your-mobile-broadcasting) (checked 17 December 2026).
 - Stripchat Help Centre — [Can I use my mobile device to broadcast?](https://support.stripchat.com/hc/en-us/articles/4410727737745-Can-I-use-my-mobile-device-to-broadcast) (checked 17 December 2026).
 - Stripchat Help Centre — [How to set up the streaming app](https://support.stripchat.com/hc/en-us/articles/37851042194833-How-to-set-up-Plasma-Streaming) (checked 17 December 2026).

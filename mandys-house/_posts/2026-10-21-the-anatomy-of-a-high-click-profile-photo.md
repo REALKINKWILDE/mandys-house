@@ -6,7 +6,7 @@ category: "SEO & Marketing"
 category_slug: seo-and-marketing
 day: 50
 description: "Your avatar appears at thumbnail size in a grid of other models. Learn what still reads at that size, and what the image rules require."
-reading_time: 3
+reading_time: 4
 layout: post
 ---
 Your avatar is the smallest image you own and the 1 most people see first. The avatar
@@ -85,6 +85,8 @@ gap.
 
 If you refresh the photo, refresh the photo on each platform in the same week. A matching
 image connects a clip on 1 site to a profile on another.
+A quarterly refresh is in [refresh your profile every
+quarter](/news/refresh-your-profile-every-quarter/).
 
 ## The rest of the profile header
 

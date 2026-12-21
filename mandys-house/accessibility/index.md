@@ -60,10 +60,11 @@ What is in place, and how it was verified:
   label, and header cells are marked as column or row headers.
 - **Form controls are labelled.** The contact form uses real `<label>` elements, its hints
   are tied to the fields, and there is no CAPTCHA anywhere on the site.
-- **It works offline.** After one visit, the guides, journal articles and reference pages are
-  saved for offline reading. The search page needs a connection.
-- **Plain language.** Long guides are structured with numbered headings, a table of contents
-  and short paragraphs rather than dense walls of text.
+- **It works offline.** After one visit, the guides, reference pages, topic hubs and a set of
+  recent journal articles are saved for offline reading. Search and older articles need a
+  connection.
+- **Plain language.** Long guides are structured with a table of contents, numbered steps
+  where there is an order, and short paragraphs rather than dense walls of text.
 
 ## Non-accessible content {#non-accessible-content}
 
@@ -97,7 +98,7 @@ No part of this site is excluded on the grounds of disproportionate burden.
 ## Preparation of this statement
 
 This statement was prepared on **4 December 2026**. It was last reviewed on **15 December
-2026**, and corrections were applied on **17 December 2026**.
+2026**, and corrections were applied on **17 and 18 December 2026**.
 
 It was prepared by the site owner, not by a third party, using:
 
@@ -121,8 +122,8 @@ were trying to do, and the browser or assistive technology you were using is eno
 
 - The [contact page]({{ '/contact/' | relative_url }}) has the message form, email address
   and Telegram.
-- Corrections and accessibility reports are read by me directly, and I aim to reply within a
-  few days.
+- Corrections and accessibility reports are read by me directly. I aim to reply within a
+  few days, though I cannot promise a reply to every message.
 
 If you tell me about a problem I will confirm that I have received it, tell you what I
 propose to do and when, and let you know when it is fixed.

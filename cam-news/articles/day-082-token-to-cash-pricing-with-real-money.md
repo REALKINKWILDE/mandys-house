@@ -57,6 +57,8 @@ Ignore your best night and use a full month instead:
 4. Divide the gross figure by the hours.
 
 The result is your gross hourly rate, and the result will be lower than the number you tell yourself.
+The 3 metrics that show what changed are in [the three metrics to
+check](/news/the-three-metrics-to-check-after-every-stream/).
 
 Compare the result with your minimum rate, which is the rate below which you resent the work. Compare the result also with your costs, such as equipment, software and space, and with what else you could do in those hours.
 
@@ -104,3 +106,4 @@ Tokens are how the Tip Menu appears to a viewer, and money is what you receive. 
 - [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained). Stripchat Help Centre, checked 17 December 2026.
 - [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report). Stripchat Help Centre, checked 17 December 2026.
 - [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns). Stripchat Help Centre, checked 17 December 2026.
+- [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery). Stripchat Help Centre, checked 17 December 2026.

@@ -4,13 +4,13 @@ date: "2027-02-17"
 updated: "2027-02-17"
 category: "Monetisation"
 title: "The psychology of round numbers"
-description: "Round numbers are easy to read, remember and say aloud. They can also make a price feel arbitrary, so decide which effect you want before you choose."
+description: "Round numbers are easy to read, remember and say aloud. They can also make a price feel random, so decide which effect you want before you choose."
 status: "published"
 ---
 
 # The psychology of round numbers
 
-Round numbers are easy to read, easy to remember and easy to say aloud. A round number can also make a price feel arbitrary, so it helps to decide which effect you want before you choose a number.
+Round numbers are easy to read, easy to remember and easy to say aloud. A round number can also make a price feel random, so it helps to decide which effect you want before you choose a number.
 
 ## Why round numbers feel different
 
@@ -78,6 +78,8 @@ Keep the bands round because viewers must understand the bands, and vary the ite
 ## The rule to keep
 
 Never let a round number hide a poor deal for you. 100 tokens sounds clean until you remember that the task takes 25 minutes. Roundness is presentation, and the arithmetic is the substance.
+The anchor behind these bands is in [anchoring your
+menu](/news/pricing-psychology-part-1-anchoring-your-menu/).
 
 ## Testing it
 

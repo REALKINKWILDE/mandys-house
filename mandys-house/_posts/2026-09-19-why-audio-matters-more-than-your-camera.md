@@ -78,6 +78,8 @@ explaining to viewers why the sound changed.
 If you use a laptop microphone, almost any dedicated microphone is a real improvement.
 After that, spend money on the room before you spend money on a second microphone. Soft
 surfaces reduce echo, and echo is the fault that viewers notice most.
+The light side is in [a cheap lighting setup that looks
+expensive](/news/a-cheap-lighting-setup-that-looks-expensive/).
 
 ## One improvement at a time
 

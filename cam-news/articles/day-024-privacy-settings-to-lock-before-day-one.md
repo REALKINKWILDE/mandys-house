@@ -60,6 +60,8 @@ lower the risk.
   removal can take months.
 - Takedown is a process, not a guarantee. Copies can spread faster than the platform
   removes them, so prevention protects you more than takedown.
+The first-hour steps are in [the takedown and leak response
+pack](/resources/takedown-and-leaks/).
 
 ## Recording and video calls
 

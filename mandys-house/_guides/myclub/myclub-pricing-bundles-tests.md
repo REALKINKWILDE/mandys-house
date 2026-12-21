@@ -13,7 +13,7 @@ related:
   - offer-architecture
   - myclub-payouts-fees
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-03-17
 ---
 On My.Club you price access, not single items. A member pays for a month, a quarter, half a year or a year, and expects something new in each period. That makes a price a promise about the next month, so the work behind the number matters more than the number itself. The [guide to earning features]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}) lists every feature this guide prices.
@@ -33,7 +33,7 @@ Work through 4 short steps on paper. Each step answers a question a fan will ask
 1. **List what a member gets in a quiet week.** Count the posts, stories and messages you can still publish on a bad week. That list is the product.
 2. **Check the public market.** Open 5 or 6 creator pages and read the Join from price on each. Open Discover → Special Requests to see what other creators charge for custom work. This is a market check, not a rule.
 3. **Choose a number you can explain in 1 sentence.** Write the number and the reason beside it, such as "USD 10 because I post 3 times a week and 1 video a month".
-4. **Enter it in Account Settings → Pricing and click Save & Activate.** The Pricing tab opens only after My.Club approves your documents.
+4. **Enter it in Account Settings → Pricing and click Save & Activate.** The Pricing tab opens only after My.Club [approves your documents]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}).
 
 We recommend pricing for the member count you have now rather than the one you hope for. A low price with 6 members pays less than a fair price with 6 members. A high price with no members teaches you nothing about your posts.
 

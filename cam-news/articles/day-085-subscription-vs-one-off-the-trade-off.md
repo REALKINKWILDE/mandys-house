@@ -94,6 +94,8 @@ Build in this order:
 4. More tiers, only when the first tier is full.
 
 Building in the other order produces an empty Fan Club and a model who concludes that subscriptions do not work.
+Starting with 1 tier is in [your first Fan Club
+tier](/news/your-first-fan-club-tier-what-to-include/).
 
 ## Checklist
 

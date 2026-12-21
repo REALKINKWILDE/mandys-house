@@ -16,9 +16,9 @@ A viewer who stopped coming has not forgotten you, because the viewer is busy or
 Stripchat limits what you can send, and the limits help you in 4 ways.
 
 - Mass messages reach Fan Club subscribers and Friends only, with a limit of 1 mass message per day. You cannot send 2 paid mass messages in a row.
-- Private messages go to Friends only, because a user can choose to receive private messages from Friends and Favorites alone.
+- Private messages reach Friends, and a user can allow messages from people in their Favorites. The other person must accept a Friend request before you become Friends.
 - Feed posts reach the users who have added you to their Favorites list.
-- Followers see that you are online when you stream, and Followers do not receive your private messages.
+- Followers can be reached through the Feed and through "Notify when online", but not through mass messages.
 
 So a re-engagement plan is 2 messages and 1 Feed post a month. The plan is not an email series, and you can design the plan around the 4 tools you have.
 

@@ -35,7 +35,7 @@ The last 2 points of that list catch people every week of the year.
 
 The break scene has a policy side that you must know before you build one. Stripchat's Community Guidelines list the use of pre-recorded content in broadcasts as dishonest behaviour. The same page says that BRB screens and intro loops are fine, as long as the screen is clearly not live. Passing pre-recorded footage off as a live show is a serious violation.
 
-So the break scene must say "break" in words on the screen. The screen must be static rather than a loop of you performing, and the screen must not run for hours while you are elsewhere.
+A break scene has to make it obvious that you are not live. A static screen that says "break" in words does that, and the guidelines allow an intro loop when the loop is clearly not live. An answer for the room is this: the screen says "break", it does not loop a performance as if the show were running, and you close the stream instead of leaving it up for hours while you are elsewhere.
 
 If the screen could make a viewer think you are there, the screen is not a break screen.
 

@@ -48,7 +48,7 @@ Ask before the deadline rather than after it, because an answer after the deadli
 
 ## Watch the common traps
 
-Assuming that platform withholding covers everything is a common error. Treating gross income as net income changes the amount that you owe, and missing receipts can lose a deduction when somebody asks for evidence. Filing late costs money, and filing a guess costs more than filing an extension.
+Assuming that the platform handles your tax is a common error. Treating gross income as net income changes the amount that you owe, and missing receipts can lose a deduction when somebody asks for evidence. Filing late costs money, and filing a guess costs more than filing an extension.
 
 ## Set a deadline before the deadline
 

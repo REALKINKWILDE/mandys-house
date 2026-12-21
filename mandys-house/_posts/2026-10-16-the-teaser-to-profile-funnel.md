@@ -17,6 +17,8 @@ room. Many models improve neither job, then wonder why a popular clip brought no
 A viewer moves through 5 steps: teaser, profile, room, conversation, tip. Each step loses
 people, and the loss is not a flaw. The loss is arithmetic. Your job is to make each loss
 small, and to know which step is weakest right now.
+The photo that earns the first click is covered in [the anatomy of a high-click
+profile photo](/news/the-anatomy-of-a-high-click-profile-photo/).
 
 ## Stage 1: the teaser earns the click
 

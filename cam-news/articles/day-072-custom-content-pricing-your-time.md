@@ -67,6 +67,8 @@ Stop the growth with a written scope, repeated once:
 > "Happy to do it as described: 2 minutes, the red set, delivered by Friday. Anything beyond that is a second request."
 
 The reply is not rude. A written scope is the only way custom work stays profitable. Custom sets sit on the offer ladder, which is covered in [offer architecture](/guides/intermediate/offer-architecture/).
+The boundary scripts are in [when to say
+no](/news/when-to-say-no-scripts-for-awkward-requests/).
 
 ## What to decline
 

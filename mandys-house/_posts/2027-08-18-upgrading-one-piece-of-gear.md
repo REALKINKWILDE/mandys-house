@@ -31,7 +31,7 @@ Example: a noisy room with poor sound. The effect is that viewers stop asking yo
 
 ## Check the platform guidance first
 
-Stripchat publishes equipment guidance and stream quality guidance, and the 2 are not the same thing. The recommended equipment article mentions an internet connection of at least 4 Mbps upload, and it prefers cable over WiFi. It also suggests a quad-core computer with at least 4 GB of RAM.
+Stripchat publishes equipment guidance and stream quality guidance, and the 2 are not the same thing. The recommended equipment article mentions an internet connection of at least 4 Mbps upload, and it prefers cable over WiFi. It also suggests a quad-core computer with at least 4 GB of RAM. The stream quality article lists higher minimums: Windows 10, an Intel Core i5 or AMD Ryzen processor, 8 GB of RAM, and an SSD. Both pages are official, so treat the higher figure as the safer target.
 
 The broadcast resolution article lists the settings in the broadcasting window, which are Widescreen at 864x480, High at 640x480, and Low at 320x240. Stripchat also says that external broadcast software can reach up to 1080p.
 

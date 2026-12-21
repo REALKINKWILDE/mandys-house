@@ -17,7 +17,7 @@ next_steps:
 ## Who this is for
 
 Mandy’s House is written for **adults aged 18 or over** who are considering or already
-working as models on Stripchat. By reading it you confirm you are over 18.
+working as models on Stripchat or My.Club. By reading it you confirm you are over 18.
 
 The site contains no explicit imagery. It discusses adult work in plain language, which
 some people will find direct.
@@ -29,22 +29,22 @@ Everything here is general information and personal opinion based on experience.
 for professional advice about your own circumstances.
 
 - Tax and employment status depend on where you live. Ask an accountant.
-- Platform rules, fees and features change. Check Stripchat's own documentation.
+- Platform rules, fees and features change. Check Stripchat's or My.Club's own documentation.
 - Health, safety and privacy decisions are yours. No page here can make them for you.
 
 ## Accuracy
 
 I try hard to be accurate and to cite where claims come from. I do not guarantee that
 everything is current or correct — platforms change, and I'm one person. Where a claim is
-time-sensitive it is flagged. If you find an error, telling me is genuinely useful:
+time-sensitive it is flagged. If you find an error, telling me is useful:
 see the [contact page]({{ '/contact/' | relative_url }}).
 
 ## Messages and contact
 
 The [contact page]({{ '/contact/' | relative_url }}) lists the ways to get in touch. If you
-use the contact form, don't send unlawful, threatening or abusive material, or someone
+use the contact form, do not send unlawful, threatening or abusive material, or someone
 else's private information without their consent. Messages are processed as described in
-the [privacy policy]({{ '/privacy/' | relative_url }}). I read every message, but I can't
+the [privacy policy]({{ '/privacy/' | relative_url }}). I read every message, but I cannot
 promise a reply to every one.
 
 ## No guarantees
@@ -60,9 +60,9 @@ links. If that ever changes it will be disclosed on the page in question.
 
 ## Your account and the platform
 
-Your relationship with Stripchat is governed by Stripchat's terms, not mine. I have no
-ability to influence verification, moderation, payouts, appeals or account decisions. If
-you need help with those, contact Stripchat support.
+Your relationship with Stripchat or My.Club is governed by that platform's terms, not
+mine. I have no ability to influence verification, moderation, payouts, appeals or account
+decisions. If you need help with those, contact Stripchat Support or My.Club Support.
 
 ## Intellectual property
 
@@ -83,11 +83,12 @@ endorse or are associated with any platform, service or activity discussed in ou
 
 ## External links
 
-Links to other sites are provided because they're relevant, not because they're endorsed.
-I'm not responsible for their content, accuracy or privacy practices.
+Guides link only to official Stripchat and My.Club pages. The legal pages also link to the
+services that run the site. Links are provided because they are relevant, not because they
+are endorsed. I am not responsible for their content, accuracy or privacy practices.
 
 ## Changes
 
 These terms may be updated as the site changes. The date below will change with them.
 
-<p class="muted">Last updated: 15 December 2026.</p>
+<p class="muted">Last updated: 18 December 2026.</p>

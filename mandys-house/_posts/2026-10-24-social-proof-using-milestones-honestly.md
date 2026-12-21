@@ -77,6 +77,8 @@ The strongest proof is not a badge. The strongest proof is a chat that is visibl
   community.
 
 None of that can be faked at scale, which is why the approach works.
+How to ask for a follow without pressure is in [how to ask for the
+follow](/news/how-to-ask-for-the-follow-without-begging/).
 
 ## The single test
 

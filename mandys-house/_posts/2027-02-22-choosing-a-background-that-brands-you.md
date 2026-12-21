@@ -20,7 +20,7 @@ Stripchat's background content guidelines set 4 limits.
 - The content must not contain prohibited content.
 - The content must not carry watermarks or logos that belong to copyrighted material.
 
-Stripchat says the moderation team reviews content around the clock, and Stripchat says you can expect a review within 12 hours of submitting the content. The same rules apply to your profile photo and your cover image, which must also be free of nudity.
+Stripchat pre-moderates background photos and videos before they appear on the profile, so upload the new background ahead of the day you want it live. Your profile photo and cover image have their own rules too: the profile photo must show no nudity, and the cover image must show no explicit nudity.
 
 ## Sizes and formats for the profile page
 
@@ -107,6 +107,7 @@ If the answer is no, the background is doing a different job from the rest of yo
 ## Sources
 
 - Stripchat Help Centre — [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How we pre-moderate your content on the site](https://support.stripchat.com/hc/en-us/articles/4410727555345-How-we-pre-moderate-your-content-on-the-site) (checked 17 December 2026).
 - Stripchat Help Centre — [Technical requirements for uploading videos and images](https://support.stripchat.com/hc/en-us/articles/7120418979345-Technical-requirements-for-uploading-videos-and-images) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I set up my profile?](https://support.stripchat.com/hc/en-us/articles/4410734579729-How-can-I-set-up-my-profile) (checked 17 December 2026).
 - Stripchat Help Centre — [Profile and cover image upload guidelines](https://support.stripchat.com/hc/en-us/articles/4410734448401-Profile-and-Cover-image-upload-guidelines) (checked 17 December 2026).

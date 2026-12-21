@@ -57,8 +57,10 @@ list the current methods, minimums and delivery times, and the list can change. 
 ## Keep records
 
 You can [get a copy of your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report)
-as a PDF from the Payment History page, and Stripchat also offers self-billing invoices on
-the same page (checked 17 December 2026). Keep the reports, because they are your own record.
+as a PDF from the Payment History page (checked 17 December 2026). Stripchat also offers
+self-billing invoices on the same page. Keep the reports, because they are your own record.
+A weekly review that uses these figures is in [a 30-minute weekly
+review](/news/a-30-minute-weekly-review-ritual/).
 
 Stripchat states that models are not employees of the platform. Models declare their own
 earnings and file their own tax forms. Tax rules differ by country, so check official

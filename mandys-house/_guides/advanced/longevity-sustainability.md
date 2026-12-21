@@ -20,7 +20,7 @@ Models who build a long career do not sprint hardest in the first year. They avo
 
 A quiet room usually means a cold start, a short history and an unfinished routine. It is not a statement about your body or your worth.
 
-Measure whether you arrived, learned something and came back. The room-side steps are in [what to do when nobody comes in]({{ '/guides/starter/first-broadcast/' | relative_url }}).
+Measure whether you arrived, learned something and came back. The room-side steps are in [what to do when nobody comes in]({{ '/guides/starter/first-broadcast/' | relative_url }}). For a slower month, [a hard week on Stripchat]({{ '/resources/hard-week/' | relative_url }}) covers what to check, what to say and when to rest.
 
 ## Luck is not beauty
 
@@ -83,7 +83,7 @@ Some performers work with a chronic condition, a disability, limited energy, car
 
 - **Treat the 6-hour shift as advice, not a rule.** Stripchat's traffic article recommends shifts of at least 6 hours. We recommend a shorter shift you can repeat when 6 hours is not available to you.
 - **Build the frame around the position you keep.** Set the camera, light and screen for the chair, bed or seat you actually use. Leave the setup in place between streams.
-- **Lower the chat load before you need to.** In My Show Controls, who can chat can be limited to registered users with verified email addresses, or to users who bought tokens. You can also hide Grey users' messages, filter up to 300 blocked words and phrases, and appoint Knights.
+- **Lower the chat load before you need to.** In My Show Controls, who can chat can be limited to registered users with verified email addresses, or to users who have bought tokens or subscriptions. You can also hide Grey users' messages, filter up to 300 blocked words and phrases, and appoint Knights.
 - **Set a minimum duration.** A minimum duration on Private and Exclusive Private shows keeps the agreed tokens if a viewer ends the show early. Stripchat says it does not apply when there is a technical issue.
 - **Bank content on a good day.** You can record your public, Group, Ticket and Spy shows, up to 40 minutes per day. The clips give you something to post on a day you cannot stream.
 - **Use typed text as part of the room.** Custom panels hold text that stays on screen. Message Translation turns viewers' messages into your language, but it does not translate your replies.
@@ -95,9 +95,9 @@ The [disabled and chronically ill models guide]({{ '/guides/intermediate/disable
 
 ## Boundaries as infrastructure
 
-- Set clear limits with viewers and enforce them consistently (I5).
+- Set clear limits with viewers and enforce them consistently ([how to host and moderate chat]({{ '/guides/intermediate/chat-moderation/' | relative_url }})).
 - Separate work time from personal time. Do not be available permanently.
-- Protect your identity and privacy. They keep you employable on your terms.
+- Protect your identity and privacy. They keep you employable on your terms ([opsec as a system]({{ '/guides/staying-safe/online/opsec-as-a-system/' | relative_url }})).
 - Say no early. A clear refusal costs less than a broadcast you resent.
 - **Remove a Tip Menu item you resent.** Stripchat requires a paid Tip Menu item to be performed, so an item you dread is not income. It is a debt. List only activities you would happily deliver on a low-energy day ([the Tip Menu rule]({{ '/guides/intermediate/offer-architecture/' | relative_url }})).
 
@@ -146,7 +146,7 @@ If you are in crisis, or you have thoughts of harming yourself, contact a local 
 ## Diversify skills and income
 
 - The skills in this work, such as performance, marketing, production, community and sales, are **transferable** to other jobs.
-- Income from more than one source inside the platform's rules reduces dependency (A1).
+- Income from more than one source inside the platform's rules reduces dependency ([your business model]({{ '/guides/advanced/business-model-strategy/' | relative_url }})).
 - Keep learning: editing, writing, business skills, a second craft.
 - Keep a **portfolio of your own work** that does not depend on one platform.
 
@@ -155,9 +155,9 @@ If you are in crisis, or you have thoughts of harming yourself, contact a local 
 Careers change shape. Keep the exits open:
 
 - Keep an **archive** of your work and brand assets.
-- Keep a **financial buffer** (I10) and, where possible, long-term savings.
+- Keep a **financial buffer** and, where possible, long-term savings.
 - Think through what a pause or a sideways move would involve.
-- Decide in advance what you would do if you had to stop quickly, for health or privacy.
+- Decide in advance what you would do if you had to stop quickly, for health or privacy. The [pausing, deleting or leaving notes]({{ '/resources/pausing-or-leaving-stripchat/' | relative_url }}) set out what each choice does and what to save first.
 
 ## Money habits and lifestyle costs
 

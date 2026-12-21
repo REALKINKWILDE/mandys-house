@@ -7,7 +7,7 @@ related:
   - what-is-myclub-for-stripchat-models
   - myclub-video-calls
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-04-17
 ---
 # 7. Digital Twin and AI Tools on My.Club
@@ -40,7 +40,7 @@ You can [import content the Twin can use]({{ '/guides/myclub/myclub-import-conte
 
 Open the Twin from your profile icon at the top of the page. Write the Mind answers first, because the other 3 steps draw on them.
 
-You must [prepare your club before you switch on the Twin]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}), with approved documents and an active price. My.Club's blog adds a photo check during a session, which the verification guide covers. You also need 8 photos for Look. My.Club recommends at least 10 photos in each of the 4 sale folders (about 40 items) to start selling.
+We recommend [preparing your club before you switch on the Twin]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}), with approved documents and an active price. My.Club's blog adds a photo check during a session, which the verification guide covers. You also need 8 photos for Look. My.Club recommends at least 10 photos in each of the 4 sale folders (about 40 items) to start selling.
 
 {:.steps}
 
@@ -146,6 +146,10 @@ My.Club says creators are not held accountable for anything the Twin says. The s
 
 That statement covers the Twin's words. Your uploaded folders still carry your own responsibility, so they must follow the My.Club rules. The [My.Club rules, consent and privacy guide]({{ '/guides/myclub/myclub-rules-privacy/' | relative_url }}) sets out the full list.
 
+## Creators Lab and other AI tools
+
+My.Club's official club page announces Creators Lab, a set of AI image tools beside the Twin. The announcement names an image generator, an outfit editor and AI editing tools. The Help Centre articles used for this guide do not describe these tools or their rules. Check the club post and your account before you use them. Treat generated images with the same care as the Twin's: your own photos, your own consent and your own limits.
+
 ## Photos, consent and privacy
 
 The Twin works from material you supply, so upload only what you would defend.
@@ -159,11 +163,11 @@ The Twin works from material you supply, so upload only what you would defend.
 
 A Twin cannot fill an empty club. Fans still need a reason to click your link, and the Twin talks only to people who arrive. We recommend a first-month plan that expects few Twin sales. The [guide to promoting your club]({{ '/guides/myclub/myclub-promotion-referrals/' | relative_url }}) covers traffic the Twin cannot supply.
 
-Keep requests that need your judgement in your own hands: custom videos, private calls and questions about your limits.
+Keep requests that need your judgement in your own hands: custom videos, [video calls]({{ '/guides/myclub/myclub-video-calls/' | relative_url }}) and questions about your limits.
 
 The 80% share covers membership fees, tips and sales through Messages only. Check the current terms for the share that applies to Twin sales, and ask help@my.club before you plan around it. The [guide on My.Club payouts, fees and records]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) covers the payout schedule.
 
-Some weeks the Twin will earn nothing. A quiet week is not proof that you failed or that your folders are wrong. Change one folder or one price, then read your numbers again after 2 weeks. You are allowed to be new at this.
+Some weeks the Twin may earn nothing. A quiet week is not proof that you failed or that your folders are wrong. Change one folder or one price, then read your numbers again after 2 weeks. You are allowed to be new at this.
 
 ## A quality check before a busy week
 
@@ -223,3 +227,4 @@ An automatic Twin is not a reason to work every hour. If the Twin costs you more
 - My.Club Help Centre — [How can I monetize my content?](https://help.my.club/hc/en-us/articles/4405385057169-How-can-I-monetize-my-content) (checked 17 December 2026).
 - My.Club Help Centre — [My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) (checked 17 December 2026).
 - My.Club Blog — [How creator's verification works on My.Club](https://my.club/blog/how-creators-verification-works-on-my-club/) (checked 17 December 2026).
+- My.Club — [Official club](https://my.club/myclub) (Creators Lab AI tools; checked 18 December 2026).

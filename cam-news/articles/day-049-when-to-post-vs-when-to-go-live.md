@@ -66,6 +66,8 @@ Not every post has to sell a stream. 4 kinds of post keep an account active:
 
 A post that takes 2 minutes is enough, and the point is that something new is there when
 someone looks.
+What to write instead is in [why "I'm live" posts
+underperform](/news/why-i-m-live-posts-underperform/).
 
 A quiet week is fine. An account that looks abandoned during a quiet week is a lost
 audience.

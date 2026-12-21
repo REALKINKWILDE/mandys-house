@@ -35,7 +35,7 @@ Work on the numbers that are worst, not the numbers that interest you most.
 - Everything works but you are exhausted? Cut hours, raise prices, and protect rest.
   Stripchat states that taking days off does not reduce your StripScore.
 
-## Make 1 structural change
+## Make 1 bigger change
 
 1 change, not 5:
 
@@ -50,6 +50,8 @@ If 2 problems look equally bad, pick the problem you can fix this month.
 Example: your numbers show plenty of visitors and almost no tips. Traffic is not your
 problem, and the Tip Menu is. In month 2 you list 8 activities you enjoy, with clear
 prices, and you test 1 new Goal each week. You change nothing else.
+A quarterly refresh is in [refresh your profile every
+quarter](/news/refresh-your-profile-every-quarter/).
 
 ## Set month-2 goals
 
@@ -99,7 +101,7 @@ decision too.
 
 - [ ] The month is reviewed with my own numbers.
 - [ ] The bottleneck is identified.
-- [ ] 1 structural change is chosen.
+- [ ] 1 bigger change is chosen.
 - [ ] Month-2 goals are written down.
 - [ ] The basics are protected, including days off.
 - [ ] Stream times are published in the Broadcast Schedule.

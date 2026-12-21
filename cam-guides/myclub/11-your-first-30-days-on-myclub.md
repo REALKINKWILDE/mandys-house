@@ -7,12 +7,14 @@ related:
   - 30-day-launch-plan
   - myclub-payouts-fees
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-06-17
 ---
 # 11. Your First 30 Days on My.Club
 
 *Pathway: My.Club · A four-week plan you can hold, with a scoreboard that counts what you did.*
+
+<p class="callout"><strong>Video Calls may be removed in the future.</strong> My.Club's official club page says the feature has been hidden and will be fully removed. The Help Centre still describes how to enable calls. Check Account Settings → Video Calls to see whether your account has it.</p>
 
 Thirty days is long enough to learn the tools and short enough to stop if the work does not suit you. My.Club sets no deadline of its own, so we recommend using the first month for setup and habits rather than income. [What My.Club is and how it fits your week]({{ '/guides/myclub/what-is-myclub-for-stripchat-models/' | relative_url }}) covers the decision to start at all.
 
@@ -27,7 +29,7 @@ Six items belong on your desk before you open an account, and each one saves a d
 - **Payout details.** Pick a method and learn its minimum and fee, because most methods list USD 50 and ACH or SEPA list USD 100. Our guide to [payout methods, minimums and fees]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}) has the current table.
 - **Your limits.** Write down the hours you will answer messages, the requests you will decline and the prices you plan to try. You can change all three later, and a written line is easier to hold when a fan pushes back.
 
-Read the My.Club rules once before you start. The rules require you to be 18 or older and allow 1 verified creator account per person.
+Read the [My.Club rules, consent and privacy guide]({{ '/guides/myclub/myclub-rules-privacy/' | relative_url }}) once before you start. The rules require you to be 18 or older and allow 1 verified creator account per person.
 
 ## Days 1 to 3: while documents wait
 
@@ -50,10 +52,10 @@ Approval unlocks the parts that sell, so finish this list in 1 or 2 sessions and
 
 1. **Set the monthly price.** Open Account Settings, open the Pricing tab, choose the monthly price and click Save & Activate. The 3, 6 and 12-month plans appear after that first save.
 2. **Pin your teaser.** A pinned teaser is the first item a visitor sees, and My.Club says the best teasers appear on the Discover page.
-3. **Create 1 trial link.** In the same Pricing tab, scroll to Free Trial Membership and click + Create Trial Link. Set the number of people to 10, a trial of 7 days, and an expiry date for the link itself.
+3. **Create 1 trial link.** In the same Pricing tab, scroll to Free Trial Membership and click + Create Trial Link. For example, set the number of people to 10, a trial of 7 days, and an expiry date for the link itself.
 4. **Install the web app.** My.Club offers a web app rather than a store app, installed from Safari on iOS or Chrome on Android. Add it to your home screen, then allow notifications in your device settings.
 5. **Turn on notifications.** Open Notifications from your profile photo and check the Your Club tab, where My.Club offers email, push or Telegram bot.
-6. **Follow the official club.** My.Club's own page carries announcements and feature updates, so follow it once and check it monthly.
+6. **Follow the official club.** [My.Club's official club](https://my.club/myclub) carries announcements and feature updates, so follow it once and check it monthly.
 
 The [guide to trial links and promotion]({{ '/guides/myclub/myclub-promotion-referrals/' | relative_url }}) covers where a trial link belongs and where it does not.
 
@@ -63,7 +65,7 @@ Week 2 has 4 jobs, and none of them needs a sale.
 
 - **Publish 2 or 3 membership posts.** Space them across the week, and treat this as our floor rather than a My.Club rule. My.Club's blog recommends a faster pace for visibility, so treat the blog figures as a target to test.
 - **Add stories at your pace.** A story lasts up to 30 seconds, and a member story reaches members while a teaser story reaches anyone.
-- **Send 1 free mass message to your followers.** Followers see teaser posts and cannot send you a message, so a mass message is the main way to reach them. Two photos from a new set and 1 sentence about the club make a complete message.
+- **Send 1 free mass message to followers.** Followers see teaser posts and cannot send you a message, so a mass message is the main way to reach them. Two photos from a new set and 1 sentence about the club make a complete message. The [fan retention and messaging guide]({{ '/guides/myclub/myclub-fan-retention-messaging/' | relative_url }}) covers the lists and 6 scripts.
 - **Open Statistics once.** The Statistics page has tabs for Overview, Engagement and Paying Users, so read them on the same day each week to make the numbers compare.
 
 ## Week 3: add the first offers
@@ -73,7 +75,7 @@ Week 3 adds paid items, and a small number is enough because each item creates w
 - **Add 3 Request Menu items.** Open Account Settings → Request Menu and click + Add Request, then give each item a scope, a length and a delivery period. A purchased request is refunded automatically if you cannot deliver it inside that period. List only requests you would be happy to make on a bad week. My.Club's blog says you have 24 hours to accept or decline a request. A decline with a reason does not lower your completion rate.
 - **Publish 1 secret post.** A secret post stays locked for everyone by default, and each buyer pays for it alone. Write what the buyer receives in the caption before you set the price.
 - **Send 1 paid mass message to your members.** One price applies to every recipient, and a message can carry up to 15 photos or videos. Open the Mass Messages tab afterwards to read the sent, read and bought figures.
-- **Add 1 video-call slot, if you can hold it.** Set a per-minute price, check the minute packs, add a schedule and then click Save & Activate. Our guide to [video calls, packs and scripts]({{ '/guides/myclub/myclub-video-calls/' | relative_url }}) has a pricing worksheet.
+- **Add 1 video-call slot only if the feature is in your account.** My.Club's official club page says video calls have been hidden and will be fully removed. If the Video Calls tab is there, set a per-minute price, check the minute packs, add a schedule and then click Save & Activate. Our guide to [video calls, packs and scripts]({{ '/guides/myclub/myclub-video-calls/' | relative_url }}) has a pricing worksheet.
 - **Check your request completion rate.** My.Club's blog says the completed-request percentage shows on your Request Menu, where a fan can see it before ordering.
 
 ## Week 4: read the month and decide
@@ -83,7 +85,7 @@ The last week is a review rather than a push, so change 1 thing and then plan th
 1. **Fill the scoreboard below.** Use the same 6 rows for the next 4 weeks, so every month compares with the last.
 2. **Choose 1 change.** Move 1 price, 1 post time or 1 message, and leave the other two alone.
 3. **Confirm your payout method, minimum and fee.** Statistics → Payouts shows your balance, your method and your list of payouts.
-4. **Write your first ledger row.** The 7 fields are the week, the 2 dates, the arrival date, the gross, the fee and the net.
+4. **Write your first ledger row.** The 7 fields are the week covered, the Monday generated date, the Friday sent date, the arrival date, the gross, the fee and the net.
 5. **Plan next month in Content Planner.** Content Planner holds scheduled posts, stories and mass messages on 1 calendar.
 6. **Decide on a 3-month test.** Continue, change 1 thing, or pause, because you can stop without apologising to anyone.
 
@@ -137,3 +139,4 @@ Your week 1 number is a baseline rather than a verdict. A monthly review compare
 - My.Club Help Centre — [My.Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules), [How much of the money I earn do I get to keep?](https://help.my.club/hc/en-us/articles/4405385899409-How-much-of-the-money-I-earn-do-I-get-to-keep) and [Content featuring other people](https://help.my.club/hc/en-us/articles/4411562626193-Content-featuring-other-people) (checked 17 December 2026).
 - My.Club Blog — [Making your first posts on My.Club](https://my.club/blog/making-your-first-posts-on-my-club/), [How to keep your audience engaged and make more money](https://my.club/blog/how-to-keep-your-audience-engaged-and-make-more-money/) and [How do I set up and use custom requests feature for my benefit?](https://my.club/blog/how-do-i-set-up-and-use-custom-requests-feature-for-my-benefit/) (checked 17 December 2026).
 - My.Club Blog — [How creator's verification works on My.Club](https://my.club/blog/how-creators-verification-works-on-my-club/) (checked 17 December 2026).
+- My.Club — [Official club](https://my.club/myclub) (video calls hidden and set for removal; checked 18 December 2026).

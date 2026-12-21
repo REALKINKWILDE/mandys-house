@@ -53,6 +53,8 @@ Check prices, tier perks and every Tip Menu line. Stripchat's Community Guidelin
 ### 4. Is anything missing?
 
 New interests, a new tag or a new weekly segment can bring in viewers who search for them. Stripchat lets you add interests under My Profile, then My Information. Users can search models by interest, so an empty list wastes a search.
+Setting the interests up is in [how to build a profile that gets you
+found](/guides/starter/build-your-profile/).
 
 ## Why the rhythm is quarterly
 
@@ -62,7 +64,7 @@ A quarter gives 1 change time to show a result and gives regulars time to settle
 
 ## Change 1 thing
 
-Pick 1 structural change for the quarter. A new segment, a new Fan Club tier or a fresh photo set can each be the focus.
+Pick 1 bigger change for the quarter. A new segment, a new Fan Club tier or a fresh photo set can each be the focus.
 
 Leave the rest of the page alone. If you change 5 things and the numbers rise, you cannot tell which of the 5 helped. The field checklist has a simple log for the prediction and the result.
 
@@ -78,7 +80,7 @@ The wider work of building a clear offer is covered in [the content funnel guide
 - [ ] I have checked the 5 signs of a stale page.
 - [ ] All 4 questions have a written answer.
 - [ ] Every menu line is one I would still perform.
-- [ ] 1 structural change is chosen for this quarter.
+- [ ] 1 bigger change is chosen for this quarter.
 - [ ] The field checklist is worked through in one sitting.
 - [ ] A note with the date and the change is saved.
 

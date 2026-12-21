@@ -7,7 +7,7 @@ related:
   - getting-discovered
   - offer-architecture
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-03-17
 ---
 # I12. Seasonal and Special Categories on Stripchat
@@ -16,7 +16,7 @@ next_review: 2027-03-17
 
 Stripchat places streams in categories so viewers can find what they want to watch. Country, language and age come from your documents. Body type, hair and interests come from your profile. A third group needs verification before you can use it. Those are the special and seasonal categories, and you apply for them through Stream Specifics.
 
-The reward is placement. Stripchat says a seasonal category appears on its main page under Specials, beside your usual categories. Stripchat also says it promotes the category on social media. Treat those as Stripchat's own claims about placement. No category guarantees viewers or income.
+The reward is placement. Stripchat says a seasonal category appears on its main page under Specials, beside your usual categories. Stripchat also says it promotes the category on social media. Treat those as Stripchat's own claims about placement. No category guarantees viewers or income. The [getting seen topic hub]({{ '/topics/getting-seen/' | relative_url }}) collects this guide with the discovery guides.
 
 ## Where a category comes from
 
@@ -114,7 +114,7 @@ A category is a promise about the content. Stripchat's seasonal articles say the
 
 - **Match the outfit fully.** For Christmas and Halloween, Stripchat asks for a 100% match on the outfit. Background decorations alone will not pass moderation.
 - **Put the theme in the Topic.** On Independence Day the article says the topic must mention the event.
-- **Add themed Tip Menu items you will perform.** A themed item is still a menu item. Stripchat's Tip Menu article says you must perform an item once a viewer tips for it. The Community Guidelines list a missed item as a violation. List only themed activities you will deliver.
+- **Add themed Tip Menu items you will perform.** A themed item is still a menu item. Stripchat's Tip Menu article says you must perform an item once a viewer tips for it. The Community Guidelines list a missed item as a violation. List only themed activities you will deliver. The [Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}) loads worked menus you can adapt, and the [offer ladder guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows where small themed items sit below the main show.
 - **Keep the theme in the Goal too**, if you set one.
 - **Do not select the category for an unrelated stream.** Stripchat can remove a model from a category, and the appeal article lists removal among appealable decisions.
 - **Switch between themed and regular streams** when the theme would be false. The Easter and World Tournament articles allow this.

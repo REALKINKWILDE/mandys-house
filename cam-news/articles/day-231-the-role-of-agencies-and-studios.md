@@ -13,11 +13,11 @@ A studio can supply equipment, space, marketing and admin that one person cannot
 
 ## What a studio account changes
 
-The Account Holder. Every Stripchat account has one Account Holder, who is the first person approved on the account. Stripchat sets this role automatically and cannot change the role, and the Account Holder is present in every broadcast.
+The Account Holder. Every Stripchat account has one Account Holder, who is the earliest registered model on an existing account or the first approved person on a new account. Stripchat sets this role automatically and cannot change the role, and the Account Holder is present in every broadcast.
 
 Who gets paid. On an independent account, payouts go to the Account Holder. If somebody else should receive the money, the route is a studio account. Stripchat pays studios USD 0.05 per token, and the studio decides how to split that money with models.
 
-Who can detach you. Only the studio can decide to detach a model account from the studio. Support does not detach models from studios. A model can create a new account, but documents approved on the studio account are then rejected automatically.
+Who can detach you. In most cases only the studio can decide to detach a model account. If the account was independent before it joined the studio, you can also ask Customer Support to detach it. Support cannot detach an account that the studio created. A model can create a new account, but the old account is rejected once the new account is verified.
 
 ## The rules to read first
 
@@ -71,7 +71,7 @@ One hour with a local lawyer is worth more than a week of reading alone. Bring t
 
 ## If you want to leave
 
-Read your agreement for the notice terms. Ask the studio to detach you in writing, because only the studio can detach a model account. Keep your own records of content, contacts and payment history before you start.
+Read your agreement for the notice terms. Ask the studio to detach you in writing, because the studio decides in most cases. If the account was independent before it joined the studio, you can also ask Customer Support to detach it. Keep your own records of content, contacts and payment history before you start.
 
 Expect a gap. A new account means verification again, and the old account is rejected once the new account is verified. Plan for that gap in your budget.
 
@@ -94,6 +94,7 @@ A studio cannot promise income, and anyone who guarantees figures is selling som
 
 - Stripchat Help Centre — [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
 - Stripchat Help Centre — [Working in a studio and as an individual model at the same time](https://support.stripchat.com/hc/en-us/articles/4410727850385-Working-in-a-studio-and-as-an-individual-model-at-the-same-time) (checked 17 December 2026).
+- Stripchat Help Centre — [How to detach my model account from a Studio?](https://support.stripchat.com/hc/en-us/articles/12674203404305-How-to-detach-my-model-account-from-a-Studio) (checked 17 December 2026).
 - Stripchat Help Centre — [How to detach my model account from a blocked Studio?](https://support.stripchat.com/hc/en-us/articles/12674007413137-How-to-detach-my-model-account-from-a-blocked-Studio) (checked 17 December 2026).
 - Stripchat Help Centre — [Basic Tour for Studios](https://support.stripchat.com/hc/en-us/articles/15444121321105-Basic-Tour-for-Studios) (checked 17 December 2026).
 - Stripchat Help Centre — [Deleting Non-Account Holder documents on Model accounts](https://support.stripchat.com/hc/en-us/articles/41850641207825-Deleting-Non-Account-Holder-documents-on-Model-accounts) (checked 17 December 2026).

@@ -31,7 +31,7 @@ Did you raise anything? If you have not changed a price in 3 months, you have pr
 
 Is there a viewer you now depend on? Apply the concentration test: if 1 person stopped tomorrow, what share of income would go with that person?
 
-## Choose one structural change
+## Choose 1 bigger change
 
 Choose exactly 1 change. Options include an impulse band, 3 dead items cut, 1 price rise for 1 month, 1 Fan Club tier or 1 paid album. Other options are 1 Group show at a modest per-minute rate, or an Epic goal you actually want.
 
@@ -67,6 +67,8 @@ Write 1 sentence that describes your pricing strategy. If you cannot write the s
 Example: "Cheap entry, honest core prices, 1 premium item, and a subscription for viewers who want closer access."
 
 Adjust the words until the sentence is true for you, then keep that strategy for a quarter without changing your mind.
+The mix behind the sentence is in [your revenue mix
+target](/news/your-revenue-mix-target-for-month-three/).
 
 ## What comes next
 
@@ -76,7 +78,7 @@ Month 4 is about content: content pillars, batch photo sessions, repurposing and
 
 - [ ] Five numbers recorded and my minimum rate checked.
 - [ ] Main source identified, and 1 item cut.
-- [ ] 1 structural change chosen and 1 thing stopped.
+- [ ] 1 bigger change chosen and 1 thing stopped.
 - [ ] Tax and records current.
 - [ ] A one-sentence strategy written.
 
@@ -87,3 +89,4 @@ Month 4 is about content: content pillars, batch photo sessions, repurposing and
 - [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines), section "Tip Menus, Goals, and Shows". Stripchat Help Centre, checked 17 December 2026.
 - [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns). Stripchat Help Centre, checked 17 December 2026.
 - [How to download your payout report](https://support.stripchat.com/hc/en-us/articles/4410734106769-How-to-download-your-payout-report). Stripchat Help Centre, checked 17 December 2026.
+- [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models). Stripchat Help Centre, checked 17 December 2026.

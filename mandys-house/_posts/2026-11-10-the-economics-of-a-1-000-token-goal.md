@@ -40,6 +40,8 @@ A 1,000-token Goal represents more than USD 50 of the viewer's money. The differ
 - The number is small enough to fulfil with a real reward rather than a large project.
 
 Your own number may be higher or lower. The method is what matters. The [token calculator](/tools/token-calculator/) converts token amounts to money.
+A ladder of Goals is in [building Goals that
+fill](/guides/intermediate/goal-progression/).
 
 ## Design the Goal around the figure
 

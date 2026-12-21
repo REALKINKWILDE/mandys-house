@@ -25,7 +25,7 @@ The same page adds 3 details:
 
 Epic goal is a separate feature. Epic goal sits on your profile and stays visible while you are offline. Epic goal starts at 2,000 tokens. Only tokens sent from the Epic goal section count toward it, and you receive those tokens immediately. Stripchat's [Epic goal](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) page shows a progress bar and the number of viewers who contributed.
 
-A normal Goal and an Epic goal are not one total. Tokens that arrive by another route do not move either progress bar.
+A normal Goal and an Epic goal are not 1 total. Tips in the public room move a normal Goal, because viewers contribute to the Goal with their tips. Only tokens sent from the Epic goal section move an Epic goal.
 
 ## Design the reward first
 
@@ -44,6 +44,8 @@ We recommend writing the Goal description exactly as you will perform the reward
 Stripchat states a model token value of USD 0.05. At that value, 1,000 tokens is USD 50 gross. That figure is before tax and it is not take-home pay.
 
 The gross figure is still a useful check. Would you ask a room for USD 50 for a reward that takes 8 minutes? If the answer is yes, the reward may be too small for the amount.
+A worked 1,000-token Goal is in [the economics of a 1,000-token
+goal](/news/the-economics-of-a-1-000-token-goal/).
 
 Two ideas you can test:
 
@@ -65,7 +67,7 @@ The first goal is not for income. Its job is to show viewers that the bar can mo
 ## Framing that stays honest
 
 - Say what will happen, not how it will feel. "I will read the first chapter" gives the viewer a clear promise. "Something you will never forget" gives the viewer nothing.
-- Do not promise an escalation you cannot perform. Any sexual activity must still sit inside your own limits and the platform rules.
+- Do not promise a bigger show than you can perform. Any sexual activity must still sit inside your own limits and the platform rules.
 - Do not repeat the same reward every night with a different number. Viewers notice the pattern.
 - Do not punish the room when a goal misses. Silence after an unmet goal tells viewers that their tips did not matter.
 

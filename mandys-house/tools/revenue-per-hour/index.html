@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Stripchat Revenue Per Hour Calculator"
+title: "Stripchat revenue per hour calculator"
 description: "Work out a monthly range from your hours, tokens per hour, studio share and tax reserve. Every assumption is visible and nothing is stored."
 permalink: /tools/revenue-per-hour/
 ---
@@ -24,8 +24,8 @@ permalink: /tools/revenue-per-hour/
         <h1 class="opener__title">Stripchat revenue per hour calculator</h1>
         <p class="opener__lede">
           Enter your hours, your tokens per hour, and any studio share or tax reserve you want to
-          allow for. The page shows a monthly range and the arithmetic behind it, before tax and
-          fees.
+          allow for. The page shows a monthly range after that share and reserve, and the arithmetic
+          behind it. The figures are before actual tax, currency conversion and payout fees.
         </p>
       </div>
     </div>
@@ -136,7 +136,9 @@ permalink: /tools/revenue-per-hour/
             <p class="tool-headline__value" data-net-range aria-live="polite">
               USD 200.00 to USD 216.50
             </p>
-            <p class="tool-out__sub">Before tax, currency conversion and payout fees.</p>
+            <p class="tool-out__sub">
+              After the reserve you chose. Before actual tax, currency conversion and payout fees.
+            </p>
           </div>
 
           <p class="tool-motto">This is arithmetic on your numbers, not a prediction.</p>
@@ -213,7 +215,8 @@ permalink: /tools/revenue-per-hour/
             <li>Per streamed hour: 100 tokens × USD 0.05 = USD 5.00.</li>
           </ul>
           <p class="tool-hint">
-            Both monthly figures are gross, before tax, currency conversion and payout fees.
+            With no studio share and no reserve, both monthly figures are gross. The page does not
+            calculate tax actually due, currency conversion or payout fees.
           </p>
         </section>
       </div>
@@ -311,6 +314,16 @@ permalink: /tools/revenue-per-hour/
             <li>
               <a href="{{ '/tools/token-calculator/' | relative_url }}"
                 >Token calculator: convert a single amount</a
+              >
+            </li>
+            <li>
+              <a href="{{ '/resources/tax-and-records/' | relative_url }}"
+                >Records, tax and payouts: the weekly ledger and tax reserve method</a
+              >
+            </li>
+            <li>
+              <a href="{{ '/resources/payout-methods/' | relative_url }}"
+                >Payout methods, minimums and timing: what reaches your bank</a
               >
             </li>
           </ul>

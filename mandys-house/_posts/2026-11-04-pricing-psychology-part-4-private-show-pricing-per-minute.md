@@ -23,6 +23,8 @@ Models often miss 3 details.
 - Stripchat also says that it blocks a model for 7 days in 1 case. Moderators must find the model away from the camera while Spy mode is on.
 
 The discount limit is the most expensive detail on this page. A discount set for 10 minutes can sell an hour at the lower rate.
+When a discount is worth it is in [discounts that don't devalue
+you](/news/discounts-that-don-t-devalue-you/).
 
 ## Price the minute, not the show
 
@@ -50,7 +52,7 @@ Stripchat's [Private menu](https://support.stripchat.com/hc/en-us/articles/44107
 
 ## The rating is part of the price
 
-Stripchat's [Private show rating](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) feeds your [StripScore](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it), and a rushed session rarely earns a high rating. [Why cheap privates hurt your rating](/news/why-cheap-privates-hurt-your-rating/) sets out how the rating is counted, the 6-month average and why a low rate works against it.
+Stripchat's [Private show rating](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) feeds your [StripScore](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it), and a rushed session rarely earns a high rating. [Why cheap privates hurt your rating](/news/why-cheap-privates-hurt-your-rating/) sets out how the rating is counted, the 6-month category window and why a low rate works against it.
 
 ## Use the discount on purpose
 
@@ -96,3 +98,4 @@ Then hold the rate. A rise that you reverse in a week teaches viewers that your 
 - [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it). Stripchat Help Centre, checked 17 December 2026.
 - [What is the Private menu?](https://support.stripchat.com/hc/en-us/articles/4410727717265-What-is-the-Private-menu). Stripchat Help Centre, checked 17 December 2026.
 - [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines). Stripchat Help Centre, checked 17 December 2026.
+- [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models). Stripchat Help Centre, checked 17 December 2026.

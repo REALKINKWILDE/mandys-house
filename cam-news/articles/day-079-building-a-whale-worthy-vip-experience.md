@@ -72,6 +72,8 @@ You can make the list visible during busy streams, when the list has depth, and 
 The signs are usually clear: requests that cross your limits, jealousy about other viewers, and pressure to be available outside your schedule. Another sign is an attempt to move the relationship off the platform.
 
 Restate the boundary once, plainly. If the behaviour continues, mute or block the viewer and keep a record. Stripchat has reporting tools, so use them. Losing a big tipper costs less than losing your room.
+Holding the room while a big tipper is present is covered in [managing big tippers
+without losing the room](/news/managing-big-tippers-without-losing-the-room/).
 
 ## The long-term view
 

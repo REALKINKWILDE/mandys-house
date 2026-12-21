@@ -51,7 +51,9 @@ for wording you can use in chat.
   illustrative ranges to plan around. Set your own amount from your comfort, your
   time and your costs.
 - **USD example** is tokens × USD 0.05, the value Stripchat states for models. It
-  is not take-home income or a forecast.
+  is not take-home income or a forecast. Use the
+  [token calculator]({{ '/tools/token-calculator/' | relative_url }}) to check any other
+  amount.
 - **What the viewer gets** describes the reward in words a stranger can understand.
   Write your own reward in the blank column.
 - **Why it works** explains the shape of the rung. A ladder does not guarantee tips.
@@ -71,7 +73,7 @@ performer, and you can run it without removing any clothing.
 | Top | 2,000 (USD 100.00) | A 30-minute non-nude show of your choice | Gives regulars a top rung, and makes the middle look reachable | | |
 
 **How this ladder is shaped.** In this example, the entry rung is small enough
-that one viewer can start the Goal. Each rung doubles the amount as the reward
+that one viewer can start the Goal. Each rung roughly doubles the amount as the reward
 grows. The gaps matter more than the exact numbers. **Adapt it.** Change the
 amounts to match your audience, and rewrite each reward in your own words. Stop at
 any rung you are happy to perform.
@@ -89,7 +91,7 @@ perform at any hour, and delete the rest.
 | High | 2,400 (USD 120.00) | A 20-minute nude show with two agreed extras | The price grows with time and scope | | |
 | Top | 4,000 (USD 200.00) | A 30-minute shower or themed nude show | A top rung gives regulars somewhere to go | | |
 
-**How this ladder is shaped.** Each rung is time-boxed, so the reward has an end.
+**How this ladder is shaped.** Each rung from Low to Top is time-boxed, so the reward has an end.
 Naming the extras tells the viewer exactly what happens. **Adapt it.** If you never
 go fully nude, stop before the nude rungs and keep a longer non-nude show as your
 top rung. A ladder that ends early is not a worse ladder.

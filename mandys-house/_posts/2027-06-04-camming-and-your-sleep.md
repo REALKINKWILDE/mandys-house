@@ -25,8 +25,8 @@ means sleep has to be planned rather than assumed.
 
 ## What helps
 
-A preparation window of 30 to 60 minutes between ending the stream and getting into bed
-is not optional. The window is not a time for your phone, and the charger can stay
+We recommend a preparation window of 30 to 60 minutes between ending the stream and
+getting into bed. The window is not a time for your phone, and the charger can stay
 outside the bedroom if you can manage that.
 
 A consistent wake time matters more than a consistent bedtime, because the body responds

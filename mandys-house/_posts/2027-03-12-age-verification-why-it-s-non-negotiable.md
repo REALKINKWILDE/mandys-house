@@ -15,7 +15,14 @@ Every person who appears on camera or in content must pass identity verification
 
 Stripchat's Help Centre describes the flow. You give your documents, a photo and a selfie in real time, and the system guides you through each step.
 
-Accepted documents include a passport, a national ID card or a driver licence, including a learner or provisional licence. A residence permit and some country-specific cards also work.
+The Help Centre lists the accepted documents:
+
+- A passport, a national identity card, a driver licence (including a learner or
+  provisional licence) or a residence permit.
+- Country-specific cards: Mexico voter ID, Australia photo card, New Zealand Kiwi Access
+  Card, Canada Ontario Photo Card, India Aadhaar or PAN card, or Nigeria NIN ID card.
+
+If your document is a different type, ask support before you start.
 
 You photograph the document on both sides. The document must be valid, not a screen or a copy, and up to date. The document must also be clear enough to read, with your personal information and photo visible. Then you take a photo of yourself, with your face inside the frame on the screen.
 

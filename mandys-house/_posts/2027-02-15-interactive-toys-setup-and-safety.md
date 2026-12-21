@@ -35,7 +35,7 @@ The Help Centre has separate articles for Lovense and for Kiiroo, and the steps 
 - Test with a small tip before a busy stream.
 - Know how to stop the toy instantly.
 
-With Lovense you can also allow full toy control, which lets a viewer move a slider for the intensity. Stripchat notes that if 2 viewers pay for control at the same time, 1 viewer may have to wait.
+With Lovense you can also allow Full Toy Control, which lets a viewer move a slider for the intensity during a public or a Private show. Set your ceiling before you switch Full Toy Control on.
 
 Kiiroo reacts to tips and offers 1 vibration option. A Kiiroo toy can also sync with another Kiiroo toy at a distance, which can suit a private show.
 

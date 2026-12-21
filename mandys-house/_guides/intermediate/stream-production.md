@@ -4,14 +4,14 @@ level: intermediate
 order: 4
 subtitle: "Build a picture and a sound that hold up, and a stream that does not fail."
 description: "What viewers see before they click: light on the face, camera angle, framing, phone limits, microphone checks and the camera check before you go live."
-reading_time: 9
+reading_time: 10
 related:
   - equipment-tech-setup
   - first-broadcast
   - analytics-experimentation
   - build-your-profile
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-06-17
 ---
 We recommend you fix the sound before you buy a camera. Stripchat's StripScore article lists stream quality, a turned-on microphone and an uploaded background among its factors. This guide covers each part in the order a viewer notices a problem.
@@ -102,7 +102,7 @@ The [chat guide]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) c
 
 ## Use an encoder
 
-Stripchat supports broadcasting from a browser. Its model guide also describes an encoder such as OBS as a route to higher quality. The encoder is optional; use one if you want scenes.
+Stripchat supports broadcasting from a browser. Its model guide also describes an encoder such as OBS as a route to higher quality. The encoder is optional; use one if you want scenes. Stripchat's [OBS setup guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) covers the stream key, the recommended settings and the bitrate for each resolution.
 
 - Match canvas and output resolution to what you broadcast. A mismatch makes the video soft or stretched.
 - Set a bitrate your upload can hold. A stable low bitrate is better than a high bitrate that drops frames.
@@ -207,6 +207,7 @@ Start with the symptom, work through the checks in order, and stop when the stre
 - Stripchat Help Centre — [Stripchat hacks: camera and room](https://support.stripchat.com/hc/en-us/articles/15928396632465-Stripchat-hacks-camera-room) (messy rooms, phone streaming and connection advice; checked 17 December 2026).
 - Stripchat Help Centre — [Profile and cover image upload guidelines](https://support.stripchat.com/hc/en-us/articles/4410734448401-Profile-and-Cover-image-upload-guidelines) (cover image rules; checked 17 December 2026).
 - Stripchat Help Centre — [How to fix common streaming problems](https://support.stripchat.com/hc/en-us/articles/33833133754385-How-to-fix-common-streaming-problems) (video, sound, interruptions and OBS settings; checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat OBS setup: stream key guide](https://support.stripchat.com/hc/en-us/articles/4410727731729-Stripchat-OBS-setup-stream-key-guide) (checked 17 December 2026).
 - Stripchat Help Centre — [How to fix webcam issues](https://support.stripchat.com/hc/en-us/articles/4410727684625-How-to-fix-webcam-issues) and [Camera access denied error](https://support.stripchat.com/hc/en-us/articles/4410734263057-Camera-access-denied-error) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I fix sound issues?](https://support.stripchat.com/hc/en-us/articles/4410734493329-How-can-I-fix-sound-issues) (checked 17 December 2026).
 - Stripchat Help Centre — [Stripchat speedtest: fix streaming issues](https://support.stripchat.com/hc/en-us/articles/4410734166801-Stripchat-speedtest-fix-streaming-issues) and [How can I view a stream in low latency?](https://support.stripchat.com/hc/en-us/articles/4410727912081-How-can-I-view-a-stream-in-low-latency) (checked 17 December 2026).

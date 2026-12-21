@@ -38,6 +38,8 @@ Stripchat's Epic goal article is specific, and each detail matters:
 - A progress bar shows how far you are and how many viewers contributed. Achieved goals also stay visible.
 
 At Stripchat's stated token value of USD 0.05 for models, 2,000 tokens is USD 100 gross before tax. That figure is not take-home pay. Epic Goals are covered in [Goal rewards and scripts](/guides/intermediate/goal-rewards-and-scripts/).
+Setting a normal Goal is in [setting your first
+Goal](/news/setting-your-first-goal-and-a-realistic-amount/).
 
 ## The rule that surprises people
 

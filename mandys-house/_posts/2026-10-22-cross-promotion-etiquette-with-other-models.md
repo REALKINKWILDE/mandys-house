@@ -81,6 +81,8 @@ reply, because a saved message settles most disagreements later. Adding another 
 Return a boost within 2 weeks. After 2 weeks, the favour is easy to forget and harder to ask
 for again. Do not keep a strict ledger. If you find yourself counting mentions, the working
 relationship has probably run its course.
+Collaborations as a discovery channel are covered in [Part 10 of the SEO & Marketing
+series](/news/seo-marketing-part-10-collaborations-as-a-discovery-channel/).
 
 ## When to say no
 

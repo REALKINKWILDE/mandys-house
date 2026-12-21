@@ -2,7 +2,7 @@
 layout: page
 title: "Stripchat tip menu templates"
 subtitle: "Four complete menus you can copy, cut down and price as your own."
-description: "Worked Tip Menu templates with token prices for Stripchat: non-nude, soft, nude and kink menus, plus a gradual pricing ladder."
+description: "Worked Tip Menu templates with token prices for Stripchat: non-nude, soft, teasing-to-nude and kink menus, plus a gradual pricing ladder."
 permalink: /resources/tip-menu-templates/
 eyebrow: "Templates"
 ---
@@ -36,8 +36,9 @@ templates into one editable list and copies the result as text or CSV.
 - **Every figure is an example.** Token prices and dollar amounts below are a range to plan
   around, not a promise, a market rate or a forecast. Set your own price from your comfort,
   your time and your costs.
-- **Tokens** is what the viewer spends. **You receive** is tokens × $0.05, the value Stripchat
-  states for models. Check that figure before you publish anything.
+- **Tokens** is what the viewer spends. **You receive** is tokens × USD 0.05, the value Stripchat
+  states for models. Check that figure before you publish anything, or use the
+  [token calculator]({{ '/tools/token-calculator/' | relative_url }}).
 - Prices here are shapes, not market rates. Two performers with the same menu can price it
   differently and both be right.
 - There is no viewer-price column, on purpose. What a token costs the viewer depends on the
@@ -47,24 +48,24 @@ None of these menus are explicit. They price a structure, and you choose the wor
 
 ---
 
-## Non-nude vs nude
+## Non-nude and nude menus compared
 
 A non-nude menu sells attention, personality and anticipation. A nude menu sells
 nudity and explicit access. The price bands change with what the viewer is buying.
 
 | Stage | Example tokens | USD to you | What the viewer buys | What to watch |
 | --- | ---: | ---: | --- | --- |
-| Fully non-nude | 5–500 | $0.25–$25 | Chat, personality, small requests | Keep 2 or 3 entry items at 5–15 tokens. |
-| Soft or sensual | 15–1,000 | $0.75–$50 | Covered teasing, slow undress | Do not promise nudity at a low price. Set one price per act. |
-| Nude | 15–1,000 | $0.75–$50 | Full nudity, poses, play | Full nudity should cost more than the covered version. |
-| Nude with toys or explicit | 15–1,500 | $0.75–$75 | Time, performance, cleanup | Define the act. List only what you will perform every time. |
+| Fully non-nude | 5 to 500 | USD 0.25 to USD 25 | Chat, personality, small requests | Keep 2 or 3 entry items at 5 to 15 tokens. |
+| Soft or sensual | 10 to 1,000 | USD 0.50 to USD 50 | Covered teasing, slow undress | Do not promise nudity at a low price. Set one price per act. |
+| Nude | 15 to 1,000 | USD 0.75 to USD 50 | Full nudity, poses, play | Full nudity should cost more than the covered version. |
+| Nude with toys or explicit | 15 to 1,500 | USD 0.75 to USD 75 | Time, performance, cleanup | Define the act. List only what you will perform every time. |
 
 The ranges overlap because the top price depends on time and definition, not nudity alone.
 A 15-token "say my name" item can sit in any room. A 1,500-token item needs a clear scope
 and a performer who can deliver it on a bad day.
 
 **What the comparison shows.** The templates below start at different points: the non-nude
-menu at 5 tokens and the soft menu at 10. Add two or three entry items at 5–15 tokens if
+menu at 5 tokens and the soft menu at 10. Add two or three entry items at 5 to 15 tokens if
 you want first-time tippers to join. Set one price for the same act across all your menus.
 Never make an earlier rung cheaper when you add a more explicit one.
 
@@ -73,18 +74,18 @@ Never make an earlier rung cheaper when you add a more explicit one.
 Use one menu and add one rung at a time. Do not paste three menus into one list. The token
 ranges below are examples to plan around, not a rule.
 
-1. Start with the non-nude template below. Keep 12–16 items, including two or three at
-   5–15 tokens.
+1. Start with the non-nude template below. Keep 12 to 16 items, including two or three at
+   5 to 15 tokens.
 2. Add a covered teasing rung first: covered breast tease or a slow top-only strip at
-   40–55 tokens. Keep the fully clothed anchor.
+   40 to 55 tokens. Keep the fully clothed anchor.
 3. Add partial undress in its own week: lingerie change, a turn-around pose or a slow
-   dance at 75–120 tokens.
-4. Add one slow nude item at 150–300 tokens when you are sure you will perform it. Keep
-   an anchor above it at 400–500.
-5. Add toy or explicit rows last, at 200–300 and up. Define each act and remove any row
+   dance at 75 to 120 tokens.
+4. Add one slow nude item at 150 to 300 tokens when you are sure you will perform it. Keep
+   an anchor above it at 400 to 500.
+5. Add toy or explicit rows last, at 200 to 300 and up. Define each act and remove any row
    you would resent on a bad day.
 6. When you add a higher rung, raise the old row for the same act. Cut items nobody buys.
-   Stay at 12–18 rows.
+   Stay at 12 to 18 rows.
 
 ---
 
@@ -98,27 +99,27 @@ happily perform, then rename the rest in your own words.
 
 | Activity | Tokens | You receive |
 | --- | ---: | ---: |
-| Say hello, by name | 5 | $0.25 |
-| Blow a kiss | 8 | $0.40 |
-| Wink at you | 12 | $0.60 |
-| Show my outfit | 15 | $0.75 |
-| Heart hands | 20 | $1.00 |
-| Come closer to the camera | 25 | $1.25 |
-| Hold eye contact for ten seconds | 30 | $1.50 |
-| Play with my hair | 45 | $2.25 |
-| Cheeky lip bite | 50 | $2.50 |
-| Slow hip sway | 60 | $3.00 |
-| Show off my legs | 70 | $3.50 |
-| Thirty-second dance | 100 | $5.00 |
-| Outfit change, still dressed | 125 | $6.25 |
-| One minute of personal attention | 150 | $7.50 |
-| Choose my next pose | 175 | $8.75 |
-| Three minutes of attention | 300 | $15.00 |
-| You are my favourite today | 500 | $25.00 |
+| Say hello, by name | 5 | USD 0.25 |
+| Blow a kiss | 8 | USD 0.40 |
+| Wink at you | 12 | USD 0.60 |
+| Show my outfit | 15 | USD 0.75 |
+| Heart hands | 20 | USD 1.00 |
+| Come closer to the camera | 25 | USD 1.25 |
+| Hold eye contact for ten seconds | 30 | USD 1.50 |
+| Play with my hair | 45 | USD 2.25 |
+| Cheeky lip bite | 50 | USD 2.50 |
+| Slow hip sway | 60 | USD 3.00 |
+| Show off my legs | 70 | USD 3.50 |
+| Thirty-second dance | 100 | USD 5.00 |
+| Outfit change, still dressed | 125 | USD 6.25 |
+| One minute of personal attention | 150 | USD 7.50 |
+| Choose my next pose | 175 | USD 8.75 |
+| Three minutes of attention | 300 | USD 15.00 |
+| You are my favourite today | 500 | USD 25.00 |
 
-**Why the shape works.** In this example, the first four items cost less than a coffee, so
-a first-time tipper can join in. The $2.50–$6 band is the middle to test for repeat sales.
-The last three make the rows below look reasonable, and give a regular somewhere to go.
+**Why the shape works.** In this example, the first four items cost USD 0.25 to USD 0.75, so
+a first-time tipper can join in. The USD 2.50 to USD 6 band is the middle to test for repeat sales.
+The last three give regulars somewhere to go and make the middle rows look reasonable.
 
 **Adapt it.** A persona menu (catgirl, sporty, elegant) swaps the wording and keeps the
 prices. Rename eight items and the same ladder reads as a completely different show.
@@ -135,22 +136,22 @@ perform on a bad day, and delete the rest.
 
 | Stage | Activity | Tokens | You receive |
 | --- | --- | ---: | ---: |
-| Clothed | Blow a kiss or wink | 10 | $0.50 |
-| Clothed | Soft smile and eye contact | 20 | $1.00 |
-| Clothed | Show my feet or stretch | 30 | $1.50 |
-| Covered | Tease my breasts, still covered | 40 | $2.00 |
-| Covered | Slow strip, top only | 50 | $2.50 |
-| Partial | Turn around in lingerie | 75 | $3.75 |
-| Partial | Slow body caress | 100 | $5.00 |
-| Partial | Change into lingerie | 120 | $6.00 |
-| Partial | Soft touch, underwear on | 150 | $7.50 |
-| Nude | Fully nude, slow | 200 | $10.00 |
-| Nude | Soft play, no toys | 300 | $15.00 |
-| Anchor | Long sensual session, five minutes | 400 | $20.00 |
-| Anchor | Defined soft request | 500 | $25.00 |
+| Clothed | Blow a kiss or wink | 10 | USD 0.50 |
+| Clothed | Soft smile and eye contact | 20 | USD 1.00 |
+| Clothed | Show my feet or stretch | 30 | USD 1.50 |
+| Covered | Tease my breasts, still covered | 40 | USD 2.00 |
+| Covered | Slow strip, top only | 50 | USD 2.50 |
+| Partial | Turn around in lingerie | 75 | USD 3.75 |
+| Partial | Slow body caress | 100 | USD 5.00 |
+| Partial | Change into lingerie | 120 | USD 6.00 |
+| Partial | Soft touch, underwear on | 150 | USD 7.50 |
+| Nude | Fully nude, slow | 200 | USD 10.00 |
+| Nude | Soft play, no toys | 300 | USD 15.00 |
+| Anchor | Long sensual session, five minutes | 400 | USD 20.00 |
+| Anchor | Defined soft request | 500 | USD 25.00 |
 
 **Why the shape works.** The 10-token entry in this example lets a first-time tipper join.
-The 40–120 band prices the covered and partial stage. The 200+ rows price nudity and time.
+The 40 to 120 token band prices the covered and partial stage. The 200+ rows price nudity and time.
 The top two give regulars a place to go without inventing a vague request.
 
 **Adapt it.** Stop before any row you would hesitate to perform. If you never go fully
@@ -169,23 +170,23 @@ happily perform, and stop at the level you are comfortable with.
 
 | Activity | Tokens | You receive |
 | --- | ---: | ---: |
-| Say hello | 5 | $0.25 |
-| Slow wink | 15 | $0.75 |
-| Show my outfit | 20 | $1.00 |
-| Bite my lip | 30 | $1.50 |
-| Playful hip sway | 45 | $2.25 |
-| Adjust my top | 55 | $2.75 |
-| Thirty-second dance | 75 | $3.75 |
-| Turn around and pose | 85 | $4.25 |
-| Show my thighs | 95 | $4.75 |
-| Change into lingerie | 120 | $6.00 |
-| Topless | 200 | $10.00 |
-| Choose my next pose | 250 | $12.50 |
-| Nude pose of your choice | 300 | $15.00 |
-| Shower show, five minutes | 500 | $25.00 |
+| Say hello | 5 | USD 0.25 |
+| Slow wink | 15 | USD 0.75 |
+| Show my outfit | 20 | USD 1.00 |
+| Bite my lip | 30 | USD 1.50 |
+| Playful hip sway | 45 | USD 2.25 |
+| Adjust my top | 55 | USD 2.75 |
+| Thirty-second dance | 75 | USD 3.75 |
+| Turn around and pose | 85 | USD 4.25 |
+| Show my thighs | 95 | USD 4.75 |
+| Change into lingerie | 120 | USD 6.00 |
+| Topless | 200 | USD 10.00 |
+| Choose my next pose | 250 | USD 12.50 |
+| Nude pose of your choice | 300 | USD 15.00 |
+| Shower show, five minutes | 500 | USD 25.00 |
 
 **Why the shape works.** It is the same skill as the first menu, with more room between
-the rungs. The $6 lingerie change sits between a pose and topless, so it is an easy step to
+the rungs. The USD 6.00 lingerie change sits between a pose and topless, so it is an easy step to
 explain.
 
 **Adapt it.** If you never go fully nude, stop at the level you are happy with and let the
@@ -202,19 +203,19 @@ perform it whenever it is paid for, so delete any row you would not happily perf
 
 | Activity | Tokens | You receive |
 | --- | ---: | ---: |
-| Say hello | 5 | $0.25 |
-| Call you a pet name | 15 | $0.75 |
-| Collar on | 50 | $2.50 |
-| Leash on | 75 | $3.75 |
-| Blindfold on | 100 | $5.00 |
-| Soft wrist restraint | 150 | $7.50 |
-| Spanking, per ten strokes | 175 | $8.75 |
-| Foot worship, two minutes | 200 | $10.00 |
-| A set of verbal instructions | 250 | $12.50 |
-| Roleplay scene, five minutes | 400 | $20.00 |
-| Custom scene outline | 500 | $25.00 |
-| Roleplay scene, ten minutes | 700 | $35.00 |
-| Full scene, fifteen minutes | 1,000 | $50.00 |
+| Say hello | 5 | USD 0.25 |
+| Call you a pet name | 15 | USD 0.75 |
+| Collar on | 50 | USD 2.50 |
+| Leash on | 75 | USD 3.75 |
+| Blindfold on | 100 | USD 5.00 |
+| Soft wrist restraint | 150 | USD 7.50 |
+| Spanking, per ten strokes | 175 | USD 8.75 |
+| Foot worship, two minutes | 200 | USD 10.00 |
+| A set of verbal instructions | 250 | USD 12.50 |
+| Roleplay scene, five minutes | 400 | USD 20.00 |
+| Custom scene outline | 500 | USD 25.00 |
+| Roleplay scene, ten minutes | 700 | USD 35.00 |
+| Full scene, fifteen minutes | 1,000 | USD 50.00 |
 
 **Why the shape works.** Counting things — strokes, minutes — makes the price easy to
 understand and easy to repeat, and it protects you from an open-ended request.
@@ -228,14 +229,14 @@ happily perform.
 
 ## The same ladder in three voices
 
-Persona changes the wording, not the economics. These three menus use identical token
-prices and the same non-nude content — only the language moves. Rename the rows in the
+Persona changes the wording, not the economics. These three menus use the same token
+ladder and the same non-nude shape. Only the wording moves. Rename the rows in the
 first menu and you have any of them.
 
 **Starting point only.** These rows are wording examples. Delete any row you would not
 happily perform.
 
-Earnings are tokens × $0.05, as above.
+Earnings are tokens × USD 0.05, as above.
 
 | Tokens | Sporty | Elegant | Soft-domme |
 | ---: | --- | --- | --- |
@@ -244,11 +245,11 @@ Earnings are tokens × $0.05, as above.
 | 20 | Show my kit | Show my dress | Ask permission |
 | 30 | Team pose | Turn in the light | Sit and listen |
 | 50 | Ten-second sprint dance | One sip of wine | One instruction |
-| 75 | Stretch and hold | Slow waltz | Two-minute scene |
+| 75 | Stretch and hold | Slow waltz | Two-minute task |
 | 100 | Choose my drill | Choose my next pose | Choose my next order |
-| 150 | One minute of coaching | One minute of undivided attention | Ten-minute scene |
+| 150 | One minute of coaching | One minute of undivided attention | One minute of service |
 | 250 | Pick my next move | Choose the music | Write your own rule |
-| 500 | You are my MVP | You are my favourite tonight | You are mine for the evening |
+| 500 | You are my MVP | You are my favourite tonight | You are my favourite sub |
 
 The point is that a voice is free. Reuse the same token ladder and change the wording. If a
 persona menu needs different prices, that is a signal you have changed the content, not
@@ -261,9 +262,9 @@ bad day, the same as any other item.
 ## Building the menu from a template
 
 The [Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}) loads these four
-templates into a single list. Tick the rows you are happy to perform, edit the prices, add
-your own items, and copy the finished menu as text or CSV. It runs in your browser and saves
-nothing.
+templates into a single list. Every row starts ticked, so untick any row you are not
+happy to perform, edit the prices, add your own items, and copy the finished menu as text
+or CSV. It runs in your browser and saves nothing.
 
 The rules do not change because a tool is doing the copying:
 

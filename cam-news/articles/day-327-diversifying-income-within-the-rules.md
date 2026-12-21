@@ -4,7 +4,7 @@ date: "2027-10-26"
 updated: "2027-10-26"
 category: "Business & Scaling"
 title: "Diversifying income within the rules"
-description: "A second income stream only helps if it stays inside the rules. Learn the 3 hard limits, the questions to ask before a new idea and where to check the terms."
+description: "A second income stream only helps if it stays inside the rules. Learn the 2 hard limits, the questions to ask before a new idea and where to check the terms."
 status: "published"
 ---
 
@@ -79,7 +79,7 @@ The note takes 5 minutes and gives you a dated record. It also stops you from re
 
 ## Tax and local law are separate
 
-Payment processing, content rules and tax treatment differ by country. Nothing here is legal or tax advice. If a new source becomes significant, ask a local qualified professional before you scale it. The [cam business setup guide](/guides/advanced/legal-tax-compliance/) covers tax and records as income grows.
+Payment processing, content rules and tax treatment differ by country. Nothing here is legal or tax advice. If a new source becomes significant, ask a local qualified professional before you scale it. The [records, tax and payouts resource](/resources/tax-and-records/) covers tax and records as income grows.
 
 ## Common mistakes
 

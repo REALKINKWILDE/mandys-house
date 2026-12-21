@@ -45,6 +45,8 @@ In a Group show, the viewer's cost grows with time. In a Ticket show, the viewer
 - You are testing demand, because you can cancel before the start at no cost.
 
 If viewers leave, the income stops. A Group show with 2 quiet viewers pays a group price for a private experience.
+The private version is covered in [a beginner's guide to private
+shows](/news/a-beginner-s-guide-to-private-shows/).
 
 ## When a Ticket show fits
 

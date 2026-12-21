@@ -67,7 +67,7 @@ Exclusive Private shows. When the option is on, a viewer sees the message "You c
 save this show" before the show starts. After the show they are asked whether to save
 it to "My Collection". Cam2Cam and Exclusive Private use the same option.
 
-Two details matter more than they look:
+**Three details matter more than they look:**
 
 - **You may not get a copy.** In an Exclusive Private, only the viewer can save the
   recording. Stripchat states clearly that you do not receive a copy.
@@ -160,6 +160,9 @@ Stripchat offers a DMCA Protection service for models. To use it:
 2. Open Settings and Privacy.
 3. Find the DMCA Protection field at the bottom of the page.
 4. File a request and list every infringing URL.
+
+The [takedown and leak response pack]({{ '/resources/takedown-and-leaks/' | relative_url }})
+has an evidence log and a request template.
 
 Stripchat states that removal can take a few months. The service is offered by a
 third-party company, and Stripchat says it does not control submitted requests. The

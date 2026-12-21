@@ -49,12 +49,12 @@ Review the list each quarter. A viewer can stop spending after a life change, an
 
 [How the Fan Club works]({{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}) covers tiers, billing periods and the suspend rule. A feature list is not a community. Add these surfaces:
 
-- **Broadcast Schedule:** publish the days and times in your profile, and Stripchat shows them in each viewer's time zone.
+- **Broadcast Schedule:** publish the days and times in your profile, and state your time zone beside them.
 - **Feed:** post plans and updates for the viewers who keep you in Favorites.
 - **Recurring segments:** the same segment at a set time, so watching becomes an appointment.
 - **Shared names and traditions:** nicknames, running jokes, a yearly event.
 
-You can also give trusted viewers a role. Stripchat lets you name up to 25 Knights, and only Ultimate subscribers can hold the role. A Knight can mute another user in your public chat for 24 hours, and a Knight cannot mute another Knight or a 100-level user. Ask the person first, and choose people who stay calm.
+You can also give trusted viewers a role. Stripchat lets you name up to 25 Knights, and only Ultimate users can hold the role. A Knight can mute another user in your public chat for 24 hours, and a Knight cannot mute another Knight or a 100-level user. Ask the person first, and choose people who stay calm.
 
 Read the current Community Guidelines before you post links to accounts outside Stripchat. The Guidelines allow your own social accounts. They ban advertising other models' rooms, advertising other streaming platforms, and recruiting models to a studio. If you have no rituals yet, learn how to [start with a schedule and small rituals]({{ '/guides/starter/retention-community/' | relative_url }}).
 

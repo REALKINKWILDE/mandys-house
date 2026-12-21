@@ -28,6 +28,8 @@ group account holds 2 to 6 approved people.
 
 The question is not whether your partner is verified somewhere. The question is whether you
 will both be verified on the account you broadcast from.
+The account steps are in [streaming with other
+people](/guides/starter/streaming-with-other-people/).
 
 - Decide whose account you will use, or whether you need a group account.
 - Upload the documents for every person who will appear. Stripchat approves each person

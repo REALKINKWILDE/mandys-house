@@ -74,6 +74,8 @@ Once a quarter, go further than the monthly check:
 - Check the Private menu with the same care, because the Private menu is a separate list that also dates.
 
 A Tip Menu is a list of promises. Every line should be something you would be glad to be asked for, at a price you would be glad to receive. Everything else is an item with an obligation attached.
+The 3-band structure is in [the 3-tier menu that fits any
+niche](/news/the-3-tier-menu-that-fits-any-niche/).
 
 ## Checklist
 

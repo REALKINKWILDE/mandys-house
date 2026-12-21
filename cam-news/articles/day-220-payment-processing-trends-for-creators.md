@@ -25,7 +25,7 @@ From Stripchat's payment articles, checked on 17 December 2026:
 
 These figures are Stripchat's own descriptions of its payment model. Treat the figures as platform statements, not as independent research.
 
-The description explains something that models often misread. The percentage varies because the token package varies, while your rate per token stays at USD 0.05.
+The payout percentage article explains something that models often misread. The percentage varies because the token package varies, while your rate per token stays at USD 0.05.
 
 ## The trend, plainly
 

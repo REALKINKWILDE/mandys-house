@@ -86,6 +86,8 @@ gap.
 
 If you refresh the photo, refresh the photo on each platform in the same week. A matching
 image connects a clip on 1 site to a profile on another.
+A quarterly refresh is in [refresh your profile every
+quarter](/news/refresh-your-profile-every-quarter/).
 
 ## The rest of the profile header
 

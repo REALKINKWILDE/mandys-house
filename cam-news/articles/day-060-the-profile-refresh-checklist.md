@@ -19,9 +19,11 @@ why the cadence is quarterly and the 4 questions to ask before you open this pag
 
 ## How to use this
 
-Work from top to bottom. Change photos and words freely, but make 1 structural change only:
+Work from top to bottom. Change photos and words freely, but make 1 bigger change only:
 a new segment, a new tier or a new photo set. Leave everything else stable, so next quarter's
 comparison means something.
+The avatar tests are in [the anatomy of a high-click profile
+photo](/news/the-anatomy-of-a-high-click-profile-photo/).
 
 ## 1. Identity
 
@@ -111,7 +113,7 @@ visitor into a paying regular.
 ## Checklist
 
 - [ ] All 8 sections are worked through.
-- [ ] There is 1 structural change only.
+- [ ] There is 1 bigger change only.
 - [ ] A log line is written.
 - [ ] The next refresh date is in the calendar.
 

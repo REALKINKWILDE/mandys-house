@@ -64,6 +64,8 @@ photo that is clear on a small screen and that hints at more without showing eve
 Write the album title as a description, not a label. "Shower set, 12 photos" tells a
 viewer what they buy, and a clear promise lowers refund requests. Price from 1 to 9,999
 tokens, and remember that 100 tokens is USD 5 at the stated value of USD 0.05 per token.
+Packaging and pricing a paid set is covered in [paid albums: pricing and
+packaging](/news/paid-albums-pricing-and-packaging/).
 
 Keep the best material for the paid album and leave a taste in the public album. A viewer
 who has seen nothing has no reason to buy, and a viewer who has seen everything has no
@@ -114,3 +116,4 @@ For each photo, ask:
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
 - Stripchat Help Centre — [What is "Feed"?](https://support.stripchat.com/hc/en-us/articles/4410727875089-What-is-Feed) (checked 17 December 2026).
 - Stripchat Help Centre — [Background content guidelines](https://support.stripchat.com/hc/en-us/articles/4410734150417-Background-content-guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How much is a Stripchat token price: value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

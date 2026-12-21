@@ -30,9 +30,8 @@ our advice, it is marked.
 
 ## The four actions
 
-Stripchat's Rules and Penalties article describes three levels of penalty, then lists
-four actions: warning, mute, temporary suspension and permanent ban. Treat the four
-actions as the working list.
+Stripchat's Rules and Penalties article names four actions: warning, mute, temporary
+suspension and permanent ban. Treat the four actions as the working list.
 
 | Action | What it means | Typical duration | Appeal route |
 | --- | --- | --- | --- |
@@ -138,7 +137,9 @@ Stripchat's rules on multiple accounts are strict:
 So creating a second account to "start again" after a block puts the original account
 at risk too. If your account is attached to a studio, only the studio can delete it or
 detach it. Stripchat says the studio decides, and Support cannot delete a studio
-account for you.
+account for you. The
+[pausing, deleting or leaving reference]({{ '/resources/pausing-or-leaving-stripchat/' | relative_url }})
+lists both routes.
 
 The Rules and Penalties article adds that after a permanent ban or termination, the
 account owner cannot create new accounts, and any new accounts are removed.
@@ -150,8 +151,8 @@ removal, not a block. It uses the email appeal link. Before you appeal, check th
 current category rules:
 
 - **Flirting mode** allows nudity and sexual activity only in Private, Group, Ticket
-  and Spy shows, private messages and profile, feed or custom-panel content. Broadcast
-  quality must be at least 720p.
+  and Spy shows, private messages and profile, feed or custom-panel content. Stripchat
+  says stream quality should be at least 720p.
 - **BDSM** requires at least one of four qualifying routes: a dungeon setup, a BDSM
   outfit, at least two visible BDSM items, or a BDSM-themed room with at least two
   elements. Applications go through Stream Specifics.
@@ -189,8 +190,8 @@ you have changed. A specific change is easier to approve than a general promise.
 
 **To prevent the next one:**
 
-- Read the Rules for Models and the Community Guidelines once, properly, and check
-  them again after any platform update.
+- Read the Community Guidelines and the Rules and Penalties article once, properly, and
+  check them again after any platform update.
 - Clear old content that breaks a rule. Moderation runs around the clock, so an old
   upload can still be reviewed.
 - Keep one account, and keep the email and password for it in a password manager.

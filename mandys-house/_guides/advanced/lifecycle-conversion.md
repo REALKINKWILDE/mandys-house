@@ -52,7 +52,7 @@ The [converting viewers guide]({{ '/guides/starter/converting-viewers/' | relati
 - **Member or VIP:** recognition, early access, and a say in the next show.
 - **Lapsed:** a welcome back with no guilt attached.
 
-Paid offers create an obligation. Stripchat's Tip Menu article says a model must perform an item once a viewer pays for it. Listing an item is an agreement in advance, so list only activities you are happy to do and could deliver on a low-energy day. Not performing a paid item is a violation. The [offer architecture guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) covers the rule and the refund route. The [starter Tip Menu guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) covers the basics. A private show rating appears after 10 ratings ([how StripScore lists it]({{ '/guides/starter/understanding-stripscore/' | relative_url }})).
+Paid offers create an obligation. Stripchat's Tip Menu article says a model must perform an item once a viewer pays for it. Listing an item is an agreement in advance, so list only activities you are happy to do and could deliver on a low-energy day. Not performing a paid item is a violation. The [offer architecture guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) covers the rule and the refund route. The [starter Tip Menu guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) covers the basics. A private show rating appears after 10 ratings, and it counts toward StripScore ([how StripScore works]({{ '/guides/starter/understanding-stripscore/' | relative_url }})).
 
 ## Turn a returning lurker into a first buyer
 
@@ -94,7 +94,7 @@ Some viewers will decline every offer, and that is a normal part of the work. A 
 - Accept the answer once, and do not ask again in the same stream.
 - Keep the room friendly. Other viewers watch how you treat a person who says no.
 - Offer a different route next time, such as a smaller item or a free question.
-- If someone becomes rude after a no, mute or block the person and continue the show.
+- If someone becomes rude after a no, mute or block the person and continue the show ([how to host and moderate chat]({{ '/guides/intermediate/chat-moderation/' | relative_url }})).
 
 You must never punish a viewer for saying no. Stripchat's Community Guidelines treat harassment as a violation, whoever it targets.
 
@@ -112,7 +112,7 @@ Update the note after each stream while the names are fresh. Use usernames rathe
 
 ## Bring lapsed viewers back
 
-- Publish your Broadcast Schedule in your profile. Stripchat shows the schedule in each viewer's time zone.
+- Publish your Broadcast Schedule in your profile. Add your time zone so viewers can convert the times.
 - Post plans on your Feed, which reaches viewers who keep you in Favorites.
 - Give a reason to return: a series, a milestone, or a format they liked.
 - Welcome a lapsed regular without a lecture. Guilt works once and costs you the relationship.

@@ -81,7 +81,7 @@ journal_urls:
         <p class="opener__meta">
           <span>{{ guide_count }} guides</span>
           <span aria-hidden="true">·</span>
-          <span>{{ journal_count }} journal articles</span>
+          <span>{{ journal_count }} journal pieces</span>
           <span aria-hidden="true">·</span>
           <span>Calculators and reference</span>
         </p>
@@ -256,8 +256,12 @@ journal_urls:
           <p class="topic-qa__a">
             At USD 0.05 a token, 1,000 tokens returns USD 50 before tax and payout fees. Convert any
             count with the
-            <a href="{{ '/tools/token-calculator/' | relative_url }}">token calculator</a>, or work
-            backwards from a monthly target to see how many tokens and hours it needs.
+            <a href="{{ '/tools/token-calculator/' | relative_url }}">token calculator</a>, or use
+            the
+            <a href="{{ '/tools/revenue-per-hour/' | relative_url }}"
+              >revenue per hour calculator</a
+            >
+            to turn hours and tokens into a monthly range.
           </p>
         </div>
         <div class="topic-qa__item">
@@ -283,6 +287,21 @@ journal_urls:
             are starting points to cut down, and the
             <a href="{{ '/tools/tip-menu-builder/' | relative_url }}">Tip Menu builder</a> asks you
             to confirm every item is something you are happy to perform before it copies or prints.
+          </p>
+        </div>
+        <div class="topic-qa__item">
+          <h3 class="topic-qa__q">When does Stripchat pay out?</h3>
+          <p class="topic-qa__a">
+            Stripchat processes payouts every Tuesday. International Wire Transfer is paid every
+            other Tuesday. A change to your payment settings on Monday or Tuesday cancels that
+            week's payout. Minimum, fee and delivery time depend on the method, so check your
+            Payment Settings and the current Help Centre pages. The
+            <a href="{{ '/resources/payout-methods/' | relative_url }}">payout methods reference</a>
+            has the table, and
+            <a href="{{ '/guides/starter/money-payouts-burnout/' | relative_url }}"
+              >Money, Payouts, Taxes &amp; Burnout</a
+            >
+            covers the cycle (checked 17 December 2026).
           </p>
         </div>
       </div>
@@ -359,6 +378,21 @@ journal_urls:
             </p>
             <span class="resource-card__go">
               Open the templates
+              <svg class="icon icon--xs" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="resource-card" href="{{ '/resources/payout-methods/' | relative_url }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-clock"></use>
+            </svg>
+            <h3>Payout methods</h3>
+            <p>Every payout option, its minimum, payout day and delivery time in one table.</p>
+            <span class="resource-card__go">
+              Open the reference
               <svg class="icon icon--xs" aria-hidden="true">
                 <use href="#i-arrow"></use>
               </svg>

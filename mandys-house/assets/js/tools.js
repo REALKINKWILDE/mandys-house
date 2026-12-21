@@ -317,7 +317,7 @@
           count(hours, 1) +
           " hours = " +
           usd(hourly * hours) +
-          " a week before tax and fees."
+          " a week after studio share and reserve, before actual tax and fees."
       );
       setText(studioPctEl, count(studio) + "%");
       setText(taxPctEl, count(tax) + "%");

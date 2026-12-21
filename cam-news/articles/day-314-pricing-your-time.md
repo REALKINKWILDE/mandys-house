@@ -29,7 +29,7 @@ Example: costs of GBP 400 each month plus needed income of GBP 600 each month ma
 
 Different activities carry different effort and different value, so set a price for each one.
 
-- A public show pays through time live, attention, and the tips that arrive with it.
+- A public show pays through the time that you are live, through attention, and through the tips that arrive with it.
 - A private show pays for 1-to-1 attention and for the cost of leaving the public room.
 - Tip Menu items are set acts with a set length, so each one needs its own price.
 - Custom content pays for production time, editing, and delivery.

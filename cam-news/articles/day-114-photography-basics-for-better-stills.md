@@ -82,7 +82,7 @@ Before you add a photo to your profile, check these 5 questions.
 
 ## What to buy, and what not to
 
-Buy a cheap light stand and a diffuser if you have GBP 30 and no window near you. Buy a phone tripod as well, because stability fixes half of the problems in a photo.
+Buy a cheap light stand and a diffuser if you have USD 40 and no window near you. Buy a phone tripod as well, because stability fixes half of the problems in a photo.
 
 Do not buy a camera, a lens or a backdrop system yet. A ring light with 17 colour modes can wait until you have used every option that a window and a wall already give you.
 

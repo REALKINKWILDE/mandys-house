@@ -73,6 +73,9 @@ Even then, test 1 short stream and watch quality in both rooms.
 - Write down upload speed, CPU use and dropped frames.
 - Watch chat response time in the second room.
 - Compare tokens per hour with and without over 2 weeks or more.
+The [5-minute pre-stream
+test](/news/the-5-minute-pre-stream-test-that-prevents-disasters/) checks the
+connection before you start.
 
 ## Common mistakes
 
@@ -103,6 +106,7 @@ platform is easier to build than 2 thin rooms, and the room you build stays.
 ## Sources
 
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 17 December 2026).
 - Stripchat Help Centre — [How can I get the best stream quality?](https://support.stripchat.com/hc/en-us/articles/4410740124561-How-can-I-get-the-best-stream-quality) (checked 17 December 2026).
 - Stripchat Help Centre — [How to properly set up your mobile broadcasting](https://support.stripchat.com/hc/en-us/articles/33602991770129-How-to-properly-set-up-your-mobile-broadcasting) (checked 17 December 2026).
 - Stripchat Help Centre — [What is a promo period for new models?](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 17 December 2026).

@@ -82,6 +82,8 @@ Use a spreadsheet or a notebook, 1 row per week:
 Each month, open Payments history, pick the period and choose "Send Payout Report to My
 Email". Stripchat sends a PDF to your registered email address. Keep the PDFs with your own
 records for tax. Stripchat states that models file their own tax returns.
+The 3 metrics to log after each stream are in [the three metrics to
+check](/news/the-three-metrics-to-check-after-every-stream/).
 
 ## Act on it
 

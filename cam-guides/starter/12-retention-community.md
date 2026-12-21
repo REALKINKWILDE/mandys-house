@@ -7,7 +7,7 @@ related:
   - lifecycle-conversion
   - converting-viewers
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-06-17
 ---
 # 12. Turning First-Time Viewers into Regulars
@@ -18,7 +18,7 @@ A viewer who comes back every week can spend more over a year than a viewer who 
 
 ## Ten viewers is a real room
 
-Models commonly report 0 to 10 viewers when they start. So does a model in a quiet hour, and an established model on a slow night. A room with 10 people in it is a real room. First streams often have few viewers, slow chat and a quiet counter.
+A new room often has only a few viewers, and some nights have none. So does a model in a quiet hour, and an established model on a slow night. A room with 10 people in it is a real room. First streams often have few viewers, slow chat and a quiet counter.
 
 - **Ten viewers can hold a conversation**: that is enough for chat, a game and a Goal.
 - **Ten viewers can pay for a night**: 2 or 3 tippers beat a crowd of silent watchers.

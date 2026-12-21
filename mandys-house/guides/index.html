@@ -48,10 +48,12 @@ permalink: /guides/
         <p class="opener__kicker">The curriculum</p>
         <h1 class="opener__title">Every Stripchat guide, in reading order</h1>
         <p class="opener__lede">
-          The Stripchat curriculum runs from your first broadcast to running the business, with a
+          The Stripchat curriculum runs from setting up your account to running the business, with a
           separate staying-safe track and a My.Club pathway. Start at the beginning if you have
-          never broadcast; skip to whichever level describes where you actually are. Every guide is
-          standalone, but they're sequenced so nothing assumes a jump.
+          never broadcast; skip to whichever level describes where you actually are. Every guide
+          stands alone, but the sequence assumes no jumps. If you know the problem rather than the
+          level,
+          <a href="{{ '/topics/' | relative_url }}">start by problem</a> instead.
         </p>
         <div class="hero__actions">
           <a class="btn btn--accent" href="{{ '/guides/starter/' | relative_url }}">
@@ -109,7 +111,9 @@ permalink: /guides/
           <h3 class="router__ask">I’ve never broadcast</h3>
           <p class="router__go">
             <a class="router__link" href="{{ r_never.url | relative_url }}">
-              <span class="router__step">Starter · guide 01</span>
+              <span class="router__step"
+                >Starter · guide {{ r_never.order | prepend: '0' | slice: -2, 2 -}}
+              </span>
               <span class="router__name">{{ r_never.title }}</span>
               <span class="router__meta">{{ r_never.reading_time }} min read · Starter</span>
             </a>
@@ -139,7 +143,9 @@ permalink: /guides/
           <h3 class="router__ask">I’ve streamed a month or more</h3>
           <p class="router__go">
             <a class="router__link" href="{{ r_month.url | relative_url }}">
-              <span class="router__step">Intermediate · guide 01</span>
+              <span class="router__step"
+                >Intermediate · guide {{ r_month.order | prepend: '0' | slice: -2, 2 -}}
+              </span>
               <span class="router__name">{{ r_month.title }}</span>
               <span class="router__meta">{{ r_month.reading_time }} min read · Intermediate</span>
             </a>
@@ -153,7 +159,8 @@ permalink: /guides/
           <a class="router__alt" href="{{ r_myclub.url | relative_url }}" data-cat="myclub">
             <span class="router__alt-ask">I’m adding My.Club</span>
             <span class="router__alt-go">
-              My.Club guide 01: {{ r_myclub.title }} ({{ r_myclub.reading_time }} min)
+              My.Club guide {{ r_myclub.order | prepend: '0' | slice: -2, 2 }}:
+              {{ r_myclub.title }} ({{ r_myclub.reading_time }} min)
             </span>
           </a>
         </li>

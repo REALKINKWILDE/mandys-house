@@ -46,6 +46,12 @@ server. If you never tick a box, mark a guide as read or touch the toggle, nothi
 stored. "Reset" controls on the checklists and in the guide sidebar clear the relevant
 store whenever you want.
 
+## Offline copy
+
+The site saves a set of guides, reference pages and recent journal articles in your
+browser's cache, so they open without a connection. That copy stays on your device, is
+never sent to me, and is removed when you clear this site's data.
+
 ## Server logs
 
 The site is served by GitHub Pages. GitHub may keep standard server logs (IP address,
@@ -94,11 +100,12 @@ needs to be kept.
 
 ## Outbound links
 
-The site links to external resources, and the support page will link to payment providers
-once tip links are live. Once you follow a link, that provider's privacy policy applies,
-not mine. Outbound links send no referrer, so the destination does not learn which page
-you came from. I don't embed third-party widgets or load external fonts. The only
-third-party script is the Umami analytics script described above.
+This site links to official Stripchat and My.Club pages, and to the privacy policies of the
+services named on this page. If a tip jar opens, the support page will link to payment
+providers. Once you follow a link, that provider's privacy policy applies, not mine. Outbound
+links send no referrer, so the destination does not learn which page you came from. I don't
+embed third-party widgets or load external fonts. The only third-party script is the Umami
+analytics script described above.
 
 ## Children
 
@@ -114,8 +121,8 @@ contact-form submission held by Web3Forms. The analytics I see are aggregate.
 
 ## Changes
 
-If this policy changes — for example if I change analytics provider or add another tool —
-it will be updated here with a date, and it will be described in plain language rather than
-a paragraph of legalese.
+If this policy changes, for example if I change the analytics provider or add another
+tool, I will update it here with a date. I will describe the change in plain language,
+not legal paragraphs.
 
 <p class="muted">Last updated: 18 December 2026.</p>

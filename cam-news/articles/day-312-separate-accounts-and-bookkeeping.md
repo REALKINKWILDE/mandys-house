@@ -40,7 +40,7 @@ Then reconcile once a month, at a fixed time that you book in advance. Compare t
 
 ## Put the money into 3 groups
 
-Bookkeeping is where those 3 groups become real numbers in your records.
+Bookkeeping is where the 3 groups become real numbers in your records.
 
 - Tax: move a set percentage on payout day, before you spend anything else.
 - Savings: transfer a fixed amount each month, even when the amount is small.

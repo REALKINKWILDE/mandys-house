@@ -89,7 +89,9 @@ noindex: true
             <h3 class="router__ask">I’ve never broadcast</h3>
             <p class="router__go">
               <a class="router__link" href="{{ r_never.url | relative_url }}">
-                <span class="router__step">Start with guide 01</span>
+                <span class="router__step"
+                  >Starter · guide {{ r_never.order | prepend: '0' | slice: -2, 2 -}}
+                </span>
                 <span class="router__name">{{ r_never.title }}</span>
                 <span class="router__meta">{{ r_never.reading_time }} min read · Starter</span>
               </a>
@@ -99,7 +101,9 @@ noindex: true
             <h3 class="router__ask">I just got approved</h3>
             <p class="router__go">
               <a class="router__link" href="{{ r_approved.url | relative_url }}">
-                <span class="router__step">Start with guide 06</span>
+                <span class="router__step"
+                  >Starter · guide {{ r_approved.order | prepend: '0' | slice: -2, 2 -}}
+                </span>
                 <span class="router__name">{{ r_approved.title }}</span>
                 <span class="router__meta">{{ r_approved.reading_time }} min read · Starter</span>
               </a>
@@ -117,7 +121,9 @@ noindex: true
             <h3 class="router__ask">I’ve streamed a month or more</h3>
             <p class="router__go">
               <a class="router__link" href="{{ r_month.url | relative_url }}">
-                <span class="router__step">Start with guide 01</span>
+                <span class="router__step"
+                  >Intermediate · guide {{ r_month.order | prepend: '0' | slice: -2, 2 -}}
+                </span>
                 <span class="router__name">{{ r_month.title }}</span>
                 <span class="router__meta">{{ r_month.reading_time }} min read · Intermediate</span>
               </a>
@@ -131,7 +137,8 @@ noindex: true
             <a class="router__alt" href="{{ r_myclub.url | relative_url }}" data-cat="myclub">
               <span class="router__alt-ask">I’m adding My.Club</span>
               <span class="router__alt-go">
-                My.Club guide 01: {{ r_myclub.title }} ({{ r_myclub.reading_time }} min)
+                My.Club guide {{ r_myclub.order | prepend: '0' | slice: -2, 2 }}:
+                {{ r_myclub.title }} ({{ r_myclub.reading_time }} min)
               </span>
             </a>
           </li>
@@ -203,7 +210,12 @@ noindex: true
             </li>
             <li>
               <a href="{{ '/news/categories/' | relative_url }}"
-                ><span class="related__name">Topics</span></a
+                ><span class="related__name">Journal threads</span></a
+              >
+            </li>
+            <li>
+              <a href="{{ '/topics/' | relative_url }}"
+                ><span class="related__name">Start by problem</span></a
               >
             </li>
             <li>

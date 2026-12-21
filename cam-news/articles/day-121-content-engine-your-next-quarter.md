@@ -3,7 +3,6 @@ day: 121
 date: "2027-04-03"
 updated: "2027-04-03"
 category: "Content"
-series: "Content Engine — Part 5"
 title: "Content Engine: your next quarter"
 description: "Four weeks of content work built the system. This review turns that practice into a 90-day plan you can check at the end of each month."
 status: "published"

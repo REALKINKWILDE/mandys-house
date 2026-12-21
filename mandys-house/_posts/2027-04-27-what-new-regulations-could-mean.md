@@ -69,11 +69,11 @@ Use a small table for each rule you check:
 
 | Date | Country | What changed | Effect on my account | Action |
 |---|---|---|---|---|
-| 6 November 2026 | England and Wales | New offence and regional limit | Wording check needed | Rewrite 2 menu lines |
+| Example | England and Wales | New offence and regional limit | Wording check needed | Rewrite 2 menu lines |
 
 The table makes the next check quick. It also shows when a change repeats, which is a sign that a wording habit needs a permanent fix.
 
-The [Legal and tax compliance guide](/guides/advanced/legal-tax-compliance/) covers the wider framework.
+The [legal and tax compliance guide](/guides/advanced/legal-tax-compliance/) covers the wider framework.
 
 ## Checklist
 

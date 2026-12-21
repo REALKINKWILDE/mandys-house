@@ -6,7 +6,7 @@ related:
   - legal-tax-compliance
   - myclub-verification-setup
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-03-17
 ---
 # 6. My.Club Payouts, Fees and Records
@@ -77,6 +77,8 @@ My.Club's public [Monetization Guide](https://my.club/guide) still describes a d
 
 Payout terms change more often than any other fact in this section. Re-check the Help Centre article and your own payout page before you plan around a minimum, a fee or a delivery window.
 
+Stripchat publishes its own payout table, and its minimums and fees differ. The [Stripchat payout methods table]({{ '/resources/payout-methods/' | relative_url }}) lists those figures, so do not carry a My.Club minimum across.
+
 ## Studios change the destination
 
 A studio account manages the creators attached to it. When you join a studio, your My.Club payouts go to the studio balance and the studio pays you outside My.Club. Read [what a studio controls and how it pays]({{ '/guides/myclub/myclub-studio-agency/' | relative_url }}) before you accept, and get the terms in writing.
@@ -103,6 +105,8 @@ A simple row holds 7 fields. The first 4 are the week covered, the Monday genera
 - Compare the month's total with the sum of your payout rows. The difference is your fees, your unresolved balance or a mistake.
 
 We recommend a short monthly check: open Statistics → Payouts, count the rows, and compare the total with your own record. 15 minutes a month beats an hour of guessing at tax time.
+
+The [records, tax and payouts reference]({{ '/resources/tax-and-records/' | relative_url }}) covers the same weekly and monthly close for both platforms.
 
 ## Local rules are your responsibility
 

@@ -17,7 +17,7 @@ Stripchat's Tip Menu allows up to 50 activities with token prices, and up to 5 s
 
 You must perform an item after a viewer tips for it. Stripchat's Community Guidelines list not performing an item from your public or private Tip Menu as a violation. We recommend listing only activities you are confident you can perform.
 
-The 50-item limit is generous. The real limit is legibility. A viewer should understand your offer in 1 glance and choose an item in 10 seconds.
+The 50-item limit is generous. The real limit is clarity. A viewer should understand your offer in 1 glance and choose an item in 10 seconds.
 
 ## The three bands
 
@@ -37,7 +37,7 @@ Band 2 is the core band. Core items are the show itself. Use 3 to 6 items, price
 
 Band 3 is the premium band. Premium items are the ambitious request. Use 1 or 2 items that you can perform, with a higher price. Make them different in kind from the core band, not simply longer.
 
-An item above band 3 is a reference price, and 1 realistic reference price is enough. Part 1 of this series covers that idea.
+An item above band 3 is a reference price, and 1 realistic reference price is enough. Part 1 of this series, [anchoring your menu](/news/pricing-psychology-part-1-anchoring-your-menu/), covers that idea.
 
 ## The maths that keeps it honest
 

@@ -89,6 +89,8 @@ Some things should not be tested at all:
 ## The value of a small written record
 
 Four good tests a year is plenty. Two years give you 8 results about your own audience, which is more than any guide can give you. The method works in any room, and nobody else's numbers will fit your room.
+Seasonal swings that spoil a test are covered in [seasonal pricing
+experiments](/news/seasonal-pricing-experiments/).
 
 ## Checklist
 

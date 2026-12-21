@@ -92,8 +92,7 @@ work. Usually the marketing worked and the profile did not.
 
 ## What comes next
 
-Part 2 covers words: how to choose keywords that match what viewers search, without
-stuffing your bio.
+Part 2 covers words: [how to choose keywords that match what viewers search](/news/seo-marketing-part-2-choosing-keywords-viewers-actually-sear/), without stuffing your bio.
 
 ## Checklist
 

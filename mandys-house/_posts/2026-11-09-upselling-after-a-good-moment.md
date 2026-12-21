@@ -6,7 +6,7 @@ category: "Monetisation"
 category_slug: monetisation
 day: 69
 description: "Offer the next thing 30 seconds after someone enjoys the last thing. Learn what to suggest, what to avoid, and how the Tip Menu carries the ask."
-reading_time: 4
+reading_time: 5
 layout: post
 ---
 The best time to offer a viewer the next thing is 30 seconds after that viewer enjoyed the last thing. The worst time to offer anything is every 30 seconds. The difference is whether the offer continues the moment or interrupts it with a request for money.
@@ -48,6 +48,8 @@ The example line is an offer. The line is not pressure, because it offers a rela
 | They said they missed you | The Fan Club, or your schedule |
 
 The pattern is that the offer extends the activity the viewer already enjoys. The offer should not switch to an unrelated category.
+Bundles are covered in [bundles and
+decoys](/news/pricing-psychology-part-2-bundles-and-decoys/).
 
 ## What not to do
 
@@ -76,7 +78,7 @@ A clear menu lets you say "it is on the menu" and then continue the show. You do
 - Offer only what you would be glad to perform. Stripchat's Community Guidelines say that listing an item means you agree in advance to perform it whenever a viewer pays for it. An offer that points at an item you dread is a promise you will regret.
 - Offer only what exists. The album must be published, not planned.
 - Do not invent scarcity. If the offer will still exist tomorrow, do not say that it will not.
-- Do not promise an escalation you have not planned. "And then it gets wild" is a claim about a future show, and you must honour it.
+- Do not promise a bigger show you have not planned. "And then it gets wild" is a claim about a future show, and you must honour it.
 
 ## Measure it cheaply
 

@@ -39,6 +39,8 @@ something to answer with.
 Explain how to take part once, in a casual way. Mention tips, the Tip Menu and the Goal,
 then change the subject. A room that sells on every line is tiring to sit in, so let
 people take part at their own pace.
+When to ask for the follow is in [how to ask for the follow without
+begging](/news/how-to-ask-for-the-follow-without-begging/).
 
 2 official features help here. The Welcome Bot in the Extensions Library can greet each
 new visitor with a message you write. Stripchat lets you store up to 6 different custom

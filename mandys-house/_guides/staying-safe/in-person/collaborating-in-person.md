@@ -62,7 +62,7 @@ Put these in the agreement:
 - **Credit and tagging.** Exactly how you will be named, and where.
 - **Exit.** How either of you stops the shoot without a dispute.
 
-Five lines in a message thread, screenshotted, are worth more than a spoken understanding. For anything with real money in it, a contract is better.
+Five lines in a message thread, screenshotted, are worth more than a spoken understanding. For anything with real money in it, a contract is better ([how to write contracts and keep records]({{ '/guides/advanced/legal-tax-compliance/' | relative_url }})).
 
 Example five-line agreement:
 

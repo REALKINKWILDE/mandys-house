@@ -66,6 +66,8 @@ shows the result.
 Open your earnings page and look at the 4 panels. Stripchat shows My Rating, Followers,
 Private Show Rating and My Performance. My Performance is your average hourly income over
 your last 30 hours of broadcasts.
+Each panel is explained in [reading your earnings
+page](/news/reading-your-earnings-page-for-the-first-time/).
 
 Then keep your own scorecard for the month:
 

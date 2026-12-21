@@ -13,9 +13,11 @@ related:
   - your-first-30-days-on-myclub
   - myclub-promotion-referrals
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-03-17
 ---
+<p class="callout"><strong>Video Calls may be removed in the future.</strong> My.Club's official club page says the feature has been hidden and will be fully removed. The Help Centre still describes how to enable calls. Check Account Settings → Video Calls to see whether your account has it.</p>
+
 My.Club is a subscription platform where creators run a club and fans pay to join it. Stripchat is a live cam platform, and the two sites have a documented connection but remain separate platforms.
 
 My.Club's Terms name Warmtech Ltd as the operator. Warmtech Ltd is a limited liability company registered in Cyprus. The Terms list registration number HE 418620 and an office in Limassol. This guide treats My.Club as its own platform, not as a Stripchat feature.
@@ -24,7 +26,7 @@ My.Club's Terms name Warmtech Ltd as the operator. Warmtech Ltd is a limited lia
 
 On My.Club, a creator runs one page called a club. Fans join as members, follow the club, tip the creator and buy content. My.Club's Help Centre describes three account types: creator, fan and studio.
 
-Posts sit on the club page. Some posts are free, some are open to paid members, and some stay locked for everyone. A creator can also send paid content through personal messages and mass messages. Video calls and an AI feature called Digital Twin are also part of the platform.
+Posts sit on the club page. Some posts are teasers that anyone can see, some are open to paid members, and some stay locked for everyone. A creator can also send paid content through personal messages and mass messages. Video calls are also listed, though My.Club's official club page says the feature has been hidden and will be removed. An AI feature called Digital Twin is also part of the platform.
 
 My.Club's Help Centre documents copying content from Stripchat, OnlyFans and Fansly. My.Club's site and blog also name AVN Stars as a copy source: the import page, the Monetization Guide and 2 blog posts list it. The Help Centre does not cover AVN Stars, so check the import page in your account before you rely on it. Copying content fills a club with posts, but it does not bring an audience.
 
@@ -35,13 +37,15 @@ My.Club's Help Centre documents copying content from Stripchat, OnlyFans and Fan
 - **Follower**: a fan who clicked Follow without buying a membership. A follower sees teaser posts and cannot send a message.
 - **Guest**: a visitor with no account. A guest sees teaser posts only.
 
-My.Club's Help Centre says a follower is one step from a membership. Your club shows in the follower's list, and you can send followers a mass message.
+My.Club's Help Centre says a follower is one step from a membership. Your club shows in the follower's Memberships section, and you can send followers a mass message.
 
 Example: 40 people follow your club. One free mass message with 2 photos from this week's set gives them a reason to click Join.
 
 ## What you post
 
-My.Club help describes 3 post types, and the type decides who can see the post. A membership post is for paid members, a secret post can be bought one at a time, and a teaser post is public.
+My.Club's Help Centre describes 3 post types, and the type decides who can see the post. A membership post is for paid members, a secret post can be bought one at a time, and a teaser post is public.
+
+My.Club's official club page says the platform has removed free posts, apart from teasers.
 
 My.Club sets a limit on photos, video and story length for each type. The guide on ways to earn, linked below, lists every limit.
 
@@ -61,11 +65,11 @@ The 80% figure is a share, not a take-home amount, because payout fees, minimums
 
 Payouts follow their own weekly cycle. The payouts guide covers [when My.Club pays out and what each payout method costs]({{ '/guides/myclub/myclub-payouts-fees/' | relative_url }}).
 
-## Time and cost reality
+## Time, cost and records
 
 We recommend 3 to 5 hours a week, split into 2 or 3 sessions. Take those hours from your week, not from sleep.
 
-Most of the cost is content you already make. Reuse a clip or a photo set that you own, and check each file for a watermark or another person.
+Most of what you need is content you already make. Reuse a clip or a photo set that you own, and check each file for a watermark or another person.
 
 Keep a simple record from day 1, with the date, the amount and the source.
 
@@ -87,7 +91,7 @@ Your income depends on fans who choose to join and pay. My.Club does not promise
 
 Running a club adds work: posts, messages, requests, boundaries and records. We recommend deciding your weekly hours before you start.
 
-A slow start is normal. Many clubs get a first member from a regular viewer, a friend or one shared post. A quiet week is not proof that you failed. Someone else's fast growth is not a verdict on your looks or your content, and you are allowed to be new at this.
+A slow start is normal. A first member can come from a regular viewer, a friend or one shared post. A quiet week is not proof that you failed. Someone else's fast growth is not a verdict on your looks or your content, and you are allowed to be new at this.
 
 You can test My.Club for a set period and then stop, because closing a club is your decision.
 
@@ -110,6 +114,8 @@ My.Club's blog, "Making your first posts on My.Club", gives this advice (checked
 - **Paid and free posts**: 2 to 3 posts a day, at different times, to reach the Hashtags page.
 - **Stories**: 1 to 3 stories a day.
 - **Ordinary posts**: 2 to 4 a week for unique content that stands out, or 6 to 8 a week for a personal blog style.
+
+My.Club's official club page says the platform has since removed free posts, apart from teasers. Read the blog's "paid and free posts" line as paid posts and teasers.
 
 The blog was published in July 2023. The Help Centre sets no minimum, so the blog numbers are advice, not a rule. Start with the lower pace, then raise it when your week allows.
 
@@ -146,7 +152,7 @@ If most of these lines are true for you, a small test club is reasonable. If mos
 
 ## Where to go next
 
-Guide 2 gives the connection steps, and guide 3 covers verification, pricing and first posts. For trial links and referrals, read how to [promote your club after setup]({{ '/guides/myclub/myclub-promotion-referrals/' | relative_url }}).
+[Connect My.Club to Stripchat]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}) gives the connection steps, and [verify and set up your club]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}) covers verification, pricing and first posts. For trial links and referrals, read how to [promote your club after setup]({{ '/guides/myclub/myclub-promotion-referrals/' | relative_url }}).
 
 On the Stripchat side, [sign-up, age verification and account security]({{ '/guides/starter/signup-verification-security/' | relative_url }}) covers account protection. [Money, payouts and burnout]({{ '/guides/starter/money-payouts-burnout/' | relative_url }}) covers income records and a sustainable week.
 
@@ -178,5 +184,6 @@ My.Club updates its Help Centre often. The dates below record when each source w
 - My.Club Help Centre — [How to connect my Stripchat account to My.Club?](https://help.my.club/hc/en-us/articles/16988401801745--How-to-connect-my-Stripchat-account-to-My-Club) (checked 17 December 2026).
 - My.Club Help Centre — [What is a Studio?](https://help.my.club/hc/en-us/articles/4566913334417-What-is-a-Studio) (checked 17 December 2026).
 - My.Club — [Terms and Conditions](https://my.club/terms) (checked 17 December 2026).
+- My.Club — [Official club](https://my.club/myclub) (free posts removed, apart from teasers; checked 18 December 2026).
 - My.Club — [Monetization Guide](https://my.club/guide) and [6 steps to get started on My.Club](https://my.club/blog/6-steps-to-get-started-on-my-club/) (checked 17 December 2026).
 - My.Club Blog — [Making your first posts on My.Club](https://my.club/blog/making-your-first-posts-on-my-club/) and [Important Notice for Users in the United Kingdom](https://my.club/blog/important-notice-for-users-in-the-united-kingdom/) (checked 17 December 2026).

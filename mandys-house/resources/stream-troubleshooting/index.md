@@ -70,20 +70,20 @@ the wrong camera shows black.
 ## No sound
 
 Stripchat's sound article starts with the simplest check: make sure the sound button
-is not muted. Then confirm three more things from the common streaming problems
+is not muted. Then confirm four more things from the common streaming problems
 article:
 
 - The microphone is connected and powered on.
 - The microphone is not muted, on the hardware switch or in software.
-- The browser has permission to use the microphone, and the correct microphone is
-  selected in the broadcast controls.
+- The browser has permission to use the microphone.
 - The microphone drivers are up to date.
 
-For system volume, use your operating system's sound settings: the sound icon in the
-Windows system tray, System Preferences then Sound then Output Volume on a Mac, or
-the device volume on a phone.
+**Our advice on system volume:** use your operating system's sound settings. On Windows,
+use the sound icon in the system tray. On a Mac, open System Preferences, then Sound,
+then Output Volume. On a phone, use the device volume controls.
 
-**Our advice: test the path you will use.** Say "one, two, three" and watch the level
+**Our advice: test the path you will use.** Check that the correct microphone is selected
+in the broadcast controls. Say "one, two, three" and watch the level
 meter before you go live. A microphone that works in a voice call may not be the
 device your browser selects for the stream.
 
@@ -129,8 +129,10 @@ Stripchat's webcam article lists these causes for lag:
 - **Update the browser** to the latest version.
 
 Then check the connection itself. Stripchat's speed test is at
-**speedtest.stripchat.com**. The platform's minimum for a broadcast is **4 Mbps
-upload**. For mobile streaming, Stripchat recommends at least 4 Mbps upload and
+**speedtest.stripchat.com**. Stripchat advises at least **4 Mbps upload**. Slower
+connections still work, but the model platform guide says stream quality will not be
+optimal, and 4 Mbps will not be enough if you stream to another platform at the same
+time. For mobile streaming, Stripchat recommends at least 4 Mbps upload and
 download for 720p, and at least 7 Mbps download and 4 Mbps upload for 1080p. It also
 gives target figures of ping under 200 ms and jitter under 4 ms. To separate a
 browser problem from a connection problem, try a private window or a different
@@ -165,7 +167,7 @@ per second:
 | 1280×720 | 1500–2500 kbps | 96 kbps |
 | 1920×1080 | 3000–6000 kbps | 96 kbps |
 
-**Two places where the official articles disagree.** Check the current pages before
+**Three places where the official articles disagree.** Check the current pages before
 you copy a number.
 
 - **Audio bitrate.** The OBS article's table says 96 kbps; its setup steps and the
@@ -174,6 +176,9 @@ you copy a number.
   and marks it important; the common problems article says 2–5 seconds. The OBS table
   allows up to 6000 kbps at 1080p; the common problems article caps bitrate at 4 Mbps.
   A 2-second interval and 3000–4000 kbps at 1080p sit inside both.
+- **Resolution width.** The browser broadcast article lists Widescreen at 864×480. The
+  OBS article's table lists 854×480 for the same 480p preset. Both are official; check
+  which resolution your own broadcast page offers.
 
 For Advanced Output Mode the OBS article also recommends CBR rate control, the
 Veryfast or Faster CPU preset, the Main or High profile, the zerolatency tune, and

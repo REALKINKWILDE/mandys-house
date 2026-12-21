@@ -1,4 +1,5 @@
 ---
+title: "Content Marketing and the Social Funnel"
 description: "Honest social traffic for models: the path from post to profile to room, platforms worth the effort, a 30-minute repurpose routine and why clicks stay slow."
 related:
   - getting-discovered
@@ -6,7 +7,7 @@ related:
   - persona-brand-positioning
   - brand-content-scale
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-04-17
 ---
 # I6. Content Marketing & the Social Funnel
@@ -23,7 +24,7 @@ Stripchat's help article on traffic says there is no hidden trick for traffic. S
 
 You see other models' best posts, not their quiet weeks. You are seeing someone's best day, not their whole month. Different niches attract different audiences. Track your own numbers for your own channel.
 
-If your streams are quiet, the first fixes are the room, the schedule and the profile, not more posting. The [getting discovered guide]({{ '/guides/starter/getting-discovered/' | relative_url }}) covers the visibility that lives on the platform itself.
+If your streams are quiet, the first fixes are the room, the schedule and the profile, not more posting. The [getting discovered guide]({{ '/guides/starter/getting-discovered/' | relative_url }}) covers the visibility that lives on the platform itself, and the [getting seen topic hub]({{ '/topics/getting-seen/' | relative_url }}) collects the discovery guides.
 
 ## How the social funnel works
 

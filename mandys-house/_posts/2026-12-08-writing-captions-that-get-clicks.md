@@ -9,7 +9,7 @@ description: "A caption has one job on a discovery feed: earn the next action, w
 reading_time: 4
 layout: post
 ---
-A caption has 1 job on a discovery feed: earn the next action. That action is the click on your profile, not the follow and not a sale. Anything else a caption earns is a bonus. Thumbnails aim at the same click, and [the getting discovered guide](/guides/starter/getting-discovered/) covers both.
+A caption has 1 job on a discovery feed: earn the next action. That action is the click on your profile, not the follow and not a sale. Anything else a caption earns is a bonus. Thumbnails aim at the same click, and [Get Seen on Stripchat: tags, thumbnails, search](/guides/starter/getting-discovered/) covers both.
 
 ## The first line is the whole caption
 
@@ -19,7 +19,7 @@ Two structures work well on a discovery feed.
 
 The specific claim:
 
-> "I rebuilt my lighting for GBP 23 and fixed the one thing I hated."
+> "I rebuilt my lighting for USD 30 and fixed the one thing I hated."
 
 The unresolved detail:
 

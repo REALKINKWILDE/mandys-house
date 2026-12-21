@@ -6,7 +6,7 @@ related:
   - myclub-promotion-referrals
   - what-is-myclub-for-stripchat-models
 date: 2026-12-17
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 next_review: 2027-03-17
 ---
 # 3. Verify Your Identity and Set Up My.Club
@@ -22,7 +22,8 @@ Read [what My.Club is for Stripchat models]({{ '/guides/myclub/what-is-myclub-fo
 - You must be 18 or older, and My.Club states this rule for all creators.
 - Your identity must match the identity document you upload.
 - My.Club allows one verified creator account per person.
-- An account can hold one verified person, and accounts that use a 3D or cartoon character also need one verified person.
+- An account can hold only 1 verified person. My.Club also requires verification by 1 person for an account that uses a 3D or cartoon character.
+- **Choose a username you can keep.** My.Club's Help Centre says you cannot change a username yet, and names a new account as the only option. A second account would break the one-account rule above, so choose your username with care.
 - Have your identity document ready, and read the photo instructions in the form. Required photos can differ by document type.
 - Have a creator account ready. Guide 2 covers [connecting My.Club to your Stripchat account]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}).
 - Use a unique password and a separate email address for My.Club. Our guide to [account security on Stripchat]({{ '/guides/starter/signup-verification-security/' | relative_url }}) covers the same habits.
@@ -40,7 +41,7 @@ My.Club keeps document approval and price activation on one path. Follow the ord
 5. **Choose a monthly membership price** in the Pricing tab, then click **Save & Activate**.
 6. **Add plans for 3, 6 and 12 months**, then click **Save & Activate** again. My.Club offers these plans only after the monthly plan is active.
 
-My.Club help gives no review time for documents, so check the review status on the page before you plan a launch date. If the review is slow, email help@my.club.
+My.Club's Help Centre gives no review time for documents, so check the review status on the page before you plan a launch date. If the review is slow, email help@my.club.
 
 ## The second check: photo verification in a session
 
@@ -57,7 +58,7 @@ The blog was published in April 2023. The Help Centre articles on documents and 
 
 ## The 5-post limit before approval
 
-An account without approved documents can create only 5 posts, and My.Club says these posts are visible only to you. This is a limit on posts, not on drafts or notes.
+An account without approved documents can create only 5 posts, and My.Club says these posts are visible only to you.
 
 Use the 5 posts with care.
 
@@ -144,6 +145,8 @@ This order is a recommendation, so move a step when your own week allows it.
 - **Day 5**: create a trial link with a people cap, an expiry date and 7 days or less.
 - **Day 6**: review Banned Countries, then open your Statistics page.
 
+After day 7, [your first 30 days on My.Club]({{ '/guides/myclub/your-first-30-days-on-myclub/' | relative_url }}) sets out weeks 2 to 4.
+
 ## Checklist
 
 - [ ] I am 18 or older and this is my only verified creator account.
@@ -174,4 +177,5 @@ The dates below record when each source was checked for this guide.
 - My.Club Help Centre — [How can I block users by certain countries?](https://help.my.club/hc/en-us/articles/4566901505681-How-can-I-block-users-by-certain-countries) (checked 17 December 2026).
 - My.Club Help Centre — [Content featuring other people](https://help.my.club/hc/en-us/articles/4411562626193-Content-featuring-other-people) (checked 17 December 2026).
 - My.Club Help Centre — [What are Teaser Posts and why do I need them?](https://help.my.club/hc/en-us/articles/16984587015185-What-are-Teaser-Posts-and-why-do-I-need-them) (checked 17 December 2026).
+- My.Club Help Centre — [How to change my email and name?](https://help.my.club/hc/en-us/articles/4405385098385-How-to-change-my-email-and-name) (a username cannot be changed; checked 17 December 2026).
 - My.Club Blog — [How creator's verification works on My.Club](https://my.club/blog/how-creators-verification-works-on-my-club/) (checked 17 December 2026).
