@@ -355,7 +355,28 @@ def migrate_guides():
 # with its own two branches, so it must not leak into the three-level
 # curriculum views (which filter on `level`).
 SAFETY_PATHS = ["online", "in-person"]
-SAFETY_STAGES = {1: "starter", 2: "intermediate", 3: "advanced", 4: "intermediate"}
+SAFETY_STAGES = {
+    "online": {
+        1: "starter",
+        2: "intermediate",
+        3: "advanced",
+        4: "intermediate",
+        5: "intermediate",
+        6: "intermediate",
+        7: "intermediate",
+        8: "advanced",
+        9: "advanced",
+    },
+    "in-person": {
+        1: "starter",
+        2: "intermediate",
+        3: "advanced",
+        4: "intermediate",
+        5: "intermediate",
+        6: "advanced",
+        7: "advanced",
+    },
+}
 
 
 def migrate_safety():
@@ -395,7 +416,7 @@ def migrate_safety():
                 "title: %s" % yaml_str(one_line(title)),
                 "track: safety",
                 "pathway: %s" % pathway,
-                "stage: %s" % SAFETY_STAGES.get(num, "starter"),
+                "stage: %s" % SAFETY_STAGES.get(pathway, {}).get(num, "starter"),
                 "order: %d" % num,
                 "subtitle: %s" % yaml_str(subtitle),
                 "description: %s" % yaml_str(meta.get("description") or description_from(body) or subtitle),
@@ -783,10 +804,10 @@ def validate_guides():
                 )
             else:
                 seen_slugs[slug] = rel
-            if kind == "safety" and order not in SAFETY_STAGES:
+            if kind == "safety" and order not in SAFETY_STAGES.get(group, {}):
                 errors.append(
-                    "%s: safety guide order %d has no stage mapping (expected 1-3)"
-                    % (rel, order)
+                    "%s: safety guide order %d has no stage mapping for pathway %s"
+                    % (rel, order, group)
                 )
             group_dir = "cam-guides/"
             if kind == "level":

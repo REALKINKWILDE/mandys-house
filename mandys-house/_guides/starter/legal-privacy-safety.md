@@ -45,7 +45,7 @@ Assume a viewer can screenshot anything you show. Complete anonymity is not real
 
 Keeping your face off camera is one more way to separate the two identities. The [guide to streaming without showing your face]({{ '/guides/staying-safe/online/streaming-without-your-face/' | relative_url }}) covers framing, masks, avatars and the details that still identify you.
 
-The [accounts and devices guide]({{ '/guides/staying-safe/online/accounts-devices-trail/' | relative_url }}) shows how to check the trail your devices leave. The [opsec guide]({{ '/guides/staying-safe/online/opsec-as-a-system/' | relative_url }}) explains why separate profiles and separate compartments reduce the risk.
+The [accounts and devices guide]({{ '/guides/staying-safe/online/accounts-devices-trail/' | relative_url }}) shows how to check the trail your devices leave. The [opsec guide]({{ '/guides/staying-safe/online/opsec-as-a-system/' | relative_url }}) explains why separate profiles and separate compartments reduce the risk. The [social media privacy guide]({{ '/guides/staying-safe/online/social-media-privacy-and-posting-safely/' | relative_url }}) checks what a public post gives away.
 
 ## Limits of privacy controls
 
@@ -92,7 +92,7 @@ Set limits before a viewer asks, and publish them as room rules.
 - **Payments other than tokens** are not allowed for platform activity. The violation is complete when someone shares or accepts the details.
 - **Shows outside the platform** are not allowed, including advertising other streaming platforms and subscription services.
 - **Shared accounts** are not allowed. Each registered person may access only their own account, and the Account Holder answers for the account.
-- **Arranged meetings** are not allowed through the platform, although an announcement about a public industry event is different. [Touring, events and meeting people at scale]({{ '/guides/staying-safe/in-person/touring-events-and-scale/' | relative_url }}) covers bookings, accommodation and security for work that happens face to face.
+- **Arranged meetings** are not allowed through the platform, although an announcement about a public industry event is different. [Touring, events and meeting people at scale]({{ '/guides/staying-safe/in-person/touring-events-and-scale/' | relative_url }}) covers bookings, accommodation and security for work that happens face to face. For a private room or a paid shoot, read [private meets at home, hotels and studios]({{ '/guides/staying-safe/in-person/private-meets-at-home-hotels-and-studios/' | relative_url }}) and [photoshoots and professional bookings]({{ '/guides/staying-safe/in-person/photoshoots-and-professional-bookings/' | relative_url }}).
 - **Prohibited content** includes real firearms, visible blood, certain bodily fluids, illegal drugs and any sexual content involving minors.
 - **Broadcasting while asleep** is not allowed, along with any depiction of an unconscious person in the frame.
 - **Penalties escalate** from a warning to a mute of up to 30 days, a temporary suspension and a permanent ban. Non-verified broadcasting, non-authentic documents and any matter involving minors can bring an immediate ban.

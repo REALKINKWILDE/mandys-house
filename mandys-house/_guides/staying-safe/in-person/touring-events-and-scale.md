@@ -6,7 +6,7 @@ stage: advanced
 order: 3
 subtitle: "When the risk multiplies because you are the one travelling."
 description: "Touring and events bring several meetings in an unfamiliar city. How to plan travel, check-ins, money and a way home that you control."
-reading_time: 8
+reading_time: 9
 layout: guide-safety
 related:
   - meeting-someone-for-the-first-time
@@ -38,7 +38,7 @@ Ask first whether the trip makes sense at all.
 - **Ask what the trip is for.** A meetup, a shoot, an event or a client.
 - **Write down your minimum.** What would make this a good trip rather than a lesson? Write the number before you go, because the number drifts once you start spending.
 
-[Check the first-meeting rules]({{ '/guides/staying-safe/in-person/meeting-someone-for-the-first-time/' | relative_url }}) before you book.
+[Check the first-meeting rules]({{ '/guides/staying-safe/in-person/meeting-someone-for-the-first-time/' | relative_url }}) before you book. For a trip that crosses a border, read [crossing borders and working abroad]({{ '/guides/staying-safe/in-person/crossing-borders-and-working-abroad/' | relative_url }}) first.
 
 ## Bookings: agree the terms before you pay
 
@@ -83,7 +83,7 @@ An event is a room full of people whose names you half know. Events are where ju
 - **Keep your drink with you.** The first-meeting rules apply with more noise and more people.
 - **Watch your bag and your phone.** A phone left to charge behind a bar is easy to lose.
 - **Set a leaving time** in advance and a check-in with someone outside the event.
-- **Ask about photography** before you enter a group shot: what is photographed and where the photos will appear. An event photo can connect your stage identity to your face.
+- **Ask about photography** before you enter a group shot: what is photographed and where the photos will appear. An event photo can connect your stage identity to your face. For a planned photoshoot, use the [photoshoots and professional bookings guide]({{ '/guides/staying-safe/in-person/photoshoots-and-professional-bookings/' | relative_url }}).
 - **Do not stream from a public place without checking the rule.** Stripchat's Community Guidelines say you must take steps to keep unregistered people out of the stream. If the risk is high, stop the stream.
 
 If an event is also a collab, [agree the terms before you travel]({{ '/guides/staying-safe/in-person/collaborating-in-person/' | relative_url }}).
@@ -138,7 +138,7 @@ Most people write this plan after the first scare. Write it before.
 - **Set a check-in routine:** morning and evening, or after each booking.
 - **Agree a duress signal** that is not a phone call, if you want one.
 - **Keep an exit fund:** enough to book a flight or a different room without asking anyone.
-- **Save the local police number and your embassy or consulate** offline.
+- **Save the local police number and your embassy or consulate** offline. The [when something goes wrong in person guide]({{ '/guides/staying-safe/in-person/when-something-goes-wrong-in-person/' | relative_url }}) has the step order for medical help, police and evidence.
 
 Script: At the hotel. Room 402. I will message at 22:30. If you do not hear by 22:45, call me.
 

@@ -46,7 +46,7 @@ Every person on camera must be registered and verified on the account that broad
 
 The [guide to streaming with other people]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}) covers the document upload, the Account Holder role and the Current Show Persons panel in detail. Read that guide before your partner's first date, not after. Stripchat pays only the Account Holder, so agree the money share in writing before the first stream.
 
-If you plan to meet in person for a shoot, read [how to screen someone before you meet them]({{ '/guides/staying-safe/in-person/meeting-someone-for-the-first-time/' | relative_url }}). Then [agree limits and terms before you meet]({{ '/guides/staying-safe/in-person/collaborating-in-person/' | relative_url }}).
+If you plan to meet in person for a shoot, read [how to screen someone before you meet them]({{ '/guides/staying-safe/in-person/meeting-someone-for-the-first-time/' | relative_url }}). Then [agree limits and terms before you meet]({{ '/guides/staying-safe/in-person/collaborating-in-person/' | relative_url }}) and check the [photoshoots and professional bookings guide]({{ '/guides/staying-safe/in-person/photoshoots-and-professional-bookings/' | relative_url }}).
 
 ## Write the terms in one message thread
 

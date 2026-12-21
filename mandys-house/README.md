@@ -216,9 +216,9 @@ layout: guide-safety
 ---
 ```
 
-Safety orders run 01–04 online and 01–03 in person (seven guides across the two pathways).
-`_build/migrate.py` maps each order to a stage through `SAFETY_STAGES`, so a new order needs
-an entry there before the source will validate.
+Safety orders run 01–09 online and 01–07 in person (sixteen guides across the two pathways).
+`_build/migrate.py` maps each pathway and order to a stage through `SAFETY_STAGES`, so a
+new order needs an entry for its pathway before the source will validate.
 
 Permalinks are `/guides/staying-safe/<pathway>/<slug>/`. The hub is
 `/guides/staying-safe/` (`layout: safety-hub`), each branch has a page at

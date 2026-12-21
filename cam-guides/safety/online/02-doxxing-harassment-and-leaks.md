@@ -64,7 +64,7 @@ Close the cheapest doors first.
 - **Check the email address on each account.** Someone may have changed it.
 - **Lock the personal accounts** the person is trying to connect. Set them to private, remove location tags, untag photos and hide your friends list. Do not delete the account. You lose the ability to monitor it.
 - **Pause scheduled posts.** A queued "going live at 8" tells someone when to watch.
-- **Check the recording settings.** If the leak came from a live show, the [recordings and consent pack]({{ '/resources/recordings-and-consent/' | relative_url }}) explains the Record Show switch and who can record.
+- **Check the recording settings.** If the leak came from a live show, the [recordings and consent pack]({{ '/resources/recordings-and-consent/' | relative_url }}) explains the Record Show switch and who can record. The [private shows, Cam2Cam and recording safety guide]({{ '/guides/staying-safe/online/private-shows-cam2cam-and-recording/' | relative_url }}) covers consent and reporting routes.
 - **Turn off location history and photo location** on your phone.
 - **Tell one person you trust.** One person, not the internet. Isolation makes bad decisions feel reasonable.
 
@@ -101,7 +101,7 @@ Other routes people forget:
 - **Direct contact with the site** where the content is posted, if a real company runs the site.
 - **Your own record.** Keep a folder with URLs, dates, what you filed and what came back. If the matter escalates, that folder is your case.
 
-Be very careful with anyone who offers to remove content for a fee, especially if they contacted you first. Cold approaches from strangers often come from the same people who leaked the content. The [takedown and leak response pack]({{ '/resources/takedown-and-leaks/' | relative_url }}) has the evidence log fields, the takedown request fields and a message for regulars.
+Be very careful with anyone who offers to remove content for a fee, especially if they contacted you first. Cold approaches from strangers often come from the same people who leaked the content. The [takedown and leak response pack]({{ '/resources/takedown-and-leaks/' | relative_url }}) has the evidence log fields, the takedown request fields and a message for regulars. If the content is being used by a fake account or edited into new images, read [impersonation, deepfakes and takedowns]({{ '/guides/staying-safe/online/impersonation-deepfakes-and-takedowns/' | relative_url }}).
 
 ## Extortion and sextortion
 

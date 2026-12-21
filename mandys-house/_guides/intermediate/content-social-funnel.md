@@ -122,7 +122,7 @@ recommend these rules:
 
 Read the [opsec system guide]({{ '/guides/staying-safe/online/opsec-as-a-system/' | relative_url }}),
 the [accounts and devices guide]({{ '/guides/staying-safe/online/accounts-devices-trail/' | relative_url }}),
-the [doxxing and leak response guide]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }})
+the [doxxing and leak response guide]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}), the [social media privacy guide]({{ '/guides/staying-safe/online/social-media-privacy-and-posting-safely/' | relative_url }})
 and the [legal and privacy safety guide]({{ '/guides/starter/legal-privacy-safety/' | relative_url }})
 before you build a public posting habit.
 

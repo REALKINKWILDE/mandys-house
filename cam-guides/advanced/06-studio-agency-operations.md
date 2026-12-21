@@ -83,7 +83,7 @@ If the contract names a fee for leaving early, check what the platform process s
 
 ## Keep your own access
 
-Keep personal access to your own email address and your own records, even when a studio runs the account. That access is what makes a detach request possible later. Do not give your personal email password to anyone, and keep two-factor authentication on your own accounts. The [guide to accounts, devices and your trail]({{ '/guides/staying-safe/online/accounts-devices-trail/' | relative_url }}) covers recovery, sessions and old logins.
+Keep personal access to your own email address and your own records, even when a studio runs the account. That access is what makes a detach request possible later. Do not give your personal email password to anyone, and keep two-factor authentication on your own accounts. The [guide to accounts, devices and your trail]({{ '/guides/staying-safe/online/accounts-devices-trail/' | relative_url }}) covers recovery, sessions and old logins. The [working with a studio or agency safely guide]({{ '/guides/staying-safe/online/working-with-a-studio-or-agency-safely/' | relative_url }}) covers documents, payout control and exit checks.
 
 Do not assume you are an independent contractor, an employee, or anything else. Your status depends on your contract and your country, and Stripchat's tax article says models are not employees of the platform. Ask a qualified local adviser.
 

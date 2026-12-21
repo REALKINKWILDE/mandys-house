@@ -131,7 +131,7 @@ Move quickly in this order. Panic is normal, but the sequence still works.
 
 Support message you can copy: "My model account shows activity I do not recognise. The time was 14:20 Coordinated Universal Time (UTC) on 12 December 2026. I changed my password and enabled 2FA. Please check for logins I did not make and review my payout settings. Tell me what you find."
 
-If the account is already compromised, read [what to do after a leak or harassment]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}).
+If the account is already compromised, read [what to do after a leak or harassment]({{ '/guides/staying-safe/online/doxxing-harassment-and-leaks/' | relative_url }}). If a message asks for your password, a code or a payment, check the sender with [scams, phishing and fake platforms]({{ '/guides/staying-safe/online/scams-phishing-and-fake-platforms/' | relative_url }}).
 
 If the account is blocked for reasons you do not recognise, read the notification email. Stripchat's Help Centre says blocks and content rejections can be appealed through the link in that email. The [warnings, blocks and appeals pack]({{ '/resources/account-appeals/' | relative_url }}) sets out what each action means and where the appeal goes.
 
