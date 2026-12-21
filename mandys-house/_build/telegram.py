@@ -19,6 +19,10 @@ Environment
                       telegram-state branch and saved back after each run
   DRY_RUN             "true": print the message, send nothing
   FORCE_LATEST        "true": post the newest article even if already sent
+
+The feed is sorted oldest to newest. On a normal run only the newest unseen
+article is posted; older unseen entries are recorded as seen so a missed day
+does not turn into a backlog of posts.
 """
 import html
 import json
@@ -247,10 +251,19 @@ def main():
         seeded = True
         print("bootstrap: recorded %d existing articles, posting none" % len(seen))
 
+    skipped = []
     if FORCE_LATEST:
         todo = [entries[-1]]
     else:
-        todo = [e for e in entries if e["id"] not in seen]
+        unseen = [e for e in entries if e["id"] not in seen]
+        if unseen:
+            # Only the newest article goes to Telegram. If the site missed a
+            # few days, the older unseen entries are marked as seen after the
+            # latest one succeeds, rather than being posted as a backlog.
+            todo = [unseen[-1]]
+            skipped = unseen[:-1]
+        else:
+            todo = []
 
     if not todo:
         if seeded:
@@ -258,26 +271,38 @@ def main():
         print("nothing new (%d entries in feed, all posted already)" % len(entries))
         return
 
+    if skipped:
+        print(
+            "skipping %d older unseen article(s); posting only %s"
+            % (len(skipped), todo[0]["link"])
+        )
+
     failed = False
     for entry in todo:
         text = message_text(entry)
         if DRY_RUN:
             print("--- would post " + entry["link"])
             print(text)
+            if skipped:
+                print("--- would mark as seen without posting:")
+                for old_entry in skipped:
+                    print(old_entry["link"])
             continue
         try:
             send(text, entry["link"])
         except SystemExit as err:
-            # Stop at the first failure so the rest stay queued for the next
-            # run, and so the run goes red and someone looks.
+            # Stop at the first failure so the article stays queued for the
+            # next run, and so the run goes red and someone looks.
             print(redact("failed: %s — %s" % (entry["title"], err)))
             failed = True
             break
         seen.add(entry["id"])
+        for old_entry in skipped:
+            seen.add(old_entry["id"])
         save_seen(seen)
         print("posted: %s" % entry["title"])
-        if len(todo) > 1:
-            time.sleep(2)
+        if skipped:
+            print("marked %d older unseen article(s) as seen" % len(skipped))
 
     if failed:
         sys.exit(1)
