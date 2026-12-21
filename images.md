@@ -144,14 +144,14 @@ Every published page that renders one of the content photographs above is listed
 table covers the 30 lifestyle stems only; the site logo, favicons, app icons and Open Graph
 card are interface or sharing assets rather than page photography.
 
-- **140 pages** display at least one lifestyle photograph: 1 home page, 2 About pages, 1
+- **143 pages** display at least one lifestyle photograph: 1 home page, 2 About pages, 1
   guidebook, 1 guides index, 5 guide hubs, 1 roundups index, 21 journal index or thread
-  pages and 108 journal articles.
+  pages and 111 journal articles.
 - **Core stems:** the 10 core stems serve the home page, About, profile, guidebook, hubs and
   roundups. Reuse here is intentional: the same hub portrait appears on its hub and on a
   related card or gallery.
 - **Journal stems:** the 20 journal stems (`article-01`–`article-20`) serve the 108 journal
-  articles and every journal card grid. Each journal stem is used by 5–6 articles instead of
+  articles and every journal card grid. Each journal stem is used by 5–7 articles instead of
   the previous 12, and no page shows the same stem twice.
 - **Frames:** every stem in the table serves two distinct local photographs — the light
   frame (`<stem>.jpg`) and the dark frame (`<stem>-dark.jpg`) — plus their 3:4 mobile crops
@@ -308,6 +308,9 @@ card are interface or sharing assets rather than page photography.
 | Your first Stripchat Fan Club tier | `/news/your-first-fan-club-tier-what-to-include/` | Journal article | `article-15.jpg` | `article-15-dark.jpg` | Article lead photograph |
 | Your revenue mix target for month three | `/news/your-revenue-mix-target-for-month-three/` | Journal article | `article-11.jpg` | `article-11-dark.jpg` | Article lead photograph |
 | Your visual identity across platforms | `/news/your-visual-identity-across-platforms/` | Journal article | `article-20.jpg` | `article-20-dark.jpg` | Article lead photograph |
+| Fan-made clips (with consent) | `/news/fan-made-clips-with-consent/` | Journal article | `article-12.jpg` | `article-12-dark.jpg` | Article lead photograph |
+| The 3-post test for a new platform | `/news/the-3-post-test-for-a-new-platform/` | Journal article | `article-10.jpg` | `article-10-dark.jpg` | Article lead photograph |
+| Turning stream highlights into assets | `/news/turning-stream-highlights-into-assets/` | Journal article | `article-11.jpg` | `article-11-dark.jpg` | Article lead photograph |
 
 ## Quality checks
 

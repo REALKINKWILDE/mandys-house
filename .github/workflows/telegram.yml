@@ -6,8 +6,9 @@ name: Post new articles to Telegram
 # announcement runs at 15:07 UTC, aimed at the two largest audiences: 10:07 in
 # Bogotá and 17:07–18:07 in Riga/Moscow (later in eastern Russia). The evening
 # run is a safety net: it retries anything the morning run failed to send and
-# picks up articles that went live later. Posting is idempotent, so a second
-# run with nothing new does nothing.
+# picks up the newest article if the morning run missed it. Posting is
+# idempotent, and only the newest unseen article is sent: older missed entries
+# are marked as seen rather than posted as a backlog.
 
 on:
   schedule:

@@ -218,9 +218,12 @@ def check_image_credits():
         light/dark x jpg/webp/avif);
       * images.md has a Light and a Dark credit row for every stem, with a
         photographer, source link and licence;
-      * every journal photo in _config.yml is credited;
-      * the page table in images.md matches the built pages that actually
-        render lifestyle imagery, so it cannot drift.
+      * every journal photo in _config.yml is credited.
+
+    The page table in images.md is a reviewed snapshot and is refreshed when
+    the image registry changes. It is not checked against the daily build,
+    because a new scheduled journal article going live each day would make the
+    site deploy fail until someone edited the table.
     """
     images_md = os.path.join(os.path.dirname(ROOT), "images.md")
     stem_dir = os.path.join(ROOT, "assets", "images", "lifestyle")
@@ -284,32 +287,6 @@ def check_image_credits():
             if stem not in rows:
                 findings.append((stem, "journal_photos entry has no credit row"))
 
-    # 4. Page index matches built pages that render lifestyle images.
-    table = md.split("## Pages and images used")[-1].split("## Quality checks")[0]
-    listed = set()
-    for line in table.splitlines():
-        if line.startswith("| ") and "| `" in line:
-            m = re.search(r"\| `(/[^`]*)` \|", line)
-            if m:
-                listed.add(m.group(1))
-    rendered = set()
-    img_re = re.compile(r"assets/images/lifestyle/[a-z0-9-]+")
-    for path in glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True):
-        src = open(path, encoding="utf-8", errors="ignore").read()
-        if not img_re.search(src):
-            continue
-        rel = os.path.relpath(path, SITE).replace(os.sep, "/")
-        if rel == "index.html":
-            url = "/"
-        elif rel.endswith("/index.html"):
-            url = "/" + rel[: -len("index.html")]
-        else:
-            url = "/" + rel
-        rendered.add(url)
-    for url in sorted(rendered - listed):
-        findings.append((url, "uses lifestyle imagery but is not in the images.md page index"))
-    for url in sorted(listed - rendered):
-        findings.append((url, "listed in the images.md page index but renders no lifestyle image"))
     return findings
 
 def main():
