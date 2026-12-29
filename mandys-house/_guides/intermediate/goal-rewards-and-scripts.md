@@ -86,6 +86,8 @@ Example: "Goal: 800 tokens. At 800 tokens, I dance for 10 minutes in an outfit y
 
 Example inside a ticket show: "Goal: 1,000 tokens. At 1,000 tokens, I perform a 15-minute show in ticket show. Entry needs a ticket."
 
+Example with a public boundary: "Goal: 500 tokens. At 500 tokens, I do a 3-minute topless pose set, then I dress again. Full nudity is not part of this Goal."
+
 Keep the text short and factual. Do not promise a specific time of day or a guest who has not agreed. Publish before you go live, and do not edit near completion. A clear text is also the agreement that the Tokens Refund Policy can check.
 
 ## 10 scripts you can use
@@ -137,7 +139,7 @@ A closed Goal can empty a room. The viewer who sent the last token has nothing l
 - **Ask 1 free question.** "Hair up or hair down" costs nothing, and it gives a lurker a reason to type while the bar fills.
 - **Do not edit the Goal to hold the room.** The guidelines treat edits just before completion as misleading.
 - **If the queue is empty, keep the room open without a Goal.** Keep the theme in the frame, name 1 menu item and stay in chat.
-- **Log the close time and the minutes the reward took.** Those numbers set the price of the next rung.
+- **Log the close time, the minutes the reward took, and how many viewers went to a private show after the close.** Those numbers set the price of the next rung.
 
 When a reward reaches the line you keep in public, prepare the next public rung before the Goal closes. A pose hold, a lamp change or a longer set at the same line keeps the room after the close. Stay at the same line, and do not go past it.
 

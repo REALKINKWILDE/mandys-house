@@ -7,8 +7,8 @@ related:
   - persona-brand-positioning
   - 30-day-launch-plan
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-04-18
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 # 6. Build a Stripchat Profile That Gets You Found
 
@@ -79,6 +79,7 @@ Some profile fields are yours to fill. Others come from your identity documents 
 | Interests | You choose from the list | My Profile > My Information > Interests, then Choose and Done. Viewers can search by interest. |
 | Custom Tags | You enter them before a stream | Up to 7 tags of up to 25 characters each. |
 | Stream Specifics | You apply with a sample video | Apply with a sample video of at least 30 seconds. |
+| Show activities | You choose before a stream | My Details > My Show's Controls: "In public shows I do" and "In Private shows I also do". |
 
 Stripchat's Help Centre describes three gender sections: Girls, Guys and Trans. We found no article that describes a non-binary category or a non-binary gender option. If that matters to you, ask Support what the field can hold before you fill in the rest of the profile.
 
@@ -97,6 +98,21 @@ Custom Tags are short labels you enter just before you go live. They describe th
 ### Stream Specifics
 
 Stream Specifics is where you apply for a special category, and where you select the approved tag before the show. Go to the broadcasting page, then My Details, then Stream Specifics. The application needs a sample video in MP4, MOV or MPEG format, with H.264 and sound. It must be at least 30 seconds, and 1.5 to 2 GB maximum. Stripchat says your face must be visible in the sample video. The list includes ASMR, BDSM, Tattoos, Piercing, Pregnant, Video games, VTuber and seasonal categories such as Halloween.
+
+## Show activities: public and private
+
+Open the broadcasting page, then My Details, then My Show's Controls. Two fields list what you offer: **In public shows I do** and **In Private shows I also do**. Stripchat's Basic Tour for Models says the first field holds the activities you perform in all types of shows. The second field holds the activities you perform only in Private or Exclusive Private shows. You can also add your own custom activities in the second field.
+
+These fields are not the same as Interests, Custom Tags or Stream Specifics:
+
+- **Interests** stay on your profile and describe you.
+- **Custom Tags** describe tonight's show and change each stream.
+- **Stream Specifics** is a special category you apply for with a sample video.
+- **Show activities** are your standing lists of what you are willing to do, split by show type.
+
+Viewers can filter rooms by activity. The browse filters include ASMR, Close-up, Cosplay, POV, Striptease and Twerk, among others. Choose only the activities you really offer. Stripchat's traffic article says that selecting more activities in these two fields gives users more chances to find your stream. The same article calls its tips guidelines, not a guarantee. A long list of activities you do not perform brings viewers who expect something else.
+
+Keep the public list to what you will do in a public show. Put private-only items in the private list and leave them off the public list. Stripchat says the activities you select appear in your Private menu, where a viewer can request them in a Private show. That is a second reason to list only what you are happy to perform.
 
 ## Accessible profile choices
 
@@ -214,6 +230,7 @@ When the profile is ready, [run your first broadcast]({{ '/guides/starter/first-
 - [ ] Identity fields checked: gender, country, age, language, body type, interests.
 - [ ] Custom Tags ready for the first stream.
 - [ ] Stream Specifics applied, if I want a special category.
+- [ ] Show activities set for public and private shows, with only activities I really offer.
 - [ ] Bio reads well on a phone and in translation.
 
 ## Sources
@@ -231,4 +248,6 @@ When the profile is ready, [run your first broadcast]({{ '/guides/starter/first-
 - Stripchat Help Centre — [Adding your interests to your profile](https://support.stripchat.com/hc/en-us/articles/4494246488209-Adding-your-interests-to-your-profile) (checked 17 December 2026).
 - Stripchat Help Centre — [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (checked 17 December 2026).
 - Stripchat Help Centre — [What are Stream Specifics?](https://support.stripchat.com/hc/en-us/articles/4410734287889-What-are-Stream-Specifics) (checked 17 December 2026).
-- Stripchat Help Centre — [Country display](https://support.stripchat.com/hc/en-us/articles/4410734363153-Country-display), [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) and [Flirting Mode Rules](https://support.stripchat.com/hc/en-us/articles/8290754598673-Flirting-Mode-Rules) (checked 17 December 2026).
+- Stripchat Help Centre — [Country display](https://support.stripchat.com/hc/en-us/articles/4410734363153-Country-display) and [Flirting Mode Rules](https://support.stripchat.com/hc/en-us/articles/8290754598673-Flirting-Mode-Rules) (checked 17 December 2026).
+- Stripchat Help Centre — [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (My Show's Controls; "In public shows I do" and "In Private shows I also do"; activities appear in the Private menu; checked 29 December 2026).
+- Stripchat Help Centre — [How to get more traffic and become a successful Model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (selecting activities in the two show-activity fields; tips are guidelines, not guarantees; checked 29 December 2026).

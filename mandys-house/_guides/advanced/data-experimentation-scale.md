@@ -99,7 +99,7 @@ Example: October also adds a new late-night stream, so the month has 2 changes a
 ## One dashboard you will still update
 
 - One spreadsheet, one row per stream.
-- Columns: date, hours live, tokens, private minutes, new followers, returning viewers, notes.
+- Columns: date, start time, hours live, tokens, private minutes, new followers, returning viewers, notes.
 - A monthly summary tab: revenue, fees, profit, retention, churn.
 - Optionally, one chart of revenue per hour over time.
 

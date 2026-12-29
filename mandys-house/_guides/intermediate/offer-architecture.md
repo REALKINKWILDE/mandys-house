@@ -4,7 +4,7 @@ level: intermediate
 order: 2
 subtitle: "Design how money moves through your room, instead of hoping for tips."
 description: "Build an offer ladder from free chat to private shows, albums and Fan Club tiers, with a price, a description and one clear next step at each rung."
-reading_time: 13
+reading_time: 14
 related:
   - tokens-pricing-tip-menu
   - advanced-pricing
@@ -53,7 +53,7 @@ Stripchat lists private show rating among the StripScore factors, and viewers se
 
 #### A one-word request list for private shows
 
-A viewer in a private show may type slowly, stay quiet, or use a second language. A short list of 1-word requests gives them a quick way to choose, and keeps the session moving.
+A viewer in a private show may type slowly, stay quiet, or use a second language. A short list of 1-word requests gives them a quick way to choose, and keeps the session moving. The list is for private shows only, and it holds only the activities you offer.
 
 | Word | What it means | Where it is offered |
 | --- | --- | --- |
@@ -61,11 +61,13 @@ A viewer in a private show may type slowly, stay quiet, or use a second language
 | Close | Close framing on face and hands | Any private show |
 | Slow | Unhurried poses and turns | Any private show |
 | Music | A song the viewer picks | Any private show |
+| Dance | A short dance or a chair sway | Any private show |
+| Whisper | Soft voice near the microphone | Any private show |
 | Oil | Lotion on shoulders and collarbones, if you use it | Any private show |
 
 - **Announce the list before the timer starts.** Send it at the start of the show, or keep it in your Topic where a viewer can read it early.
-- **Define each word in 1 line you can deliver at any hour.** A word that appears on the list reads as an offer you will honour.
-- **Keep the list short.** Five or six words is easier to read than a paragraph on a phone.
+- **Define each word in 1 line you can deliver at any hour.** A word on the list reads as an offer you will honour. Add a word only for an activity you offer and are happy to perform.
+- **Keep the list short.** Six or seven words is easier to read than a paragraph on a phone.
 - **Add a word that stops an item**, such as "stop" or "pause". Say plainly that the word ends the item, with no explanation needed.
 - **Confirm the choice out loud before you begin**, so the item and the price match.
 - **Keep a private-only word off the public menu.** Stripchat's guidelines refer to items in your public or private Tip Menu, so a private-only item belongs in the private one.

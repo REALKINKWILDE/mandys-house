@@ -110,6 +110,18 @@ Thank the people who tipped before you close the room. A follow-up that names 1 
 
 Stripchat's mass message article sets the rules for a message to a group. The feature reaches only Fan Club subscribers and Friends. A paid message should carry photos or videos, up to 5 items, at a price you set. A paid message cannot follow another paid message, so alternate free and paid.
 
+### Example follow-up messages
+
+These are examples to adapt. Change the name and the detail, so the message does not read as a copy.
+
+| Send it | Example message |
+| --- | --- |
+| Thank a tipper (paid, with 1 photo or clip) | "Thank you, [Name]. The [detail] you tipped for was my favourite part of tonight. This photo is from after the stream." |
+| A regular who missed the stream (free) | "Hi [Name], I missed you tonight. I am live again on [day] at [time]. Come and say hello." |
+| After a private show (free) | "Thank you for the private show, [Name]. I liked [detail]. My next stream is [day] at [time], and you are welcome in the room." |
+
+Each example follows the rules above. Send 1 message a day at most, to Fan Club subscribers and Friends only. Attach the photo or clip to a paid message, and send a free message between 2 paid ones. Keep the wording warm, and promise nothing you cannot deliver.
+
 Message settings belong to the viewer. A viewer can choose to receive private messages only from Friends and Favorites. A Friend request cannot be withdrawn, and a refused request cannot be sent again. Send 1 request, then leave the answer with the viewer.
 
 ## Announce without spamming
