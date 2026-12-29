@@ -67,10 +67,10 @@ My.Club's rules govern your club page, your posts, your messages and your Reques
 - **My.Club public surfaces.** Profile photos, cover photos, teaser posts and stories must not contain nudity. A membership post or a secret post can hold the full set.
 - **My.Club promotion.** The rules prohibit advertising other content subscription sites, sites offering alternative payment methods, and fundraising sites. The prohibition covers links, text, logos, photos and video, which means a Stripchat mention in a caption can break the rule.
 - **My.Club behaviour.** The rules also prohibit promoting your club inside another creator's club, spam, asking users to cover personal expenses, arranging personal meetings and requesting personal information.
-- **Stripchat links.** Stripchat's Community Guidelines allow you to share your own social accounts, messaging platforms and your link-in-bio page. The same guidelines prohibit advertising other cam platforms, payment services and subscription sites.
+- **Stripchat links.** Stripchat's Community Guidelines allow you to share your own social accounts, messaging platforms and your link-in-bio page. The same guidelines prohibit advertising other cam platforms, payment services and subscription sites. They do not name My.Club.
 - **Stripchat payment.** Stripchat's Help Centre says payment other than tokens for platform activity is prohibited. My.Club's rules also prohibit offers to move a fan to an alternative payment method.
 
-Stripchat does not name My.Club in its list, and it does name subscription services. Treat a My.Club link in a Stripchat room, chat or profile as a risk to your account. Put the club link on a social account or a link-in-bio page instead. [Promoting your My.Club]({{ '/guides/myclub/myclub-promotion-referrals/' | relative_url }}) covers the safer routes.
+Stripchat's guidelines do not name My.Club, so no line in them says your club link is allowed or banned. Keep a My.Club link out of your Stripchat room: the room topic, the Tip Menu, chat and any on-screen overlay. A My.Club link can appear in the **Social links** field of a live Stripchat profile, because Stripchat renders that field itself, but no Stripchat page publishes that as permission. If a link already sits there, leave it while you ask Stripchat support in writing and keep the reply. Do not add a new one until support answers. Promote the club from your own social accounts and link-in-bio page. [Promoting your My.Club]({{ '/guides/myclub/myclub-promotion-referrals/' | relative_url }}) covers the safer routes.
 
 ## Should you run both?
 
@@ -107,7 +107,8 @@ Start with the [My.Club pathway hub]({{ '/guides/myclub/' | relative_url }}) if 
 - [ ] Content and document sync choices decided on purpose.
 - [ ] Followers and balance expected to stay on their own platform.
 - [ ] Social Links entry understood as a visible link, not a connection.
-- [ ] Stripchat room and chat free of My.Club links.
+- [ ] Stripchat room topic, Tip Menu, chat and on-screen overlays free of My.Club links.
+- [ ] Any My.Club link already in the Stripchat profile Social links field left in place while I ask support in writing and keep their reply, and no new link added until support answers.
 - [ ] My.Club page free of other subscription site links and mentions.
 - [ ] 5 conditions checked honestly, and a reason to wait accepted if 1 answer is no.
 - [ ] One handle, one link-in-bio page and 2 sets of records.
@@ -124,4 +125,5 @@ Start with the [My.Club pathway hub]({{ '/guides/myclub/' | relative_url }}) if 
 - My.Club — [Official club](https://my.club/myclub) (free posts removed, apart from teasers; checked 18 December 2026).
 - Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) and [Payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 17 December 2026).
 - Stripchat Help Centre — [Payment methods, frequency and minimums](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) and [Non-token payments](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
-- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) and [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [How does Stripchat work: guide for models and studios](https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 29 December 2026).

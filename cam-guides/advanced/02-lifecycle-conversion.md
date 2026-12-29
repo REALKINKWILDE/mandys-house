@@ -62,7 +62,7 @@ You can switch Personal Offers on in My Details. An active offer gives the viewe
 
 Read the counters in the Personal Offers panel. They show how many offers were shown and how many were activated. A low activation count is a fact about the offer, not about your worth. The [analytics guide]({{ '/guides/intermediate/analytics-experimentation/' | relative_url }}) shows how to compare one month with the next. Check the counters once a month, and change one thing at a time.
 
-Prepare one small paid step first. A clear Tip Menu with prices you will honour, and items you are happy to perform, does that work. Stripchat's Tip Menu article says you can list up to 50 activities and save 5 presets. The Broadcasting overview says the counter shows up to 30. Check the counter in My Show Controls before you build a longer list, as the [Tip Menu guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) explains.
+Prepare one small paid step first. A clear Tip Menu with prices you will honour, and items you are happy to perform, does that work. Stripchat's help articles give two different limits. The Tip Menu article says you can list up to 50 activities and save 5 presets. The Broadcasting overview and the Basic Tour for Models both say up to 30. Plan on the smaller figure, and check the signed-in counter in My Show Controls before you build a longer list. The [Tip Menu guide]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}) explains the counter check.
 
 ## Messages for each stage
 
@@ -136,6 +136,22 @@ Example: in one month, 100 new followers produce 8 first tips and 5 repeat tips.
 
 The step that already converts is the comfortable place to work. The largest drop is the useful place. Count the same 4 weeks each time, because small samples mislead. One strong night moves every number, and so does one quiet week. A drop at one stage is a question about that stage: [how to find out why members leave]({{ '/guides/advanced/retention-engineering/' | relative_url }}). If month 1 is still ahead of you, start with the [30-day launch plan]({{ '/guides/starter/30-day-launch-plan/' | relative_url }}) and count stages later.
 
+## If you have no dashboard yet: use public signals
+
+The Personal Offers counters and the six stage counts are the best source once your account has enough history to fill them. Use them when they are available.
+
+Before then, sort viewers by hand into the stages you can see. The sorting note above already holds the names, so the same note can carry a stage for each person. A phone note or a simple table with one row per viewer is enough:
+
+| Stage | What you write down |
+|---|---|
+| First visit | Username and the date of the first visit |
+| Return | The date of a second visit |
+| Tip | The date and what the tip was for |
+| Private | The date of the first private show |
+| Member | The date the person joined the Fan Club |
+
+Update the note after each stream, while the names are fresh. At the end of the month, count how many names sit in each stage and find the step where the fewest names moved forward. That is the step to work on, and it is the step the six counts would point to. When the Personal Offers counters are available, read them once a month beside the note. Until then, note who takes an offer when you mention it.
+
 ## Common mistakes
 
 - Treating every viewer in the same way.
@@ -159,8 +175,9 @@ The step that already converts is the comfortable place to work. The largest dro
 ## Sources
 
 - Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (checked 17 December 2026).
-- Stripchat Help Centre — [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (the Tip Menu counter shows up to 30 custom options; checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (up to 50 activities and 5 presets; checked 29 December 2026).
+- Stripchat Help Centre — [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (the Tip Menu counter shows up to 30 custom options; checked 29 December 2026).
+- Stripchat Help Centre — [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (the Tip Menu shows up to 30; checked 29 December 2026).
 - Stripchat Help Centre — [How to use Personal Offers](https://support.stripchat.com/hc/en-us/articles/32545004774289-How-to-use-Personal-Offers) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Stripchat Fan Club and how does it work](https://support.stripchat.com/hc/en-us/articles/4410734539665-What-is-Stripchat-Fan-Club-and-how-does-it-work) (checked 17 December 2026).
 - Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (checked 17 December 2026).

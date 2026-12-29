@@ -1,14 +1,14 @@
 ---
 title: "How to Rank Higher on Stripchat: StripScore"
-description: "How StripScore works and what moves your rank: the published factors, the 50 to 80% revenue share, the new-model promo, and where a small room can beat a big one."
+description: "How StripScore works and what moves your rank: the 50 to 80% weighting in StripScore, the new-model promo, and where a small room can beat a big one."
 related:
   - analytics-experimentation
   - tokens-pricing-tip-menu
   - build-your-profile
   - money-payouts-burnout
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 # 9. How to Rank Higher on Stripchat: StripScore
 

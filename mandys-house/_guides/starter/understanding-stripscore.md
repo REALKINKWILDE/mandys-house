@@ -3,7 +3,7 @@ title: "How to Rank Higher on Stripchat: StripScore"
 level: starter
 order: 9
 subtitle: "Use what Stripchat publishes about ranking."
-description: "How StripScore works and what moves your rank: the published factors, the 50 to 80% revenue share, the new-model promo, and where a small room can beat a big one."
+description: "How StripScore works and what moves your rank: the 50 to 80% weighting in StripScore, the new-model promo, and where a small room can beat a big one."
 reading_time: 9
 related:
   - analytics-experimentation
@@ -11,8 +11,8 @@ related:
   - build-your-profile
   - money-payouts-burnout
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 Stripchat uses a score called **StripScore** to rank models, and it does not publish the full formula. The official article lists the factors and gives a rough weight for revenue. A low score is not a judgement on you. The score is a working number built from recent activity, and it can rise over time. Stripchat does not publish the lookback window. This guide explains what Stripchat publishes, what the score cannot tell you, and what you can change. The [getting seen topic hub]({{ '/topics/getting-seen/' | relative_url }}) collects this guide with the discovery guides.
 

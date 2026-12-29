@@ -4,7 +4,7 @@ track: myclub
 pathway: myclub
 order: 5
 subtitle: "Understand each earning feature before you switch it on."
-description: "How each My.Club earning feature works: memberships, post types, tips, Request Menu, messages, paid fan photos, video calls, stories and the Digital Twin."
+description: "How each My.Club earning feature works: memberships, post types, tips, Request Menu, messages, paid fan photos, stories and the Digital Twin."
 reading_time: 14
 layout: guide-myclub
 related:
@@ -13,8 +13,8 @@ related:
   - tokens-pricing-tip-menu
   - myclub-pricing-bundles-tests
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 <p class="callout"><strong>Video Calls may be removed in the future.</strong> My.Club's official club page says the feature has been hidden and will be fully removed. The Help Centre still describes how to enable calls. Check Account Settings → Video Calls to see whether your account has it.</p>
 

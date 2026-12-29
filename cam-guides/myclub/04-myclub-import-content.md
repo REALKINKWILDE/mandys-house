@@ -7,7 +7,7 @@ related:
   - myclub-digital-twin
 date: 2026-12-17
 reviewed: 2026-12-18
-next_review: 2027-04-17
+next_review: 2027-04-18
 ---
 # 4. Importing Content to My.Club
 
