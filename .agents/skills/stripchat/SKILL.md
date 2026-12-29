@@ -92,6 +92,23 @@ publish and maintain.
   links and redirects when pages change, and turn reader feedback into briefs or backlog
   items. Periodically check for orphans, duplicates, stale dates and missing metadata.
 
+## Working in parallel
+
+- Give each parallel worker a disjoint file scope and tell it not to edit generated output.
+- One worker edits a given content file at a time. If two tasks touch the same file, the
+  later worker re-reads it before writing.
+- Each worker reports every file it changed and any claim it rejected. Combine and review
+  before running `npm run content:write`, `npm run format`, `npm run lint` and `npm run check`.
+
+## Quality gates before publishing
+
+- [ ] Every volatile platform fact was checked against the live official page on the date shown.
+- [ ] Quotations in operator notes carry the page title, heading, URL and checked date.
+- [ ] Timing guidance says when an item starts, how long it takes, queue order and what happens on a delay.
+- [ ] Expectations say what the buyer gets, what is excluded and what happens next.
+- [ ] Public pages carry no local file paths, internal IDs or raw research notes.
+- [ ] `npm run content:write`, `npm run format`, `npm run lint` and `npm run check` pass, and generated output is regenerated from source.
+
 ## Platform facts: summarize cautiously
 
 - Stripchat's official Help Center states the model token value as **$0.05 per token**. Use the official token-value article and verify it before publication.
@@ -202,6 +219,13 @@ rules, markup and caption examples: `references/guide-structure.md`.
   nothing.
 - **Photographs are atmosphere.** `alt=""` when decorative, an "Illustration: …"
   description when the frame is doing work.
+- **Checklists verify; they do not teach.** The closing `## Checklist` holds short,
+  testable `- [ ]` items that check what the page already explained. Do not introduce
+  new steps, prices, rules or warnings there. Keep Checklist last, immediately before
+  `## Sources`, and use no other task list on the page.
+- **No platform UI screenshots in published pages.** Describe the path in text or
+  redraw the screen as your own diagram.
+- **No emoji in guide prose or checklist items.** Use words.
 
 ## Style and structure
 

@@ -61,8 +61,8 @@ for wording you can use in chat.
 
 ## Non-nude Goal ladder
 
-A non-nude ladder sells attention, chat and performance. It works for every
-performer, and you can run it without removing any clothing.
+A non-nude ladder sells attention, chat and performance. You can run it without removing
+any clothing, so it fits a room of any kind.
 
 | Rung | Example tokens (USD) | What the viewer gets | Why it works | Your Goal text | Your tokens (USD) |
 | --- | --- | --- | --- | --- | --- |
@@ -82,6 +82,10 @@ any rung you are happy to perform.
 
 Only use this ladder if you perform nudity. Stop at the last rung you are happy to
 perform at any hour, and delete the rest.
+
+If your boundary is topless in public and full nudity in private, the
+[goal progression guide]({{ '/guides/intermediate/goal-progression/' | relative_url }}#example-themed-progressions)
+has a worked ladder with that boundary.
 
 | Rung | Example tokens (USD) | What the viewer gets | Why it works | Your Goal text | Your tokens (USD) |
 | --- | --- | --- | --- | --- | --- |

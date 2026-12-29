@@ -7,8 +7,8 @@ related:
   - longevity-sustainability
   - getting-discovered
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 # A1. Business Model & Long-Term Strategy
 
@@ -27,8 +27,8 @@ Eight lines cover the model:
 - **Revenue mix:** how money arrives, with proportions.
 - **Cost structure:** fixed costs such as internet and software; variable costs such as
   props and help.
-- **Moat:** why a viewer chooses you and stays. Persona, community, format and consistency
-  build one.
+- **Why viewers stay:** why a viewer chooses you again. Persona, community, format and
+  consistency build that reason.
 - **Visibility:** how a new viewer finds you, and the schedule that helps them find you
   again.
 - **Trend:** the one number you compare with your own last month, never with the top room.
@@ -121,7 +121,7 @@ Run the year as 4 quarters, roughly. Know which quarter you are in.
   selling, or a person who helps.
 - **Refine:** margins, retention and systems. Plan next year with real numbers.
 
-## Steer by 6 numbers
+## Decide with 6 numbers
 
 - **Revenue per hour.** This is the operating number. Stripchat's StripScore article says
   revenue roughly accounts for 50 to 80% of the score, and the
@@ -133,6 +133,31 @@ Run the year as 4 quarters, roughly. Know which quarter you are in.
 - **Effective hourly profit:** net profit ÷ all hours worked.
 
 Learn how to [track monthly numbers and reserves]({{ '/guides/intermediate/financial-management/' | relative_url }}) in the financial management guide.
+
+## If you have no dashboard yet: use public signals
+
+The earnings statistics page is the best source for these six numbers once your account has enough history to fill it. Use it when it is available, and copy the monthly figures into your own file.
+
+Until then, track public signals from the room:
+
+- Returning chat names, with the dates you saw them.
+- Who tips, who requests a private show, and who asks about the Fan Club.
+- The start times and show themes that bring viewers back.
+- Follower and member changes you can see on your profile and your Fan Club list.
+- Repeat viewers you recognise from the chat.
+
+One short table maps each of the six numbers to what you can write while you wait:
+
+| Number | While you have no earnings data |
+|---|---|
+| Revenue per hour | Write "unmeasured". Do not estimate it |
+| Recurring revenue | Count the members on your Fan Club list and note their tiers |
+| Churn | Write the names of members who did not renew |
+| Average transaction value | Note who spends and how often. Leave the figure unmeasured |
+| Returning-viewer rate | Count the returning names in your note against the names you greeted |
+| Effective hourly profit | Record your hours and costs. Leave the figure unmeasured |
+
+Keep the note in a phone note or a simple table, and fill it in after each stream while the names are fresh. The habit matters more than the first few rows. Writing the note each week is what makes the six numbers usable later, and the [30-day launch plan]({{ '/guides/starter/30-day-launch-plan/' | relative_url }}) builds the same weekly habit.
 
 ## Fix the bottleneck, not your favourite task
 
@@ -182,7 +207,7 @@ If you are still in month 1, [start with the 30-day launch plan]({{ '/guides/sta
 - [ ] Revenue mix targets set.
 - [ ] Tip Menu lists only items I would happily perform on a bad day.
 - [ ] Visibility route and consistent schedule written down.
-- [ ] Own 4-week trend recorded each week.
+- [ ] 4-week trend recorded each week.
 - [ ] Weekly and monthly reviews scheduled.
 - [ ] Current bottleneck named.
 - [ ] Risk and buffer plan in place.

@@ -1,5 +1,5 @@
 ---
-title: "Meeting someone from the internet"
+title: "Meeting someone from the internet for the first time"
 description: "How to vet, plan and leave a first meeting with someone from the internet: venue, check-ins, money, drink safety and an exit you control."
 related:
   - legal-privacy-safety
@@ -7,8 +7,8 @@ related:
   - collaborating-in-person
   - touring-events-and-scale
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 # 1. Meeting someone from the internet for the first time
 
@@ -22,13 +22,13 @@ All three need the same preparation. The first rule is the one people skip.
 
 {:.steps}
 
-1. **Decide what the meeting is** before you agree to it: a date, a collaboration or a business meeting.
-2. **Screen the person** and confirm that they are who they say they are.
-3. **Choose the venue and the time** for a clean exit, not for their convenience.
-4. **Tell someone** where you will be, with whom, and when to expect contact.
-5. **Settle the money rules** in advance, so nothing is negotiated at the table.
-6. **Decide how you leave**, and use that plan the moment something feels wrong.
-7. **Debrief afterwards**, while the details are still fresh.
+1. **Decide what the meeting is** before you agree to it: a date, a collaboration or a business meeting ([the four questions](#decide-what-the-meeting-is-before-you-agree)).
+2. **Screen the person** and confirm that they are who they say they are ([screening](#screen-before-you-agree)).
+3. **Choose the venue and the time** for a clean exit, not for their convenience ([the venue](#choose-the-venue-as-the-person-who-has-to-leave)).
+4. **Tell someone** where you will be, with whom, and when to expect contact ([your check-in](#tell-someone-properly)).
+5. **Settle the money rules** in advance, so nothing is negotiated at the table ([money rules](#money-the-rules-that-keep-you-safe)).
+6. **Decide how you leave**, and use that plan the moment something feels wrong ([leaving](#leaving-the-meeting)).
+7. **Debrief afterwards**, while the details are still fresh ([after the meeting](#after-the-meeting)).
 
 ## The platform rule comes first
 

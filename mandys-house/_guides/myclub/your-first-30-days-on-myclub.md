@@ -14,7 +14,7 @@ related:
   - myclub-payouts-fees
 date: 2026-12-17
 reviewed: 2026-12-18
-next_review: 2027-06-17
+next_review: 2027-06-18
 ---
 <p class="callout"><strong>Video Calls may be removed in the future.</strong> My.Club's official club page says the feature has been hidden and will be fully removed. The Help Centre still describes how to enable calls. Check Account Settings → Video Calls to see whether your account has it.</p>
 

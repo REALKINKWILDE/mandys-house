@@ -14,7 +14,7 @@ related:
   - myclub-promotion-referrals
 date: 2026-12-17
 reviewed: 2026-12-18
-next_review: 2027-03-17
+next_review: 2027-03-18
 ---
 <p class="callout"><strong>Video Calls may be removed in the future.</strong> My.Club's official club page says the feature has been hidden and will be fully removed. The Help Centre still describes how to enable calls. Check Account Settings → Video Calls to see whether your account has it.</p>
 

@@ -1,14 +1,14 @@
 ---
 title: "How to Rank Higher on Stripchat: StripScore"
-description: "How StripScore works and what moves your rank: the published factors, the 50 to 80% revenue share, the new-model promo, and where a small room can beat a big one."
+description: "How StripScore works and what moves your rank: the 50 to 80% weighting in StripScore, the new-model promo, and where a small room can beat a big one."
 related:
   - analytics-experimentation
   - tokens-pricing-tip-menu
   - build-your-profile
   - money-payouts-burnout
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 # 9. How to Rank Higher on Stripchat: StripScore
 
@@ -62,6 +62,31 @@ Revenue per hour divides earnings by broadcast hours, and it is not a viewer cou
 Here is the arithmetic: a 2-hour stream that earns 200 tokens averages 100 tokens an hour. A 5-hour stream that earns the same 200 tokens averages 40 tokens an hour. At the stated value of USD 0.05 per token, those averages are USD 5 and USD 2 an hour. Neither figure is a forecast for your room. The [revenue per hour calculator]({{ '/tools/revenue-per-hour/' | relative_url }}) converts a token total and a number of hours into that figure.
 
 Stripchat's earning statistics page averages your hourly income over your last 30 hours of streaming. Strong hours raise that average, and empty hours lower it. This does not prove that short streams rank higher, and Stripchat publishes no ideal session length. The denominator still matters, so ending a session that has earned nothing for a long stretch is a reasonable decision, not a ranking trick. The [money, payouts, taxes and burnout]({{ '/guides/starter/money-payouts-burnout/' | relative_url }}) guide covers revenue per hour and how tokens become cash.
+
+## Small tips and StripScore
+
+Ten 10-token tips and one 100-token tip have the same weight in the published description
+of StripScore. Stripchat's StripScore article says revenue roughly accounts for 50 to 80%
+of the score. Stripchat's earnings page says the hourly income figure comes from the
+number of tokens you earned in your last 30 hours of broadcasts. Neither page lists tip
+count or chat activity as a factor. So both examples add 100 tokens, USD 5.00, to the same
+revenue input.
+
+The next 3 points are our reading of those two articles. Stripchat publishes no formula
+for them.
+
+- **Small tips help through the total.** Every token counts once, whatever its size. Ten
+  10-token tips are 100 tokens in the room, the same as one 100-token tip.
+- **Small tips can start a spending habit.** A first payment at 10 tokens is easier to make
+  than a first payment at 100. A viewer who has paid once may pay again. A visible
+  reaction to a menu item shows the next viewer that the room responds.
+- **Many tiny tips in a quiet hour add only their total.** If 2 hours earn 200 tokens from
+  20 small tips, the average is 100 tokens an hour. The average counts tokens and hours,
+  not tips. An hour that earns nothing still pulls the 30-hour average down.
+
+So small tips are not a ranking trick. In this reading, they are one way to keep tokens
+arriving and to give a viewer a first step. The token total over the 30 hours is what the
+published revenue input measures.
 
 ## Why a small room can beat a big one
 
@@ -143,9 +168,9 @@ Compare yourself with your own numbers from last week, because that is the only 
 
 ## Sources
 
-- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).
+- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 29 December 2026).
 - Stripchat Help Centre — [What is a promo period for new models](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (checked 17 December 2026).
-- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 29 December 2026).
 - Stripchat Help Centre — [What's Private show rating and how to get it](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (checked 17 December 2026).
 - Stripchat Help Centre — [Creating a gallery](https://support.stripchat.com/hc/en-us/articles/4410728031889-Creating-a-gallery) (checked 17 December 2026).
 - Stripchat Help Centre — [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (checked 17 December 2026).

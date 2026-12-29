@@ -11,10 +11,10 @@ related:
   - lifecycle-conversion
   - business-model-strategy
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
-Models who build a long career do not sprint hardest in the first year. They avoid burnout, keep boundaries that hold, and build options outside the room.
+You do not build a long career by sprinting hardest in the first year. You avoid burnout, keep boundaries that hold, and build options outside the room.
 
 ## The quiet room is normal
 
@@ -28,7 +28,7 @@ Some models get lucky early. A clip travels, a regular arrives with tokens, a go
 
 Luck is not a measure of beauty or effort.
 
-There is no single way to be attractive. Viewers search for different body types, ages, styles and interests. Every body type has an audience, and a feature you feel unsure about may be the reason someone searches for you. Performer communities describe the same thing: viewers appreciate different bodies, and confidence on camera matters.
+There is no single way to be attractive. Viewers search for different body types, ages, styles and interests. Every body type has an audience, and a feature you feel unsure about may be the reason someone searches for you.
 
 What you control is smaller and steadier: be ready, be findable, be present, return next week.
 
@@ -40,8 +40,6 @@ Comparing yourself with another model is natural. The comparison is not fair to 
 - A post shows the highlight. The quiet weeks stay off the internet.
 - Their rank and their following say nothing about what you can build.
 - Different niches attract different audiences.
-
-Social comparison drains performers, and posts show highlights, not the whole picture.
 
 When the urge comes, close the other room and open your own numbers. Compare your week with your own last 4 weeks.
 
@@ -83,7 +81,7 @@ Some performers work with a chronic condition, a disability, limited energy, car
 
 - **Treat the 6-hour shift as advice, not a rule.** Stripchat's traffic article recommends shifts of at least 6 hours. We recommend a shorter shift you can repeat when 6 hours is not available to you.
 - **Build the frame around the position you keep.** Set the camera, light and screen for the chair, bed or seat you actually use. Leave the setup in place between streams.
-- **Lower the chat load before you need to.** In My Show Controls, who can chat can be limited to registered users with verified email addresses, or to users who have bought tokens or subscriptions. You can also hide Grey users' messages, filter up to 300 blocked words and phrases, and appoint Knights.
+- **Lower the chat load before you need to.** In My Show Controls, you can limit chat to registered users with verified email addresses, or to users who have bought tokens or subscriptions. You can also hide Grey users' messages, filter up to 300 blocked words and phrases, and appoint Knights.
 - **Set a minimum duration.** A minimum duration on Private and Exclusive Private shows keeps the agreed tokens if a viewer ends the show early. Stripchat says it does not apply when there is a technical issue.
 - **Bank content on a good day.** You can record your public, Group, Ticket and Spy shows, up to 40 minutes per day. The clips give you something to post on a day you cannot stream.
 - **Use typed text as part of the room.** Custom panels hold text that stays on screen. Message Translation turns viewers' messages into your language, but it does not translate your replies.
@@ -105,15 +103,17 @@ The [disabled and chronically ill models guide]({{ '/guides/intermediate/disable
 
 A quiet stretch can make you avoid the room. Do not decide your future on your worst week. Take a real pause first.
 
-Then return in small steps:
+Then return in small steps over 7 days.
 
-1. **Day 1: rest.** No analytics, no scrolling other rooms.
-2. **Day 2: notes.** Write 3 lines: what worked, what drained you, what changes.
-3. **Day 3: tidy one thing.** A thumbnail, a cover, a Topic, or a Tip Menu item you resent. Remove the item, or add one you would happily perform.
-4. **Day 4: short stream.** 60 to 90 minutes at your usual time. Energy over length.
-5. **Day 5: your people.** Tell regulars when you are next on, and ask them to add you to Favorites ([retention and community]({{ '/guides/starter/retention-community/' | relative_url }})).
-6. **Day 6: repeat.** Same time, same length. Familiarity does the work.
-7. **Day 7: review.** Compare with your own last 4 weeks.
+{:.steps}
+
+1. **Rest.** No analytics, no scrolling other rooms.
+2. **Write 3 lines of notes:** what worked, what drained you, what changes.
+3. **Tidy one thing.** A thumbnail, a cover, a Topic, or a Tip Menu item you resent. Remove the item, or add one you would happily perform.
+4. **Stream for 60 to 90 minutes** at your usual time. Energy over length.
+5. **Tell regulars when you are next on**, and ask them to add you to Favorites ([retention and community]({{ '/guides/starter/retention-community/' | relative_url }})).
+6. **Repeat** at the same time and the same length. Familiarity does the work.
+7. **Review your own last 4 weeks.**
 
 Coming back is the skill. Some viewers drift away and return later, and a returning regular is worth more than one busy night ([lifecycle and conversion]({{ '/guides/advanced/lifecycle-conversion/' | relative_url }})).
 

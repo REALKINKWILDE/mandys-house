@@ -4,15 +4,15 @@ level: intermediate
 order: 4
 subtitle: "Build a picture and a sound that hold up, and a stream that does not fail."
 description: "What viewers see before they click: light on the face, camera angle, framing, phone limits, microphone checks and the camera check before you go live."
-reading_time: 10
+reading_time: 13
 related:
   - equipment-tech-setup
   - first-broadcast
   - analytics-experimentation
   - build-your-profile
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 We recommend you fix the sound before you buy a camera. Stripchat's StripScore article lists stream quality, a turned-on microphone and an uploaded background among its factors. This guide covers each part in the order a viewer notices a problem.
 
@@ -90,15 +90,69 @@ Run this before every stream, at the camera preview rather than the room.
 
 {:.steps}
 
-1. **Light.** Is your face brighter than the wall behind it?
-2. **Angle.** Is the lens at your eye line, with a little wall at the top of the frame?
-3. **Framing.** Are your face and hands in shot in the pose you use most?
-4. **Background.** Scan the frame edges for wires, cups, clothes and bins.
-5. **Colour.** Can you see your one recognisable colour?
-6. **Sound.** Say your opening line, watch the meter and listen on headphones for echo.
-7. **Grid.** Open the room logged out and check the tile as a stranger sees it.
+1. **Light your face.** Is your face brighter than the wall behind it?
+2. **Set the angle.** Is the lens at your eye line, with a little wall at the top of the frame?
+3. **Check the framing.** Are your face and hands in shot in the pose you use most?
+4. **Check the background.** Scan the frame edges for wires, cups, clothes and bins.
+5. **Check the colour.** Can you see your one recognisable colour?
+6. **Check the sound.** Say your opening line, watch the meter and listen on headphones for echo.
+7. **Check the grid.** Open the room logged out and check the tile as a stranger sees it.
 
 The [chat guide]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) covers what to say when the room is quiet. For a shorter list, the first broadcast guide runs [the five-minute check before you go live]({{ '/guides/starter/first-broadcast/' | relative_url }}) step by step.
+
+## Keep the live preview active
+
+The preview is the picture a browsing viewer sees before the click. A room that looks still reads as empty. These points are our recommendations for the minutes between Goals.
+
+### Camera, light and contrast
+
+- Frame from the chest up, so your face fills the tile. A wide shot of the room leaves a small face at grid size.
+- Separate your hair and shoulders from the wall. A back light, a curtain or a darker chair does that work.
+- Keep 1 bright colour in the frame. A lamp, a cushion, a robe or a mug is enough.
+- Put extra light on the prop, not only on your face. A small lamp on the prop makes the theme clear at small size.
+- Move the camera closer for a pose. Do not widen the shot to show the whole room.
+
+### Poses that read at grid size
+
+- **Lean in.** Rest your forearms forward, tilt your head and look into the lens. A face close to the lens reads faster than a full body.
+- **Turn 45 degrees.** Look back over your shoulder for a pose. The angle gives the frame depth.
+- **Put 1 hand near your face.** Hair, glasses, a mug or lip gloss gives the frame something to do.
+- **Sit tall between poses.** A slumped shoulder makes the room look empty.
+
+### Hold each pose
+
+- Hold a good pose for a slow count of 5. Give the room time to see it before you move.
+- Say the move before you make it, such as "I am turning to the lamp". Then hold the new frame.
+- Keep your eyes on the lens while you hold. A look down at the keyboard shows the top of your head.
+- Change 1 thing every 8 to 10 minutes, even in a busy room. A viewer who looks twice should see a different frame.
+
+### Props
+
+- Choose 1 prop for the theme you are running. A mug, a book, a hair clip or a cushion works.
+- Keep the prop in frame, at shoulder height or closer to your face.
+- Choose a prop you can lift with 1 hand. Your face stays in the frame while you use it.
+- Put other props behind the camera. Stripchat's camera and room article says to place anything you want out of the frame behind the camera.
+- Move 1 prop at a time. 2 props in the frame split the viewer's attention.
+
+### Place the chat under the lens
+
+- Move the browser window so the chat panel sits directly under the lens. A second screen works too, with the chat at eye level.
+- Reading chat then keeps your eyes near the lens.
+- Keep replies short and look up after each one. A long stare down at the window reads as an empty chair.
+
+### A 60-second visual reset for a quiet room
+
+When the chat goes quiet, change the picture before you change the words. Do not say the room is quiet. Run this sequence once, then continue the show.
+
+{:.steps}
+
+1. **Change 1 thing in the picture.** Lean in, let your hair down, move the lamp or lift the prop.
+2. **Hold the new frame for a count of 5** with your eyes on the lens.
+3. **Change the sound.** Start a new track and nod along with it.
+4. **Ask 1 easy question** with 2 answers, such as "hair up or hair down". Say it once, then watch chat.
+5. **Wait 30 seconds before the next change.** A frame that changes every few seconds looks busy, not lively.
+
+Run the full reset when the chat has been silent for 5 minutes. Between resets, 1 small change every 8 to 10 minutes is enough. The [chat guide]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) has more questions for a quiet room.
 
 ## Use an encoder
 
@@ -188,6 +242,8 @@ Start with the symptom, work through the checks in order, and stop when the stre
 - Overlays that cover the part viewers came to see.
 - Mixing warm and cool lights.
 - Checking the preview only in the dashboard, never in the grid.
+- Sitting still with your eyes on the keyboard.
+- Props for the theme out of shot, or a cluttered frame with several props.
 
 ## Checklist
 
@@ -198,6 +254,9 @@ Start with the symptom, work through the checks in order, and stop when the stre
 - [ ] Room checked in the grid while logged out.
 - [ ] Encoder scenes built; bitrate sustainable.
 - [ ] Wired connection and a fallback ready.
+- [ ] Chat panel sits directly under the lens.
+- [ ] Theme prop in frame, and other props behind the camera.
+- [ ] A 60-second reset ready for a quiet room.
 - [ ] Camera check and 60-second test before going live.
 
 ## Sources

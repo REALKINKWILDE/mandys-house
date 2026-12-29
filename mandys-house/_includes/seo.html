@@ -40,6 +40,15 @@
   {%- assign seo_is_article = true -%}
 {%- endif -%}
 {%- comment -%}
+  Modified date: guides read `updated`, then their own `reviewed` date, then
+  the publish `date`, matching the visible byline. Posts and other pages keep
+  `updated` then `date`.
+{%- endcomment -%}
+{%- assign seo_modified = page.updated | default: page.date -%}
+{%- if page.collection == 'guides' -%}
+  {%- assign seo_modified = page.updated | default: page.reviewed | default: page.date -%}
+{%- endif -%}
+{%- comment -%}
   articleSection: guides on the safety and My.Club tracks have no `category` or
   `level`, so fall back to the track name the page visibly belongs to.
 {%- endcomment -%}
@@ -108,10 +117,10 @@
   {%- if page.date %}
     <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
   {%- endif %}
-  {%- if page.updated or page.date %}
+  {%- if seo_modified %}
     <meta
       property="article:modified_time"
-      content="{{ page.updated | default: page.date | date_to_xmlschema }}"
+      content="{{ seo_modified | date_to_xmlschema }}"
     >
   {%- endif %}
 {%- else %}
@@ -222,7 +231,7 @@
         "headline": {{ page.title | jsonify }},
         "description": {{ seo_description | jsonify }},
         "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
-        "dateModified": {{ page.updated | default: page.date | date_to_xmlschema | jsonify }},
+        "dateModified": {{ seo_modified | date_to_xmlschema | jsonify }},
         "author": {"@id": {{ seo_person_id | jsonify }}},
         "publisher": {"@id": {{ seo_org_id | jsonify }}},
         "mainEntityOfPage": {"@type": "WebPage", "@id": {{ seo_canonical | jsonify }}},

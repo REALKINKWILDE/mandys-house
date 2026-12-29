@@ -11,8 +11,8 @@ related:
   - offer-architecture
   - legal-privacy-safety
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 Flirting Mode is Stripchat's non-nude mode for public shows. You switch it on at My Profile > Flirting Mode, and you can switch it off at any time. While it is on, nudity and sexual activity leave the public room. They stay available in the paid and private parts of your profile that the rules list.
 
@@ -40,7 +40,7 @@ Stripchat's broadcast resolution article lists 3 browser settings: Widescreen 86
 - **Find your current resolution** in the broadcasting page menu before you go live.
 - **Use an encoder or device that reaches 720p** if the browser list stops below it. OBS is the route Stripchat names for higher quality.
 - **Check the picture after any change**, because a lower preset may look fine on a laptop and soft on a phone.
-- **Keep the quality stable**, because a stream that drops below 720p may not meet the mode.
+- **Keep the quality stable**, because a stream that drops below 720p falls below that level.
 
 ## Rules for the public show
 

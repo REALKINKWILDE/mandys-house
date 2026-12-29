@@ -2,7 +2,8 @@
 layout: page
 title: "Stripchat glossary for models"
 subtitle: "The platform terms used on this site, in plain English."
-description: "Stripchat terminology explained in plain English: tokens, StripScore, StripPoints, private shows, Fan Club, chargebacks and more."
+description: "Stripchat terminology explained in plain English: tokens, StripScore, StripPoints, private shows, Fan Club, show activities, chargebacks and more."
+date: 2026-12-17
 permalink: /resources/glossary/
 eyebrow: "Reference"
 wide: true
@@ -19,8 +20,8 @@ next_steps:
     url: "/resources/faq/"
     note: "Short answers on money, safety, equipment and getting seen."
 ---
-Platform vocabulary is half the barrier when you are new. This is the working definition I
-use throughout the guides. Where something is platform-specific and changeable, I say so —
+Platform vocabulary is half the barrier when you are new. This is the working definition we
+use throughout the guides. Where something is platform-specific and changeable, we say so —
 Stripchat's own Help Centre is always the final word.
 
 <div class="resources-tools" data-glossary-toolbar>
@@ -125,9 +126,9 @@ Stripchat's own Help Centre is always the final word.
   items say what happens, not just what it costs — "spin the wheel (30 tk)" is clearer than
   "wheel — 30 tk". The
   <a href="{{ '/resources/tip-menu-templates/' | relative_url }}">Tip Menu templates</a> show
-  four menus priced in tokens, and the
-  <a href="{{ '/tools/tip-menu-builder/' | relative_url }}">Tip Menu builder</a> loads them
-  into an editable list.</dd>
+  six example menus priced in tokens, and the
+  <a href="{{ '/tools/tip-menu-builder/' | relative_url }}">Tip Menu builder</a> loads the
+  four tiered menus into an editable list.</dd>
 
   <dt id="goal">Goal</dt>
   <dd>A visible target viewers can tip toward. It gives a room a shared purpose and makes
@@ -185,8 +186,11 @@ Stripchat's own Help Centre is always the final word.
 
   <dt id="record-show">Record Show</dt>
   <dd>The switch in My Show Controls that lets viewers record your public show at a price
-  per minute you set. A camera icon marks who is recording, the recording stops for everyone
-  when a Private starts, and the top quality is 720p. The
+  per minute you set. A camera icon marks who is recording. The same switch covers Private
+  and Exclusive Private recording, so a Private or Exclusive Private show can be recorded when
+  it is on, and in an Exclusive Private show only the viewer keeps a copy. The public
+  recording stops for everyone when a Private starts, nobody can download a recording to a
+  device, and the top quality is 720p. The
   <a href="{{ '/resources/recordings-and-consent/' | relative_url }}">recordings and consent
   reference</a> covers the switch, the limits and consent.</dd>
 
@@ -267,6 +271,17 @@ Stripchat's own Help Centre is always the final word.
   video of the real show. The
   <a href="{{ '/guides/intermediate/seasonal-and-special-categories/' | relative_url }}">special categories guide</a>
   walks through the application.</dd>
+
+  <dt id="show-activities">Show activities <span id="willingness-filters">(Willingness filters)</span></dt>
+  <dd>The two fields in My Show's Controls on the broadcasting page: <strong>In public shows
+  I do</strong> and <strong>In Private shows I also do</strong>. The first lists activities you
+  perform in all types of shows. The second lists activities you perform only in Private or
+  Exclusive Private shows, and you can add your own custom activities there. Viewers can
+  filter rooms by these activities; the browse filter group is called Willingness. Stripchat
+  says the activities you select also appear in your Private menu, where a viewer can request
+  them. List only what you really offer, and keep private-only items off the public list. The
+  <a href="{{ '/guides/starter/build-your-profile/' | relative_url }}">profile guide</a>
+  covers the fields and how they differ from Interests, Custom Tags and Stream Specifics.</dd>
 
   <dt id="flirting-mode">Flirting Mode</dt>
   <dd>Stripchat's non-nude mode for public shows, switched on at My Profile &gt; Flirting
@@ -479,5 +494,52 @@ Stripchat's own Help Centre is always the final word.
 
 <p class="callout"><strong>One caveat.</strong> Platform terms, thresholds and feature
 names change. If a definition here conflicts with Stripchat's current documentation, the
-documentation wins — and please <a href="{{ '/contact/' | relative_url }}">tell me</a> so I
+documentation wins — and please <a href="{{ '/contact/' | relative_url }}">tell us</a> so we
 can fix it.</p>
+
+## Sources
+
+Stripchat Help Centre articles, each checked 17 December 2026 unless a later date is shown:
+
+- [How much is a Stripchat token price: value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (USD 0.05 per token for models; checked 17 December 2026).
+- [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (average above 55% of user spending; checked 17 December 2026).
+- [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (revenue accounts for roughly 50–80% of the score; checked 17 December 2026).
+- [Stripchat affiliate program and referral system](https://support.stripchat.com/hc/en-us/articles/4410734349585-Stripchat-affiliate-program-and-referral-system) (20% of fan token purchases; the one-time reward; links may not be posted in room chat or on your profile; checked 17 December 2026).
+- [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (up to 5 saved presets; you are obliged to perform an activity once tipped for it; checked 17 December 2026).
+- [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (menus, goals and agreed shows; checked 17 December 2026).
+- [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (up to 5 Goals queued; Topic; checked 17 December 2026).
+- [What is Epic goal?](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (from 2,000 tokens; visible while you are offline; checked 17 December 2026).
+- [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (the Record Show switch covers Private and Exclusive Private; 720p; viewer copy in an Exclusive Private; no download to a device; checked 29 December 2026).
+- [How to allow users to record your public shows?](https://support.stripchat.com/hc/en-us/articles/4410740160785-How-to-allow-users-to-record-your-public-shows) (the Record Show switch; checked 17 December 2026).
+- [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (visible after 10 ratings; 4 to 5; past 6 months; checked 17 December 2026).
+- [What is Stripchat Private show?](https://support.stripchat.com/hc/en-us/articles/4410740312721-What-is-Stripchat-Private-show) (spies; checked 17 December 2026).
+- [What is an Exclusive Private show?](https://support.stripchat.com/hc/en-us/articles/4410740151057-What-is-an-Exclusive-Private-show) (no spies; Cam2Cam option; checked 17 December 2026).
+- [What is Stripchat c2c (Cam2Cam) show?](https://support.stripchat.com/hc/en-us/articles/4410727983121-What-is-Stripchat-c2c-Cam2Cam-show) (8 to 250 tokens per minute; checked 17 December 2026).
+- [What is the Spy show?](https://support.stripchat.com/hc/en-us/articles/4410740305809-What-is-the-Spy-show) (15 seconds free; 4 to 60 tokens per minute; checked 17 December 2026).
+- [What is Stripchat Spy mode and how to use it?](https://support.stripchat.com/hc/en-us/articles/4410734311441-What-is-Stripchat-Spy-mode-and-how-to-use-it) (block for being away from the camera; checked 17 December 2026).
+- [What is minimum duration?](https://support.stripchat.com/hc/en-us/articles/4410734303377-What-is-minimum-duration) (checked 17 December 2026).
+- [How to use Personal Offers](https://support.stripchat.com/hc/en-us/articles/32545004774289-How-to-use-Personal-Offers) (2 consecutive days; 30% discount; 7 days to accept; checked 17 December 2026).
+- [Flirting Mode Rules](https://support.stripchat.com/hc/en-us/articles/8290754598673-Flirting-Mode-Rules) (checked 17 December 2026).
+- [VTubers Category Streaming Rules](https://support.stripchat.com/hc/en-us/articles/40462076360081-VTubers-Category-Streaming-Rules) (checked 17 December 2026).
+- [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (up to 7 tags of 25 characters; checked 17 December 2026).
+- [What are Stream Specifics?](https://support.stripchat.com/hc/en-us/articles/4410734287889-What-are-Stream-Specifics) (checked 17 December 2026).
+- [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (My Show's Controls; "In public shows I do" and "In Private shows I also do"; activities appear in the Private menu; checked 29 December 2026).
+- [How to get more traffic and become a successful Model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (selecting activities in the two show-activity fields; checked 29 December 2026).
+- [What is a promo period for new models?](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (up to 30 days and 80 streaming hours; checked 17 December 2026).
+- [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (3-Hour Contest; Monthly Contest; checked 17 December 2026).
+- [Kings and top tippers in your room](https://support.stripchat.com/hc/en-us/articles/4410734421393-Kings-and-top-tippers-in-your-room) (0 to 500 tokens; changed while offline; checked 17 December 2026).
+- [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (up to 25; consent first; checked 17 December 2026).
+- [How to filter words and phrases in your chat](https://support.stripchat.com/hc/en-us/articles/4410727680657-How-to-filter-words-and-phrases-in-your-chat) (up to 300 words or phrases; checked 17 December 2026).
+- [How to auto-translate messages in public and private chats?](https://support.stripchat.com/hc/en-us/articles/6709088572177-How-to-auto-translate-messages-in-public-and-private-chats) (checked 17 December 2026).
+- [Restricting the chat to specific users](https://support.stripchat.com/hc/en-us/articles/4410727792657-Restricting-the-chat-to-specific-users) (who can chat; checked 17 December 2026).
+- [Hiding Grey users' messages](https://support.stripchat.com/hc/en-us/articles/4410727797777-Hiding-Grey-users-messages) (may reduce chat activity; checked 17 December 2026).
+- [Silencing Guests](https://support.stripchat.com/hc/en-us/articles/4410727816209-Silencing-Guests) (checked 17 December 2026).
+- [What is Account Holder?](https://support.stripchat.com/hc/en-us/articles/26434531269521-What-is-Account-Holder) (checked 17 December 2026).
+- [How to set up Plasma Streaming](https://support.stripchat.com/hc/en-us/articles/37851042194833-How-to-set-up-Plasma-Streaming) (device recommendations; checked 17 December 2026).
+
+My.Club Help Centre articles, each checked 17 December 2026:
+
+- [How much of the money I earn do I get to keep?](https://help.my.club/hc/en-us/articles/4405385899409-How-much-of-the-money-I-earn-do-I-get-to-keep) (80% of membership fees, tips and content sold through messages; checked 17 December 2026).
+- [Can I offer extra content?](https://help.my.club/hc/en-us/articles/10722889660433-Can-I-offer-extra-content) (Request Menu; checked 17 December 2026).
+- [My Club rules](https://help.my.club/hc/en-us/articles/4407820465425-My-Club-rules) (the Dream Goal exception; checked 17 December 2026).
+- [What is Digital Twin?](https://help.my.club/hc/en-us/articles/23071487851409-What-is-Digital-Twin) (checked 17 December 2026).

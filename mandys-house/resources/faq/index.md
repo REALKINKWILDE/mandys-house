@@ -3,6 +3,7 @@ layout: page
 title: "Stripchat FAQ for new models"
 subtitle: "Short answers to the things that come up first."
 description: "Straight answers to the questions new Stripchat models ask most: earnings, hours, safety, payouts, tax, equipment, getting seen and what month one is really like."
+date: 2026-12-17
 permalink: /resources/faq/
 eyebrow: "FAQ"
 wide: true
@@ -47,9 +48,8 @@ next_steps:
   <div class="faq__body">
     <p>Anyone who gives you a number without knowing your body, market, schedule and
     willingness to do private shows is guessing. The honest answer is that month one is
-    usually quiet, revenue per hour matters more than hours broadcast, and the models who
-    do well are the ones who treat it as a business with a schedule rather than a lottery
-    ticket.</p>
+    usually quiet. Revenue per hour matters more than hours broadcast. The work goes
+    better when you treat it as a business with a schedule.</p>
     <p>What you <em>can</em> control: a complete profile, a described tip menu, a clear
     goal, decent audio, and showing up on a rhythm. Those are the inputs.</p>
   </div>
@@ -195,8 +195,8 @@ next_steps:
   <summary>Can I refuse a request?</summary>
   <div class="faq__body">
     <p>Always, and without apologising. "Not my thing — here is what I do instead" is a
-    complete sentence. Models who enforce boundaries cleanly keep rooms longer than models
-    who get talked into things they resent. The
+    complete sentence. You keep a room longer when you enforce a boundary cleanly than
+    when you let someone talk you into something you resent. The
     <a href="{{ '/guides/intermediate/chat-moderation/' | relative_url }}">chat moderation guide</a>
     has scripts for saying no once and moving on.</p>
   </div>
@@ -246,7 +246,7 @@ next_steps:
   <summary>Do I need to be on other platforms too?</summary>
   <div class="faq__body">
     <p>Not to start. Multistreaming sounds efficient and usually costs you quality and
-    chat attention. Get one platform working before you split your focus. The guides here
+    chat attention. Make one platform work before you split your focus. The guides here
     treat Stripchat as the live platform and My.Club as a separate subscription platform;
     no other camsite is covered. Read
     <a href="{{ '/guides/starter/how-stripchat-works/' | relative_url }}">how Stripchat works</a>
@@ -261,4 +261,18 @@ broader search, or clear the box to see all fourteen questions again.</div>
 
 <p class="callout"><strong>Still stuck?</strong> The <a href="{{ '/guides/starter/' | relative_url }}">starter
 series</a> answers most of this in depth, and the
-<a href="{{ '/contact/' | relative_url }}">contact page</a> reaches me directly.</p>
+<a href="{{ '/contact/' | relative_url }}">contact page</a> reaches us directly.</p>
+
+## Sources
+
+Stripchat Help Centre articles, each checked 17 December 2026:
+
+- [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (by listing an item you agree in advance to perform it whenever it is paid for; not performing an item from your Tip Menu is a violation; a completed Goal that you do not perform is a violation; checked 17 December 2026).
+- [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (you are obliged to perform the activity once you have been tipped for it; checked 17 December 2026).
+- [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (refunds within 20 minutes from your Earnings page; checked 17 December 2026).
+- [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (up to 5 Goals queued before a stream; the promised show must start when a Goal is reached; checked 17 December 2026).
+- [What is Epic goal?](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (from 2,000 tokens; visible while you are offline; checked 17 December 2026).
+- [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (revenue accounts for roughly 50–80% of the score; checked 17 December 2026).
+- [Stripchat payment methods and options: frequency and minimum amounts](https://support.stripchat.com/hc/en-us/articles/4410727897873-Stripchat-payment-methods-and-options-frequency-and-minimum-amounts) (payout days, minimums and the weekly cut-off; checked 17 December 2026).
+- [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (what a geo-block does; checked 17 December 2026).
+- [How to allow users to record your public shows?](https://support.stripchat.com/hc/en-us/articles/4410740160785-How-to-allow-users-to-record-your-public-shows) (the Record Show switch; checked 17 December 2026).

@@ -4,8 +4,8 @@ related:
   - signup-verification-security
   - opsec-as-a-system
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 description: "Secure the email, password, two-factor codes and devices behind your stage name. Check your room, uploads and logins for clues."
 ---
 # 1. Your accounts, devices and the trail you leave
@@ -154,7 +154,7 @@ The next step is to [turn these habits into an OpSec system]({{ '/guides/staying
 - [ ] Room checked for identifiers, reflections and sound.
 - [ ] Photo metadata stripped before uploading.
 - [ ] Sign-in activity reviewed on email and on accounts that list it.
-- [ ] Payout settings checked, and normal understood.
+- [ ] Payout settings checked, and you know what normal looks like.
 
 ## Sources
 

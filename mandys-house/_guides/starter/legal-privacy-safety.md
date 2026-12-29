@@ -11,8 +11,8 @@ related:
   - opsec-as-a-system
   - money-payouts-burnout
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 Two kinds of risk sit beside this work: legal and financial exposure, and personal exposure. Both respond to decisions you make before the first stream. This guide gives general information, not legal advice for your country.
 
@@ -22,10 +22,10 @@ Every person on camera must be 18 or older, verified on the account and consenti
 
 - **Every person on camera** must be registered and verified on the specific account, as Stripchat's Community Guidelines require.
 - **Consent during the session** stays with you at all times, and you can decline any request outside your Tip Menu. A voluntary tip does not buy an activity that is not on your Tip Menu. A paid Tip Menu item must be performed, so list only activities you would happily perform ([the Tip Menu rule]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }})).
-- **Recording of public shows** is a setting you control, with a per-minute price that viewers pay. You can see which viewers record from a camera icon beside the name. The recording stops when a private show starts, and nobody can download the file.
+- **Recording of public shows** is a setting you control, with a per-minute price that viewers pay. You can see which viewers record from a camera icon beside the name. The public recording stops for everyone when a private show starts, and nobody can download the public-show file.
 - **Recording during a video call** is not allowed without the consent of every person in the call. Recording a user needs that user's personal consent. Your settings decide whether your shows can be recorded from the user side.
 - **Pictures and videos of a person** cannot be uploaded without that person's consent and verification on the account. The same rule covers a gallery upload or an image you send in a message.
-- **Private and Exclusive Private shows** can be recorded when the model enables the option. Check the current help article before you rely on the setting.
+- **Private and Exclusive Private recording** uses the same Record Show switch in My Show Controls. If the switch is on, a Private or Exclusive Private show can be recorded. In an Exclusive Private show only the viewer keeps a copy, and the viewer can record even when you keep none. Never tell a viewer that a private show is unrecorded, and no setting covers a second phone or a screen recorder.
 
 The [recordings and consent pack]({{ '/resources/recordings-and-consent/' | relative_url }}) collects the Record Show switch, the 40-minute daily limit and the consent rule for video calls in one place.
 
@@ -137,6 +137,7 @@ The [warnings, blocks and appeals pack]({{ '/resources/account-appeals/' | relat
 - Stripchat Help Centre — [Rules & Penalties](https://support.stripchat.com/hc/en-us/articles/22536961950097-Rules-Penalties) (checked 17 December 2026).
 - Stripchat Help Centre — [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).
 - Stripchat Help Centre — [How to allow users to record your public shows?](https://support.stripchat.com/hc/en-us/articles/4410740160785-How-to-allow-users-to-record-your-public-shows) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (the Record Show switch covers Private and Exclusive Private, 720p, viewer copy in an Exclusive Private, no download to a device; checked 29 December 2026).
 - Stripchat Help Centre — [GEO blocking: blocking your account from being seen in specific countries](https://support.stripchat.com/hc/en-us/articles/4410734359953-GEO-blocking-blocking-your-account-from-being-seen-in-specific-countries) (checked 17 December 2026).
 - Stripchat Help Centre — [Country display](https://support.stripchat.com/hc/en-us/articles/45461733926801-Country-display) (checked 17 December 2026).
 - Stripchat Help Centre — [Filing tax returns](https://support.stripchat.com/hc/en-us/articles/4410734330257-Filing-tax-returns) (checked 17 December 2026).

@@ -8,7 +8,7 @@ related:
   - myclub-payouts-fees
 date: 2026-12-17
 reviewed: 2026-12-18
-next_review: 2027-06-17
+next_review: 2027-06-18
 ---
 # 11. Your First 30 Days on My.Club
 

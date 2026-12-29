@@ -11,8 +11,8 @@ related:
   - content-social-funnel
   - persona-brand-positioning
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 A viewer can find you in two places: inside Stripchat, through search and browsing, and outside it, through social posts and links. Both routes need a show that is easy to describe and easy to find again.
 
@@ -20,14 +20,14 @@ Every new model wants to know how to be seen. Make the picture clear, choose lab
 
 ## How viewers find you
 
-Discovery has 4 steps: a viewer sees you, clicks you, stays a while, and remembers you.
+Discovery has 4 stages: a viewer sees you, clicks you, stays a while, and remembers you.
 
-1. **They see you:** you appear in a category, a tag list, the New Models category, Favorites, or a social post. Stripchat says a higher StripScore can improve your position.
-2. **They click you:** the picture and the name decide this step, because a viewer sees them before anything else.
-3. **They stay:** sound, movement and a greeting decide this step.
-4. **They remember you:** Favorites, Notify, the Feed, your schedule and your social posts decide this step.
+- **They see you:** you appear in a category, a tag list, the New Models category, Favorites, or a social post. Stripchat says a higher StripScore can improve your position.
+- **They click you:** the picture and the name decide this stage, because a viewer sees them before anything else.
+- **They stay:** sound, movement and a greeting decide this stage.
+- **They remember you:** Favorites, Notify, the Feed, your schedule and your social posts decide this stage.
 
-When a room is quiet, find the step that is weak. Views with no watch time point to the picture, and no views at all points to the tags, the time slot or a new account.
+When a room is quiet, find the stage that is weak. Views with no watch time point to the picture, and no views at all points to the tags, the time slot or a new account.
 
 ## Use viewer words in your Topic and bio
 

@@ -24,7 +24,7 @@ the pathway sits outside the three-level Stripchat curriculum.
 | 7 | Digital Twin and AI Tools on My.Club | Setup, pauses, limits and reporting |
 | 8 | Promoting Your My.Club: Stripchat Links, Trial Links, Referrals and Socials | Share the club without spam or broken promises |
 | 9 | Rules, Consent, Privacy and Keeping Your My.Club Account Safe | Rules, consent, geoblocking and account security |
-| 10 | Studio and Agency Path: Managing My.Club Accounts | What changes when a studio controls the account |
+| 10 | My.Club Studio Account: Control and Payouts | What changes when a studio controls the account |
 | 11 | Your First 30 Days on My.Club | What to do in weeks 1 to 4, with a scoreboard of inputs |
 | 12 | My.Club Fan Retention and Messaging | Five audiences, welcome messages, 6 scripts and a weekly cadence |
 | 13 | My.Club Pricing: Membership, Bundles and Tests | Price method, plan ladder, bundles and a 2-cycle test |

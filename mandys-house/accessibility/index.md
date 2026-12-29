@@ -14,10 +14,10 @@ next_steps:
     url: "/editorial/"
     note: "How the site is made and maintained."
 ---
-Mandy’s House is committed to making this site usable by everyone who needs it, including
-people who use screen readers, magnification, keyboard-only navigation, or a high-contrast
-or dark display. The advice here is aimed at people who are already dealing with enough
-friction; the site should not add to it.
+Mandy’s House is committed to making this site usable by everyone who needs it. That includes
+people who use screen readers, magnification, keyboard-only navigation, or a high-contrast or
+dark display. The advice here is aimed at people who are already dealing with enough friction;
+the site should not add to it.
 
 This statement applies to **this website** — every guide, article, listing, the guidebook
 and the offline copy. It was written by me (Stephen, KINKWILDE), who builds and maintains
@@ -29,10 +29,10 @@ the site.
 (WCAG) version 2.2 Level AAA, due to the non-compliances listed below.** I believe it
 meets Level AA in full.
 
-Where the two levels differ, the site targets AAA: body text is designed for a 7:1 contrast
-ratio rather than 4.5:1, touch targets are at least 44px, and every page works without
-JavaScript. Automated checks confirm that on the pages tested. The gap between that and a
-full AAA claim is set out under [Non-accessible content](#non-accessible-content).
+Where the two levels differ, the site targets AAA. Body text is designed for a 7:1
+contrast ratio rather than 4.5:1, and touch targets are at least 44px. Every page works
+without JavaScript. Automated checks confirm that on the pages tested. The gap between
+that and a full AAA claim is set out under [Non-accessible content](#non-accessible-content).
 
 ## How accessible this website is {#how}
 
@@ -73,13 +73,13 @@ them than claim a clean sheet.
 
 ### Testing gaps
 
-- **No screen-reader testing with real users yet.** The site has been tested automatically
-  with axe-core against WCAG 2.0, 2.1 and 2.2 at Levels A, AA and AAA, at both 1440px and
-  390px and in both themes, and checked by hand for keyboard use and no-JavaScript
-  behaviour. It has **not** yet been tested with NVDA, JAWS, VoiceOver or TalkBack, or with
-  people who use them. Automated tools find a minority of real problems, so there may be
-  issues I have not seen — most likely in the search filter's live status message and in the
-  header's mega menus.
+- **No screen-reader testing with real users yet.** The site has been tested
+  automatically with axe-core against WCAG 2.0, 2.1 and 2.2 at Levels A, AA and AAA, at
+  both 1440px and 390px and in both themes. It has also been checked by hand for
+  keyboard use and no-JavaScript behaviour. It has **not** yet been tested with NVDA,
+  JAWS, VoiceOver or TalkBack, or with people who use them. Automated tools find a
+  minority of real problems, so there may be issues I have not seen. The most likely
+  places are the search filter's live status message and the header's mega menus.
 - **No third-party audit.** Everything above is my own testing. It is not a certification.
 
 ### Content outside my control
@@ -117,7 +117,7 @@ navigation or the content structure changes substantially.
 
 ## Feedback and contact information
 
-If something on this site is inaccessible to you, I want to know — a specific page, what you
+If something on this site is inaccessible to you, I want to know. A specific page, what you
 were trying to do, and the browser or assistive technology you were using is enough to start.
 
 - The [contact page]({{ '/contact/' | relative_url }}) has the message form, email address
@@ -125,7 +125,7 @@ were trying to do, and the browser or assistive technology you were using is eno
 - Corrections and accessibility reports are read by me directly. I aim to reply within a
   few days, though I cannot promise a reply to every message.
 
-If you tell me about a problem I will confirm that I have received it, tell you what I
+If you tell me about a problem, I will confirm that I have received it. I will tell you what I
 propose to do and when, and let you know when it is fixed.
 
 ## Enforcement
@@ -135,9 +135,9 @@ Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulatio
 not apply to it. **This statement is published voluntarily** because it is the right way to
 work, not because a regulator requires it.
 
-That also means there is no enforcement body to escalate to. If you are unhappy with how I
-respond, tell me — that is the whole of the available process, and I would rather hear it
-than not.
+That also means there is no enforcement body to escalate to. If you are unhappy with how
+I respond, tell me. That is the whole of the available process, and I would rather hear
+it than not.
 
 <p class="callout"><strong>Found a barrier?</strong> Report it through the
 <a href="{{ '/contact/' | relative_url }}">contact page</a>. Accessibility problems get

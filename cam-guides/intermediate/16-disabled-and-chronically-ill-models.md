@@ -7,8 +7,8 @@ related:
   - equipment-tech-setup
   - chat-moderation
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 # I16. Disabled and Chronically Ill Models on Stripchat
 
@@ -52,7 +52,7 @@ Stripchat's traffic article suggests shifts of at least 6 hours as advice. It is
 
 Our recommendations:
 
-- **Pick a session length you can repeat on a bad week.** Twenty minutes twice a week beats four hours and a fortnight off.
+- **Pick a session length you can repeat on a bad week.** 20 minutes twice a week is easier to keep than 4 hours and a 2-week break.
 - **Publish fewer hours than you hope to work.** The Broadcast Schedule widget shows your times on your profile, and a slot you cancel often teaches viewers to stop looking.
 - **Set a minimum duration on Private shows.** A 10-minute minimum at 12 tokens per minute is 120 tokens, or USD 6 at Stripchat's published token value.
 - **Record on your good days.** Stripchat allows up to 40 minutes of recording per day. A 24-hour countdown starts at your first saved recording, and you have 5.5 hours to decide whether to keep one.
@@ -82,7 +82,7 @@ A minimum duration holds tokens for the agreed minutes if a viewer leaves early.
 
 Recording gives you content for days you cannot stream. Stripchat lets you record public, Group, Ticket and Spy shows. You can trim, rename and add a cover, then sell the clip or add it to your Fan Club. Neither you nor a viewer can download a recording.
 
-The other direction is yours to control. Record Show lets viewers record your public show at a price per minute you set, and a camera icon marks them. Stripchat says the recording stops for everyone the moment a Private starts.
+The other direction is yours to control. Record Show lets viewers record your public show at a price per minute you set, and a camera icon marks them. The same switch covers Private and Exclusive Private recording, so a Private or Exclusive Private show can be recorded when it is on. Stripchat says the public recording stops for everyone the moment a Private starts, and in an Exclusive Private show only the viewer keeps a copy. Never tell a viewer that a private show is unrecorded.
 
 ## Disclosure is your choice
 
@@ -102,11 +102,11 @@ Do not make medical claims about yourself, and do not give medical advice to vie
 
 These are our suggestions, not platform rules.
 
-1. Choose the position first, then the show that fits it.
-2. Repeat a session length you can hold in a bad week.
-3. Set chat limits, blocked words and 1 or 2 Knights before you go live.
-4. Set a minimum duration, so a viewer cannot buy five minutes of a ten-minute plan.
-5. Record on good days, and decide the disclosure line in advance.
+- Choose the position first, then the show that fits it.
+- Repeat a session length you can hold in a bad week.
+- Set chat limits, blocked words and 1 or 2 Knights before you go live.
+- Set a minimum duration, so a viewer cannot buy 5 minutes of a 10-minute plan.
+- Record on good days, and decide the disclosure line in advance.
 
 ## Common mistakes
 
@@ -136,6 +136,7 @@ These are our suggestions, not platform rules.
 - Stripchat Help Centre — [What is minimum duration?](https://support.stripchat.com/hc/en-us/articles/4410734303377-What-is-minimum-duration) (price multiplied by minutes, technical issues; checked 17 December 2026).
 - Stripchat Help Centre — [How to record your public shows and edit recordings?](https://support.stripchat.com/hc/en-us/articles/33839519850385-How-to-record-your-public-shows-and-edit-recordings) (40 minutes per day, 24-hour countdown, 5.5 hours to decide; checked 17 December 2026).
 - Stripchat Help Centre — [How to allow users to record your public shows?](https://support.stripchat.com/hc/en-us/articles/4410740160785-How-to-allow-users-to-record-your-public-shows) (Record Show switch, price per minute, camera icon, stop on Private; checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (the same Record Show switch covers Private and Exclusive Private, 720p, viewer copy in an Exclusive Private; checked 29 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it?](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) and [How to get more traffic and become a successful Model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (no penalty for days off, the 6-hour shift advice; checked 17 December 2026).
 - Stripchat Help Centre — [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (extensions, custom panels, the Tip Menu preset; checked 17 December 2026).
 - Stripchat Help Centre — [How to auto-translate messages in public and private chats?](https://support.stripchat.com/hc/en-us/articles/6709088572177-How-to-auto-translate-messages-in-public-and-private-chats), [What is the Broadcast Schedule?](https://support.stripchat.com/hc/en-us/articles/4410734133649-What-is-the-Broadcast-Schedule), [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) and [Rules & Penalties](https://support.stripchat.com/hc/en-us/articles/22536961950097-Rules-Penalties) (one-way translation, schedule widget, current rules; checked 17 December 2026).

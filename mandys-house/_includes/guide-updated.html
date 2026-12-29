@@ -7,7 +7,10 @@
   date); the source count is the number of list items under the guide's own
   `## Sources` heading, counted from the rendered content passed in as
   `content`. Nothing here is invented: guides without a Sources section simply
-  do not show a count.
+  do not show a count. The count carries no check date of its own: each source
+  line in the Sources list states the date it was checked, which can differ
+  from the guide's review date, so the footer points at those dates instead of
+  repeating the review date beside the count.
 
   `next_review` comes from the guide's own front matter. When a guide has no
   next_review yet (a source owned by another pass) the fallback table in
@@ -113,7 +116,7 @@
         {%- if trust_sources > 0 %}
           <span aria-hidden="true">·</span>
           <span class="guide-trust__sources">
-            {{- trust_sources }} sources, checked {{ include.date | date: '%-d %B %Y' -}}
+            {{- trust_sources }} sources, each dated in the Sources list
           </span>
         {%- endif %}
       </p>

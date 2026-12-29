@@ -7,8 +7,8 @@ related:
   - myclub-pricing-bundles-tests
   - your-first-30-days-on-myclub
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 # 8. Promoting Your My.Club: Links and Referrals
 
@@ -123,11 +123,19 @@ A club link works only where people are allowed to see it. We recommend a small 
 
 My.Club's rules also prohibit collecting usernames or email addresses for unsolicited messages. Ask first, and stop when a fan says no.
 
-## Keep My.Club links off Stripchat
+## Keep My.Club links out of the Stripchat room
 
-Stripchat's Community Guidelines name advertising other live-streaming platforms and content subscription services as a violation. The same paragraph says you cannot advertise other cam platforms, payment services or subscription sites. The same paragraph allows your own social accounts, messaging platforms and link-in-bio page (checked 17 December 2026).
+Stripchat's Community Guidelines list advertising other live-streaming platforms or content subscription services as a violation. The enforcement note for the same section reads: "You can share your own social media accounts, messaging platforms, and your link-in-bio page. You cannot advertise other cam platforms, payment services, or subscription sites" (checked 29 December 2026). The guidelines do not name My.Club, so read them as a rule about a category of site, not a rule that names your club.
 
-Stripchat does not name My.Club in that list, and it does name subscription services. Treat a My.Club link in your Stripchat room, chat or profile as a risk to your Stripchat account. Put the club link on your own social accounts and link-in-bio page instead. The [My.Club vs Stripchat guide]({{ '/guides/myclub/myclub-vs-stripchat/' | relative_url }}) sets the rules on each side beside one another.
+Keep a My.Club link out of your Stripchat room: the room topic, the Tip Menu, chat, and anything shown on screen or in an overlay. The same section says repetition matters, because posting the same contact details again and again in a short window counts as spam. A club link repeated in chat is the clearest exposure, and no Stripchat page protects it.
+
+Stripchat's profile has its own **Social links** field, separate from the My.Club Social Links block. A My.Club link can appear there on a live profile because Stripchat renders the field itself, but no Stripchat page publishes a My.Club link there as permitted.
+
+- **If a link already sits in your profile Social links field,** leave it there while you ask Stripchat support in writing whether a My.Club link is allowed in that field, and keep their reply.
+- **Do not add a new My.Club link to your profile** until support answers.
+- **Promote from your own social accounts and link-in-bio page.** The enforcement note allows both, and the section above covers a routine that uses them.
+
+Treat a My.Club link on Stripchat as a risk, because the guidelines name subscription services and do not name My.Club. The [My.Club vs Stripchat guide]({{ '/guides/myclub/myclub-vs-stripchat/' | relative_url }}) sets the rules on each side beside one another.
 
 ## What promotion cannot promise
 
@@ -179,7 +187,8 @@ No single post explains a quiet week. Look at the month, then adjust. Keep notes
 - [ ] Weekly routine written and kept.
 - [ ] One thing changed at a time, judged over 4 weeks.
 - [ ] No club promotion inside another creator's club, and no unsolicited messages.
-- [ ] No My.Club link in your Stripchat room or chat.
+- [ ] Stripchat room topic, Tip Menu, chat and on-screen overlays free of My.Club links.
+- [ ] Any My.Club link already in the Stripchat profile Social links field left in place while I ask support in writing and keep their reply, and no new link added until support answers.
 
 ## Sources
 
@@ -195,4 +204,4 @@ No single post explains a quiet week. Look at the month, then adjust. Keep notes
 - My.Club Help Centre — [How do I claim my prize if I win a competition?](https://help.my.club/hc/en-us/articles/24007499701265-How-do-I-claim-my-prize-if-I-win-a-competition) (checked 17 December 2026).
 - My.Club Blog — [Ways to be promoted on My.Club socials and get more traffic](https://my.club/blog/ways-to-be-promoted-on-my-club-socials-and-get-more-traffic/) (checked 17 December 2026).
 - My.Club Blog — [How to get and analyze traffic via My.Club dashboard](https://my.club/blog/how-to-drive-and-analyze-traffic-via-my-club-dashboard/) and [Making your first posts on My.Club](https://my.club/blog/making-your-first-posts-on-my-club/) (checked 17 December 2026).
-- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (checked 29 December 2026).
