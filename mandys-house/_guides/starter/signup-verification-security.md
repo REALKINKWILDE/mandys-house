@@ -12,7 +12,7 @@ related:
   - equipment-tech-setup
 date: 2026-12-17
 reviewed: 2026-12-18
-next_review: 2027-03-17
+next_review: 2027-03-18
 ---
 Your username, email address and documents decide how much of your legal identity sits beside your stage name. Stripchat checks your documents before you broadcast, and the account itself holds your earnings.
 

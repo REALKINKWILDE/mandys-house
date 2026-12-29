@@ -7,7 +7,7 @@ related:
   - legal-privacy-safety
 date: 2026-12-17
 reviewed: 2026-12-18
-next_review: 2027-03-17
+next_review: 2027-03-18
 ---
 # 3. Streaming With Other People: Couples & Guests
 

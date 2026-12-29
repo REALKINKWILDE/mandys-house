@@ -8,8 +8,9 @@ sitemap: false
 {%- comment -%}
   The guide library: the three-level curriculum, the staying-safe track and
   the My.Club pathway, plus their hub pages. A guide's lastmod is its
-  `updated` date when the source sets one, otherwise its publish `date`;
-  the generator only emits `date` unless the guide has been revised.
+  `updated` date when the source sets one, then its `reviewed` date, otherwise
+  its publish `date`; the generator only emits `date` unless the guide has been
+  revised.
 
   A hub's lastmod is the most recent guide it lists, because the hub is
   regenerated whenever one of its guides changes. That gives the eight hub
@@ -19,7 +20,7 @@ sitemap: false
 {%- assign library_epoch = 0 -%}
 {%- assign library_lastmod = site.time -%}
 {%- for g in guides -%}
-  {%- assign g_updated = g.updated | default: g.date -%}
+  {%- assign g_updated = g.updated | default: g.reviewed | default: g.date -%}
   {%- if g_updated -%}
     {%- assign g_epoch = g_updated | date: '%s' | plus: 0 -%}
     {%- if g_epoch > library_epoch -%}{%- assign library_epoch = g_epoch -%}{%- assign library_lastmod = g_updated -%}{%- endif -%}
@@ -34,7 +35,7 @@ sitemap: false
   {%- assign hub_epoch = 0 -%}
   {%- assign hub_lastmod = library_lastmod -%}
   {%- for g in hub_guides -%}
-    {%- assign g_updated = g.updated | default: g.date -%}
+    {%- assign g_updated = g.updated | default: g.reviewed | default: g.date -%}
     {%- if g_updated -%}
       {%- assign g_epoch = g_updated | date: '%s' | plus: 0 -%}
       {%- if g_epoch > hub_epoch -%}{%- assign hub_epoch = g_epoch -%}{%- assign hub_lastmod = g_updated -%}{%- endif -%}
@@ -51,7 +52,7 @@ sitemap: false
 {%- assign safety_epoch = 0 -%}
 {%- assign safety_lastmod = library_lastmod -%}
 {%- for g in safety_guides -%}
-  {%- assign g_updated = g.updated | default: g.date -%}
+  {%- assign g_updated = g.updated | default: g.reviewed | default: g.date -%}
   {%- if g_updated -%}
     {%- assign g_epoch = g_updated | date: '%s' | plus: 0 -%}
     {%- if g_epoch > safety_epoch -%}{%- assign safety_epoch = g_epoch -%}{%- assign safety_lastmod = g_updated -%}{%- endif -%}
@@ -66,7 +67,7 @@ sitemap: false
   {%- assign path_epoch = 0 -%}
   {%- assign path_lastmod = safety_lastmod -%}
   {%- for g in path_guides -%}
-    {%- assign g_updated = g.updated | default: g.date -%}
+    {%- assign g_updated = g.updated | default: g.reviewed | default: g.date -%}
     {%- if g_updated -%}
       {%- assign g_epoch = g_updated | date: '%s' | plus: 0 -%}
       {%- if g_epoch > path_epoch -%}{%- assign path_epoch = g_epoch -%}{%- assign path_lastmod = g_updated -%}{%- endif -%}
@@ -83,7 +84,7 @@ sitemap: false
 {%- assign myclub_epoch = 0 -%}
 {%- assign myclub_lastmod = library_lastmod -%}
 {%- for g in myclub_guides -%}
-  {%- assign g_updated = g.updated | default: g.date -%}
+  {%- assign g_updated = g.updated | default: g.reviewed | default: g.date -%}
   {%- if g_updated -%}
     {%- assign g_epoch = g_updated | date: '%s' | plus: 0 -%}
     {%- if g_epoch > myclub_epoch -%}{%- assign myclub_epoch = g_epoch -%}{%- assign myclub_lastmod = g_updated -%}{%- endif -%}
@@ -97,7 +98,7 @@ sitemap: false
   {%- if g.sitemap == false or g.noindex %}{% continue %}{% endif %}
   <url>
     <loc>{{ g.url | absolute_url }}</loc>
-    {%- assign g_updated = g.updated | default: g.date %}
+    {%- assign g_updated = g.updated | default: g.reviewed | default: g.date %}
     {%- if g_updated %}
     <lastmod>{{ g_updated | date_to_xmlschema }}</lastmod>
     {%- endif %}

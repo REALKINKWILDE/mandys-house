@@ -4,7 +4,7 @@ theme: "StripScore & Discovery Deep Dive"
 period: "2027-08-06 → 2027-09-04"
 articles: 30
 title: "Month 9 Roundup: StripScore & Discovery"
-description: "Month nine works from the one article that defines StripScore: eight factors, a revenue share, and a ranking you can influence without tricks."
+description: "Month nine on StripScore: eight factors, revenue at roughly 50 to 80% of the score, and a ranking you can influence without tricks."
 status: "published"
 ---
 
@@ -13,12 +13,12 @@ status: "published"
 *2027-08-06 → 2027-09-04 · 30 articles*
 
 StripScore is the most discussed and least understood number on the platform. This month works from the
-one article that actually defines it — eight factors, a 50–80% revenue share, and a clear statement that
+one article that actually defines it — eight factors, revenue at roughly 50 to 80% of the score, and a clear statement that
 days off carry no penalty.
 
 ## Highlights
 
-- **[Part 1: the official factors](../articles/day-246-stripscore-part-1-the-official-factors.md)** — The eight published factors, the 50–80% split, and what is not stated.
+- **[Part 1: the official factors](../articles/day-246-stripscore-part-1-the-official-factors.md)** — The eight published factors, the 50 to 80% weighting revenue carries, and what is not stated.
 - **[Part 2: revenue per hour in practice](../articles/day-247-stripscore-part-2-revenue-per-hour-in-practice.md)** — The largest input, and the four levers that move it without working more.
 - **[Part 4: consistency and decay](../articles/day-249-stripscore-part-4-consistency-and-decay.md)** — Your score does not fall for days off. Your audience's habit does.
 - **[Ranking myths debunked](../articles/day-254-ranking-myths-debunked.md)** — Ten beliefs checked against the article, each replaced with something actionable.

@@ -4,7 +4,7 @@ level: advanced
 order: 4
 subtitle: "Run disciplined tests so growth repeats instead of relying on luck."
 description: "Work out what an hour earns, group viewers by their first week, and test one change at a time with a written log, so a gain repeats."
-reading_time: 8
+reading_time: 9
 related:
   - analytics-experimentation
   - retention-engineering
@@ -44,6 +44,14 @@ Your earnings statistics page has 4 panels. "My Rating" shows StripScore and a p
 Read the panels as short windows, not as a verdict. "My Performance" covers 30 hours, so one generous private show moves it. The page also has a Tokens History tab by transaction and a Paying Users tab by viewer. All of the tips are in the Paying Users tab, split by source. The sources include public tips, Spy mode and private shows, next to the date of the last tip. Stats update every 24 hours, and filters cover the current month, the previous 4 months, or your whole history.
 
 Copy the monthly figures into your own file on the same day each month. A platform panel answers what happened. Your own file answers whether your change worked.
+
+## If you have no dashboard yet: use public signals
+
+The earnings statistics page and your own file are the best sources for a test once you have a month of figures to compare. Use them when they are available.
+
+Before then, test one change with public signals. Choose the change and the signal before you start. Signals you can see in the room include returning chat names, viewers who tip, viewers who request a private show, and the start times and themes that bring people back. Write the hypothesis in the experiment log, run it on similar streams, and note what you see on each row.
+
+Mark revenue per hour as unmeasured on those rows, because you have no earnings data yet. Do not fill the gap with a guess. A test on public signals still tells you whether a change brought people back or moved them one stage. Switch to revenue per hour when dashboard data exists, and keep the earlier rows in the log so the reason for each decision stays readable. The [analytics guide]({{ '/guides/intermediate/analytics-experimentation/' | relative_url }}) shows the same method with a single table.
 
 ## Cohorts, not snapshots
 
@@ -146,7 +154,7 @@ Each review fits on one page. Write the 3 numbers, the change you made, and the 
 
 - Testing several variables at once.
 - Declaring a winner on a tiny sample.
-- Tracking follower counts instead of revenue and retention.
+- Tracking follower counts instead of revenue and retention, once the dashboard can show them.
 - No log, so the same lesson is learned again every year.
 - Ignoring season, holidays and other causes outside your control.
 - A dashboard with 20 columns that you stop updating in month 2.

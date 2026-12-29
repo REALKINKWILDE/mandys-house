@@ -134,6 +134,31 @@ Run the year as 4 quarters, roughly. Know which quarter you are in.
 
 Learn how to [track monthly numbers and reserves]({{ '/guides/intermediate/financial-management/' | relative_url }}) in the financial management guide.
 
+## If you have no dashboard yet: use public signals
+
+The earnings statistics page is the best source for these six numbers once your account has enough history to fill it. Use it when it is available, and copy the monthly figures into your own file.
+
+Until then, track public signals from the room:
+
+- Returning chat names, with the dates you saw them.
+- Who tips, who requests a private show, and who asks about the Fan Club.
+- The start times and show themes that bring viewers back.
+- Follower and member changes you can see on your profile and your Fan Club list.
+- Repeat viewers you recognise from the chat.
+
+One short table maps each of the six numbers to what you can write while you wait:
+
+| Number | While you have no earnings data |
+|---|---|
+| Revenue per hour | Write "unmeasured". Do not estimate it |
+| Recurring revenue | Count the members on your Fan Club list and note their tiers |
+| Churn | Write the names of members who did not renew |
+| Average transaction value | Note who spends and how often. Leave the figure unmeasured |
+| Returning-viewer rate | Count the returning names in your note against the names you greeted |
+| Effective hourly profit | Record your hours and costs. Leave the figure unmeasured |
+
+Keep the note in a phone note or a simple table, and fill it in after each stream while the names are fresh. The habit matters more than the first few rows. Writing the note each week is what makes the six numbers usable later, and the [30-day launch plan]({{ '/guides/starter/30-day-launch-plan/' | relative_url }}) builds the same weekly habit.
+
 ## Fix the bottleneck, not your favourite task
 
 Ask each month: which single limit is holding growth back?

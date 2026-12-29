@@ -4,7 +4,7 @@ level: starter
 order: 7
 subtitle: "Where the money is actually made."
 description: "Learn what a token is worth, how to build a Tip Menu that viewers can buy from, and how to price private shows, group shows and the Fan Club."
-reading_time: 14
+reading_time: 15
 related:
   - advanced-pricing
   - offer-architecture
@@ -36,6 +36,14 @@ We recommend listing only activities you are happy to perform. Could you deliver
 - **Never settle a missed item outside the platform.** After 20 minutes a refund is not possible, and payment outside the platform breaks the payment rule.
 
 The same rule applies to every rung of your offer ladder, and [the Tip Menu rule that limits every rung]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows how. A short menu you can always deliver works better than a long menu you resent.
+
+## Timing: deliver promptly, and state your own rule
+
+Stripchat expects a paid Tip Menu item to be performed promptly: [Your First Stream]({{ '/guides/starter/first-broadcast/' | relative_url }}) says to deliver what the Tip Menu says, promptly, and [Stripchat Tips]({{ '/guides/starter/converting-viewers/' | relative_url }}) says deliver immediately. Beyond those words, the Help Centre sets no start clock, no queue order and no finish time for a menu item. The one fixed deadline is the 20-minute refund window on your Earnings page.
+
+- **State your own rule in plain words** if you use one: "One at a time, in the order tipped", "I start when the current item is done", or "The clock starts when the tip lands". A viewer should hear it before they pay, and hear that it is your rule rather than a platform rule.
+- **A queue is set out for toys, not for the menu.** Stripchat's Full Toy Control article says that if two viewers tip for control at the same time, one waits while the other finishes. No Help Centre article sets a queue order for Tip Menu items.
+- **If an item cannot happen**, agree a different item with the viewer or refund within 20 minutes. Never settle a missed item outside the platform.
 
 ## What not to list
 
@@ -83,7 +91,7 @@ An anchor is a real activity at a real price, so list one you would actually per
 
 - **Describe what happens.** "Spin the wheel and I do what it lands on (30 tokens)" tells a viewer what they buy. "Wheel: 30 tokens" does not.
 - **Name each activity plainly.** An ambiguous item gets a question, not a payment.
-- **Keep the list to 12 to 18 items.** Stripchat's Tip Menu article says up to 50 activities, and you can save up to 5 presets. The Broadcasting overview says up to 30. Check the counter in My Show Controls before you build a longer list.
+- **Keep the list to 12 to 18 items.** Stripchat's Tip Menu article says up to 50 activities, and you can save up to 5 presets. The Broadcasting overview and the Basic Tour for Models both say up to 30, so Stripchat's own pages disagree. Check the counter in My Show Controls on your broadcasting page before you build a longer list.
 - **Bundle on purpose.** Offer 3 of an activity for a small saving, or use a Goal for a set of photos.
 - **Use a Goal** to give spending a target ([how Goals work](#goals-set-a-target)).
 
@@ -212,6 +220,7 @@ Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewe
 - [ ] I converted every price to USD before I decided on it.
 - [ ] I would happily perform every item on my Tip Menu.
 - [ ] I know that a paid menu item must be performed, and how to agree a different item or refund.
+- [ ] I have said how I time a menu item in plain words, if I use a rule.
 - [ ] I have 1 anchor item above the mid tier.
 - [ ] I have set a Goal with a reward I can perform at any hour, and up to 5 Goals queued.
 - [ ] I have priced 1 private-style offer per minute.
@@ -220,9 +229,9 @@ Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewe
 ## Sources
 
 - Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) and [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (up to 50 activities, 5 presets), [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) and [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (both up to 30 options; checked 29 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).
-- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (the 20-minute window and the Earnings route; checked 29 December 2026) and [How can I fully control a model's sex toy?](https://support.stripchat.com/hc/en-us/articles/11335059394961-How-can-I-fully-control-a-model-s-sex-toy) (the Full Toy Control queue; checked 29 December 2026).
 - Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
 - Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (promised show must start; up to five goals; checked 17 December 2026) and [What is Epic goal](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (from 2,000 tokens; visible offline; checked 17 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).

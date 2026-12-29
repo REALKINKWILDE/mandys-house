@@ -12,7 +12,7 @@ related:
   - legal-privacy-safety
 date: 2026-12-17
 reviewed: 2026-12-18
-next_review: 2027-03-17
+next_review: 2027-03-18
 ---
 A second person on camera changes the stream and the account rules together. Stripchat requires every person on camera to be a verified adult, approved on that specific account. You can add more than one person, and each person needs documents of their own.
 

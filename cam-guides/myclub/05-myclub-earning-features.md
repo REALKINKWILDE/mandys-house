@@ -1,13 +1,13 @@
 ---
-description: "How each My.Club earning feature works: memberships, post types, tips, Request Menu, messages, paid fan photos, video calls, stories and the Digital Twin."
+description: "How each My.Club earning feature works: memberships, post types, tips, Request Menu, messages, paid fan photos, stories and the Digital Twin."
 related:
   - what-is-myclub-for-stripchat-models
   - myclub-digital-twin
   - tokens-pricing-tip-menu
   - myclub-pricing-bundles-tests
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 # 5. Ways to Earn on My.Club
 

@@ -186,8 +186,11 @@ Stripchat's own Help Centre is always the final word.
 
   <dt id="record-show">Record Show</dt>
   <dd>The switch in My Show Controls that lets viewers record your public show at a price
-  per minute you set. A camera icon marks who is recording, the recording stops for everyone
-  when a Private starts, and the top quality is 720p. The
+  per minute you set. A camera icon marks who is recording. The same switch covers Private
+  and Exclusive Private recording, so a Private or Exclusive Private show can be recorded when
+  it is on, and in an Exclusive Private show only the viewer keeps a copy. The public
+  recording stops for everyone when a Private starts, nobody can download a recording to a
+  device, and the top quality is 720p. The
   <a href="{{ '/resources/recordings-and-consent/' | relative_url }}">recordings and consent
   reference</a> covers the switch, the limits and consent.</dd>
 
@@ -485,7 +488,7 @@ can fix it.</p>
 
 ## Sources
 
-Stripchat Help Centre articles, each checked 17 December 2026:
+Stripchat Help Centre articles, each checked 17 December 2026 unless a later date is shown:
 
 - [How much is a Stripchat token price: value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (USD 0.05 per token for models; checked 17 December 2026).
 - [How much does Stripchat pay: payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (average above 55% of user spending; checked 17 December 2026).
@@ -495,7 +498,7 @@ Stripchat Help Centre articles, each checked 17 December 2026:
 - [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (menus, goals and agreed shows; checked 17 December 2026).
 - [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (up to 5 Goals queued; Topic; checked 17 December 2026).
 - [What is Epic goal?](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (from 2,000 tokens; visible while you are offline; checked 17 December 2026).
-- [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (Record Show in Private and Exclusive Private; 720p; checked 17 December 2026).
+- [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (the Record Show switch covers Private and Exclusive Private; 720p; viewer copy in an Exclusive Private; no download to a device; checked 29 December 2026).
 - [How to allow users to record your public shows?](https://support.stripchat.com/hc/en-us/articles/4410740160785-How-to-allow-users-to-record-your-public-shows) (the Record Show switch; checked 17 December 2026).
 - [What's Private show rating and how to get it?](https://support.stripchat.com/hc/en-us/articles/5790081409681-What-s-Private-show-rating-and-how-to-get-it) (visible after 10 ratings; 4 to 5; past 6 months; checked 17 December 2026).
 - [What is Stripchat Private show?](https://support.stripchat.com/hc/en-us/articles/4410740312721-What-is-Stripchat-Private-show) (spies; checked 17 December 2026).
