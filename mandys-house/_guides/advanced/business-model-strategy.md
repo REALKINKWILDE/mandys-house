@@ -11,8 +11,8 @@ related:
   - longevity-sustainability
   - getting-discovered
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 A channel that earns from 5 sources by accident is harder to run than one that earns from 2 on purpose. At this level you run a channel rather than a single stream.
 
@@ -27,8 +27,8 @@ Eight lines cover the model:
 - **Revenue mix:** how money arrives, with proportions.
 - **Cost structure:** fixed costs such as internet and software; variable costs such as
   props and help.
-- **Moat:** why a viewer chooses you and stays. Persona, community, format and consistency
-  build one.
+- **Why viewers stay:** why a viewer chooses you again. Persona, community, format and
+  consistency build that reason.
 - **Visibility:** how a new viewer finds you, and the schedule that helps them find you
   again.
 - **Trend:** the one number you compare with your own last month, never with the top room.
@@ -121,7 +121,7 @@ Run the year as 4 quarters, roughly. Know which quarter you are in.
   selling, or a person who helps.
 - **Refine:** margins, retention and systems. Plan next year with real numbers.
 
-## Steer by 6 numbers
+## Decide with 6 numbers
 
 - **Revenue per hour.** This is the operating number. Stripchat's StripScore article says
   revenue roughly accounts for 50 to 80% of the score, and the
@@ -182,7 +182,7 @@ If you are still in month 1, [start with the 30-day launch plan]({{ '/guides/sta
 - [ ] Revenue mix targets set.
 - [ ] Tip Menu lists only items I would happily perform on a bad day.
 - [ ] Visibility route and consistent schedule written down.
-- [ ] Own 4-week trend recorded each week.
+- [ ] 4-week trend recorded each week.
 - [ ] Weekly and monthly reviews scheduled.
 - [ ] Current bottleneck named.
 - [ ] Risk and buffer plan in place.

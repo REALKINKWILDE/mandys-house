@@ -11,8 +11,8 @@ related:
   - studio-agency-operations
   - collaborations-cross-promo
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 A couple account holds two approved people, and Stripchat pays it once. That single fact decides most of the business questions here. The account mechanics live in the [starter guide on streaming with other people]({{ '/guides/starter/streaming-with-other-people/' | relative_url }}). This guide covers what to charge, how to split the money, and what happens if the relationship ends.
 
@@ -66,7 +66,7 @@ The mechanics matter when you plan a night with a partner:
 
 Stripchat pays an independent account once, to the Account Holder. The payment recipient's name must match the Account Holder's name, and Stripchat says you cannot add another person as a payment beneficiary. Payouts are sent every Tuesday, except International Wire Transfer, which is sent every other Tuesday.
 
-The split is therefore a private agreement. Stripchat has no field for it.
+The split is a private agreement, so Stripchat has no field for it.
 
 Our recommendations, as general information and not legal or tax advice:
 

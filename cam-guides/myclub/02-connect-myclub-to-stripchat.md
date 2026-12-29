@@ -7,8 +7,8 @@ related:
   - myclub-rules-privacy
   - myclub-payouts-fees
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 # 2. Connect My.Club to Stripchat: Creator or Studio
 
@@ -73,13 +73,15 @@ Use the connection flow to link the accounts. Use Social Links to display a prof
 
 ## Connect a studio account
 
-The studio path starts in the same Stripchat section. The studio flow can create a new My.Club account or connect an existing one.
+The studio path starts in the same Stripchat section. The studio flow can create a new My.Club account or connect an existing one. The 5 steps below belong to the studio account holder, so ask the studio to show you the finished connection instead of doing them yourself.
 
-- Sign in to the Stripchat studio account, then open Settings and Privacy.
-- Scroll to the my.club block and select Create My.Club Account.
-- Choose to create a new My.Club account or connect an existing one.
-- Sign in, or complete the fields that My.Club asks for.
-- After the connection, add the creators attached to the studio. My.Club's studio article links a video that shows the creator step.
+- The studio signs in to the Stripchat studio account, then opens Settings and Privacy.
+- The studio scrolls to the my.club block and selects Create My.Club Account.
+- The studio chooses to create a new My.Club account or to connect an existing one.
+- The studio signs in, or completes the fields that My.Club asks for.
+- After the connection, the studio adds the creators attached to the studio. My.Club's studio article links a video that shows the creator step.
+
+Ask the studio which email address sits on the new My.Club account. An account whose recovery email you do not control is hard to recover later. Never send the studio your password or an email code to help it connect the accounts, because the studio route does not need either one.
 
 My.Club lists 3 ways to add a creator. The studio can create a new account, which then needs documents. An existing creator can send a join request from Account Settings, under Join Studio. A studio can also add creators from a synced Stripchat studio, and that option appears only after the sync. The studio and agency path covers each route in detail.
 

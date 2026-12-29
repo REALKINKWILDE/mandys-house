@@ -1,10 +1,22 @@
 ---
 layout: page
 title: "Stripchat tip menu templates"
-subtitle: "Four complete menus you can copy, cut down and price as your own."
-description: "Worked Tip Menu templates with token prices for Stripchat: non-nude, soft, teasing-to-nude and kink menus, plus a gradual pricing ladder."
+subtitle: "Four complete menus and a multi-option variant you can copy, cut down and price as your own."
+description: "Worked Tip Menu templates with token prices for Stripchat: non-nude, soft, teasing-to-nude and kink menus, plus a multi-option menu."
+date: 2026-12-17
 permalink: /resources/tip-menu-templates/
 eyebrow: "Templates"
+wide: true
+next_steps:
+  - label: "Pricing and the tip menu"
+    url: "/guides/starter/tokens-pricing-tip-menu/"
+    note: "What a token is worth, and how to price each row of a menu."
+  - label: "Tip Menu builder"
+    url: "/tools/tip-menu-builder/"
+    note: "Load the four tiered menus, cut them down and copy the result."
+  - label: "Goal progression templates"
+    url: "/resources/goal-progression-templates/"
+    note: "Printable Goal ladders that sit beside the menu."
 ---
 <p class="callout"><strong>The rule before any price.</strong> Stripchat's Community
 Guidelines say that by listing an item you agree in advance to perform it whenever it is
@@ -13,7 +25,7 @@ row is not "would someone buy this". The test is "am I happy to perform this, an
 deliver it on a bad day". Every template below is a starting point only: delete each row
 you would not happily perform before you set a price.</p>
 
-A menu is a price list, not a performance. These are four example shapes, priced in
+A menu is a price list, not a performance. These are five example shapes, priced in
 tokens, so you can see how the entry point, the middle and the anchor relate to each other.
 Take one, delete half of it, and replace the rest with what you will actually do. The token
 prices are illustrative examples, not standard rates.
@@ -28,8 +40,8 @@ first if you have not. It covers the rule that matters more than any price: once
 is paid for, Stripchat expects it to be performed.
 
 Rather than retype a table, you can open the
-[Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}), which loads these four
-templates into one editable list and copies the result as text or CSV.
+[Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}), which loads the four
+tiered templates into one editable list and copies the result as text or CSV.
 
 ## How to read the tables
 
@@ -74,7 +86,7 @@ Never make an earlier rung cheaper when you add a more explicit one.
 Use one menu and add one rung at a time. Do not paste three menus into one list. The token
 ranges below are examples to plan around, not a rule.
 
-1. Start with the non-nude template below. Keep 12 to 16 items, including two or three at
+1. Start with the non-nude template below. Keep 12 to 18 items, including two or three at
    5 to 15 tokens.
 2. Add a covered teasing rung first: covered breast tease or a slow top-only strip at
    40 to 55 tokens. Keep the fully clothed anchor.
@@ -259,10 +271,35 @@ Soft-domme here is verbal roleplay — titles, permissions, instructions. Agree 
 with yourself before you publish it, and price only what you would happily perform on a
 bad day, the same as any other item.
 
+## One price, three options
+
+A row can hold 3 activities at the same price, so a viewer picks the one they want. This
+is a non-nude, public-safe shape. Every option in a row is a promise, so keep only options
+you would happily perform on a bad day.
+
+**Starting point only.** Every row below is an example. Delete any option you would not
+happily perform, then rename the rest in your own words.
+
+| Tokens | Option 1 | Option 2 | Option 3 | You receive |
+| ---: | --- | --- | --- | ---: |
+| 10 | Say hello by name | Blow a kiss | Pick the next song | USD 0.50 |
+| 25 | 20-second pose | Choose my next angle | Hold eye contact for 30 seconds | USD 1.25 |
+| 50 | 30-second dance | Change the lighting colour | Play your song request | USD 2.50 |
+| 100 | 1 minute of attention | Choose the next 3 songs | Choose the next Goal | USD 5.00 |
+| 200 | 2-minute dance set | Read a short poem you choose | Choose my next 3 poses | USD 10.00 |
+| 400 | 5-minute attention | Choose the theme for a full show | Choose the music for the whole stream | USD 20.00 |
+
+**Why the shape works.** Each row gives a viewer a choice without adding a new price. The
+top row asks for time, so it stays an anchor rather than an impulse item.
+
+**Adapt it.** Keep a row inside one room, and say which options happen in a private show.
+Swap 1 option at a time, so you can see which choice viewers pick. If a viewer buys the
+same row 3 times, offer a bundle for 3.
+
 ## Building the menu from a template
 
-The [Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}) loads these four
-templates into a single list. Every row starts ticked, so untick any row you are not
+The [Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}) loads the four
+tiered templates into a single list. Every row starts ticked, so untick any row you are not
 happy to perform, edit the prices, add your own items, and copy the finished menu as text
 or CSV. It runs in your browser and saves nothing.
 
@@ -282,10 +319,10 @@ The rules do not change because a tool is doing the copying:
 
 ## Turning a template into your menu
 
-1. **Pick one template**, not four. A menu that mixes a playful tier, a nude tier and a
+1. **Pick one template**, not all five. A menu that mixes a playful tier, a nude tier and a
    kink tier in one list reads as an argument with itself. Pick the voice that matches your
    persona, and keep the prices.
-2. **Cut it to twelve to eighteen items.** Long menus cause decision fatigue and cost you
+2. **Cut it to 12 to 18 items.** Long menus cause decision fatigue and cost you
    sales.
 3. **Delete anything you would dread or resent doing** on a bad day. By listing an item you
    agree to perform it whenever it is paid for, so this step has no exceptions.
@@ -303,9 +340,10 @@ When you are ready to test prices rather than set them, read
 - [ ] Every row is something you are happy to perform and could deliver on a bad day.
 - [ ] You have deleted every example row you would dread, avoid or feel pushed into.
 - [ ] Each row says what happens, in words a stranger can understand.
+- [ ] In a multi-option row, every option is one you would happily perform.
 - [ ] The same act has the same price across every menu you use.
 - [ ] The list has 12 to 18 rows, and the counter in My Show Controls accepts it.
-- [ ] For each row you asked: if a viewer paid for this during a bad day, would I perform
+- [ ] For each row you asked: if a viewer paid for this during a bad day, would you perform
   it? If the answer was no, the row is gone.
 
 ## Where a menu stops

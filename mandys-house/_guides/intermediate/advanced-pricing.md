@@ -4,15 +4,15 @@ level: intermediate
 order: 3
 subtitle: "Set prices from the numbers, then let testing adjust them."
 description: "Set prices from tokens and cash values, test one change at a time, and check private shows, Goals and Fan Club tiers against clear numbers."
-reading_time: 8
+reading_time: 10
 related:
   - tokens-pricing-tip-menu
   - offer-architecture
   - financial-management
   - analytics-experimentation
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 Stripchat describes revenue as roughly 50 to 80% of StripScore ([how StripScore works]({{ '/guides/starter/understanding-stripscore/' | relative_url }})). Pricing is the decision you repeat most often, and it deserves more than one guess. This guide converts tokens into cash, sets price bands, and tests 1 change at a time. The starter guide covers [how to build the menu these prices sit on]({{ '/guides/starter/tokens-pricing-tip-menu/' | relative_url }}).
 
@@ -79,6 +79,33 @@ Stripchat also gives you 2 discount tools. A temporary discount on private shows
 
 A short private show delivered well protects your private show rating, and viewers can see that rating after 10 ratings. A cheap, rushed show damages the factor that later buyers depend on. The [private shows and Cam2Cam pack]({{ '/resources/private-shows-and-cam2cam/' | relative_url }}) sets out what each format allows, including who can watch and who can record.
 
+## Run a Ticket Show from announcement to close
+
+Stripchat says a Ticket show charges 1 fixed price for the whole show, rather than a per-minute rate. You set the price between 8 and 1,000 tokens, and write a description. You also choose to start at once or after 5, 10 or 15 minutes. With a delay, you can see how many viewers have bought a ticket before you begin.
+
+| Stage | What you do |
+| --- | --- |
+| 5 minutes before | Put the price, start time and length in your Topic, and describe what the show includes. |
+| Start | Greet each ticket holder by name, and say how long the show runs. |
+| First third | Open with the item you promised first, so buyers see value early. |
+| Middle | Run the format in your description, and offer 1 or 2 choices that the buyers pick. |
+| Final minutes | Finish at the announced time, and thank the buyers by name. |
+| After | Offer 1 next step, such as your Tip Menu, a private show or the Fan Club. |
+
+- **Announce a show you would run for 2 buyers.** A promised show that does not happen is a risk, and the [offer ladder guide sets out the rule]({{ '/guides/intermediate/offer-architecture/' | relative_url }}#the-tip-menu-rule-that-limits-every-rung).
+- **Keep the description accurate.** Say what the ticket includes, and say what it does not include.
+- **Convert the ticket price to USD first.** A 100-token ticket is USD 5.00 of token value at USD 0.05 per token.
+- **Keep the promised length.** A show that ends early leaves buyers with a poor impression.
+- **Test 1 detail at a time.** Change the price or the format between shows, not both, so you can see what moved sales.
+
+Before you announce the show, check these 5 points:
+
+- Price inside 8 to 1,000 tokens, and converted to USD.
+- Description written, with the run time and the boundary.
+- Start time posted in the Topic, with a delay of 5, 10 or 15 minutes.
+- Run-of-show written for each part of the show.
+- Next step ready to offer at the end.
+
 ## Use Goals as a price with a deadline
 
 A Goal announces a public performance at a token amount, and Stripchat says the promised show must start when the Goal is reached. That rule sets your limit, because you must promise only a reward you can deliver at any hour the Goal could close and are happy to perform.
@@ -132,6 +159,7 @@ We recommend reviewing these 4 numbers weekly in your own record, because the pl
 - [ ] Every menu item is one I would happily perform on a bad day.
 - [ ] Middle tier designed as the best value.
 - [ ] Minimum duration decided for private shows.
+- [ ] Ticket Show described, priced, timed and run-of-show written before I announce it.
 - [ ] Goals tied to rewards I can perform at any hour, and rotated.
 - [ ] One pricing test running, with a log.
 
@@ -147,4 +175,5 @@ We recommend reviewing these 4 numbers weekly in your own record, because the pl
 - Stripchat Help Centre — [What is Epic goal?](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (checked 17 December 2026).
 - Stripchat Help Centre — [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (not performing a completed goal, or editing goals right before completion, counts as a violation; checked 17 December 2026).
 - Stripchat Help Centre — [How to create your Fan Club](https://support.stripchat.com/hc/en-us/articles/4410727892625-How-to-create-your-Fan-Club) (checked 17 December 2026).
+- Stripchat Help Centre — [How to start a Ticket show?](https://support.stripchat.com/hc/en-us/articles/4410727725457-How-to-start-a-Ticket-show) (ticket price 8 to 1,000 tokens; description; start at once or after 5, 10 or 15 minutes; checked 29 December 2026).
 - Stripchat Help Centre — [What is Stripchat Spy mode and how to use it](https://support.stripchat.com/hc/en-us/articles/4410734311441-What-is-Stripchat-Spy-mode-and-how-to-use-it) (checked 17 December 2026).

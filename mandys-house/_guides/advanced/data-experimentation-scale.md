@@ -4,21 +4,21 @@ level: advanced
 order: 4
 subtitle: "Run disciplined tests so growth repeats instead of relying on luck."
 description: "Work out what an hour earns, group viewers by their first week, and test one change at a time with a written log, so a gain repeats."
-reading_time: 7
+reading_time: 8
 related:
   - analytics-experimentation
   - retention-engineering
   - business-model-strategy
   - advanced-pricing
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 One strong night is not evidence. A change that repeats across 3 similar nights is.
 
 At scale, intuition stops being enough. You need a measurement system and the discipline to separate a real gain from a good week. Both cost less than a new camera.
 
-## Know your unit economics
+## What an hour earns
 
 Revenue per hour = tokens × USD 0.05 ÷ hours live. Stripchat states that 1 token is worth USD 0.05 for a model. The result is a gross platform figure, not take-home income.
 
@@ -26,7 +26,7 @@ Stripchat's payout article describes an average above 55% of user spending paid 
 
 Example: 6,000 tokens over a 4-hour stream gives 6,000 × USD 0.05 = USD 300, or USD 75 an hour.
 
-Track these beside it:
+Track these numbers beside revenue per hour:
 
 - **Average transaction value:** tokens ÷ paying viewers.
 - **Conversion rates by stage:** how many viewers move to the next stage ([viewer stages]({{ '/guides/advanced/lifecycle-conversion/' | relative_url }})).
@@ -61,7 +61,7 @@ Write the test before you change anything. A test designed after the result is a
 
 {:.steps}
 
-1. **Write a falsifiable hypothesis.** Example: "raising the wheel price to 40 tokens keeps wheel use steady and lifts revenue per hour".
+1. **Write a hypothesis you can prove wrong.** Example: "raising the wheel price to 40 tokens keeps wheel use steady and lifts revenue per hour".
 2. **Choose the metric** before you start, such as revenue per hour or wheel use per hour.
 3. **Change one variable.** Leave every other setting as it is.
 4. **Hold the conditions comparable:** same days of the week, similar hours, similar promotion.
@@ -101,6 +101,29 @@ You do not need business-intelligence software. You need a file you will still o
 
 The [financial management guide]({{ '/guides/intermediate/financial-management/' | relative_url }}) shows how to turn the same rows into monthly profit.
 
+## The 15-minute weekly review
+
+Give the weekly review 15 minutes, and end with 1 decision. Use only the numbers you already log.
+
+{:.steps}
+
+1. **Copy the week's rows** into the dashboard, with hours live, tokens and followers.
+2. **Calculate 3 numbers**: revenue per hour, average transaction value and returning viewers.
+3. **Compare each number with your own 4-week average**, not with another model.
+4. **Read the open test row** and check the sample against the plan you wrote.
+5. **Name 1 bottleneck** and choose 1 change for next week.
+6. **Write the decision** in the log, with the reason, and close the file.
+
+Example: the week earned USD 62 an hour, and your own 4-week average is USD 55. The open test raised the wheel price across 3 similar streams, so the sample matches the plan. Close the test, then start the next one.
+
+Keep 1 row per week beside the experiment log:
+
+| Week | Hours live | Revenue per hour | Own 4-week average | Open test | Decision |
+|---|---|---|---|---|---|
+| Example week | 7 | USD 62 | USD 55 | Wheel price 30 to 40 tokens | Keep |
+
+The table is a record of decisions, not a scorecard. No benchmark from another model belongs in it.
+
 ## Season, contests and other changes
 
 In practice, several things change at once: season, holidays, platform updates, a collaborator, your own energy.
@@ -111,7 +134,7 @@ When the numbers move, ask what else changed before you credit your last change.
 
 ## Review rhythm
 
-- **Weekly:** inputs (hours, revenue per hour, conversions) plus one change.
+- **Weekly:** inputs (hours, revenue per hour, conversions) plus one change, in [the 15-minute review](#the-15-minute-weekly-review).
 - **Monthly:** trajectory (profit, retention, churn) plus one strategic adjustment.
 - **Quarterly:** [review the business model each quarter]({{ '/guides/advanced/business-model-strategy/' | relative_url }}) and run the larger tests.
 
@@ -127,16 +150,17 @@ Each review fits on one page. Write the 3 numbers, the change you made, and the 
 - No log, so the same lesson is learned again every year.
 - Ignoring season, holidays and other causes outside your control.
 - A dashboard with 20 columns that you stop updating in month 2.
+- A weekly review that grows into a long report with no decision at the end.
 
 ## Checklist
 
-- [ ] Unit economics defined.
+- [ ] Revenue per hour formula written down.
 - [ ] Cohort tracking in place.
 - [ ] Platform panels copied into your own file monthly.
 - [ ] Hypothesis template ready.
 - [ ] Experiment log started.
 - [ ] One dashboard, maintained.
-- [ ] Weekly, monthly and quarterly reviews scheduled.
+- [ ] Weekly, monthly and quarterly reviews scheduled, with the weekly review kept to 15 minutes.
 
 ## Sources
 

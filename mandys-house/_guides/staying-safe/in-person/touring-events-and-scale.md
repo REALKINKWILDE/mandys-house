@@ -14,20 +14,20 @@ related:
   - money-payouts-burnout
   - legal-tax-compliance
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 You can prepare for one meeting. A week of meetings in an unfamiliar city is a different problem. Add a suitcase, a shooting schedule and a hotel room booked by someone else, and dozens of decisions land in a few days. Most of those decisions get made while you are tired.
 
 {:.steps}
 
-1. **Decide whether the trip makes sense** before you book anything.
-2. **Book accommodation you control**, so your room stays your base.
-3. **Plan arrival and movement**, and make sure someone knows where you are.
-4. **Set the rules for events and meetups** before you are in the room.
-5. **Agree terms with security, assistants and drivers** in advance.
-6. **Carry a money and health plan** that survives a bad week.
-7. **Write the emergency plan** before you need it.
+1. **Decide whether the trip makes sense** before you book anything ([costs and timing](#before-you-book-anything)).
+2. **Book accommodation you control**, so your room stays your base ([accommodation](#accommodation-your-room-is-your-base)).
+3. **Plan arrival and movement**, and make sure someone knows where you are ([arrival and movement](#arrival-and-movement)).
+4. **Set the rules for events and meetups** before you are in the room ([events and meetups](#events-and-meetups)).
+5. **Agree terms with security, assistants and drivers** in advance ([helpers](#working-with-security-assistants-and-drivers)).
+6. **Carry a money and health plan** that survives a bad week ([money](#money-on-the-road) and [health](#health-insurance-and-medication)).
+7. **Write the emergency plan** before you need it ([the emergency plan](#the-emergency-plan)).
 
 ## Before you book anything
 
@@ -164,6 +164,8 @@ Ending early should be an option, and it should be cheap.
 - **Decide the conditions for ending the trip before you go:** three bad days, a safety incident, a health problem, or a concern you cannot shake.
 - **Leaving early is not a failure.** The trip exists to support your work. Your work does not exist to justify the trip.
 
+The [staying safe hub]({{ '/guides/staying-safe/' | relative_url }}) holds both pathways in one place.
+
 ## Checklist
 
 - [ ] Trip modelled on a low week, not a good one.
@@ -179,8 +181,6 @@ Ending early should be an option, and it should be cheap.
 - [ ] Local emergency numbers saved offline.
 - [ ] Check-in routine and exit fund in place.
 - [ ] Conditions for ending the trip early decided.
-
-**Back to the start:** [Staying safe]({{ '/guides/staying-safe/' | relative_url }}) has both pathways in one place.
 
 ## Sources
 

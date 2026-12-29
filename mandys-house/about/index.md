@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "About Mandy’s House"
-subtitle: "Who is behind it, how the guides are made, and what we won’t do."
+subtitle: "Who is behind it, how the guides are made, and what we will not do."
 description: "Who runs Mandy's House, why it exists, and how the guides are made. Started by KINKWILDE, a former cam model, with anonymous working Stripchat model input."
 permalink: /about/
 toc: true
@@ -44,10 +44,10 @@ account still logged in. A bio with a real first name and a home town. Someone a
 something they didn't want because a stranger had tipped well. People treating a payout
 schedule as a salary and a bad month as a personal failure.
 
-The information that should have caught those things was either vague ("just be consistent!")
-or written by someone selling something. So I started Mandy’s House in 2025 to
-be the resource I wished existed — safety first, no hype, no invented earnings, and honest
-about how much effort this work takes.
+The information that should have caught those things was either vague ("just be
+consistent!") or written by someone selling something. So I started Mandy’s House in
+2025 to be the resource I wished existed. It is safety first, with no hype and no
+invented earnings. It is also honest about how much effort this work takes.
 
 <figure class="page-band bleed">
   {%- include picture.html
@@ -70,39 +70,38 @@ about how much effort this work takes.
 
 ## Why Stripchat first, and My.Club kept separate
 
-Because mixing platforms produces advice that is subtly wrong everywhere. Stripchat's token
-value, its ranking signals, its payout mechanics and its rules are not interchangeable with
-anyone else's. A guide that hops between five sites has to hedge every sentence, and hedged
-advice is useless when you are deciding what to do in your first month.
+Mixing platforms produces advice that is subtly wrong everywhere. Stripchat's token value, its
+ranking signals, its payout mechanics and its rules are not interchangeable with anyone else's.
+A guide that hops between five sites has to hedge every sentence. Hedged advice is useless when
+you are deciding what to do in your first month.
 
 So every Stripchat guide here is grounded in how Stripchat actually works, sourced from the
 platform's own documentation and checked against it.
 
-My.Club is a separate subscription platform. It has its own operator, its own rules and its
-own payouts. It appears here because a Stripchat account can connect to it, and it is kept in
-a separate pathway so the two sets of rules never blur. No other camsite is covered.
+My.Club is a separate subscription platform. It has its own operator, its own rules and its own
+payouts. A Stripchat account can connect to My.Club, so it appears here. The pathway stays
+separate so the two sets of rules never blur. No other camsite is covered.
 
 ## The name
 
-"Mandy" isn't a person you can email. Mandy’s House is the name of the project — the idea of
-a house where someone new can be shown the ropes by people who have already done it. The name
-on the door is a house name; the experience behind the writing belongs to the models who
-contribute to it.
+"Mandy" is not a person you can email. Mandy’s House is the name of the project: a house where
+people who have already done the work can teach someone new. The name is a house name. The
+experience behind the writing belongs to the models who contribute to it.
 
 ## Who writes it
 
-Some working Stripchat models, people I have helped over the years, look over drafts where
-they can. They stay anonymous, for the same reason this site exists: their safety comes
+Some working Stripchat models look over drafts where they can. Many are people I have helped
+over the years. They stay anonymous, for the same reason this site exists: their safety comes
 before our marketing.
 
-They tell me when something does not match a real room: a dashboard that has changed, a tip
-that is out of date, or how heavy the first month can feel. We do not claim that every guide
-has had that read-through; the Sources list on each guide shows what was checked against the
-platform's own pages, and when.
+They tell me when something does not match a real room: a dashboard that has changed, or a tip
+that is out of date. They also tell me how heavy the first month can feel. We do not claim that
+every guide has had that read-through. The Sources list on each guide shows what was checked
+against the platform's own pages, and when.
 
-They also share questions where they can and point people towards the right support —
-including when the problem is a studio arrangement, a chargeback, a leak, or a person who
-will not take no for an answer.
+They also share questions where they can and point people towards the right support. That
+includes a studio arrangement, a chargeback, a leak, or a person who will not take no for an
+answer.
 
 ## Meet who runs Mandy’s House
 
@@ -135,13 +134,13 @@ published here or in the guides.
 - **Then the people doing the work.** The founder's own two years on cam, plus feedback
   from some working models, who stay anonymous, fill in the unwritten parts. They describe
   how a feature feels in use, where the friction is, and what a rule does to a real room.
-- **Then a second pass for scepticism.** If a claim can't be traced to a primary source, it is
+- **Then a second pass for scepticism.** If a claim cannot be traced to a primary source, it is
   framed as opinion or left out. Where a number is a range, you get the range, not a fabricated
   precise figure.
 - **Then it gets checked where it can be.** If a working model has time to read a draft,
   they check the pricing, scripting or layout in it.
 
-**What we won't do:** invent earnings screenshots, make up "average model income" statistics,
+**What we will not do:** invent earnings screenshots, make up "average model income" statistics,
 or pretend a tactic works universally. If something depends on your body,
 your market, your timezone or your tolerance for a particular kind of work, the guide says so.
 
@@ -176,10 +175,10 @@ needs rest. The guides treat those as the serious things they are.
 
 It is also not a place to find explicit content. There is no explicit imagery or video here.
 
-## Who it's for
+## Who this is for
 
-Adults, 18 and over, who are considering or already doing this work on Stripchat or My.Club —
-and who would rather read the manual than learn everything the hard way.
+Adults, 18 and over, who are considering or already doing this work on Stripchat or My.Club.
+This is for people who would rather read the manual than learn everything the hard way.
 
 The project started with a focus on women's safety. The guides are written for anyone doing
 the work: solo performers, couples, trans and non-binary models, men, and people of every
@@ -187,7 +186,7 @@ experience level.
 
 {% include testimonial.html %}
 
-## Say hello
+## Corrections and questions
 
 Corrections, disagreements and questions are all welcome — especially corrections. The
 [contact page]({{ '/contact/' | relative_url }}) has the details, and the

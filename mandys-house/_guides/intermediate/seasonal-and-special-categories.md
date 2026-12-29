@@ -11,8 +11,8 @@ related:
   - getting-discovered
   - offer-architecture
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 Stripchat places streams in categories so viewers can find what they want to watch. Country, language and age come from your documents. Body type, hair and interests come from your profile. A third group needs verification before you can use it. Those are the special and seasonal categories, and you apply for them through Stream Specifics.
 
@@ -55,14 +55,14 @@ Every application needs a short video of the real show. The requirements come fr
 | Codec | H.264 |
 | Sound | The video must include sound |
 | Length | At least 30 seconds |
-| File size | 1.5 to 2 GB at most |
+| File size | Maximum 1.5 to 2 GB |
 | Content | Show how you will perform in the actual show; think of a teaser |
 | Face | Your face must be visible in the sample |
 | Upload | From a phone, laptop or computer |
 
 The face rule comes from the categories article. The rest come from the Stream Specifics article. A sample is a short preview of the show you intend to run.
 
-## Apply in seven steps
+## Apply in 7 steps
 
 {:.steps}
 
@@ -157,7 +157,7 @@ A themed room shows more of your home than usual, so check what the camera sees 
 - [ ] Outfit and props match the theme fully.
 - [ ] Themed Tip Menu items are activities I will perform.
 - [ ] Show Topic and Goal name the theme.
-- [ ] 30-second sample recorded with sound, face visible, MP4, MOV or MPEG, H.264.
+- [ ] Sample recorded: 30 seconds or more, with sound and face visible, in MP4, MOV or MPEG with H.264.
 - [ ] Approval private message checked.
 - [ ] Category selected only for streams that match.
 - [ ] Background checked for personal detail.

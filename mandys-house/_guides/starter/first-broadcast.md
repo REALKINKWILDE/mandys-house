@@ -3,16 +3,16 @@ title: "Your First Stream on Stripchat: Step by Step"
 level: starter
 order: 8
 subtitle: "The first stream is for learning, not earning."
-description: "What your first stream is really like, an opening script, a 10-minute routine for a quiet room, and what to do when nobody comes in."
-reading_time: 14
+description: "What your first stream is really like, an opening script, 3 announcement lines, a 10-minute routine, and what to do when nobody comes in."
+reading_time: 16
 related:
   - getting-discovered
   - converting-viewers
   - how-stripchat-works
   - retention-community
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 You may feel awkward during your first broadcast, and viewers usually notice less than you expect. The aim is to finish the stream, learn the controls, and find a routine you can repeat. Treat the first few streams as practice with an audience, not as a performance review, because you are allowed to be new at this.
 
@@ -52,6 +52,16 @@ If any check fails, [prepare sound, light and camera]({{ '/guides/intermediate/s
 4. **Say hello to an empty room**, because viewers arrive quietly and a greeting starts the show.
 5. **Introduce yourself briefly**, with who you are, what you are doing tonight, and the Goal.
 6. **Mention the Tip Menu once**, in a casual way.
+
+## Announcements for a first stream
+
+Stripchat's Announcement Bot sends the lines you write, at the times you set. A first stream needs 3 lines, not a full rotation.
+
+- **At the start:** "Welcome in. I am live until [time], and the Goal is on screen."
+- **When the room changes:** "The Tip Menu is on my profile. Chatting is free."
+- **In the last 10 minutes:** "I am finishing at [time]. Add me to Favorites for the next stream."
+
+A bot that repeats the same line every minute fills the chat on a phone. Leave several minutes between lines, and change the set when the stream moves from opening to Goal to closing. Skip the private-show line and the Fan Club line on your first stream, because the room has not seen what you offer yet. The [chat moderation guide]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) shows how to rotate lines across the phases of a stream. The [toys and extensions guide]({{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}) lists what each bot sends.
 
 ## What the first streams are really like
 
@@ -100,6 +110,19 @@ Say this out loud, in your own voice, and change the words to match how you spea
 
 Then keep going: what you are doing, what is coming, and what you will do if the Goal lands. You will say all of it to nobody the first few times, so say it anyway.
 
+## If English is not your first language
+
+You can open a room in 4 short lines. Message Translation, 1 number vote and a card beside the camera do the rest.
+
+- **Turn on Message Translation.** In Settings and Privacy, open Message Translation, choose your language and save. Stripchat says the tool translates the messages you receive, and your replies stay in English.
+- **Write 4 lines on a card.** "Hello, welcome in." "Thank you." "Type 1 or 2." "One moment, please."
+- **Ask for a number.** "Warm light or bright light? Type 1 or 2." The answer takes 1 key press and works in any language.
+- **Point at the Tip Menu.** A viewer can choose an item and pay without writing a sentence.
+- **Say no in 2 words.** "Not tonight." Say it once, then mute the viewer if the question comes back.
+- **Agree lines with a helper.** Say which lines a moderator or helper may post, and keep your password private.
+
+The [chat moderation guide]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) has a phrase card in English and Russian, with quiet-room prompts for a slow night.
+
 ## Your first ten minutes
 
 A repeated routine does most of the work, so use these 10 minutes every time you go live.
@@ -123,8 +146,10 @@ An empty room is common at the start, and it feels personal even when nothing is
 3. **Change something visible.** Move a light, change a garment, shift position, add a prop.
 4. **Give the room a next thing.** "If the Goal fills, I will do 20 minutes of requests." A viewer needs something to watch for.
 5. **Mention the Tip Menu once.** Casually, without pressure.
-6. **Ask a question out loud.** Answer it yourself if nobody does.
+6. **Ask a 1 word question out loud.** Answer it yourself if nobody does.
 7. **Look at the clock.** If an hour has passed with nobody at all, end cleanly and return in a different time slot. Do not sit live for 6 empty hours waiting for viewers to arrive.
+
+Questions that need 1 word or 1 number are easier to answer than a paragraph. Try "Hair up or hair down? Type 1 or 2." or "What time is it where you are?" Ask 1 at a time, and do not say the room is quiet. The [chat moderation guide]({{ '/guides/intermediate/chat-moderation/' | relative_url }}) has a longer prompt bank and a 60-second reset for a room that has gone still.
 
 A small game gives the room something to do while you wait. The [toys and extensions guide]({{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}) lists the wheel, polls and bots.
 
@@ -210,11 +235,13 @@ A strong first night predicts little about month 3, and a quiet first night pred
 ## Checklist
 
 - [ ] Technology tested before going live.
-- [ ] Pre-stream check completed.
+- [ ] Five-minute check run before the stream.
 - [ ] Opening script written and within reach.
+- [ ] 3 announcement lines set for the start, middle and end.
 - [ ] Phone out of reach, microphone on.
 - [ ] Room greeted; Goal set.
 - [ ] Tip Menu followed; limits held.
+- [ ] Message Translation on and 4 simple lines on a card, if English is not my first language.
 - [ ] Empty-room sequence used if the room stayed quiet.
 - [ ] Ended with a date for the next stream.
 - [ ] Statistics reviewed; one improvement noted.
@@ -227,4 +254,6 @@ A strong first night predicts little about month 3, and a quiet first night pred
 - Stripchat Help Centre — [What is Stripchat Private show](https://support.stripchat.com/hc/en-us/articles/4410740312721-What-is-Stripchat-Private-show), [What is an Exclusive Private show](https://support.stripchat.com/hc/en-us/articles/4410740151057-What-is-an-Exclusive-Private-show), [What is Stripchat c2c (Cam2Cam) show](https://support.stripchat.com/hc/en-us/articles/4410727983121-What-is-Stripchat-c2c-Cam2Cam-show) and [What is the Spy show](https://support.stripchat.com/hc/en-us/articles/4410740305809-What-is-the-Spy-show) (checked 17 December 2026).
 - Stripchat Help Centre — [What is minimum duration](https://support.stripchat.com/hc/en-us/articles/4410734303377-What-is-minimum-duration) (checked 17 December 2026).
 - Stripchat Help Centre — [How to allow users to record your public shows?](https://support.stripchat.com/hc/en-us/articles/4410740160785-How-to-allow-users-to-record-your-public-shows), [How to record your public shows and edit recordings?](https://support.stripchat.com/hc/en-us/articles/33839519850385-How-to-record-your-public-shows-and-edit-recordings) and [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (checked 17 December 2026).
+- Stripchat Help Centre — [How to auto-translate messages in public and private chats?](https://support.stripchat.com/hc/en-us/articles/6709088572177-How-to-auto-translate-messages-in-public-and-private-chats) (translation of received messages; checked 29 December 2026).
+- Stripchat Help Centre — [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (Announcement Bot text, audience and frequency; checked 29 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (video call recording and Tip Menus, Goals, and Shows; checked 17 December 2026).

@@ -7,8 +7,8 @@ related:
   - equipment-tech-setup
   - chat-moderation
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 # I16. Disabled and Chronically Ill Models on Stripchat
 
@@ -52,7 +52,7 @@ Stripchat's traffic article suggests shifts of at least 6 hours as advice. It is
 
 Our recommendations:
 
-- **Pick a session length you can repeat on a bad week.** Twenty minutes twice a week beats four hours and a fortnight off.
+- **Pick a session length you can repeat on a bad week.** 20 minutes twice a week is easier to keep than 4 hours and a 2-week break.
 - **Publish fewer hours than you hope to work.** The Broadcast Schedule widget shows your times on your profile, and a slot you cancel often teaches viewers to stop looking.
 - **Set a minimum duration on Private shows.** A 10-minute minimum at 12 tokens per minute is 120 tokens, or USD 6 at Stripchat's published token value.
 - **Record on your good days.** Stripchat allows up to 40 minutes of recording per day. A 24-hour countdown starts at your first saved recording, and you have 5.5 hours to decide whether to keep one.
@@ -102,11 +102,11 @@ Do not make medical claims about yourself, and do not give medical advice to vie
 
 These are our suggestions, not platform rules.
 
-1. Choose the position first, then the show that fits it.
-2. Repeat a session length you can hold in a bad week.
-3. Set chat limits, blocked words and 1 or 2 Knights before you go live.
-4. Set a minimum duration, so a viewer cannot buy five minutes of a ten-minute plan.
-5. Record on good days, and decide the disclosure line in advance.
+- Choose the position first, then the show that fits it.
+- Repeat a session length you can hold in a bad week.
+- Set chat limits, blocked words and 1 or 2 Knights before you go live.
+- Set a minimum duration, so a viewer cannot buy 5 minutes of a 10-minute plan.
+- Record on good days, and decide the disclosure line in advance.
 
 ## Common mistakes
 

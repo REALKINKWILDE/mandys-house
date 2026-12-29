@@ -11,8 +11,8 @@ related:
   - brand-content-scale
   - content-social-funnel
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 A viewer sees your picture and your Topic before reading anything else. That viewer asks 3 questions. What is this room? Is it for me? Why choose this person rather than the next room? Positioning is your answer to those questions. You do not need a gimmick, only an answer you can repeat for months.
 
@@ -76,7 +76,7 @@ Stripchat's model guide says the platform accepts women, men, couples and trans 
 
 The Guys section has its own contest rankings, and it is a place on the site rather than a position of its own. Treat Guys as a starting point, then give a viewer one reason to pick your room.
 
-Our recommendations for a man building a position:
+Our recommendations for your position in the Guys section:
 
 - **Read the Guys section as a viewer.** Note what the rooms there promise. Then own one detail: a format, a mood or an interest.
 - **Set your own rate.** The Pricing panel on the broadcasting page holds your rates for Private, Exclusive Private, Group, Ticket, Spy and VR shows. A rate copied from another section is a guess, not a benchmark.
@@ -200,10 +200,10 @@ Examples:
 
 A good line passes 4 checks.
 
-1. A stranger could repeat it after hearing it once.
-2. It names a person and a thing, not a list of acts.
-3. It still sounds true on a slow Tuesday.
-4. You would be happy to see it in your bio for the next 6 months.
+- A stranger could repeat it after hearing it once.
+- It names a person and a thing, not a list of acts.
+- It still sounds true on a slow Tuesday.
+- You would be happy to see it in your bio for the next 6 months.
 
 If you need a second sentence to explain it, you have 2 ideas. Choose one.
 

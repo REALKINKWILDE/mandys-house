@@ -4,15 +4,15 @@ level: intermediate
 order: 8
 subtitle: "Build subscription income that does not restart from zero."
 description: "Design Fan Club tiers you can deliver every month, welcome new members in week 1, and count lapsed members so recurring income holds."
-reading_time: 8
+reading_time: 11
 related:
   - retention-community
   - lifecycle-conversion
   - offer-architecture
   - retention-engineering
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 A viewer who joins your Fan Club in January pays again in February, even if you take a week off. A tip ends with the stream, and a membership keeps its value while you rest. This guide covers the 3 tiers, the perks you can keep delivering, and the habits that hold a member past the first renewal.
 
@@ -52,6 +52,23 @@ List only perks you can deliver every month, with time off included. A small clu
 
 The Fan Club sits above your Tip Menu and private shows. The [offer architecture guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows where the recurring rung belongs in the full ladder. The Tip Menu rule applies to any item you add there. A paid item must be performed, so list only activities you are happy to do and could deliver on a bad day.
 
+## A starter tier you can launch with
+
+A new club needs a few promises you can keep every month, not a long list of extras. The low tier can carry the club while the higher tiers grow.
+
+| Perk | What the member gets | What it costs you |
+| --- | --- | --- |
+| A badge and a greeting | The member badge in your room, and a hello when they arrive | A greeting you already give |
+| 1 post a week | 2 or 3 photos, or 1 short clip, from a stream you already ran | A few minutes to choose and caption |
+| A monthly poll | A vote on the next outfit, theme or Goal | A question you would ask the room anyway |
+| Early notice | The show time 1 day before you post it publicly | 1 message |
+
+- **Price the low tier below 1 bundle from your Tip Menu**, so a regular can join without much thought.
+- **Count the hours each perk takes across all members.** A personal reply to 40 members is 40 replies.
+- **Give every priority promise a limit**, such as "a reply within 2 days", so the perk is one you can keep.
+- **Check how many members use each perk.** If members do not open a perk, replace it before you add another.
+- **Remember what the subscription already includes.** The badge and private messaging come with every tier, so they are not a reason to pay for the top one.
+
 ## Perks that do not add hours
 
 - **Attention at set times.** Replies in 1 or 2 windows a week, a shout-out on stream, a members-only segment you already planned.
@@ -85,6 +102,19 @@ Stripchat's mass message feature sends 1 message to a large group. The only grou
 - Attach photos or videos to a paid message, up to 5 items, and set the price a viewer pays to open them.
 - Remember that a paid message reaches Friends as well as members, so price it for both groups.
 - Use Feed for public posts, because Feed shows new albums and contest wins to followers, and users can tip there.
+
+## Follow up after a show with 1 clear message
+
+Stripchat's private chat lets you send text, photos and videos, and lets you set a price for your visual content. A paid photo or video stays blurred until the viewer pays, so the words beside it decide whether the message sells.
+
+- **Send to viewers who tipped, asked or joined.** A viewer who said nothing during the show has not asked to hear from you.
+- **Name the content and the price in words.** A blurred image tells a viewer nothing, so describe what the set holds.
+- **Send 1 message, then wait.** If there is no reply, the next stream is the next chance to talk.
+- **Tie the message to the show.** A thank-you, 1 clip from tonight and the next show time is enough for a first message.
+- **Keep the same standard as your room.** Stripchat's hate speech rule covers private messages as well as live chat.
+- **Never move money or a meeting into a message.** Stripchat does not allow payment outside tokens, or in-person meetings arranged through the platform.
+
+A wording example you can adapt: "Thank you for the dance request tonight. I saved a 2-photo set from the cool-down, and it is 60 tokens. I stream again on Thursday at 20:00."
 
 ## Mention the Fan Club at the right moment
 
@@ -146,6 +176,7 @@ A quiet month is not proof that the club failed. Check the 4 numbers before you 
 - [ ] Welcome message written and saved.
 - [ ] Mass message plan set for the week.
 - [ ] Promotion plan for room, bio and Feed.
+- [ ] Follow-up message written, with the content, price and next show time.
 - [ ] Churn counted each month.
 - [ ] One perk refresh scheduled.
 
@@ -157,4 +188,7 @@ A quiet month is not proof that the club failed. Check the 4 numbers before you 
 - Stripchat Help Centre — [What are mass messages](https://support.stripchat.com/hc/en-us/articles/4410727545745-What-are-mass-messages) (checked 17 December 2026).
 - Stripchat Help Centre — [How to record your public shows and edit recordings](https://support.stripchat.com/hc/en-us/articles/33839519850385-How-to-record-your-public-shows-and-edit-recordings) (checked 17 December 2026).
 - Stripchat Help Centre — [What is Feed?](https://support.stripchat.com/hc/en-us/articles/4410727958801-What-is-Feed) (checked 17 December 2026).
+- Stripchat Help Centre — [Using the private chat](https://support.stripchat.com/hc/en-us/articles/4410727620497-Using-the-private-chat) (text, photos and videos; a price for visual content; paid photos stay blurred until payment; checked 29 December 2026).
+- Stripchat Help Centre — [Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (the hate speech rule covers private messages; in-person meetings are not arranged through the platform; checked 29 December 2026).
+- Stripchat Help Centre — [Getting paid in other ways than tokens](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 29 December 2026).
 - Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).

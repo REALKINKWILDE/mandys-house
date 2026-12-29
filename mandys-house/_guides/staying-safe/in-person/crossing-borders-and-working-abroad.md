@@ -14,8 +14,8 @@ related:
   - opsec-as-a-system
   - legal-privacy-safety
 date: 2026-12-21
-reviewed: 2026-12-21
-next_review: 2027-06-21
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 Some trips go wrong before the border. A passport with too little time left. A visa for the wrong purpose. A medicine in the wrong bag. A card that stops working at the hotel desk.
 
@@ -147,13 +147,19 @@ Script: "I land on Friday at 14:20. I will message from the room. If you do not 
 
 ## If a check-in is missed
 
-A missed check-in is a decision point. Write the order now, so nobody improvises later.
+A check-in only works when the person at home knows what to do next. Send your contact the escalation in writing before you travel.
 
-- **Try the usual channels**: a message, a call, the hotel front desk.
-- **Call the hotel** and ask for the room. Ask whether the guest has left a message.
-- **Call the second contact** on the list.
-- **Call the local emergency number** for the country the traveller is in, then the embassy or consulate for the traveller's nationality.
-- **If you are the traveller and you will miss a check-in**, send one short message before the deadline. A missed check-in can make your contact take a hard decision.
+Your contact should follow this order:
+
+1. Try the usual channels: a message, a call, the hotel front desk.
+2. Call the hotel and ask for the room. Ask the desk to check for a message from you.
+3. Call the second contact on the list.
+4. Call the local emergency number for the country you are in, then the embassy or consulate for your nationality.
+5. Write down every call and the time.
+
+Tell your contact not to post on your social accounts or in a group chat. Tell your contact not to reach out to the person you were meeting.
+
+If you are the one who may miss a check-in, send one short message before the deadline. "I am safe. I will call at 22:00." Give your contact the address, the venue phone number and the room number.
 
 ## Insurance and emergency numbers
 
@@ -177,6 +183,8 @@ Decide the conditions for leaving before you go. Then leaving is a plan, not a f
 
 Script: "I am ending the trip early. I fly home on Friday. I am safe."
 
+The [staying safe hub]({{ '/guides/staying-safe/' | relative_url }}) holds both pathways in one place.
+
 ## Checklist
 
 - [ ] Trip planned on a low month, not a good one.
@@ -195,8 +203,6 @@ Script: "I am ending the trip early. I fly home on Friday. I am safe."
 - [ ] Emergency numbers, hotel, embassy and bank saved offline.
 - [ ] Insurance read for paid work, equipment and the destination.
 - [ ] Exit fund ready; conditions for leaving early decided.
-
-**Back to the start:** [Staying safe]({{ '/guides/staying-safe/' | relative_url }}) has both pathways in one place.
 
 ## Sources
 

@@ -7,8 +7,8 @@ related:
   - private-meets-at-home-hotels-and-studios
   - legal-privacy-safety
 date: 2026-12-21
-reviewed: 2026-12-21
-next_review: 2027-06-21
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 # 5. Photoshoots and professional bookings
 
@@ -22,13 +22,13 @@ A professional shoot can be a good day of work. The problems are predictable: a 
 
 {:.steps}
 
-1. **Decide what the shoot is for** and who pays for what.
-2. **Check the people** who will be in the room, including the crew.
-3. **Ask other models** who have worked with them.
-4. **Agree the terms in writing** before you pay a deposit.
-5. **Set the limits** and a way to stop the shoot.
-6. **Plan the money** so the fee does not depend on a promise.
-7. **Review the images and the paperwork** after the shoot.
+1. **Decide what the shoot is for** and who pays for what ([the agreement](#agree-the-shoot-in-writing)).
+2. **Check the people** who will be in the room, including the crew ([who will be in the room](#know-who-will-be-in-the-room)).
+3. **Ask other models** who have worked with them ([references](#references-and-identity-checks)).
+4. **Agree the terms in writing** before you pay a deposit ([the written terms](#agree-the-shoot-in-writing)).
+5. **Set the limits** and a way to stop the shoot ([consent during the shoot](#consent-during-the-shoot)).
+6. **Plan the money** so the fee does not depend on a promise ([payment timing](#payment-timing)).
+7. **Review the images and the paperwork** after the shoot ([after the shoot](#after-the-shoot)).
 
 ## The platform rule comes first
 

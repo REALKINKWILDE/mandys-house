@@ -18,7 +18,11 @@ Short version: this site counts visits with an analytics tool that sets no cooki
 
 ## What I collect
 
-**As you browse.** This site uses Umami Cloud, a hosted version of the open-source Umami analytics tool, to count visits and see which pages are read. The script loads from `cloud.umami.is` and sends an event to `gateway.umami.is`. It records the page you viewed, your rough country, browser and device type, and when a visit starts and ends. No referrer is sent. The script runs only on the live production site.
+**As you browse.** This site uses Umami Cloud to count visits and see which pages are
+read. Umami Cloud is a hosted version of the open-source Umami analytics tool. The
+script loads from `cloud.umami.is` and sends an event to `gateway.umami.is`. It records
+the page you viewed, your rough country, browser and device type, and when a visit
+starts and ends. No referrer is sent. The script runs only on the live production site.
 
 Umami sets no cookies and writes nothing to your browser's local storage. It does not store visitor IP addresses in its analytics records, though its infrastructure may keep security logs like any web service. I see aggregate reports only; I cannot identify you from them. Umami's own privacy policy is at [umami.is/privacy](https://umami.is/privacy).
 
@@ -56,7 +60,7 @@ never sent to me, and is removed when you clear this site's data.
 
 The site is served by GitHub Pages. GitHub may keep standard server logs (IP address,
 requested page, user agent) for security and abuse prevention, as described in GitHub's
-own privacy statement. That data is not available to me and I don't process it.
+own privacy statement. That data is not available to me and I do not process it.
 
 ## Newsletter
 
@@ -70,11 +74,11 @@ after you confirm the address by email. The site turns off open and click tracki
 ## Email
 
 If you email me, I have your email address and whatever you choose to write. I use it to
-reply, and nothing else. I don't add addresses to the mailing list automatically, I don't
-share them, and I delete correspondence that no longer needs to be kept.
+reply, and nothing else. I do not add addresses to the mailing list automatically, and I
+do not share them. I delete correspondence that no longer needs to be kept.
 
-Please don't send identifying details you wouldn't want stored — particularly anything
-linking your work identity to your legal name.
+Please do not send identifying details you would not want stored, particularly anything that
+links your work identity to your legal name.
 
 ## Reader quotes
 
@@ -103,8 +107,7 @@ needs to be kept.
 This site links to official Stripchat and My.Club pages, and to the privacy policies of the
 services named on this page. If a tip jar opens, the support page will link to payment
 providers. Once you follow a link, that provider's privacy policy applies, not mine. Outbound
-links send no referrer, so the destination does not learn which page you came from. I don't
-embed third-party widgets or load external fonts. The only third-party script is the Umami
+links send no referrer, so the destination does not learn which page you came from. I do not embed third-party widgets or load external fonts. The only third-party script is the Umami
 analytics script described above.
 
 ## Children
@@ -115,9 +118,10 @@ explicit imagery, but the subject matter is adult.
 ## Your rights
 
 If you email me, use the contact form, subscribe to the newsletter or agree to a reader
-quote, I hold the details you gave. Ask and I'll delete our correspondence, remove your
-newsletter address, change or remove your reader quote, and request deletion of any
-contact-form submission held by Web3Forms. The analytics I see are aggregate.
+quote, I hold the details you gave. Ask and I will delete our correspondence, remove
+your newsletter address, and change or remove your reader quote. I can also request
+deletion of any contact-form submission held by Web3Forms. The analytics I see are
+aggregate.
 
 ## Changes
 

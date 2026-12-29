@@ -7,10 +7,10 @@ related:
   - retention-engineering
   - retention-community
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
-# I7. Analytics & Experimentation
+# I7. Cam Analytics: A 20-Minute Weekly Review
 
 *Level 2 · Replace guesswork with a measurement habit you will keep.*
 
@@ -80,7 +80,7 @@ Your sheet and the platform will disagree sometimes, and the cause is usually a 
 | What disagrees | Likely cause |
 |---|---|
 | My Performance is higher than your sheet | The panel averages your last 30 hours |
-| Your total differs from a studio's | The reports may use different date ranges or time zones |
+| Token History and My Performance disagree | Token History lists each payment, while My Performance averages your last 30 hours |
 | Today's total looks too low | Stripchat updates the page every 24 hours |
 | A payout week holds less than you expect | The payout week runs Monday to Sunday, in UTC |
 
@@ -170,5 +170,4 @@ Book the same 20 minutes each week, ideally before your next stream, and take 1 
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
 - Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (checked 17 December 2026).
-- Stripchat Help Centre — [Earning statistics page for studios](https://support.stripchat.com/hc/en-us/articles/4410734389777-Earning-statistics-page-for-studios) (checked 17 December 2026).
 - Stripchat Help Centre — [Common payout and withdrawal issues](https://support.stripchat.com/hc/en-us/articles/40676988167313-Common-payout-withdrawal-issues) (checked 17 December 2026).
