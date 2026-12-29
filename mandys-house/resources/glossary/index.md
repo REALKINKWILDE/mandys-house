@@ -2,7 +2,7 @@
 layout: page
 title: "Stripchat glossary for models"
 subtitle: "The platform terms used on this site, in plain English."
-description: "Stripchat terminology explained in plain English: tokens, StripScore, StripPoints, private shows, Fan Club, chargebacks and more."
+description: "Stripchat terminology explained in plain English: tokens, StripScore, StripPoints, private shows, Fan Club, show activities, chargebacks and more."
 date: 2026-12-17
 permalink: /resources/glossary/
 eyebrow: "Reference"
@@ -126,9 +126,9 @@ Stripchat's own Help Centre is always the final word.
   items say what happens, not just what it costs — "spin the wheel (30 tk)" is clearer than
   "wheel — 30 tk". The
   <a href="{{ '/resources/tip-menu-templates/' | relative_url }}">Tip Menu templates</a> show
-  four menus priced in tokens, and the
-  <a href="{{ '/tools/tip-menu-builder/' | relative_url }}">Tip Menu builder</a> loads them
-  into an editable list.</dd>
+  six example menus priced in tokens, and the
+  <a href="{{ '/tools/tip-menu-builder/' | relative_url }}">Tip Menu builder</a> loads the
+  four tiered menus into an editable list.</dd>
 
   <dt id="goal">Goal</dt>
   <dd>A visible target viewers can tip toward. It gives a room a shared purpose and makes
@@ -271,6 +271,17 @@ Stripchat's own Help Centre is always the final word.
   video of the real show. The
   <a href="{{ '/guides/intermediate/seasonal-and-special-categories/' | relative_url }}">special categories guide</a>
   walks through the application.</dd>
+
+  <dt id="show-activities">Show activities <span id="willingness-filters">(Willingness filters)</span></dt>
+  <dd>The two fields in My Show's Controls on the broadcasting page: <strong>In public shows
+  I do</strong> and <strong>In Private shows I also do</strong>. The first lists activities you
+  perform in all types of shows. The second lists activities you perform only in Private or
+  Exclusive Private shows, and you can add your own custom activities there. Viewers can
+  filter rooms by these activities; the browse filter group is called Willingness. Stripchat
+  says the activities you select also appear in your Private menu, where a viewer can request
+  them. List only what you really offer, and keep private-only items off the public list. The
+  <a href="{{ '/guides/starter/build-your-profile/' | relative_url }}">profile guide</a>
+  covers the fields and how they differ from Interests, Custom Tags and Stream Specifics.</dd>
 
   <dt id="flirting-mode">Flirting Mode</dt>
   <dd>Stripchat's non-nude mode for public shows, switched on at My Profile &gt; Flirting
@@ -512,6 +523,8 @@ Stripchat Help Centre articles, each checked 17 December 2026 unless a later dat
 - [VTubers Category Streaming Rules](https://support.stripchat.com/hc/en-us/articles/40462076360081-VTubers-Category-Streaming-Rules) (checked 17 December 2026).
 - [Custom Tags: How to Use Them](https://support.stripchat.com/hc/en-us/articles/48255893485457-Custom-Tags-How-to-Use-Them) (up to 7 tags of 25 characters; checked 17 December 2026).
 - [What are Stream Specifics?](https://support.stripchat.com/hc/en-us/articles/4410734287889-What-are-Stream-Specifics) (checked 17 December 2026).
+- [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (My Show's Controls; "In public shows I do" and "In Private shows I also do"; activities appear in the Private menu; checked 29 December 2026).
+- [How to get more traffic and become a successful Model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (selecting activities in the two show-activity fields; checked 29 December 2026).
 - [What is a promo period for new models?](https://support.stripchat.com/hc/en-us/articles/39752852575121-What-is-a-promo-period-for-new-models) (up to 30 days and 80 streaming hours; checked 17 December 2026).
 - [Model Contests](https://support.stripchat.com/hc/en-us/articles/4410727853585-Model-Contests) (3-Hour Contest; Monthly Contest; checked 17 December 2026).
 - [Kings and top tippers in your room](https://support.stripchat.com/hc/en-us/articles/4410734421393-Kings-and-top-tippers-in-your-room) (0 to 500 tokens; changed while offline; checked 17 December 2026).

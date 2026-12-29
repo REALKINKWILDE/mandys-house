@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Stripchat tip menu templates"
-subtitle: "Four complete menus and a multi-option variant you can copy, cut down and price as your own."
-description: "Worked Tip Menu templates with token prices for Stripchat: non-nude, soft, teasing-to-nude and kink menus, plus a multi-option menu."
+subtitle: "Four tiered menus, a tag-aligned menu and a multi-option variant you can copy, cut down and price as your own."
+description: "Worked Stripchat Tip Menu templates in tokens: non-nude, soft, teasing-to-nude and kink menus, a tag-aligned menu and a multi-option menu."
 date: 2026-12-17
 permalink: /resources/tip-menu-templates/
 eyebrow: "Templates"
@@ -25,7 +25,7 @@ row is not "would someone buy this". The test is "am I happy to perform this, an
 deliver it on a bad day". Every template below is a starting point only: delete each row
 you would not happily perform before you set a price.</p>
 
-A menu is a price list, not a performance. These are five example shapes, priced in
+A menu is a price list, not a performance. These are six example shapes, priced in
 tokens, so you can see how the entry point, the middle and the anchor relate to each other.
 Take one, delete half of it, and replace the rest with what you will actually do. The token
 prices are illustrative examples, not standard rates.
@@ -239,6 +239,49 @@ happily perform.
 
 ---
 
+## Tag-aligned: one menu for the filters viewers arrive from
+
+Before you go live, you can choose activities under "In public shows I do / In Private
+shows I also do". Stripchat's help article says that the more activities you select, the
+more chances a viewer has to find your stream. A menu that mirrors those themes can give
+the viewer the row they came for. That alignment is our suggestion, not a platform rule:
+Stripchat publishes no list of menu rows that must match a tag.
+
+**Starting point only.** The token prices are illustrative examples, not standard rates.
+Delete any row you would not happily perform, then rename the rest in your own words.
+
+| Activity | Tag theme | Tokens | You receive |
+| --- | --- | ---: | ---: |
+| Whisper a short answer to your question | ASMR | 15 | USD 0.75 |
+| Say hello by name | Any | 15 | USD 0.75 |
+| Lean in and hold eye contact for 5 seconds | Close-up | 30 | USD 1.50 |
+| Soft taps on the microphone, 20 seconds | ASMR | 40 | USD 2.00 |
+| Look into the lens and tilt my head | POV | 50 | USD 2.50 |
+| Close-up smile with a gloss touch | Close-up | 65 | USD 3.25 |
+| 30-second bounce, standing | Twerk | 80 | USD 4.00 |
+| Reach a prop toward the lens | POV | 95 | USD 4.75 |
+| Remove one outer layer | Striptease | 120 | USD 6.00 |
+| 30-second bounce in a chair | Twerk | 150 | USD 7.50 |
+| Prop or hat swap, then a 45-degree pose | Cosplay | 180 | USD 9.00 |
+| Slow turn, one layer down | Striptease | 220 | USD 11.00 |
+| Shoulder and collarbone oil, slow turn | Oil | 280 | USD 14.00 |
+| Cosplay pose set, one minute | Cosplay | 320 | USD 16.00 |
+| Topless reveal, bottoms stay on | Striptease | 400 | USD 20.00 |
+
+**Why the shape works.** In this example, the two 15-token rows cost USD 0.75 each, so a
+first-time tipper has two ways in. The ASMR, Close-up, POV and Twerk rows sit between 30
+and 150 tokens. Each theme then has a row a viewer can buy more than once. The Cosplay and
+Oil rows sit above them, and the 400-token topless row is the public ceiling. In this
+example, bottoms stay on in the public room. Full nudity moves to a private show, if you
+offer one, and it is priced as a private show rather than as a menu row.
+
+**Adapt it.** Keep the themes you actually tag, and remove the rows you would not perform.
+If you do not go topless in public, delete the last row. Let the Oil row or a layer row be
+the top of the menu. Add a theme only when you have a row you would happily perform for
+it.
+
+---
+
 ## The same ladder in three voices
 
 Persona changes the wording, not the economics. These three menus use the same token
@@ -319,7 +362,7 @@ The rules do not change because a tool is doing the copying:
 
 ## Turning a template into your menu
 
-1. **Pick one template**, not all five. A menu that mixes a playful tier, a nude tier and a
+1. **Pick one template**, not all six. A menu that mixes a playful tier, a nude tier and a
    kink tier in one list reads as an argument with itself. Pick the voice that matches your
    persona, and keep the prices.
 2. **Cut it to 12 to 18 items.** Long menus cause decision fatigue and cost you
@@ -357,11 +400,12 @@ the subscription rung in detail.
 
 ## Sources
 
-Stripchat Help Centre articles, each checked 17 December 2026:
+Stripchat Help Centre articles, each checked on the date shown:
 
-- [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (up to 50 custom activities; "you are obliged to perform the activity once you have been tipped for it"; checked 17 December 2026).
+- [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (up to 50 custom activities; "you are obliged to perform the activity once you have been tipped for it"; checked 29 December 2026).
 - [Stripchat Community Guidelines — Menus, goals, and agreed shows](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (by listing an item you agree in advance to perform it whenever it is paid for; not performing an item from your Tip Menu is a violation; checked 17 December 2026).
-- [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (refunds within 20 minutes; checked 17 December 2026).
+- [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (refunds within 20 minutes; checked 29 December 2026).
+- [How to get more traffic and become a successful Model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (choose activities under "In public shows I do / In Private shows I also do"; the more activities selected, the more chances a viewer has to find your stream; checked 29 December 2026).
 
 Rules and prices can change. Check the live articles before you rely on them, and check
 the item counter in My Show Controls before you publish a menu.

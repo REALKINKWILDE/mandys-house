@@ -4,7 +4,7 @@ level: intermediate
 order: 3
 subtitle: "Set prices from the numbers, then let testing adjust them."
 description: "Set prices from tokens and cash values, test one change at a time, and check private shows, Goals and Fan Club tiers against clear numbers."
-reading_time: 10
+reading_time: 12
 related:
   - tokens-pricing-tip-menu
   - offer-architecture
@@ -65,6 +65,39 @@ No formula gives the right price in advance, because the audience, the hour and 
 - Test again as the audience grows, because a price that worked at 200 followers can be wrong at 2,000.
 
 Record each test in 1 line: date, item, old price, new price, streams, purchases, revenue per hour. The [analytics guide covers how to run that test over a full week]({{ '/guides/intermediate/analytics-experimentation/' | relative_url }}). With more data, [run larger tests with an experiment log]({{ '/guides/advanced/data-experimentation-scale/' | relative_url }}).
+
+## Test a whole-menu rebalance over 2 weeks
+
+Testing 1 row at a time is slow when a menu holds 12 to 18 rows. If you want to compare 2
+versions of the whole menu, run a 2-week comparison. This is our suggestion, not a
+Stripchat method.
+
+1. **Write the baseline menu and 1 variant.** A useful variant changes the shape, not every
+   row. You can raise every price by 20%, or rebalance the menu with a cheaper entry row
+   and a higher anchor. The [tag-aligned menu]({{ '/resources/tip-menu-templates/' | relative_url }})
+   is 1 example with an entry row and an anchor in the same list.
+2. **Freeze everything else.** Keep private show rates, Goals, Topic, schedule, lighting,
+   outfit themes and stream length the same, so the menu is the only change.
+3. **Alternate the menus week by week.** Week 1 runs the baseline, week 2 the variant. If
+   you can, run a second 2-week cycle with the order swapped, because traffic differs from
+   one week to the next.
+4. **Compare 2 numbers per stream.** Menu purchases per hour is the number of paid menu
+   items divided by broadcast hours. Tokens per hour is total tokens divided by broadcast
+   hours.
+5. **Judge after several streams on each menu, not 1.** Aim for a similar number of streams
+   at similar times on both versions.
+6. **Then test 1 price at a time.** When you know which version your room prefers, use the
+   single-price test above on the rows that matter most.
+
+Stripchat's Earnings page averages your hourly income over your last 30 hours of
+broadcasts. A 2-week test at 15 hours a week is 30 hours of broadcasts, which is the window
+that average covers, and the average moves slowly. A returning regular, a strong hour or a
+holiday can move revenue per hour with no menu change, which is why alternating the weeks
+helps.
+
+Read the 2 numbers together. If purchases per hour falls while tokens per hour rises, each
+buyer is paying more. If both fall, the variant is not working for your room yet. Those
+are readings for your own record, not thresholds from Stripchat.
 
 ## Price the private-style shows
 
@@ -165,6 +198,8 @@ We recommend reviewing these 4 numbers weekly in your own record, because the pl
 
 ## Sources
 
+- Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (revenue roughly 50 to 80% of the score; checked 29 December 2026).
+- Stripchat Help Centre — [Earning statistics page](https://support.stripchat.com/hc/en-us/articles/4410734346257-Earning-statistics-page) (hourly income averaged over your last 30 hours of broadcasts; checked 29 December 2026).
 - Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
 - Stripchat Help Centre — [Payout percentage explained](https://support.stripchat.com/hc/en-us/articles/4410727786769-How-much-does-Stripchat-pay-payout-percentage-explained) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).

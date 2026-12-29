@@ -219,7 +219,7 @@ A clear no is easier than a boundary you negotiate every time, and if chat gets 
 
 ## After the stream
 
-- Write 3 notes in 10 minutes: what worked, what dragged, and what you will change.
+- Write the 2-minute log: tokens, hours live, viewers who took a private show, 1 short note, and 1 next action.
 - Check the numbers: viewers, tips, follows, and how long viewers stayed.
 - Fix one profile detail that did not work.
 - Choose the date of the next stream **before** you close the laptop.
@@ -236,9 +236,11 @@ A strong first night predicts little about month 3, and a quiet first night pred
 
 - [ ] Technology tested before going live.
 - [ ] Five-minute check run before the stream.
+- [ ] Topic states my limits for this stream.
 - [ ] Opening script written and within reach.
 - [ ] 3 announcement lines set for the start, middle and end.
-- [ ] Phone out of reach, microphone on.
+- [ ] Phone out of reach, notifications off, microphone on.
+- [ ] Water within reach; a break planned.
 - [ ] Room greeted; Goal set.
 - [ ] Tip Menu followed; limits held.
 - [ ] Message Translation on and 4 simple lines on a card, if English is not my first language.

@@ -83,6 +83,10 @@ any rung you are happy to perform.
 Only use this ladder if you perform nudity. Stop at the last rung you are happy to
 perform at any hour, and delete the rest.
 
+If your boundary is topless in public and full nudity in private, the
+[goal progression guide]({{ '/guides/intermediate/goal-progression/' | relative_url }}#example-themed-progressions)
+has a worked ladder with that boundary.
+
 | Rung | Example tokens (USD) | What the viewer gets | Why it works | Your Goal text | Your tokens (USD) |
 | --- | --- | --- | --- | --- | --- |
 | Entry | 300 (USD 15.00) | One slow nude pose, or a short undress you choose | A first nude rung that is simple to repeat | | |

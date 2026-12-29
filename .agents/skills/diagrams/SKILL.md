@@ -34,6 +34,9 @@ into a generated raster image when the diagram can be a vector.
 4. Use the shared palette: pink `#ffe1ee` / `#a8134f`, lilac `#f4edff` / `#7656b5`, mint
    `#e6f7ef` / `#2f7d61`, amber `#fff3e0` / `#b86b1d`, ink `#2b1a22`.
 5. Set `flowchart TB` for journeys that read top to bottom; use `LR` only for short chains.
+   Check the rendered viewBox: a useful diagram sits between 0.5 and 2.5 width-to-height.
+   Fold a long vertical chain into blocks, subgraphs or a numbered ladder rather than a
+   narrow ribbon.
 6. Render:
 
 ```bash
@@ -45,7 +48,13 @@ cd journeys
 under `$HOME/.hermes/cache/scratch/mmdc`; override with `MMDC=/path/to/mmdc ./render.sh`. On
 another machine, install the CLI and point `journeys/puppeteer-config.json` at local Chrome.
 7. Open `journeys/index.html` to review all diagrams as an editorial gallery.
-8. Commit the `.mmd` source and the generated SVG. PNG is for slides and quick sharing.
+8. Open the rendered SVG and check it: nothing clipped, labels not overlapping, arrows not
+   crossing text, text large enough at page width, and the nearby prose carries the same
+   message.
+9. Keep the `.mmd` source and the rendered `.svg` together beside the document, and commit
+   both. PNG is for slides and quick sharing. For print or PDF, size from the viewBox in
+   millimetres, keep the aspect ratio, cap the height so the figure never splits across
+   pages, and keep the figure with its heading.
 
 ## Site use
 
@@ -58,5 +67,7 @@ another machine, install the CLI and point `journeys/puppeteer-config.json` at l
   alone.
 - **Content rules**: apply `.agents/skills/stripchat/SKILL.md`. No third-party source links
   in published site content; no invented statistics, earnings or outcomes.
+- **Screenshots are not figures.** Never paste platform UI into a published page. Describe
+  the path in text or redraw the screen as your own diagram only where it teaches.
 - **Brand**: editorial magazine feel, square corners on inputs and imagery, clear type
   hierarchy, generous spacing, pastel light and deep neon dark themes.

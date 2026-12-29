@@ -78,7 +78,7 @@ A figure earns its place only when a drawing says something the sentence cannot:
 Do not draw:
 
 - Platform interface or menu paths. They change, and the guides already send readers to the
-  current Help Centre.
+  current Help Centre. Never paste a screenshot of platform UI into a published page.
 - Anything the section already explains well in one sentence.
 - Decoration. A drawing of a ring light is worse than the words "at face height".
 - A diagram that repeats a table. If the table already shows it, leave it alone.
@@ -109,6 +109,8 @@ Setup:
 - Keep shapes to two or three kinds. Show where the sequence starts.
 
 The stylesheet caps the art at 28rem, so do not draw something that only works edge to edge.
+Check the rendered width-to-height ratio is roughly 0.5 to 2.5; fold a long vertical chain
+into blocks or a numbered ladder rather than a narrow ribbon.
 
 ---
 
@@ -146,7 +148,21 @@ dark). They are atmosphere, not instruction.
 
 ---
 
-## 7. Before publishing
+## 7. Checklists and Sources
+
+Checklists verify; they do not teach. Use the closing `## Checklist` section for short,
+testable `- [ ]` items that confirm what the page already explained. Do not introduce new
+steps, prices, rules or warnings in the checklist.
+
+- Keep the checklist as the last content section, immediately before `## Sources`.
+- Use `- [ ]` for every checklist item, and keep each item short enough to test.
+- Do not add another task list elsewhere in the page; diagnostic or response lists inside a
+  section stay in prose or bullets.
+- End the page with `## Sources`; a guide needs at least one official source.
+
+---
+
+## 8. Before publishing
 
 - [ ] The guide has an order, and the steps follow it.
 - [ ] Each step is one action, verb first.
@@ -154,5 +170,7 @@ dark). They are atmosphere, not instruction.
 - [ ] Any figure is labelled, captioned, and explained in the text.
 - [ ] Caption makes sense without the drawing.
 - [ ] Decorative images are `alt=""`; illustrative ones are described.
+- [ ] The checklist is the final content section, before Sources, and contains only testable items from material already explained.
+- [ ] No emoji or platform UI screenshots appear in the page.
 - [ ] `npm run lint:prose` and `npm run check` pass.
 - [ ] Page checked at 390px and 1440px.

@@ -4,7 +4,7 @@ level: starter
 order: 7
 subtitle: "Where the money is actually made."
 description: "Learn what a token is worth, how to build a Tip Menu that viewers can buy from, and how to price private shows, group shows and the Fan Club."
-reading_time: 15
+reading_time: 16
 related:
   - advanced-pricing
   - offer-architecture
@@ -101,6 +101,27 @@ The [Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}) loads wo
 
 Later you can [test prices and structure the Tip Menu in bands]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}).
 
+## What a low tier does: entry, repeat, bridge
+
+The impulse, mid-tier and anchor rows above also carry 3 different jobs. Naming the job
+makes a new row easier to price.
+
+- **Entry.** A row at 5 to 15 tokens that turns a watching viewer into a paying one. Keep
+  it instant and unmistakable, such as a named hello or a short whisper. The low price
+  buys the first payment, not the work.
+- **Repeat.** A row at 40 to 120 tokens that a viewer can buy 3 or 4 times in 1 stream
+  without leaving you tired. A 30-second dance or a lens close-up fits. A long task does
+  not.
+- **Bridge.** A row at 150 to 400 tokens that points at a bigger step, such as a private
+  show or a Goal. A row that takes more than 10 minutes is closer to a private show, so we
+  recommend pricing it as one.
+
+Those token ranges are examples from the templates, not rules. The tag-aligned menu in
+[Tip Menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) prices all 3
+jobs inside one list. To compare a rebalanced menu with the one you run now, [Advanced
+pricing]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}#test-a-whole-menu-rebalance-over-2-weeks)
+sets out a 2-week whole-menu test.
+
 ## Give one price two or three options
 
 A row can offer a choice at the same price, so a viewer picks the activity they want. Each option is still a promise, because a paid item must be performed.
@@ -144,7 +165,7 @@ A Goal announces a public performance, and Stripchat says the promised show must
 
 Treat the table as a shape, not a script. Convert each row to currency before you publish the menu, so you know what a "small" request pays.
 
-Four complete menus (non-nude, soft and sensual, teasing to nude, and kink) are in [Tip Menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}). Adapt the items and prices to your comfort, your time, and what viewers buy.
+Four tiered menus (non-nude, soft and sensual, teasing to nude, and kink) and a tag-aligned menu are in [Tip Menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}). Adapt the items and prices to your comfort, your time, and what viewers buy.
 
 If you are moving from a non-nude menu to nude, do not swap the whole menu at once. Add one rung, keep 12–18 items, and check sales for a week or two. The non-nude and nude comparison in Tip Menu templates sets out the stages and price bands.
 

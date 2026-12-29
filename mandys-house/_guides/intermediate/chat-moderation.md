@@ -4,7 +4,7 @@ level: intermediate
 order: 5
 subtitle: "Host the room, not only occupy it."
 description: "Host a quiet room with prompts and a 60-second reset, run fair moderation and boundaries, translate chat, and rotate announcements."
-reading_time: 14
+reading_time: 15
 related:
   - retention-community
   - first-broadcast
@@ -88,6 +88,12 @@ Have a version of each ready.
 - Low Goal: "There is a Goal on screen. When it hits, you get the show. Until then, talk to me."
 - Ending a quiet stream: "I am going to finish early tonight. I am back on Thursday at 8."
 
+Add 1 of these when the room is warming up. Each line offers a choice and asks for no payment.
+
+- Pick a number: "Pick a number from 1 to 3. I will hold that many poses, 30 seconds each. Type 1, 2 or 3."
+- Pick the next step: "You choose the next 5 minutes: 1 is a close-up, 2 is a slow turn, 3 is a song. Type 1, 2 or 3."
+- Offer the private show: "The private show is open all night if you want time alone. The rate is on my menu."
+
 ## A prompt bank for a quiet room
 
 An open question suits a room with talkers. When nobody is typing, use a question that needs 1 word or 1 number, because a viewer can answer with 1 key press.
@@ -120,7 +126,7 @@ Run the reset at most once every 10 minutes, then return to the 20-minute routin
 
 ## If English is not your first language
 
-You can host a full stream with the 11 lines on the card below. Message Translation and 1 number vote do the rest.
+You can host a full stream with the phrases on the card below. Message Translation and 1 number vote do the rest.
 
 ### Read chat with Message Translation
 
@@ -143,16 +149,22 @@ Keep this card beside the camera. Say the English aloud, or copy it into chat.
 | Situation | English | Russian |
 | --- | --- | --- |
 | Greet a viewer | "Welcome in." | "Добро пожаловать." |
+| Ask where a viewer is from | "Where are you from?" | "Откуда вы?" |
+| Ask what time it is there | "What time is it there?" | "Который час у вас?" |
 | Say thank you | "Thank you." | "Спасибо." |
 | Ask for simple words | "Please write short words." | "Пожалуйста, пишите короткими словами." |
 | Ask for a vote | "Type 1 or 2." | "Напишите 1 или 2." |
+| Ask about hair | "Hair up or down?" | "Волосы собрать или распустить?" |
 | Ask for a moment | "One moment, please." | "Одну минуту, пожалуйста." |
 | Say you did not understand | "I do not understand." | "Я не понимаю." |
 | Ask for a calm room | "Please be polite." | "Пожалуйста, будьте вежливы." |
+| Point to the Goal | "Look at the goal bar." | "Посмотрите на шкалу цели." |
 | Decline a request | "Not tonight." | "Не сегодня." |
 | Name a limit | "I do not do that." | "Я этого не делаю." |
 | End a request | "Please stop asking." | "Пожалуйста, прекратите спрашивать." |
-| Close the stream | "See you next time." | "Увидимся в следующий раз." |
+| Ask a viewer to check messages | "Check your messages later." | "Проверьте сообщения позже." |
+| Ask for a Favorite | "Favorite me for later." | "Добавьте меня в избранное." |
+| Close the stream | "See you next stream." | "Увидимся на следующем эфире." |
 
 Add a column in your own language, and use the same card every stream.
 
