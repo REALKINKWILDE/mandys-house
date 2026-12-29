@@ -7,8 +7,8 @@ related:
   - offer-architecture
   - tokens-pricing-tip-menu
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 # I11. Interactive Toys and Extensions on Stripchat
 
@@ -28,9 +28,8 @@ Every extension follows the same few steps. The official articles describe the s
 2. **Choose the extension** you want and click Install.
 3. **Set its options**, such as prices or messages, with the gear icon.
 4. **Enable the switch** above the library, so the extension appears in your room.
-5. **Disable the switch** to stop it, or use the settings icon to remove it.
 
-For Reactions, you set prices and save, and you can leave some reactions inactive. The Wheel asks for a name, a colour, activities and a price per spin. You install Polls into the room first, then create each poll when you want one.
+For Reactions, you set prices and save, and you can leave some reactions inactive. The Wheel asks for a name, a colour, activities and a price per spin. You install Polls into the room first, then create each poll when you want one. To stop an extension, disable the switch above the library. To remove it, use the settings icon.
 
 ## Connect a Lovense toy
 

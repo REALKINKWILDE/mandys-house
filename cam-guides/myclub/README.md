@@ -23,7 +23,7 @@ Start with [CONTENT-PLAN.md](CONTENT-PLAN.md) for the guide map and sources.
 7. [Digital Twin and AI Tools on My.Club](07-myclub-digital-twin.md)
 8. [Promoting Your My.Club: Stripchat Links, Trial Links, Referrals and Socials](08-myclub-promotion-referrals.md)
 9. [Rules, Consent, Privacy and Keeping Your My.Club Account Safe](09-myclub-rules-privacy.md)
-10. [Studio and Agency Path: Managing My.Club Accounts](10-myclub-studio-agency.md)
+10. [My.Club Studio Account: Control and Payouts](10-myclub-studio-agency.md)
 11. [Your First 30 Days on My.Club](11-your-first-30-days-on-myclub.md)
 12. [My.Club Fan Retention and Messaging](12-myclub-fan-retention-messaging.md)
 13. [My.Club Pricing: Membership, Bundles and Tests](13-myclub-pricing-bundles-tests.md)

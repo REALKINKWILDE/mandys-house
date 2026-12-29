@@ -7,8 +7,8 @@ related:
   - getting-discovered
   - 30-day-launch-plan
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 # 5. Cam Setup: Camera, Light and Microphone
 
@@ -142,7 +142,7 @@ For echo, washed-out images, focus and alert sources, use the quick fixes in the
 
 ## The five-minute check
 
-Before every broadcast, run [the five-minute check in the first-broadcast guide]({{ '/guides/starter/first-broadcast/' | relative_url }}).
+Before every broadcast, run [the five-minute check in the first-broadcast guide]({{ '/guides/starter/first-broadcast/' | relative_url }}). The check covers camera height, microphone state, light direction, the connection and the Goal for the session. A fault then shows up before a viewer sees it.
 
 ## Checklist
 

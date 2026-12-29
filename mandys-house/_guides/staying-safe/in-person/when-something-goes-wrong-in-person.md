@@ -14,8 +14,8 @@ related:
   - touring-events-and-scale
   - doxxing-harassment-and-leaks
 date: 2026-12-21
-reviewed: 2026-12-21
-next_review: 2027-06-21
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 Something happens in a room with another person in it. A threat, an assault, a theft, a collapse, or a person who will not let you leave. You get out, or you are still trying to.
 
@@ -157,6 +157,8 @@ The [takedown and leak response pack]({{ '/resources/takedown-and-leaks/' | rela
 A check-in only works if the person at home knows what to do next. Agree the escalation before the meeting, using the [first-meeting steps]({{ '/guides/staying-safe/in-person/meeting-someone-for-the-first-time/' | relative_url }}).
 
 When you are the person at home, we recommend this order:
+
+{:.steps}
 
 1. Call 2 times, 5 minutes apart, and send a message.
 2. Ring the venue or hotel reception. Ask for the room and leave a message.

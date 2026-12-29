@@ -52,12 +52,14 @@ help below matter more.</p>
   month guessing is exactly who this is for.
 - **Subscribe to the [RSS feed]({{ '/feed.xml' | relative_url }}).** It is a simple way to
   follow new guides and journal posts, and it does not track you.
-- **Send a correction.** Accuracy is the whole product. A precise correction helps more
-  than a tip. Use the [contact page]({{ '/contact/' | relative_url }}) and say which page you
-  read.
+- **Send a correction.** Accuracy matters more than anything else here. A precise correction
+  helps more than a tip. Use the [contact page]({{ '/contact/' | relative_url }}) and say which
+  page you read.
 - **Link to a guide** from a forum, Discord or group where the question keeps coming up.
 
 ## What a tip would cover
+
+Any tips cover these costs first.
 
 <ul class="plain-list">
   {%- for use in site.data.support.uses %}

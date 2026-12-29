@@ -14,8 +14,8 @@ related:
   - legal-privacy-safety
   - chat-moderation
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 The first two guides in this pathway handle specific problems: set the locks, then manage the incident. This guide is about the structure underneath. The arrangement of identities, devices, money and people decides how much damage one mistake can cause.
 
@@ -117,7 +117,7 @@ Use these lines when someone asks for more access than the job needs.
 
 If a platform role exists for the task, use it. If no role exists, keep the account yours.
 
-### Studios and agencies
+## Studios and agencies
 
 A studio can be a good arrangement. A studio also changes who controls the account. Stripchat's Help Centre is specific: an account created by a studio belongs to the studio, and Customer Support cannot detach it. The studio must detach it. You can detach an account that was independent before it was linked through support. There is a separate route if the studio has been blocked permanently. The [studio and agency guide]({{ '/guides/advanced/studio-agency-operations/' | relative_url }}) and [working with a studio or agency safely]({{ '/guides/staying-safe/online/working-with-a-studio-or-agency-safely/' | relative_url }}) set out detachment, transfers, documents and payouts in more detail.
 

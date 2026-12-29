@@ -11,8 +11,8 @@ related:
   - studio-agency-operations
   - legal-privacy-safety
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 When income grows, informal arrangements become liabilities: an unwritten revenue split, a mixed bank account, an unpaid tax bill.
 
@@ -38,7 +38,7 @@ Some decisions sit with Stripchat rather than with your bank or your lawyer. Thr
 
 - **The Account Holder.** Each account has one Account Holder, and that person is the first person verified on the account. Stripchat does not change the Account Holder later.
 - **The payee.** On an independent account, payouts go only to the Account Holder. Stripchat's payment help says the recipient name must match, and the account cannot add another beneficiary. On a studio account, Stripchat pays the studio, and the studio pays the models attached to it.
-- **The account type.** A model cannot hold an active independent account and a studio account at the same time.
+- **The account type.** You cannot hold an active independent account and a studio account at the same time.
 
 A company structure changes your tax and your liability. A company structure does not change who Stripchat pays. If you work through a studio, read that agreement carefully and [check studio contracts and payouts]({{ '/guides/advanced/studio-agency-operations/' | relative_url }}) before you sign.
 
@@ -51,7 +51,7 @@ The right choice depends on where you live, your income and your risk. A company
 
 ## Banking and records
 
-Keep work money apart from personal money from the first payment. A separate business account and a ledger make tax, disputes and partner checks simpler. Read [how to keep monthly records and a tax reserve]({{ '/guides/intermediate/financial-management/' | relative_url }}) for the routine, and the [records, tax and payouts pack]({{ '/resources/tax-and-records/' | relative_url }}) for a ledger layout and monthly close.
+Keep work money apart from personal money from the first payment. A separate business account and a ledger make tax, disputes and partner checks simpler. Read [how to keep monthly records and a tax reserve]({{ '/guides/intermediate/financial-management/' | relative_url }}) for the routine. The [records, tax and payouts pack]({{ '/resources/tax-and-records/' | relative_url }}) has a ledger layout and a monthly close.
 
 Stripchat sends payouts every Tuesday, and every other Tuesday for international wire transfer. A change to your payment settings on Monday or Tuesday cancels that week's payout. Check the minimum amount and the delivery time for your method on the current payment help page, because both differ by method.
 
@@ -102,7 +102,7 @@ A viewer's real name, address or employer is personal data even inside a private
 - International payouts can involve withholding and reporting. Clean records make both simpler.
 - Set money aside **as each payout arrives**, not at the end of the year.
 
-Stripchat's tax article states that models are not employees of the platform. The article says the Model Agreement makes a model eligible to broadcast, but it is not an employment contract. Each model declares their earnings and files their own return. Read that as the platform's own statement about the platform. Local rules decide what you owe and when.
+Stripchat's tax article states that models are not employees of the platform. The article says the Model Agreement makes a model eligible to broadcast, but it is not an employment contract. The article also says each model declares their earnings and files their own return. Read that as the platform's own statement about the platform. Local rules decide what you owe and when.
 
 Your payments history is the source document for the return. A bookkeeper or accountant often costs less than the mistakes they prevent, and the cost may be a business expense where you live.
 

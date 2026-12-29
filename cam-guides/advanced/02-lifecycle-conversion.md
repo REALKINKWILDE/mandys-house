@@ -7,8 +7,8 @@ related:
   - fanclub-recurring-revenue
   - analytics-experimentation
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 # A2. Lifecycle Conversion & Sales Psychology
 
@@ -83,7 +83,7 @@ Some signals help a viewer decide. A signal stops being honest when you invent i
 - **Scarcity:** a limited show or a real date. Never a fake countdown.
 - **Familiarity:** small, consistent yeses build trust over weeks.
 
-A Goal is a promise. A completed Goal that you do not perform is a violation, and editing a Goal just before it completes counts as misleading. [Goal rewards and scripts]({{ '/guides/intermediate/goal-rewards-and-scripts/' | relative_url }}) has wording you can use, and [goal progression]({{ '/guides/intermediate/goal-progression/' | relative_url }}) covers example ladders. Up to 5 Goals can be queued before a stream, and an Epic Goal starts at 2,000 tokens and stays visible while you are offline.
+A Goal is a promise. A completed Goal that you do not perform is a violation, and editing a Goal just before it completes counts as misleading. [Goal rewards and scripts]({{ '/guides/intermediate/goal-rewards-and-scripts/' | relative_url }}) has wording you can use, and [goal progression]({{ '/guides/intermediate/goal-progression/' | relative_url }}) covers example ladders. Up to 5 Goals can be queued before a stream. An Epic Goal starts at 2,000 tokens and stays visible while you are offline.
 
 You can make the next step easy. You must not make someone feel bad for saying no. Stripchat's Community Guidelines also ban misleading behaviour, such as fake tips and misleading show titles. A fake countdown costs trust when regulars notice it, and regulars usually notice.
 

@@ -1,5 +1,5 @@
 ---
-title: "Collaborating in person: consent and safety"
+title: "Collaborating in person: consent, verification and shared space"
 track: safety
 pathway: in-person
 stage: intermediate
@@ -14,8 +14,8 @@ related:
   - meeting-someone-for-the-first-time
   - touring-events-and-scale
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 A collaboration (collab) looks like a shoot. In practice, a collaboration is a small business arrangement between two people. Their bodies are involved, their faces are in the footage, and their expectations are usually described in about four messages.
 
@@ -23,13 +23,13 @@ Most collaboration problems are not dramatic. They are slow: someone posts the v
 
 {:.steps}
 
-1. **Verify before you meet:** who they are, who else will be there, and what the platform rules need.
-2. **Agree it in writing**, even if the agreement is five lines.
-3. **Treat consent as ongoing**, not as a yes you collected once.
-4. **Settle the space and the logistics** before the day arrives.
-5. **Settle the footage:** who can post what, where, and for how long.
-6. **Settle the money** the same way you settle the footage.
-7. **Debrief afterwards**, including when something went wrong.
+1. **Verify before you meet:** who they are, who else will be there, and what the platform rules need ([verification](#verify-before-you-meet)).
+2. **Agree it in writing**, even if the agreement is five lines ([the written agreement](#agree-in-writing-even-in-five-lines)).
+3. **Treat consent as ongoing**, not as a yes you collected once ([consent](#consent-is-specific-ongoing-and-can-end-the-shoot)).
+4. **Settle the space and the logistics** before the day arrives ([shared space](#shared-space-the-boring-logistics)).
+5. **Settle the footage:** who can post what, where, and for how long ([filming and footage](#filming-and-footage)).
+6. **Settle the money** the same way you settle the footage ([money](#money-agree-the-split-and-the-timing)).
+7. **Debrief afterwards**, including when something went wrong ([debrief and aftercare](#debrief-and-aftercare)).
 
 ## Verify before you meet
 

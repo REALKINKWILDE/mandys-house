@@ -4,15 +4,15 @@ level: starter
 order: 5
 subtitle: "Check the basics once, then stop thinking about them."
 description: "You do not need a studio. A camera, microphone, and front light are enough. Check the equipment, connection, and settings before your first stream."
-reading_time: 8
+reading_time: 9
 related:
   - first-broadcast
   - stream-production
   - getting-discovered
   - 30-day-launch-plan
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 Stripchat's StripScore article lists stream quality and a microphone that is on during a broadcast among its ranking factors. Both are reachable with equipment you already own, and a phone will do. This guide prepares the room in the order that costs least.
 
@@ -142,7 +142,7 @@ For echo, washed-out images, focus and alert sources, use the quick fixes in the
 
 ## The five-minute check
 
-Before every broadcast, run [the five-minute check in the first-broadcast guide]({{ '/guides/starter/first-broadcast/' | relative_url }}).
+Before every broadcast, run [the five-minute check in the first-broadcast guide]({{ '/guides/starter/first-broadcast/' | relative_url }}). The check covers camera height, microphone state, light direction, the connection and the Goal for the session. A fault then shows up before a viewer sees it.
 
 ## Checklist
 

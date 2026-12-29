@@ -1,14 +1,14 @@
 ---
 title: "Hosting Chat: Moderation and a Quiet Room"
-description: "Host a quiet room with narration, names and a 20-minute routine, run fair moderation and boundary scripts, and keep personal details out of chat."
+description: "Host a quiet room with prompts and a 60-second reset, run fair moderation and boundaries, translate chat, and rotate announcements."
 related:
   - retention-community
   - first-broadcast
   - getting-discovered
   - doxxing-harassment-and-leaks
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 # I5. Hosting Chat: Moderation and a Quiet Room
 
@@ -83,9 +83,87 @@ The routine protects you from checking the counter. Each block is a task, not a 
 Have a version of each ready.
 
 - Opening: "Welcome in. I am here for the next two hours. Say hello and tell me where you are tonight."
-- Prompting: "Chat is quiet, so tell me something. What is the best thing that happened to you today?"
+- Prompting: "Tell me one good thing that happened to you today."
 - Low Goal: "There is a Goal on screen. When it hits, you get the show. Until then, talk to me."
 - Ending a quiet stream: "I am going to finish early tonight. I am back on Thursday at 8."
+
+## A prompt bank for a quiet room
+
+An open question suits a room with talkers. When nobody is typing, use a question that needs 1 word or 1 number, because a viewer can answer with 1 key press.
+
+- Give the answer format in the same line, because "Type 1 or 2" is easier than "what do you think".
+- Ask 1 question at a time, then answer it yourself if the room stays silent.
+- Do not open with "It is quiet in here" or "Nobody is talking". Those words tell a new arrival that the room expects nobody.
+- Keep the question free to answer. Do not ask who will tip, because a Goal amount is not a prompt.
+
+Lines to borrow, with the subjects changed to suit the room:
+
+- Number votes: "Warm light or bright light? Type 1 or 2." "Hair up or hair down for the next 20 minutes? Type 1 or 2." "Slow song or fast song next? Type 1 or 2."
+- Guesses: "Guess what I am drinking tonight." "Which year is this song from?"
+- Small check-ins: "What time is it where you are?" "Is it cold where you are tonight?"
+- Callbacks: "Sam asked for this song last week. Who remembers it?"
+- Next step: "The Goal is close. Should I do the dance or the song when it lands? Type 1 or 2."
+
+## A 60-second reset when chat goes still
+
+This reset takes about 1 minute, and it changes what a browsing viewer sees and hears. Use it after 5 silent minutes, not after 5 silent seconds.
+
+{:.steps}
+1. **Change the picture.** Lean toward the lens, take a clip out of your hair, or move a lamp, so the frame looks different.
+2. **Change the sound.** Queue 1 song you like, so the room hears a new pace.
+3. **Ask 1 number vote.** Look at the lens and give the room 2 answers to choose from.
+4. **Hold the new pose.** Count to 5 slowly with your eyes on the lens, because a viewer may look up at any second.
+
+Run the reset at most once every 10 minutes, then return to the 20-minute routine.
+
+## If English is not your first language
+
+You can host a full stream with the 11 lines on the card below. Message Translation and 1 number vote do the rest.
+
+### Read chat with Message Translation
+
+Stripchat translates the messages you receive, and it does not translate the replies you send. In Settings and Privacy, open Message Translation, turn the tool on, choose your language and save. A small symbol then appears beside each message, and clicking the symbol shows the translation.
+
+Your typed lines still arrive in English, so keep them short. "Please write short words" asks for the reply you need in 4 words.
+
+### Give the room a way to answer without sentences
+
+- Number the 2 choices you ask about most, on a card beside the camera or in a custom panel. "1 = warm light, 2 = bright light" works without a sentence.
+- Ask for a number or 1 word. "Type 1 or 2" is a complete question in any language.
+- Use a Poll for a group choice. Stripchat's polls take 2 to 5 options, last up to 10 minutes, and only registered users can vote.
+- Point at the Tip Menu. A viewer can choose an item and pay without writing a sentence.
+- Wave at a new name, nod, and smile. Your face and hands answer without waiting for a translation.
+
+### A phrase card in English and Russian
+
+Keep this card beside the camera. Say the English aloud, or copy it into chat.
+
+| Situation | English | Russian |
+| --- | --- | --- |
+| Greet a viewer | "Welcome in." | "Добро пожаловать." |
+| Say thank you | "Thank you." | "Спасибо." |
+| Ask for simple words | "Please write short words." | "Пожалуйста, пишите короткими словами." |
+| Ask for a vote | "Type 1 or 2." | "Напишите 1 или 2." |
+| Ask for a moment | "One moment, please." | "Одну минуту, пожалуйста." |
+| Say you did not understand | "I do not understand." | "Я не понимаю." |
+| Ask for a calm room | "Please be polite." | "Пожалуйста, будьте вежливы." |
+| Decline a request | "Not tonight." | "Не сегодня." |
+| Name a limit | "I do not do that." | "Я этого не делаю." |
+| End a request | "Please stop asking." | "Пожалуйста, прекратите спрашивать." |
+| Close the stream | "See you next time." | "Увидимся в следующий раз." |
+
+Add a column in your own language, and use the same card every stream.
+
+### Hold your limits in a second language
+
+- Say the no once, in the language you say best. "Not tonight" is a complete answer.
+- Do not accept a request you did not understand. Use the translation symbol first, then ask for short words.
+- If a viewer argues after a no, use the mute or block tool. A language difference does not change your limits.
+- The rules on off-platform contact and in-person meetings are the same in every language. Decline those requests, and report them.
+
+### When to ask a moderator or helper
+
+Ask a moderator or helper when chat moves faster than you can read. Ask for help also when a viewer argues after a boundary or a message will not translate. Agree the lines your helper may post before the stream. A helper should not offer a limit, a price or a private act for you, and a helper should never have your password. The moderation section below covers the mute tools and Stripchat's Knights.
 
 ## Do not take silence personally
 
@@ -115,10 +193,31 @@ It is okay to stop for tonight and return. Consistency, not one big night, build
 
 ## Moderate the room
 
-- Appoint moderators if your account supports them. Check the current Help Centre for how moderation tools work on your account.
+- Appoint Knights if you want help from the room. Stripchat lets you choose up to 25 Knights, who must be Ultimate users, and a Knight can mute another user for 24 hours. Stripchat asks you to get the user's consent first.
 - Mute for noise. Ban for abuse. Do not use the largest tool for the smallest problem.
 - Use the Blocked Words and Phrases list, and mute or Silence Guests when the room gets busy. Stripchat's Community Guidelines describe the Blocked Words and Phrases list and the ban and mute functions as controls you set for your own room.
 - Post house rules. Apply them to everyone, including the biggest spender.
+
+## Rotate room announcements
+
+Stripchat's Announcement Bot sends the lines you write, at the times you set. You choose the text, the audience and how often it sends, and the bot skips viewers in invisible mode.
+
+A stream needs 3 or 4 facts repeated, not 12. Give each phase its own line, and change the set when the phase changes.
+
+| Phase | What the line covers |
+| --- | --- |
+| Opening | Who you are, what you are doing tonight, and the Goal. |
+| Middle | The Tip Menu, the toy, or the activity in front of you. |
+| A quiet spell | 1 number vote from the prompt bank above. |
+| Last 15 minutes | The date of your next stream. |
+
+- Use 4 or 5 lines for a whole stream. A loop of 12 lines fills the chat window on a phone and buries what viewers type.
+- Leave several minutes between lines. A bot that talks over a reply ends the conversation.
+- Match the line to the phase. An invitation to a private show means little at minute 3, before a viewer has seen what you offer.
+- Keep contact details out of the bot lines. The Community Guidelines count repeated contact details that lead viewers off the platform as spam.
+- Change 1 line at a time between streams, so you learn which line gets an answer.
+
+The [toys and extensions guide]({{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}) lists what each bot sends.
 
 ## Handle abuse
 
@@ -165,15 +264,20 @@ One greeting or one callback is a ritual. The starter guide shows how to [build 
 - Letting 1 troll set the tone for an hour.
 - Applying the rules to new viewers and not to high tippers.
 - Sharing personal detail in a trusting moment.
+- Repeating the same announcement every few minutes.
+- Saying yes to a request you did not understand.
 
 ## Checklist
 
 - [ ] 3 or 4 openers and questions prepared.
+- [ ] Prompt bank and 60-second reset ready.
 - [ ] Microphone on; side conversations ended.
 - [ ] Opening line, quiet-room scripts and the 20-minute routine ready.
 - [ ] Phone out of reach while live.
 - [ ] Names used; regulars recognised.
-- [ ] Moderation tools, Blocked Words and Phrases list set.
+- [ ] Announcement lines matched to the phase, with several minutes between them.
+- [ ] Moderation tools, Blocked Words and Phrases list, and any Knights chosen.
+- [ ] Message Translation on and phrase card within reach, if English is not my first language.
 - [ ] House rules posted and applied to everyone.
 - [ ] Boundary scripts said aloud once, in practice.
 - [ ] No personal information in chat; no off-platform arrangements.
@@ -181,6 +285,10 @@ One greeting or one callback is a ritual. The starter guide shows how to [build 
 ## Sources
 
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Blocked Words, ban and mute controls, in-person meetings, spam; checked 17 December 2026).
+- Stripchat Help Centre — [How to auto-translate messages in public and private chats?](https://support.stripchat.com/hc/en-us/articles/6709088572177-How-to-auto-translate-messages-in-public-and-private-chats) (translation of received messages; checked 29 December 2026).
+- Stripchat Help Centre — [Knights](https://support.stripchat.com/hc/en-us/articles/4410727867537-Knights) (up to 25 Knights, Ultimate users, 24-hour mute, consent; checked 29 December 2026).
+- Stripchat Help Centre — [What are polls?](https://support.stripchat.com/hc/en-us/articles/4410727836945-What-are-polls) (2 to 5 options, 10 minutes, registered users; checked 29 December 2026).
+- Stripchat Help Centre — [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (Announcement Bot text, audience and frequency; checked 29 December 2026).
 - Stripchat Help Centre — [Non-token payments](https://support.stripchat.com/hc/en-us/articles/4410734337809-Getting-paid-in-other-ways-than-tokens) (checked 17 December 2026).
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (paid items must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [How to get more traffic and become a successful model](https://support.stripchat.com/hc/en-us/articles/4410727857041-How-to-get-more-traffic-and-become-a-successful-Model) (schedule, hours and regulars; checked 17 December 2026).

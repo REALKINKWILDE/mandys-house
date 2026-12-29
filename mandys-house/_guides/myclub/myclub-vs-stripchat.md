@@ -13,8 +13,8 @@ related:
   - how-stripchat-works
   - fanclub-recurring-revenue
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 My.Club and Stripchat are separate platforms with separate accounts, separate payouts and separate rules. A creator can link the two, and the link copies documents and content if you choose that option. The link does not move your audience, your balance or your followers. My.Club's Terms name Warmtech Ltd, a company registered in Cyprus, as its operator, and Stripchat is its own platform. This page sets the two side by side, so a new reader can tell which rule applies where. [What My.Club is for Stripchat models]({{ '/guides/myclub/what-is-myclub-for-stripchat-models/' | relative_url }}) covers the platform in more detail.
 
@@ -96,6 +96,10 @@ Keep the records apart, because the platforms report different things on differe
 
 Write your My.Club limits beside your Stripchat limits. A boundary you hold in a live room is easier to repeat in a paid message or a video call. Neither platform asks you to be available at every hour, and a schedule you publish protects the hours you keep.
 
+## Where to go next
+
+Start with the [My.Club pathway hub]({{ '/guides/myclub/' | relative_url }}) if you want the full sequence. Guide 2 gives the [connection steps for creators and studios]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}), and [how Stripchat works]({{ '/guides/starter/how-stripchat-works/' | relative_url }}) explains the platform you already run. For the recurring side on Stripchat, read [Fan Club and recurring revenue]({{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}), then [your first 30 days on My.Club]({{ '/guides/myclub/your-first-30-days-on-myclub/' | relative_url }}) for the other platform.
+
 ## Checklist
 
 - [ ] Both platforms understood as separate accounts, with separate rules and payouts.
@@ -109,10 +113,6 @@ Write your My.Club limits beside your Stripchat limits. A boundary you hold in a
 - [ ] My.Club page free of other subscription site links and mentions.
 - [ ] 5 conditions checked honestly, and a reason to wait accepted if 1 answer is no.
 - [ ] One handle, one link-in-bio page and 2 sets of records.
-
-## Where to go next
-
-Start with the [My.Club pathway hub]({{ '/guides/myclub/' | relative_url }}) if you want the full sequence. Guide 2 gives the [connection steps for creators and studios]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}), and [how Stripchat works]({{ '/guides/starter/how-stripchat-works/' | relative_url }}) explains the platform you already run. For the recurring side on Stripchat, read [Fan Club and recurring revenue]({{ '/guides/intermediate/fanclub-recurring-revenue/' | relative_url }}), then [your first 30 days on My.Club]({{ '/guides/myclub/your-first-30-days-on-myclub/' | relative_url }}) for the other platform.
 
 ## Sources
 

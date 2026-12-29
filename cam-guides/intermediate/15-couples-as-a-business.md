@@ -7,8 +7,8 @@ related:
   - studio-agency-operations
   - collaborations-cross-promo
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 # I15. Couples as a Business on Stripchat
 
@@ -66,7 +66,7 @@ The mechanics matter when you plan a night with a partner:
 
 Stripchat pays an independent account once, to the Account Holder. The payment recipient's name must match the Account Holder's name, and Stripchat says you cannot add another person as a payment beneficiary. Payouts are sent every Tuesday, except International Wire Transfer, which is sent every other Tuesday.
 
-The split is therefore a private agreement. Stripchat has no field for it.
+The split is a private agreement, so Stripchat has no field for it.
 
 Our recommendations, as general information and not legal or tax advice:
 
@@ -118,7 +118,6 @@ Verification proves who someone is. It does not prove that both people agreed to
 - Pricing as 2 solo shows instead of one duo show.
 - Assuming Stripchat will split a payout between 2 people.
 - Letting the Account Holder leave the frame during a paid show.
-
 
 ## Checklist
 

@@ -175,12 +175,12 @@ or use the [token calculator]({{ '/tools/token-calculator/' | relative_url }}).
 
 ## Checklist before you save your settings
 
-- Open **Payment Settings** from the Tokens menu.
-- Check the methods listed for your country.
-- Choose the Account Holder name for wire, ACH, SEPA and PandaBlue.
-- For Paxum, use the email on your Paxum account and the owner name.
-- Open the email Stripchat sends and confirm the change.
-- Save the change by Sunday to meet the next Tuesday payout.
+- [ ] Open **Payment Settings** from the Tokens menu.
+- [ ] Check the methods listed for your country.
+- [ ] Choose the Account Holder name for wire, ACH, SEPA and PandaBlue.
+- [ ] For Paxum, use the email on your Paxum account and the owner name.
+- [ ] Open the email Stripchat sends and confirm the change.
+- [ ] Save the change by Sunday to meet the next Tuesday payout.
 
 ## Sources
 

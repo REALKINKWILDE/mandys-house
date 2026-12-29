@@ -5,8 +5,8 @@ related:
   - accounts-devices-trail
   - opsec-as-a-system
 date: 2026-12-21
-reviewed: 2026-12-21
-next_review: 2027-04-21
+reviewed: 2026-12-29
+next_review: 2027-04-29
 description: "What a studio or agency can control, who the Account Holder is, where payouts go, contract checks and how to detach safely."
 ---
 # 9. Working with a studio or agency safely
@@ -92,7 +92,7 @@ Check these terms:
 
 Ask for the studio's legal name and address. Write them beside the contract. A contract with a different company name makes a later claim harder.
 
-The Tip Menu is a separate commitment. Stripchat's [Tip Menu page](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) says a model must perform an item after a viewer pays for it through the Tip Menu. We recommend the studio builds the menu only from a list you approve. A money target is not consent.
+The Tip Menu is a separate commitment. Stripchat's [Tip Menu page](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) says a model must perform an item after a viewer pays for it through the Tip Menu. We recommend you approve every menu item in writing before the studio adds it. A money target is not consent.
 
 If the studio records private shows or video calls, read [private shows, cam2cam and recording]({{ '/guides/staying-safe/online/private-shows-cam2cam-and-recording/' | relative_url }}) before you agree. The Model Agreement with Stripchat is also separate. Every model must sign it before broadcast.
 

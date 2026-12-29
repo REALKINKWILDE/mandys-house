@@ -7,8 +7,8 @@ related:
   - fanclub-recurring-revenue
   - analytics-experimentation
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 # A3. Retention Engineering & Community Systems
 
@@ -79,7 +79,7 @@ Things go wrong: you miss a stream, a perk arrives late, the connection fails mi
 
 Example message: "I missed Tuesday and I am sorry. The extra set is on Friday at 20:00, and the clip I promised is in your messages now."
 
-One platform detail matters here. If you suspend your Fan Club, Stripchat says existing subscribers keep their membership until they cancel it themselves. Sleep on a bad night before you switch the club off. Stripchat also says days off carry no penalty for StripScore, so rest is not a retention risk. Silence is. The [StripScore guide]({{ '/guides/starter/understanding-stripscore/' | relative_url }}) explains how the score moves over weeks.
+One platform detail matters here. If you suspend your Fan Club, Stripchat says existing subscribers keep their membership until they cancel it themselves. Wait a day before you switch the club off. Stripchat also says days off carry no penalty for StripScore, so rest is not a retention risk. Silence is. The [StripScore guide]({{ '/guides/starter/understanding-stripscore/' | relative_url }}) explains how the score moves over weeks.
 
 ## Find out why members leave
 

@@ -4,15 +4,15 @@ level: intermediate
 order: 17
 subtitle: "Set a ladder of Goals, from the first small tip to the full show."
 description: "Build a ladder of Stripchat Goals, from a small first rung to a full show, with example prices, rotation rules and checks."
-reading_time: 10
+reading_time: 14
 related:
   - advanced-pricing
   - offer-architecture
   - tokens-pricing-tip-menu
   - converting-viewers
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 A Goal is a visible target that viewers can tip toward. In the Goal you announce a public performance that you will put on when the token amount is reached. Stripchat's article on Goal and Topic gives the reason: users then have a reason to tip. The same article adds a condition that decides everything else on this page. "When the goal is reached, the promised show must start."
 
@@ -115,6 +115,37 @@ The 2 totals stay separate. The Epic Goal article says that only tokens sent fro
 - **On both ladders, the top rung is a full show.** Write it in the same words you use in your menu, so there is no argument about what was promised.
 - **On both ladders, check the time before you publish.** A reward of 20 minutes needs 20 free minutes in the room you are in.
 
+## Layer a show theme through the ladder
+
+A theme gives a ladder 1 story from the first rung to the top. The props, the light and the outfit stay the same. Each rung changes 1 visible thing: a layer, a prop, a lamp, a pose or the framing.
+
+Some rooms keep a public boundary, such as topless in public and full nudity in private. The rules below cover how to change the picture without rushing across that line. They are our recommendations, and the Goal rules above apply to every rung.
+
+- **Name the theme in the Topic.** A browsing viewer reads the Topic before the first rung. 1 line is enough, such as "Study break: lamp, book and 5 Goals". The [seasonal and special categories guide]({{ '/guides/intermediate/seasonal-and-special-categories/' | relative_url }}) shows how a theme also fits a Stream Specifics category.
+- **Change 1 visible thing per rung.** A cardigan off, a lamp to blue, a chair turned to the camera. 2 changes at once hide what the tokens bought.
+- **Keep the camera still.** A camera move makes the room a different room, and a viewer loses the picture they clicked.
+- **Use the same prop at every rung.** Keep 1 prop in shot, near your face or shoulders. The prop carries the theme.
+- **Write the visible change in the Goal text.** Example: "At 300 tokens, the cardigan comes off and the lamp turns blue." Those words are the promise you keep.
+- **Count the minutes that a change needs.** Getting changed is part of the reward, so the time belongs in the ladder.
+- **Keep the boundary rung late.** Put the layer changes, the props and the framing changes below it. A boundary at rung 3 or 4 gives the earlier rungs time to fill. A boundary at rung 1 arrives too soon.
+- **Make the boundary rung short and reversible.** 3 minutes at the boundary, then the shirt goes back on. "Topless pose set, then dressed again" is a promise you can repeat all night.
+- **Keep 1 public rung above the boundary.** A pose set, a lamp change or a longer show at the same boundary gives the room a reason to stay.
+- **Do not put a private show on the ladder.** A Goal is a public promise, and the promised show starts in your room when the Goal closes. A private show needs its own payment. Stripchat's Private menu article, linked in Sources, says the Private menu lists the activities you select in My Show's Activities.
+
+### Example themed progressions
+
+These 3 ladders are examples. The tokens are not standard rates.
+
+| Rung | Study break, non-nude | Robe and chair, boundary at rung 4 | Card draw, game |
+|---:|---|---|---|
+| 1 | 60 tokens: hair down, 2-minute read | 80 tokens: hair clip out, 3-minute pose set | 60 tokens: 1 prompt card, 2-minute answer |
+| 2 | 150 tokens: cardigan off, 5-minute stretch | 160 tokens: robe belt untied, 5-minute chat | 150 tokens: 1 pose card, 30-second hold |
+| 3 | 300 tokens: lamp to blue, 10-minute read | 300 tokens: 1 shoulder slipped, 8-minute pose set | 300 tokens: 1 layer card, cardigan off |
+| 4 | 500 tokens: chair turned to the camera, 15-minute questions | 500 tokens: topless 3-minute pose set, robe back on | 500 tokens: 2 cards, outfit from the chat vote |
+| 5 | 800 tokens: desk cleared, 20-minute study show | 800 tokens: topless 10-minute pose set with music | 800 tokens: 3 cards, 15-minute game show |
+
+Multiply each amount by USD 0.05 to compare the cash value. Each column uses the same theme at every rung, so the room sees the ladder move. The middle column reaches its public boundary in rung 4 and stays there for rung 5. That is the shape we recommend: reach the boundary late, hold it for a short time, and leave 1 public rung above it.
+
 ## Test, then rotate
 
 - Record 3 numbers per stream: rungs closed, minutes from first tip to close, and tippers who returned.
@@ -135,6 +166,8 @@ The [pricing tests guide]({{ '/guides/intermediate/advanced-pricing/' | relative
 - Ask for rent, bills or food in a normal Goal. The begging rule forbids it, and only Epic Goals are exempt.
 - Use pressure lines such as "nobody tips here" or a public countdown of who has not paid. We recommend plain descriptions instead.
 - Promise a reward that needs more time than the Goal text states.
+- Put "then private" in a public Goal text, or make a private show the top rung. A Goal rewards the whole room.
+- Change the camera, the light and the outfit in 1 rung. The viewer cannot see what the tokens bought.
 - Let a completed Goal go unperformed. The guidelines treat that as a violation.
 - Leave a Goal running when you know you cannot deliver it. Stop the Goal before it completes, and contact Support through the Help Centre if one has already closed badly.
 
@@ -143,6 +176,10 @@ The [pricing tests guide]({{ '/guides/intermediate/advanced-pricing/' | relative
 - [ ] No more than 5 Goals queued before I go live.
 - [ ] Rung 1 is small enough for 1 first-time tipper.
 - [ ] Every rung names a reward I can perform at any hour.
+- [ ] Theme named in the Topic, and the same prop in shot at every rung.
+- [ ] Each rung changes 1 visible thing, with the camera left in place.
+- [ ] Public boundary at rung 3 or 4, with 1 public rung above it.
+- [ ] No private show on the ladder and no private promise in a Goal text.
 - [ ] Price written in tokens and in USD, using tokens × USD 0.05.
 - [ ] Minutes of work compared with the cash value.
 - [ ] Goal text states the reward, the time and any ticket show condition.
@@ -158,3 +195,5 @@ The [pricing tests guide]({{ '/guides/intermediate/advanced-pricing/' | relative
 - Stripchat Help Centre — [What is the Tip Menu?](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (a tipped activity must be performed; checked 17 December 2026).
 - Stripchat Help Centre — [How much is a Stripchat token: price, value and cost for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (stated USD 0.05 token value; checked 17 December 2026).
 - Stripchat Help Centre — [Flirting Mode Rules](https://support.stripchat.com/hc/en-us/articles/8290754598673-Flirting-Mode-Rules) (non-nude public shows in Flirting Mode; checked 17 December 2026).
+- Stripchat Help Centre — [What is the Private menu?](https://support.stripchat.com/hc/en-us/articles/4410727717265-What-is-the-Private-menu) (the Private menu lists the activities selected in My Show's Activities; checked 29 December 2026).
+- Stripchat Help Centre — [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (Topic describes your shows; My Show's Activities covers activities for all shows and Private-only activities; checked 29 December 2026).

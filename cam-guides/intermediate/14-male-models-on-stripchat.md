@@ -7,8 +7,8 @@ related:
   - tokens-pricing-tip-menu
   - offer-architecture
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 # I14. Male Models on Stripchat: Category and Pricing
 
@@ -63,7 +63,7 @@ Setting a minimum duration is the other half of a price. Stripchat says the mini
 
 The Tip Menu article says up to 50 activities, with a price in tokens for each, and the Broadcasting overview says the counter holds up to 30. Check the counter in My Show Controls before you build a longer list. The menu is interactive, so a viewer can select an item and pay for it in one action. Stripchat's rules say that a paid Tip Menu item must be performed.
 
-That rule sets the standard for every line. List only activities you would happily perform on a tired day. A menu of things you dread is a set of debts. The [offer ladder guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) covers the rule and the refund route.
+That rule sets the standard for every line. List only activities you would happily perform on a tired day. An item you dread becomes a promise you must keep. The [offer ladder guide]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) covers the rule and the refund route.
 
 - **One signature request** priced high enough that it feels like an event.
 - **A short tier for quick requests**, so a first-time viewer can test the room cheaply.

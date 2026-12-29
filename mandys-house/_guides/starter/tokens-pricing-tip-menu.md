@@ -4,15 +4,15 @@ level: starter
 order: 7
 subtitle: "Where the money is actually made."
 description: "Learn what a token is worth, how to build a Tip Menu that viewers can buy from, and how to price private shows, group shows and the Fan Club."
-reading_time: 12
+reading_time: 14
 related:
   - advanced-pricing
   - offer-architecture
   - fanclub-recurring-revenue
   - converting-viewers
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 Stripchat states that **1 token is worth USD 0.05 to the model**, and that value sets every price on your Tip Menu. This guide covers the arithmetic, the Tip Menu rule that catches new models, and how to price the main offers. If the platform is new to you, start with [how Stripchat works]({{ '/guides/starter/how-stripchat-works/' | relative_url }}).
 
@@ -43,6 +43,21 @@ The same rule applies to every rung of your offer ladder, and [the Tip Menu rule
 - **Anything that needs a person who is not approved on your account.** Every person on camera must be verified on that account, so a guest needs their own documents first.
 - **Anything that breaks the Community Guidelines.** In-person meetings, private contact details and payment outside tokens are the common cases in a Tip Menu.
 - **Anything that needs equipment or a skill you do not have yet.** Remove the item from the menu until you can deliver it reliably.
+
+## Say the boundary in your Room Topic
+
+Stripchat describes the Topic as the place to describe your chat room and what happens in it. The Topic must stay show or profile related. Use it to say what a viewer can expect, and where your limits sit.
+
+- **Name the limit in plain words.** "Covered in public" tells a viewer what the room offers before they tip.
+- **Keep the Topic true for tonight.** Change the line when the Goal or the show changes, so an old promise does not stay on screen.
+- **Keep it short.** Many viewers read the Topic on a phone, and a long line wraps badly.
+- **Match the prices in the Topic to your Tip Menu.** Two different prices for one item create doubt.
+
+Lines to adapt in your own words:
+
+- "Chat, music and a slow reveal. Public show stays covered, and more happens in a Private show."
+- "Cosy room, chat first. I go further in Private, at my own pace."
+- "Goal tonight: a 20-minute dance set. Full nudity stays out of the public room."
 
 ## Build the menu in 5 steps
 
@@ -77,6 +92,24 @@ An anchor is a real activity at a real price, so list one you would actually per
 The [Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}) loads worked menus and lets you edit each price before you copy the text. The [token calculator]({{ '/tools/token-calculator/' | relative_url }}) checks the USD value of a row. All three calculators are in [Tools]({{ '/tools/' | relative_url }}).
 
 Later you can [test prices and structure the Tip Menu in bands]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}).
+
+## Give one price two or three options
+
+A row can offer a choice at the same price, so a viewer picks the activity they want. Each option is still a promise, because a paid item must be performed.
+
+| Tokens | Option 1 | Option 2 | Option 3 |
+| ---: | --- | --- | --- |
+| 10 | Say hello by name | Blow a kiss | Pick the next song |
+| 50 | 30-second dance | Choose my next pose | Pick the next outfit |
+| 100 | 1 minute of attention | Choose the next 3 songs | Choose the next Goal |
+
+- **Keep 2 or 3 options**, and make every option something you would happily perform.
+- **Keep a row inside 1 room.** A public buyer should never read a private-only option in the row they are buying from.
+- **Swap 1 option at a time**, because a whole new row changes several promises at once.
+- **Choose options you can start at once**, with no prop, costume change or break in the middle.
+- **Do not add an option you would only accept for the money.** A viewer can buy it on a bad day.
+
+The [Tip Menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) page has a longer multi-option menu to adapt.
 
 ## Goals set a target
 
@@ -175,6 +208,7 @@ Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewe
 ## Checklist
 
 - [ ] My Tip Menu is built in tiers, and every item has a plain description.
+- [ ] My Topic states my boundary and matches tonight's Goal and prices.
 - [ ] I converted every price to USD before I decided on it.
 - [ ] I would happily perform every item on my Tip Menu.
 - [ ] I know that a paid menu item must be performed, and how to agree a different item or refund.

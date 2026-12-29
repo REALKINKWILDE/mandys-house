@@ -72,11 +72,10 @@ Corrections are read before general email. Confirmed errors are fixed at the sou
 
 - **A correction.** If a guide states something wrong about how Stripchat works, tell me
   and say where you saw it. Corrections get fixed at the source, not just annotated.
-- **A question the guides do not answer.** If several people ask the same thing, it becomes
-  an article.
+- **A question the guides do not answer.** If several people ask the same thing, it
+  becomes an article.
 - **Something that changed.** Features, fees, payout timing and rules shift. If a guide is
-  out of date, that's useful to know — with the caveat that platform documentation is the
-  final word, not me.
+  out of date, that is useful to know. Platform documentation is the final word, not me.
 - **Press or collaboration.** Only when it is relevant to models' interests.
 
 ## What I cannot help with

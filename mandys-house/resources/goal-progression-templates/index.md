@@ -61,8 +61,8 @@ for wording you can use in chat.
 
 ## Non-nude Goal ladder
 
-A non-nude ladder sells attention, chat and performance. It works for every
-performer, and you can run it without removing any clothing.
+A non-nude ladder sells attention, chat and performance. You can run it without removing
+any clothing, so it fits a room of any kind.
 
 | Rung | Example tokens (USD) | What the viewer gets | Why it works | Your Goal text | Your tokens (USD) |
 | --- | --- | --- | --- | --- | --- |

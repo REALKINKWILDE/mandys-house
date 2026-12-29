@@ -3,8 +3,19 @@ layout: page
 title: "Stripchat first-week checklist"
 subtitle: "Seven days from account setup to your first stream."
 description: "A printable day-by-day checklist for your first week on Stripchat: verification, privacy, profile, pricing, test stream and first broadcast."
+date: 2026-12-17
 permalink: /resources/first-week/
 eyebrow: "Checklist"
+next_steps:
+  - label: "The starter guides"
+    url: "/guides/starter/"
+    note: "The long version of every step here, in reading order."
+  - label: "Tip menu templates"
+    url: "/resources/tip-menu-templates/"
+    note: "Four worked menus priced in tokens, with the pricing ladder spelled out."
+  - label: "Stream troubleshooting decision tree"
+    url: "/resources/stream-troubleshooting/"
+    note: "What to check when the picture, the sound or the connection fails."
 ---
 This is the short version of the [starter guides]({{ '/guides/starter/' | relative_url }}):
 what to do, in what order, in your first week, from account setup to first broadcast. Print it,
@@ -103,3 +114,10 @@ thumbnails and search. To turn tokens per hour into a monthly range, open the
 <p class="callout"><strong>Rule of thumb.</strong> If a step feels like it is rushing you
 into something you have not decided on, stop. Nothing about week one is worth a decision
 you will have to undo later.</p>
+
+## Sources
+
+Stripchat Help Centre articles, each checked 17 December 2026:
+
+- [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (by listing an item you agree in advance to perform it whenever it is paid for; not performing an item from your Tip Menu is a violation; checked 17 December 2026).
+- [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (you are obliged to perform the activity once you have been tipped for it; checked 17 December 2026).

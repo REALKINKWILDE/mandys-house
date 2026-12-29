@@ -14,8 +14,8 @@ related:
   - opsec-as-a-system
   - doxxing-harassment-and-leaks
 date: 2026-12-21
-reviewed: 2026-12-21
-next_review: 2027-04-21
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 A public post can show your face, your street, the hour you finish work and the people you live with. Stripchat's Community Guidelines allow you to share your own social accounts. Those accounts are also the easiest place for a stranger to join your stage name to your legal name.
 
@@ -40,6 +40,8 @@ Each new app, follow request and phone is a new chance to join the two accounts.
 
 ## Choose a handle and a photo that do not link identities
 
+### Choose the handle
+
 A handle is the first search result a stranger sees. Choose one that does not repeat a name, a year or a place from your personal life.
 
 - **Search the handle in a private window** before you use it. An old forum or marketplace account can return results from years ago.
@@ -49,6 +51,8 @@ A handle is the first search result a stranger sees. Choose one that does not re
 - **Say the handle aloud.** A name that sounds like a real name gives a clue in a voice chat as well.
 
 Stripchat's Help Centre says you can change your username once every 60 days. By default, the old username stays visible in search results beside the new one, and the old profile link still works. A special box in My Username hides the old name from search. If you work with a studio, only the studio can change your username. The [studio and agency safety guide]({{ '/guides/staying-safe/online/working-with-a-studio-or-agency-safely/' | relative_url }}) covers account control and contracts. Choose the name as if you will keep it.
+
+### Choose the profile photo
 
 - **Do not reuse a photo** from the personal account, an old profile or a friend's album.
 - **Check for a uniform, a badge or a lanyard.** These tie a face to a workplace before the caption does.
