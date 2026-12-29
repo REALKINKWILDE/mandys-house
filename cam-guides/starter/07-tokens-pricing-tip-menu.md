@@ -6,8 +6,8 @@ related:
   - fanclub-recurring-revenue
   - converting-viewers
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 # 7. Tokens, Pricing & Your Tip Menu
 
@@ -36,12 +36,35 @@ We recommend listing only activities you are happy to perform. Could you deliver
 
 The same rule applies to every rung of your offer ladder, and [the Tip Menu rule that limits every rung]({{ '/guides/intermediate/offer-architecture/' | relative_url }}) shows how. A short menu you can always deliver works better than a long menu you resent.
 
+## Timing: deliver promptly, and state your own rule
+
+Stripchat expects a paid Tip Menu item to be performed promptly: [Your First Stream]({{ '/guides/starter/first-broadcast/' | relative_url }}) says to deliver what the Tip Menu says, promptly, and [Stripchat Tips]({{ '/guides/starter/converting-viewers/' | relative_url }}) says deliver immediately. Beyond those words, the Help Centre sets no start clock, no queue order and no finish time for a menu item. The one fixed deadline is the 20-minute refund window on your Earnings page.
+
+- **State your own rule in plain words** if you use one: "One at a time, in the order tipped", "I start when the current item is done", or "The clock starts when the tip lands". A viewer should hear it before they pay, and hear that it is your rule rather than a platform rule.
+- **A queue is set out for toys, not for the menu.** Stripchat's Full Toy Control article says that if two viewers tip for control at the same time, one waits while the other finishes. No Help Centre article sets a queue order for Tip Menu items.
+- **If an item cannot happen**, agree a different item with the viewer or refund within 20 minutes. Never settle a missed item outside the platform.
+
 ## What not to list
 
 - **Anything you would refuse, dread, or resent at that price.** A high price does not make a disliked task easier to perform, so remove the item instead.
 - **Anything that needs a person who is not approved on your account.** Every person on camera must be verified on that account, so a guest needs their own documents first.
 - **Anything that breaks the Community Guidelines.** In-person meetings, private contact details and payment outside tokens are the common cases in a Tip Menu.
 - **Anything that needs equipment or a skill you do not have yet.** Remove the item from the menu until you can deliver it reliably.
+
+## Say the boundary in your Room Topic
+
+Stripchat describes the Topic as the place to describe your chat room and what happens in it. The Topic must stay show or profile related. Use it to say what a viewer can expect, and where your limits sit.
+
+- **Name the limit in plain words.** "Covered in public" tells a viewer what the room offers before they tip.
+- **Keep the Topic true for tonight.** Change the line when the Goal or the show changes, so an old promise does not stay on screen.
+- **Keep it short.** Many viewers read the Topic on a phone, and a long line wraps badly.
+- **Match the prices in the Topic to your Tip Menu.** Two different prices for one item create doubt.
+
+Lines to adapt in your own words:
+
+- "Chat, music and a slow reveal. Public show stays covered, and more happens in a Private show."
+- "Cosy room, chat first. I go further in Private, at my own pace."
+- "Goal tonight: a 20-minute dance set. Full nudity stays out of the public room."
 
 ## Build the menu in 5 steps
 
@@ -67,7 +90,7 @@ An anchor is a real activity at a real price, so list one you would actually per
 
 - **Describe what happens.** "Spin the wheel and I do what it lands on (30 tokens)" tells a viewer what they buy. "Wheel: 30 tokens" does not.
 - **Name each activity plainly.** An ambiguous item gets a question, not a payment.
-- **Keep the list to 12 to 18 items.** Stripchat's Tip Menu article says up to 50 activities, and you can save up to 5 presets. The Broadcasting overview says up to 30. Check the counter in My Show Controls before you build a longer list.
+- **Keep the list to 12 to 18 items.** Stripchat's Tip Menu article says up to 50 activities, and you can save up to 5 presets. The Broadcasting overview and the Basic Tour for Models both say up to 30, so Stripchat's own pages disagree. Check the counter in My Show Controls on your broadcasting page before you build a longer list.
 - **Bundle on purpose.** Offer 3 of an activity for a small saving, or use a Goal for a set of photos.
 - **Use a Goal** to give spending a target ([how Goals work](#goals-set-a-target)).
 
@@ -76,6 +99,45 @@ An anchor is a real activity at a real price, so list one you would actually per
 The [Tip Menu builder]({{ '/tools/tip-menu-builder/' | relative_url }}) loads worked menus and lets you edit each price before you copy the text. The [token calculator]({{ '/tools/token-calculator/' | relative_url }}) checks the USD value of a row. All three calculators are in [Tools]({{ '/tools/' | relative_url }}).
 
 Later you can [test prices and structure the Tip Menu in bands]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}).
+
+## What a low tier does: entry, repeat, bridge
+
+The impulse, mid-tier and anchor rows above also carry 3 different jobs. Naming the job
+makes a new row easier to price.
+
+- **Entry.** A row at 5 to 15 tokens that turns a watching viewer into a paying one. Keep
+  it instant and unmistakable, such as a named hello or a short whisper. The low price
+  buys the first payment, not the work.
+- **Repeat.** A row at 40 to 120 tokens that a viewer can buy 3 or 4 times in 1 stream
+  without leaving you tired. A 30-second dance or a lens close-up fits. A long task does
+  not.
+- **Bridge.** A row at 150 to 400 tokens that points at a bigger step, such as a private
+  show or a Goal. A row that takes more than 10 minutes is closer to a private show, so we
+  recommend pricing it as one.
+
+Those token ranges are examples from the templates, not rules. The tag-aligned menu in
+[Tip Menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) prices all 3
+jobs inside one list. To compare a rebalanced menu with the one you run now, [Advanced
+pricing]({{ '/guides/intermediate/advanced-pricing/' | relative_url }}#test-a-whole-menu-rebalance-over-2-weeks)
+sets out a 2-week whole-menu test.
+
+## Give one price two or three options
+
+A row can offer a choice at the same price, so a viewer picks the activity they want. Each option is still a promise, because a paid item must be performed.
+
+| Tokens | Option 1 | Option 2 | Option 3 |
+| ---: | --- | --- | --- |
+| 10 | Say hello by name | Blow a kiss | Pick the next song |
+| 50 | 30-second dance | Choose my next pose | Pick the next outfit |
+| 100 | 1 minute of attention | Choose the next 3 songs | Choose the next Goal |
+
+- **Keep 2 or 3 options**, and make every option something you would happily perform.
+- **Keep a row inside 1 room.** A public buyer should never read a private-only option in the row they are buying from.
+- **Swap 1 option at a time**, because a whole new row changes several promises at once.
+- **Choose options you can start at once**, with no prop, costume change or break in the middle.
+- **Do not add an option you would only accept for the money.** A viewer can buy it on a bad day.
+
+The [Tip Menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}) page has a longer multi-option menu to adapt.
 
 ## Goals set a target
 
@@ -102,7 +164,7 @@ A Goal announces a public performance, and Stripchat says the promised show must
 
 Treat the table as a shape, not a script. Convert each row to currency before you publish the menu, so you know what a "small" request pays.
 
-Four complete menus (non-nude, soft and sensual, teasing to nude, and kink) are in [Tip Menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}). Adapt the items and prices to your comfort, your time, and what viewers buy.
+Four tiered menus (non-nude, soft and sensual, teasing to nude, and kink) and a tag-aligned menu are in [Tip Menu templates]({{ '/resources/tip-menu-templates/' | relative_url }}). Adapt the items and prices to your comfort, your time, and what viewers buy.
 
 If you are moving from a non-nude menu to nude, do not swap the whole menu at once. Add one rung, keep 12–18 items, and check sales for a week or two. The non-nude and nude comparison in Tip Menu templates sets out the stages and price bands.
 
@@ -174,9 +236,11 @@ Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewe
 ## Checklist
 
 - [ ] My Tip Menu is built in tiers, and every item has a plain description.
+- [ ] My Topic states my boundary and matches tonight's Goal and prices.
 - [ ] I converted every price to USD before I decided on it.
 - [ ] I would happily perform every item on my Tip Menu.
 - [ ] I know that a paid menu item must be performed, and how to agree a different item or refund.
+- [ ] I have said how I time a menu item in plain words, if I use a rule.
 - [ ] I have 1 anchor item above the mid tier.
 - [ ] I have set a Goal with a reward I can perform at any hour, and up to 5 Goals queued.
 - [ ] I have priced 1 private-style offer per minute.
@@ -185,9 +249,9 @@ Read [how to turn viewers into paying fans]({{ '/guides/starter/converting-viewe
 ## Sources
 
 - Stripchat Help Centre — [Token value for models](https://support.stripchat.com/hc/en-us/articles/4410734353553-How-much-is-a-Stripchat-token-price-value-and-cost-for-models) (checked 17 December 2026).
-- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) and [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) (checked 17 December 2026).
+- Stripchat Help Centre — [What is the Tip Menu](https://support.stripchat.com/hc/en-us/articles/4410727800977-What-is-the-Tip-Menu) (up to 50 activities, 5 presets), [Information about Broadcasting](https://support.stripchat.com/hc/en-us/articles/4410740208529-Information-about-Broadcasting) and [Basic Tour for Models](https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models) (both up to 30 options; checked 29 December 2026).
 - Stripchat Help Centre — [Stripchat Community Guidelines](https://support.stripchat.com/hc/en-us/articles/4410728017553-Stripchat-Community-Guidelines) (Tip Menus, Goals, and Shows; checked 17 December 2026).
-- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (checked 17 December 2026).
+- Stripchat Help Centre — [Refunding tokens to viewers](https://support.stripchat.com/hc/en-us/articles/5769129814033-Refunding-tokens-to-viewers) (the 20-minute window and the Earnings route; checked 29 December 2026) and [How can I fully control a model's sex toy?](https://support.stripchat.com/hc/en-us/articles/11335059394961-How-can-I-fully-control-a-model-s-sex-toy) (the Full Toy Control queue; checked 29 December 2026).
 - Stripchat Help Centre — [Ways to earn](https://support.stripchat.com/hc/en-us/articles/4410734356753-How-to-make-money-on-Stripchat-ways-to-earn) (checked 17 December 2026).
 - Stripchat Help Centre — [What are Goal and Topic and how to set them up](https://support.stripchat.com/hc/en-us/articles/4410734367889-What-are-Goal-and-Topic-and-how-to-set-them-up) (promised show must start; up to five goals; checked 17 December 2026) and [What is Epic goal](https://support.stripchat.com/hc/en-us/articles/4410734429073-What-is-Epic-goal) (from 2,000 tokens; visible offline; checked 17 December 2026).
 - Stripchat Help Centre — [What's StripScore and how to boost it](https://support.stripchat.com/hc/en-us/articles/5789747683857-What-s-StripScore-and-how-to-boost-it) (checked 17 December 2026).

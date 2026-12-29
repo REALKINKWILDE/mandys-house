@@ -35,9 +35,9 @@ for professional advice about your own circumstances.
 ## Accuracy
 
 I try hard to be accurate and to cite where claims come from. I do not guarantee that
-everything is current or correct — platforms change, and I'm one person. Where a claim is
-time-sensitive it is flagged. If you find an error, telling me is useful:
-see the [contact page]({{ '/contact/' | relative_url }}).
+everything is current or correct — platforms change, and I'm one person. Where a claim
+is time-sensitive it is flagged. If you find an error, tell me through the
+[contact page]({{ '/contact/' | relative_url }}).
 
 ## Messages and contact
 
@@ -66,9 +66,9 @@ decisions. If you need help with those, contact Stripchat Support or My.Club Sup
 
 ## Intellectual property
 
-The writing on this site is mine. You're welcome to quote short excerpts with attribution
-and a link; please don't republish whole guides. If you see this content reposted
-somewhere it shouldn't be, let me know.
+The writing on this site is mine. You can quote short excerpts with attribution and a link.
+Please do not republish whole guides. If you see this content reposted somewhere it should not
+be, let me know.
 
 ## Stock imagery and illustrative media
 
@@ -76,8 +76,8 @@ All photographs, videos and visual depictions of people on Mandy’s House are l
 stock media or illustrative graphics. They are used for education, editorial context and
 visual demonstration only.
 
-Unless a page says otherwise, the people in our photographs are professional stock models.
-They are not affiliated with, endorsed by or employed as performers in the adult
+Unless a page says otherwise, the people in the photographs on this site are professional stock
+models. They are not affiliated with, endorsed by or employed as performers in the adult
 entertainment or live webcam industry. Their likeness does not mean they take part in,
 endorse or are associated with any platform, service or activity discussed in our guides.
 

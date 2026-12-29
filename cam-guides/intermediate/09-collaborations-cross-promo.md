@@ -7,10 +7,10 @@ related:
   - legal-tax-compliance
   - brand-content-scale
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
-# I9. Collaborations & Cross-Promotion
+# I9. Collaborations: Partner, Terms and Safety
 
 *Level 2 · Reach another model's audience safely, and give value back.*
 
@@ -61,9 +61,9 @@ A short thread that both of you can find again prevents most disputes. Keep the 
 | Content rights | which clips each of you may use, on which accounts, and for how long |
 | Exit | how either of you ends the arrangement, and who tells the viewers |
 
-Payments for platform activity must run through tokens. Stripchat's help pages say that payments other than tokens are prohibited. A split written as a percentage of tokens avoids a separate payment from a viewer. The Account Holder receives the payout, so agree how the other person's share is paid and keep a record of each payment. If Stripchat should pay a different person, the documented route is a [studio account]({{ '/guides/advanced/studio-agency-operations/' | relative_url }}), which can pay the models attached to it.
+Payments for platform activity must run through tokens. Stripchat's help pages say that payments other than tokens are prohibited. A split written as a percentage of tokens avoids a separate payment from a viewer. The Account Holder receives the payout, so agree how the other person's share is paid and keep a record of each payment.
 
-For a larger arrangement, [write the terms as a simple contract]({{ '/guides/advanced/legal-tax-compliance/' | relative_url }}) with the money, rights and exit dates in plain words.
+For a larger arrangement, [put the money, rights and exit dates in plain words]({{ '/guides/advanced/legal-tax-compliance/' | relative_url }}).
 
 ## Start with the smallest format
 
@@ -132,12 +132,13 @@ Write the answers in 3 lines, so the next collaboration starts from what you lea
 
 ## Checklist
 
-- [ ] Partner checked: 18 or older, verified, compatible limits, follows the rules.
+- [ ] Partner confirmed 18 or older, registered and verified on the account.
+- [ ] Partner's limits match mine, and the partner follows platform rules.
 - [ ] Limits and stop signal agreed in advance.
 - [ ] Format, schedule and promotion agreed in writing.
 - [ ] Money split and content rights defined.
 - [ ] Current Show Persons set for the stream.
-- [ ] Everything stays on the platform.
+- [ ] Payment, contact and promotion kept on the platform.
 - [ ] Cross-promotion planned for both audiences.
 - [ ] Results reviewed 1 week later.
 

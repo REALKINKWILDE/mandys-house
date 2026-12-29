@@ -7,8 +7,8 @@ related:
   - collaborations-cross-promo
   - studio-agency-operations
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 # A5. Brand & Content at Scale
 
@@ -68,7 +68,7 @@ Clips, stills, text posts and a teaser can all come from one asset, if each vers
 
 ## Run 2 or 3 platforms, not 5
 
-- Pick platforms you can sustain: 2 done well beat 5 done badly. Choose 2 or 3 platforms.
+- Pick platforms you can sustain: 2 done well beat 5 done badly.
 - Adapt the format to each platform and keep the brand the same.
 - Use a link-in-bio page as the hub, and check it each month for dead links.
 - Read each platform's adult-content and promotion rules.

@@ -8,7 +8,7 @@ related:
   - myclub-pricing-bundles-tests
 date: 2026-12-17
 reviewed: 2026-12-18
-next_review: 2027-06-17
+next_review: 2027-06-18
 ---
 # 12. My.Club Fan Retention and Messaging
 

@@ -13,8 +13,8 @@ related:
   - myclub-rules-privacy
   - myclub-fan-retention-messaging
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 <p class="callout"><strong>Video Calls may be removed in the future.</strong> My.Club's official club page says the feature has been hidden and will be fully removed. The Help Centre still describes how to enable calls. Check Account Settings → Video Calls to see whether your account has it.</p>
 
@@ -26,11 +26,9 @@ A My.Club video call is paid time with your face and your voice on it. The fan b
 
 My.Club's fan-side article describes 3 ways to start a call, and every one begins with a minute pack. A fan who has no minutes cannot call, however keen they are. That order protects you, because nobody can start a free conversation and argue about the price afterwards.
 
-{:.steps}
-
-1. **Buy a minute pack.** The fan opens your profile, clicks the Video Call button, checks the balance and clicks + Add Time. They choose an option and confirm the purchase.
-2. **Start the call.** With enough minutes, the fan clicks Start Call. The same options appear in the Request Menu under the Video Calls tab.
-3. **Or call from the chat.** In a conversation, the fan clicks the camera icon at the top.
+- **Minute pack first.** The fan opens your profile, clicks the Video Call button, checks the balance and clicks + Add Time, then confirms the purchase.
+- **Start Call on your profile.** With enough minutes, the fan clicks Start Call. The same options appear in the Request Menu under the Video Calls tab.
+- **Call from the chat.** In a conversation, the fan clicks the camera icon at the top.
 
 A video-call item in the Request Menu follows the Request Menu rule. Deliver within the period or My.Club refunds the buyer automatically. List only call lengths you would be happy to deliver on a low-energy day. Keep the schedule honest. The [ways to earn on My.Club]({{ '/guides/myclub/myclub-earning-features/' | relative_url }}) guide covers the Request Menu rule.
 

@@ -7,10 +7,10 @@ related:
   - persona-brand-positioning
   - brand-content-scale
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
-# I6. Content Marketing & the Social Funnel
+# I6. Content Marketing and the Social Funnel
 
 *Level 2 · Build a traffic system that feeds the room, inside the rules.*
 
@@ -56,11 +56,11 @@ We recommend that most posts entertain or inform. Keep promotion as the smaller 
 
 Adult content rules differ by platform and change. Read the current policy before you build a routine around an account.
 
-- X: text posts work well there, and the feed suits personality and short clips. Pin your link-in-bio.
+- **X:** text posts work well there, and the feed suits personality and short clips. Pin your link-in-bio.
 - **Community forums:** niche communities have their own rules. Some ban self-promotion. Read the rules before posting. A ban can be permanent.
-- Instagram and TikTok: large audiences, with strict limits on adult content. Keep posts non-explicit, and use the account to send people to your profile.
-- YouTube: post teasers, process and personality, under the same limits.
-- Email or a newsletter gives you a channel you control. Keep the list in a form you can export, because a provider can close an account.
+- **Instagram and TikTok:** large audiences, with strict limits on adult content. Keep posts non-explicit, and use the account to send people to your profile.
+- **YouTube:** post teasers, process and personality, under the same limits.
+- **Email or a newsletter:** a channel you control. Keep the list in a form you can export, because a provider can close an account.
 
 If your time is short, pick 2 channels and do them well. X is one place to show personality and link out. A newsletter or Discord you already run gives you people who chose to hear from you. A third platform is worth the effort only if you can keep it going for 3 months.
 
@@ -79,10 +79,11 @@ Repeat this workflow every week to [turn one shoot into a content pipeline]({{ '
 
 Set a timer once a week.
 
-1. **Minutes 0 to 5:** choose 1 thing from last week. A stream moment, a photo set, a funny reply.
-2. **Minutes 5 to 15:** cut it into 2 or 3 short clips. Trim the start hard. A slow opening loses the viewer.
-3. **Minutes 15 to 25:** write a caption for each and schedule them across the week.
-4. **Minutes 25 to 30:** check every link works on your phone, then stop.
+{:.steps}
+1. **Minutes 0 to 5: choose 1 thing from last week.** A stream moment, a photo set, a funny reply.
+2. **Minutes 5 to 15: cut it into 2 or 3 short clips.** Trim the start hard. A slow opening loses the viewer.
+3. **Minutes 15 to 25: write a caption for each** and schedule them across the week.
+4. **Minutes 25 to 30: check every link works on your phone**, then stop.
 
 One input becomes several outputs in half an hour. If you edit for 2 hours, you are making a second job rather than a funnel.
 

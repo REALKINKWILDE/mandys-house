@@ -14,7 +14,7 @@ next_steps:
     note: "Email and the contact form, for anything private."
 ---
 
-Mandy's House has two public spaces where readers can ask questions and talk about the work.
+Mandy's House has two public spaces where you can ask questions and talk about the work.
 They run alongside this site. They are not a crisis service, and they are not a support desk
 for Stripchat or My.Club.
 

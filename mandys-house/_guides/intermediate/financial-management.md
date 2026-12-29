@@ -11,10 +11,10 @@ related:
   - advanced-pricing
   - business-model-strategy
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
-A payout that lands on Tuesday, rent due on the 1st, and a slow week in between is a cash-flow problem. The tax problem comes later. Strong weeks and empty weeks are normal in cam work, and records turn them into a business you can read.
+A payout that lands on Tuesday, rent due at the start of the month, and a slow week in between create a cash-flow problem. The tax problem comes later. Strong weeks and empty weeks are normal in cam work, and records turn them into a business you can read.
 
 This guide gives general information only, and it is not tax or financial advice for your country. Ask a qualified local adviser about tax or credit decisions.
 
@@ -48,7 +48,7 @@ Two documents make a tax return easier: the Payments history page can send a ful
 - **Expenses:** equipment, software, props, a share of internet, marketing.
 - **Net profit:** gross revenue minus fees minus expenses.
 
-Example: USD 1,200 arrives in a month, the payment provider takes USD 30, and equipment and software cost USD 120. Net profit is USD 1,200 − USD 30 − USD 120 = USD 1,050. Viewers ask about revenue, and profit is the number you keep. Convert a token total at USD 0.05 with the [token calculator]({{ '/tools/token-calculator/' | relative_url }}) before you enter gross revenue.
+Example: USD 1,200 arrives in a month, the payment provider takes USD 30, and equipment and software cost USD 120. Net profit is USD 1,200 − USD 30 − USD 120 = USD 1,050. Revenue is the money that comes in. Profit is the money you keep. Convert a token total at USD 0.05 with the [token calculator]({{ '/tools/token-calculator/' | relative_url }}) before you enter gross revenue.
 
 ## Plan for uneven months
 
@@ -76,7 +76,7 @@ The Earnings page already holds part of your bookkeeping, and it is worth readin
 - **Filters** cover the current month, the previous 4 months and your lifetime total.
 - **Contest prizes** appear on the Earnings page under the type "Won in contest".
 - **Referral rewards** are paid every Wednesday and shown on the Earnings page.
-- **VR fees**, for models who stream in VR, are deducted every Monday for the previous week.
+- **VR fees**, if you stream in VR, are deducted every Monday for the previous week.
 
 Those pages show tokens earned, so they do not replace a sheet that holds your fees, expenses and profit. Use them to check your own numbers once a month.
 
@@ -89,7 +89,7 @@ We recommend spending profit on what raises your hourly return or removes a bott
 1. **Buy audio first.** A microphone costs less than a camera, and sound carries more of the show than image sharpness.
 2. **Add lighting next.** One light at face height lifts the picture for a small cost.
 3. **Fix your connection.** Stripchat recommends 4 Mbps upload for SD and 10 Mbps for HD, with a wired connection where possible.
-4. **Upgrade the camera.** Do this only after steps 1 to 3.
+4. **Upgrade the camera.** Do this only after audio, lighting and connection are fixed.
 5. **Buy software and tools.** An encoder, an editor or a scheduler, once a task takes too much of your week.
 6. **Fund marketing.** Do this only after your offers turn viewers into spenders.
 
@@ -129,15 +129,15 @@ When income rises, fixed costs tend to rise with it: a bigger place, a better ca
 
 ## Checklist
 
-- [ ] Dedicated account or separate ledger.
-- [ ] Revenue, fees, expenses and net profit tracked each month.
+- [ ] Second account or separate ledger opened for cam income.
+- [ ] Gross revenue, fees, expenses and net profit recorded each month.
 - [ ] Payment settings checked before Sunday.
 - [ ] Payout report downloaded for my records.
-- [ ] A tax percentage moved aside from each payout.
-- [ ] Buffer account started.
-- [ ] Budget based on a conservative average.
-- [ ] Reinvestment priorities ranked.
-- [ ] Effective hourly rate calculated.
+- [ ] Tax reserve rate checked with local guidance, and a share moved aside from each payout.
+- [ ] Buffer account started, with several months of essential costs as the goal.
+- [ ] Budget based on a conservative average of weaker months.
+- [ ] Reinvestment priorities ranked in the order above.
+- [ ] Effective hourly rate worked out from net profit and all hours.
 
 ## Sources
 

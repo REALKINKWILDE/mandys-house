@@ -13,8 +13,8 @@ related:
   - myclub-import-content
   - studio-agency-operations
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 My.Club describes a studio account as a manager for the creators attached to it. The change is larger than the name suggests. Payouts for those creators go to the studio balance, and the studio can sign in as each creator. Decide whether you want that before you send a join request. This guide gives general information, not legal advice.
 
@@ -22,9 +22,9 @@ My.Club describes a studio account as a manager for the creators attached to it.
 
 My.Club's help article for studios says studios have complete control over the earnings of their creators. Payments go to the studio balance, so the studio holds the money first.
 
-- A studio sees the earnings of its creators daily, weekly, monthly, or for a custom date range.
-- The Statistics page carries reports on financial and other data.
-- A studio can add creators, sign in as a creator, and remove or delete a creator account.
+- A studio sees your earnings daily, weekly or monthly, or for a custom date range.
+- The Statistics page carries reports on financial and other data for your account.
+- A studio can add creators to its list, sign in as you, and remove or delete your account.
 
 The studio page at my.club/studio invites studios to register. It lists imports, payout methods, a content planner and the Digital Twin as studio tools. Those are platform descriptions, not promises about your earnings.
 
@@ -51,25 +51,25 @@ My.Club's help article gives this route. You need the email address linked to th
 
 After approval, every payout for your account goes to the studio balance.
 
-## 3 ways a studio adds a creator
+## 3 ways a studio adds your account
 
 My.Club's help article lists 3 routes into a studio account.
 
-- **Create a new account.** The studio opens the Creators page in Statistics, clicks Add New Creator, and fills the fields. The new account then needs identity documents.
-- **Accept a join request.** You send the request from your own Account Settings. The studio approves it in the Notifications tab or in Account Settings, Studio Creators.
+- **Create a new account.** The studio adds an account from the Creators page in Statistics, and the new account then needs identity documents.
+- **Accept a join request.** You send the request from your own Account Settings. The studio then approves it in the Notifications tab or in Account Settings, Studio Creators.
 - **Add a synced Stripchat account.** My.Club offers this route only after the studio syncs its Stripchat studio account.
 
 Ask which email address will be registered on the creator account. An account whose recovery email you do not control is hard to recover later. We recommend keeping your own email address on any account that carries your name and documents. You must [verify as a creator under a studio]({{ '/guides/myclub/myclub-verification-setup/' | relative_url }}) before you can be paid.
 
 ## Syncing a Stripchat studio account
 
-A studio that runs a Stripchat studio account can connect it to My.Club. The steps sit inside Stripchat, while you are logged in to the studio account. Open Settings and Privacy, find the my.club block, and click Create My.Club Account. Then create a new My.Club account or connect an existing one, and complete the fields or sign in.
+A studio that runs a Stripchat studio account can connect it to My.Club. The studio does this from its own Stripchat account: it opens Settings and Privacy, finds the my.club block and clicks Create My.Club Account. It then creates a new My.Club account or connects an existing one, and completes the fields or signs in. The connection runs inside the studio account, so you do not need to do this step and you never need to send a password.
 
-After the sync, the studio can add existing Stripchat model accounts to its My.Club studio. The [guide on connecting My.Club to Stripchat]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}) covers the connection flow and the checks to make before you connect.
+After the sync, the studio can add existing Stripchat model accounts to its My.Club studio. The [guide on connecting My.Club to Stripchat]({{ '/guides/myclub/connect-myclub-to-stripchat/' | relative_url }}) covers the connection flow and the checks to make before the sync runs.
 
-## Removing or deleting a creator
+## Removing or deleting your account
 
-The My Creators list offers 2 options for each account.
+The My Creators list offers the studio 2 options for each account.
 
 - **Remove From Studio** lets the creator continue using the account independently.
 - **Delete Club** deletes the account from My.Club, with all published content.
@@ -80,7 +80,7 @@ My.Club's help article does not describe a way to restore a deleted club. That m
 
 ## Signing in as a creator
 
-A studio can sign in as a creator from the My Creators list. It opens the three-dot menu on the account, clicks Sign In as This Creator, and confirms. A purple banner then shows the creator session. A Back to My Creators button returns to the studio view.
+A studio can sign in as you from the My Creators list. The studio opens the three-dot menu on your account, selects Sign In as This Creator, and confirms. A purple banner then shows the creator session, and a Back to My Creators button returns to the studio view.
 
 The studio does not need your password for this. Signed in as you, the studio has the same access as you, including posts, messages and settings. Compare any promise of full control with this feature. We recommend agreeing what the studio may do while signed in, and asking for a regular report of what it posted or sent.
 

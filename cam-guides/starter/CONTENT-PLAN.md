@@ -86,7 +86,7 @@ quick troubleshooting.
 ## Phase 3 — THEN (understand and grow)
 
 ### 9. Understanding StripScore & Ranking
-Official factors, the rough 50–80% revenue share, consistency vs decay, StripPoints vs
+Official factors, the rough 50–80% weighting in StripScore, consistency vs decay, StripPoints vs
 StripScore vs the New Model window, and the weekly scoreboard.
 **Sources:** `../../stripscore-guide/GUIDE.md`, `../../stripscore-guide/reference/stripchat-support/*`, `../../stripscore-guide/reference/third-party/*`
 

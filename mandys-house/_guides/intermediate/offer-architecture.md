@@ -4,15 +4,15 @@ level: intermediate
 order: 2
 subtitle: "Design how money moves through your room, instead of hoping for tips."
 description: "Build an offer ladder from free chat to private shows, albums and Fan Club tiers, with a price, a description and one clear next step at each rung."
-reading_time: 12
+reading_time: 14
 related:
   - tokens-pricing-tip-menu
   - advanced-pricing
   - converting-viewers
   - fanclub-recurring-revenue
 date: 2026-12-17
-reviewed: 2026-12-18
-next_review: 2027-04-17
+reviewed: 2026-12-29
+next_review: 2027-04-29
 ---
 A room with one price gives an interested viewer nowhere to go. A viewer who tips 20 tokens tonight has no way to spend 200 next month. An offer ladder fixes both problems, because each rung offers something different at a different price.
 
@@ -51,6 +51,29 @@ Set the price clearly above your menu items. State what is included before the t
 
 Stripchat lists private show rating among the StripScore factors, and viewers see that rating after 10 ratings. A short private show delivered well protects a score that later buyers will read. The [private shows and Cam2Cam pack]({{ '/resources/private-shows-and-cam2cam/' | relative_url }}) lists the four paid formats and what each one allows.
 
+#### A one-word request list for private shows
+
+A viewer in a private show may type slowly, stay quiet, or use a second language. A short list of 1-word requests gives them a quick way to choose, and keeps the session moving. The list is for private shows only, and it holds only the activities you offer.
+
+| Word | What it means | Where it is offered |
+| --- | --- | --- |
+| Tease | A slow, covered reveal | Any private show |
+| Close | Close framing on face and hands | Any private show |
+| Slow | Unhurried poses and turns | Any private show |
+| Music | A song the viewer picks | Any private show |
+| Dance | A short dance or a chair sway | Any private show |
+| Whisper | Soft voice near the microphone | Any private show |
+| Oil | Lotion on shoulders and collarbones, if you use it | Any private show |
+
+- **Announce the list before the timer starts.** Send it at the start of the show, or keep it in your Topic where a viewer can read it early.
+- **Define each word in 1 line you can deliver at any hour.** A word on the list reads as an offer you will honour. Add a word only for an activity you offer and are happy to perform.
+- **Keep the list short.** Six or seven words is easier to read than a paragraph on a phone.
+- **Add a word that stops an item**, such as "stop" or "pause". Say plainly that the word ends the item, with no explanation needed.
+- **Confirm the choice out loud before you begin**, so the item and the price match.
+- **Keep a private-only word off the public menu.** Stripchat's guidelines refer to items in your public or private Tip Menu, so a private-only item belongs in the private one.
+
+If a viewer uses another language, put the word in that language beside the English word. That is easier to read than a translation typed in the moment.
+
 ### Rung 4: albums, recordings and custom sets
 
 Paid albums and recordings earn while you are offline, so keep some public content as a preview. Stripchat shows your public photos and videos in Feed, and users can buy content directly from Feed. A new album gets a public shop window as well as a price.
@@ -75,7 +98,7 @@ Lovense and Kiiroo toys connect in the Interactive Toys panel of the broadcastin
 
 Extensions live in the Extensions Library on the broadcasting page. You install one, enable its switch, and it appears in the room.
 
-The 3 bots send messages you write, the Wheel of Fortune sells a spin at a price you set, Polls asks the room a question, Reactions lets viewers send paid animations, and Battleship lets users with tokens take a shot at a prize. The [toys and extensions guide]({{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}) lists the limits, prices and setup for each tool.
+The 3 bots send messages you write. The Wheel of Fortune sells a spin at a price you set. Polls asks the room a question. Reactions lets viewers send paid animations. Battleship lets users with tokens take a shot at a prize. The [toys and extensions guide]({{ '/guides/intermediate/interactive-toys-and-extensions/' | relative_url }}) lists the limits, prices and setup for each tool.
 
 Stripchat describes extensions as tools to engage viewers. It does not present them as a guarantee of income. We recommend testing 1 on a quiet stream and keeping the ones your room uses.
 
@@ -173,6 +196,7 @@ These are options to adapt, not a sequence to finish in one week. Let the ladder
 - [ ] Refund route found on my Earnings page.
 - [ ] One bundle defined with a price a viewer can work out.
 - [ ] Private show described, with expectations stated.
+- [ ] 1-word request list written, with a word that stops an item.
 - [ ] Fan Club tiers defined.
 - [ ] In-room upsell flow practised.
 

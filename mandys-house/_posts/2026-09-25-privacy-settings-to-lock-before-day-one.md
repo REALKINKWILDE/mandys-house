@@ -64,8 +64,11 @@ pack](/resources/takedown-and-leaks/).
 
 ## Recording and video calls
 
-- Decide whether viewers may record your public shows. The Record Show panel lets you set
-  a price per minute, and the recording stops when a private show begins.
+- Decide whether viewers may record your shows. The Record Show panel in My Show Controls
+  sets a per-minute price for public show recordings, and the public recording stops for
+  everyone if a private show begins. The same switch covers Private and Exclusive Private
+  recording, so a private show can be recorded when it is on, and in an Exclusive Private
+  only the viewer keeps a copy. Never tell a viewer that a private show is unrecorded.
 - Stripchat says nobody may record a video call show without the consent of all
   participants.
 
@@ -116,4 +119,5 @@ calendar. The full set of privacy and safety guides sits under [privacy and safe
 - Stripchat Help Centre — [Two-factor authentication: how to set it up](https://support.stripchat.com/hc/en-us/articles/4410727813137-Two-factor-authentication-how-to-set-it-up) (checked 17 December 2026).
 - Stripchat Help Centre — [How to take down my content that is used on other sites?](https://support.stripchat.com/hc/en-us/articles/15413653350417-How-to-take-down-my-content-that-is-used-on-other-sites) (checked 17 December 2026).
 - Stripchat Help Centre — [How to allow users to record your public shows?](https://support.stripchat.com/hc/en-us/articles/4410740160785-How-to-allow-users-to-record-your-public-shows) (checked 17 December 2026).
+- Stripchat Help Centre — [Stripchat recording: how to capture private shows](https://support.stripchat.com/hc/en-us/articles/4410734188305-Stripchat-recording-how-to-capture-private-shows) (the same Record Show switch covers Private and Exclusive Private; checked 29 December 2026).
 - Stripchat Help Centre — [Changing your payment settings](https://support.stripchat.com/hc/en-us/articles/4410727779857-Changing-your-payment-settings) (checked 17 December 2026).

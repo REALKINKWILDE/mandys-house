@@ -37,18 +37,18 @@ does not represent models or take a share of anyone's earnings.
 
 ## How the research works
 
-- **Official documentation comes first.** For any fact about Stripchat or My.Club, we start
-  with the platform's own Help Centre or blog. That covers token values, payouts, ranking,
-  fees, verification and rules. The last full check, on 17 December 2026, covered the
-  Stripchat Help Centre collection as it stood that day, plus 90 My.Club Help Centre pages.
-  Pages re-checked since then carry their own date.
+- **Official documentation comes first.** For any fact about Stripchat or My.Club, we
+  start with the platform's own Help Centre or blog. That covers token values, payouts,
+  ranking, fees, verification and rules. The last full check was on 17 December 2026. It
+  covered the Stripchat Help Centre collection as it stood that day, plus 90 My.Club
+  Help Centre pages. Pages re-checked since then carry their own date.
 - **Then the people doing the work.** The founder's own two years in the industry, plus
   feedback from some working models, who stay anonymous, fill in what the documentation
-  leaves out. They describe how a feature feels in use, where the friction is, and what a rule
-  does to a real room.
-- **Then a sceptical pass.** If a claim cannot be traced to an official page, it is labelled
-  as advice or left out. Where the platform publishes a range, we give the range. Where it
-  publishes nothing, we say so.
+  leaves out. They describe how a feature feels in use, where the friction is, and what a
+  rule does to a real room.
+- **Then a sceptical pass.** If a claim cannot be traced to an official page, it is
+  labelled as advice or left out. Where the platform publishes a range, we give the range.
+  Where it publishes nothing, we say so.
 - **Then a check date.** Every guide ends with a Sources list. Each source line carries the
   date it was checked.
 

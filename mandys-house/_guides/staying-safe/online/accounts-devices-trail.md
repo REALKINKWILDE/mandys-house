@@ -13,8 +13,8 @@ related:
   - signup-verification-security
   - opsec-as-a-system
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-03-17
+reviewed: 2026-12-29
+next_review: 2027-03-29
 ---
 Most safety advice for cam models starts with the dramatic risks: stalkers, leaks and doxxing. Most real harm starts smaller. A reused password, a stage email that forwards to your private inbox or a phone photo that still holds location data does the damage.
 
@@ -158,7 +158,7 @@ The next step is to [turn these habits into an OpSec system]({{ '/guides/staying
 - [ ] Room checked for identifiers, reflections and sound.
 - [ ] Photo metadata stripped before uploading.
 - [ ] Sign-in activity reviewed on email and on accounts that list it.
-- [ ] Payout settings checked, and normal understood.
+- [ ] Payout settings checked, and you know what normal looks like.
 
 ## Sources
 

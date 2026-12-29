@@ -7,8 +7,8 @@ related:
   - fanclub-recurring-revenue
   - analytics-experimentation
 date: 2026-12-17
-reviewed: 2026-12-17
-next_review: 2027-06-17
+reviewed: 2026-12-29
+next_review: 2027-06-29
 ---
 # A3. Retention Engineering & Community Systems
 
@@ -79,7 +79,7 @@ Things go wrong: you miss a stream, a perk arrives late, the connection fails mi
 
 Example message: "I missed Tuesday and I am sorry. The extra set is on Friday at 20:00, and the clip I promised is in your messages now."
 
-One platform detail matters here. If you suspend your Fan Club, Stripchat says existing subscribers keep their membership until they cancel it themselves. Sleep on a bad night before you switch the club off. Stripchat also says days off carry no penalty for StripScore, so rest is not a retention risk. Silence is. The [StripScore guide]({{ '/guides/starter/understanding-stripscore/' | relative_url }}) explains how the score moves over weeks.
+One platform detail matters here. If you suspend your Fan Club, Stripchat says existing subscribers keep their membership until they cancel it themselves. Wait a day before you switch the club off. Stripchat also says days off carry no penalty for StripScore, so rest is not a retention risk. Silence is. The [StripScore guide]({{ '/guides/starter/understanding-stripscore/' | relative_url }}) explains how the score moves over weeks.
 
 ## Find out why members leave
 
@@ -118,6 +118,14 @@ Four short tasks spread across a month are easier to keep than a plan you only r
 Example: 50 members are due to renew in a month, and 6 do not renew. Churn is 6 ÷ 50 = 12%.
 
 Keep the 5 numbers in one place, and read them on the same day each month. A month without an answer about churn is a month you repeat by accident. Churn of 12% is a number, not a verdict on your worth.
+
+## If you have no dashboard yet: use public signals
+
+The 5 numbers are the best source for retention once your records can support them. Use them when they are available, and read them on the same day each month.
+
+Before then, write returning names and last-seen dates by hand. One line per regular in a phone note or a simple table is enough: the username, the date you last saw them, and one detail from that visit. Read the note before each stream, and greet the names that are due back. Send one warm message to a name that has not appeared for a while. The [retention and community guide]({{ '/guides/starter/retention-community/' | relative_url }}) shows how to keep one note per regular.
+
+Do not calculate churn percentages until you have enough data. In a small group, one renewal or one cancellation moves the figure by a wide margin. A percentage from a handful of members says more about the size of the group than about your club. Write the names and dates instead, and note new members, renewals and names you have not seen for weeks. When your records can support the 5 numbers, [measure them on the same day each month](#measure-5-numbers). The [lifecycle guide]({{ '/guides/advanced/lifecycle-conversion/' | relative_url }}) uses the same hand-written note to sort viewers by stage.
 
 ## Common mistakes
 
